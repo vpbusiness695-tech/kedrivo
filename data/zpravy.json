@@ -1,24 +1,5 @@
 {
  "articles": {
-  "2167750835cc30fe": {
-   "title": "Bitcoin hashrate hits five-week low as miners add 86 BTC to reserves - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TOExpTTJkbU5ieGJoRUdub2x1MTdnOVJSbGk5YVYyNENYeHJDNDYtTDhvOTM5RHRCa3N5dnJfQzJQbTJ2am5YaWhiS2lUU2ZFN2V0UEhnOVZYd0NFb2VKdnNlRDg5VF9MSWZlLTE3N1VDMVlCMEdsd3VSZw?oc=5",
-   "summary": "Bitcoin hashrate hits five-week low as miners add 86 BTC to reserves Crypto News",
-   "published": 1797838440,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797838866,
-   "id": "2167750835cc30fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "046bed9d1d4b7630": {
    "title": "Bitcoin Could Double From Its December Low and Still End 2026 in the Red",
    "link": "https://bitcoinist.com/bitcoin-back-to-back-annual-losses/",
@@ -30,28 +11,6 @@
    "id": "046bed9d1d4b7630",
    "score": 0.149,
    "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2f7ce05fdcb01278": {
-   "title": "Bitcoin sold at a loss for 45 straight days, third-longest streak on record - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CbHVLTGhmRTlzSnZEYUhXWE9XQ2RPSHBjWWZVWVUtaTg4YmdqMVpDRi11WFdtTmxtOUhIRWUybWZZUWR1dFR2V2RUZFdoZnRlaG1rOGhta212N1pCWjJXWGxKRnpxM3NEQWxZMmF4VncxVkdUQVRN?oc=5",
-   "summary": "Bitcoin sold at a loss for 45 straight days, third-longest streak on record Crypto Briefing",
-   "published": 1797838435,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797839459,
-   "id": "2f7ce05fdcb01278",
-   "score": -0.0,
-   "words": [
-    "loss",
     "record"
    ],
    "coins": [
@@ -78,23 +37,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0f8ac27ab74f02b6": {
-   "title": "TRON (TRX) Price Prediction: Price pinned at $0.28 as spot volume thins and ETF registration has already taken effect - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEI3djdQcDZrMVI1T3ZiYUtaSXgyRHE1RWdWN1Z1N253cVZZZ1lqcHBsY1k2Ui1BanV4amxoRVp1ZHV2YzlqdVZCS0JPOEFqTXljRjd2QU1MN1doVU13c0Npb0pvLUZ3ZW5KamtKZzU0SWhUU3NIY0t2Y3ZjMHlzbE9BQUNqLWlUMG1waFlUVlBjZHpjQk4tUw?oc=5",
-   "summary": "TRON (TRX) Price Prediction: Price pinned at $0.28 as spot volume thins and ETF registration has already taken effect blockchain.news",
-   "published": 1797838560,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797839459,
-   "id": "0f8ac27ab74f02b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -325,23 +267,6 @@
    "kind": "trhy",
    "first_seen": 1797840670,
    "id": "ce7be6f2cec6b59c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "76ffefc483475a5b": {
-   "title": "Anthropic Draws Nearly Twice Nvidia’s Open Interest on Hyperliquid - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNXFTT1ZGS183T0pHRnc1SFY1NkxIZ3d3bDFwa1pyOWlqOHhJejcwUkFvMktKd2xnMXYxdlR6QW43UG9oWjdRWjB2dklPaEwxbV92dUNoa2pIZW1XRWd1am9kUDhnc2FJNnFtM2NfdENfb1dsMDNuZnVZMnRZanFWckdSaU0zQnR5TDZHeDNSRm5ObFNKYnVCX2ttYkEyNUNJRzFkakhyemdTNXFTTjViODkzN2FVcnJGS1VoVHFoVUc3QQ?oc=5",
-   "summary": "Anthropic Draws Nearly Twice Nvidia’s Open Interest on Hyperliquid TradingView",
-   "published": 1797838440,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797840670,
-   "id": "76ffefc483475a5b",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -999,25 +924,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "0ff643a0bd46b087": {
-   "title": "'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using Claude, Wins Elon Musk's Backing - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa1NBOFRkcGc3a0ozSEFDME1JazVjdE9WZVJ0M3VleVJXTl9nQnRnWVZQbXlDcS1rMzd6T2V5OFE4NlJwOTBVeGp1RXhwRTAtWU5QX2JuSzA2d1B2ODJHamU4Y3Izai1nTEY3UXJJdHY4WW9LVFFaMm1MV1prWTQ5Nk9XdkVJWUE?oc=5",
-   "summary": "'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using Claude, Wins Elon Musk's Backing AOL.com",
-   "published": 1797838440,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797843696,
-   "id": "0ff643a0bd46b087",
-   "score": 0.635,
-   "words": [
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "41f049692b690e63": {
    "title": "Gold, silver prices in India open flat as dollar strength limits gains - The Financial Express",
@@ -4958,23 +4864,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f24123b568a9d5be": {
-   "title": "DOF Crypto: What Digital Oil Fund Actually Is & Is It Legit? - TOP1markets",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmb19uSXc0ZURCR1NRcEdmMU9talZLSkNkMVdHMVNneUpCX1VVT2JxVW5hRjJRRHRJRVZZaWtNdTJsWWdnTUt0djBRUFJUbU5iSzFFbF9yT1FWdWlSZFg3ZmM0dnVRVWlEV3FzR0g2cFN2Zw?oc=5",
-   "summary": "DOF Crypto: What Digital Oil Fund Actually Is & Is It Legit? TOP1markets",
-   "published": 1797838632,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797850897,
-   "id": "f24123b568a9d5be",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -62596,6 +62485,142 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "69e8dc48cb3ad259": {
+   "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+   "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+   "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
+   "published": 1798011107,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798011673,
+   "id": "69e8dc48cb3ad259",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e9727f7f9e7bcb7e": {
+   "title": "Ethereum Perpetuals Dominate Binance With 92% of Trading Volume",
+   "link": "https://bitcoinist.com/ethereum-perpetuals-binance-spot-volume/",
+   "summary": "Spot trading made up just 7.8% of the two ETH markets on Binance. Short sellers helped fuel buying across exchanges, but new positions grew too.",
+   "published": 1798011407,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798011673,
+   "id": "e9727f7f9e7bcb7e",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8afeddca27ac2f60": {
+   "title": "Tom Lee Has a New Plan for BitMine After Reaching Its 5% ETH Target - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb2hHMTZRZGNDS2pNSElURzdMR3BIVlM3V2ppdnplbUltMnZzU2dpbE5ER1kwbXAzWktJOWpIamVhazA5UnN0aHlZNkVDUVRCd052UmJvaHZyQnVyNVU2eVJMX0pVRzhFd19BWWEyQ1N6WGJRSE1IdGRnNjRlREVYbFBaYkJEcmpRV0s2WFJ3VjFxcGo0Q04xUjQwdU5EX2hPOWxWMXAtUW5pNXNXRk05RGdGWHB1UlduQ3M5S1FEeHJJczc0?oc=5",
+   "summary": "Tom Lee Has a New Plan for BitMine After Reaching Its 5% ETH Target TradingView",
+   "published": 1798006440,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798011673,
+   "id": "8afeddca27ac2f60",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b535648c37c8e127": {
+   "title": "Sovico and Solana explore Vietnam asset tokenisation - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRFlOWm5COF84YjZ3TTZZZjZNMFFlUWROTnpZTElKV2dhell1dVhhVEdSbzU2Mm80TXhVNGpTcjVwUEdyaW5yS19FVFl0ZEsteFRTVlN1N3dDbkZ4YnFzRWZSOGRObEpXeDdmSFl1a1ptV1doQnhyUEs2X2NtdmhaRVJxajNjMGhpWHc?oc=5",
+   "summary": "Sovico and Solana explore Vietnam asset tokenisation grafa.com",
+   "published": 1798010920,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798011673,
+   "id": "b535648c37c8e127",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b9748281ba8770a": {
+   "title": "Top 3 Price Predictions: Bitcoin, Ethereum, Ripple – ETH and XRP Consolidate as BTC Loses Steam After 6% Rebound - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZUJVQ2pVR2J6d1JqbHh6T3M3X2JNaVRJU1ZPNExXNFVkaHJSQS1tVjdBZWVxd3lnaUVsTDdzNHo1SlFpa1c4X3dyVWlWLVFlQ204Rl9LYnRoUmVXVDBrTWtGbWtKazhfbS12TGQwLUtNV1FNMVg1VFJmenMteG4wTFdLRnQ3eFozYXNGeGpZUDZCZF95UFFwWW1FS05fYWdWMW9rM2tZSEx4R3BIOVg2elI2RFFYcmVGbmgtU1RYZnpjaVp6ZXc3YTFuR29BTTNsX00weXhaU2pTZC1mWFRzbDEtZ25WRFRpc3dkN0tWTXVHMmZkRGxMTHln?oc=5",
+   "summary": "Top 3 Price Predictions: Bitcoin, Ethereum, Ripple – ETH and XRP Consolidate as BTC Loses Steam After 6% Rebound www.tmgm.com",
+   "published": 1797996452,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798011673,
+   "id": "2b9748281ba8770a",
+   "score": 0.149,
+   "words": [
+    "loses",
+    "rebound"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77092007f4183e5d": {
+   "title": "Polkadot (DOT) Price Prediction: Binance price sits at $0.54 as ETF effectiveness and futures positioning meet weak trend structure - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRV94cVdQc0RrTVN1SEdGR18yS1I4OFNpNTZ6bmxscTA2OW1TTUwxLTBPWDFEaWc3eWNrbVJOY1JNSjcyLWxfSm1GTjRWX2N3NnRjU1pWSHRyLTdwX3ZmM1pNdGxxc0x6dUpPeExxYlZ5NXFTemJOYk5EbEpaSEJuT1VxOG9zaTAxS1oxR252R0VabnZXNGc?oc=5",
+   "summary": "Polkadot (DOT) Price Prediction: Binance price sits at $0.54 as ETF effectiveness and futures positioning meet weak trend structure Blockchain News",
+   "published": 1798010940,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798011673,
+   "id": "77092007f4183e5d",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a41447c1470ba252": {
+   "title": "'No-fail mission': US lawmakers press financial and crypto firms on quantum readiness - The Block",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSGlvclRsUjRDWmF3dS1fbko4Z2dxUjVObVNUZnBzZkFxMEgzMm5iNXhESmpoY3Y1VzhfdFl6TWZJTWxGbWFyNTRkcWVMaUNxUENzTnE2dk80V2lfeXFQOXg5VkRHR1pEa05hNkZkaWlTa3pyQU1BWThrVlgxMi1GZGFfdFBWcmhUMDFrUXY1OXlJdlRmTWxnQVJUSUNVZjVieW80UktuVVJHbks0aTRr?oc=5",
+   "summary": "'No-fail mission': US lawmakers press financial and crypto firms on quantum readiness The Block",
+   "published": 1798011060,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798011673,
+   "id": "a41447c1470ba252",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
