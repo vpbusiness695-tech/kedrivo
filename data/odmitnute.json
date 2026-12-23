@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1549.21,
    "entry_ts": 1798017673,
-   "checked": 1798021268,
+   "checked": 1798021883,
    "reason": "„Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com“; sentiment BNB +0,48 (1 zpráv za 24 h); trend: cena 450,68 $ nad 50h průměrem 448,38 $; RSI 14: 51",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "341",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.66,
-   "last_price": 450.8,
+   "unrealized": -3.73,
+   "last_price": 450.78,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,6 +58,64 @@
    "base_risk_usd": 38.6,
    "source": "neplatny",
    "reject_reason": "skóre kleslo na 53"
+  },
+  {
+   "id": 330,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 59.0,
+   "sl": 58.131582809482936,
+   "sl_initial": 58.131582809482936,
+   "tp1": 60.3026257857756,
+   "tp2": 60.73683438103413,
+   "tp": 60.73683438103413,
+   "qty": 40.61723729091016,
+   "qty_open": 40.61723729091016,
+   "risk_usd": 38.6,
+   "notional": 2396.42,
+   "entry_ts": 1798017673,
+   "checked": 1798017673,
+   "reason": "„Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant“; sentiment SOL +0,26 (13 zpráv za 24 h); trend: cena 59,08 $ nad 50h průměrem 58,48 $; RSI 14: 54",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "339",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.68,
+   "last_price": 59.0,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant",
+   "fees": 1.198209,
+   "slippage": 0.479283,
+   "funding": 0.0,
+   "funding_ts": 1798017673,
+   "trailing": false,
+   "atr": 0.5789447936780424,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují long (sentiment +0,24), skóre kvality 56 < 60"
   }
  ],
  "closed": [
@@ -23002,14 +23060,14 @@
   ],
   [
    1798018874,
-   673.8
+   673.73
   ]
  ],
- "next_id": 330,
+ "next_id": 331,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798021268,
-  673.8
+  1798021883,
+  673.73
  ]
 }
