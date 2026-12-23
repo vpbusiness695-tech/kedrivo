@@ -129,25 +129,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9dcc351c017f2938": {
-   "title": "Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOREVPN2tETUZlYmxaRnFPR2JZdmJZOG84ZzNmNVNIbHdQNDB4SmxuNWJ4b2ZwRGJTLUxyeFF4Y2dERzdJcFEwM3lOOUVwaF9IS3J0NHpuVE5sQUp1TWJ1QzNLb1ZiYjEyUkdZeldWR205Q1BnYXQ3ckhlUkNsQnFQd1FEaG9hT0pqUXBHTDhULTdtMEZWd19lZkY4c2NWS3NmTm9NSGJ4U2pGV3A1bmpmQ3V2bjNSWXB2YzVDQTlWMFNNUWxnZm1Bd1EyWkRSTFljNnRUY1FDLXBQcTZPbmFJcVFNS1VKWmNZb1FDQ2E4U2lLZDM4Nld2N1pwdHpxQVhmdkZtdUQ2WnkxQmkzQjM0VDZfblhUTGV3?oc=5",
-   "summary": "Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years TradingView",
-   "published": 1797821760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797823786,
-   "id": "9dcc351c017f2938",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "b74e3d5bbc2bc534": {
    "title": "Bitcoin Cryptographic Upgrade Proposal Waystone: Removes Automatic Deactivation Mechanism, Makes Post-Quantum Fallback… - 深潮TechFlow",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNHp6OUttbTZhMWJYYXBMTVJGR3VDOHZqdWJBU2NEbEZvYS03dXhkOTdFSUNRY0duQkw4OC1IOE9rSEVhM2h2clZXQlRFYmRQOTlRdk5aemU4eFE2ZjB5SXRDWjlmaWdkS3FrQmkyTmZoeUNKNmUwYWFEZGlJQlpiTU9ydEQ1QWRMZmNUS0RHOHRWbGxlOGthSFlXNVQyRjc1NHlHbTlMeHFCdW9Sbk9MelcwVjh6RHFmcENiVTF6T3A0SzFJWmU4?oc=5",
@@ -166,25 +147,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6a7994b1b6333eaf": {
-   "title": "Nvidia Stock (NVDA) Rises 2.5% for 3rd Straight Session (Dec 18) - Gotrade",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE9XY1AxblNsNXpDWEd2X0duaHpWOVQzcVJGS1Baek56YThzMnpsOFg1cG1iZHhpeE1iMTN0ODBOZnMzWHBQeWRnT0w1aF91eG9tWndCcnd4ZVd4REdidVQ1Zm9DRjlIMmlMb25wenNFQnFQUHRpSGdod3RiaTByNA?oc=5",
-   "summary": "Nvidia Stock (NVDA) Rises 2.5% for 3rd Straight Session (Dec 18) Gotrade",
-   "published": 1797822000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797823786,
-   "id": "6a7994b1b6333eaf",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -305,25 +267,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "f73cd35d871232a9": {
-   "title": "Michael Saylor Says Bitcoin’s $50B Satoshi Fortune Could Be Its Ultimate Quantum Security Test - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0Q1NGxicWcwRWhOc0VMV05xM1dqZFhrcHIwNVVrUWNjcHNfc3FnNkFFSjRPNVZteDM2aVROSXZkY0JUczk2RGxtM19CNV9QcFdwM3J3dmZncnNWUU9Fc0NKckVVWjlYYkp2UzlwWC00Q2hEampIbkJJRWZrVENxWHNKY1J0ckxZTk1XVkhGRDRWYjZGR2FRSHdyNk1EU2dfZU4zZ3B4MVFrUXdWcldYTEh3azJWb3lRN2hTbA?oc=5",
-   "summary": "Michael Saylor Says Bitcoin’s $50B Satoshi Fortune Could Be Its Ultimate Quantum Security Test Stocktwits",
-   "published": 1797821760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797824473,
-   "id": "f73cd35d871232a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "18195efead3fa0ba": {
    "title": "Cathie Wood Says ARK Should Have Halved Some Crypto Stock Bets, But Bitcoin Could Emerge ‘Even Stronger’ - Benzinga",
@@ -1206,27 +1149,6 @@
    "score": 0.537,
    "words": [
     "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3d0feaf791f9e476": {
-   "title": "Ethereum (ETHUSD) Seeks to Establish a Higher Low – Analysis –21-12-2026 - Economies.com",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcjJpaTA4ak51SlZxaUwwbFdiV3hHMUhldWEtcklKMTZlV3E4ZzdvSWRCZGtfNjE2dVFSVWtkVkRqek1fR0N3ZVU3Q21OeExQOUR6WHNHNFlzVE9tX1dtZURhSTlEYnNsLTkxel9sLUhhZWNSa3Y2emJZb0ZFOV9QU2J3UEt4Ymh5Mmx6QXdUckhOVFJXUjFrT1B5NHNsclZub2wzLWpWRERxQUpYdUpfcVhobmZyTWRrYmhQWEhwSVdwaWdkSHVzYTdqY2JiOTR6akdZ?oc=5",
-   "summary": "Ethereum (ETHUSD) Seeks to Establish a Higher Low – Analysis –21-12-2026 Economies.com",
-   "published": 1797821723,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797829294,
-   "id": "3d0feaf791f9e476",
-   "score": 0.221,
-   "words": [
-    "higher"
    ],
    "coins": [
     "ETH"
@@ -7196,25 +7118,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "ddd934e366fe7b6c": {
-   "title": "Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLU1JQzUtRHoyNFlOTDMxYmlIYXJ5YTRYSkQwUFFTOGlveDMtVUtESTAta2swel9sazVnRDBDclZoMC1tTTlYejc5bDA2RjRQM3NKUE9iSzF4UnVoT3lRUjZmNFcwV2VFWnVhR2Y4Nm5EMVpyUDZGTWxWRi11Q2pDRW9xQUZPVFJETXdsak52ZElKZjNzWG4yX1BoZnVOMDdBM0E?oc=5",
-   "summary": "Michael Saylor Says Bitcoin’s Biggest Quantum Test May Be Satoshi’s Untouched $50B Fortune — Cracking His Keys Could Take 270 Years Yahoo Finance",
-   "published": 1797821760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797847862,
-   "id": "ddd934e366fe7b6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "2c508e19de58c222": {
    "title": "Why is Solana struggling to break $60, and could it sink to $50? - Invezz",
@@ -50974,7 +50877,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9d6ca361021c7577": {
    "title": "Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals",
@@ -61597,7 +61500,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c5b6ca99f0a51e5e": {
    "title": "Bitcoin Update: Is BTC Stalling Near $45,000? - Forex.com",
@@ -61738,7 +61641,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "76aece86fccd2260": {
    "title": "ApeChain Launches App for Switch to Chainlink CCIP - Cryptonews.net",
@@ -64124,6 +64027,45 @@
    "coins": [
     "ADA"
    ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd723b4b104b6dd8": {
+   "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk1kcFBJa0lBV2Z1YVNMdUlGYmg1M3hJN3NOUFBqczBPT2RCVHo1LVZ1WTJMa1pzLU1kUVVuWlludUF3SWY5WVJuZDZ0dHZOU3pjaFN3cUs1eFdkRTFEbEdDMC1ocm5KVU4tbmUzUjR6YTRDQnhGdWtjWnZwZy0wQldMVWdtVVhkXzRoMG9ycVZVSklSVXc?oc=5",
+   "summary": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research Yahoo Finance",
+   "published": 1797980969,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797994905,
+   "id": "dd723b4b104b6dd8",
+   "score": 0.96,
+   "words": [
+    "climbs",
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0dd3fb8ade2e08e8": {
+   "title": "CFTC Moves to Set Federal Standards for Crypto Perpetual Contracts Using Existing Authority, Without Waiting for Congress - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EVjVlb3ktVm5oRVlnSFdBODVmSTczZDBKX05Kd0FUeXQxbDVFeEpYaUFBWlBVenBNRURwZjhOaVJlWU4ySFFieFBqT2pqQTZRaFVvRGZSQUxGSjBZUThoR1hWOUVWSFRidzNDMEN6TkVtUUNZTUE?oc=5",
+   "summary": "CFTC Moves to Set Federal Standards for Crypto Perpetual Contracts Using Existing Authority, Without Waiting for Congress BigGo Finance",
+   "published": 1797992700,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797994905,
+   "id": "0dd3fb8ade2e08e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
