@@ -2,59 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 194,
-   "coin": "LTC",
-   "direction": "short",
-   "entry": 41.36,
-   "sl": 42.11584391564154,
-   "sl_initial": 42.11584391564154,
-   "tp1": 40.22623412653768,
-   "tp2": 39.848312168716916,
-   "tp": 39.848312168716916,
-   "qty": 24.597526201779637,
-   "qty_open": 24.597526201779637,
-   "risk_usd": 20.03,
-   "notional": 1017.35,
-   "entry_ts": 1797993082,
-   "checked": 1798016493,
-   "reason": "„Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Cryptonews.net“; sentiment LTC +0,04 (2 zpráv za 24 h); trend: cena 41,36 $ pod 50h průměrem 41,91 $; RSI 14: 39",
-   "quality": 72,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -16.11,
-   "last_price": 41.99,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Cryptonews.net",
-   "fees": 0.508677,
-   "slippage": 0.203471,
-   "funding": -0.103039,
-   "funding_ts": 1798012800,
-   "trailing": true,
-   "atr": 0.5038959437610288,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.3 ATR"
-    }
-   },
-   "base_risk_usd": 20.03,
-   "orig": "papir_graf:94"
-  },
-  {
    "id": 195,
    "coin": "ADA",
    "direction": "long",
@@ -69,15 +16,15 @@
    "risk_usd": 40.06,
    "notional": 2225.01,
    "entry_ts": 1798011100,
-   "checked": 1798016493,
+   "checked": 1798017070,
    "reason": "„Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRan“; sentiment ADA −0,10 (10 zpráv za 24 h); trend: cena 0,1264 $ nad 50h průměrem 0,1255 $; RSI 14: 50",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 20.75,
-   "last_price": 0.1277,
+   "unrealized": 26.03,
+   "last_price": 0.128,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -12067,6 +12014,65 @@
    "gross_pnl": -9.26,
    "pnl": -10.49,
    "r": -1.0
+  },
+  {
+   "id": 194,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 41.36,
+   "sl": 42.11584391564154,
+   "sl_initial": 42.11584391564154,
+   "tp1": 40.22623412653768,
+   "tp2": 39.848312168716916,
+   "tp": 39.848312168716916,
+   "qty": 24.597526201779637,
+   "qty_open": 0.0,
+   "risk_usd": 20.03,
+   "notional": 1017.35,
+   "entry_ts": 1797993082,
+   "checked": 1798016493,
+   "reason": "„Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Cryptonews.net“; sentiment LTC +0,04 (2 zpráv za 24 h); trend: cena 41,36 $ pod 50h průměrem 41,91 $; RSI 14: 39",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 41.99,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Cryptonews.net",
+   "fees": 1.02665,
+   "slippage": 0.41066,
+   "funding": -0.103039,
+   "funding_ts": 1798012800,
+   "trailing": true,
+   "atr": 0.5038959437610288,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.3 ATR"
+    }
+   },
+   "base_risk_usd": 20.03,
+   "orig": "papir_graf:94",
+   "exit": 42.11584391564154,
+   "exit_ts": 1798016760,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -18.59,
+   "pnl": -19.92,
+   "r": -0.99
   }
  ],
  "equity": [
@@ -14052,14 +14058,14 @@
   ],
   [
    1798015271,
-   1961.32
+   1962.79
   ]
  ],
  "next_id": 196,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798016493,
-  1961.32
+  1798017070,
+  1962.79
  ]
 }
