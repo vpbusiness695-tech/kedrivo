@@ -1,27 +1,5 @@
 {
  "articles": {
-  "0feb2956fc9abadb": {
-   "title": "Bitcoin Investors Rack Up $400 Billion in Losses - PYMNTS.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVhWMDZRUlVkQURMNWhxUHhDSHc1MVNrOHVxT2Ywcm9MNkVYTmwxMENQNnQ5TS1kbHBTeWJiY2N4dnp6WUs2SEdta3VLc21Qb0FBemNJYzZsTExMQmJTeUpVdG9hNmpWdm1fOWs2VUIxT0MzT3hnYUNyZHFub1kwcl95bWRWakFMT3d6SGZvN1BiMUR1RlE?oc=5",
-   "summary": "Bitcoin Investors Rack Up $400 Billion in Losses PYMNTS.com",
-   "published": 1797811977,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797812476,
-   "id": "0feb2956fc9abadb",
-   "score": -0.291,
-   "words": [
-    "losses",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "084a0b16cb2655eb": {
    "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTJJaXdOeXlIQ3hVOGxnSnFNQkQ2VW9NS3ZCMTh5RzlmbVdzWHhYUzV2WTlFVUtWLTRLQ1VrUVlzQ3VBZTRVcWtyalh6TTNwMktUTW1zZGxBX0JjZmJMWnVpOVpGdUpfWEtMNTRtc0ZQdS1oZ2JvYXJrbkd3bFo0bzFNTkpsU04zbW9yRUY4UFpYYVZHWTYyS3lsSVN6VENtSmduRTFHTFU5M2NGWjBEcW8zZXZIRmt5eGxB?oc=5",
@@ -36,23 +14,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f01bb3e8b2def513": {
-   "title": "Gala Games Hacker Printed $179M of GALA, Sold It for $13,400 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kUlVYOTc2MnJyeDd5QWFlb195UlhDOFhxV2RtWU5pcVB3MHMtX2ZYYmozTGdQTFhHa0czUzdxSGpPYURCLWZUUXJPVGotVXdhQVNhOUNjc21HUQ?oc=5",
-   "summary": "Gala Games Hacker Printed $179M of GALA, Sold It for $13,400 Cryptonews.net",
-   "published": 1797812437,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797813054,
-   "id": "f01bb3e8b2def513",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1220,27 +1181,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bae890da6981384d": {
-   "title": "Doge bridge exploit mints septillions of fake tokens - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMHVPVURmek9EWDZnNEs1bjJCY0pYcWl5Z2ZzZndaLUstQXQ5cFE1clNzNmNBbWIwWXlzVEtaS2h0dTZMaUloaVFZUlphWklubUVud1E1NVBrVVVKTXVhOFRMdkxvUmhnRnZqS2hvY1U1S0dDenBLc0x3U3FTMVRiYkZILVB4SVBRY1RNVnln?oc=5",
-   "summary": "Doge bridge exploit mints septillions of fake tokens grafa.com",
-   "published": 1797812235,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797819660,
-   "id": "bae890da6981384d",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "4ea7ce8c1075a158": {
    "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? - The Motley Fool",
@@ -2680,25 +2620,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e58f86b4e005e121": {
-   "title": "1 TRX to ETH - Tron to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aMC1wVTJ1Uk1PN192UndVZ2pLSE51WnJ0XzZXRGNPT21tclh4a2ZSMW9lck5wdGRxbVdWS3g0ak9UdlcxQXlpcC1mSDFFSi1jMlJWU05LWVVaZw?oc=5",
-   "summary": "1 TRX to ETH - Tron to Ethereum Live Exchange Rate Bleap",
-   "published": 1797812045,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797826278,
-   "id": "e58f86b4e005e121",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 11
   },
   "97467bc1f89f393e": {
    "title": "1 BARIC to ETH - Za Barič to Ethereum Live Exchange Rate - Bleap",
@@ -38504,7 +38425,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 8
   },
   "58b269d55505633c": {
    "title": "1 BNB to DISNEY - Binance Coin to Disney Christmas 2026 Live Exchange Rate - Bleap",
@@ -38523,7 +38444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "afd2c5eec84bb571": {
    "title": "1 RUNES to BNB - RUNEWORLD to Binance Coin Live Exchange Rate - Bleap",
@@ -39241,7 +39162,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "4d7f3ab241e4f27c": {
    "title": "1 DOOMSDAY to BNB - Avengers Doomsday to Binance Coin Live Exchange Rate - Bleap",
@@ -39260,7 +39181,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "4585c1cc1006e1e6": {
    "title": "Dogecoin Price Prediction: Can DOGE Clear $0.05 After Bridge Exploit? - Coin Edition",
@@ -39410,7 +39331,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "32778b8f9e9756a1": {
    "title": "1 BRIT to BNB - Britcoin to Binance Coin Live Exchange Rate - Bleap",
@@ -41431,7 +41352,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "506edc5f76f1a78a": {
    "title": "Eclipse Mainnet Shutdown: What Users Must Do Before March 2027 - CoinGabbar",
@@ -41843,7 +41764,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "31acd94fab68b10b": {
    "title": "January's dispute season and the first-party fraud it reveals - The Fintech Times",
@@ -42818,7 +42739,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "68b9a05fbc63b913": {
    "title": "Fake DOGE bridge hack: Dogecoin price stays below $0.05 - CryptoTicker.io",
@@ -45916,7 +45837,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "b6cd7c015c4386aa": {
    "title": "Ripple Price Forecast: XRP risks deeper losses despite growing derivatives demand - www.tmgm.com",
@@ -46683,7 +46604,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5b26567bb21a926f": {
    "title": "1 BNB to TAC - Binance Coin to Trump Accounts Coin Live Exchange Rate - Bleap",
@@ -46741,7 +46662,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0a1e6ca49dc9edd2": {
    "title": "1 CR7 to BNB - The final SIUUU to Binance Coin Live Exchange Rate - Bleap",
@@ -46760,7 +46681,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "6865b9ba879dfb45": {
    "title": "1 LAMPORT to BNB - Lamport Robotics to Binance Coin Live Exchange Rate - Bleap",
@@ -48282,7 +48203,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 8
   },
   "e293439dbd7736e3": {
    "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
@@ -48537,7 +48458,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "23833c845869f4d5": {
    "title": "Cryptocurrency drops below $50,000 as Ethereum price hits new record high - www.the-sun.com",
@@ -50408,7 +50329,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "86ecc4b8c9ae0ad2": {
    "title": "Dogecoin (DOGE) Hits 421 Million Transactions as Daily Use Halves - Cryptonews.net",
@@ -57444,7 +57365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "59f5e01647928257": {
    "title": "Pi Network (PI) vs. Cardano (ADA): 3 AIs Speculate Which Is More Likely to Post a Santa Rally - CryptoRank",
@@ -60875,7 +60796,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3c91be418ccb43a7": {
    "title": "Ripple - United States dollar (XRP/USD) Stock Price, Quote, News & History - Benzinga",
@@ -61555,7 +61476,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ce9d488b57d196f4": {
    "title": "Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com",
@@ -61870,7 +61791,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 8
   },
   "0f79f22a887bbe2f": {
    "title": "1 404 to XRP - DEAD INTERNET to Ripple Live Exchange Rate - Bleap",
@@ -62183,7 +62104,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "666b5f5a8b3c46d9": {
    "title": "Every $0.10 Drop in XRP Cuts $3.68 Billion From Ripple's Reported Holdings - Cryptonews.net",
@@ -62991,7 +62912,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9e2fbeb96e8e6112": {
    "title": "TDOG: SEC Form 424I filed by 21Shares Dogecoin ETF - Quantisnow",
@@ -63339,7 +63260,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c382729d2a357fb9": {
    "title": "1 C2 to BNB - 赵短鹏 to Binance Coin Live Exchange Rate - Bleap",
@@ -63358,7 +63279,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "89d0c47977f9769a": {
    "title": "Convert 100 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
@@ -65314,6 +65235,106 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 2
+  },
+  "6595665e8b462bfc": {
+   "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+   "link": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+   "summary": "▶ Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon first appeared on Bitcoin Magazine and is written by Patrick G",
+   "published": 1797978634,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1797985285,
+   "id": "6595665e8b462bfc",
+   "score": 0.987,
+   "words": [
+    "all-time high"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "a22f01130fa4c06f": {
+   "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High On The Horizon - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHBZV291OWYxcHZHcmUxb1Jmc3RrbTJHU3hNRXB3aHNLa0FKUTdJOVlzVHNNZkVXTU1VRWdxYzFoeWhPTWk4eFpCcmh3OGxFTkFfbE1UQWRxa1ZKUEp2M2lXb2tYc2lhNGlUYWJTVm1ZTnhqVkNJU2tHTUVWNGloQjRLR3lhalhKb3ZObGZxZ2I4YlRYRXpQdlZXbW5lV19uUEJSSFRDUHV0T3M?oc=5",
+   "summary": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High On The Horizon Bitcoin Magazine",
+   "published": 1797978634,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797985285,
+   "id": "a22f01130fa4c06f",
+   "score": 0.905,
+   "words": [
+    "all-time high"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "eb2c3772a9890894": {
+   "title": "[Today’s Key Economic and Crypto Events] US November PCE Price Index, Final Q3 GDP Due - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoTDhUZHk2Z3hZTG02bnI4ZWZDT0ppNDhWMU9wUy1wRzZWbFdaTDZoa2dHN0l1YVQ2dF9YUXRTYUt6MzV5am5HV3lqVG5oTlhUbXVHMQ?oc=5",
+   "summary": "[Today’s Key Economic and Crypto Events] US November PCE Price Index, Final Q3 GDP Due bloomingbit",
+   "published": 1797984293,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1797985285,
+   "id": "eb2c3772a9890894",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "682b2ec192f094a3": {
+   "title": "Nvidia Stock Falls 40% in Q4 as Inverse NVDA ETFs Surge Over 40% - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGJaeDFtdGpySlJCLTNPN1hkdDNJMTJUb2wyS1J3c1h5aS1DUEo0anJiakI1UFNKQW0zNlB2enZjQml4dzV6Vy1nUndiMkNoVXRIU0szTC1fb0xwVWIxWEw3ZGtXeHI5Q2xjR05SQ0NxWkE4dlFkaGpFUm5UdV8xckR2SXdzaWZnWm1yN3RGU3luLVlRWVE?oc=5",
+   "summary": "Nvidia Stock Falls 40% in Q4 as Inverse NVDA ETFs Surge Over 40% Coinpaper",
+   "published": 1797983754,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1797985285,
+   "id": "682b2ec192f094a3",
+   "score": 0.537,
+   "words": [
+    "falls",
+    "surge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "84676024eef57649": {
+   "title": "Gold falls below $3,600 as inflation fears, Fed rate hike expectations rise - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1g2M09UUFQ0T2paZWhERG1xTGZlUnBkUkJ2ZjJQdnA5QkFPRTk2ODRnMkpvdktOUGZLeU1Qb3FyT0dTVVBicHhrNFBIem1RblZjWUxKbTA0WkZ3SFpGRXAwazhrTUlkM1JTbE02WkpnVkluejZZLWMzV2hjTUJTN3N0Nnk5SUNPa0FKQ21FeFRUQ2didlBPNTZKMWVsODBfbGc?oc=5",
+   "summary": "Gold falls below $3,600 as inflation fears, Fed rate hike expectations rise Crypto Briefing",
+   "published": 1797984798,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797985285,
+   "id": "84676024eef57649",
+   "score": -0.874,
+   "words": [
+    "falls",
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
