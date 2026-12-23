@@ -1,45 +1,5 @@
 {
  "articles": {
-  "ec7259f085447cc2": {
-   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-   "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
-   "published": 1797816723,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797817862,
-   "id": "ec7259f085447cc2",
-   "score": -0.336,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f13004e700ee3dc6": {
-   "title": "Dogecoin Bridge Hack Steals $4.9 Million, Mints Massive Unbacked Tokens - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Rd0JaellfVTNOQk9IWnJFT0Roa1pMVEhZRF9HYVFxeXJKbFhlSXBld3ZXZnhBREktZTVPVEFCYzZRY0U1bU42Y2E3RW05NDdYam0ydw?oc=5",
-   "summary": "Dogecoin Bridge Hack Steals $4.9 Million, Mints Massive Unbacked Tokens bloomingbit",
-   "published": 1797817219,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797817862,
-   "id": "f13004e700ee3dc6",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "894cdb29eb1ac437": {
    "title": "Markets Price In an 83% Chance of a January Fed Rate Hike: What's Driving It? - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGpPbHRoaGtSZmw2YVFZeTIzMEUyVjRyVGdpbnVQMkFZemxoNmlPLVJXYnhBalBrNHpXUjJxc0ZBQXVtRmRkSEFIVDFhako5V2IxVlpPY0xaYmROTWRXNVl6cTg5aWl6OUltUktib0t6Q2NqQ1JQOVMycGw2MTl4dUpBU2JJd1VFSEl4WHZLLVNQS0czTW8yQWk0MjhpZ2pRRXFWYQ?oc=5",
@@ -51,26 +11,6 @@
    "id": "894cdb29eb1ac437",
    "score": -0.834,
    "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "ccb46826aeef538a": {
-   "title": "Fed Rate Hike Pause Temporarily Delays Crisis? Nomura: 2027 Is the \"Calm Before the Storm\" - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPekcxTHczUTQ5aTIwelZHQTZVMmtzYkdiZVNBREpBVGZYX2hPS2huWldhUFNNZHBGcnRiNDBsQ3ZtMVVXMndUY3QzcDlDNUFTQ3gzWUFlR0VZSjRMTlI0c0pKY0VsOURKU3YzVzVabDVlX3kzbzRjSVBENjBMYWhQNkZSMmk0azVQcEYxWVcwOGRvMkJaYWhHbjlMaWIzYkg1WUE?oc=5",
-   "summary": "Fed Rate Hike Pause Temporarily Delays Crisis? Nomura: 2027 Is the \"Calm Before the Storm\" 深潮TechFlow",
-   "published": 1797817258,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797817862,
-   "id": "ccb46826aeef538a",
-   "score": -0.929,
-   "words": [
-    "delays",
     "rate hike"
    ],
    "coins": [],
@@ -579,23 +519,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "42fbe2df8aa1dc69": {
-   "title": "China holds lending rates for 19th month, but the overnight rate is now the one to watch - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSWk4TkdfakdwMGZWTmhWR3NmWVVpaGR0Vnk2MEhjMkpIeGRrWXZJUzhXb0l6ZmJxODZvQnYxa1k4cHNiZDBLLVNfSlJTTHYzY3pCWl93YzdxbWtmYldTclFIenVVMzI1TWFfeEF2cWFoTE56aGpTMDNlaERkTy1taGlTLV9PSDJOWHZjYk05RFNUazliLU1QRGszMlhiZWpsRkVIYXFJeFduN3pVQ3dPek1tQUJYcUNNb21OcnowSGxSbW1hWlBn?oc=5",
-   "summary": "China holds lending rates for 19th month, but the overnight rate is now the one to watch investingLive",
-   "published": 1797816717,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797820697,
-   "id": "42fbe2df8aa1dc69",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "19db55dd3a58d8e2": {
    "title": "Nvidia Revenue Nearly Doubles but Stock Falls 28% — a 27-Year First - NAI500",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQemE3ZXRtZXdVbnktdmRDeXNkeENhdnlhUmlKQmVpc0NNX2Iwd3pSVDliOExuM2pLVVF1Q0JwUkhSX2h2cl9QT2oxcmVHeVV5S1VjanJOaXl6cVJfSjhIR3BqblZjQ255U1dQSTdoT3VRY2R1R2hmdHlKTnBrbE1uRTEyZWdwTjktUDVlQ2J3Zk1fZG9jNEVOTFZ6MDVLQQ?oc=5",
@@ -665,25 +588,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "f35405bcdd2227dc": {
-   "title": "$Bitcoin (BTC.CC)$ its time. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNejdSUXZjNGRfYjc3M281ZVJTejdySm4tQVhucjduWVZ4RlprakpQNmNXbVhYNEpoLTRMR0d0TnM1YWtIbTVyVTNwOWx2RHdaRlRQdV9VMC00UWZWcVk2X3JXeHkwUmJKMlRHLWlKRzFCV2l2MEdpUUZLdTZBdDRjNVpmQTFINnEwbW96LVNKVk5lMUdSYjN3d2NOTVFKaTB6QWYxSmlzQmVLeDYzY1U2YVVkY2lPZjR6UHhjZXJleVVIcUVBZFB4WnFsUy1NM0xxYXVPdFFUbnY4TTdaczlUR3ZTd0ljWjZlUnJWNU1KSGloM0VnNHpGd2x5UDN0QnFKNG9IRTFucTd4dEpiLWZBQklpYnRzV25oZGpfWXRtNUdiZFhGeHdpTzd2WElTMUgxQU5BVjRaSGVOcEpTNDJqZjRvUm9SQk1XSEdiT09iRlBpbV9oenBORVlKLWs3elRKV0RIWVdn?oc=5",
-   "summary": "$Bitcoin (BTC.CC)$ its time. Moomoo",
-   "published": 1797816781,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797822098,
-   "id": "f35405bcdd2227dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "d2fca70ad642b9ed": {
    "title": "Ethereum wallet moves 100,000 ETH after more than six years dormant - Crypto Briefing",
@@ -927,23 +831,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "dacb2657eefe4b92": {
-   "title": "Australian Dollar holds ground after PBoC rate decision - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT3VHV1RZakdVbUYyUTI3dGg4TWtVdXlxU1NSVERobnQwUXA0bGFsX09LNmtXT0d5MDEyZ3A4YVpzODFKaGQ1azlSdkdLQm9wbG4zamtWZHRYZWZ5R19OdWI3YU5IdW55NXdxdDNuQ2lYanVKREJzYmlpQ2NDY21wOE1RbmNBN1MtbGhOTGRMc3hFNlludWNOdjNCQUtMZERrZXFfUUhKaFdGb19WaGhHRUU0alcwMFZta3hoQUs0dlEtZw?oc=5",
-   "summary": "Australian Dollar holds ground after PBoC rate decision www.tmgm.com",
-   "published": 1797816789,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797823263,
-   "id": "dacb2657eefe4b92",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "e73bfe8acc0aacf9": {
    "title": "Kakao Pay and Coinbase Explore a Won Stablecoin",
@@ -2049,25 +1936,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bb59085291d0b830": {
-   "title": "$Bitcoin (BTC.CC)$ its time. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxON2NsMHl1UkpWNWVIeXVyQ3Z5Q3d3ckRwTzBtSjloV1NvUXVFdVNsWWh4QWhIc0hBTHl5aUdWQzZTUTQwczktcWdLWFRUQXRQNDdKQkVlSlRSQ3BDTTdEVG45N1hGei1kTUtuQ1FqaktTb2ZraGdSNHR4TENhS3pjMFM5cHByWWpfZVVMRlN4QWVRLU1oLW9sV2E5TThTSU0zaEU5TGFDbWZmXzNROHdoeE9yRkltOXNzR2gtRTlZWjVtSlN1R0R2SGRHSnVhSUJiWGozLVBOUHlPMjhCczFiQ0cwSGs5a05kNUtPQUozXzM4NFJyMGZyVTVvdm5selFsWkQtaHFUQ1pwLWJWb3hxSWFpdU1XMFZ3Q01ZSlVudlIzSkpMS1lJS3BxU0xGRUptaVNMNW1VRURybWF5b3B3c0ZMdXRNMmZzRU1ndWlhTTlnOUNTSmh1SzA3R2hBY043M0x5eQ?oc=5",
-   "summary": "$Bitcoin (BTC.CC)$ its time. Moomoo",
-   "published": 1797816781,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797827461,
-   "id": "bb59085291d0b830",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "8c3399b6235a648e": {
    "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate - Cryptonews.net",
@@ -3337,25 +3205,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1134f389db457957": {
-   "title": "Solana vs Sui | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13UmxCcVhvTWJrWERZaEF5ZWI3ak1TSGFCVnBXT1F2V0Fpd2tUaHR1SnNiS00tbkt5M1hMa1RHV2pISGt4MVYtN19iOGlqXzBpSHhRTjlsRExiX0gt?oc=5",
-   "summary": "Solana vs Sui | Blockworks Intel Blockworks",
-   "published": 1797816782,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797831667,
-   "id": "1134f389db457957",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "de59482a122958fb": {
    "title": "Cross-Chain Bridge Exploit: $4.9M DOGE, 3.5B GALA Minted - shattered.io",
@@ -9029,23 +8878,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "23a4edab877199ac": {
-   "title": "Visaya vs Vishenchuk Vishenko | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjN2UTM3MHJjMGFHOFFLOWdNdTlITllqY2VLRUhzamJEMXpxQWxscjBQdzBxbUM4R051X2E4VFJrdzFWOEFkdUYzQXI5Z054bC1KMDVFUWZMaEkteXVrTE1uU3h0T0NRUlVhYWZyaDU2Q29uaUYtdFFXTTNFLU52X3dFOWxrZE1ZWHJFbF81SlBrUmgwUl9BWkI5VFJOdWxDaDljS2pZUzllSjZoVWdrc2Y3amRzeDIyZWc?oc=5",
-   "summary": "Visaya vs Vishenchuk Vishenko | Prediction Markets Coinbase",
-   "published": 1797816720,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797847862,
-   "id": "23a4edab877199ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -16692,25 +16524,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "22374866c47a775b": {
-   "title": "1 ELFONT to XRP - Elfont to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkSW5kaDBSRk5qZkRXOUhCVUl1MWRUam5iazBaTzhxa1VHN1dybG00RndZUTk0QjBvMy1qSTNGT0tmbjBVYk5Wb0xOTDJTbzJSMllCT3dBd2hfOTFlT0E?oc=5",
-   "summary": "1 ELFONT to XRP - Elfont to Ripple Live Exchange Rate Bleap",
-   "published": 1797817230,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797858667,
-   "id": "22374866c47a775b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "aff70a3e75ce9385": {
    "title": "1 S&P500 to XRP - Sock & Pussy 500 to Ripple Live Exchange Rate - Bleap",
@@ -40894,7 +40707,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7edaa99c5c6730e0": {
    "title": "China Summons Memory Chipmakers Over US Curbs: FT",
@@ -64973,6 +64786,191 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "5e2137294134cfa8": {
+   "title": "Chip Stocks Slide 4.6% the Day After House Passes Export Bill",
+   "link": "https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill",
+   "summary": "Cadence fell nearly 14% and several chip-equipment makers lost more than 5%. The bill would reach beyond chip sales to the tools factories use to make them.",
+   "published": 1797989824,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797990065,
+   "id": "5e2137294134cfa8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c0e629a2fa7c3795": {
+   "title": "Geth Ships Mainnet Support for Ethereum’s Glamsterdam",
+   "link": "https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam",
+   "summary": "Version 1.17.12 covers the execution side of the Jan. 26 upgrade. Node operators still need compatible consensus software, and stakers must update their validator clients too.",
+   "published": 1797989572,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1797990065,
+   "id": "c0e629a2fa7c3795",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "385d0627fb66d890": {
+   "title": "Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash - Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMi1RZncxT2RuQ1JlaTdWZ0p3eWQ2Uk9obU5GZ1laQUNNUGdaTUhtZ3k1dnR2S3ZXR0xIZnB4WDl5NHJZaGppS2JZU3prZnZSb2U5cG1jRGpTSF9JOEFaSlhoblFMeHJmR2pYSEpwM2ZUQnpqN1MzRjkwMTM5dVhtTDFUb0ZpdXlsLU1wMHg0bnhwdw?oc=5",
+   "summary": "Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash Unite.AI",
+   "published": 1797987725,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1797990065,
+   "id": "385d0627fb66d890",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c044b4dea8febeef": {
+   "title": "Geth Ships Mainnet Support for Ethereum’s Glamsterdam - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUU9KU2daOGhxNm1GOVN1S1R1OWt3WWUwdnNxQkZYSEx3eVY4dC1JS1c4RTJDemM3WXI1Z0FoWFBXajJmVFBaRExTWGpvQVdaZHlOVG9iQ3k1YjFQaG9yMTVHR3ZmUTE5VDFqZkZjZXdlRzVuWC0xZDRTZEYzMUVVOHBudlRWRDN6LVBvalhwM0w3OXBQZFVJ?oc=5",
+   "summary": "Geth Ships Mainnet Support for Ethereum’s Glamsterdam The Defiant",
+   "published": 1797990044,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797990065,
+   "id": "c044b4dea8febeef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1d7e7fd35cc5c874": {
+   "title": "Bitmine Owns 5% of Ethereum. A Week Earlier, It Spent 10 Times as Much on Its Own Stock - Memeburn",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzIxRVNtT3VwQ2RVYlIyUFpzLXZ5N29MSXhfNjhQR1hIbWN2YXg2Ny1yaW5zWk5qQ1R4TzRTMVVGbFhsb29zNTFxUDRuMU1QbDJCRzQzUzJ6d1l5Y3dyTEd5Zm1CSWNjUldGcXhrenNYa2tmSUlzM2FjajVIMzRSd0xmR01VVEtBQ2ZmcXBxbEpSZzdBUVE?oc=5",
+   "summary": "Bitmine Owns 5% of Ethereum. A Week Earlier, It Spent 10 Times as Much on Its Own Stock Memeburn",
+   "published": 1797989789,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1797990065,
+   "id": "1d7e7fd35cc5c874",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "026b400de84dcfa3": {
+   "title": "Hedera vs. Stellar: Which Benefits More From Institutional Adoption? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSjdxX1d3MnRtbk5PQUhkZk5CejRVOG01QVZhS1JucHAwX29TZ0xNSGdCQ0JJN3NqeWpYWTllT3FOVXdRNW1oQXU5cEN4R2pzVm84RFp1UkY0TTZJcE0xUnJsalgyYmdib0o0ZGd6NThzUm5MaDNXSFhlWVJPREtlRl8tTlFSZTZfc0xmTXNPN3c0WjBOTE41ck1KaUNJUG5SMWVXb3JlZXRCUTU5LThiQm1EOFAzQ2g1TENCSjZ6OFZyTlI1cE5GdjU0Sl9BX2VPblVrendONHgyNndtX3Jjb25sdU5YMHA4ekhuNWxVSXo?oc=5",
+   "summary": "Hedera vs. Stellar: Which Benefits More From Institutional Adoption? 24/7 Wall St.",
+   "published": 1797964260,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1797990065,
+   "id": "026b400de84dcfa3",
+   "score": 0.809,
+   "words": [
+    "adoption",
+    "institutional"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "91f6f5638444812f": {
+   "title": "CFTC Prepares Crypto Perpetual Futures Rules to Bring Trading Back to US - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWUNlTE9DdXpfTnotQ2RFeEw2UUNFV0ZqeEFubWFVOUtjd0NINVFSZko1ZHZ0OVZHN0RvdWlyLVVyVlhsQ3NUc2NyRzg2SkRCajluWXFMQUlZYnc?oc=5",
+   "summary": "CFTC Prepares Crypto Perpetual Futures Rules to Bring Trading Back to US TOKENPOST",
+   "published": 1797988080,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797990065,
+   "id": "91f6f5638444812f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b658192de3df4529": {
+   "title": "CFTC Chair Says Agency Is Using Existing Powers to Regulate Crypto - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCR2VzTnJkcjZvcC0wRE5iV2FLaTlETFlxQms3M1ZPZ0xvZGR5T1M2R3hUeXVIWUxBUzVfVkszMlhNdUlCQ0VSQjQwa1FzZ2VSUXZnWEZZYWVDSTQ?oc=5",
+   "summary": "CFTC Chair Says Agency Is Using Existing Powers to Regulate Crypto TOKENPOST",
+   "published": 1797988200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797990065,
+   "id": "b658192de3df4529",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "994969195339f126": {
+   "title": "CFTC Chair Directs Staff to Develop Crypto Perpetual Contract Rules - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55YnBoWUl4Mzh0dnRHZUhjcWJGOW5xVmR4aFY3Q09EZEdEbkI2UGdvTGZRZW1PRVJob2VsRkJ3Q2lIY3pneDc0OXg2TVEtX0Faa2hGeS1Wb0VZNnc?oc=5",
+   "summary": "CFTC Chair Directs Staff to Develop Crypto Perpetual Contract Rules TOKENPOST",
+   "published": 1797988740,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1797990065,
+   "id": "994969195339f126",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35fdb8689488f0e8": {
+   "title": "Interest rate hike could impact local real estate market - Ceres Courier",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVzdrV1pTLTdOSDFDcS1fVlNtUXdqRFFGMGxUNEVKczU1Zjhxai1UTlFmYXVaZ1d1WE96Y285aVBfMEhwSnN5aUhmVk9UQWRRZElHWnNvMXczQ0d4U0JIeFZDeldMQndILUxGLUt3WlF6TEFyV05uTVdPUlhmdXVPczNHbjlkNUV3LS02TS1ia0Y3RjlFV1N1b3FweGxEdw?oc=5",
+   "summary": "Interest rate hike could impact local real estate market Ceres Courier",
+   "published": 1797984900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1797990065,
+   "id": "35fdb8689488f0e8",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
