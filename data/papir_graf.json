@@ -16,15 +16,15 @@
    "risk_usd": 20.03,
    "notional": 1017.35,
    "entry_ts": 1797993082,
-   "checked": 1798012272,
+   "checked": 1798012895,
    "reason": "„Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Cryptonews.net“; sentiment LTC +0,04 (2 zpráv za 24 h); trend: cena 41,36 $ pod 50h průměrem 41,91 $; RSI 14: 39",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -14.73,
-   "last_price": 41.93,
+   "unrealized": -13.65,
+   "last_price": 41.89,
    "sign": -1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -37,8 +37,8 @@
    "news_title": "Litecoin Price Falls 4% Despite Joining a $9 Trillion Financial Network - Cryptonews.net",
    "fees": 0.508677,
    "slippage": 0.203471,
-   "funding": 0.0,
-   "funding_ts": 1797993082,
+   "funding": -0.103039,
+   "funding_ts": 1798012800,
    "trailing": false,
    "atr": 0.5038959437610288,
    "shadow_rules": {
@@ -68,15 +68,15 @@
    "risk_usd": 40.06,
    "notional": 2225.01,
    "entry_ts": 1798011100,
-   "checked": 1798012272,
+   "checked": 1798012895,
    "reason": "„Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRan“; sentiment ADA −0,10 (10 zpráv za 24 h); trend: cena 0,1264 $ nad 50h průměrem 0,1255 $; RSI 14: 50",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.45,
-   "last_price": 0.1269,
+   "unrealized": 17.23,
+   "last_price": 0.1275,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -89,8 +89,8 @@
    "news_title": "Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRank",
    "fees": 1.112504,
    "slippage": 0.445002,
-   "funding": 0.0,
-   "funding_ts": 1798011100,
+   "funding": -0.22545,
+   "funding_ts": 1798012800,
    "trailing": false,
    "atr": 0.0014006178087499022,
    "shadow_rules": {
@@ -7505,14 +7505,14 @@
   ],
   [
    1798011100,
-   1994.64
+   2006.5
   ]
  ],
  "next_id": 96,
  "streak_reset": 1797906240,
  "pause_until": 1797992640,
  "equity_last": [
-  1798012272,
-  1994.64
+  1798012895,
+  2006.5
  ]
 }
