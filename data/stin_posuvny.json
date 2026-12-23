@@ -16,15 +16,15 @@
    "risk_usd": 16.98,
    "notional": 1191.99,
    "entry_ts": 1798025492,
-   "checked": 1798039890,
+   "checked": 1798040475,
    "reason": "„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 12.38,
-   "last_price": 7.585,
+   "unrealized": 13.77,
+   "last_price": 7.576,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 32.49,
    "notional": 2103.58,
    "entry_ts": 1798034491,
-   "checked": 1798039890,
+   "checked": 1798040475,
    "reason": "sentiment; sentiment LTC +0,05 (0 zpráv za 24 h); trend: cena 41,47 $ pod 50h průměrem 41,94 $; RSI 14: 41",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.47,
-   "last_price": 41.47,
+   "unrealized": -8.07,
+   "last_price": 41.6,
    "sign": -1,
    "kind": "stin",
    "signal_type": "graf",
@@ -14505,14 +14505,14 @@
   ],
   [
    1798039265,
-   1806.52
+   1801.31
   ]
  ],
  "next_id": 203,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798039890,
-  1806.52
+  1798040475,
+  1801.31
  ]
 }
