@@ -1,15 +1,10 @@
 {
- "last_run": 1798066898,
- "last_ok": 1798066898,
+ "last_run": 1798067469,
+ "last_ok": 1798067469,
  "consecutive_failures": 0,
  "last_error": "Běh selhal mimo program (instalace, síť nebo GitHub). Podrobnosti v záložce Actions.",
  "alerted_down": false,
  "history": [
-  [
-   1797887340,
-   "ok",
-   ""
-  ],
   [
    1797888070,
    "ok",
@@ -1504,15 +1499,19 @@
    1798066898,
    "ok",
    ""
+  ],
+  [
+   1798067469,
+   "ok",
+   ""
   ]
  ],
  "recorded_run": "46460773255",
  "warnings": [
-  "SOL historie: CoinGecko /coins/solana/market_chart: 429 Too Many Requests – použita uložená data",
   "DOGE denní data: CoinGecko /coins/dogecoin/market_chart: 429 Too Many Requests – použita uložená data"
  ],
  "last_warning": [
-  1798066898,
-  "SOL historie: CoinGecko /coins/solana/market_chart: 429 Too Many Requests – použita uložená data; DOGE denní data: CoinGecko /coins/dogecoin/market_chart: 429 Too Many Requests – použita uložená data"
+  1798067469,
+  "DOGE denní data: CoinGecko /coins/dogecoin/market_chart: 429 Too Many Requests – použita uložená data"
  ]
 }
