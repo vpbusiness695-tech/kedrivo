@@ -16,15 +16,15 @@
    "risk_usd": 40.9,
    "notional": 2853.59,
    "entry_ts": 1798017673,
-   "checked": 1798024892,
+   "checked": 1798025492,
    "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027“; sentiment XRP +0,49 (17 zpráv za 24 h); trend: cena 0,7720 $ nad 50h průměrem 0,7571 $; RSI 14: 59",
    "quality": 93,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -19.56,
-   "last_price": 0.7672,
+   "unrealized": -29.54,
+   "last_price": 0.7645,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 20.45,
    "notional": 1455.25,
    "entry_ts": 1798017673,
-   "checked": 1798024892,
+   "checked": 1798025492,
    "reason": "„ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Sec“; sentiment BTC +0,30 (126 zpráv za 24 h); trend: cena 47 280 $ nad 50h průměrem 46 395 $; RSI 14: 56",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.35,
-   "last_price": 47236.7,
+   "unrealized": -5.83,
+   "last_price": 47123.6,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +128,15 @@
    "risk_usd": 10.23,
    "notional": 634.82,
    "entry_ts": 1798017673,
-   "checked": 1798024892,
+   "checked": 1798025492,
    "reason": "„Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - The Defiant“; sentiment SOL +0,40 (13 zpráv za 24 h); trend: cena 59,00 $ nad 50h průměrem 58,40 $; RSI 14: 53",
    "quality": 82,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.55,
-   "last_price": 58.99,
+   "unrealized": -2.38,
+   "last_price": 58.82,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -168,6 +168,62 @@
     }
    },
    "base_risk_usd": 10.23
+  },
+  {
+   "id": 111,
+   "coin": "LINK",
+   "direction": "short",
+   "entry": 7.67,
+   "sl": 7.7684441686610075,
+   "sl_initial": 7.7684441686610075,
+   "tp1": 7.522333747008489,
+   "tp2": 7.473111662677984,
+   "tp": 7.473111662677984,
+   "qty": 155.40996935345194,
+   "qty_open": 155.40996935345194,
+   "risk_usd": 16.98,
+   "notional": 1191.99,
+   "entry_ts": 1798025492,
+   "checked": 1798025492,
+   "reason": "„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
+   "quality": 63,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.83,
+   "last_price": 7.67,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist",
+   "fees": 0.595997,
+   "slippage": 0.238399,
+   "funding": 0.0,
+   "funding_ts": 1798025492,
+   "trailing": false,
+   "atr": 0.06562944577400522,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 33.96
   }
  ],
  "closed": [
@@ -8774,14 +8830,14 @@
   ],
   [
    1798023071,
-   2022.76
+   2006.64
   ]
  ],
- "next_id": 111,
+ "next_id": 112,
  "streak_reset": 1797930960,
  "pause_until": 1798017360,
  "equity_last": [
-  1798024892,
-  2022.76
+  1798025492,
+  2006.64
  ]
 }

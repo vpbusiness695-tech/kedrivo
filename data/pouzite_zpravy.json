@@ -263,6 +263,14 @@
    "direction": "long",
    "ts": 1798017673,
    "trade_id": 110
+  },
+  {
+   "key": "chainlink price at 7 66 bearish trend tests hourly support",
+   "title": "Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist",
+   "coin": "LINK",
+   "direction": "short",
+   "ts": 1798025492,
+   "trade_id": 111
   }
  ],
  "moje": []
