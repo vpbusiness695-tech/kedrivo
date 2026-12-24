@@ -1,117 +1,5 @@
 {
  "articles": {
-  "4499e534e17a2e3f": {
-   "title": "Bitcoin Back Below $45,000 as Rebound Remains Elusive - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY05UMkk2bFVTWWg3REx6bVlHbl9JeWM0ZUMtSDJ6cVFCOThyQnNsT0IzcFJsTTJlZkNZajl3emd4Yzh3bjlXUGFKSXRFWlQ5Umk1VWw1VHB3WlVtRlBOZ2VCVUxob2tIQ3RGQk9KbnVrd3VkbkdITGpGQnB6NFFHcHRsS3BHVWFNYXY5VGIyLVRkV09wS21BN0Y0SHo3QjFCV0hFV1lNa2o?oc=5",
-   "summary": "Bitcoin Back Below $45,000 as Rebound Remains Elusive marketscreener.com",
-   "published": 1797922938,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797923472,
-   "id": "4499e534e17a2e3f",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0532acb6ab4db7f5": {
-   "title": "Ethereum layer 2 Eclipse sets Feb. 15 withdrawal deadline ahead of March 31 shutdown - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcHJ0SUZ1UUZnUUxPemJDaUo4RUh3OUhldzRwZGpZNFRVbVp2SlNOeGNYV2JvTUt0RDBCYlI2d3hyNGlFN0RNZTc0UEVDem9zeU81THFBV3pUYklZNkwza21Vei1hOW45X0IyWi1HaDNpT1FSX2czWWdXRmJ0dmVZengzWWJyUjRGZThzV2FRaWZHd1RQSmxxbmZEb0xUbUp6VVc5bU1wV0l1SXM?oc=5",
-   "summary": "Ethereum layer 2 Eclipse sets Feb. 15 withdrawal deadline ahead of March 31 shutdown PrimeXBT",
-   "published": 1797922923,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797923472,
-   "id": "0532acb6ab4db7f5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "25449fb24eb4d2b0": {
-   "title": "Dogecoin price on Dec 22, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlZRZDlpYzMxeUhZcklvMlQwYU1tb19HdlVvUHYyMEZLamdLWWxMSHF2U2Z0Y0hQWDlrTlJSVFR1UVM3YTQtQzFteWZfUll1UVA4WXIyVTJSUXdUVHBrTEpxbVRUWE5kZ3d6aVF1THE5QnhnSTdNekRZZkREMV9EaXlORmMyOG8wYWFBUHBHNTF4RGNNUUttb2cxdmlsN05tNmVCLXcyZ25SWDJQb25QeU9KYTk?oc=5",
-   "summary": "Dogecoin price on Dec 22, 2026 at 3am EST Crypto Prediction Market Robinhood",
-   "published": 1797923249,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797923472,
-   "id": "25449fb24eb4d2b0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 30
-  },
-  "7223583bcfb3d3d5": {
-   "title": "[Breaking] BSP, SEC Launch Joint VASP-CASP Framework to Tighten Crypto Oversight - BitPinas",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZWEwbERuZVdIdlN5TUZTcldBY1RSNmFISWdfVHF5cXFIbEwtazRhV1NjaTFvenE3QUxQT1ZRV09QU3JsZ0ZyQWFnQ0RsUG15ejg1NnU5TmNWb1M1ZWw3Y0FrcVJGbjFlTTFnXw?oc=5",
-   "summary": "[Breaking] BSP, SEC Launch Joint VASP-CASP Framework to Tighten Crypto Oversight BitPinas",
-   "published": 1797922975,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797923472,
-   "id": "7223583bcfb3d3d5",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "3b41188ea0550965": {
-   "title": "Euro Slips as Fed Hawkishness Weighs Ahead of U.S. Inflation Data - TradingPedia",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWGZBOXd5di15S05YbnA2TEFNaTE4NURpNGpkSWI3YUJLUjdvU0dUdkxnYnhaRENLYi1DazhTTlZKdzQ3TTN2VktOd0lqWEMxQTVmZWY3cWI0a04tUFpYYndkd0RYR1hOU253TDZXLW1iLTVoWUtIV1dodUJpek9QOXVWY2Q0V2dKa2YzYXBFSV9aNjQzMkRTN192RGhQSnNpbFVNVXBUSlA?oc=5",
-   "summary": "Euro Slips as Fed Hawkishness Weighs Ahead of U.S. Inflation Data TradingPedia",
-   "published": 1797923052,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797923472,
-   "id": "3b41188ea0550965",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "54b358bf666eeed9": {
-   "title": "Circle brings native USDC to Canton with a payment detail that could leave deposits uncredited",
-   "link": "https://cryptoslate.com/circle-brings-native-usdc-to-canton-with-a-payment-detail-that-could-leave-deposits-uncredited/",
-   "summary": "Eligible Mint customers can move Circle-issued USDC directly, with separate rules for crediting deposits and approving withdrawals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797923433,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797924067,
-   "id": "54b358bf666eeed9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9cfd0c9b3766612c": {
    "title": "Strategy's Saylor warns against rushing Bitcoin's quantum upgrade, Ethereum OG moves $152 million, and more - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DRkI5THFtSzBxMzdvNndfeU9YWC1YN2szU2I1MGJRU3VDYV9KOUlqT0VLb0syWlN0SzgzZ3UtemYyWV9raDZZckl6ZGw4ZnZUa0VOWHZzX2I?oc=5",
@@ -152,23 +40,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ad572201115ddd28": {
-   "title": "Philippine Regulators Establish Joint Crypto Oversight Framework - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oZWdhZGtvMm04OXR2WlNYaVpCZUxzUDVGLU1EeFdRRVRlY0t5TWJYbURGeFdKbGVHLXZ4c2JxeUdpN3JNNGdaT0tqejdkbXROZVZfb05zTGlKMTg?oc=5",
-   "summary": "Philippine Regulators Establish Joint Crypto Oversight Framework www.tokenpost.com",
-   "published": 1797923278,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797924067,
-   "id": "ad572201115ddd28",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d31718594db1e19f": {
    "title": "‘Don’t Come Back Tonight’: Jim Cramer Takes Aim at Nvidia’s ‘Pajama Traders’ as NVDA Stock Slides - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU2lfNlJuS1lSbUxBSDNsc1MxQ0R0WFVHX0ZDM25MLUNWV0dBUGF6XzVTaTRlVmlscUllcU45NVREUGRfejl4MWF0WHZaXzdKeGc5aThXWHNzZGJCRHdVVnpKRUJYYkVfclZ5bkJrTlc4S3lfR19CdTdXX0xGNEJma19aemZpZXZva0ExdnVhRU5UZkU1dEgwaHhHZ1IzS0tPZnhzSTdmZmxPbjlpVklVNjNfZ2t2bG5O?oc=5",
@@ -186,26 +57,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "bc7d7fcd02b0cb8f": {
-   "title": "Gold falls as firmer dollar and Fed rate hike concerns weigh on bullion - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaXBXeG13TEVGbHA5Z0dONVprb1ZGZHZTcEdJYWVhSUNHdTdYMGlnZ0VRZ0dNc1J2Z1JpR2o3Mm1BSmJ1cGVKUHVwMUJGUGZFLU1EVUU0U1pjR1Q0YzNLSG1LZWl3VmVHRG15bVlfY2NwdjloZjVmOHZUQVkxT1h4MTdWa1JVb3dGSG9DcWlJaHVUdVhKdTdGcFVfLUxkN1U?oc=5",
-   "summary": "Gold falls as firmer dollar and Fed rate hike concerns weigh on bullion PrimeXBT",
-   "published": 1797922924,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797924067,
-   "id": "bc7d7fcd02b0cb8f",
-   "score": -0.947,
-   "words": [
-    "falls",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "0ad93b88bd20757c": {
@@ -249,25 +100,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "103f4a4e83199322": {
-   "title": "XRP price at Dec 22, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHZhb2lkaG1weEZSV2xobXU2OVhDSWZGc3N2RDU3M3hjUGp4cjJVYlUzUXVrQXYzeWFYOFEwTWtZRTR0aEpRcjFEaElua2VLTXFIVlZ0YlBxaHRxSzNwelRNd3ZXNUZBelpNaWJxalk5V2JvczdiblpVcDNNSXMzRUZISDBJT0dJYzd5b09vUDMwTUZxdU9EUF9CRXVObFc0SDNTZ1pTZ2U3NDZNOVE?oc=5",
-   "summary": "XRP price at Dec 22, 2026 at 3am EST Crypto Prediction Market Robinhood",
-   "published": 1797923247,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797924679,
-   "id": "103f4a4e83199322",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 30
   },
   "748ffdc573bc8f3e": {
    "title": "Ethereum Reverses From 1540 Resistance, 1340 Back in Focus – 21 December 2026 - FinanceFeeds",
@@ -628,27 +460,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7876d3de04f2a3b8": {
-   "title": "All 12 Solana Tokenized Funds Rated BBB+ or Higher; BlackRock, Wellington and VanEck Win AAA - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PckVTd2dyUEZsbV9ZNmZ5Tng4cFlLVTVUQzZtZVF1MG9ObjFGZVpfQ2RSbFRvQzNHUkZ2ZXFOcWFFZkNXTTFTLXRMTXlBMzZwWFBpOA?oc=5",
-   "summary": "All 12 Solana Tokenized Funds Rated BBB+ or Higher; BlackRock, Wellington and VanEck Win AAA bloomingbit",
-   "published": 1797923058,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797927068,
-   "id": "7876d3de04f2a3b8",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "cc1e9e156a163d1d": {
    "title": "Japan's Remixpoint Buys Additional 10.73 Bitcoin for About $495,000 - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Bb2N2aXg1VzhOb29VY3Zhem0tc1FLaDhFeHJkSEJmcm9OaXVmcHd3ZEJLcUJKdmNJSmxhN0RrUmJ2WjZxNTJxRlRQSTh2SGltSzVXVg?oc=5",
@@ -664,25 +475,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9d84f08c0abb2620": {
-   "title": "A +3.51% Weekly Return Contrasts With SOL's -4.26% Day in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FVWFKb2hZeVV1bW5YZ1d1Y0xRVWhmc3dGZ3ZPbXRyQjU0UTR2ZDliUHF0cVc5N2lCUFVTeXlJLW1RckxINGVnNEJYVTBPa0FIeWRpc01ja2tzQ29kc3JjSWdGTVV2MGlYTDNwdnQ2VEQ?oc=5",
-   "summary": "A +3.51% Weekly Return Contrasts With SOL's -4.26% Day in CMC Data CoinMarketCap",
-   "published": 1797922980,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797927068,
-   "id": "9d84f08c0abb2620",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -736,25 +528,6 @@
    "kind": "krypto",
    "first_seen": 1797927068,
    "id": "9918fe4722508074",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "009f459ea2607ece": {
-   "title": "XRP Posts a -4.06% Move With Turnover at 0.82x Median in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VY2RiU2dCS19KZ1lvaEpqd0p3S09faDk5WWgyRHRoSkRPU29RR0pWZUFhNnNSSklJUEVLOHY0SjdiYm9YNnhLd1lpRHFCdEJnckhHTFpSWDdOZ09rQkhjNVpiWlhOYUpVOVJsbzdMbS0?oc=5",
-   "summary": "XRP Posts a -4.06% Move With Turnover at 0.82x Median in CMC Data CoinMarketCap",
-   "published": 1797922980,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797927068,
-   "id": "009f459ea2607ece",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -1022,25 +795,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fa00dda948b27eea": {
-   "title": "LINK Moves -4.25% Against Its Weekly Direction in the Latest Snapshot - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40ZEF4Z0QyaUMzLVZ6bTZXX3ViWDA1M3hkLWVZT2hVbVVpa0ZESnB6S3Q4VE9VcU5mZlJKdzVwNlVlQ3Vqcll4dEdUMFNBQXRIOXVYWWJFQl9CX0tpWTl2c3d6dWpHczFmZmg3QW9GcV8?oc=5",
-   "summary": "LINK Moves -4.25% Against Its Weekly Direction in the Latest Snapshot CoinMarketCap",
-   "published": 1797922980,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797927666,
-   "id": "fa00dda948b27eea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -2118,27 +1872,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "f1f5aa444ea79ddf": {
-   "title": "Bitcoin Realized Losses Top Any 2018 Month, but 2018 Was Larger Against Supply - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLUw2VXlmUlNRVGhpcV9rUEM5dWNUOEJVUXNSSFdmeTR1RVJrM3h4eVlVak05enZvN1NKdUpVeWJCeHFhZ2MzaHowRnVyQldvOEF0aWZGeWhCSVQyaFIySEl6OGxtVHRabkQwVVBBSzRmQjFUSkMyemdxYnc0M1BFcy1mczBCNEVTaU9vTW1FVVZINktpYkFOQU9DM3QxLWpLUEVGTFIwbw?oc=5",
-   "summary": "Bitcoin Realized Losses Top Any 2018 Month, but 2018 Was Larger Against Supply PrimeXBT",
-   "published": 1797922922,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797931259,
-   "id": "f1f5aa444ea79ddf",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d479b54a5fb2cfa8": {
    "title": "AI | Ethereum ICO-Era Wallet Moves 100,000 ETH After Six Years of Inactivity - BitKE",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wbzgwQnBnTmpEQTltY0tqZ3o4Zi1PUU9HYkVGTi1tODBKdzVpZlg0SjJIaF9hRjdadUltbWlBMkJ0MmtFcUhDeDFEN2s1aUdzMlV2YldvRW9YZVNTaEJqZngwaUpvbjNwZzFxV3htWkdybFlRRzJxbEJB?oc=5",
@@ -2556,23 +2289,6 @@
     "bullish",
     "buys"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "012f69538b5491eb": {
-   "title": "Options Scan | Alphabet Volume Doubles; Nvidia Leads With 5.08 Million Contracts - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHRCWXB3YzBnbEExUDhqN3czOV8wT3RxdW1rbUNsOXJuUHAtYm1hb2FCTVk0S0dBSWFNY0JPU3l5T2g2R3N6TUZIZ0RiWFh2aDBFOEIwQlpkRlVWMW5FUTRoSmEtaDBHSTl1Z3JZOVRNOXI3SzY1aW1PbHQySzQxWlZKUXNyTkRiMy1kS0VNbDhtVENSTFFMMkdoTXQ5UXBPX0NzNGlBMXNUZWdnTTlqbGFfMA?oc=5",
-   "summary": "Options Scan | Alphabet Volume Doubles; Nvidia Leads With 5.08 Million Contracts Moomoo",
-   "published": 1797923004,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797932464,
-   "id": "012f69538b5491eb",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -10138,27 +9854,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "c32c1c860999b143": {
-   "title": "Dogecoin Bridge Exploit: Attacker Mints 2 Septillion Fake DOGE, Steals $4.9 Million - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDlpSUtSVi0wd2o2YUpVOHFZM09vSVpkcTF2aTB0ZUh1RnNmSFNLUGZHRHdXNTVYZVBDeFRQQUY4SE1JQTdnSGEzc0JlVFBOY1NzYWpaYXhkeHRUM1hULWUxWDdDckdsWTdaQk5IaklJV2E5MC0ycXpqZC1lR2gzVmx6aE4wTlppcHk1RXJKdVZJMmdIN3lvVTlPbXhEMWhGX3NUREZkM1NUYjhrWjZsdTlCTTJ0dUFMWUE?oc=5",
-   "summary": "Dogecoin Bridge Exploit: Attacker Mints 2 Septillion Fake DOGE, Steals $4.9 Million CryptoRank",
-   "published": 1797923413,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797951085,
-   "id": "c32c1c860999b143",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "dc4ba32003d44898": {
@@ -49745,7 +49440,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "dd800af2141b2133": {
    "title": "Top 7 Cryptos to Watch in 2027: The Announcement Calendar - Cointribune",
@@ -57385,7 +57080,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "913e89f396251e8e": {
    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
@@ -57796,7 +57491,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8d05cecadd4dbc44": {
    "title": "Tencent Releases Hy4.1 Flash Weights With vLLM Support",
@@ -58259,7 +57954,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6661337155f1d842": {
    "title": "Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: ‘Biggest Problem We - Benzinga",
@@ -59312,6 +59007,78 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "d103d9cba1098192": {
+   "title": "Dogecoin (DOGE) Price Prediction: $0.05 holds while Binance positioning leans long, but volume is thin - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2ZER29ZbzktU0hjQ0FHWnBNVW9vTHRWYW5nZTFtelRJOEFyVVozRnd4aUMtUnY5VzdyTHYwRkwtRnp2VWtTYU11NmsxMVdrVEV0RzUza0ZhaGg3Wm10ZElSdXRqdi1OUF9mS3VHLVR5eTRveElqUFNpRjlHbF8wZ1F4NDczUU1tUmR6SHdRMmFhYnRqdHVFaHR0ZTFOcndvNTlz?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: $0.05 holds while Binance positioning leans long, but volume is thin blockchain.news",
+   "published": 1798096020,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798096267,
+   "id": "d103d9cba1098192",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29951e561c17b3cc": {
+   "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75% - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWUhPN28yZ0lxdk03SUE2UHR6NkpMRUNXaHNiME9LNFExelcwYXhJWWZIcmhJemM3SzctMXl4T2dLY3dOVXVFMkJ5ODRXc2tFa01VZkNrc0ZzU2tyRXVybldBLTdzRHpRY2FtVUFNeHV0b29lSnpzZXJNeTM2VzdTU3NHeU5XWk93RWR2alJuY00tdy1GSm9GdFNmZmFxaFJfdEU1X0I0SnQta3FXTVFkTW9YdmhwakpCUGFUaU9PQm8xYko2X1J3akhEanYyYk1jQWVDT09weWFUZmNPMUtIcmVaYkZjWHdOTTdFUUJfRVduY0NHWHcyUg?oc=5",
+   "summary": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75% TradingView",
+   "published": 1798085640,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798096267,
+   "id": "29951e561c17b3cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "40d4b6eb22362f3d": {
+   "title": "[2026 Stock Market Year in Review] August: International Edition | NVIDIA Doubles Revenue, Reviving the AI Rally—but the Rate Wall Remains High - www.theconnectmoney.com",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxRDFFS24xS0YxX29VOXN2ODAwbkhwS0g4TTFXOU9zMUo4a2IwT1dCZ285bGpMME9QcGkzN2RrdmZzZWNES0F5Vk5pM3hZemFzQTFLbENsWjVpanpobkFabA?oc=5",
+   "summary": "[2026 Stock Market Year in Review] August: International Edition | NVIDIA Doubles Revenue, Reviving the AI Rally—but the Rate Wall Remains High www.theconnectmoney.com",
+   "published": 1798089360,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798096267,
+   "id": "40d4b6eb22362f3d",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "12d07e529b2061c7": {
+   "title": "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMkF3S252dWxya3ZYV1A0SkU3LUJ4M3BGc3pOSWVHaXRUd1FJcEk0V2IybUZMMXFQMFFUYnJ4VWUwTURlcTNrdVlYTVYtZ3p5RUlia3BwcmtOeUs3QWVlUHM0WDVJY0I3YzVJMVVnN2NfMTl2YmtfRTRUaEtncW45RGtSa0FZR0E4YjVpdUNJWnhNWk1wSFlLUkJKSWY3LUNuTEkyeFpNbEZLc0NZTF9tSF82Wk5vQ1FpTzFySHczWEhvUkhVOVlDYl9Ib25lOFpOeWFQX1RZZjdqRG1VLXRIWWFR?oc=5",
+   "summary": "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026 TradingView",
+   "published": 1798089197,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798096267,
+   "id": "12d07e529b2061c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
