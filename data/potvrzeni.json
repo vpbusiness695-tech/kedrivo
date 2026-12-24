@@ -101,8 +101,10 @@
    "direction": "long",
    "since": 1798146680,
    "until": 1798153880,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798153200,
+   "confirm_price": 49044.4
   },
   "SOL-long": {
    "coin": "SOL",
@@ -173,8 +175,10 @@
    "direction": "short",
    "since": 1798143081,
    "until": 1798150281,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }

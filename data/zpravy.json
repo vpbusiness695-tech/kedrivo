@@ -1,158 +1,5 @@
 {
  "articles": {
-  "76a1533ddfbebc10": {
-   "title": "Bitcoin Tops Its Recent Range at $49,500 as Ether Rallies",
-   "link": "https://thedefiant.io/news/markets/bitcoin-tops-its-recent-range-at-49-500-as-ether-rallies",
-   "summary": "Ether stopped just short of its prior-week high. Bets on falling prices accounted for most of the dollar value of bitcoin and ether liquidations in a four-hour CoinGlass snapshot.",
-   "published": 1797980297,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797980511,
-   "id": "76a1533ddfbebc10",
-   "score": 0.336,
-   "words": [
-    "liquidations",
-    "rallies"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e32ee99b7d313b31": {
-   "title": "BitMine Discloses $188 Million in Fiscal 2026 Compensation for Tom Lee",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmine-discloses-188-million-in-fiscal-2026-compensation-for-tom-lee",
-   "summary": "Stock awards made up most of the reported pay. The same proxy put BitMine’s ether holdings at about $9.28 billion against a $20.44 billion cost basis as of Dec. 20.",
-   "published": 1797980232,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797980511,
-   "id": "e32ee99b7d313b31",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "586e71f4781a8409": {
-   "title": "Bitcoin Tops $49,000 Before Giving Up Part of Its Rally",
-   "link": "https://thedefiant.io/news/markets/bitcoin-tops-49-000-before-giving-up-part-of-its-rally",
-   "summary": "The gain reached 10% on Coinbase before slipping below the 7.83% rise on Dec. 6, the exchange’s strongest completed day for bitcoin since February.",
-   "published": 1797980093,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797980511,
-   "id": "586e71f4781a8409",
-   "score": 0.762,
-   "words": [
-    "rally",
-    "rise",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f6a54d46424a29dc": {
-   "title": "Bitcoin Tops $49,000 Before Giving Up Part of Its Rally - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTBZLTVNQkFQdFBJZFJua2c0RkluYnRaWnpxQTBDMk9tazNCVk05R0xzZlRmSnRXYVNaNl96Z1lxckVYQlRRT3NiTF9DOUQ2UVlXck4tSC1SVlhOa2FVYU1PZnFMX2czNGNpTXlpaVF0dVNqQXRCRGs3bzdhM09VMV9ndGxzb3VVVXJhS3RoZzhILUE?oc=5",
-   "summary": "Bitcoin Tops $49,000 Before Giving Up Part of Its Rally The Defiant",
-   "published": 1797980127,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797980511,
-   "id": "f6a54d46424a29dc",
-   "score": 0.855,
-   "words": [
-    "rally",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0abc3b4e13421c05": {
-   "title": "Bitcoin Tops Its Recent Range at $49,500 as Ether Rallies - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTmpkUTh3WktYSTU4Q2FDQXZHeFVBLWh2TUMtQmxSZ01rTVd5b2pHUFFGYzNzRG5mY1drcnpKaC14cERxUU03YmpzaEQ4U2hNX0JVOEJiYVQ5MHZTVU1RYzItT0E5OFZ5WlZwRGlJcnpXOVhsT2RlZ1VDUlRLeVZKWnpsVXRjWmE5NzZ4VG5HQ2tqWnNIN1E?oc=5",
-   "summary": "Bitcoin Tops Its Recent Range at $49,500 as Ether Rallies The Defiant",
-   "published": 1797980433,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797980511,
-   "id": "0abc3b4e13421c05",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1e517cb161552602": {
-   "title": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSjRlNzBwRlVwbVoybFFVdmdTelktdHJzZTFobGcxaWUwck5QN1NNN2xyczVEQWtuNGZuN2JPeE5QeUVyV3ZkcnZDS0EzTmhxZ3NWT3Y1Ykp1ODNZNlpQY2s5OTh3MTZaS0o5WE9EcDJ6cjVCZWRON3A5aDF2ZkJjcFFCSkliWFF2NWFCRE1fbTR5WHl1MVFZNnZaQXYxQmJsejZJ?oc=5",
-   "summary": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally Coinpaper",
-   "published": 1797979870,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797980511,
-   "id": "1e517cb161552602",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8c1b07a7b9bb3ff3": {
-   "title": "Dogecoin seeks to reclaim $0.05 as developers d... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUGdfT1FQb1lLT3RKRGo2YS15VG5mYlpOODJjYldMSkh4N1FqbmpybEpDaEwzM1dCMHI5bG40dlc0RjUwcEVzV1ZYbzVnNzRleC1oblZUS1VYOEZYbFlnQmRvNGxWSk43TG1Hem8zc0s0NEE4NjROcm1SX2JVNU1IRWNNdWNuZlZsejd4ZHo1QXJJMTg4clF3cg?oc=5",
-   "summary": "Dogecoin seeks to reclaim $0.05 as developers d... Pluang",
-   "published": 1797980221,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797980511,
-   "id": "8c1b07a7b9bb3ff3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bd12fa3a5243d303": {
    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -183,27 +30,6 @@
    "id": "d6ae6db842f44c77",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5da163e864122215": {
-   "title": "Bitcoin jumps about 6% after Anthropic posts Claude's post-quantum crypto notes - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXI2VmFDXzJqODNYVHVQb1FkeFZKX2FkeXBycnVrQ0tJNDV5U0k0ZDN5SG5PWllJU0NqVWNadUZud0FoWmVDNXFfMF85eWxEWjRUN2d4V1RQQ011cnhvalV0anluWlF1ZlFSQW95OHhfOU0teGNHbXVxM1lmMFQ4TUl4LTVBYXJvNkptbmV1T09LOW1ZMHY4ZVRoMjFQODRheVdWdUQ2dlM?oc=5",
-   "summary": "Bitcoin jumps about 6% after Anthropic posts Claude's post-quantum crypto notes Startup Fortune",
-   "published": 1797980334,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797981067,
-   "id": "5da163e864122215",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
    "coins": [
     "BTC"
    ],
@@ -273,44 +99,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c5b6ca99f0a51e5e": {
-   "title": "Bitcoin Update: Is BTC Stalling Near $45,000? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQk4yU0huUnJ4RlFjSWVJdDhuclpwZ0pEVzRrcWRFRWg0UGZIbmpMU3YtZGFwalhvMi1jSGpUS0pNX0VQM25OQkRrVWVxSzhMQnJRTjEtSDgtb3pseE9XX3FDYTVaN0h3eGEteDhqYkdKNVk3VmtOT1NBQU1hODZ3c2xBNDJOQ1pLcHpRR3lZQ2F5QW8?oc=5",
-   "summary": "Bitcoin Update: Is BTC Stalling Near $45,000? Forex.com",
-   "published": 1797979926,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797981583,
-   "id": "c5b6ca99f0a51e5e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "72d925f9336a8c07": {
-   "title": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEJqQ1B6ekFDcjZaeDFma2N3b1dVajNLQmtDUWw3OUg0TVN1eUFleGhuX1E2aU1mNExRbnpKUFQxcTB4ektqNmE2ZUlWVVMtLVFyaTU5dnBYcWJ5WkdmcnhXNEJwLVlJbkx1UmQxUDJlR2xpQ2Vpejl1Qi0xdi12cjdGcUhxVVllbEppNWpJSjk3MGtsdkRtQzJPMFF1aGlycEtGV1RtWXpTb2hQZ2xFQjI5RzF3WGM?oc=5",
-   "summary": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? Forex.com",
-   "published": 1797979926,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797981583,
-   "id": "72d925f9336a8c07",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "850daa905d9462f1": {
    "title": "Why Is Bitcoin Going Up? Bitcoin Jumps 7% - Bitcoin Foundation",
@@ -858,25 +646,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "0c830a96021dbd66": {
-   "title": "1 UGR to XRP - UGR to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOZjNScmR0SkFpNmRXWEVfODZ5OUVCQ25mVnpuMXZKR2dFYU95Z0RKUUNEMTdLdHJlQTNTTWp0WXE5SnR6SEducFZRYnhLdzdDOEh5b1owSlY3X0NOUHZmdUlMaWx1dmFDdjRYTWpCRQ?oc=5",
-   "summary": "1 UGR to XRP - UGR to Ripple Live Exchange Rate Bleap",
-   "published": 1797980489,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797987059,
-   "id": "0c830a96021dbd66",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "ce2d13c25a48f7ce": {
    "title": "Stripe is moving its stablecoin business into a bank with rules on who can cash out - CryptoSlate",
@@ -42636,7 +42405,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "33759454120d7cbe": {
    "title": "Russia’s Largest Bank, Sberbank, Launches Bitcoin and Ethereum Trading! USDT Next! - Cryptonews.net",
@@ -43348,7 +43117,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cc8294d6969ec2ae": {
    "title": "Can Ethereum close above $1,551.76 with its daily trend still bearish? - Cryptonews.net",
@@ -49217,7 +48986,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "168ce1dccb6f88fc": {
    "title": "Zcash Is Up 39% in 2026 While Bitcoin Is Down 46%. Why Has ZEC Outperformed BTC in 2026? - 24/7 Wall St.",
@@ -52021,7 +51790,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f2bc9c39c597cdd2": {
    "title": "XRP ETFs Attract $615 Million in 2026 as Bitcoin ETFs Post Outflows - WEEX",
@@ -53316,7 +53085,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "857d6dce9b48e966": {
    "title": "XRP price targets $0.815 – Can tokenized stock debut fuel the next rally? - AMBCrypto",
@@ -54068,7 +53837,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f1e30c87939e038f": {
    "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -54596,7 +54365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b625d4a090ce9641": {
    "title": "Bitcoin, Ethereum, and Solana climb as easing US-China trade tensions lift risk assets - Crypto Briefing",
@@ -54846,7 +54615,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "17965b59e15c3d4c": {
    "title": "Could Trump’s Meme Coin Still Create Significant Wealth for Long-Term Holders? - 24/7 Wall St.",
@@ -54938,6 +54707,196 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "fb4662f351c780a7": {
+   "title": "Zcash rallies 31% as Anthropic research puts quantum-resistant crypto in focus",
+   "link": "https://www.investing.com/news/cryptocurrency-news/zcash-rallies-15-as-anthropic-research-puts-quantumresistant-crypto-in-focus-5101378",
+   "summary": "",
+   "published": 1797980502,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1798153294,
+   "id": "fb4662f351c780a7"
+  },
+  "428968df9b579eb8": {
+   "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1pWak52OXFBUFZvU2dYN2VtelVkVTZoNnYyVmRwczBmbktoanlPdy15N3NBMUVuYXVNakk4RDRqR21ORGpkWDVoV1ZYc3RiSktTdnV1bmtSR0xwU1BxQ1RIMHdzNXlGUk9GbkhSdzJMVmUyNzUxSTVJVENaem9BWEdvUTVVMmRpeUc3TFE4ZzkySmtLSXByZjcweEhVTkRocDFPQURwejB3dTZUSlJERFpBdUkxanVOVm5sOEgxMA?oc=5",
+   "summary": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto Nasdaq",
+   "published": 1798152060,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798153294,
+   "id": "428968df9b579eb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1bfe53b1325fc459": {
+   "title": "Michael Saylor’s Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGJVTE93bmhCUlZ2RVpjZXZveXUxV3VtMXNzUFNqQlJPTmQzUUhFUENTTjg2cEZTMzNlM1hubHFBdHMyRGd4ek5KakM2WEJBWG9WMHN0MDdnLVRtMGJWa0htVm51WjdJQzNLZm5VUlU1OTdIbklvWG0zZUtOb3EyRlUyeHhqQUZmTnVfQ2ttWDhRNnZqTXFDUk5tUDBRRlNGWHc?oc=5",
+   "summary": "Michael Saylor’s Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week Yahoo Finance",
+   "published": 1798131026,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798153294,
+   "id": "1bfe53b1325fc459",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "176141550c2c6669": {
+   "title": "Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTU1BSmdVREJqVmxzSlg0SGFSbzlGZzE4TkU3S2RLb1p5UFNRV0NUN1FaTlUxRkxjNTJqLXBqZElqWVJiXzY5WUxSZWFHb1laVkZxenRGWVZneEpyQXBIV3NCVXp0UGlpRDhqRDVtekxfSDdSdXhQY3gycGVIamtzSUJIMzJLRHRmdFBnZXJZNXRpcmJiTlhMQjNjM1NOOEJfdTZ5bmxBd1JEZWk5cGhMWVJQb3hicGswUVgxdlc0bTRDMGxKeWFPUHloWVZPaTJyRDF1aUFTcndJOVg5V1FlOWoyS00tMVdqa2JVTE9n?oc=5",
+   "summary": "Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You. The Globe and Mail",
+   "published": 1798117010,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798153294,
+   "id": "176141550c2c6669",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7b67fab8e9683d98": {
+   "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2pCcU9ZZ0tCbzI2WjJ6eEwwcWpIaFJhczJhN3ZtLTZEZjdEdGRjTzFvNUUtS0NzOTdzbGZ6NnhYZ1hCb0FLTFJNWWRXaWdLLWQzLXYybS1YanE1MXN6eFBfMW9IWjJnamxKVkVsQlljT1B0NGRMTnQ1T2Fwa3lBel9lelU3Wm1RU3BFSGJlNndUOWMtSE5jYnAzTS1XaEtnSi1KRi14aTZpMG0wcDloYlNIb0xFOENkMTAw?oc=5",
+   "summary": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges The Sun",
+   "published": 1798146940,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798153294,
+   "id": "7b67fab8e9683d98",
+   "score": -0.947,
+   "words": [
+    "crash",
+    "plunge",
+    "surges"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 5
+  },
+  "9162f38ad98a4d07": {
+   "title": "Litecoin Price (LTC - EUR) price chart - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtQVdad25OaldOZkhWc05wOFA1dXF1Q2NqZ0ZqY2RzUkxfdTJpel9idGxxZ2U3aExWRVktQmE2UjUxbkNaTDZmY2xvWFUwNE9zMVd5UGlONE1kTFJqU3MwYmhDRkE?oc=5",
+   "summary": "Litecoin Price (LTC - EUR) price chart Business Insider",
+   "published": 1798090122,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798153294,
+   "id": "9162f38ad98a4d07",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0c7ecfc3ad7e241": {
+   "title": "Ripple Joins BlackRock and Barclays on Ireland's New Digital Assets Advisory Group - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNWMxWURJeWY2SUo1eGp3b2sxMTJIaDdhY0c0Qk1oQWl3anY2eTFOLUdJaTRjaV9NUFUzd01lb2ptN0ktVEM3SEpVUm1qc3VzLWZDNDd3UXlNTFZTb2NXTUxlQkVRek5ubkVlSmROVExGcmZIVGY2MmdXMVpzZll6TWtZc3VKLW9wNDhXLXVUTE0zSFpqNFhKbGNmaG5DMTJXeWNoZVUxSE1RQzBobnZ5RU1XZ21vSVpMMEJPYUZfVW53TTRHN0NRMGN4WVdhM0JPRFJpMTFUUQ?oc=5",
+   "summary": "Ripple Joins BlackRock and Barclays on Ireland's New Digital Assets Advisory Group TradingView",
+   "published": 1798146647,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798153294,
+   "id": "b0c7ecfc3ad7e241",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35c482ea58fe7902": {
+   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRzRaUmRqblBhc3Zwb1BtOGNFcUI3RDNuSEFVaUViMjR4cVJkOTJ4eFZFTnNxdjdjVkZtXzFhdl8wV3lkRWxiR0Mzdk90YmlQSUxXWFVyamR3azdwbC1JcVhrSFhJWXBkcWFBZjAtY0Q4MVZ2eFNRRGxUdmNuY2xneHpDSnJfVms0ZTFhOHBZdzJKcE5yTHRYVC15MTBjeExNb1NSeGxaTjYtaFRjLVhCcnNPUU5EMXFSLVp0b3oyY0duVXk4aW5nOFQ2S18ydjNvb2VZdDZaM2NnSTZyaVFrMlU1cGZUVWtBSnhSUF9LNnlzQXJyZFlHM0hMbS1Ncl9Rd1gwUDE5ZWV6UUppNFg2cnBaaXk0MkpyYTEyYXdrRQ?oc=5",
+   "summary": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree The Globe and Mail",
+   "published": 1798151534,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798153294,
+   "id": "35c482ea58fe7902",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "de458f5fef057201": {
+   "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3lsMEh0cVhCNnp3bnVhNi1ydTNDSjZZQUo0R2VNNzI2My1Za1VDMktwWVhpYlo2Ti1RVXY0dGItZzZROU5FNnByVnpnWlR5RXVSWW5Wamw5OF9ZU2dYRk9RUVB5VmdjRlF1LTdBNExDblJRdDNyMGpCeUlLOVJ0WHVEdXg3WUo1OVo3SlhTRS1VaG9Rcm1BeENSaWQ3dW5yby1oXw?oc=5",
+   "summary": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand Yahoo Finance",
+   "published": 1798129655,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798153294,
+   "id": "de458f5fef057201",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4eb7c89362fe0dd3": {
+   "title": "Fed gets another warning as inflation reaches a 3-year high - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZU1ERGdjWk91SWRTOVE2RVJwLTVvek91ZmN3VS1ZMUN4OEhEaHpPcjdtbElMNktYak1JRUVPbm5ncTRhR0VtWm82RHo3UGZ4NkpVYm5aWUhfSVhZSm81U2xqRUxneVBLSHdjdE51R3RGaGZZb2ZJYVNFbzYtcnRoaA?oc=5",
+   "summary": "Fed gets another warning as inflation reaches a 3-year high TheStreet",
+   "published": 1798148220,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798153294,
+   "id": "4eb7c89362fe0dd3",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }

@@ -1,22 +1,22 @@
 {
  "sources": {
   "Google News: solana": {
-   "n": 11,
-   "avg_r": -0.781,
+   "n": 12,
+   "avg_r": -0.799,
    "target": 1.0,
    "weight": 1.0
   },
   "Google News: litecoin": {
-   "n": 11,
-   "avg_r": 0.042,
+   "n": 12,
+   "avg_r": -0.046,
    "target": 1.0,
    "weight": 1.0
   },
   "Google News: bitcoin": {
-   "n": 28,
-   "avg_r": -0.153,
-   "target": 0.924,
-   "weight": 0.924
+   "n": 29,
+   "avg_r": -0.1,
+   "target": 0.95,
+   "weight": 0.95
   },
   "Google News: avalanche": {
    "n": 3,
@@ -43,14 +43,14 @@
    "weight": 1.0
   },
   "Google News: cardano": {
-   "n": 7,
-   "avg_r": 0.429,
+   "n": 9,
+   "avg_r": 0.376,
    "target": 1.0,
    "weight": 1.0
   },
   "Google News: chainlink": {
-   "n": 6,
-   "avg_r": -0.582,
+   "n": 8,
+   "avg_r": -0.685,
    "target": 1.0,
    "weight": 1.0
   },
@@ -79,5 +79,5 @@
    "weight": 1.0
   }
  },
- "day": "2026-12-24"
+ "day": "2026-12-25"
 }
