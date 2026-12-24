@@ -1,22 +1,5 @@
 {
  "articles": {
-  "fcc21ad306ef4e6d": {
-   "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
-   "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-   "summary": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
-   "published": 1797966780,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797967274,
-   "id": "fcc21ad306ef4e6d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "282a7e39bbd9daa5": {
    "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
    "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -180,23 +163,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0e8d9d754a9ff829": {
-   "title": "Is Nvidia Stock A Buy Right Now? - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmlETkdRWnJWUVRSRlNCNmEyLUxITmtTYl9GVDZMQi1NNGw2SmNVc1k4bDJBUFRqTExZUXotUlNHblFZTVg0T3N3TXRuRmNybUhMS2tUdDBYZi1ZU0N4RmtsV3VacjhYZjhlZU4xTS1hcDJLQS1DMC1FaV94WUFTcnk5QnlHVVdISW5NY3JxeVBob2FKYjlxNnJR?oc=5",
-   "summary": "Is Nvidia Stock A Buy Right Now? Trefis",
-   "published": 1797967005,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797968471,
-   "id": "0e8d9d754a9ff829",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "b25c0511762e5cec": {
    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
    "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -238,25 +204,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fe199f82391ffa6c": {
-   "title": "Bitcoin Update: Is BTC Stalling Near $45,000? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYU9ndFp1MDZhNWlEcHVvTjQ5aHhidUpzN1BMSDNfMUlaalZLbDNZODlJSjZuN2NGbWkteEFPWXY5czRWa0hhZkJucnJSdmdIX29icmsyRkhLZUF4X0Y3T0N6NlMtQms4TlQ1UDZraWVkVk5BTmp0dmVoV3p1MzBnSHc0SmVteWxxLUtYbUw0NA?oc=5",
-   "summary": "Bitcoin Update: Is BTC Stalling Near $45,000? Forex.com",
-   "published": 1797966877,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797969088,
-   "id": "fe199f82391ffa6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "c1409d8797e3779b": {
    "title": "Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.",
@@ -541,23 +488,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "00312c43c51dd4bb": {
-   "title": "Is Nvidia Stock A Buy Right Now? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjZZSHpHTFgyZDVHUmoyaDQwanBUNWpuRDYtTUJMT3JraUZwWnRhRE9Ebml2ck5EeGI4UFVTMnRweFZtYTVlSzdJVHVmei02d2tFMV9EVWFGSDZsaS1YYmNZOG8tZUdmaFMyYnV6b1h3bVlXOUlOM0N2SXV1eXhWMjhvTDVoU0Znc1ZlN3RR?oc=5",
-   "summary": "Is Nvidia Stock A Buy Right Now? Yahoo Finance",
-   "published": 1797967028,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797970272,
-   "id": "00312c43c51dd4bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "7ad5893454b0ba53": {
    "title": "Jensen Huang Apologizes to Nvidia Employees as Stock Plummets - Futurism",
@@ -42290,7 +42220,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a81e7039078621dc": {
    "title": "ORBIO Price Prediction: Can a 36.8% Breakout Reach $0.01975? - CoinGabbar",
@@ -43751,7 +43681,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "753ca800ecd2ff76": {
    "title": "1 EDITOR to XRP - Editor Coin to Ripple Live Exchange Rate - Bleap",
@@ -53606,7 +53536,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8817a4a0b5adf445": {
    "title": "XRP price at Dec 24, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
@@ -53644,7 +53574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ac2e1d7b19176cf0": {
    "title": "Dogecoin price Today at 11:15 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -55967,7 +55897,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a4706cb61ccea443": {
    "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
@@ -56003,7 +55933,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "80a4e88c49ef9387": {
    "title": "Would anyone pay 0.001 Bitcoin for Christmas dinner? - www.thestreet.com",
@@ -56234,7 +56164,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "08e108a68fadd56d": {
    "title": "Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike - Yahoo Finance",
@@ -56274,6 +56204,104 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "67229dc78e56c58f": {
+   "title": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzFpbkI2RXFZWGxhdDdiUDhtTjNqd1NtY3pMMko1eTA2VjdocW9YUHlEU19kZ1ZXVUoyeHJ6eC1vbkVUUWRTdV90TWV3SVdWWmtpS25Bc2xzdWdHck90YWJBTl9KMGo0NDN2eDdvWG1aZ09wMUVQd0psUEFLNXBrX3N6WDZLdnhPUXlldXZTUTVKNW5NSWNKRkhwdllZaVNGYm5Z?oc=5",
+   "summary": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? Yahoo Finance",
+   "published": 1798138877,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798139909,
+   "id": "67229dc78e56c58f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b62ad10454769c60": {
+   "title": "Sberbank opens bitcoin and ether trading to retail clients in its banking app - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHFCUW5NYllaMXRBYnkwR2JId2Vnc1JmX09ZOENPVldFbV9SS0tEQ2ZZYVZFemZmV3VSYjhmV3ktcHRMN09RRGw5TXRNRV9FZ1BvVTIwOVRLOHdwWmZDQ28zXzJ4dGsxRjZiN2hyTGNFbXFsalRaQ2R3ZXZZNzZuaC0ySFRxaVV4U3VzOEIzS09wU2hmS1N2aG9tYlM4TGZrNmhMOHNvTDI?oc=5",
+   "summary": "Sberbank opens bitcoin and ether trading to retail clients in its banking app Startup Fortune",
+   "published": 1798139399,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798139909,
+   "id": "b62ad10454769c60",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a1952d02b8471c5": {
+   "title": "1 DOUGH to SOL - Dough to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mUUlYNzNhS0lOY0UwZjNaMVd5TW5EOXY2dHQ2MzBrT2dCcFJGSHVXc09UV2ZmQkJwZVU4c3R2R01Ha1ZBNGFteTlTZkVFbTJPbUQweVFZUlBkQlAzMG9qajNNd2k?oc=5",
+   "summary": "1 DOUGH to SOL - Dough to Solana Live Exchange Rate Bleap",
+   "published": 1798100117,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798139909,
+   "id": "5a1952d02b8471c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "58f9dcb2d67ac4ed": {
+   "title": "XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRG5mWmRnZmJ1a1RTMlFRVURuMVZsTEU5NGFQZEpYMTNBRjBvZEtFX0FON1k1TmZjM2dYRlRnOHZMZE5ubWxCQnF6Z3BfQ0RhSmpFNDQwSWpWdWhDeDhmT280dlBDR25nY05uU1pqNmFPV0dfY2EtVE80SVRsclhlaWU4bTVFd2d3SVE4d3ktY0luSUJ6ckxyUEttelZTM3IyMHBrdVpvbkpBVWk0QkZqYlV3?oc=5",
+   "summary": "XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 FXEmpire",
+   "published": 1798139770,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798139909,
+   "id": "58f9dcb2d67ac4ed",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9866cf6f6de4d3b": {
+   "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - The Lufkin Daily News",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQUdoQTI3QjhtamVzejluVmtjU2w4SktlbnFYYlBoUlBxM051SzVSeFhLUC1yQU1PdlZpUWljaTUzU1NvQ0U3dTNXNURlNW9JNWd5V3RHc181dEZGTE16ZkI2U0JKRTczblExLXN4bXJTVUhzcVdScmFyWWl0VTRrb1dRRDhmU0FOTTZiaXdzXzI3cExCM3VnakN5Q2Z3c2FweWZwZ2lNQmV0LXZTZUJidVZGc2VseVRDOUlESzUtY3czTkVpQUpKZEJ6Q3FlN25QbGhCbWVveWdWdXY5VUpTVHhyZ0NXTXRTWkViMnNYN0hBbU5LaHBzbjNMT0U?oc=5",
+   "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains The Lufkin Daily News",
+   "published": 1798138522,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798139909,
+   "id": "e9866cf6f6de4d3b",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
