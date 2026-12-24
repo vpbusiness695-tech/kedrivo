@@ -1,79 +1,5 @@
 {
  "articles": {
-  "2191a0057eb7b2b8": {
-   "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
-   "link": "https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/",
-   "summary": "Glassnode says the shift extended beyond exchanges, while Coinbase separately reported that 92% of stored Bitcoin meets its wallet security criteria. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797906614,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797907273,
-   "id": "2191a0057eb7b2b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0b7f184e596d8ca9": {
-   "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeXJEMThYYnVZRTdCcTYwdjRBZnY5M1hwM1U0SHoxMmdOUHJFN3h4cGY3U2tfYmVfMTA1clVGVjJWX0hYSnhuWUs3dUJfUEpVZ0ZRWjBqbDhHbU9tVjFSaXJETUxGS2xwNEpZSHNHTlFIdi1ZWE1IUTl5U0EyNzZxa1V2SlktcER5VzI0cE9OVG12ZVRkaU43SkEybzMyTF96TWY0eDV3TWY4UQ?oc=5",
-   "summary": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys CryptoSlate",
-   "published": 1797906600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797907273,
-   "id": "0b7f184e596d8ca9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4ba494e1e17944c9": {
-   "title": "When AI also pursues \"permissionless,\" can liberalism in the crypto industry still stand? - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTTFaak41c3FJRGVldGhkSjJsa2otN1l1b29IakE2aUZpTlRnRmRzblk2eDhXUC1OVnZtd3Roa3ZGeUNwMkhuOTJYeGNZVy1CeldhVEljZ3NUeGFjcGJxNHEwOTZ3SnJDY1hBQ1cyYlBCQU5ybU1VbDg0SkNoazhyX3NOZzBySEhfQ2xVN3AxMzAyQW42bGtONHN1MU56TXVB?oc=5",
-   "summary": "When AI also pursues \"permissionless,\" can liberalism in the crypto industry still stand? 深潮TechFlow",
-   "published": 1797906370,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797907273,
-   "id": "4ba494e1e17944c9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4c69449a291b30c7": {
-   "title": "Financial Health: Fed Rate Hike & Staying Grounded - WENY News",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUkRpSVB1Q2hxRFNfZ0xIY2ZVUkRrdVhHc0hiLVprbkJKREpGZHRVN2VINFZfVl9UNWV3Z293VjRFb0dsdkwwMzB5YVgzTWhYZmZ1MjJJVWdjV0JwT0Faa2hMa29EeTBwVnJHYWQxdm4tZ01rcFNwNGp5V0JBNVZER25LTHdDUDVPMk5YR2pzMWtrU0NoWmF6ZWRyOENvOVRZOUNHYk1KUzBRMDJYeUh4VmxneUNCcHNzVGRVS01zNzd1ZlVNSEo1SDBfdVFRNG1yODZRS25lc2JQdw?oc=5",
-   "summary": "Financial Health: Fed Rate Hike & Staying Grounded WENY News",
-   "published": 1797906669,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797907273,
-   "id": "4c69449a291b30c7",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "ec31fa4a27268731": {
    "title": "Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark",
    "link": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
@@ -28734,7 +28660,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "cf459cb1fc72caeb": {
    "title": "Claude’s Crypto Notes Send Bitcoin Past $48,000 - www.trendingtopics.eu",
@@ -28912,7 +28838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5d4dc05945afa3f8": {
    "title": "Bitcoin Treasury Corporation Renews Normal Course Issuer Bid - Yahoo Finance",
@@ -29985,7 +29911,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5807d3717abd5944": {
    "title": "1 SOL to GROKHELIX - Solana to GROKHELIX Live Exchange Rate - Bleap",
@@ -60525,6 +60451,63 @@
    "crypto": false,
    "big": true,
    "cluster_size": 3
+  },
+  "539b8792766b4f8f": {
+   "title": "How Rare Could Owning One Whole Bitcoin Eventually Become? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeVhtU3ZvVFBCY2dFeVJwQ05DUHRrSEtFRFFqdE44dEFiZ2loRFdvU2ZHY3BoaXVyRDJ4QnNQbXBJZWp5djFxR1FUOVo3ZmJCNVkxdHk0dWZGSjBERFpCanFHR3hyaHhOcGM3VUpUSjVJMWF2NHRwSmJzd2I0Q0VndjMxSmVWX0RDaUFaemFoZTJJcHZ5V3p4WW41U2hNZl8tbThncENyejYtVUZLeUNDdEFsTzJQSzg?oc=5",
+   "summary": "How Rare Could Owning One Whole Bitcoin Eventually Become? 24/7 Wall St.",
+   "published": 1798078980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798079489,
+   "id": "539b8792766b4f8f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "de725fb3e03598fb": {
+   "title": "How Rare Could Owning One Whole Bitcoin Eventually Become? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlliUHdSSHZ0d1BTYUFpTFVkY0IwWEdFYlZUbndqMUxXWWNxdjJJS2VrMVFUMnVKcDFYTW5TVjhEMTM2a3NJOHBweTljdUQzOGZuaHNVcV9jcUdheTd2NHFMZS01ZVJodVpPMkNWYWNma1ZGSDlVMy14ZEV2Sm5Dbmc5cUtRNEVLQmxnTEp6LUpkRnI3ZkJV?oc=5",
+   "summary": "How Rare Could Owning One Whole Bitcoin Eventually Become? Yahoo Finance",
+   "published": 1798078980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798079489,
+   "id": "de725fb3e03598fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9cb553f21b492d77": {
+   "title": "Ripple’s David Schwartz Floats 589 Meme; XRP Bounces - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pQ01zOWMxMm1FVk9hTERiOU85cTdqa2JWZHJvMFdYeTFMUE1KT2s1QUtRY1JZU1RUa0ZzemVLRk0tSnlBRHVXWWZ6NGRaYkpIM19ncW5RX05abDJSZl85UnFSUmFQQmtLbEFGNlpzRHdMZXpvbWJtaU1rb0ZGdw?oc=5",
+   "summary": "Ripple’s David Schwartz Floats 589 Meme; XRP Bounces DailyCoin",
+   "published": 1798079100,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798079489,
+   "id": "9cb553f21b492d77",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
