@@ -1,43 +1,5 @@
 {
  "articles": {
-  "df62ff5fc07827a7": {
-   "title": "US Spot-Bitcoin ETFs See $216.6 Million in Net Outflows, Reversing Course in a Day - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IamUtYVhuQ3hFT0JMNjZ6em1wR1hfQVpzQktTOHdLRzhmbUZBY3I1UkZpaDROWTBFbWl5RmtPOXpTZkszWjZ2cG9HQnlZZjN3ZEZqNg?oc=5",
-   "summary": "US Spot-Bitcoin ETFs See $216.6 Million in Net Outflows, Reversing Course in a Day bloomingbit",
-   "published": 1797916284,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797916862,
-   "id": "df62ff5fc07827a7",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe4a536889eca149": {
-   "title": "Bitget EU MiCA licence: what changes for users in Europe - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XYnRqLVZwUmlweHAxRU5kZi03T0lNSktIczJaOUpwdEljeEw5aWJmSzkteURaSFVBeGNqSmY0SmVOUVROVW5FRWpHM0RSdE1lcFU1c0FJU29OWjk1NXVj?oc=5",
-   "summary": "Bitget EU MiCA licence: what changes for users in Europe CryptoTicker.io",
-   "published": 1797916302,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797916862,
-   "id": "fe4a536889eca149",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "320fbd6d5a5c5978": {
    "title": "BTC price news: What next for Bitcoin as rally stalls near $45,500 - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPalhET3FfLWZhb21nbFhXNFZYbGpNMHhBb3hpZUZqWVZnWWxKcm1Edm1zbGJPdEdvWXdrSW5MNEpUSHNEMjI1OHdyVjQyZ3dzZUp5MUhMNlM3X3g2YjZXYm9sdHVvaXBBb1Ntb3VHSjQxWFZJTFNmVnNOaS1lcFZQTGVIS05UbGJTSkp5alVwR0xPMHVBR28xd3MzalQ2Yk5qcWZBdUllQXJfU2dJMzdrRHRBVnpGY19kaUxz?oc=5",
@@ -75,25 +37,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b5d8cfd311f34e9b": {
-   "title": "Binance Arbitrum DAO Recovery December 2026: $20.51M Reported - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZLUZjaThBTDhVUG1zMTVUbmJjNUV1bTUwUnpWcFhnamZRWmFTYl9iSzNfR08xRHBxVlI0SmZTbXFjUWxsSTlWcnhTVTJmUS00ZG1hWUVmeW1UUWhzUTFzbnhWeF90S0xEaGFEZzBjTTR3N1VsM2RnN1BCcVBuZw?oc=5",
-   "summary": "Binance Arbitrum DAO Recovery December 2026: $20.51M Reported CoinGabbar",
-   "published": 1797916440,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797917480,
-   "id": "b5d8cfd311f34e9b",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -499,27 +442,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c57300d3f79a0426": {
-   "title": "Bitcoin Dominance Posts Lowest Weekly Close Since July 2024, but Altcoins Remain Down - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbUJzZHRabFVIWmh1WFI5WVdQWHhrMUVOdGNZVkhCcXdScWxFUDZfN3lNbzl3QVl2MFdNeGxTVGtTSDltUzhUcmRaM2RzSk1hNV8zSDg0aGQ3RHFiZXJVNE1ERFhqSHk5VjVHdV9SUk9JbzNzd21OTDFGMTRGSkZfMWVNdDY2OXhYLWxCcEtrQ0oyeHdDNHV5TlFaTWIzam5vWlpudktsSEpCRTFwSmY1U0pyVmREdVFMSlRnUmZScFVHbWNKQzdQTzVYTUlYbF83bVRjMXBvZkt3d09LU2dIMg?oc=5",
-   "summary": "Bitcoin Dominance Posts Lowest Weekly Close Since July 2024, but Altcoins Remain Down TradingView",
-   "published": 1797916740,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797921084,
-   "id": "c57300d3f79a0426",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8ffbac9f9692102f": {
    "title": "Crypto speculation is growing up, not dying, executives tell Coinbase's Armstrong - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZkZNS2ZGTTBnR2oxdWZXQ3Jzb0swbFpfUHhWeFprYzdQRGtBb0RRdldQcE1CeERpeXBnYnVra05pVVliZ0lqRWx2emMydU5lWHdMT29iSXhtZ0xPWm1iNjdzbUhSTThIbUZXb09Zc3pmYkxCdEgzbEFFdF95WFFva1VTWDFuOUs3QnNWc2V1SndHcmhUeWRVT3RhUnJmeTNSanZWZFFrUm9xeWF4SXF5TWtFYXIxQi1mWGdNcThUZzByUlhab0hvMmk0Z3J4SFNBWjJVSHB6MGZpN0EwZ1E?oc=5",
@@ -615,27 +537,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b112c8e9be35a8c6": {
-   "title": "U.S. Spot Ether ETFs Draw $26.6 Million, Marking Third Straight Session of Net Inflows - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EeUJLdzZ2TW9pb0Y2WC1OTlA2MTc1dnVUbTMwZEZQMGRlYUZmbVNyQ2p4OW5ENUtoMF9DcWx1S002RlRZNWJYWXVWRXpuOTBrYmN1MQ?oc=5",
-   "summary": "U.S. Spot Ether ETFs Draw $26.6 Million, Marking Third Straight Session of Net Inflows bloomingbit",
-   "published": 1797916551,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797921674,
-   "id": "b112c8e9be35a8c6",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -940,25 +841,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "43cefdd448495528": {
-   "title": "1 BNB to AI - Binance Coin to alien inu Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QRlQ4T0pNYzZCc1d0UktRVWV0b3dOcllUUV9UcnlFZkZlUEd3Vm5MdUZHNnhsY1RYcEx2eXhqcXJyaEYtWnE1VVkteDZsNlcxSDhXSVZQd3R4ZnJRb285ZmRma0M3ZlJQTDMxUTBB?oc=5",
-   "summary": "1 BNB to AI - Binance Coin to alien inu Live Exchange Rate Bleap",
-   "published": 1797916508,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797922903,
-   "id": "43cefdd448495528",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "b9f7f051ca552124": {
    "title": "Crypto ETF News: Bitcoin Funds Shed $216M as Ether ETFs Gain on Dec 21 - CoinGabbar",
@@ -35197,7 +35079,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "62e77e606bab2f4a": {
    "title": "Cohere Closes Aleph Alpha Deal in Sovereign AI Push",
@@ -50666,7 +50548,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1a642cd1a3b601ed": {
    "title": "Better AI Stock: Nvidia vs. Anthropic - The Motley Fool",
@@ -59844,6 +59726,57 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
+  },
+  "a51dbc92da1437a7": {
+   "title": "Crypto ETF Fees: Why Did a Smaller Fund Out-Earn a Giant? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWFFlWHkwTF9PS2tOMUJoeHFIbzhyZDcxM1pPejhnN053NExQdlRKWEJfMklnV2Y0bVNxUFduRjJudmRselhiRWVSUlBOMGhzOGU1Mmo1RF9OcFlWblM5RmNKdW1FdFFjZTBwWTYwYTJvRmowYjE0U2h5RDByYkVmLXVzVEtTNFk?oc=5",
+   "summary": "Crypto ETF Fees: Why Did a Smaller Fund Out-Earn a Giant? CoinGabbar",
+   "published": 1798089000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798089665,
+   "id": "a51dbc92da1437a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6be3c192a526a55": {
+   "title": "Treasury gives state stablecoin issuers 12-month safe harbor for parity - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHlZSG51eGg3X0hyT1JxVVJrYjhWYVI4NG1UQW1ueUV3SjRWb3FOV25ob2dDd0dyZUM1aXJIVG1zQ3l3aFBNZ0Jvb0tHN2tkXzJKQ1NONGhKZ2pPVXV4M29LTk1QT0ZaUVpGRUV2d2xsX0xVX3lBTFlFRFF6SXczNDJZQUp2dHpFNUU5NHoxb2VFaklwalpGUUZ4NktXVmlYdnVBSg?oc=5",
+   "summary": "Treasury gives state stablecoin issuers 12-month safe harbor for parity Cryptopolitan",
+   "published": 1798088847,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798089665,
+   "id": "f6be3c192a526a55",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4c6e083ee2196df7": {
+   "title": "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026 - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSHJmSWNFRFl0R2lTODJEcjNJb1cySTlJSno4aWRrUHYyRnlKYTlkRmJoYThWRi1ldXZTRmF1ZnF2U083TWNIbVJGQzAtRTVHWGJxOFNTWl9sWlVielBkVDRWc3RodmJTdWVGSGNfVVhsWHI4VGMxSUVDZUlMRTBDVGszVmpaQWRZMUg1UmZBd1NsVHVDS1E2ZHE4U25TVHFxcGtvODc3aEpaVVdKWHNybnFoajJvZ25Xc245M1Fn?oc=5",
+   "summary": "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026 Stocktwits",
+   "published": 1798089180,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798089665,
+   "id": "4c6e083ee2196df7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
