@@ -1,79 +1,5 @@
 {
  "articles": {
-  "87e62312e6822ac0": {
-   "title": "SAP Enters Exclusive Talks to Buy AI Startup Pigment",
-   "link": "https://thedefiant.io/frontier/ai/sap-enters-exclusive-talks-to-buy-ai-startup-pigment",
-   "summary": "SAP plans to link Pigment’s forecasting tools to its Joule AI assistant. CNBC reported a $3 billion price, citing an unnamed source.",
-   "published": 1797927431,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797927666,
-   "id": "87e62312e6822ac0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0b832e9138eaa9ac": {
-   "title": "OpenRouter Uses Decoy Credentials to Catch Prompt Leaks",
-   "link": "https://thedefiant.io/frontier/ai/openrouter-uses-decoy-credentials-to-catch-prompt-leaks",
-   "summary": "The AI router says its tests cover 1,436 endpoints across 88 providers and that it will remove providers caught keeping and later using prompts.",
-   "published": 1797927137,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797927666,
-   "id": "0b832e9138eaa9ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6c2da08131115f82": {
-   "title": "Bitcoin Exchange Inflows Fell 58% Last Christmas but the Network Got Busier",
-   "link": "https://bitcoinist.com/bitcoin-exchange-inflows-christmas/",
-   "summary": "Bitcoin miners confirmed 26,226 more transactions than usual last Christmas. Two sets of exchange records help explain why deposits went the other way.",
-   "published": 1797927352,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1797927666,
-   "id": "6c2da08131115f82",
-   "score": 0.537,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "92d0fab43d021053": {
-   "title": "1 XRP to KID OWNER - Ripple to Little Shareholder Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tTHkxaUFSbXZYckppR3ZqS3RmYmtuM2Q0NE0zZ3pqRno1Mld5MU1WZ1hxX0tKSmNqOGVqUmxxQVAtakY4dDVPWWRJcTRLa24tcE1wN1BZVUlJdXRQT294cGpHdExTSmk2TDNnOXE4QTdMTHFPeVJjTE5mUQ?oc=5",
-   "summary": "1 XRP to KID OWNER - Ripple to Little Shareholder Live Exchange Rate Bleap",
-   "published": 1797927563,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797927666,
-   "id": "92d0fab43d021053",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "0834935df1121880": {
    "title": "1 ETH to XUEQIU - Ethereum to 滚雪球 Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkb0lMVnlEMHVJWU4yR2dNSU0wUmF6dV9iN2hnXzJ3c040TFJMUFc5ZV9YNVZsTVlQODVHTUNjWkNFY0hPbk14a1A4NElzWWdjUW9MV0hMMjZ3NUMzYWc?oc=5",
@@ -92,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "8f1e8488f6b04a4a": {
-   "title": "Vietnam’s Sovico Group explores asset tokenization on Solana as SOL price slips 3.6% - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zbE1pdXVKQkJnVUVlVTJmOF8tQkRZcVVIUVB5ZDVRZlJfWVl1QXI1alBrV0ZBNFZaa3Z3Vy1pV0NXZ3l2WXpWY1VJY2g2bTZ0RHZWaG9XekxqR2xSaHBhdW43OTFrRVpkMlBxMHNjUVh2ZkZrUWc?oc=5",
-   "summary": "Vietnam’s Sovico Group explores asset tokenization on Solana as SOL price slips 3.6% Crypto News",
-   "published": 1797927554,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797928286,
-   "id": "8f1e8488f6b04a4a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "973e85f7c1ce4d32": {
    "title": "1 P27 to BNB - PROJECT 2027 to Binance Coin Live Exchange Rate - Bleap",
@@ -162,25 +69,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dbacc1cbc50d882f": {
-   "title": "Polkadot (DOT) Price Prediction: Weak spot tape, negative funding, and a $0.58 ceiling - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1BkTUZ1WG1waGhUZ3ZDdU90TXNJdjNHZmwwUk9QNlJsTXNoaks5Um5yZ0xQdUM4cFpLQ0RXSTJOWElLdHp3WGZYZnE1YkQyUHctdlhaUkRxMGZMRGh2WWZNQ1pLQkx1RXJMQnpxMHJrWE0wazR2SFVKLXc5ZW1JNDd4Q2hZQWZmdFYwWHltU2tnd2hnblNRQWFn?oc=5",
-   "summary": "Polkadot (DOT) Price Prediction: Weak spot tape, negative funding, and a $0.58 ceiling blockchain.news",
-   "published": 1797927120,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797928286,
-   "id": "dbacc1cbc50d882f",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -599,23 +487,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6d9bc703341ff913": {
-   "title": "Pumpfun App Referral Code 2027 \"get5\" – Key Platform Features Every New Pump.fun User Should Know - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQamU1ZV9fdk1sRHhXQjZNX2hPT203c2ZGeE1Nb1hoREhHeFV6TktLRUJSLWhNX3p6LUMxdVpRd1Q2cGdEUTI3ZDk4T1lpSlQwZWlITHdjM1dhUl9QdjRpSS1QdXBRcDZQVGRmWmYyNE53QW1La3NxY1F3S1ZZT0w2Znc3NC12SE1NMXluVE44QktGWFlLRjcxZkl3Qkh6WDI4YXI3cA?oc=5",
-   "summary": "Pumpfun App Referral Code 2027 \"get5\" – Key Platform Features Every New Pump.fun User Should Know Steady",
-   "published": 1797927131,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797930100,
-   "id": "6d9bc703341ff913",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4d56cb154ebb5dc8": {
    "title": "SOL Strategies Sells Another 70,000 SOL, Offloads 139,000 Over Five Days - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZZHd0TGU0T3d0bXRORDhkbFhhazVoeHpTT21PNTR4Yl9rc1doNy1kOXlja0hmWGZSb3FlRGtZR29zN0hnalk3bFNKYllaUWFZSHFlVA?oc=5",
@@ -632,23 +503,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c17ee1f475fc8830": {
-   "title": "Pumpfun App Referral Code 2027 \"get10\" – How to Register and Navigate the Pump.fun Platform - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDJOVnp0Zm1KVzFXaDRMOVlEeEU1cnN5VUhUejB2WHRwazN5NEtWQzA5YkJWMEpPaXFmMXVwbnVxa0JtX2V6ZkZtNUlYTW1wZ2F3bEg1TU1nOGtEb0FJLVJxTUdFajJJODJ0RDFtSkNSNlY4a2lKbEh5aW1RNF9TWlYzZUVyaUJrOEtoV01uOGdpcmRYN3NTTVJDbWI5M3JWWXpHNA?oc=5",
-   "summary": "Pumpfun App Referral Code 2027 \"get10\" – How to Register and Navigate the Pump.fun Platform Steady",
-   "published": 1797927131,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797930100,
-   "id": "c17ee1f475fc8830",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -942,40 +796,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "cad44d9e5875c166": {
-   "title": "Pumpfun App Referral Code 2027 \"join100\" – How to Create Your Account and Start Using Pump.fun - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzhzbHkybno0WDhtSGtGdHFOcGxjdVE3WU85clRpekdFZ1dpSTFlanUtR3c1US1wdnVXMktrVUdTaUpZWncxbXJCeG8zS3RkZ0k3T2F6a1lOZF9kT1dBNV9jSWRaZHNfUlZMbG45YWVvdS1GNXNkQlB4U2l4M3FFREwxYVVXZlhNel9VTDVEbzBteU1USkF2dnFoWlJuRTloYXFYeQ?oc=5",
-   "summary": "Pumpfun App Referral Code 2027 \"join100\" – How to Create Your Account and Start Using Pump.fun Steady",
-   "published": 1797927131,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797931259,
-   "id": "cad44d9e5875c166",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9ea71962df20c45a": {
-   "title": "Pumpfun App Referral Code 2027 \"Gift100\" – How to Identify Trending Tokens and Analyze Market Activity - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ1dUdVFTY3M4b0lNNFZNdkRZX04zT3h6S2N2ekp2YW5DSUN3eVRBcW5rUXRqbVp0Z0FZS3czV0xNNlFuSS1yOGE3eEtGU1BybEFPcGRuS1dPcTl0MHAzQzZhTEhJaTlweDVBMFdQUGR0TnExcEwzcm9uMzZHMFRGY0RaZlZMbWVnTURXTXI0Nk0wOUdMNVNxQkRPZllGMkxlbGNXZA?oc=5",
-   "summary": "Pumpfun App Referral Code 2027 \"Gift100\" – How to Identify Trending Tokens and Analyze Market Activity Steady",
-   "published": 1797927131,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797931259,
-   "id": "9ea71962df20c45a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "698e6a5a0178b373": {
    "title": "XRP price at Dec 22, 2026 at 5am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUW9tc1VrdlJRT1JYNXBUR2xQTnN6Z1JZSXJBV3VSeVc2S2ZYRENESV9qT2lpclJFZmF3Q0FYQ0ZscGcwb3FEQUlqZ2R6cXc4bmNCMG9Ma1hXVFY3cm9NSy11RXFja1p0WVNmWUtuUXVlSzBwMUlPOXQyeE5Ud3Fxb2ZNWFNubVlaRVU2aUJyNDVGOXREVWxlVUdTdWN5Y1A4Vm9KSkYxSW9fN0l1OGc?oc=5",
@@ -1056,23 +876,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f0a03aa7782529d2": {
-   "title": "Pumpfun App Referral Code 2027 \"BEST100\" – Important Features and Tips for First-Time Users - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTRIc2hXdTEyRlFwcXdYSHhMdzNyUlh4aE9hRHpISy14SXpVS2hYYXl3SGdBSkk0aW5MekYySG1oRnJla01pZWRLSm0yakhHWmJZcWJnYzRSZDViUHFROG9kN0M0eWd3MVRqYVRNT3pNVmh3MkdMdDZHS3ZxZlQ2Q0NBdG1OWjRXaFBPbElFd3lNbGFPWU5nMFNlYjdPR1hPSllOMg?oc=5",
-   "summary": "Pumpfun App Referral Code 2027 \"BEST100\" – Important Features and Tips for First-Time Users Steady",
-   "published": 1797927131,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797931694,
-   "id": "f0a03aa7782529d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "a2fd0e6e37c4904f": {
    "title": "A Dogecoin bridge attack minted two septillion ... - Pluang",
@@ -1624,40 +1427,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7b643f5bad229942": {
-   "title": "Pumpfun App Referral Code 2027 \"NEW2027\" – Important Features and Tips for First-Time Users - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWxhM3pGY2pERjRRbHhBU2RybEQxSlYwMlBlbHZEQ2ViRUxUTHpyQkxtLVZRV0RyQU1jZjFFT1hWYUxLWlJTYzQ4b0UwSUdERVhKZHZxZTNNeUllQi1sSmZ6dHptLXlxSnZ2bm1UaDBpRWowZzFpN1dGbFUtWmtSODNBTXR2VnJGUzNHYXVEUGIyVFFfSnVWNk1YOGJLY0VXNkowYQ?oc=5",
-   "summary": "Pumpfun App Referral Code 2027 \"NEW2027\" – Important Features and Tips for First-Time Users Steady",
-   "published": 1797927131,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797933698,
-   "id": "7b643f5bad229942",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4c13be0c732c3bcc": {
-   "title": "Pumpfun App Referral Code 2027 \"Cashback100\" – Registration Steps and Essential Platform Information - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGdweGczZlhVZnVBV09MMzNMNzlQRXF5cjBGcEVTRHFIMGRQaklrYnQxRVZBNjd5QmxZVkYxMVF1dXI1UHRWZFFvRjJpR09LUUVRdGhpVmZiVFhRMXE5T3k5eWZhSlp1ZnA3LUZWWnVtaXB4VWtyRmhCM1daaVRfQXgwREJaaVltMWhCN0hKaWdFbnpmcWtLOGpTU3BXN05QX1ZXZQ?oc=5",
-   "summary": "Pumpfun App Referral Code 2027 \"Cashback100\" – Registration Steps and Essential Platform Information Steady",
-   "published": 1797927131,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797933698,
-   "id": "4c13be0c732c3bcc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -13722,25 +13491,6 @@
    ],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1ded5f7632f39926": {
-   "title": "Genesis’s Largest Creditor Sold 29,850 ETH in a Week: How Much Is Left? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYWNBWk1iWW5BSkVRcHB0ampuOUJpaEpQdmJHUU93eDZ3QjlqRGVMOG9FaVhKcEdDSzM4OHg3aGxIemVwbnFPWWo2M3Y1cDJzWWI4Y0ZfUXJDdUpwUmZRRWxnWHcxMm5NSk1hRGNMTkJaVHQ0c01wbUN0dTFSVS1HWFVTeHhTUDNKd0hoUnhBam9zNnJDNU9MeXJXX3dvUFlhaUZFOXA1Q21xZw?oc=5",
-   "summary": "Genesis’s Largest Creditor Sold 29,850 ETH in a Week: How Much Is Left? Koin Bülteni",
-   "published": 1797927148,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797962496,
-   "id": "1ded5f7632f39926",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -28426,7 +28176,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "886be4318cd915a6": {
    "title": "Nvidia’s Jensen Huang Just Pledged to Do This in the New Year. Here’s What It Could Mean for the Stock Price. - The Motley Fool",
@@ -45420,7 +45170,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bd8587a0fc1c37c0": {
    "title": "Houston vs Philadelphia: 4th Quarter Winner - Coinbase",
@@ -57929,7 +57679,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b35e3dde8266b904": {
    "title": "SOL Strategies sells 35% of its Solana holdings as debt pressures mount - Crypto News",
@@ -58461,7 +58211,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3d3916a3e1dc3da2": {
    "title": "U.S. Spot Ethereum ETFs Post Second Straight Day of Net Outflows; 62 Billion Won Withdrawn from BlackRock's ETHA - BigGo Finance",
@@ -58653,6 +58403,243 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "640fd7ead7726a32": {
+   "title": "Singapore to Charge Megaspeed Over Alleged Criminal Proceeds",
+   "link": "https://thedefiant.io/frontier/regulation/singapore-to-charge-megaspeed-over-alleged-criminal-proceeds",
+   "summary": "The cloud computing company is due in court Dec. 28 on two counts under Singapore’s anti-money laundering law.",
+   "published": 1798099994,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798100460,
+   "id": "640fd7ead7726a32",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fbb752291fbd2c15": {
+   "title": "Smarter Web Company dips into the bitcoin market - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFFOc0o5UWpSenBnYjM5SVlUWnhnMG9Gdkt0XzdqbnBydlRaNXZwSWgwWkhfdlRHM2tURVJOX29FOHJUSWlIRnl5aXFjR1pwaTNnLVA3RzZpMlZDc3NNUnNXeFUzU3lGd2QxRURSYnJTendhYWRMaFFOOUl2OWh4a3dxU1JJM3FFUU1ydg?oc=5",
+   "summary": "Smarter Web Company dips into the bitcoin market Yahoo Finance UK",
+   "published": 1798098900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798100460,
+   "id": "fbb752291fbd2c15",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f934896635fd0c82": {
+   "title": "Anthropic (ANT) Jumps 11%: How It Sparked Bitcoin Fears and Fueled a 25% Zcash Rally - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzQ1Wm5UVEtpYXpKZlZTMXcycXVLLUhfNHZXNzZSdGMzdHlMN3dhdWlFV0J3eno5TUhGM0RiTl80X0U3cGdNeE1mVzBIOW52anJQWHpROUswNS1mZ1AwREJWX2RhTFJZSkRGWjRlOEMxY1pLSUNiMHR1YkpfRGtvQ2JmenRnQ2dZWXNfQTZ4SG1HRU0wOHVQM1BORUx3X0V5U3puaWRSaHV3Rkk0Q1E?oc=5",
+   "summary": "Anthropic (ANT) Jumps 11%: How It Sparked Bitcoin Fears and Fueled a 25% Zcash Rally Moomoo",
+   "published": 1798094601,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798100460,
+   "id": "f934896635fd0c82",
+   "score": 0.947,
+   "words": [
+    "jumps",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bccd306544994804": {
+   "title": "Here’s Why the Bitcoin Price Failed to Break Above $50,000 Despite Improving Quantum Security Metrics - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR1IzNFdzcnRUcUxoVlRkUFRzYTVHVGVUZ093OWZNaDlPcmYybmFHMWVfNjNxN0h4eGZJY1otWjI2YTRHMDE3Q1ZXWElNT2ZPeFRxZFY3bXJyZzN6d3hvX0RtUmhTQWMtODBERTViRVZ2VFlWd0c0VXVzT0M2VFBZajU1d2VmNVBqZlVXNDFLY3F1SElNWGJkN0tDTG40YTJ1VjBvSXRUNndnZ1NBWU5oVEpzZ3RFUEFzNUNpNjlubDNqU0w0ZnZldVg5MTk5dnVieVHSAdcBQVVfeXFMT2tScExFSEZCRXlNMktNeUdTcGhORkcyODNLUk84WDgzSEprVmFrbGFsWGdXQzFkZk5Ibm82ZGk5M3FIcWhXWUJnOTJ6RzNlNzRGWlJiWVdNejk2MjljQUJDeXhLUTRtbUE3VG1WRFF6UmNhWm1qazFqbGlkY2RUd2htU0ZlXzYxUlJmMXR4VUV6OWktNmRqbUdodVIxRS1lWVZZNlF5LTVpcGZoMXBKOWZqb21LOE9DZzJMcXBIcWJPeDBFUUVpVnFHeDE1STVzU1ZnVkZ1UGc?oc=5",
+   "summary": "Here’s Why the Bitcoin Price Failed to Break Above $50,000 Despite Improving Quantum Security Metrics Coinpedia",
+   "published": 1798099911,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798100460,
+   "id": "bccd306544994804",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "990df6327d96fd41": {
+   "title": "Key facts: Strategy adds 1,500 Bitcoin, reaches 855,000; its eighth weekly buy was $68.3M - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPck82Rm9iOTZMTmwzQ216ZGttNnRLcWZVQkhUZU1GTXZVbXZWUE45NHFMdmxhSjJhVUZOZmdZcmhESldyelRDYmRQdXEwU1dPZmh3OXFWNnRabElXSlJvX0dhX0laOVY1SW01eENWNi1wbVBEYnhEZDY1ZTlSZXVrbGtGamlMU1k5STlRdVVrc1JJS2hPOGFuTVdidXFUZ2E2c21aYzk1X21NZ3kyb2JrQjhKNVRqbWprV043aTFPc1lFcEpmRzAtQ3VEQ0dNNWZBYWhXdTI4Nlh2SVlqWXNKRw?oc=5",
+   "summary": "Key facts: Strategy adds 1,500 Bitcoin, reaches 855,000; its eighth weekly buy was $68.3M TradingView",
+   "published": 1798099200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798100460,
+   "id": "990df6327d96fd41",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b0d38c5415c1ef7": {
+   "title": "Ethereum supply hits record 122.33 million ETH as fee burns trail issuance - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWEFDWHRrQWpPMHVIZ0dPZ2QyNHBreEdobXRQNm1zcjlvRG1lY3pXTWdaN1djX3JfUk1DWUc5dHFlSk40SjQ4bURWY3BUdWViT0x1azFSV1I4ejVRamVTcEhPdG1YaGJDZG9XQUw1d054aV84eUxyVlp2Nk5zS1ZBbzZsYUdlSTR1QzJtRk5QTkxxYi1pU1g0OTlCbmRoYUxPMUJJ?oc=5",
+   "summary": "Ethereum supply hits record 122.33 million ETH as fee burns trail issuance PrimeXBT",
+   "published": 1798099358,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798100460,
+   "id": "4b0d38c5415c1ef7",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "26a1da3e999f39fe": {
+   "title": "Key facts: BMNR discloses Lee's $188.08M pay; alliance helps upgrade Ethereum validators - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTkoyZUxCS0FtY2tuLUdKSS1hQ0IyMllENmxxckdwS21SandiV1lIcFJYbHF2U05iUDh1QjZtYkFIM04yUEdobEtkSEhRWXZMZlV4aDZxR043NHNFcVRzNGR2aDN2MTl6ZTZ2S2toYS1yTXo0MzFrUW9VQ0phYVdacXRLMHlwSThxdU5fdzd4U0tfM0ctVC0wdENqakZtRkFvSURMN3F3UFVKQW01eFVIUmxYVUlYRTRzYk5ydmZYU0NhWGI2MjdXdThUZzBMcW1zUVRzUFRkck55YmFFY0VBWA?oc=5",
+   "summary": "Key facts: BMNR discloses Lee's $188.08M pay; alliance helps upgrade Ethereum validators TradingView",
+   "published": 1798099200,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798100460,
+   "id": "26a1da3e999f39fe",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f95997a2d9cc34c": {
+   "title": "Ethereum developers add an attester slashing pause to the Glamsterdam upgrade - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWlsa1lXYnZPUnkyWXNwdFVJUm9RcVRqdEZHSHloMmwzX0dmU1hKdVd1MVBVV1l3Szl1bVNLRU1rYldDR3NFWmVFQldGNXhzUzJXZE1UTkZwa0dFSGpfU19HcVI4T3RJbFl5eTBlaE5lQUp4RTkyQWExUDhzOVpISXU4QU82QnhyRmY3aWl5Z2VmVjZxUUJMSEplLVpjcDE4OFNLUUlUVQ?oc=5",
+   "summary": "Ethereum developers add an attester slashing pause to the Glamsterdam upgrade PrimeXBT",
+   "published": 1798099357,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798100460,
+   "id": "4f95997a2d9cc34c",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c76ffae0ae5600c": {
+   "title": "Russia's Sberbank Launches Ruble Trading of Bitcoin, Ethereum in App - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HanltSEcxSFhOU2M0UnM3SnlxZ0RTOThleEQzX0lmaUI1SllaX0ZaVjdNdWpITTVDekZ5NjBDUXlHLTB0R3lSYzlMd2I3MWxSU25GUjdzVy1BTUpPUldNTmpydVpmeU5Mb1dhb09lOG92LWcxQ2c?oc=5",
+   "summary": "Russia's Sberbank Launches Ruble Trading of Bitcoin, Ethereum in App BigGo Finance",
+   "published": 1798099500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798100460,
+   "id": "1c76ffae0ae5600c",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "101c757b49069852": {
+   "title": "Ethereum Foundation Releases 'EthBench' AI Performance Benchmark, Scoring 17 Models - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkSXNvRTV2WHU3ZklDT1djMnBjcGxBN2FVZG9pMzVXbVVneEVnUGF4OVlFOWVzSlRiZ21tQ0RQNnpSRGtwN21RNy03b2VSS1V3cjluTFNlQkVhYUVaRWVKSEk2MHc5bUNweHJnWVZ3YVU3R3I5QkE?oc=5",
+   "summary": "Ethereum Foundation Releases 'EthBench' AI Performance Benchmark, Scoring 17 Models BigGo Finance",
+   "published": 1798099500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798100460,
+   "id": "101c757b49069852",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6688211e571ee9c": {
+   "title": "Naira Nears N1,400/$1 at Official Market - Business Post Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OaGdnV0pFRjg0WTBISV9zeXp0ZkFoX0pkcWwxOFVSa3dvWlJJLW4yYjFUWWFvQlI3YnpyLVdlc1FpRFVncV9Lc0hlVlpZTGFGamZLN0Z5YUtTZjJGMHJJQmw3TXAwck9IUENjQWlLZ0pwRHlYV1hlR2J4RQ?oc=5",
+   "summary": "Naira Nears N1,400/$1 at Official Market Business Post Nigeria",
+   "published": 1798100187,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798100460,
+   "id": "f6688211e571ee9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a7f33029d571109e": {
+   "title": "Markets decline in early trade amid rate hike fears by US Fed - bfsi.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0pjaEpoV2FUVzVvaHVONXRKRTRnaHhyM21KYkl3TmxjZE5ZRE1HZEs1Wkt5RnFHaWhhUDVyUzRSYTdSX0s3YzRRTS1LSGJDMU5HcWFHN1VBbXBLSGU4THpDY3J0NnFsLXI3LVE0SHpIVV8zOTl1aElXWmRXRTZkdHRZSDAzVEducExvS2VvTGhLX0FVQ1BaOGRFVER3Y3MxRlJXSno3WVpGY1hOX1VGQ1VtaHF0c0NFUnBQWWRma9IBxAFBVV95cUxOcGstZlh5ZUxqT3p5SkxLVldtQ1lHeWh1a2lNLTJHbTRCWVA5QUFjZXlROFhZMUZhanpuRVh0a2hxZzZ3TXJ5MnhzMzQ5eDZubkkzX3loTHpzZUtPM05Pc1BtSmVHbFJfdFhveWZXdTZOVDd1YzJuaWRUYUNkZ0l2UXFvdm5ZdmFmM1JWTHZuaEkycUVOUkZfYXk1elZ5QUlxRGtDdmFySl9FRExjTlF2NW9ZUlEtcmJaRFhYZVZKY3JDZlk3?oc=5",
+   "summary": "Markets decline in early trade amid rate hike fears by US Fed bfsi.economictimes.indiatimes.com",
+   "published": 1798095495,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798100460,
+   "id": "a7f33029d571109e",
+   "score": -0.938,
+   "words": [
+    "decline",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
