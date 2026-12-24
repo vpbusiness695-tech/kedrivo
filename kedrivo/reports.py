@@ -98,6 +98,9 @@ def suggestion(s, runner=None, auto=False):
     if runner:
         lines.append(f"🥈 Druhý nejlepší: {runner['coin']} {runner['direction']} se skóre {runner['quality']}"
                      + (f" – {e(', '.join(runner['failed'][:2]))}" if runner["failed"] else ""))
+    # v6.1: hodinové návrhy jsou podle zpětného testu po nákladech zhruba na nule → jen jako informace
+    lines.append("ℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, "
+                 "ne jako signál k obchodu.</i>")
     lines.append("<i>Jen návrh, ne investiční doporučení.</i>")
     return "\n".join(lines)
 

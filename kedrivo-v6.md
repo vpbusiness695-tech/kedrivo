@@ -184,3 +184,20 @@ Nová kniha `papir_denni` (`data/papir_denni.json`, deník `data/denik_papir_den
 - vstup hned za aktuální cenu (= otevření dne), úrovně posunuté o rozdíl jako ve zpětném testu; časový stop 10 dní;
   stop-loss a cíle hlídá běžná kontrola obchodů každých 10 minut (naživo přesněji než denní svíčka ve zpětném testu);
 - vlastní limity a kalibrace dávkování (z vlastních obchodů); tobě se nic nenavrhuje, Telegram jen hlásí 🆕 otevření.
+
+## Doplněk 24. 12. 2026: v6.1 – korelace na denním účtu
+Naživo našel denní účet většinu dní 4–10 platných návrhů, ale otevřel jen 6 obchodů za 2,5 týdne. Příčina: všechny
+návrhy šly stejným směrem a pravidlo korelace (každý další obchod stejným směrem × 0,5) je po 3 otevřených zmenšilo pod
+25 % normální velikosti. Zpětný test denního grafu (12 měsíců OKX do 18. 12. 2026, vývoj 8 / ověření 4 měsíce):
+
+| Varianta | Vývoj | Ověření | Ověření: propad | Rok |
+|---|---|---|---|---|
+| teď: korelace 0,5 | 87 obch., −276 $ | 47 obch., +101 $ | 8,2 % | −165 $ |
+| korelace 0,7 | 88 obch., −115 $ | 58 obch., +465 $ | 7,2 % | +323 $ |
+| korelace 1,0 (vypnuto) | 51 obch., +21 $ | 35 obch., +623 $ | 11,0 % | +614 $ |
+| celkové riziko 6 % (korelace 0,5) | – | 48 obch., +119 $ | 8,2 % | −179 $ |
+
+Zvoleno **0,7**: zlepšuje vývoj i ověření, propad se nezhoršuje a pravidlo korelace dál chrání před tím, aby všechny
+obchody stály na jedné sázce. 1,0 vychází v dolarech výš, ale s větším propadem a pravidlo by úplně zrušilo. Vyšší
+celkové riziko nepomohlo – brzdou byla korelace, ne limit 4 %. Hodinové účty se nemění (`CORRELATED_SIZE_FACTOR` 0,5).
+Pozor: varianty se vybíraly i podle ověřovacích dat, výsledky jsou proto optimistické; rozhoduje živý účet.

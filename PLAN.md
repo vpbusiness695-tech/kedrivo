@@ -109,6 +109,7 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 ## 4. Změny pravidel (záznam)
 | Datum | Změna | Proč | Na základě |
 |---|---|---|---|
+| 24. 12. 2026 | **v6.1** – jen „Papír – denní graf“: další obchod stejným směrem 70 % velikosti (dřív 50 %); hodinové návrhy v Telegramu s upozorněním „jen informace“ | denní účet kvůli korelaci skoro neotevíral obchody (9 platných návrhů denně, 0 otevřených); hodinové návrhy po nákladech nevydělávají | zpětný test denního grafu: vývoj −115 $ místo −276 $, ověření +465 $ místo +101 $, propad 7,2 % místo 8,2 % |
 | 30. 11. 2026 | Korelace (½ velikost), celkové riziko max 2 %, přísnější zprávy, 10 mincí | BTC a ETH short současně = dvojnásobné riziko; návrhy stály na slabých zprávách | rozbor prvních 3 h provozu |
 | 30. 11. 2026 | Riziko na obchod 2 % (z 1 %), denní limit 6 %, týdenní 12 %, celkové riziko 4 %, hodnota pozic 3 × kapitál | moje rozhodnutí: vyšší riziko na obchod | – |
 | 30. 11. 2026 | **v6.0** – pravidla A1–A4 přidána vypnutá (stín + zpětný test), váhy zdrojů zpráv, ztrátové hodiny jen pro můj účet, riziko krachu, srovnání s BTC, deník rozhodnutí | lepší rozhodování na základě dat | `kedrivo-v6.md` |
