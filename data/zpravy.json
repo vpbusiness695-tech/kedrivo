@@ -1,65 +1,5 @@
 {
  "articles": {
-  "253a8d2a0b6f88e5": {
-   "title": "Coinbase, BNY And Kraken Join Bitmine Alliance On Quantum-safe Ethereum - Quantum Zeitgeist",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlU5ZElpN2JGR3RTcjA4UDhuQVlLeTgzTnV2aWVuMkYxek40T01SZWdRYUREMzE0YU1kSFZObHNPOHhqcEx2eHdkWExIb0FnTVM4THJ0Q3gtbFlodUVPTndVNHh0czIzeG1ibTF0RzMxSDRYcU9ScHc4VXZpQkdxaA?oc=5",
-   "summary": "Coinbase, BNY And Kraken Join Bitmine Alliance On Quantum-safe Ethereum Quantum Zeitgeist",
-   "published": 1797961813,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797961875,
-   "id": "253a8d2a0b6f88e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c84f9bc343bc377b": {
-   "title": "Ethereum Price Forecast — ETH-USD ($1,477) $1,698 Upside Target on Third ETF Inflow and Bitmine Buying Halt - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnVOWUZPXzROVV9zaFJCSlJEZVk0cnJ3anM0ZmpkU2oxSnV4SkgyWm0xZS12amhHQmV6Q0RCdlIweVRRSkpVenFWR2ppTTBmaFRrTm9LTVltR2VvQlJGSUp6VXk5b1NQODJiM1owTC13V00xeGFBREx6UmlvelA2S1BPN2RlXzJybFFiR0wwVnJkRGgxWnVkLW4zWml1WGJmeHRzSV9HWmdJT3k2NWt2SXd3Qm4?oc=5",
-   "summary": "Ethereum Price Forecast — ETH-USD ($1,477) $1,698 Upside Target on Third ETF Inflow and Bitmine Buying Halt TradingNEWS",
-   "published": 1797961492,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797961875,
-   "id": "c84f9bc343bc377b",
-   "score": -0.291,
-   "words": [
-    "halt",
-    "inflow"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d9c0bd61244eb780": {
-   "title": "What Is Transient Storage in Ethereum? How Temporary Data Works in Smart Contracts - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNV0FNdlJaMEoyX1hsVjNFWGFHYk9nSTNTZnlhTTJJM0Y5cjVkRGRpbmprXzBfMHNhMFJ1enVkem11bHBCQ2JhejNHa0JtRFZibUx6blFiTUVySEp2a0ltQjNUMGxvMlBnN3dJVjRVZjE?oc=5",
-   "summary": "What Is Transient Storage in Ethereum? How Temporary Data Works in Smart Contracts FinanceFeeds",
-   "published": 1797961664,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797961875,
-   "id": "d9c0bd61244eb780",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9f5e277a2fd0da1e": {
    "title": "Bybit extends KuCoin transfer restrictions beyond the EU",
    "link": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/",
@@ -73,23 +13,6 @@
    "words": [
     "sanctions"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "82a7137a51d14b4d": {
-   "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHpJM1U0bjVlZ1FLY3dEcDZTTnpaSE1uUTRJSmVkbjdSVUFaTWtPZ1RjOW5CVXJGcld6VWVrUW1Ld2ZrT0xvdDR3QVc5U2x4a0VpR3pEM19PNnJicXlVZjMxcHRWMm1tNnVYODJoeC1HQ2xOVkxkNnRTRFVBYVNOOGswWGFnWkZWRmpBbXhjVE5fVUFVWFJN?oc=5",
-   "summary": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns Yahoo Finance",
-   "published": 1797961553,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797962496,
-   "id": "82a7137a51d14b4d",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -145,44 +68,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "70bbb4555658e117": {
-   "title": "Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks - Finance Magnates",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcTdWZ3BncEpnLW9GRFY2MVg2VThhUWtoZDdNckVjZnJLYmpoU25HTFpXT1hlRlh0cV9OaEhHMnZHMkR3OUtSX0dWS1R2Qk95X2lLa3RWN1FMTU1QQzdFS2pCa3Atd1JReTdWZU9CdktJN2w3a1g3NUU3cVFDMFR0UzljbHBWeFRWNTB0SjNsbzhEVGM3OHdSTm5Sb0E0Sng0VnEweHdrS0ZuanJJUzg1dlVGTmd5RXNtMXQ1TEhjNmRkMV9vM25BOU5kbHBvWVlIWnJQd0FyZEFRUQ?oc=5",
-   "summary": "Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks Finance Magnates",
-   "published": 1797961380,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797963067,
-   "id": "70bbb4555658e117",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6bd7abb8149ebce6": {
-   "title": "Dogecoin price: Open Core proposal moves Dogecoin build environment to Qt5 and Python 3 - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZUY4bGZ4b1NrdHZscFJCMjF0MWZyeEctczJHT2NPS0tWRy03SERsS3Q0clpfOGVfUDFVM09kcWdaYkJPZGlMbi1ORm1YT2ZEejRtU3d5WVY1MC1LNWRwVmN6aXFNV2hvdWhoRl9WVzE2Q2pEMUFDTlVDUHVuSFJuUDlZTE40b2N4NFNFMVZmcTU1VXRjTUd1UlpSVUJ0NkdNQlpJck5YbEJBdkI5V2p3bVNVNVhNVjJuZFRDb2YzUldxRHNfcl8tdGxabTJIWHcwWm5SSVF1TDVSdUxpZ25NcEVB?oc=5",
-   "summary": "Dogecoin price: Open Core proposal moves Dogecoin build environment to Qt5 and Python 3 AD HOC NEWS",
-   "published": 1797961268,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797963067,
-   "id": "6bd7abb8149ebce6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -344,23 +229,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1fe6d1d8b1877b3b": {
-   "title": "Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWjBpSjdXZERycHJrajFhWHFiSmFTZEhneW9ibEZUdlMyTkpXTThhQUVEa05CN1FZUDI2VHd1MHpLckN0MEJGQ0ZXcWthd1Q4R0dERW1TRnFVaXVsWTFRUmM1aDdaZTk5Nl9DVjNFQ0FDTEZPTFlFRnFFRGd2UjAtT2dKRVJ3RWdDWEpuSFF6RDdZTGF5RWhHdWpmRE1UWGM?oc=5",
-   "summary": "Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules Yahoo Finance",
-   "published": 1797961533,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797963489,
-   "id": "1fe6d1d8b1877b3b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1990,23 +1858,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "99d61d9cb9002263": {
-   "title": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUXltVVdJVDR5aV9xX2VnRG1VRlJ0cDBveEo4OG9zMFU2RlZWcmRzcnZ3M1JMQTd2M1p4STUzMmxPNk55TnRidW1EM0h5cTUwaE1iUWg0dnN0Y3JzTlhoN0ZlMHdUMU15TzBmclRwbWdyc0Z1bi1tbEFHQk5XY0JuY19Hb2dGQ1dTcGRnRV9xZ3hQaFJuX3F5UEd5MG9XdFE5cFp0RkUyTzNLQThhc3RrblJiX2pacHRsZ2VVdDFtZ2EwNDNHRlNaTUVHeEUxNjhtY0V6NXRQZmprdTlCRVcwSzd2SWtHQUlfWWtBOVhrREsyNmpqejBfbW5UNEtEdHRYQlJfSw?oc=5",
-   "summary": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. The Globe and Mail",
-   "published": 1797961339,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797971477,
-   "id": "99d61d9cb9002263",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "1703d21d3710ab7c": {
    "title": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh - Castanet",
@@ -29715,7 +29566,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ecc8c4fc2835f253": {
    "title": "TRON Loses 1.9 Billion USDT and Still Collects $4.3 Million in Fees",
@@ -29856,7 +29707,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "adb92c68860423a5": {
    "title": "Treasury Sets Rules for State-Licensed Stablecoin Issuers",
@@ -30744,7 +30595,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2530888ac5319e20": {
    "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
@@ -39744,7 +39595,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ade5df0cf9ff8aac": {
    "title": "Nvidia Stock (NVDA) Rises 4.4% on Reports of SpaceX Order (Dec 23) - Gotrade",
@@ -46088,7 +45939,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a0dfb7a5476eb0d4": {
    "title": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027. - Barron's",
@@ -49424,7 +49275,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "afe0d1a6020059da": {
    "title": "Brad Gerstner Is Buying Nvidia and CoreWeave: “Too Cheap to Ignore” - Yahoo Finance",
@@ -50059,7 +49910,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "34bc430be03caae9": {
    "title": "Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT",
@@ -54450,7 +54301,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7a329b6dc75cb40b": {
    "title": "DOL 401(k) Crypto Rule Effective Feb. 16, 2027, Leaves Fund Choices To Plan Fiduciaries - OneBullEx",
@@ -54903,7 +54754,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7b8a0d67446a5407": {
    "title": "Atlanta Fed lowers Q4 GDPNow estimate to 0-handle territory (US10Y) - Seeking Alpha",
@@ -55073,7 +54924,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "22f799fce076532c": {
    "title": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgra - The Economic Times",
@@ -55090,7 +54941,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "df3a4ba9a7a6fee4": {
    "title": "Goldman Sachs Sees One Last Fed Hike, a Weaker Dollar and an S&P 500 at 8,700 - The Dark Side Of The Boom",
@@ -55224,7 +55075,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7004ef9f810f9531": {
    "title": "Cardano’s Dijkstra upgrade remains targeted for Q1 2027 as a constitutional amendment goes to a community vote. - Pluang",
@@ -55406,7 +55257,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "666210d8dbf8f1d5": {
    "title": "Robert Kiyosaki predicted $250,000 for Bitcoin in 2026 but sold 25 BTC. Why Did He Sell Despite His Bullish Prediction? - Yahoo Finance",
@@ -55943,7 +55794,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f35012aa0e1bbaa5": {
    "title": "Tether and USDC supply on Ethereum and Tron falls $18 billion in 2026 - Crypto Briefing",
@@ -56042,6 +55893,199 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "ecaf506c4e6af1df": {
+   "title": "Will bitcoin make the Christmas push back to $50K? - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdnFOa2h5RG12RjYtRHlBVzNvbUVZNGpMMFJpWmJ4cFotRENoUVNscGRCbEl1ZlZDWVBGb0RiX1gyVmtUdGlPLWo1TkliQVV0M1NaWWREYzdPQkJNRm1zM1VwTXBnV29tNVRCN1pnZzJQdk5ZdWF3Sm5mRnRQTzV5dnl4YkIxaUFu?oc=5",
+   "summary": "Will bitcoin make the Christmas push back to $50K? Yahoo! Finance Canada",
+   "published": 1798130036,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798134665,
+   "id": "ecaf506c4e6af1df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cfee3dce1eacd291": {
+   "title": "'You Could Buy a Whole Bitcoin?': Michael Saylor's Prediction for 2140 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ0FMaVpERTNIZTF5NTlNOTBxSnU1Z04xOFdhTnBBaEZxNUJ1RW9pSV9LM0JfYXlSTm1iZGdzQjQwQmM0RGQ5ZGxaWlJMenJ2M240cDhDb2xJSGV5QmREYXVwanp3WndhcTc0aXktVVoyemI3d3dDbTZGQm9QYVJJT1NVWWZVRURHTkJKWmdWdjliTmJHdVg4QVlkU2wxWTJiLWp4dDRmZ3lNeUZXdDFSQXp1UExrNVp5ZjZ6Mld0WFhwUQ?oc=5",
+   "summary": "'You Could Buy a Whole Bitcoin?': Michael Saylor's Prediction for 2140 TradingView",
+   "published": 1798125575,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798134665,
+   "id": "cfee3dce1eacd291",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9bc6851b1a3aeefe": {
+   "title": "Bitcoin Has Halvings, Ethereum Burns ETH, but How Does XRP Control Its Supply? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbTBUTEdxV09iY0FfQ2Z4SjI2Z3R2LWlwTGZVZkE0bDJDc192akVsSF9zbHBNcEZqcldoUDFFRzIwVHptZUZSRjhyX1dDZXRGSkFQU2hjSFFLbmN3WWpIbmZMN3gxZFN2Xzg4UTJFczBvdWhaVjNManFweTNjVXduQlVhZFJhMDVXZzBsVDRzS0lyVnh5RzZvTndhYjVoYVNxNl9FWmV3?oc=5",
+   "summary": "Bitcoin Has Halvings, Ethereum Burns ETH, but How Does XRP Control Its Supply? Coinpaper",
+   "published": 1798134174,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798134665,
+   "id": "9bc6851b1a3aeefe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "161e28c4c01b5024": {
+   "title": "Does Dogecoin Still Have a Future Without Elon Musk’s Help? We Asked Grok AI - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYVE0S05xSGVNUnBXcHVJejkxbndqR3hBekhRY0RxbmpBRjJENVdPckIxcHVMUmtBN2xWdGFVY2dWdVFWWWFDbFAxNWtaR2lLMW9iX0kxb1hBejNKcXhMWWtYZDlwNFByVkYwa0tqNWRWeEQ5SDl2MHFad01UTjNOSW8yYXdZeWFxcDJ2dDVPSXNneVdJSkNGeURPNGVEcTVlamdVLU5kSkYzUk1DUFdGZUNJQmFLZmM2V3kwZjFaLVNmYnQxOVg3T2RVQ0pGZw?oc=5",
+   "summary": "Does Dogecoin Still Have a Future Without Elon Musk’s Help? We Asked Grok AI 24/7 Wall St.",
+   "published": 1798134420,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798134665,
+   "id": "161e28c4c01b5024",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78f9d8a6e0ed117a": {
+   "title": "Convert 1 DOGE (Dogecoin) to BTC (Bitcoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NaDNBVDlUZDRoM25OTHpGZEp1aDk3MlIycnNXeUxxeHJaaW9md2t3bXYyaUVjMEFoNDBLcVJld1V5UU1Ud29UYmZWa3VFZHhzNFdjb2lKTzNqRUU?oc=5",
+   "summary": "Convert 1 DOGE (Dogecoin) to BTC (Bitcoin) Bybit",
+   "published": 1798070400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798134665,
+   "id": "78f9d8a6e0ed117a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3cfefbc955c8e3ef": {
+   "title": "Cardano Constitutional Committee Rejects Mesh's 600,000 ADA Treasury Bid Despite DRep Backing - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xRzhaS0tlTF9rdmRuRjdfZDJuUkVMREE3NWl4OVBtblJvbjdrdThJV1ZqWTA3THc4aWl5OE12bXg0XzdnS09kRzZrNmpydVY3dllqMkQ5dUpicUJxTGlxdkU0VlFuVXZKTjJBeks0Wld2ajBCUXc?oc=5",
+   "summary": "Cardano Constitutional Committee Rejects Mesh's 600,000 ADA Treasury Bid Despite DRep Backing BigGo Finance",
+   "published": 1798110315,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798134665,
+   "id": "3cfefbc955c8e3ef",
+   "score": -0.716,
+   "words": [
+    "rejects"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f5c474dd1f5ad0b": {
+   "title": "Cardano price Today at 11:15 am ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1neXM3Q21GYjRFS3RIb2ZkUWlaUXREMWQ1YnZsT1FVSUF5YllXRHFIdE5NaXVYUEExNGZWSWdGblhOelIxY2I5eDBab090emRtSHFRQ1BvR2J0MVNwbG85eWtiX1JFc0JqUmxVXzBDbEgza1Qtb0E?oc=5",
+   "summary": "Cardano price Today at 11:15 am ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1798128502,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798134665,
+   "id": "1f5c474dd1f5ad0b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "ae5ab99a90e62979": {
+   "title": "Convert 1 LTC (Litecoin) to EUR (EUR) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wdklJUktJN2JVZ01pbERNMzdJSk1qdmxZaTRKLWF1cE82UC1jdDNBUUxtZjlBNUZNaTB3Y3g1LVBFTDYtUm9mYzhmNmVVbW5FRXZ5b1JocWRmQQ?oc=5",
+   "summary": "Convert 1 LTC (Litecoin) to EUR (EUR) Bybit",
+   "published": 1798070400,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798134665,
+   "id": "ae5ab99a90e62979",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "fce3742b8efb44d0": {
+   "title": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgrade, governance concerns and China chip restrictions threaten investor confidence and future growth? - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOcTN6aVB0MmMwb1RzeHhVbHBBY1hQakFJZ2tqTURBY1VQNU10T3VidXJ3YWZYRS1FaFZ0TGRKYS1CX3FQS1h2djhEQU5wcVRvRmRnX3M4WjllbkJqS3EtRDNobWpLalRoOHNWQ2Z6SDdBa3hnODRpdDFKM0dmNUNSN1BIZTN4OC0tQXU4ZkJjSHNQMEN0dVpicE00WWppLUVJT3Jva213S3JNRjBEa3VRUURpVGlKWVJILTFVZ1VqTTRHb0Y0MFFNaDFTV2R3MThJRlVpeF9TSnN3WGctNzFMcnNmX1R2UF9rR0JLNUYxZ1dXU0FOb3lkMmhGOEptNGxKaUZfMmRiSzhhQmRRSVNUUy0zUkY5dGRwRDdwU3RJNUw0Xy1uRzBJc0FtMWxhLTRGN2hjbXB1RTBEVnpWVnB6UTJ3ME5BdHFmM3JDMWdIal8wYXlUSW9GYlZRRWRteThFSmVaN1ZHdWQwb1VfNk5Ybng5d3lFYjZXRU1fSEpSNmE4VDg?oc=5",
+   "summary": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgrade, governance concerns and China chip restrictions threaten investor confidence and future growth? The Economic Times",
+   "published": 1798130395,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798134665,
+   "id": "fce3742b8efb44d0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "eb4f85b4f94384fd": {
+   "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDl0RVd4azJla0wzbTNPN2FnVXZFN2ZTTzhneHMzRUxWbkZTc2NnN2lZQkJva0syemlEWHlKNXZQRElOcEhIaHktMW9yZ3VWQlByU0pqdTNMbWxWTGRzZmdiUVFJV1FsV3VBUkp3NTYydFg3dGF4czNPT0drcG9yUmVXZFRUdXo1cVNKeVJkN3FybHY4amE0ZEtHUWNac1M5V1d1NXBsTmtBNmFrV29VSy1wNFp5eUxxVGRMNlJUMUQ?oc=5",
+   "summary": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. Forex.com",
+   "published": 1798130723,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798134665,
+   "id": "eb4f85b4f94384fd",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

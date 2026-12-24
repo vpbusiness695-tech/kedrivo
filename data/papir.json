@@ -16,15 +16,15 @@
    "risk_usd": 20.38,
    "notional": 1570.11,
    "entry_ts": 1798127465,
-   "checked": 1798134066,
+   "checked": 1798134665,
    "reason": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,24 $ nad 50h průměrem 42,15 $; RSI 14: 52",
    "quality": 61,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 4.69,
-   "last_price": 42.4,
+   "unrealized": 4.32,
+   "last_price": 42.39,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 20.38,
    "notional": 1820.69,
    "entry_ts": 1798131694,
-   "checked": 1798134066,
+   "checked": 1798134665,
    "reason": "„Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT“; sentiment LINK +0,30 (8 zpráv za 24 h); trend: cena 7,990 $ nad 50h průměrem 7,770 $; RSI 14: 70",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.06,
-   "last_price": 8.009,
+   "unrealized": -1.05,
+   "last_price": 7.991,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -9204,14 +9204,14 @@
   ],
   [
    1798134066,
-   2045.61
+   2041.13
   ]
  ],
  "next_id": 116,
  "streak_reset": 1798036560,
  "pause_until": 1798122960,
  "equity_last": [
-  1798133481,
-  2042.55
+  1798134665,
+  2041.13
  ]
 }
