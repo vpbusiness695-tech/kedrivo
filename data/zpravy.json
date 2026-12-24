@@ -1,47 +1,5 @@
 {
  "articles": {
-  "a9b06271ed9cc022": {
-   "title": "Bitcoin, Ethereum developers accelerate post-quantum security plans - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzNfTkhnT1NpZHlaZl90eTJJRHBVM1Q4YmxkLVY1ZG5MZmNPSUU1YklLZ3hpcjM1U2NGUmtEZWtZcUN2R2pvVWxyMVZWNXBsZHg1MmZScWhZcFROcmZhVVFVWUcwbU1aSmtURlpTRi0yNUV3QnVCbm9fVkRWNk5kWnd0UVFCMzFkZnVtZFRZeld4R2Zsclp1QkdB?oc=5",
-   "summary": "Bitcoin, Ethereum developers accelerate post-quantum security plans Crypto Briefing",
-   "published": 1797898900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797899485,
-   "id": "a9b06271ed9cc022",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "40805418a925b2f6": {
-   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-   "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
-   "published": 1797899154,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797900088,
-   "id": "40805418a925b2f6",
-   "score": -0.848,
-   "words": [
-    "breach",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fbea7a9300277fd7": {
    "title": "A +2.85% Weekly Return Contrasts With AVAX's -3.98% Day in CMC Data - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qeFEwcGFQMlFBN2pvR1kyYklhcmRwNEdrbHFhZEhrS1dNRUVKQlk5VzFoM0lwTnNKUFNUQTdLRFBfaHFQSTdyVzU0Uy1NV01fdEh6WTFBUllWSllmeVlHdkRGNVplMENCUnNFMUhtWHk?oc=5",
@@ -60,23 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e4131e6a13bc9f84": {
-   "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGZfVzJUTFpaRkE5OHdBbXNUd29Hbzl2Yko0NWd4dWVaOVA0eHdHQ3daUWx2dG9Wc1NEVzlXMVNZWUM4TjMxMENOeXFXUFEwekdmMjI5UDVkOUMxX1hrQmJ4OXhmYjdEcmJDQ2JIckNuWE9MUEx1azN2aVN3Q0M0WC15QTg2UVQ5bHFNa0dwNHJ0ajJuSXUyZE43b2JEN0E3Y2Z0RUEtMnNPMHY5UVJMQXdtZFNSNS1k?oc=5",
-   "summary": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. The Motley Fool",
-   "published": 1797899400,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797900088,
-   "id": "e4131e6a13bc9f84",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "3c5d45cd01a8e025": {
    "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
@@ -419,25 +360,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "22f7c1919cde9923": {
-   "title": "Bank of Thailand likely to hold rates as widening gap with US fuels fears of a weaker baht and capital outflows - Nation Thailand",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FNlF2WjhXa3ZySEVkcTFCREpRUFdCaVdRc1ZUSnZMWEUxMjBDVEp4dEZ3M0lpc2VuOUVuYmozcTM1RnBHLTJOWkEwWFZTaHRSVl9qdXktMXpZbzd0TjlETVZrU21hclk?oc=5",
-   "summary": "Bank of Thailand likely to hold rates as widening gap with US fuels fears of a weaker baht and capital outflows Nation Thailand",
-   "published": 1797899280,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797902469,
-   "id": "22f7c1919cde9923",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6d0a838f9c16434b": {
    "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ - Bitcoin Magazine",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tTy1UV1RwelAwWFQ1Q3k4VEpVWkl0WUc1M2Eyb3hNLXVhRl9EYWtRRk9fRFZsazNtMDFucWVRRWh6LU9EUGU5UUNnajdpMG5Va2xBWjBEZWdZcHJoYVhDMk8yT085ZjJfOHF3RUFKRWZEOWZFYUo1WGdrR2hTcWM?oc=5",
@@ -755,25 +677,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9d23cef646d993b8": {
-   "title": "1 CTOLY to SOL - Classic Toly to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QSFFSVXFnSVJWYUo2S2xibnV3NVljdUZ2OVZMN2h0M1M4RVdNQVZtX1pVS0FZZFdRRXNWNl9WaG83cDM1TVRRQnh0RzUtaG0yMldYT3FIUVJxVkxH?oc=5",
-   "summary": "1 CTOLY to SOL - Classic Toly to Solana Live Exchange Rate Bleap",
-   "published": 1797899372,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797906683,
-   "id": "9d23cef646d993b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "2c21ac93286621d0": {
    "title": "Crypto Prices on Dec. 22: BTC Drops 3.25%, 币安人生 Rises 3.69% - IT타임스",
@@ -1691,25 +1594,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "85c2fc0c69eb58e8": {
-   "title": "Coinbase Says 92% of Stored Bitcoin Resists Quantum Attacks - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdk1tMHl3VzlQV3ZyaV9ibDhISU1jajVaeEc4cFFMLVl5Ylp2NGhGSWJXMEZsMzI5VXNkYWR1LU5CMmNBQ1kzLURCYmJVcV9qTzE2UFV6aWx6V2h2VVJJaUtZYllfVUFjaVFGT3d5LTkzNWFSVUt1M2JCVWV1YWtZLVdramJQNnFtcFRUTmc2c1B4eEFLcHlLNg?oc=5",
-   "summary": "Coinbase Says 92% of Stored Bitcoin Resists Quantum Attacks Bitcoin News",
-   "published": 1797899400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797914473,
-   "id": "85c2fc0c69eb58e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "99c89415bae75df6": {
    "title": "1 BNB to MEW - Binance Coin to mew Live Exchange Rate - Bleap",
@@ -8694,25 +8578,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "812e940a9bb38f10": {
-   "title": "1 BEACH to USDT - Solana Beach to Tether Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKQzRtdGhmMHF3Zm1JcWtiY3RhdnNKU2VzTmdIV1BTUm1lMVQ3bU0wZHRVTmdzM3dOVUNIakMtNmZEOXU0OUpSNjVmYWZPVXVJckxqMGstNnFCbUpEeFJKMk5wMUs4bUk?oc=5",
-   "summary": "1 BEACH to USDT - Solana Beach to Tether Live Exchange Rate Bleap",
-   "published": 1797898960,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797936670,
-   "id": "812e940a9bb38f10",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
   "d69ffe72332deb72": {
    "title": "1 BNB to KID OWNER - Binance Coin to Little Shareholder Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GQWgxNXY4RzB1SExiV1RoeXJmdnJ5TzRDWTlkTTJ0SDhEVjNvWHcxS0o3MmN6VjhMRUd6SE5LeVU0ai12dXVFTW1fY2t0TzM0X1k1NnlINDhRVURlSmExNGxR?oc=5",
@@ -10904,26 +10769,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "141af2705c9a4356": {
-   "title": "1 BEACH to XRP - Solana Beach to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UbXExS1hXSlhxN3R1N3V3MDd0UUxRa0Q5ek5aQVd3NkZKN2F1UFB0UmdXbnJROTM0NkdGYlZqWGEyLVpQNmsyY1o1VnlBbkxzWXRHVWYyU1hXa2dfVVBJV0ZsbTBVZw?oc=5",
-   "summary": "1 BEACH to XRP - Solana Beach to Ripple Live Exchange Rate Bleap",
-   "published": 1797898996,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797940891,
-   "id": "141af2705c9a4356",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "e73b002d944bd14c": {
    "title": "1 PUMPMAS to BNB - Pump.Mas to Binance Coin Live Exchange Rate - Bleap",
@@ -13467,27 +13312,6 @@
    "id": "944567b8110bbc01",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "05143352b8a6cdd1": {
-   "title": "How Much Could US$1,000 in Dogecoin and Shiba Inu Be Worth if Prices Rebound in 2027? - Analytics Insight",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZTloS0FocU5xVTd3MS1jRTROSER0a19Za0RiY0ZEc0VXY2t3eFVoa2VTdzZRU0ZBY3FTbjB0cDM0Q19SSm5lLWloM085aXRfUWlGQXpkQUdidEdFU3IwbVZ0XzM3bHItTS15OFVyZ1R6dHB0aV9CWEw4dlg2MjFoaUlrVWtjdTRLU1Y2QmtjS3prOE1vVWdQSnkxanlFcWNMSFlBZzNMRlpBXzFsMUk1UDZHSjQteks1WmpfYnNtUzQ1X03SAdABQVVfeXFMTkx2dUhjX2pBVTNZdVRIcWFBVGlBVDFvSUt6bFV1WEFsWm0tazJPbmxGa19FZzVVUnVPaFhrS3pvaUNVS1dVazNyd3g0Y2xEZmhMdWhWM0E3U0xrM0IxWlJBQm9MRnlDbE51U2pFYmVlSGV3aHdXa2lvMXdFZ09zM2IxbWFEd1RBckZ1ZU5NU2xWYmVmdzM1WFRTcG1FbnNIcjloZl9BUmJ4dU9LMkhhQjVZcEJya3Z6ZkR4ZWtBcVBEZTRkVVhrbzRoOVdPYzNtZg?oc=5",
-   "summary": "How Much Could US$1,000 in Dogecoin and Shiba Inu Be Worth if Prices Rebound in 2027? Analytics Insight",
-   "published": 1797899400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797946286,
-   "id": "05143352b8a6cdd1",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
    "coins": [
     "DOGE"
    ],
@@ -31788,7 +31612,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9c0354fa0bcbd08f": {
    "title": "Dogecoin Price Forecast: DOGE struggles for gains despite steady Korean demand - www.tmgm.com",
@@ -31809,7 +31633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "da9c79b361e4bf51": {
    "title": "PEPE Whale Buy Draws Attention After Massive Binance Withdrawal - CoinGabbar",
@@ -60392,7 +60216,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "854234217da59754": {
    "title": "Ukraine Sets Crypto Rules And Profit Tax As Zelenskyy Signs Law - Mena FN",
@@ -60581,6 +60405,127 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "374df57ea3d4a4e2": {
+   "title": "5 unsettling ways AI could change privacy forever",
+   "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
+   "published": 1798071648,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798072283,
+   "id": "374df57ea3d4a4e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3b2b2e77c1ed6cb": {
+   "title": "OpenAI Adds a Sound Model to ChatGPT and Codex",
+   "link": "https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex",
+   "summary": "Paid users can generate layered audio from text. OpenAI says it screens both the request and the finished clip for policy violations.",
+   "published": 1798071954,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798072283,
+   "id": "b3b2b2e77c1ed6cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf4d03a9a8b1aa6a": {
+   "title": "How Many New Dogecoins Are Created Every Day? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NcWF0SzgtWExnT3pIQnpXUzcxa2Nfd2NRMk9mVGVIOWJZSl9fVDZNSUZScUhEQWpvRzF2TEFUV2trTHVMSzh4WlNndUNGX3VlbnUzSTRjV3o4Vzk5OTVnY1hzYVlJOWRaajYxaThjbkRZZVkwNzAxTWhQTWU?oc=5",
+   "summary": "How Many New Dogecoins Are Created Every Day? Coinpaper",
+   "published": 1798072061,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798072283,
+   "id": "cf4d03a9a8b1aa6a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34fb0c565fb2ee29": {
+   "title": "Dogecoin Price Forecast: DOGE struggles to gain despite steady Korean demand - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM2tEX2xDZTNsdHI5VHYxWVpOeDZDQVNLSUtTT3VFVzdfQmtnR0M4OVRsR20wODgzcG5HQTBhbjhpRENQVW10UjZtNmp3X2FyZW1nYVhQU3k3QXRyNzlHQ1lTaUc5X3dpTUtqM1A4S0dSVXNJb3MxdEtfWWNUWXBfbHUteE43MEJraFJnVERfc3N0LTFBbFFKQUxtcWt0NWNzZXZvMzRDR2p3ZUs0Q1lTQ2w3eEd6S3VaMkV5c0dEejhkV3A2cUNLWDVJdzE0ODJsQmc?oc=5",
+   "summary": "Dogecoin Price Forecast: DOGE struggles to gain despite steady Korean demand www.tmgm.com",
+   "published": 1798002460,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798072283,
+   "id": "34fb0c565fb2ee29",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b3960edc4f2f70df": {
+   "title": "US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hOU1XZ1JJdFpfcGFUeUlldU5BelVWTmFOQnp2WEMzejlJeDVTcFpnZGtNMUkwLWFfYnhqUzkxWlV4bXczaU1teTdSOHBuM3p4UnZ5SXo4QTJNNGx4OXZMSzU1cmJoYUtuTk95VWE5a09HS0J4?oc=5",
+   "summary": "US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act BeInCrypto",
+   "published": 1798035373,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798072283,
+   "id": "b3960edc4f2f70df",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46dac8799d7cf2b5": {
+   "title": "BSP, SEC tighten oversight of crypto-asset activities - Daily Tribune",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXg0TTVVSnoyTVJveEI4MWRUeC1oUVQtVlY2ZWRZY1c1djlZZ18yRW9oUWZuVHp6a1lzQkR2T1lKa3U1VEVLaW5LUlhjZWZ2Nm95ZnNNM3RpQlJqel8xTFkyamZmakV6MlRKc0d0VjBHdm4xZFZ0THVTMzlITFlrWWdUYjZNWUVkZFVVakphQQ?oc=5",
+   "summary": "BSP, SEC tighten oversight of crypto-asset activities Daily Tribune",
+   "published": 1798071283,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798072283,
+   "id": "46dac8799d7cf2b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d887fd8204c2c6c9": {
+   "title": "Zelenskyy Signs Ukraine Crypto Regulation Law - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SLUxHMmxvNWt6T25Vb3dGbDVSSzJiWlp2aUQ1M1BTYWt6WFlrRk5md09tTTByaGRObnkxU1YyWk83a3g5NWN5eVJkcURWbTBHQWZfaUc4T21nU0VzSjBxSQ?oc=5",
+   "summary": "Zelenskyy Signs Ukraine Crypto Regulation Law cwibc.co.id",
+   "published": 1798071033,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798072283,
+   "id": "d887fd8204c2c6c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
