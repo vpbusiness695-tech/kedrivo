@@ -16,15 +16,15 @@
    "risk_usd": 39.17,
    "notional": 3462.83,
    "entry_ts": 1798127465,
-   "checked": 1798133481,
+   "checked": 1798134066,
    "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One C“; sentiment DOGE +0,05 (15 zpráv za 24 h); trend: cena 0,0507 $ nad 50h průměrem 0,0497 $; RSI 14: 68",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -5.98,
-   "last_price": 0.05069,
+   "unrealized": 5.62,
+   "last_price": 0.05086,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -52,6 +52,58 @@
     }
    },
    "base_risk_usd": 39.17
+  },
+  {
+   "id": 102,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.81116,
+   "sl": 0.8020978958979769,
+   "sl_initial": 0.8020978958979769,
+   "tp1": 0.8247531561530347,
+   "tp2": 0.8292842082040462,
+   "tp": 0.8292842082040462,
+   "qty": 1921.7506465193826,
+   "qty_open": 1921.7506465193826,
+   "risk_usd": 19.59,
+   "notional": 1558.85,
+   "entry_ts": 1798134066,
+   "checked": 1798134066,
+   "reason": "„Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? - 24/7 Wal“; sentiment XRP +0,09 (22 zpráv za 24 h); trend: cena 0,8112 $ nad 50h průměrem 0,7834 $; RSI 14: 67",
+   "quality": 89,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.09,
+   "last_price": 0.81116,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? - 24/7 Wall St.",
+   "fees": 0.779424,
+   "slippage": 0.311769,
+   "funding": 0.0,
+   "funding_ts": 1798134066,
+   "trailing": false,
+   "atr": 0.006041402734682073,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.5 ATR"
+    }
+   },
+   "base_risk_usd": 19.59
   }
  ],
  "closed": [
@@ -7982,9 +8034,13 @@
   [
    1798130460,
    1952.55
+  ],
+  [
+   1798134066,
+   1963.06
   ]
  ],
- "next_id": 102,
+ "next_id": 103,
  "streak_reset": 1798035900,
  "pause_until": 1798122300,
  "equity_last": [

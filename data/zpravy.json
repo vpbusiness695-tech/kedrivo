@@ -1,45 +1,5 @@
 {
  "articles": {
-  "3cfefbc955c8e3ef": {
-   "title": "Cardano Constitutional Committee Rejects Mesh's 600,000 ADA Treasury Bid Despite DRep Backing - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xRzhaS0tlTF9rdmRuRjdfZDJuUkVMREE3NWl4OVBtblJvbjdrdThJV1ZqWTA3THc4aWl5OE12bXg0XzdnS09kRzZrNmpydVY3dllqMkQ5dUpicUJxTGlxdkU0VlFuVXZKTjJBeks0Wld2ajBCUXc?oc=5",
-   "summary": "Cardano Constitutional Committee Rejects Mesh's 600,000 ADA Treasury Bid Despite DRep Backing finance.biggo.com",
-   "published": 1797960900,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797961287,
-   "id": "3cfefbc955c8e3ef",
-   "score": -0.716,
-   "words": [
-    "rejects"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b936903fbcf35cec": {
-   "title": "Why Is Nvidia Stock Down Today? Shares Slide 5.1% as Congress Passes China Chip Export Curbs - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVlZRSjg5NzV4RGpfbVdjeURqellUdllRaGJfeXIxRkRMWGh2b0lURUVRd3ZLR2JIR290SjFhb3RGYVQ3WU5xT2I1N1RybEpCR2xuVmdLZmQwdmc2cUdxTE1fM0F6RzdSYlloa3FHVUtkamdyNzZpbGQ0OGNZZHpTdnUwQ2liSC1nRUQ5Y0tBRjJjbHFnbGlCbk1iM1JOeVA5REpManNBcHJhVS05N1lQcGpR?oc=5",
-   "summary": "Why Is Nvidia Stock Down Today? Shares Slide 5.1% as Congress Passes China Chip Export Curbs Around Prague",
-   "published": 1797960771,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797961287,
-   "id": "b936903fbcf35cec",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "253a8d2a0b6f88e5": {
    "title": "Coinbase, BNY And Kraken Join Bitmine Alliance On Quantum-safe Ethereum - Quantum Zeitgeist",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlU5ZElpN2JGR3RTcjA4UDhuQVlLeTgzTnV2aWVuMkYxek40T01SZWdRYUREMzE0YU1kSFZObHNPOHhqcEx2eHdkWExIb0FnTVM4THJ0Q3gtbFlodUVPTndVNHh0czIzeG1ibTF0RzMxSDRYcU9ScHc4VXZpQkdxaA?oc=5",
@@ -81,25 +41,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "761af42872aa340c": {
-   "title": "Project Eleven Says 80 Of The Top 100 Ethereum Tokens Have Exposed Admin Keys - Quantum Zeitgeist",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xaE9yb1NPX09qS3Z6ZTg2UGFLQ3BFNmQ2ZjJ3eVlUcjM1clRIM3U3djJuVmNtNkthc0lrZUg3OVI2SnAzejh5SGFwSnFKcGM0RG84eXAxNjN2d3ZTQmhaOWJxSmpwMnZTVkFGdHNPb0lwc2x2T1JObw?oc=5",
-   "summary": "Project Eleven Says 80 Of The Top 100 Ethereum Tokens Have Exposed Admin Keys Quantum Zeitgeist",
-   "published": 1797960879,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797961875,
-   "id": "761af42872aa340c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d9c0bd61244eb780": {
    "title": "What Is Transient Storage in Ethereum? How Temporary Data Works in Smart Contracts - FinanceFeeds",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNV0FNdlJaMEoyX1hsVjNFWGFHYk9nSTNTZnlhTTJJM0Y5cjVkRGRpbmprXzBfMHNhMFJ1enVkem11bHBCQ2JhejNHa0JtRFZibUx6blFiTUVySEp2a0ltQjNUMGxvMlBnN3dJVjRVZjE?oc=5",
@@ -119,25 +60,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "38d5c53c623343ed": {
-   "title": "Cardano vs. Stellar: Which Could Reach 50 Cents First? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWpYNW9MZWhSQ1FjczNxdF9PaDJHNzdUYmtHcWhUb3ltWFcwUHB6Q3V4QmVvZHVkZGQ1am9RNmNsS3p5dmVnVVhSOVB6RlhPVVlqbWw3djRFVDRHZXU0NTJvaGtFSjRYRm9TSEsxbW5JTzVYTldLTlVMTmprMlNEdWVMRFMtdkNlLV9Ydl9mNnE0Zl9JbFUxWTU3a2I1Yk5DeU5KWFhnbE9wTzBfcXRZ?oc=5",
-   "summary": "Cardano vs. Stellar: Which Could Reach 50 Cents First? 24/7 Wall St.",
-   "published": 1797961140,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797961875,
-   "id": "38d5c53c623343ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9f5e277a2fd0da1e": {
    "title": "Bybit extends KuCoin transfer restrictions beyond the EU",
    "link": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/",
@@ -151,23 +73,6 @@
    "words": [
     "sanctions"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3dbce3773eee3cbe": {
-   "title": "Jensen Huang says his ouster felt like getting 'hit by a bus' — and Nvidia now has an emergency succession plan - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEFteUV5Nl85SUc1SUJnOE55bVNXY3FTeng2alVBLXFJaGNIZjVPUktNQTc5djBuak56WUNWZk1YOG9FdmVZZ2I4LXFTVDVhN1ZWZ1p1UGZVUlJQcnlDeTN3NE9XMnNoVmlMbjgzNVpTSHktQzRtTjU5d3o5YlpfWW5US1BjR3VGTUhrV1kzYm8wclBNNVZmVEt2dHA?oc=5",
-   "summary": "Jensen Huang says his ouster felt like getting 'hit by a bus' — and Nvidia now has an emergency succession plan Business Insider",
-   "published": 1797961080,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797962496,
-   "id": "3dbce3773eee3cbe",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -366,40 +271,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "a0260b876170f9ae": {
-   "title": "4 Megacaps Cathie Wood Just Sold, and Why She Might Be Wrong - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajJIOC10QXo3Q0hVa2JMeG5WSFB1dE5mSEFVWnloQkdNQW5GMUdrMU1ndWFJbG1hVERJT3BZLWUxWjZPYS1hZGhSVVhqQ1A1UUxhZXFuVFBQX3pYWTJ2ZVdndUttVkZXcXBGM2dTb0MyZjlWQjN1V3htaHU1V3dZTHhiYlFHTnpKTVU4dHRtUlVMMEU0blJR?oc=5",
-   "summary": "4 Megacaps Cathie Wood Just Sold, and Why She Might Be Wrong Yahoo Finance",
-   "published": 1797961082,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797963067,
-   "id": "a0260b876170f9ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c3b51f7ecd0937b5": {
-   "title": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92SkNaZ2JOMkFSRG9OenotTTYwUzByVTM0bThENzVDdThRUkJ1dWRjMlVBUUlCaWRIeEpkb1h3ZDliTllGSDZGempFV1c3TE84VmpoOEFNLWlVRjFaWlUzR1B0VjRwSFhCdlVLXzRaZEhST3hpYXZhZm83UQ?oc=5",
-   "summary": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. AOL.com",
-   "published": 1797960782,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797963067,
-   "id": "c3b51f7ecd0937b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "9ebe29e68503eb5e": {
    "title": "Crypto firms join forces to protect Ethereum against quantum computing threats - A News",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYjhMMUZxX09Tam1DWFpva2tyWTM3ckM0RnNZMnhISVRWeGpFSnVhaVVaN0hZd1ZPTXdPZnRXRlpyT2hfWktHVzRpRVpmOWpibXdSVDhvUjZPUzJncGRvWDdRdDB5bnEyQlA5R180Y085enBnX1dDbUE4WkVlcVVfdDNsZGZSeld5RXJYZkZDemFsS3NNdll4ZkFFX3RUVUFHWGJDUHZhQmVYa0VkaE9jMDFRVW4yX1VpT0xj0gHAAUFVX3lxTE5kWWg4UU5ya3ZKSGxXd195eTBheVJQREtsRFFKSW1YNDZfN3FDVURfYV80Nkt0MFk1UHFzaHlUQTNXNGw3V3ltSThKQ29acTBJZG9XUmFRekJxcXNRcTNVOEx4TFlXUHFnSXdUSndHVFJzSVFUZlBEWGM0Rk8wSDJoS09iUUJIaldldEwzMnV5R3JvMGJTeDZnaldXZXBaVEo1VDVuNVM1MHVBQlRjYjhlcUxjWEdfXzVPRmhDemgzWg?oc=5",
@@ -562,23 +433,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3b72c1d3795e3ef1": {
-   "title": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSFQ2OER0WDJDVzZNOHpqd016TDRlVFZXZDZTOG04ZDhkVTdZSE5FS2V4aVE4RjF2N0tmTDUtUUl6MFFlb3RjOEtsQXFsUDlIWExrd3JTc3FRMjUtVXhUcDBNTjF3QXZiWFFKNW10VFd3N0ZJWGM2Q2dVbk9BVjM1d2tDalpMVUM0UEIwV1UxWV9lbm5La25sNk85RUR1V2JwN184QlJsX0loT2ZHaF83bUIwTl91bFVOZ3ExTXJDWjFYQTJDTDdhUjAwQ2lZd3lxQ0VfV0l1b0tlNU9fVGg4SWlsWDgtc2FiZERYY1pnUUVvRFNnOFNlUFdn?oc=5",
-   "summary": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do. The Globe and Mail",
-   "published": 1797961231,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797964289,
-   "id": "3b72c1d3795e3ef1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "c3e45ec41bf906a7": {
    "title": "Glassnode: Bitcoin Settles Into $41K-$51K Holiday Range - Bitbo",
@@ -28817,7 +28671,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b5cb9d547047f5e2": {
    "title": "Ethereum Developers Select PQ Orbit for Quantum-Resistant Izar Upgrade - Yahoo Tech",
@@ -53367,7 +53221,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "df875dcb1de585eb": {
    "title": "Gold heads for weekly dip as Fed rate-hike bets weigh - Forex Factory",
@@ -54475,7 +54329,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0d5f0bcc8881b1ae": {
    "title": "Was there even a bitcoin supercycle after crypto hit 2026 bear market? - Yahoo Finance",
@@ -54939,7 +54793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d97b80ae9afcd004": {
    "title": "1 ADA to DAI - Cardano to Dai Live Exchange Rate - Bleap",
@@ -55817,7 +55671,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fd0a543aab961525": {
    "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
@@ -55989,6 +55843,205 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "22ccb3f8237db103": {
+   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+   "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+   "published": 1798133514,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798134066,
+   "id": "22ccb3f8237db103",
+   "score": -0.992,
+   "words": [
+    "drained",
+    "exploit",
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0b9a8df87847c058": {
+   "title": "Bitcoin Whales on Gate.io? A $641 Million Surge Raises Questions - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOFo0NUt5eGNlelYxSTNqUmJfX2EteGR4YWRNcWZ1eGVtUVVXd2NLQ29RWUgySWlkODRHWkttc1V6QkFzUWxYdGp4Y2RxN1J1V215cTU0TDdOT0RCUEZadWQ1cVJKTXR2clB6aVQ4aWZsNU8zcnNiMmFnWVpqTVdNOXYzV1VfZjBfcUdvcjBwejRYQ1R2bm10U29may1TN3ZnQTFFTnd0SUo4bTBXTmx4eXVBaGh0ZU1XUmxtSQ?oc=5",
+   "summary": "Bitcoin Whales on Gate.io? A $641 Million Surge Raises Questions TradingView",
+   "published": 1798130308,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798134066,
+   "id": "0b9a8df87847c058",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "238573fb99587044": {
+   "title": "A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNR3dqU1ZMb1RXNzZ4X085MnNKQUZhV1QxNm4xTGpvaDBsRVpDYnNNbnlReldaQnpYMjk5Y3h2UXZsVlRhM0NOcFNCT1g4b2FXWV90VVkwbUlqN2F4MVNmYjl5M1RxNmtSWHN0NER3emVTTmFvQVZ5SE1GZUpYNjJxeW5EcmNIWHRjY1RSZHFvMElneVpfS3o2dDRJbVpmS1czRUQ1am1oTkFiX2RpLUNwOGZWcnJROWtwZHgxR3AtdDQ5SjdfdENSblJtWkFlYVQzUzhNUDVFMUZyMlZ6dGFfc3YwSDFMeW5LX24wSDNLS1pnU29qZWM0MUFnQzlobzVtaHVzd3dRVUNBZElYZUE4cldidHdKczVqZEtBNmNfX1BKaFlrZWJSWkRZbw?oc=5",
+   "summary": "A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry? The Globe and Mail",
+   "published": 1798131116,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798134066,
+   "id": "238573fb99587044",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "2ba86670cbbb7fc7": {
+   "title": "Why Bitcoin’s $42,000 level matters heading into Christmas - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ud1BfQzU5UGFfRERVaDVTMmY5WXBkQXhFVTBvdkpGeW83ZmdpR0ozcDJ2ME5UTC1iNjVNQWE0ZEhESmY0LWRCeVpHZlB6eF9TeGdlS08zYUZycmJxa1B6YjdvYVYyQ1BmZ0lN?oc=5",
+   "summary": "Why Bitcoin’s $42,000 level matters heading into Christmas Crypto News",
+   "published": 1798133400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798134066,
+   "id": "2ba86670cbbb7fc7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6abd38972ac0ac1": {
+   "title": "Ethereum Price Forecast — ETH-USD ($1,593) $1,698 Upside Target on $1,602 Breakout Test and 36.4% Staked - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSVZjMXV1Y1haU20yZ0xCNFp2ZzZQLWdodHYzaENEZ01CZDlvejZIX3ptUnc1czJJZmM2cjFxb0JraTVGNXRjVS00ZzRBTk5tTXhFZzk0T3cwaGtqR1U5NkxQVFlxblhaZ01zaUdpdXFMbnZPUGROb1pGclVwM3NOejAtdE4tQV8yZFJzOXUza0U2UjlKaU85eV83dmllX2ppX1paSGNpY0R5dFBVRFZoazdSWjJ5REdYQXpqY0dWVElmOUxtc2ZQVmdzY3RtdEg0SG91bw?oc=5",
+   "summary": "Ethereum Price Forecast — ETH-USD ($1,593) $1,698 Upside Target on $1,602 Breakout Test and 36.4% Staked TradingNEWS",
+   "published": 1798133947,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798134066,
+   "id": "e6abd38972ac0ac1",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f35012aa0e1bbaa5": {
+   "title": "Tether and USDC supply on Ethereum and Tron falls $18 billion in 2026 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TSXNXUUp1V2t4SHpINllFSk5BNi1jbDlhdFhXT1FLdklLMVhHMWgzRDFaUWZkR3ZsUUI4QkFOaWRMMC1jVnR0NlZYb0llWldFZEViSDJGcTA4aDJDRWhSOTFuX0VrLUxaUjRfbGpwR0pmOHo3bW1Z?oc=5",
+   "summary": "Tether and USDC supply on Ethereum and Tron falls $18 billion in 2026 Crypto Briefing",
+   "published": 1798133431,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798134066,
+   "id": "f35012aa0e1bbaa5",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5dba2f053f9c80c8": {
+   "title": "Pepe Is Outperforming Most Cryptos This Month. How Long Can Its Rally Last? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZnZKcHdVbTc1S2VuWjkzUXduMFVGd0R3TXdaQkxFa1BmaXk2ZDBXZ3lwcXF4NWUzR3JaTWFfOHE1ZDhrUlJoNXI5czZVSFJSbS1HQXdCUFllTnpQZXdnZnhmZ1o4VlVpODhvSXZhaWpSSVljdklFRXBvS2tYaER5MXY4RWlmVmQ5emtVa192MHRnV2JWTS1YbDYxN0FGVDN0YUh1X3lhcU1oR0dzTGtyZ1B1VllaMS1HVzhHV0dLOFdvbERjSTRGQ00wby1hYV9aQThrOHE4bDhzUnNTZTdHbUZ3enItUDRDZzlacHUzWExlU2FROG1fZFI0RQ?oc=5",
+   "summary": "Pepe Is Outperforming Most Cryptos This Month. How Long Can Its Rally Last? 24/7 Wall St.",
+   "published": 1798130760,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798134066,
+   "id": "5dba2f053f9c80c8",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e6c50202c39a3368": {
+   "title": "BANKING | Russia’s Largest Bank Launches Bitcoin and Ether Trading, Plans USDT Expansion in 2027 - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjeHEzTTZFSmh1NThSY3VGaXFKUll2TmxzTHhFaUcwcm52Q190Y0JQakZzWTExb3U1dlA0UGZwTnlwZm9fNnZpN1BpZmhiM2RxTmdNYmgtNjlWWkZCX3dhLTZoX2VXSGh6eEdFTVZhOEtBR3NXa2g1NQ?oc=5",
+   "summary": "BANKING | Russia’s Largest Bank Launches Bitcoin and Ether Trading, Plans USDT Expansion in 2027 BitKE",
+   "published": 1798124407,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798134066,
+   "id": "e6c50202c39a3368",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9901feec46e824e4": {
+   "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHI5c200R1NGMWU5bl9TUzg0NXQ4R2NUaC00Y0wtNkFSVFZGU2tkWXROMG40S2xsbEFkb285ZzJpWlZLWVpLRnp1UXhXMjJxa00weUs5ZVFVVHN2UTRVU2VMbzFDLVR4Ynd5ZVRqVHAzS2pkcjJwNXY4Mk12QmVnczFuM29vREVjOFMwZmV5NlhGTGZSeVlRdm80aHFyX2JtQjFieUhaMWpHR0VleXc?oc=5",
+   "summary": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? The Motley Fool",
+   "published": 1798133102,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798134066,
+   "id": "9901feec46e824e4",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68937c7dfbe38c85": {
+   "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNDJ6bEw2TE9ORWN3emlua3h6SnRBQ0RWWV8tbHptQ3J3SzFUaTFrYjdsWnB0MWlOdnZMTVZSTW4yZzJJaWx2eTI5dS1YbEtSUkVMWFlnSktaS3dXTkhMZkRjcEt5eDRKMXM4MlNQTzRtYmdIMjRWMWkxMVVoaHdrb3BrRVl0aUxlZmFsVWZzZEhjS0Q5R0JRcmdaQjVXV25aaUJBYUxZS185WWdhUGNYQmI1VjQ?oc=5",
+   "summary": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying TradingView",
+   "published": 1798125000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798134066,
+   "id": "68937c7dfbe38c85",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
