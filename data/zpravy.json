@@ -1,66 +1,5 @@
 {
  "articles": {
-  "97175ef8b8e7f25d": {
-   "title": "Bitcoin's extra spending at six blocks shrank to a seventh, plus 3 more findings - Buttondown",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYlZjTXg2M2Z4aGRja0wwUm5Ic2JheFZXakhLNTIyQmtLTWpUQWdNcFdvZERZWkVPZm9Xb1djNHBpeHNNX2d5aXVpX1lnczNSU0dHWmJManpfZ3YyRjVhOEJfa0MwUXVBTTRvNDlPN1VEVFVabjd2MlI0c01XREtyOVkyQ20zY2Y3Y19GOHNHV0VjSXZWajFueXM5RklQUQ?oc=5",
-   "summary": "Bitcoin's extra spending at six blocks shrank to a seventh, plus 3 more findings Buttondown",
-   "published": 1797915161,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797915693,
-   "id": "97175ef8b8e7f25d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "305a7cfbdf0ef2d7": {
-   "title": "Gold Falls As Further Fed Rate Hike Prospects Cloud Outlook Ahead Of US PCE Data By Kedia Advisory - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPajFVVllfSmtRZk1iWldxRWo1R0JGS2xpNUpkZHJLekxieEJxTDB2SGFZM192OTQxSUQ5VV9qazV4U1daanFtNTFhZ0Q2alB6WXhyc3kxcTA1bFkwQzJxTmcwV2d1MzBaTWpuSXMxU2NNTDVQU0hSYUEyd2h3QTV4TlZHUU92Q0dLMGJaaE1YanYyLXhKMmxpUWtrbENPaEtINWNBMS02b1lvNUI3dkpGd2w4UUFPVzlaNW1LekZfSXRrS3ZYNGVQaVdIdW9WS0RR?oc=5",
-   "summary": "Gold Falls As Further Fed Rate Hike Prospects Cloud Outlook Ahead Of US PCE Data By Kedia Advisory Investing.com India",
-   "published": 1797915425,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797915693,
-   "id": "305a7cfbdf0ef2d7",
-   "score": -0.947,
-   "words": [
-    "falls",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "c38131710c254b9a": {
-   "title": "Casa Breach Leaks Bitcoin Holders' Emails, CEO Warns of Phishing - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zSXVkal9Zbm8wTkFNSDNCRk44Z3doMmRYOE85eFhBTWZfTWNTRTl5T3RRYy00QzkyOEc3VWZabERXVVBOOTlQaG9zeENocVFid3QzNWxUTmcweF80?oc=5",
-   "summary": "Casa Breach Leaks Bitcoin Holders' Emails, CEO Warns of Phishing Bitbo",
-   "published": 1797915300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797916261,
-   "id": "c38131710c254b9a",
-   "score": -0.954,
-   "words": [
-    "breach",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "435be0f645f1b5ea": {
    "title": "Helport AI deploys 300 autonomous agents for SE Asia debt collection - The Fintech Times",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUhPanh3R2I5S3MzUGtmcWJGRWVuTHcta2RXTkstSXI2T3R1cGNKdFl0VDV4RE9ld19HLURHbFRvUnB4RlUzZ2p2Qk9ERnpSYkhTWi1rbzRkYVZvTHdiZEFzZGhvOGJsZTdXaGJCWWdqVnlnRXQxV2ExdXVwZVpSQk1ETzZ6Zl81WTdyNUdUbm9YTUhYY1lUOHlzOUMzSWs?oc=5",
@@ -75,26 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "08eecbe8e00ad8ec": {
-   "title": "Litecoin Unveils Post-Quantum Plan Partly Reliant on Bitcoin - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHJ2LXhoT3Y3cHNKQUdrWUtlWmZ5WFN6MEJVaFZwUjRnMG9Rdk1sYTFuVjVYdHVkOTFBZnl0THBDdV9USl93VWFHWHR3RmNpVjJBbWUwY0tNdlNGRkl6RFdKY2FwekpkR2F0X3dsVzgycXFLVldxYVF5dllJNmVCcDRfUS1haE1uNEVKU0lqYndsY3lNMGtqWjRkbUVmVUtRdmFmZVM2cw?oc=5",
-   "summary": "Litecoin Unveils Post-Quantum Plan Partly Reliant on Bitcoin The Market Periodical",
-   "published": 1797915601,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797916261,
-   "id": "08eecbe8e00ad8ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -214,25 +133,6 @@
    "big": false,
    "cluster_size": 33
   },
-  "6a32211b924701a1": {
-   "title": "Doge.gay Bridge Attacker Mints 2 Septillion Fake DOGE for $4.9M - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeUhGUnY2MHpHZDJLZW8xNGRlcUpIRmNDTVNqM0VRWnh6SE9CZ0ZlSWdhbndzQzk3aTMwSXNKZ2VLOXVxZTVoRkhRTEpVczl2c0RZd0lHWVUybF9mUS1aQjFCSkhVZ3E0amkyN2hxY1Z1SEcxZVNrYzJ4MFlZNnN5NXBVeUdMQXhRXzNTWlNEYjhlS1k?oc=5",
-   "summary": "Doge.gay Bridge Attacker Mints 2 Septillion Fake DOGE for $4.9M Altcoin Buzz",
-   "published": 1797915678,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797917480,
-   "id": "6a32211b924701a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b5d8cfd311f34e9b": {
    "title": "Binance Arbitrum DAO Recovery December 2026: $20.51M Reported - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZLUZjaThBTDhVUG1zMTVUbmJjNUV1bTUwUnpWcFhnamZRWmFTYl9iSzNfR08xRHBxVlI0SmZTbXFjUWxsSTlWcnhTVTJmUS00ZG1hWUVmeW1UUWhzUTFzbnhWeF90S0xEaGFEZzBjTTR3N1VsM2RnN1BCcVBuZw?oc=5",
@@ -248,45 +148,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9178b753ad0c4d2e": {
-   "title": "OKX Proof of Reserves: BTC and ETH Holdings Rise in December - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOF9BZjFWdl9NdFMwVU5EaG8xX3Rlb3czUVk4X3pkWmNNVTlNMWY5N3h1V25pVDhmbjZkV05hUXMxdTVvc016QVNPUHpTdU1WU3Y0UEpYTHVyaVVYenZ0OEJ3YU9FSmh0cWpfclZ1SDB2RGFWeGFLdUNaSWtPV2pwT3BfTDdGamxSM1A4ckxB?oc=5",
-   "summary": "OKX Proof of Reserves: BTC and ETH Holdings Rise in December CoinGabbar",
-   "published": 1797915600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797917480,
-   "id": "9178b753ad0c4d2e",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0e7b7c8bb5763787": {
-   "title": "Tom Lee Flags A ‘Massive Disconnect’ Between Fed And Markets Ahead Of Key Inflation Report - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmxxa3VsSW9OY0R6TUxjNUl1dkRlR3N2OUpTY0lqX0tYRkJ0RGVSRXVRbnJpZ2hBeUNmSzNDMUNnNFRhTHc4a2RPZ05udzUwdUVldGs1cUdUMGRuYzFiaUJnUjZET3dOMHh0bFRPQVlEMXZZYjNjczdncmZCLURlM0FkYTVPLW0zNTE2RWR2bWZSNkF0ekRlVDRpRGNQdw?oc=5",
-   "summary": "Tom Lee Flags A ‘Massive Disconnect’ Between Fed And Markets Ahead Of Key Inflation Report Yahoo Finance",
-   "published": 1797915600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797917480,
-   "id": "0e7b7c8bb5763787",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -322,27 +183,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5246acc18d5d73e8": {
-   "title": "Bitcoin Dominance Falls to July 2024 Levels. Why Are Altcoin Holders Still Losing? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNzQ4ajNZMHhpWGNXTElLemRWWlRSU0ZhVV9EQS0takY1NUZJbXI0eUJ2eld6cVJuNU5wYWpQX0VJNDNPNU9mbl9mM2M0dGx6dC1MXzdQc29pRjY4WVVhRzlhWmwzWGprLXRrT3A5Rld1a19ydGxPTWNjWFpxVFdpQ1VONm1iM3AyMEphVWtuRjBOVW5BZUZOT1BUcHVpeW8?oc=5",
-   "summary": "Bitcoin Dominance Falls to July 2024 Levels. Why Are Altcoin Holders Still Losing? Yahoo Finance",
-   "published": 1797915420,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797918673,
-   "id": "5246acc18d5d73e8",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -673,25 +513,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "58b269d55505633c": {
-   "title": "1 BNB to DISNEY - Binance Coin to Disney Christmas 2026 Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1keVBVMDMzWHRqS2ltN2w1Nzd1eHdFMnhJSXdqZTNrYl94Q0htTTZYQlhrckdWUFhyOUhMc1MtLUkyTk13aUlSUnA1NlJBZGozdzhVYWxtaGxpQWowb0tLWnVjODNpUE9ZRV8zM0tNR2NGdw?oc=5",
-   "summary": "1 BNB to DISNEY - Binance Coin to Disney Christmas 2026 Live Exchange Rate Bleap",
-   "published": 1797915351,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797920467,
-   "id": "58b269d55505633c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "0507c0f39dd62035": {
    "title": "Crypto Market Cap Falls 1.97% to $1.72 Trillion as Bitcoin Slips - www.tokenpost.com",
@@ -1143,25 +964,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9445e762ce048c55": {
-   "title": "1 TAI to BNB - TARS AI to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MMkwwZERHZUFFWWhhblpFSGVkVXdSVkhPX29DMlF2OXRaanNPa2lLRTZydExlZ3Myd2tNUUhlMXYtdzlSMkphSll6NmhILWRwU19ySXdpRTdVUQ?oc=5",
-   "summary": "1 TAI to BNB - TARS AI to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797915654,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797922262,
-   "id": "9445e762ce048c55",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "4585c1cc1006e1e6": {
    "title": "Dogecoin Price Prediction: Can DOGE Clear $0.05 After Bridge Exploit? - Coin Edition",
@@ -1852,25 +1654,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "eb42b08ac8773a77": {
-   "title": "LETTER: The Fed and higher interest rates | Letters | Opinion - Las Vegas Review-Journal",
-   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSDl0WkdKUWJtcmV4M3BYM2xVemRNYlBBUkdCeUM4QVBBTWdQS3NKOW81c0FoeUUyWnZEaHcxWDdNRGlIUkJQckl1MzZGOGhFSmxEWmcxcWNLUzhUSWhyMXYxVW1xTnhDNmNlczM0bml1ZTRxOF9Bb1dIT1dHeU1tamtDWXZjeWVrcVJUbDVCN1lIRXJwME9hWkViSzlVZTZDTE5FNU9EUUdGS2RVQWowNnZMOThIY2hkdWswYWFDbF85TW9vb1ROTVA5UjhvQTJudmZQZEx2YWpURjFKSk50dFg1MUdXVzAtVnhGNU4yT21nYTZleUpnUUpqcXNjOENzdDlKSGYyXzYxalFtU01ZNk5HeUYyTnNRTXY2ZzBpTWViQWI4REJ3VGU0Y1Nxa2JHb2Q5aE5TbDlMN1VRbzVieQ?oc=5",
-   "summary": "LETTER: The Fed and higher interest rates | Letters | Opinion Las Vegas Review-Journal",
-   "published": 1797915600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797924067,
-   "id": "eb42b08ac8773a77",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "e036b125bf8e7b84": {
    "title": "News by CNBC TV18 on TradingView, 2026-12-22 — cnbctv:fc3828295094b:0 - TradingView",
@@ -3609,25 +3392,6 @@
    "kind": "krypto",
    "first_seen": 1797930100,
    "id": "68758a0967d618ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1280b7ae7ddc6d8f": {
-   "title": "Bitcoin's Quantum Fix Takes 4 Steps, Grayscale Says. The Last May Be Hardest - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wWTQzeGplcG9zQzRZWGd0bmFyenM4YW42ZWQtN0NtdzZ3b0pJekVWZkJWWS14MTJwaWdtWDFWQ1djS3JaRTBialFzaVp1RkNXekJTQ0lRUThfQ3VwRjNRMUhmbTJJMDFleWdNTg?oc=5",
-   "summary": "Bitcoin's Quantum Fix Takes 4 Steps, Grayscale Says. The Last May Be Hardest BeInCrypto",
-   "published": 1797915448,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797930100,
-   "id": "1280b7ae7ddc6d8f",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -7680,25 +7444,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "0a1e6ca49dc9edd2": {
-   "title": "1 CR7 to BNB - The final SIUUU to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wa2hwb1BKbHN5NDNyeHBySkpwODF1N1pnLTRkd0dNcWVBZFFTREIwRjhEN1BOdHJGenBwTnpFTFVZVHUyWXdyS3UzNWJaM005eWRrVjVfTU4tUXpPTUdkUWpTd3VnOHdIUGwwQ0tUUE9HOHR6SVhOcmRvc1E1dw?oc=5",
-   "summary": "1 CR7 to BNB - The final SIUUU to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797915352,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797939661,
-   "id": "0a1e6ca49dc9edd2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "706de020a39df5e0": {
    "title": "HyperScale signs $1.5M deal to acquire 1,000 Dogecoin and Litecoin mining rigs - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EMFBiU25OYl94M1NwQTZaa3N2Q005ZnJ2bjJYanVjVzB3Skg4UU5WYm1DcDdjSG1VeGZwcVI1RFFQcHF6WDExX1FCNXRNY05XVko3Mm9kdmZoRk8zRWxuSVhrVC1BcWFiaGtTa1BCUnNVSUh6WVlzLQ?oc=5",
@@ -9470,25 +9215,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "43ca26f99019a72d": {
-   "title": "LETTER: The Fed and higher interest rates - Las Vegas Review-Journal",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkdjeUpIU3lTcmNIRWV3bmFqV18wSEJtMDNPNWpidDJySGtFZzVEUHR5RzRaX3Y4cEJudENWd2R1RWZNZHJsSUNKeEExUzN3QXJleGM4Z2ZuX01OYVgwc2tHTUpyX3FoTEtaSGwtN2Q0OWRpMHRycWZtalNQS2xiRUo0OEo1eS1lUlN2WjN4WUllQXZfdVNPWERuVQ?oc=5",
-   "summary": "LETTER: The Fed and higher interest rates Las Vegas Review-Journal",
-   "published": 1797915600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797943871,
-   "id": "43ca26f99019a72d",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "3be31953ab9a2ec6": {
    "title": "Milvus Pulls Compromised Python SDK Release From PyPI",
    "link": "https://thedefiant.io/frontier/ai/milvus-pulls-compromised-python-sdk-release-from-pypi",
@@ -10850,25 +10576,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "511069aa2541b77c": {
-   "title": "1 BNB to BETKOIN - Binance Coin to BETKOIN KETS Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03ZEdpb3dmS2hnN2xLLW43WHpta0lwZ3k5ZXNFdkFsMjFSZGJicXd1NGYxZzRoTjhxYTFDSzhHcWsycW80TnFOYjloVUp3ZlFYZ1BIdVRKc1JXQWNjR0RB?oc=5",
-   "summary": "1 BNB to BETKOIN - Binance Coin to BETKOIN KETS Live Exchange Rate Bleap",
-   "published": 1797915191,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797946868,
-   "id": "511069aa2541b77c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "86ecc4b8c9ae0ad2": {
    "title": "Dogecoin (DOGE) Hits 421 Million Transactions as Daily Use Halves - Cryptonews.net",
@@ -20375,27 +20082,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "9218662713a376c5": {
-   "title": "Can bitcoin upgrade its security before AI cracks the code? - The Christian Science Monitor",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFFlelYzU3czSmpsMDV2OWpQRG1iWlJoVjNKRU5TTEpSS2VaUHV3VEdwWm5LNjNzUUc4V1FnbmZDWmM3VDU2LUdDWkZ3c0FSWXY4MFMzNXVndS1YcVBfYm5BWngxaktROHI5MjZOWV9tSUc5VmpjcDNZR25iR3ZSMW9NRDlWdi1VX09HZEtMZXNmZmE4TGx4dnplT3E?oc=5",
-   "summary": "Can bitcoin upgrade its security before AI cracks the code? The Christian Science Monitor",
-   "published": 1797915600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797971477,
-   "id": "9218662713a376c5",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5b5e1aa0077bb35e": {
    "title": "1 KID OWNER to BNB - Little Shareholder to Binance Coin Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DMXJ1d3J1NjNMZFdvSGttMGJtcUpxZHFjOTMweE1ERWVSMXNfWjBaQ1ZSdVF6Qk54cHdBRnlBcmxqZGdTTEhYOHRGdTJlN3BDMzBfd1NVVlVvX09GMnVtQjh5ZExBTE05dzVnZG9VeG8yLXJtRnNJYWp4cw?oc=5",
@@ -23818,23 +23504,6 @@
    "kind": "krypto",
    "first_seen": 1797979861,
    "id": "83a3728bb6ff5c86",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0cd4a363b2095587": {
-   "title": "Court Upholds CEO Appointment at Ondo; Ian de Bode Remains in Role - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaEFhVms0aWlBQ2RETWY5MWhFazhjMUVlclZwQ0ROdDRnTnFock9jVFIyQURQcmZTcGswV2JrYzBTQTBZM2tfQU12dUZhbUpGR2k2akd1QnM3SFZTQV9XOWpEVEVCb1dxV2M5QjR0X3A5OU9QYmpkSkxWcjlQdlFZWkEyVVNsc2w2c1lveWFlam1IRGNyem5oYlFfWkNPWW9tbGFnOElGcw?oc=5",
-   "summary": "Court Upholds CEO Appointment at Ondo; Ian de Bode Remains in Role Koin Bülteni",
-   "published": 1797915172,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797979861,
-   "id": "0cd4a363b2095587",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -28572,7 +28241,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9c0354fa0bcbd08f": {
    "title": "Dogecoin Price Forecast: DOGE struggles for gains despite steady Korean demand - www.tmgm.com",
@@ -28593,7 +28262,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "da9c79b361e4bf51": {
    "title": "PEPE Whale Buy Draws Attention After Massive Binance Withdrawal - CoinGabbar",
@@ -29368,7 +29037,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0f36dd2284a39700": {
    "title": "Solana targets Asia with key deals – Can SOL turn RWA growth into gains? - Cryptonews.net",
@@ -29389,7 +29058,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a8e9a245ba09ee94": {
    "title": "1 FRAUDE to XRP - Fraude to Ripple Live Exchange Rate - Bleap",
@@ -57434,7 +57103,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b3960edc4f2f70df": {
    "title": "US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act - BeInCrypto",
@@ -60199,6 +59868,65 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "847bea9965e22208": {
+   "title": "Ethereum Foundation Shrinks Amid Security Fears - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaDV4SFBlYWtsWWJhZE9LWGFiVnlFdEpZcGFfeWFDbG1GOVVySzJjdE40Qi1DZ19pVUVORlhIbFZCOERLU3ZyMThZT0xXUTZ6azhlWDgtWWFiU1V2eWdjMjNIOFhmeG12RThrYmlLVGJXb3NudEdZZ3dpUV9vdG43UXRJV3lwQmpVRG1tTkQ5NDJsdw?oc=5",
+   "summary": "Ethereum Foundation Shrinks Amid Security Fears Briefs Finance",
+   "published": 1798087980,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798088502,
+   "id": "847bea9965e22208",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bfb0bf3eb4ac3a49": {
+   "title": "Binance, Taiwan’s KGI Financial, BNB Chain Explore Stablecoin and RWA Partnership - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRY2N2a3JQc2RrTUdvY3NtUFpyNlU5QkpFX1pEZ1VPanU2Rm9qLWlDTjZtWjVRN0dFZ3djZkNJTnhteE5IMWNYUUthV2k1Ul9yX05qTQ?oc=5",
+   "summary": "Binance, Taiwan’s KGI Financial, BNB Chain Explore Stablecoin and RWA Partnership bloomingbit",
+   "published": 1798065916,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798088502,
+   "id": "bfb0bf3eb4ac3a49",
+   "score": 0.537,
+   "words": [
+    "partnership"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "811ad5ed2a32ac72": {
+   "title": "Dogecoin Price Forecast: Steady Korean demand struggles to lift DOGE - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakhFV1p2NnhoSXpMb3ZzeEVkTVRhdHhraFM3al91YVRjNzd3YkdKMWZRMDRtdklXZW9DbWhjTi12cmNxVWJCSlFBMTVfOVN3S3VWdGE5UDdkRVdHT3ZJNndZZE15X0YxY0tSTTZtRjk1am9wOHFBR0hwdFhPVkFORWJwdEFXRzEyZXZ1Z09JcDQxMEtVVE5yNlF3N1F5NlQxZ1lRN0JHdXdxTTFxbk1rOUpiSmg4dEZzbDNvYnBGUnU5bzJhMU5wTG5OczlWQQ?oc=5",
+   "summary": "Dogecoin Price Forecast: Steady Korean demand struggles to lift DOGE www.tmgm.com",
+   "published": 1798002103,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798088502,
+   "id": "811ad5ed2a32ac72",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
