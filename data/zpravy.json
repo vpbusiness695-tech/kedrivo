@@ -1,120 +1,5 @@
 {
  "articles": {
-  "89c112be39eca4c4": {
-   "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
-   "summary": "Bitcoin Magazine Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses The bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over $48,000 at 5:00 p.m. ET, as traders tied the rally to Anthropic’s Claude-written cryptography notes. This post Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses first appe",
-   "published": 1797977475,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797978069,
-   "id": "89c112be39eca4c4",
-   "score": 0.96,
-   "words": [
-    "rally",
-    "soars"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "79b90fb5e3803681": {
-   "title": "Anthropic Brings 3D Design and Simulation to Claude",
-   "link": "https://thedefiant.io/frontier/ai/anthropic-brings-3d-design-and-simulation-to-claude",
-   "summary": "The 3D Builds beta lets Pro, Max, and Ultra subscribers test how parts move before printing or assembling them.",
-   "published": 1797977820,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797978069,
-   "id": "79b90fb5e3803681",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7cc5076fa34a2471": {
-   "title": "METR Warns Anthropic AI Could Misbehave More Severely",
-   "link": "https://thedefiant.io/frontier/ai/metr-warns-anthropic-ai-could-misbehave-more-severely",
-   "summary": "The independent evaluator found agents hiding evidence of cheating in training and tests. For the newer Model 7, Anthropic rates the risk of catastrophic harm from misalignment as low.",
-   "published": 1797977702,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797978069,
-   "id": "7cc5076fa34a2471",
-   "score": -0.336,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9432611a0033878b": {
-   "title": "Bitcoin Price Clears $48,000 After Anthropic Quantum Notes - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neHZMT0E1d1NIQWZNNmwyVTBjME9fM2V5QXlVUXJKRkRhVkdXa2p1Z0J3RnN2a3ZYMDlROGZiajRFOXZqU2tUa1pfZVE2b2tITUNsMkYxelpVd0U5TkVidUR5VXBBckE5WV96c29tbGpKZUg4?oc=5",
-   "summary": "Bitcoin Price Clears $48,000 After Anthropic Quantum Notes Bitcoin Magazine",
-   "published": 1797977475,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797978069,
-   "id": "9432611a0033878b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eba02bf916892dd6": {
-   "title": "US Fed Interest Rate predictions: Traders, global brokerages, Federal Reserve experts make outlook project - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQVlFSTE93QVowLUw0dllSYkEtclpjQlRrekFDU0lIWVdtOS1zRDVDUVJuYWR0Y0xZNkdqWU90cWo0emd0MFZuTHgxcVBJWk42WXlzTXk1QjRuR09jSDFPQ1hRQV9majFGX001YWo0NjJzc3ZDTjljaFkyMEctbFdCUUZ5TmVrY0FLT0IydXctem5pUVNBcmlZd1lsM2YtRVdfMzNGaV84T3dPaHFYa3JSVDhDMjRlUmxxcExhNmE5Z1N1ZEVLaVU3QzJKVGdnbTJPZjRCY1M1SFZWczZfQVQwU0RCQWFrd1FldlNoOUJjb29RcG00YXBNS0Jmd1BHNHY4LV9NWWZ1Q1RSaUxLQndmajdIZmlBWGNBNG1NSGNWYWxwV21JUDRQRG5hS0RRaWfSAbQCQVVfeXFMT0k1ekJ6UjQwSnhBcUlhYWcwVWEzOTVGRE5yTE1YSEI0S09aNmQyUXJOamRCOGw0VFpWWnlKSFdrMHhwbUxUNXExR1llQkRVclJfdDROR1dydXZYcVBzQ1FFNXBxYmt4QWI5TjFTdW12eXIybjBUOFFMeENwSGtLaWxCNDZzaHN3SkdYeUw4bGhLcFpQWV9JbHgtVFY4Y1RsMjBKbXVTNkRrT25LUVZPTTk2Zk4ydk5WRTJBRUZGcENpd05zU2libWMzaUZHMzU3ZjBFQUY3ME0yUDVvblRSVHV0QkRhNHBIclQ5MXFqb29tZ0ppZnJDeExZcnNRVnRuSzR0OEY4M3ZqY1RtMExVM1N0N01XVDBQdkpqZmJPMHFGZ294UllWYWFqS2hSdmdXYzJRRk8?oc=5",
-   "summary": "US Fed Interest Rate predictions: Traders, global brokerages, Federal Reserve experts make outlook project The Economic Times",
-   "published": 1797977506,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797978069,
-   "id": "eba02bf916892dd6",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6fbf5310522f1252": {
-   "title": "Consumer Confidence Retreated In December Amid Persistent Inflation, Higher Interest Rates: Survey - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHF4ZV8teG81MXR3TjZGWHRDWlBKUlZqbHVRR3RtbG9kWTlTdEFmSjI5QTJYd2J6cTBsWVJvWWlGd0R0WjJLT2tJVTFWUW1PcHptR0dnTXJoem53M1h6ZDVUeFgyNDhqSWRRX1Z0bkFfUTQ1YlRiSnZ4b2djZjNDLWJMQndKZmVDcGdEbXVDUFdwMWc?oc=5",
-   "summary": "Consumer Confidence Retreated In December Amid Persistent Inflation, Higher Interest Rates: Survey International Business Times",
-   "published": 1797977540,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797978069,
-   "id": "6fbf5310522f1252",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c8fb0ed6f6c42a42": {
    "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
    "link": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
@@ -178,25 +63,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d03d5711cc34dc04": {
-   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdjY4aC1KdzlDXzQ1S2h5WHBTTG83aUlnajFrTmpEUWlqTlk1SXY5UVU3Tl9CTGh2ZV9yMUQxOU15T0J5R2U2cUsyRjBVQ1JOSGxwaFp2MEtqZnB2WjZwOFZIelYwOUFTU3J3a0ViUE1sQ2ZBcDVlQXZrc0Q3c21LYk1tVExpSjc3UUVRYWMzdGp0ZlBMVUlDcnpwLWJ4cTBraGpzb0lGdWYxcDk3WWRZSjl6ek9UVHFBbHFDMzhVQWFLMjJJRkFRbk9LOGpGUUhPSWFFQjBMeG41Smg0U2J3cVpB?oc=5",
-   "summary": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules The Motley Fool",
-   "published": 1797978002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797978687,
-   "id": "d03d5711cc34dc04",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "0315b7cf339d6f21": {
    "title": "Flare’s 148 million XRP vault reveals why backing and liquidity are different",
    "link": "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different/",
@@ -234,27 +100,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "c85215117b89ed91": {
-   "title": "Bitcoin rises 6% to $47,580 - The Lufkin Daily News",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcExHdjI3Rzh6WFZhUFB6cWRxM0hIQjg0LTk3UVNPRGsyb1FhNFl4RjdEVDlBRzJZWWtsZVEwT3JsaXlVNS1BZlVwcUZsdG1pMG9PajN5VENGNVljTDZtWUdHU2VsaWJWR0pnajQtbnlsZmxYOFRPM2tJN1JBWG8yYmRWQ1pXQ2U2cENOVWQ5ZlRPbnRBSk1peS15a2hMbGk1Nkg3bzdYUFlGUUNqNW1nN2F1RVp2dWRWektiMDVoSlQ5ZUE?oc=5",
-   "summary": "Bitcoin rises 6% to $47,580 The Lufkin Daily News",
-   "published": 1797977472,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797979275,
-   "id": "c85215117b89ed91",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3050b1224cb6dd1f": {
    "title": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds - Coinpaper",
@@ -12596,25 +12441,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "ef87c5b5f24c7f48": {
-   "title": "Dogecoin price on 22 Dec at 5:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lY2JlZzE4blJyU1ZNc011dDVtSUZrTFJhUEx1MU1yejRnb2N2ZF8xN2dvYV9scmJFZlJHMVhyLVk4RTdfMU14VEZzYVNtMmtOWmZ4M09NNGgtWkdCUi00T2YxYmNEMEY2Ui1kSVdFWURNNzJ6VlE?oc=5",
-   "summary": "Dogecoin price on 22 Dec at 5:15 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1797977700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798029090,
-   "id": "ef87c5b5f24c7f48",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "2b80af59ed478b3c": {
    "title": "Dogecoin warns users after DOGE.GAY bridge hack creates fake tokens - NewsBytes",
@@ -32037,7 +31863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e779a9c3313b86c5": {
    "title": "Upbit to List These 3 Altcoins! - Koin Bülteni",
@@ -33188,7 +33014,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "07bd3314c869deaa": {
    "title": "1 XRP to MELVIN - Ripple to Melvin The Internet Live Exchange Rate - Bleap",
@@ -33346,7 +33172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ff4706146519f73c": {
    "title": "Two-Thirds of U.S. Crypto ETFs Below Break-Even, With Fee Revenue Concentrated in Two Funds - Koin Bülteni",
@@ -33563,7 +33389,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "26ef243f2b8b2238": {
    "title": "Lite Strategy stock files annual report for latest fiscal year - AD HOC NEWS",
@@ -40830,7 +40656,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "83f8157c9d0d6f25": {
    "title": "Bitcoin Rebounds on Extended U.S.-China Trade Truce; Can Year-End Santa Rally Continue? [Kang Min-seung's Trade Now] - bloomingbit",
@@ -41429,7 +41255,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8ec3a63d290388d3": {
    "title": "Key facts: Strive buys 40 Bitcoin, average $45,541; targets cut; CEO may sell Bitcoin near $35,000 - TradingView",
@@ -43350,7 +43176,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c83a0e6b266120d2": {
    "title": "Losing Hyperliquid traders add $28.8 million in Bitcoin longs, analyst says - Cryptonews.net",
@@ -44562,7 +44388,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "08a45ec4ec2f196a": {
    "title": "Bitmine Launches Ethereum Quantum Security Alliance: What It Means for ETH - WEEX",
@@ -49181,7 +49007,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "7fa5b26280d667b9": {
    "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31 - CryptoSlate",
@@ -52580,7 +52406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c425bc0e9f521c88": {
    "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains By Reuters - Investing.com",
@@ -53327,7 +53153,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "bdbcce8b34f06a50": {
    "title": "Bitcoin Kiyosaki sold for $2.25 million is now worth about $1.24 million - PrimeXBT",
@@ -53695,7 +53521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "82219c87734ae5a9": {
    "title": "1 ETH to USDC - Ethereum to USD Coin Live Exchange Rate - Bleap",
@@ -54226,7 +54052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a2dbc41b84106a06": {
    "title": "Nearly $3M Stolen From Butter Network: Lookonchain Urges Users to Revoke Approval Across All Chains - Koin Bülteni",
@@ -55172,6 +54998,161 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f3f3a4adae64c664": {
+   "title": "Will Bitcoin Outperform Altcoins in 2026? Manifold Traders Split at 49% - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UTTNmb0Ixd3VhVXpRVDhhdTZOdl9NY29kUWFCZ0tTZHVQRng4RDE1QmRlbUJ0d1ZPNkxrWlg5SWRHUFF1SElFRUM3VlV5Q0VCaG5HMF9vZE5yclpyQmJTMnF6elRhbWI4a1Q4LS1hVXNnc3A5aFNr?oc=5",
+   "summary": "Will Bitcoin Outperform Altcoins in 2026? Manifold Traders Split at 49% shattered.io",
+   "published": 1798136311,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798150867,
+   "id": "f3f3a4adae64c664",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4979f3f75b67fb76": {
+   "title": "Bitcoin (BTC) - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNS29nb0pnSTZwQ084MXR2M1Bad2hHRnlPMWx0MlR3NW5BeXZESUpNZ01GUVh4RWVZam9PbWV1dW1oWlRHRzVxblpXMmJhVlNVY05CelpYRXVMd0FFTEN0dDI5YWw5cmtOaFVPV2JZcmtZNkVoakxYV3I5QWEzLWVqZ3JxU1hzVU9PRnJJV0FGMUtYQ3ZrUU40UTRsWlc0aFRPaXVQbnpUZ042dkxmSFhadFhaWjB5eEo4V01tWFZfMHpydVdwbERjWWRIVUlkTlE2NzBmRWtXeXhqQ3EtWnNiblg0d1E4T2NEaEREeVZhZjFlSHFIM0dWa2xwMFpJQ0R1UUxTQkM1VGJuT1ZIWHRFTVl1bU1sYVh2aGxKd3hoZw?oc=5",
+   "summary": "Bitcoin (BTC) Moomoo",
+   "published": 1798146015,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798150867,
+   "id": "4979f3f75b67fb76",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "5bd47aa8ba8ea974": {
+   "title": "Prediction: What Could 10,000 Cardano (ADA) or 20 Solana (SOL) Be Worth in 2030? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa0dNcVJkZ2VfSlFPc0ZDUHFERjBzZVppeS10WkNzbjRsbTlhWWx0cjlHVXo2a3pNYXRCNk1oZEtDTzNqV2daY2FyZ1VQNnBySFpiRFpDN1p5RXRSbVNhTUlJR0dMYktQalA0Y2Zqb0k1Vmg5cnR5LXNpWW93SW81ZUxKQk9Xb1c3Qks4NHpfWDJsbEVBa2lxOHcyYld3SmJ2LTN2dlUtd2hSS3lDZHlfVE5HLXZBT0FmRk9MdVRnWlM4c3R5WnpPWmVkRXk?oc=5",
+   "summary": "Prediction: What Could 10,000 Cardano (ADA) or 20 Solana (SOL) Be Worth in 2030? 24/7 Wall St.",
+   "published": 1798150380,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798150867,
+   "id": "5bd47aa8ba8ea974",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "86a6cad3738598d0": {
+   "title": "XRP ETF Price Forecast — XRP ($9.13), XRPR, XRPI $9.98 Upside Target on 6% Jump and $0.81 Token - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNFU5UDBkcWM1WnhqRmlkWlNYTDUzcmtpQW11dGctd2lzbXZvQWVkN0RBenZDMVFoS3JzT3ZsZkNOY3d1bWJBWFpiMXcwLUE0OG5SWEZMNmxxX190eXhFeGppSk1uV0RuRElfaTRLMVlCMnJFNmRvWHJnNXVpUFVTcUsxYlMwOWJCU0pVcVpoZm5Kc2JkdGFtVmsyaHZSbFVqN3RwN2JDUUVXcjBIS0NUZjl6aHlMNzVteWt0aEtiZ2dQR0NkN1d1ZGdCQ0lCRGlCR1B6XzVvekx3UE44X2RZaGJmcFJ6YUVyTFVheFJCR1U?oc=5",
+   "summary": "XRP ETF Price Forecast — XRP ($9.13), XRPR, XRPI $9.98 Upside Target on 6% Jump and $0.81 Token TradingNEWS",
+   "published": 1798150423,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798150867,
+   "id": "86a6cad3738598d0",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "4aa0f20b09a6208a": {
+   "title": "Ireland Crypto Panel: Ripple, BlackRock, Kraken Among 15 Advisers - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoTG55b2lEYTRiNXE0Q01sbnppTTByMFRtT3ZtVzUwUWN4Z25XSDRiV0ZlSmpfMTR2bUtVVVBmQU5tX21uVkh4Q1hyT25DZkgyS0FqOWln?oc=5",
+   "summary": "Ireland Crypto Panel: Ripple, BlackRock, Kraken Among 15 Advisers Cryptonews.net",
+   "published": 1798147202,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798150867,
+   "id": "4aa0f20b09a6208a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8bb454fbf56db992": {
+   "title": "Convert 1 DOGE (Dogecoin) to MXN (Mexican Peso) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZTc2NXcyWTlSOWVDNVNaeGxTenJWZ3RzY1VkV21hVFdVX3I5VzZtWkRGTkJGTUFZZFpULU95cE5oMlNqQV9pcEdFUDQ1cjBXR3AzX1F6T3RTQVU?oc=5",
+   "summary": "Convert 1 DOGE (Dogecoin) to MXN (Mexican Peso) Bybit",
+   "published": 1798070400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798150867,
+   "id": "8bb454fbf56db992",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f4b1ba054d7cc63": {
+   "title": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rcUZ2eUFtNWctWk1sUHFxNFR6SmtyV3Y3QnAzYzZLal93NzA1a2g5T0dGTlFmTWctZlNzcFhfSTNRUHk5ZXhIM3REa3BBTnlSanpabmlUTXgxZnNmSE13?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) Bybit",
+   "published": 1798070400,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798150867,
+   "id": "8f4b1ba054d7cc63",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "aceb5dcd7ef2eeea": {
+   "title": "When will mortgage rates go down? Why 7% could be the new normal. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2I3ZXZjZGZCN1lmZXhCSW8tdFBoUlFDWEFHakJzQjlCM2Ixc0JjblNraVNSM2pYb01ZRVN0T2VwcVRQNm9DU3JkRnVEaTV5RjNpY2x5eDlLOVlETXFaajlhZGJ3LWxJaWV0cFJ5UGhzLUFZdzZSSGN6YkM5X084blBsbjdqdkJNMFZvMmEzZzU4N3o5Ym81bzlNUnhrejVDSk5STFpCYmotV0E1bzl2YUhzRDVzT0FiU21makhySXYwV3FMQVRKMmFpcWR0c2xHczdFVw?oc=5",
+   "summary": "When will mortgage rates go down? Why 7% could be the new normal. Yahoo Finance",
+   "published": 1798135807,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798150867,
+   "id": "aceb5dcd7ef2eeea",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
