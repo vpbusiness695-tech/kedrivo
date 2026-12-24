@@ -243,7 +243,7 @@ def _book(capital):
             "streak_reset": 0, "pause_until": 0}
 
 
-def default_signals(ind_all, close_ts, book, fng, rctx=None, hist=None):
+def default_signals(ind_all, close_ts, book, fng, rctx=None, hist=None, corr_factor=None):
     """Návrhy přesně jako naživo – jen bez zpráv (sentiment neutrální → návrhy „jen z grafu“).
 
     Stejná funkce (kedrivo.daily.chart_signals) obchoduje naživo účet „Papír – denní graf“.
@@ -251,7 +251,8 @@ def default_signals(ind_all, close_ts, book, fng, rctx=None, hist=None):
     """
     from kedrivo import daily
     state = book.setdefault("_calib_state", {})
-    entries, ev, mrisk = daily.chart_signals(ind_all, close_ts, book, _fng_at(fng, close_ts), state, rctx=rctx)
+    entries, ev, mrisk = daily.chart_signals(ind_all, close_ts, book, _fng_at(fng, close_ts), state, rctx=rctx,
+                                             corr_factor=corr_factor)
     if cfg.PRICE_CONFIRM_ENABLED:
         # A4: v backtestu nejsou zprávy, proto se potvrzení zkouší na grafových návrzích (stejná logika jako naživo)
         limits = risk.account_limits(book, close_ts, "papír")
@@ -259,7 +260,8 @@ def default_signals(ind_all, close_ts, book, fng, rctx=None, hist=None):
         pend = {p["coin"] for p in store["pending"].values() if p["status"] is None}
         rules.a4_update(store, {s: (hist or {}).get(s, []) for s in pend}, close_ts)
         valid = [s for s in ev["valid"] if rules.a4_gate(store, s, close_ts)[0] == "allow"]
-        entries = signals.paper_entries(book, valid, limits, ev["market_blocks"], 1.0, close_ts)
+        entries = signals.paper_entries(book, valid, limits, ev["market_blocks"], 1.0, close_ts,
+                                        corr_factor=corr_factor)
     return entries, ev, mrisk
 
 
@@ -566,8 +568,10 @@ def run_daily(candles, funding, fng, log=print):
     dc = to_daily(candles)
     if not any(len(r) > MIN_HISTORY for r in dc.values()):
         return {"error": "málo denních svíček"}
+    # v6.1: denní účet má vlastní faktor korelace (stejně jako naživo)
+    fn = lambda *a, **kw: default_signals(*a, corr_factor=cfg.DAILY_CORRELATED_SIZE_FACTOR, **kw)  # noqa: E731
     with patched({"MAX_HOLD_H": DAILY_MAX_HOLD_H}):
-        sim = simulate(dc, funding, fng, bar=DAY)
+        sim = simulate(dc, funding, fng, bar=DAY, signal_fn=fn)
         r = evaluate_run(sim, dc, bar=DAY)
     days = max(1, (r["period"]["end"] - r["period"]["start"]) / DAY)
     out = {k: r[k] for k in ("period", "equity", "drawdown", "btc_curve", "verdict") if k in r}
@@ -579,7 +583,7 @@ def run_daily(candles, funding, fng, log=print):
                 "btc_hold": r["overeni"].get("btc_hold"),
                 "trades_per_year": round(r["celkem"]["n"] / days * 365),
                 "min_history_days": MIN_HISTORY, "max_hold_days": DAILY_MAX_HOLD_H // 24,
-                "sma_days": cfg.SMA_PERIOD})
+                "sma_days": cfg.SMA_PERIOD, "corr_factor": cfg.DAILY_CORRELATED_SIZE_FACTOR})
     v = r["overeni"]
     log(f"  Denní graf: ověření {v['n']} obch., průměr {v['avg_r']} R, max. propad {v['max_dd_pct']} %, "
         f"~{out['trades_per_year']} obchodů/rok")

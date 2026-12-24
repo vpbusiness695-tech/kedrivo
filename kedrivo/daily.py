@@ -51,7 +51,7 @@ def indicators_daily(rows, close_ts):
     return r
 
 
-def chart_signals(ind_all, close_ts, book, fng, state, rctx=None):
+def chart_signals(ind_all, close_ts, book, fng, state, rctx=None, corr_factor=None):
     """Návrhy „jen z grafu“ (bez zpráv) – společné pro zpětný test a živý denní účet.
 
     fng = {"value": .., "label": ..} nebo None; state = slovník kalibrace dávkování této knihy.
@@ -65,7 +65,8 @@ def chart_signals(ind_all, close_ts, book, fng, state, rctx=None):
     guard = sizing.guard_active(book, limits)
     ev = signals.evaluate(ind_all, sent, mrisk, close_ts, limits["capital"], book,
                           limit_blocks=limits["blocks"], table=table, guard=guard, rctx=rctx)
-    entries = signals.paper_entries(book, ev["valid"], limits, ev["market_blocks"], 1.0, close_ts)
+    entries = signals.paper_entries(book, ev["valid"], limits, ev["market_blocks"], 1.0, close_ts,
+                                    corr_factor=corr_factor)
     return entries, ev, mrisk
 
 
@@ -88,7 +89,8 @@ def run(book, ind_live, fng_now, now_s, warnings, fetch=okx_daily):
     if len(ind_all) < len(cfg.COINS) // 2:
         warnings.append("Papír – denní graf: málo denních svíček, zkusím to příští běh.")
         return []
-    entries, ev, mrisk = chart_signals(ind_all, day, book, fng_now, st["calib"])
+    entries, ev, mrisk = chart_signals(ind_all, day, book, fng_now, st["calib"],
+                                       corr_factor=cfg.DAILY_CORRELATED_SIZE_FACTOR)
     opened = []
     for ps in entries:
         cur = (ind_live.get(ps["coin"]) or {}).get("price")

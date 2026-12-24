@@ -56,3 +56,15 @@ def test_run_once_per_day_and_trades_are_daily(mem):
 
 def test_book_registered():
     assert "papir_denni" in trades.BOOKS and not trades.BOOKS["papir_denni"].get("hidden")
+
+
+def test_daily_correlation_factor_only_for_daily():
+    from kedrivo import signals
+    s = {"coin": "ETH", "direction": "short", "entry": 100.0, "sl": 102.0, "tp1": 97.0, "tp2": 96.0, "qty": 20.0,
+         "notional": 2000.0, "risk_usd": 40.0, "quality": 80, "profit_tp1": 30.0, "profit_full": 70.0}
+    open_t = [{"coin": "BTC", "direction": "short", "entry": 100.0, "sl": 102.0, "qty": 5.0, "qty_open": 5.0,
+               "risk_usd": 10.0}]
+    a, _ = signals.apply_portfolio(dict(s), open_t, 2000.0)
+    b, _ = signals.apply_portfolio(dict(s), open_t, 2000.0, corr_factor=cfg.DAILY_CORRELATED_SIZE_FACTOR)
+    assert b["risk_usd"] > a["risk_usd"]
+    assert b["risk_usd"] == pytest.approx(a["risk_usd"] / cfg.CORRELATED_SIZE_FACTOR * cfg.DAILY_CORRELATED_SIZE_FACTOR, rel=0.02)

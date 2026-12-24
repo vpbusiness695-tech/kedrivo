@@ -8,6 +8,11 @@ from pathlib import Path
 
 # Seznam změn nastavení obchodování (datum, verze, co, proč). Nejnovější nahoře.
 CONFIG_CHANGES = [
+    ("24. 12. 2026", "v6.1", "jen účet „Papír – denní graf“: každý další obchod stejným směrem má 70 % velikosti "
+                             "(dřív 50 %, hodinové účty beze změny); hodinové návrhy v Telegramu nesou upozornění, "
+                             "že jsou jen informace",
+     "zpětný test denního grafu: lepší ve vývoji (−115 $ místo −276 $) i v ověření (+465 $ místo +101 $), "
+     "propad podobný (7,2 % místo 8,2 %); viz kedrivo-v6.md"),
     ("30. 11. 2026", "v6.0", "pravidla A1–A4 přidána VYPNUTÁ (jen ve stínu a ve zpětném testu); bezpečná vylepšení: "
                              "váhy zdrojů zpráv, ztrátové hodiny (jen můj účet), riziko krachu, srovnání s BTC, deník "
                              "rozhodnutí", "kedrivo-v6.md"),
@@ -22,7 +27,7 @@ CONFIG_CHANGES = [
      "moje rozhodnutí"),
     ("30. 11. 2026", "v3.0", "10 mincí, korelace, celkové riziko, přísnější zprávy", "kedrivo-v3.md"),
 ]
-CONFIG_VERSION = "v6.0"
+CONFIG_VERSION = "v6.1"
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -94,6 +99,7 @@ NEWS_SIMILARITY = 0.8          # podobnost titulků, od které jde o tutéž zpr
 
 # --- Korelace a celkové riziko (verze 3) -----------------------------------
 CORRELATED_SIZE_FACTOR = 0.5   # každý další obchod stejným směrem má poloviční velikost (lze změnit)
+DAILY_CORRELATED_SIZE_FACTOR = 0.7  # v6.1: jen „Papír – denní graf“ (obchody drží až 10 dní, 0,5 je skoro nepouštělo)
 MAX_TOTAL_RISK = 0.04          # součet rizika otevřených obchodů max 4 % kapitálu (lze změnit; dřív 2 %)
 MAX_NOTIONAL_MULT = 3.0        # součet hodnoty pozic max 3 × kapitál (lze změnit; dřív 1,5×)
 MIN_SIZE_SHARE = 0.25          # menší než 25 % normální velikosti → návrh se nedá
@@ -208,7 +214,7 @@ JOURNAL_ANSWER_H = 6           # B5 na otázky deníku se čeká nejvýš 6 h
 # --- Parametry obchodování hlídané kvůli CONFIG_VERSION (verze 4) ------------------
 TRADING_PARAMS = [
     "RISK_PER_TRADE", "MAX_RISK_PER_TRADE", "MIN_REWARD_RISK", "MAX_OPEN_TRADES", "DAILY_LOSS_LIMIT",
-    "WEEKLY_LOSS_LIMIT", "LOSS_STREAK", "LOSS_STREAK_PAUSE_H", "YELLOW_SIZE_FACTOR", "CORRELATED_SIZE_FACTOR",
+    "WEEKLY_LOSS_LIMIT", "LOSS_STREAK", "LOSS_STREAK_PAUSE_H", "YELLOW_SIZE_FACTOR", "CORRELATED_SIZE_FACTOR", "DAILY_CORRELATED_SIZE_FACTOR",
     "MAX_TOTAL_RISK", "MAX_NOTIONAL_MULT", "MIN_SIZE_SHARE", "SMA_PERIOD", "RSI_PERIOD", "ATR_PERIOD",
     "RSI_OVERBOUGHT", "RSI_OVERSOLD", "SL_ATR_MULT", "TP1_R", "TP2_R", "TP1_EXIT_SHARE", "MIN_QUALITY",
     "MIN_QUALITY_CHART_ONLY", "CHART_ONLY_FOR_ME", "SENTIMENT_SIGNAL", "STRONG_NEWS", "MIN_NEWS_COUNT", "SENTIMENT_DEADZONE",

@@ -278,13 +278,14 @@ def _rescale(s, factor):
     return s
 
 
-def apply_portfolio(s, open_trades, capital):
+def apply_portfolio(s, open_trades, capital, corr_factor=None):
     """Upraví velikost návrhu podle otevřených obchodů účtu.
 
     - každý otevřený obchod stejným směrem → velikost × CORRELATED_SIZE_FACTOR (krypto se hýbe spolu),
     - součet rizika otevřených obchodů max MAX_TOTAL_RISK kapitálu,
     - součet hodnoty pozic max MAX_NOTIONAL_MULT × kapitál,
     - menší než MIN_SIZE_SHARE normální velikosti → vrací (None, důvod).
+    corr_factor: jiný faktor korelace pro jeden účet (v6.1: Papír – denní graf), jinak CORRELATED_SIZE_FACTOR.
     Vrací (upravený návrh, None) nebo (None, důvod).
     """
     normal = capital * RISK_PER_TRADE
@@ -292,7 +293,7 @@ def apply_portfolio(s, open_trades, capital):
     if any(t["coin"] == s["coin"] for t in open_trades):
         return None, f"{s['coin']} už je v otevřených obchodech"
     notes = []
-    factor = CORRELATED_SIZE_FACTOR ** len(same)
+    factor = (CORRELATED_SIZE_FACTOR if corr_factor is None else corr_factor) ** len(same)
     if same:
         names = ", ".join(f"{t['coin']} {t['direction']}" for t in same)
         notes.append(f"Už máš otevřeno: {names}. Velikost snížena na {factor * 100:.0f} % kvůli korelaci.")
@@ -322,7 +323,7 @@ def apply_portfolio(s, open_trades, capital):
     return out, None
 
 
-def paper_entries(book, valid, limits_p, market_blocks, scale, now_s, used=None, coins=None):
+def paper_entries(book, valid, limits_p, market_blocks, scale, now_s, used=None, coins=None, corr_factor=None):
     """Které platné návrhy otevře papírový účet (verze 5: společné pro živý běh i zpětný test).
 
     Stejná pravidla jako dřív v __main__: blokace trhu a limity papíru, max. počet otevřených obchodů,
@@ -344,7 +345,7 @@ def paper_entries(book, valid, limits_p, market_blocks, scale, now_s, used=None,
         if used is not None and news_reuse.used_by(used, "papir", s, now_s):
             continue
         ps = _rescale(s, scale)
-        ps, _ = apply_portfolio(ps, open_now, limits_p["capital"])
+        ps, _ = apply_portfolio(ps, open_now, limits_p["capital"], corr_factor)
         if ps:
             out.append(ps)
             open_now.append({**ps, "qty_open": ps["qty"]})
