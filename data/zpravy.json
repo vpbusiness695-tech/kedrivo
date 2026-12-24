@@ -1,42 +1,5 @@
 {
  "articles": {
-  "b25c0511762e5cec": {
-   "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-   "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
-   "published": 1797968713,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797969088,
-   "id": "b25c0511762e5cec",
-   "score": -0.65,
-   "words": [
-    "freeze",
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5d07843eb3700ad8": {
-   "title": "CFTC says it is building clear US rules for crypto, perpetual futures and prediction markets - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YN0xkR3QyWHlSdERuWVpDUklNbHA5R25qaldtYk51dWJUN3oxbFVkV0h0TEpxTHBGS0JRZWNjQTd0R1VXcDhTRVZnTGF3NGpoUldvdnRPUDJHZVYwWTQtMGdPakZPVnBUdHlRbUFvclA1TUFtXzdLeA?oc=5",
-   "summary": "CFTC says it is building clear US rules for crypto, perpetual futures and prediction markets Crypto Briefing",
-   "published": 1797968487,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797969088,
-   "id": "5d07843eb3700ad8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "33df84e91a275599": {
    "title": "SpaceX Catches Both Stages of Starship on Flight 16",
    "link": "https://thedefiant.io/frontier/technology/spacex-catches-both-stages-of-starship-on-flight-16",
@@ -4282,28 +4245,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "190511a459de272d": {
-   "title": "Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEdkdzlRaGRPMEtIWDRLcjJqdlhKTGxkSFlzV1p1b0ViMlFFeVY2WmFEd1JFR0p1RmI0cDRlakhMUk1OWWNoSmlvSUpTeTlsUTFFMm5ZQ0xhWUFRY1JiREd0dk5NQ0VaSVRTZnFGRl9OXzFuaGZSYVN3Q0trVWNoMGlveVQyV2VDdTU4Sw?oc=5",
-   "summary": "Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes Yahoo Finance UK",
-   "published": 1797968937,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797988272,
-   "id": "190511a459de272d",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "32d4a423622d231e": {
    "title": "Coinbase Wallet Adds Bitcoin Address Migration Tool Against Quantum Computing Threat - bloomingbit",
@@ -29233,7 +29174,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "87a4f45a5293ad06": {
    "title": "Can Ethereum’s oversold bounce clear the hourly EMA50 at $1,507.52? - Cryptonews.net",
@@ -35913,7 +35854,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "cc43e09f318e879c": {
    "title": "Gold Holds Near US$3,620 As Traders Assess Fed Rate Outlook - BusinessToday Malaysia",
@@ -44236,7 +44177,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a1d109da06b4755f": {
    "title": "2 tax moves that millions of retirees still need to make before the Dec. 31 deadline",
@@ -55295,7 +55236,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "32e96131f17a300d": {
    "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’ - CNBC",
@@ -55950,6 +55891,211 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "352cc3987c9cb0bd": {
+   "title": "$Bitcoin (BTC.CC)$ JUST BROKE ITS 15-YEAR SUPPORT LINE. 💀 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPWUpFRWxSbzJhb2VBWm9xeUgya0Y4WXB1UWJxWmI5VjYtY2FQYkNJRUNud1JpZlVXaTEtZ1dHTExVSjFsZTc3OEQ5OFFuN29xc2QyQk55Sko3NEZrNzU4T2FLOUwtU2doXzZ0S3hrODNwWDctRGNldERUVHZiVktia3pFOTJzTnRwSnBFZzhoaVNPWDdzYTRTTVBUQ3c3dDNnX1lNaWhfSHFSeWprbHc2bENFVEJNM19uV2QzZ2lzM0d3TWxNdjFEb1BNWC1CSGZVTHVFS01OalZUcTJ2MkpwalZqdVdlcFBBdVVkR0FRUlhDaWRoQjIyVXJSSXdnY3dlbF9lbURUSFYxX25PX1Q1QWpicUhnTV9XeEtXYUpRWEFXT3oyaWFjclBnTGlEZXhmaW9COG1tUjI0RkU4Sk9ManYybjJfZU5iSVVvTnVmeWl2STBJVFMzNjloUnZKR2RqOHotdGZkN2tPVHpQOF9kNW90MjYyR1JiYnJUejlPbTVSM0lhS0FiaWZn?oc=5",
+   "summary": "$Bitcoin (BTC.CC)$ JUST BROKE ITS 15-YEAR SUPPORT LINE. 💀 Moomoo",
+   "published": 1798134625,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798141873,
+   "id": "352cc3987c9cb0bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cda8f7e78ee92533": {
+   "title": "Every $1,000 Bitcoin Move Now Shifts Strategy's Holdings by $855 Million - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSVpydjBHSkR3YWRFWFoyRjEwV2tJZjhTVEEyNUZBOGI2bS1XMEdQSVA3eG00NFRVeWRjVC1KeG50WXY4SGpweVpHVnFQVnp4dE1IUE5BMEVRT3hBT2RQWG8xZFVZeU5xOXFaTEhka0U4VVVLVG85VWwzYmxpODU2Zy1yajF5S2lnRlUtTHlrcHNfbXo5bmhDcXppRUhoUm1pNGdkWVZ1WVd0S083MGZ4RVBYaWE3U2ZidHZ5Z1JwSDB6enJDYW9URDBn?oc=5",
+   "summary": "Every $1,000 Bitcoin Move Now Shifts Strategy's Holdings by $855 Million TradingView",
+   "published": 1798139851,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798141873,
+   "id": "cda8f7e78ee92533",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3eb02f1b25b9b3fa": {
+   "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbzY5QllpS2h6N3d5ekxnVml0RHhfMnQzb1RQdUVJZl81U2pIR1o0U01RaXZVZnAxSmlBMTNPOFQxSFpVZUJNOHVZTDR0MF9zZFJCU29JV1A3UXBWaGl0UFExR3djMTlKTDYzcWxrdGZTWjBBM3pwa1l1VDNKZmRrY2d2UldrSEswS1FYWHVyTXFWejZQZkRsMUFYY2RuR1dWdk1SSXZwbHo1dTlKV2toMVQ3NEdEbGFSRWxV?oc=5",
+   "summary": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges The Sun",
+   "published": 1798137941,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798141873,
+   "id": "3eb02f1b25b9b3fa",
+   "score": -0.947,
+   "words": [
+    "crash",
+    "plunge",
+    "surges"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f2bc9c39c597cdd2": {
+   "title": "XRP ETFs Attract $615 Million in 2026 as Bitcoin ETFs Post Outflows - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNHdiVWI0REFPcFhEbHBGMERPWTNVTUZnQjQ2LTdmNFlwUEZ4MHowRG9mbldMVDFoM2kzelR5dFloY3NaYnNKMWM4dktidmlWbjBLVFdGaUhXQm55VzVmTm03N1V4ZFJJWG9reFo1aHkwOFZiS3VLWW91d05sVWtOM3NqQ1BXV2lDZDNwUTNLa3NTS3lrbTY3ellPcElkdkxhbHlJUHZjMG9NbXg0WHFleUdSbUo0SnJNb0ktUmh2TVB1ZkV1RTA0?oc=5",
+   "summary": "XRP ETFs Attract $615 Million in 2026 as Bitcoin ETFs Post Outflows WEEX",
+   "published": 1798141260,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798141873,
+   "id": "f2bc9c39c597cdd2",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3221dd83747ef60": {
+   "title": "XRP Price Prediction: Can XRP Reclaim $1 After 40 Days Below It? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc21WazNtZlY3bTNfdFBLUGVBOFRzQXV5THZVb2h4WE9fQ2VtamExVFJ4bDkwTGhHcnlBcHEzY21TY2V5bTBkcmp2VnM0VmlCMG4yRjJoVlp2NXk5UXg1U1NXaFczb3NyTUxUa19PWlB2dTJuMjFHZjg5WlZXc09Lajh4YlRNZnRBci1zak42cDB3UEU?oc=5",
+   "summary": "XRP Price Prediction: Can XRP Reclaim $1 After 40 Days Below It? Coinpaper",
+   "published": 1798141677,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798141873,
+   "id": "e3221dd83747ef60",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "352ebdcd8dffde5f": {
+   "title": "Three Letters, One Joke, and Why Computers Need Both to Work - Burlington County Times",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdWZQc3dGNVpJT055MHZpc2NRT0hITUNQbU1hbmMwMVZLU3Y0LUpMbUQ1cjVRV1ZDTVNBY3F4cU9ZZlZ6bUZTc1NaUl93aFpxWV9nalBUMFBHYWtLOXVDSmJ3ejdlaGd1LV81M3BGNElZQzltQ0RlOGZPeTM3Qlp0dDl4alFYdXVoWlhUSl9DS1JjR21PM0ZXRk02djZnSEJVd3B0YVRVNUJFX0VqUDd5YTJwYkdxODNWWFZESnZpYlJzVDlJMEZYR2M5LW9CS2xrYmhmVnZNM1UxMGFMbEkxd19CaVpyM2NQU2c?oc=5",
+   "summary": "Three Letters, One Joke, and Why Computers Need Both to Work Burlington County Times",
+   "published": 1798137000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798141873,
+   "id": "352ebdcd8dffde5f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e70d5c5187d27f7a": {
+   "title": "Crypto Sellers Without a W-9 Face 24% Backup Withholding Jan 1 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKWGs1LTBzWUdyWHRrVzRZUDgtZWdoc05xQkQ4ZjV0cmVCZDNMeHNoc01VSUlmbG9paVoxZ0pGaVJlQTY5dm11RmJYa2ZOM1Jfai1pTUxB?oc=5",
+   "summary": "Crypto Sellers Without a W-9 Face 24% Backup Withholding Jan 1 Cryptonews.net",
+   "published": 1798056268,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798141873,
+   "id": "e70d5c5187d27f7a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "516821bf8c0e0ab5": {
+   "title": "US Treasury Finalizes State Stablecoin Oversight Rules Under GENIUS Act - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BajBvNXIzcHIzbXZwWjBjZk0yQjhYbWtsZVp5M3NmamhIZk9Ed3VRaGc3ZHNnekFqUnFya1Vlb0Z6Wm9UU0ZEUG1qNXRFeUhCZEFKN0thZFFCTHdVRUE4SW9RTVJEWERzdzAzX1FLbUJpMkRuay0zb25kbnA?oc=5",
+   "summary": "US Treasury Finalizes State Stablecoin Oversight Rules Under GENIUS Act Crypto Economy",
+   "published": 1798130513,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798141873,
+   "id": "516821bf8c0e0ab5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1053f7c8f6516e6b": {
+   "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3Z3ZVNfcHBUZEhaRWNiTWVhR0c0UEFpUEVEZnpmLVZ2THFxV0huQmxNaURpOXBJTVR4TVpHd3lFMUxFeDVkQzgwcGNyby1URHZPT3d3SDdmWmVzV3BpdGFrcW00M2V6OWEtaVl1SXBoZjBqQ2taQVk1X0JXV1RsVWUtWTROV3Rlby1oMWpyelJiNjIwN1E3TmFDZTBYdw?oc=5",
+   "summary": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price Yahoo Finance",
+   "published": 1798139900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798141873,
+   "id": "1053f7c8f6516e6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7cb443e3066a96e2": {
+   "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJmWXAyUVczWGM4OXhndS1uMWlXMHpWa1JVMG5uMmwwSGNBdFdreWJqc1lQcG8tbWhuUzA0d0pPbUNZamNXTnZZWnlLclVja3FQeF8wVnVHbG1tdC1tTmVxeG1PRkRZZWwyd3hkQWlyMUJueUVRSC1nTWh0c2hlb3llSlhlSEFGTGlueWpHVUtFYnJ3M3c?oc=5",
+   "summary": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now Yahoo Finance",
+   "published": 1798139102,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798141873,
+   "id": "7cb443e3066a96e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "aae1587c054a44ea": {
+   "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVzRseGJTLUlfME52YmRCN0RQamJQUndYcWZuemc4OHNXMjlNdWdaYkFicC01VFl3SzlRTUlEZ3E4SVd4cW5QeFp0SkJpYWVzZmNMbXhYNk5xT2JHTDZUanVaTEZ2eWNvNVBqY1FXcWZoLXlPZTh6TDl5bEQyN05MOEt4Zl9XS0pGamdfVy05UkZURzZCMW1Tdm40ZUVNeHZNMGd4RWkzeW1oSVlOUHVoUUNnbVhXRWQySFFKd2dCdWFDbWZ4bTJYN3RVa1hIUE95cGtOWm55cG5LdWxwTEFxZ1ZudEs2QjE0c1AyQ3FhemEwMElPdmpFd3ZmNEtSYlVTSEFUcUdUdVM0YmJMOE1oeUVoVTZYNXc?oc=5",
+   "summary": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now The Globe and Mail",
+   "published": 1798139682,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798141873,
+   "id": "aae1587c054a44ea",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
