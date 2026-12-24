@@ -1,70 +1,5 @@
 {
  "articles": {
-  "8f33031e56a8cbab": {
-   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana Face Risk of Further Declines - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSFFGWkJiTUlnMDVRajVWRW5ybW9iQUxtSEY5Vk1LZlVUMnpZdGFRRWM4blh5VnY4X0FkQXUwYXpCTmttcnNoRjlBQ1N6OXpacG91OEozeHl1MC1OUXZ3NVZKYVA0d3gwUlR5eWxTWjRpMzU2Q2JvVjdWcTBtdEN6d2FNemRoc0FGMmJXM09SU2dhNF9nNFFoNG9jMXdEdlg4RlVGcTJZd2N6VElTT3FOS05LUEtuM05qY3lmZzlGc25xdng0djVMN2N4b0E2R2l2aEotMkpNbmxfNGhqejgyakVTeWNuQQ?oc=5",
-   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana Face Risk of Further Declines www.tmgm.com",
-   "published": 1797910155,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797910285,
-   "id": "8f33031e56a8cbab",
-   "score": -0.482,
-   "words": [
-    "declines"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "850b38c23f844312": {
-   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk extending their downtrend - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQWtRNFJLNFFEWDFLOEpXOVZpT3Uzc2xrYWhHdDB4ZnZRN3pXOXlPc3B0QWFzWDBwUlJRV1BaMjdubXNxdC1zN2s5ZmxHRFljUEFlcXVvS01KWGpBR2FkZGo5M0VzdFlpYjVRSlREVktWa01tX1FUN1Y5UDlfcFdCaDZfMWl6Zzhiajdrb2Mwc0dTc0JvVEhPNENzZlp3YkhKNkJFYTdoTFBjZXhCSXEwUWxJZ2p1MTQ1ajRrUUhpYXpkMzFpOFZKSWtoRHExczQ4Tm10NjdTejVfa1RyLThsYXFTUnpBWjNT?oc=5",
-   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk extending their downtrend www.tmgm.com",
-   "published": 1797910034,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797910285,
-   "id": "850b38c23f844312",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "77b2d511e96fffd3": {
-   "title": "Can Ripple, Cardano, and Solana break below their December lows? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTlZSeW83MTZ6NmZ0RC1xdWZOVk1OMDlTSXRnc1JtNHFGUzkyNnJXZ21nNEhHTk4yY0RiX2FOVm4zcUF0RnBkU3JFWkl1UkZFeFhtdFFXWlJmLXhWR3RjcHczMWpMMXFnTlVxcjFwTnF3eVdjRWhwT1dxbjF4Z3R5X3ZlWFlodnZXM1hzcjVxbGdFbGFnMlFkZ1k4dWp3SG12VkdQcU9jcGZuZXpmcnlBRzhycUU1ZXhUVWNxSy0ta0J4M1hYUVhCN3RQNTNENVpRcktpc1VWcUU2dndw?oc=5",
-   "summary": "Can Ripple, Cardano, and Solana break below their December lows? FXStreet",
-   "published": 1797909809,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797910866,
-   "id": "77b2d511e96fffd3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2b58cbffbfc51e02": {
    "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
    "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,23 +34,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a41fd57c0e3c4cec": {
-   "title": "HINC on Injective: Neuberger’s $616B Fund Brings Bonds Onchain - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbXYzUTQ2amxjQlkxUEpfYzBNdnpySEJlTE5mV01HYUZtczktTmlHb0FfcXFDWmRCSXY3M2VkWDhxQ2c0NG1oTjRXRnZPbUtTWU5yVUZaZk1VdFktb2lHcEk0dkJNQjM0NW84ZDVTbnlpcGZvVnhqMS1HUlU3OEpnN0h0VVRnQ0xZa0tPVA?oc=5",
-   "summary": "HINC on Injective: Neuberger’s $616B Fund Brings Bonds Onchain CoinGabbar",
-   "published": 1797910200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797911478,
-   "id": "a41fd57c0e3c4cec",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1033,27 +951,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "be7d05d5598df0e0": {
-   "title": "Cardano Slides 4.1% to $0.126 as December Rout Deepens and Treasury Vote Looms - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SeEluNVI3Mi1Kd05FN3hXOGpkWXlnZ0RBZExPOFF0LVprU2o3dVBsaHFtbUgtUzFlY2x4Z21tQmZNSjlOWWZLcmkwT19NTy1NaV9CdDBJWjZGa19qUlR1elZiam82djdQaVJ3Vzk2OXBSUlJTdWc?oc=5",
-   "summary": "Cardano Slides 4.1% to $0.126 as December Rout Deepens and Treasury Vote Looms BigGo Finance",
-   "published": 1797909900,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797917480,
-   "id": "be7d05d5598df0e0",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -23205,25 +23102,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "7504bdf66b95dd21": {
-   "title": "Could XRP Benefit From Ripple's $16 Trillion Financial Infrastructure? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtd1pfWS0zUDlZRWVveFZFa1N4eGh3NC1HZUp0NjMwOFhWbHNWTVM4Vi0tb25INTBOZ2YyTXNFazlEdEU1dkFBNjlXRVh6UVB0T09mN1VDWE5vZw?oc=5",
-   "summary": "Could XRP Benefit From Ripple's $16 Trillion Financial Infrastructure? Cryptonews.net",
-   "published": 1797910019,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797975672,
-   "id": "7504bdf66b95dd21",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "fff36ebe008894f8": {
@@ -46820,7 +46698,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d706198acdb2e908": {
    "title": "Ten wallets hold 97.2% of Solana’s $1.55 billion tokenized Treasury market - PrimeXBT",
@@ -60549,6 +60427,107 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "b19de3f45006c316": {
+   "title": "Ethereum plans to suspend a key staking penalty in its January 26 upgrade",
+   "link": "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/",
+   "summary": "Glamsterdam would pause slashing for certain conflicting validator votes while keeping stake penalties for conflicting block proposals. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798083059,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798083091,
+   "id": "b19de3f45006c316",
+   "score": 0.38,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa9cf491ca03ce7f": {
+   "title": "Paribu Reopens Withdrawals After $13.6 Million Hack",
+   "link": "https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack",
+   "summary": "The Turkish exchange says it will absorb the full loss after 39 unauthorized transfers. Trading continued while deposits and withdrawals were temporarily paused.",
+   "published": 1798083035,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798083091,
+   "id": "aa9cf491ca03ce7f",
+   "score": -0.885,
+   "words": [
+    "hack",
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9c958237ed5e6120": {
+   "title": "Ethereum Price Prediction: Can ETH Reclaim $1,670 Before Christmas? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHhLQ2hqWWJpdklqR3NUdlVPb1pLX2xPNFZLNk1lUWRnaEljd1F6YnRJRFZTamdtcEczRVJ0bDlxZE82NmRUXzFrLXU4dkdXTUpZZTBNQmRyaW93Y0hGME1jZ2locUl0OF96Zm9YZ0ZMczRrcXdzWVh2dGx2cUt2amltRkNMYmRmVnN2Z3dfODVzTnlMcUlTQV9HRFpJckctdGU0Uw?oc=5",
+   "summary": "Ethereum Price Prediction: Can ETH Reclaim $1,670 Before Christmas? CryptoRank",
+   "published": 1798055546,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798083091,
+   "id": "9c958237ed5e6120",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e96b8c4126193938": {
+   "title": "Solana Lean Classic (SOLLC) - $0.000001098 - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fanEtb3lyYVVZVW1UZlN2LWJGMGZzVTRwN00xaEFQbHBjZGpBQXdnMk1VdjVvWjdjcmZIVXlpV0F1TDVLV1FiYVZtTVZzcVpIc0VKNWJERzF6RVJrbkpBeERlZDBscF9jNTE0Y2ZXbThucUFGQktzRE1n?oc=5",
+   "summary": "Solana Lean Classic (SOLLC) - $0.000001098 Bleap",
+   "published": 1798054200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798083091,
+   "id": "e96b8c4126193938",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8eda6ccf3e4a96c": {
+   "title": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb3Ntcmp2a0h5cDhiTVl4T3BKMjRIRjRiQ1hpYzhBRXkxZkh4N2lSM2ZpWnl2VzBILW9VMWxWOXlzdlk3QlhWbEg1bnZ4YnFxTkRYbGJvdS15eWxYYnhnY25NSFdneGZmTjA4U0JqTlptS3UtZkp1SE5JMU5wWUVCNmtfSHZKbThrM0tDWXhrRHVDNWU3WjRiaElrb0RybnVhX0ZlVDE3QjlkMWJ3ZlJwdTNHQ2hRa0Z5UC1aNFp5elQxeUN5b3RSSFRQbXNMTW8?oc=5",
+   "summary": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? 24/7 Wall St.",
+   "published": 1798081740,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798083091,
+   "id": "c8eda6ccf3e4a96c",
+   "score": 0.855,
+   "words": [
+    "all-time high",
+    "down"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
