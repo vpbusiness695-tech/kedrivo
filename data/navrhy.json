@@ -22650,16 +22650,16 @@
   "354": {
    "coin": "LTC",
    "direction": "long",
-   "quality": 64,
+   "quality": 65,
    "components": {
-    "shoda zpráv a trendu": 16.5,
+    "shoda zpráv a trendu": 17.8,
     "síla sentimentu": 12.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 16, síla sentimentu 12",
+   "why": "shoda zpráv a trendu 18, síla sentimentu 12",
    "entry": 42.24,
    "sl": 41.750557763465736,
    "tp1": 42.9741633548014,
@@ -22675,12 +22675,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment LTC +0,52 (2 zpráv za 24 h)",
-    "trend: cena 42,32 $ nad 50h průměrem 42,17 $ (+0,35 %)",
-    "RSI 14: 54",
-    "ATR 14 h: 0,3005 $ (0,71 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "trend: cena 42,35 $ nad 50h průměrem 42,17 $ (+0,42 %)",
+    "RSI 14: 55",
+    "ATR 14 h: 0,3027 $ (0,71 %)",
+    "riziko trhu: 🟢 Nízké (28/100)"
    ],
-   "reason_short": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,32 $ nad 50h průměrem 42,17 $; RSI 14: 54",
+   "reason_short": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,35 $ nad 50h průměrem 42,17 $; RSI 14: 55",
    "news": [
     {
      "title": "Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge? - Analytics Insight",
@@ -22699,7 +22699,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 41,75 $ nebo se hodinová svíčka uzavře pod 50h průměrem 42,15 $.",
    "ts": 1798127465,
-   "valid_until": 1798139468,
+   "valid_until": 1798140070,
    "paper": true,
    "trend_ok": true,
    "sma50": 42.145792,
@@ -22747,7 +22747,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1602.43
+    "notional_after": 1593.39
    },
    "id": "354",
    "status": "novy",
@@ -22755,17 +22755,17 @@
    "messages": [
     6167
    ],
-   "checked_ts": 1798132268,
+   "checked_ts": 1798132870,
    "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>62</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 15, síla sentimentu 12\n\nVstup: <b>42,26 $</b>\nStop-loss: <b>41,80 $</b> (1,5 × ATR)\nCíl 1: <b>42,94 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>43,17 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 19/50 obchodů)</b>\nPozice: 37,44452 LTC ≈ 1 582,41 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd0tDQnc5WmgzS3lWaHkxS2h4bzZRTDB4akFDbVlsNk9VeGIzYUN0VmdORDg5S2RnNFFrMExwRzNPXzBfM1hUV2g1SUNIdHYtVU1nanRmallqWW1saGdjOUVQa3V0N3RmM3VaUFJLMW5qNFpZMmI0V3RDbnNMQnFEeTFwRU04ZnFRM3d3WXJPclVYUW44UjhmY29uZHQtbGk1RWhmVy01VHgtTnhLbmotUkt6VEJWb0lBd2pVeFlmNWhEUmdYTVBrR1JWaDlZVEVUNGt0QktJVVp6bDdQUG52VlN1NVBFSjlL0gH2AUFVX3lxTE92aXpTbkttcE54SUhsUE53TnBOOGFiMzRtZEhPMVVncVdVVlFaLTh5bDd2Qm9rTWVhemNUc2ktVW0xUlo4QkRCUXB3MUFYbjJiNzdaQjRvNWJHOW9ZczNRbk9EZmlNS3pqQ2xzeEVTRUdVdElPVkpKR2JBcVZQTXlWUG0tMFIxd2JZRUJVVG1RdGVfMnEwYXVINXJPcEFwRWd3eVN1REVOUU5iTnF5VmI2ZW9pb1FVVFgyOTBGMzRBRG5hMUN3TXN2OS1ONHpreG41OV94QTluOFZHa09kTHVBWUxYV3NiRmRRZGhqREJHaTJNWFlTUQ?oc=5\">Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge? - Analytics Insight</a> (Google News: litecoin, +0,98)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xU1p0eUktVGU5Ym5TZ2J2eGNqOU5PMEdaRUcxZ3pfMkpoTjJHZHZvaHUtMHdaUVdhMEVfc0tGVUZ1eVQ4WlhtQkRJOEczVV9XNWJlQy1rTzlwUQ?oc=5\">Litecoin Transactions Rise for Second Day as LTC Trades at $42.15 - TOKENPOST</a> (Google News: litecoin, +0,42)\n• sentiment LTC +0,52 (2 zpráv za 24 h)\n• trend: cena 42,26 $ nad 50h průměrem 42,15 $ (+0,27 %)\n• RSI 14: 52\n• ATR 14 h: 0,3044 $ (0,72 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 41,80 $ nebo se hodinová svíčka uzavře pod 50h průměrem 42,15 $.\n⏳ Platí do 19:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (LTC long): 7×, úspěšnost 57 %, průměr +0,05R\n🥈 Druhý nejlepší: ADA long se skóre 90 – RSI 71 je překoupené\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "355": {
    "coin": "ADA",
    "direction": "long",
-   "quality": 98,
+   "quality": 99,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 34.1,
-    "RSI": 9.2,
+    "RSI": 9.9,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -22786,12 +22786,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment ADA +0,58 (8 zpráv za 24 h)",
-    "trend: cena 0,1323 $ nad 50h průměrem 0,1287 $ (+2,82 %)",
-    "RSI 14: 63",
-    "ATR 14 h: 0,0009 $ (0,72 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "trend: cena 0,1322 $ nad 50h průměrem 0,1287 $ (+2,76 %)",
+    "RSI 14: 62",
+    "ATR 14 h: 0,0010 $ (0,72 %)",
+    "riziko trhu: 🟢 Nízké (28/100)"
    ],
-   "reason_short": "„Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni“; sentiment ADA +0,58 (8 zpráv za 24 h); trend: cena 0,1323 $ nad 50h průměrem 0,1287 $; RSI 14: 63",
+   "reason_short": "„Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni“; sentiment ADA +0,58 (8 zpráv za 24 h); trend: cena 0,1322 $ nad 50h průměrem 0,1287 $; RSI 14: 62",
    "news": [
     {
      "title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
@@ -22810,7 +22810,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1310 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1287 $.",
    "ts": 1798131694,
-   "valid_until": 1798139468,
+   "valid_until": 1798140070,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.12867424,
@@ -22858,7 +22858,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3183.02
+    "notional_after": 3162.81
    },
    "id": "355",
    "status": "novy",
@@ -22866,7 +22866,7 @@
    "messages": [
     6178
    ],
-   "checked_ts": 1798132268,
+   "checked_ts": 1798132870,
    "text": "🎯 <b>Nový návrh: ADA LONG 📈</b> · skóre <b>98</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>0,1324 $</b>\nStop-loss: <b>0,1310 $</b> (1,5 × ATR)\nCíl 1: <b>0,1345 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1352 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 44/50 obchodů)</b>\nPozice: 24 267,40018 ADA ≈ 3 213,90 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9fajA3dnpHVFVfX1EyNXNJbk5xMmdRWi1URmJWaGU2SkJ3cXZhREw0bVVZRENoWUxFRzE2STJ1cEFjMk5ZQjQ2Z0MxUmY4Ty1MSm15R0Y5anM5MWR2Z0N3SW5YVWtOS2ZEUFhCRG9KdG5QODhELUhlUEtB?oc=5\">Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni</a> (Google News: cardano, +0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNbk01SHcydUlQaUpxZDIyeVFwVWFTaURmNExqSkZSc2lybHNHeXlqZ21lbXJ4NmJPd0FRRF9FYm9yZkJnbzEzdGx5OXV2QndueXNIOWVRU2Q3UWswMHJ1cUhiUkpWMmRsNHhBaHJWa0FDcTNtaTN4dklicHhHUWMwUGJMSGZoaEpScjZxT2RMV2VFanF2c2lpMjNwd195Zw?oc=5\">ADA climbs higher as buyer support drives intraday upside - Traders Union</a> (Google News: cardano, +0,75)\n• sentiment ADA +0,63 (6 zpráv za 24 h)\n• trend: cena 0,1324 $ nad 50h průměrem 0,1287 $ (+2,92 %)\n• RSI 14: 64\n• ATR 14 h: 0,0009 $ (0,71 %)\n• riziko trhu: 🟢 Nízké (26/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,1310 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1287 $.\n⏳ Platí do 20:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ADA long): 5×, úspěšnost 60 %, průměr +0,27R\n🥈 Druhý nejlepší: DOGE long se skóre 96\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "356": {

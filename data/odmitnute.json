@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3437.46,
    "entry_ts": 1798127465,
-   "checked": 1798132268,
+   "checked": 1798132870,
    "reason": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,12 (49 zpráv za 24 h); trend: cena 1 572 $ nad 50h průměrem 1 536 $; RSI 14: 69",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "353",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 20.1,
-   "last_price": 1582.63,
+   "unrealized": 20.14,
+   "last_price": 1582.65,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 3448.92,
    "entry_ts": 1798131694,
-   "checked": 1798131694,
+   "checked": 1798132870,
    "reason": "„Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT“; sentiment LINK +0,30 (8 zpráv za 24 h); trend: cena 7,990 $ nad 50h průměrem 7,770 $; RSI 14: 70",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "356",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.41,
-   "last_price": 7.99,
+   "unrealized": 4.06,
+   "last_price": 8.005,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -24200,14 +24200,14 @@
   ],
   [
    1798130460,
-   542.79
+   546.89
   ]
  ],
  "next_id": 347,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798132268,
-  542.79
+  1798132870,
+  546.89
  ]
 }
