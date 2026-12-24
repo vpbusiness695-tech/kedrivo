@@ -1,46 +1,5 @@
 {
  "articles": {
-  "33df84e91a275599": {
-   "title": "SpaceX Catches Both Stages of Starship on Flight 16",
-   "link": "https://thedefiant.io/frontier/technology/spacex-catches-both-stages-of-starship-on-flight-16",
-   "summary": "The upper stage returned from orbit to the same Texas launch tower that caught its booster a day earlier. Catching both is a step toward flying them again.",
-   "published": 1797969182,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797969708,
-   "id": "33df84e91a275599",
-   "score": 0.124,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "792fb02b480306e9": {
-   "title": "Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeU1tdGd4SXgtMEpQOWJ3aG43RVBrWGlPQ3Y5U2NiZGZYalNhWWhRM1N1M2V4dHRwdzFLeGFVNTJoQ1hIOXhadldmd0lDbjd1ZnpZNldYSXQyMlVKV0hVcGpYc0xVeXRXSTl0UG90N2JSd0tXMFRBNnJVVDBfZnNNZnBsT1hrVTVEVThMSmdoT0d0MjE2TGI4ei1aQWxETzFkXzFxLWJ1MFhfT1VCbDgzUlJDang4WHM5SDFXZGpDYVp1a1dNalhucUcxbzhjZF9YWHFJ?oc=5",
-   "summary": "Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes FXEmpire",
-   "published": 1797969109,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797969708,
-   "id": "792fb02b480306e9",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "319c734afd6b8e90": {
    "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash",
    "link": "https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash",
@@ -149,23 +108,6 @@
    "words": [
     "adoption"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0c181c18840dc3cc": {
-   "title": "CFTC Seeks Comment on Strategy for Crypto Rules Through 2030 - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4RWdpWTlyRWxJUWc0Tm95RS1wb2hhVG51RDduOUI2YVp6RlRHYWFyZXVZelgwelJyUTNtRVdsWThGNlphTE1yajEzNGdvd2pHUDZ1SjhBSUNyaWc?oc=5",
-   "summary": "CFTC Seeks Comment on Strategy for Crypto Rules Through 2030 www.tokenpost.com",
-   "published": 1797969337,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797970272,
-   "id": "0c181c18840dc3cc",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -490,23 +432,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bad42368cc7ccfde": {
-   "title": "CFTC Outlines New US Crypto Rules in 2026–2030 Strategic Plan - Blockonomi",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNGx5TGNzbXZOVDhGX0Z3RV9QcFAzVG43M0lIUHZFc3FvWUxoaHZkTDJiV1RaNU5waVJtRVdEdTZzcXYzQkstQzBOcVFZdk5pWjhmS0ZweDRWMWEtQVZ0TnM3U0tzcWxVaWVEX1hpQnZxQktOQld1REhwX0ZUTnY3TE5oM1ZfWGJqZjBSM0hR?oc=5",
-   "summary": "CFTC Outlines New US Crypto Rules in 2026–2030 Strategic Plan Blockonomi",
-   "published": 1797969154,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797972471,
-   "id": "bad42368cc7ccfde",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "32e177470cdebbf7": {
    "title": "Nvidia Slump Shows Investors Still Worried About Leadership, Research CEO Says - Business Insider",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXM2RUhYSDEyTklYbGJhUmtlRzdlOGNveC1BMjZ1bWJ4cUtiRC1ZYlh6WUhxLVlTT1JFVkd4U1N1RVdtNjdOUldELUFUWDJRYTBSbDJLb0ozM1d1eGlLVmtSQmZLTF9EZzhCbGFOMXF4SU5hX0g2N2RlbDFYeEZiYUowZzVNXzMtMHVQZnJ6bnRidFhCWlpXMkN4VHBiLUFhcUE?oc=5",
@@ -700,25 +625,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "681e36a9190bbe2e": {
-   "title": "Bitcoin Update: Is BTC Stalling Near $45,000? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR1lWTnJubjdjZTNtZzlFcFFvVEJVRzdOaXlQZk1KYzV2Ri1wcWFfN1pJc1gxNldRdHF4UVJFN3pkOGJTakdHQjF5a0p6Q1VhNG9FY3Vsb25Wa2FpbHBQUy1aREtXdFV5NE5VcUduVGxrUE83VG5wSHRnU2VKMU9CaGN2STd5Q1YyX0RrNnZMTGJXdG8?oc=5",
-   "summary": "Bitcoin Update: Is BTC Stalling Near $45,000? Forex.com",
-   "published": 1797969439,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797973867,
-   "id": "681e36a9190bbe2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "e0c4cde0637860ef": {
    "title": "Can Bitcoin Sustain a Bull Market When Interest Rates Remain High? - The Globe and Mail",
@@ -1393,27 +1299,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e792d3db013e118f": {
-   "title": "Santa Rally for Ethereum (ETH) Hinges on a Critical Development: Analyst - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjNYVzJkVjJZSlc0VDdnVHhqOUdSdXZ3T0MxY2JsdzM3Wlg2VWt6ZmNTbGdKVExPOTVoZnZXOTlMR3N2VlJKZHFhb0d6cWpLS3F3WW01NjJWVmlaSUx4UGx6dFphakZacEJid1lNVk1FMW16enZxMDhUUGYtNFZfMTlldXJNLXFJcFlRZDFJS3NxNE1CaWEtaFp1eC1Hakl6UlVyYXFRZ1ZPTDA?oc=5",
-   "summary": "Santa Rally for Ethereum (ETH) Hinges on a Critical Development: Analyst CryptoRank",
-   "published": 1797969222,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797975672,
-   "id": "e792d3db013e118f",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -13963,23 +13848,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5dbe90cb84e1760a": {
-   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82dWNkLVJBSmYzSkY5SHFtTkV0em56U0xBcVU1dGloMVZ4THBfcy1QQ21OdWVmYm1uR1FpeGRlR01DR0xSeFpxbnYtakgwUFhFMkIyMmt3RFhMZy1VQzBB?oc=5",
-   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1797969255,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798026075,
-   "id": "5dbe90cb84e1760a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "859068783c874c70": {
    "title": "Binance Coin maintains fragile setup as MACD signals selling pressure: weekly analysis - Traders Union",
@@ -29629,7 +29497,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "339c6c3180474d3b": {
    "title": "NVIDIA (NVDA) Faces Governance Pressure, Is The 39% Undervaluation Case Still Intact? - Yahoo Finance",
@@ -30365,7 +30233,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f32bc01edef048fc": {
    "title": "Why Is South Korea Tightening Crypto Rules Now? A 2028 Global Review Is Coming - BeInCrypto",
@@ -35792,7 +35660,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "05ec334050f064ca": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal - Benzinga",
@@ -56096,6 +55964,78 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "0dfd296dca9c2811": {
+   "title": "Bitcoin Price Will End 2027 at $85K — Blockworks' Jason Yanowitz - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFczRlFiY1VMd1RoQTJkMjI5RnhUcDQ2eEs1ZmJUMDU5STRMMXNRNmlHZXhOZmdWZHgwYzZLMmhFVEZzRnN3Si1peFFFTkxVem8zdTRqVC1jcTJrUEE0bHRzWUFWbi1LN0xXSWRyS2pXMHVESlAxTzNvRlRybjRsNlZpbnU4TlkzOFhjMXJVdw?oc=5",
+   "summary": "Bitcoin Price Will End 2027 at $85K — Blockworks' Jason Yanowitz CoinMarketCap",
+   "published": 1798137000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798142304,
+   "id": "0dfd296dca9c2811",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7d414e6a44c0209": {
+   "title": "How Significant Is Owning 10,000 XRP Compared With Its Total Supply? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNC16WWE0ME1RVFhvaEJzWVpaMG9nYm5UWllqMDV4M2c2aVJ6b2RBbmR5VjB3dDVtRk9xcFZaTVR1b1JnckRESjBZQW1oQ1RiWHRpaFBjaXpvMFgyVi1KekFKZEJERDVWcVZvajNQaWI2Z3h3OWx5ZTRtRHQ1OHozaFpUaVdDR2N6aTlwS1A5NTdaZHIxQlZuYUFzT3lBY3RDd2RWOWNSNkRsazFPV00zclpsUnJNYWVWUEhqUDdic0tjcFk?oc=5",
+   "summary": "How Significant Is Owning 10,000 XRP Compared With Its Total Supply? 24/7 Wall St.",
+   "published": 1798141620,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798142304,
+   "id": "b7d414e6a44c0209",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb64effc031f69cc": {
+   "title": "Trump says this US institution is America’s ‘biggest problem’ — not China - AL.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTFPaVNPb1JhclZnS2YtTVpwek1qb0l4LXlHZXdsSW1QY1JaQkRhZDF6WjVhbDdkRGE0bFI3dzNPWENjX2NaNDZUY2ZtdmtVUEwyTGZvRkZBNWtBaU9UdW85bHJTN0lQMnVFdjAySUZBbDh5MmxLWGVhLXhqUW9ZMjRiVkVZUWx2UEdsZGxPZThZaEQzN2FmY2w4VDNXNDJPOFRGZVZxUEtDVlpNNmc?oc=5",
+   "summary": "Trump says this US institution is America’s ‘biggest problem’ — not China AL.com",
+   "published": 1798140900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798142304,
+   "id": "bb64effc031f69cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "296db0d11341aa4e": {
+   "title": "Yen Stuck in Upper 161 Range as Fed Rate-Hike Bets, Intervention Jitters Offset Each Other - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aTi12TE1vcXN6bTRKcEtrSlQtNFlRRHdzVWFxMURsMVZHLVB5RFZjT3liX1hHNjdNRklaeXdjVzJYUEdCT1Nrc1NUVDQ1eFhPY3ZEQzhweWJjRFIzU2NtTUtTOWZxZEk4ODcwSndyaWJfUkxIREE?oc=5",
+   "summary": "Yen Stuck in Upper 161 Range as Fed Rate-Hike Bets, Intervention Jitters Offset Each Other BigGo Finance",
+   "published": 1798127594,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798142304,
+   "id": "296db0d11341aa4e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
