@@ -1,24 +1,5 @@
 {
  "articles": {
-  "fb4662f351c780a7": {
-   "title": "Zcash rallies 15% as Anthropic research puts quantum-resistant crypto in focus",
-   "link": "https://www.investing.com/news/cryptocurrency-news/zcash-rallies-15-as-anthropic-research-puts-quantumresistant-crypto-in-focus-5101378",
-   "summary": "",
-   "published": 1797979409,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1797979861,
-   "id": "fb4662f351c780a7",
-   "score": 0.604,
-   "words": [
-    "rallies"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "76a1533ddfbebc10": {
    "title": "Bitcoin Tops Its Recent Range at $49,500 as Ether Rallies",
    "link": "https://thedefiant.io/news/markets/bitcoin-tops-its-recent-range-at-49-500-as-ether-rallies",
@@ -393,28 +374,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "27d164d1457fd6f1": {
-   "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdFVKbUI0VkgxVk9CX3IzYUh6UFpaMDBZVjIwZlR1M2FCZThadmpaUjk0TTIxQWFuSWhOb3pMem5vS0UzV0FUSWR1WWdJekNTMmFzQUZRaEJPbjlSQXZUZTM5YzJNOExqWTZ2WDdyNnY0QUNGc1JqOGNFa3NpVDMyZUViaWdja2VzdjQwVHhyT0xRY180VGVfZ0xfTzBTUm5kYzNOdkg1Y1BZS0hhdVdSMm5tSENVNF9rQzZSeDFKNmRRXzFsQ1VOaHl0ZkpwejZudDlmTE9VS0pia1pSWHZhZlBtclRrZzZKTHRQQk9NTXNrYy1kN3Q2aElwWXVvR1UzYWxrWTBSN05EWU0?oc=5",
-   "summary": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research The Motley Fool",
-   "published": 1797979769,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797982290,
-   "id": "27d164d1457fd6f1",
-   "score": 0.96,
-   "words": [
-    "climbs",
-    "surges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "97547f7388269db9": {
    "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
@@ -596,27 +555,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5adf2def6921d1f4": {
-   "title": "Bitcoin rises 6% to $47,580 - Lexington Herald Leader",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXVHVrSmViQnpkdmEyUnZSVHpYX0lhQkpvVFdfWE85dVRuSzhSbUlKMkJqQzJwang1RXlBcVRVcHB5RDFxUEoyUkcwb1hXb0JjQW0zNUdxSVFRWVN5NEhVcUxsdFlkOGhXWmFMLQ?oc=5",
-   "summary": "Bitcoin rises 6% to $47,580 Lexington Herald Leader",
-   "published": 1797979327,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797984689,
-   "id": "5adf2def6921d1f4",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -13159,25 +13097,6 @@
    "words": [],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9162f38ad98a4d07": {
-   "title": "Litecoin Price (LTC - EUR) price chart - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtQVdad25OaldOZkhWc05wOFA1dXF1Q2NqZ0ZqY2RzUkxfdTJpel9idGxxZ2U3aExWRVktQmE2UjUxbkNaTDZmY2xvWFUwNE9zMVd5UGlONE1kTFJqU3MwYmhDRkE?oc=5",
-   "summary": "Litecoin Price (LTC - EUR) price chart Business Insider",
-   "published": 1797979502,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798031468,
-   "id": "9162f38ad98a4d07",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -29573,7 +29492,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8648f9a44075ea2c": {
    "title": "Did Tesla Really Sell 75% of Its Bitcoin? - The Globe and Mail",
@@ -37824,7 +37743,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ce9e73176b9672e7": {
    "title": "Tezos Vienna Upgrade Enters Governance With Post-Quantum Plan - CoinGabbar",
@@ -39133,7 +39052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "ad5ef8f231147c3c": {
    "title": "Can Bitcoin Go Quantum-Safe Without a Soft Fork? Ben Fisch Says ‘It Works Today’ - unchainedcrypto.com",
@@ -39883,7 +39802,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "2ec7d4da87527dba": {
    "title": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027. - Nasdaq",
@@ -40096,7 +40015,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "546afa1d5f6326da": {
    "title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
@@ -40138,7 +40057,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "14a50e296fcefca8": {
    "title": "🚨𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: $Bitcoin (BTC.CC)$ hits $48,000 - Moomoo",
@@ -40157,7 +40076,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "83f8157c9d0d6f25": {
    "title": "Bitcoin Rebounds on Extended U.S.-China Trade Truce; Can Year-End Santa Rally Continue? [Kang Min-seung's Trade Now] - bloomingbit",
@@ -42228,7 +42147,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "17f815d102fdf910": {
    "title": "Bitcoin climbs back above $48,000 after post-PCE dip as altcoins turn green - PrimeXBT",
@@ -42677,7 +42596,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "c83a0e6b266120d2": {
    "title": "Losing Hyperliquid traders add $28.8 million in Bitcoin longs, analyst says - Cryptonews.net",
@@ -43889,7 +43808,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "08a45ec4ec2f196a": {
    "title": "Bitmine Launches Ethereum Quantum Security Alliance: What It Means for ETH - WEEX",
@@ -47903,7 +47822,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cc657e010109ecc1": {
    "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows - Yahoo Finance",
@@ -48508,7 +48427,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "7fa5b26280d667b9": {
    "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31 - CryptoSlate",
@@ -52102,7 +52021,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f2bc9c39c597cdd2": {
    "title": "XRP ETFs Attract $615 Million in 2026 as Bitcoin ETFs Post Outflows - WEEX",
@@ -52654,7 +52573,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "bdbcce8b34f06a50": {
    "title": "Bitcoin Kiyosaki sold for $2.25 million is now worth about $1.24 million - PrimeXBT",
@@ -53022,7 +52941,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "82219c87734ae5a9": {
    "title": "1 ETH to USDC - Ethereum to USD Coin Live Exchange Rate - Bleap",
@@ -53397,7 +53316,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "857d6dce9b48e966": {
    "title": "XRP price targets $0.815 – Can tokenized stock debut fuel the next rally? - AMBCrypto",
@@ -53456,7 +53375,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "99ef0dc396ade826": {
    "title": "Trump Blasts Fed as 'Biggest Problem,' Not China, Over Hikes - Bitcoin News",
@@ -54047,7 +53966,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bea0b5315d4e1436": {
    "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027 - Yahoo Finance Singapore",
@@ -54149,7 +54068,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f1e30c87939e038f": {
    "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -54467,7 +54386,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ce72192515c7ed44": {
    "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. - The Motley Fool",
@@ -54539,7 +54458,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "5bd47aa8ba8ea974": {
    "title": "Prediction: What Could 10,000 Cardano (ADA) or 20 Solana (SOL) Be Worth in 2030? - 24/7 Wall St.",
@@ -54825,6 +54744,200 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "08c6c672c7681eb5": {
+   "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
+   "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
+   "summary": "At December staking levels, CryptoSlate estimates ETHE would need a 5.45% gross yield to match annual supply growth after fees, versus 1.26% for Mini. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798152048,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798152664,
+   "id": "08c6c672c7681eb5",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c15f17ae162b5be": {
+   "title": "Utexo Puts USDT on Bitcoin Mainnet, but With Zero Supply - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNTNzaERodWhSRmM2YURTOWEzNVcxd29IODBUbU01MlVTVTQ4eW84M3FSTG9sZnRVX0YxZVUyWHBaSUZYR3l5OERCRnV6YXhQYW0zdEpVR3pFYTJGOENLbllPRjAzQVBHQ0U0LXpESTJ4YTJZcVlMTV84Tm9MSzBXQ1pyVGtJNUE?oc=5",
+   "summary": "Utexo Puts USDT on Bitcoin Mainnet, but With Zero Supply CoinMarketCap",
+   "published": 1798152300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798152664,
+   "id": "9c15f17ae162b5be",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "33434b21d3ebae4b": {
+   "title": "Prediction: Bitcoin Will Hit a Price of $100,000 in 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFFxOER3bFM1SWp6OHJGVUdnQ0ZGLWkzTGZuTE5LOExDbGd2eW0xTzZRWmczc3JLTnhFRktrU0doQjM0ZDYza3VRaE8yREppMS1SWDJPbVU4RVdmQm5XSmdyWlhuaUpEMjEyYmg4aGJkZGhjaXNqUG1fODNMMWE2Tkc2M0NHSU1LMGJySU9DRm1YRXN5c1Z4SDFDcFp0UQ?oc=5",
+   "summary": "Prediction: Bitcoin Will Hit a Price of $100,000 in 2027 Yahoo Finance",
+   "published": 1798107961,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798152664,
+   "id": "33434b21d3ebae4b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "66e4629698730087": {
+   "title": "Bitcoin (BTC) - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZktPMmxOVEhNVk9PeFlkRExVTmZzRmptOHMtMUpDaVJxbFVOZUxrM0s5blBrMjV6S2tkN2tjblNfckJiZzF2TXVRZHhyZVk4czdySmdrZFNBX3YtXzZoakRZcWlSSmFYNkJyTmNKRXpSZGZzLVdLMTFJY3owbnpzbktENVNfd1pQN0pqYnBwN3J3Q192V3hReVZGYTlLLXU3dnB4SVZsODUxNkk0VDdHcU5pa2hEX0dJT1NDLVpPb0dHWUg2R25FRTYxc0NBdko5OTNBVmZKYnVCRXR0eXd6dWxIaEdxVXE1TlM1RS12cDVNbkhTd0dEajlKRnRoR0o2S3FFVDd0ZTUyOTBUdnpVYWVKc2xsYzQ?oc=5",
+   "summary": "Bitcoin (BTC) Moomoo",
+   "published": 1798142650,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798152664,
+   "id": "66e4629698730087",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "55a8e3e80c345167": {
+   "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcHM3T0NWS1Jtalk5UDkxaGs4ZngyVS1jN3RoNi1aWDY3ZlZudzZicjBhQmNUbjhISmRrLWVvTWVUZkFib0tvcXZuT2ZPMnljTjU2WEtvZEMyaktrMUF2aFhfd1VSVlhfa1o3aTVMY2RTZXF1eE5HYV9CODhIUEdqWU96UjZtZEhIYzM1bnIwZ2J2Z1ZHdnk5REgybG9TODJEWEVTbTk1Z0RBalVWengtbzhaaDZxUWVvYjBv?oc=5",
+   "summary": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges The Sun",
+   "published": 1798147347,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798152664,
+   "id": "55a8e3e80c345167",
+   "score": -0.947,
+   "words": [
+    "crash",
+    "plunge",
+    "surges"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 4
+  },
+  "17965b59e15c3d4c": {
+   "title": "Could Trump’s Meme Coin Still Create Significant Wealth for Long-Term Holders? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMTJVMUJ5ZFNvTE05TkxGWHp1LTQ1LVk3VzNoUmZKZFhqYmdzY1AydHFPRnNxSFhnSEVPdV9HcW5oaElLMUl3aVlVTWxvblFzYTFlcnppb01sQnNIV2VmQklEUGVNOEtTb0xUNmFkSFJub3l3WnNEUzA5Z0lwQnprN01vQ1hfLS1nRURpVnpYRkVkNEtNSWg3MTFIM3RETC1nZ2JPRFFwSDhxS3h5aEcxM0pRNkh5RnFwY0VMdV81UGJRbFB2ZXpPYlJzRnA1NU1X?oc=5",
+   "summary": "Could Trump’s Meme Coin Still Create Significant Wealth for Long-Term Holders? 24/7 Wall St.",
+   "published": 1798151820,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798152664,
+   "id": "17965b59e15c3d4c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e8069b9fe9957783": {
+   "title": "Online Casino Payouts in Minutes Heading Into 2027 - Gambling911.com",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDamZXTUtRYldZeE9tYU0taFJYVFlBa0RBcHBPUExOVm9BcGhZM20wbjZIUUJWWGdCUEluZWNwcDQ2OEh4SXRqM3c3VDBNUVctSk1pUVBGbHk4RU5kem05N2JQY256bUJNRnBtWWI2VFUyNnc?oc=5",
+   "summary": "Online Casino Payouts in Minutes Heading Into 2027 Gambling911.com",
+   "published": 1798149950,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798152664,
+   "id": "e8069b9fe9957783",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fcd7f1c0edf86e3d": {
+   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQcFY4MWhvQ1RDU2Z0ZXhDXzhnRmZldGVLWWc2blBSdVBaOFBEbW5rQi1LNGY5UkoxTmp4QzJZemt3cnFPVDZENDlKdF9sU01hbXJiaGR1WTdpLUZzNmJoa0c4QTNoOHNQY2dSV004T3gtV0twTWR5WGdzTHo5WV8tSF9uQlM5ZTVFX2psNjlCUkcyT2lYMVlhNGExeTZFX1VnWnF5R1B5U0lnZE1EWEtqSEdrUHdNbUpKb1F2a2c5RDZQdDcxTHAyU0kzUUIxbFVIZDRWY3U3ay1OMkhSSXFhd1pGMHFlbEdXdjlRODc4YnFCeFJOMmtDa0p4Y3pQU3I1N1JDdDBOYms3aGZqNTJzNnR6RHhiQWY5VmVGWkhB?oc=5",
+   "summary": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree The Globe and Mail",
+   "published": 1798152123,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798152664,
+   "id": "fcd7f1c0edf86e3d",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4c8ebe560f67b493": {
+   "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRGxfa2ROZDVoM21nUDNYdjJvTXBKZFNDcjN6blZ4Vy1GYXg4Mlp0MW92UWtFZ09EcHZLWVJ3TGdiT3FBZHd4bnVsMHRTTHNGaE5FbmJtVHIxU1I0MExJOVNtaUdSQ1I3Zmt0QkJXaFpta2hkZ2EzaUxOTXpMalhnbUQzMHVmYzZqOTNGZmNaYkdCUy16R3dMb00tLUw1WjVhMDF0Q0pMcFVpYWQ0RktydkFiOUZVbFdaa3dTd0NVdjBpOEUzUVZVZllhbXVvUmYzTzNWaDhJTlRTQ0ZCX2FUSEl4Sm1WaFpza3NlbktVX2E1Nzg?oc=5",
+   "summary": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. The Globe and Mail",
+   "published": 1798147426,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798152664,
+   "id": "4c8ebe560f67b493",
+   "score": -0.716,
+   "words": [
+    "war"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c7763d3ed407950e": {
+   "title": "Silver edges higher with Fed rate hike expectations and US-Iran tensions in focus - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQmduOEpramRrUHRpbHo3d1FmUGttZVpjdENpTXZQTnd2MXAtM2FCd2o2d0JJZDc2N05UY1RVQmtwZzJILVZjQTR5eXctbEx5TV9IcnNqZENDZmJubjJiZU9jUUQwWmZ3c1Q4WWg2V3d0SzItOXpUNDdqMS1rMkR2dUdKNnozXy1lM1E?oc=5",
+   "summary": "Silver edges higher with Fed rate hike expectations and US-Iran tensions in focus Traders Union",
+   "published": 1798150538,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798152664,
+   "id": "c7763d3ed407950e",
+   "score": -0.751,
+   "words": [
+    "higher",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
