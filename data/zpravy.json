@@ -1,22 +1,5 @@
 {
  "articles": {
-  "ec31fa4a27268731": {
-   "title": "Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark",
-   "link": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
-   "summary": "Flash generated 3.4 times as many output tokens per benchmark task. At Moonshot’s planned API rates, its output would still cost less than Pro’s, but the full cost per task is unknown.",
-   "published": 1797908034,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797908497,
-   "id": "ec31fa4a27268731",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1df3fc1714aa22bb": {
    "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
@@ -68,26 +51,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "25ea0ed025a57d50": {
-   "title": "U.S. Treasury Yields Surge Past 5%, Fed Rate-Hike Bets Mount as Gold Falls to Near Three-Week Low and Heads for Worst Year Since 2013 - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQTG5aQXZnbVNMRUtkX1JfR2U4cEpvTkJyZTRNR0xPT3ZmUm50dTYyajdrbjhtSUpNZmRxdk9iZkZvZUJrMnZBRWdydkFaQ1FMX3hWMG14cWdOM0I5Ujg0M1RfZTBBbC1xTWdLTjdDUGVhYmVLWFE?oc=5",
-   "summary": "U.S. Treasury Yields Surge Past 5%, Fed Rate-Hike Bets Mount as Gold Falls to Near Three-Week Low and Heads for Worst Year Since 2013 finance.biggo.com",
-   "published": 1797908100,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797909070,
-   "id": "25ea0ed025a57d50",
-   "score": 0.537,
-   "words": [
-    "falls",
-    "surge"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -297,42 +260,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a9a4fe77a3a7a676": {
-   "title": "Why Did 'Big Short' Michael Burry Exit Nvidia Call Options in Less Than a Week? - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNHhyM3pKTWZGQzFLRlpFSHFPVDdPRnkzU0V0bUdPZ204UUdSamxkR3Z3N2otaVRlSlRwVUp4di1MTmd1MGVBWGdBakZYWVNrZzVNWmZzSm9GSEtXbWF2T1F2YjVXWXNROVQxMGRfV2VWaWxKdDV2WUZHbUt0VnNzSm9kdWpLNWZ0ZF9tUDh0anVmZnYzbk1LS1BYMjRkUEFnMVVmRGlpQ2xaNE8wR3A3WFZ6Z2x2TmIyeWlzVzRPOHQtX2dxTlBiMndtcGZ5WnVuTjlN?oc=5",
-   "summary": "Why Did 'Big Short' Michael Burry Exit Nvidia Call Options in Less Than a Week? NewsBreak: Local News & Alerts",
-   "published": 1797908273,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797912108,
-   "id": "a9a4fe77a3a7a676",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "864cc81aba4c37f9": {
-   "title": "Nvidia Stock (NVDA) Rises 0.2% for 4th Straight Session (Dec 21) - Gotrade",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZy0wbHpOLXFubjE5azVjLU9pN1Q0Y1hqTVdwTjdkbk04cFBqOHlFTkc1RUp4dG4yTGNxamZqbnVEV2kybzN0YURLSVhqZmlDeW5OZi02bXlsTWt6TkxyTXNGRF9yblI3cEFXbEE4aDFpT0NvV09WaHlieHRPTUppMQ?oc=5",
-   "summary": "Nvidia Stock (NVDA) Rises 0.2% for 4th Straight Session (Dec 21) Gotrade",
-   "published": 1797908400,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797912108,
-   "id": "864cc81aba4c37f9",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -9494,27 +9421,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "f678fb649a8ff05b": {
-   "title": "South Korea’s Bitmax Plans to Sell Its Entire Bitcoin Reserve; Shares Hit Limit-Up - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWExveDA5Q0ItYnN2QWhvb2w4bDNVdTVBNWpMY0NPVk5obTdFR2NyUzdqNTFMd3BobVd2RmNocmhNbDVxakw0TWg0T3NnaEQ4Um9WbmRrTzhzLVVhQmhSdGM3a0F2dVAyTmRVcWdXMWVNR0RRdHlmVXpkemlzOGVpSV84SmpLTXZBaDZ5bzhCcnBfdVVDZjZSVmI5VkJUUmFEUm8wcVFjZFUyenE5Z281d1hZLTZXMXFFcy13?oc=5",
-   "summary": "South Korea’s Bitmax Plans to Sell Its Entire Bitcoin Reserve; Shares Hit Limit-Up Koin Bülteni",
-   "published": 1797908432,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797940891,
-   "id": "f678fb649a8ff05b",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "bbdb5a5dd78fc8d8": {
    "title": "How US Prediction Market Rules Affect Kalshi and Polymarket - CoinGabbar",
@@ -29032,7 +28938,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fe69c5c6fef400f1": {
    "title": "EMURGO and Yoroi exit Cardano governance roles - grafa.com",
@@ -59324,7 +59230,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e779a9c3313b86c5": {
    "title": "Upbit to List These 3 Altcoins! - Koin Bülteni",
@@ -59926,7 +59832,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2f1ef75a44c912fd": {
    "title": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View? - The Globe and Mail",
@@ -60304,7 +60210,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "de725fb3e03598fb": {
    "title": "How Rare Could Owning One Whole Bitcoin Eventually Become? - Yahoo Finance",
@@ -60323,7 +60229,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9cb553f21b492d77": {
    "title": "Ripple’s David Schwartz Floats 589 Meme; XRP Bounces - DailyCoin",
@@ -60398,7 +60304,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a009fd3d1a29d934": {
    "title": "Inflation eases slightly, but prices remain high as Fed signals more rate hikes - WILX",
@@ -60475,7 +60381,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "07bd3314c869deaa": {
    "title": "1 XRP to MELVIN - Ripple to Melvin The Internet Live Exchange Rate - Bleap",
@@ -60514,6 +60420,163 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "85b89cd9453175da": {
+   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+   "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
+   "published": 1798080787,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798081299,
+   "id": "85b89cd9453175da",
+   "score": -0.8,
+   "words": [
+    "stolen"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56eddcc7f89b21de": {
+   "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+   "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+   "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+   "published": 1798080720,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798081299,
+   "id": "56eddcc7f89b21de",
+   "score": -0.336,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da95ae8839d94d44": {
+   "title": "How Rare Could Owning One Whole Bitcoin Eventually Become? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLTRrV2FuMWJtdUFBRzF4UEJJX3dWNUkxUzgyQkxhQUpwdHYtOFl1QklXR3pJa0tkcTV1N2gxZ3d1TnFwOHNyb3BaRXBZX3Q3OTlma0tIUnRZZkdZejhtYjRNUHFlNzEzTUM4Y21TZkZuQUhocE1oX3VIdVlHMG81emtxWEUtekVHU1F4a0U0Ykc4VmJzeGR0RFl5ZWNaelh1M3RvN0NNaGJhSTBnQlBKUzVCYk9uakNUQmJvM3JSaDh6dGVsb0ZJMlpxRHJLSGdlT2NhNXN3WUJQUQ?oc=5",
+   "summary": "How Rare Could Owning One Whole Bitcoin Eventually Become? The Globe and Mail",
+   "published": 1798080088,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798081299,
+   "id": "da95ae8839d94d44",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dcb84c464a9ce98c": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal, Says Analytics Firm - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORGJGdm9GQkRoWTB3RnZQbUtMVEZJQXg1TE5JMFd6N09yNUhqNVViSXM5Q0hPdHB0Rkh2dVNtX002cUU4ZldFOUdsYmhMUWlwZ3pUVS02TEF6ZWpLOHM1c0dlaHI4b1dWSkZKUmVXSU9UNm1TWDIySmpENmdYTVpoNmxfUl9vSnFYVUZxZTBpZTk0SE84RTFJYXJIQ1BHUXlJV1dqT1NfdlJ2a052akxOUGt4U1Qzc04tTTNCUnRqVXNhYVU4TFJkWHJXVHMzdkQ5Y2dXRFZDTWZLZ2xCNGxfUTQ1aGEyNXpkNmhsN2l4ZWZiMktXMF91Um1GNm9YQ0N2RFRMb3M3OA?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal, Says Analytics Firm TradingView",
+   "published": 1798076760,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798081299,
+   "id": "dcb84c464a9ce98c",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1c39ed461aff40d6": {
+   "title": "Bitmine Forms Alliance to Help Custodians Prep for Quantum-era Ethereum - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ1Q2djVscVQ3NUppaGFIa1oxYWszdmlBYV9vYy1RcmZISjVER1k0cjRSMHg5ZnFyLTJMZTA1TUZCTFFBa2VpSzB1MVh6Y0JUU3FyZktlUGFhbkJVRTVleUFGYzhYTGZmbFgyY243aUtKbEU5a1JLQjhzc0cwSDdDM19HM084T3pGSFYzWWthQWFjZw?oc=5",
+   "summary": "Bitmine Forms Alliance to Help Custodians Prep for Quantum-era Ethereum Briefs Finance",
+   "published": 1798080360,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798081299,
+   "id": "1c39ed461aff40d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "15ac90e76f9e6faf": {
+   "title": "Prediction: What Could 500 Chainlink or 30,000 Cardano Be Worth in 2030? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQjBBMW5PZXhMTnJZYXExZnF2QlhQNmltdXVnVlJoM1JIR3RQUEp1ZkpqVmJSSlJHS1pfY3FJbXRwcGhtOC11bUJaQ1hrVnowZ3hSd1JlUHZoaHdiTjUyWVAxVGZnYUEwX19KOUFxQzdCUFJjd0dNcXNuOTBZV1BGVGIzcUNGaUowT2dDODBJU3lzT2lkQ0dPS1FmN3FDQnpkZmNuWkp6ek1ldUZseXJVQ1dHRTV4Z3BVYk9QTFNCZ0lJQmpIZVZV?oc=5",
+   "summary": "Prediction: What Could 500 Chainlink or 30,000 Cardano Be Worth in 2030? 24/7 Wall St.",
+   "published": 1798080420,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798081299,
+   "id": "15ac90e76f9e6faf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ff4706146519f73c": {
+   "title": "Two-Thirds of U.S. Crypto ETFs Below Break-Even, With Fee Revenue Concentrated in Two Funds - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdXVhQU5RV1I1Yk10LTMtaU85RzY4YTJjcHpDRzAtSEJsY085VHRreC1QT1lUeXh4aFA2bktQSTByTHdPdjNLSm1lVGNPekxpYU9taHdGRjB3V3diRkZZN1ctWFdIWVdYdzBYelU4SjBTVnV1cEQtQmZ2dExSY1NkMGJTVGc1Q0Ytb255VzVwSUtCTjB1am1NV2RFbXc3cEtLSGN4YVE4MEVpdkoycDhxR1E4MXMyUmFRYmIxNTkzcGsycDc1VXpV?oc=5",
+   "summary": "Two-Thirds of U.S. Crypto ETFs Below Break-Even, With Fee Revenue Concentrated in Two Funds Koin Bülteni",
+   "published": 1798076974,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798081299,
+   "id": "ff4706146519f73c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "33e90bd20bfa0ef1": {
+   "title": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLTM2Qm40cF9SMzZibmpKbzVKaDRJa2k0WXpvUENMOHBMeGhERkpzNS01QTRhSENuempUYjQybUdUMW9zMldnQ2w2OEFmNXVuWnJpUXg2XzNlSmRXd1ozQ3VPZHVvcTloTGJJUUo3ZUQ0M291YjFaMHpHTU9mMnRsS1NQTmhBZnBSb3pLcmNVc1BqVmdGZHR0RTRIeEFnakJHUGxWaTBENDZqdnhrNTN3UVRvWnA0MjJPQWlQVmUtSzkycXA3X1BnSF9WcFY5cHVjYzVtSFJJRjI4R1g5aWxpYmZMQdIB6AFBVV95cUxORkx3cW8tckZLUWJ4c21McnVPYTBva0lxQ2JXNFJIdHJ4V0RJcmtDOFhEODRUbkZmbFA5UDZ2ZzhVMGh6c2h4LVAzUjhyS2JkbTNObzFTQnRKRjJfdTF6QnR3OE5UZ2xEdkJsOUNuQTNYeTRMcE02Y0c0VkZEOElCYXBmeG9ZcUxSVkJMNFRsUThNTEhXYXV0U0pIS2ZsV2hNeEVZaGpHdG1KUFRZcVdLM3RZSFFDWDR6OWd0YVhzZ010QUtISnlrYXp6cFM4R0ZXcHFnUEJ5X2xXSHdkS20yN29XeVRVM1NL?oc=5",
+   "summary": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets Livemint",
+   "published": 1798080643,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798081299,
+   "id": "33e90bd20bfa0ef1",
+   "score": -0.891,
+   "words": [
+    "lower",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
