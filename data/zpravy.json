@@ -1,60 +1,5 @@
 {
  "articles": {
-  "3c5d45cd01a8e025": {
-   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
-   "link": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
-   "summary": "Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ Coinbase CEO Brian Armstrong wrote on X on Sunday that most crypto tokens were noise and speculation, naming Bitcoin first among what he said works, and drew praise and criticism. This post Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens",
-   "published": 1797900345,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797900666,
-   "id": "3c5d45cd01a8e025",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e218f2fa7460dc9c": {
-   "title": "[Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Downside Pressure - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tcDdPaGJpV3o4QmUwV202OFktZHpNZlF1S1phdnhHQ2dqS3JLRmFRcVlvTnpiSTRsSktTQ0l5M3lBajZQdlI4eWlvRmUyZllTdUl3Zw?oc=5",
-   "summary": "[Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Downside Pressure bloomingbit",
-   "published": 1797900524,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797900666,
-   "id": "e218f2fa7460dc9c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6a6d9709ba8a1d58": {
-   "title": "Davido Claims He Made Over $1 Million on NVIDIA Stocks After Jensen Huang Was Reinstated as CEO - Complex",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaFFQbVFsdWJZZ19zVEdqdFBnbHppVWlib3pWb1FCV0tYc0xWRndmVElNZV85alh1VW44dEMyS0N4NWY3MEJNMkZtem1HVXM3cFRydGJKdmx0OENzVm5TTmVSb21rbkF6b00wMWdMOWdaVHg5bnI0eDdOZFRkWHhmMjZrcw?oc=5",
-   "summary": "Davido Claims He Made Over $1 Million on NVIDIA Stocks After Jensen Huang Was Reinstated as CEO Complex",
-   "published": 1797900593,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797900666,
-   "id": "6a6d9709ba8a1d58",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "97b5567ddba79bd9": {
    "title": "US Weighs Curbs on Chinese Access to Domestic AI Compute",
    "link": "https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute",
@@ -71,23 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "8fa6e7cffdd3e44a": {
-   "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV21iSTFZaE1TQ2liT3JaZjlFSFZyeGU3aGRlS1ZmVVQzQnBLTTNoSk43SUhGc3pGRlpTODFnM3JCZUJIejJxeDJtTE1mZ3c5aGhiQkdmQkR6QUlaTHJlRXdkdG50UDl6YUd5di11Sk1qWUthWmxZUGM2Q0V3R2IxVXc1SHd5SGt3cGN1U2t3SmtlcHVhNGNSNHBHOA?oc=5",
-   "summary": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. Yahoo Finance",
-   "published": 1797900600,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797901300,
-   "id": "8fa6e7cffdd3e44a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "91e76dd64fb2002c": {
    "title": "Kansas Declares Disaster After Unemployment System Hack",
@@ -106,27 +34,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "fae60d2a7da7f793": {
-   "title": "Bitcoin Falls Below $45,000 as Quantum-Security Fears Deepen - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BQl9tT0JVSTR3RTRPT0FiUWVuRlZ1YW8taHJacEpraGlHbmRuODYtME85UmZQc01uU0J5UDM4Nk5hTDd1bzdkMVFDSTlVUEFRTU1ZVk9JR04zS0pDcEhtU080VzBBSDZVV2QtTG1DRENSc3Zf?oc=5",
-   "summary": "Bitcoin Falls Below $45,000 as Quantum-Security Fears Deepen Businesskorea",
-   "published": 1797900534,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797901870,
-   "id": "fae60d2a7da7f793",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "4d3102d1e5a4a5e8": {
@@ -226,23 +133,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cb54feabb444d3fc": {
-   "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2k2d2M1YnM2bVdOSk5XaW1KS1pESHZLb2hSNlVOWm45cWhpOWM0d1NnYlNoWTlObU90SVFjclR6SkdFWUZqbGt6aUlkVGZCaFltZFV4Q3dJX3M5c2FUOEhQY1BXM0hmcTd5eG5fNHlaNXVCaXhMczhubFFMNXN0ajhTekdrS1A5U2x0UUFOelRPUkFiRGs2Z3Jn?oc=5",
-   "summary": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. Nasdaq",
-   "published": 1797900600,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797901870,
-   "id": "cb54feabb444d3fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "bc4606f2f978e8a6": {
    "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh - WSJ",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndwZDZ0bXozYVpJVkg4OExHQzc5ZXFBMnducGd2cjNhZFdkSm1rU05iUExZWTIwbjh4QmZCN2hKcWVtV2pxT0xBZXh1N19zUG5ZbWFCOHM5dUsyeldKM3ZCMkhGcTZZTGRjcmFtSk5mUGJHanptU2ZtdkVfR0F2ME5faVdzeUdIeEltMGtCVlZLaVFkS2VHSDRiaXhPTFJJY25jOUZpYm5sSjZiaUk5R3h3?oc=5",
@@ -341,25 +231,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6d0a838f9c16434b": {
-   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tTy1UV1RwelAwWFQ1Q3k4VEpVWkl0WUc1M2Eyb3hNLXVhRl9EYWtRRk9fRFZsazNtMDFucWVRRWh6LU9EUGU5UUNnajdpMG5Va2xBWjBEZWdZcHJoYVhDMk8yT085ZjJfOHF3RUFKRWZEOWZFYUo1WGdrR2hTcWM?oc=5",
-   "summary": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ Bitcoin Magazine",
-   "published": 1797900426,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797903089,
-   "id": "6d0a838f9c16434b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4c85e0452a7c6f4a": {
    "title": "AAVE holders back paced borrow caps on Ethereum Core - Cryptopolitan",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3JGNlZ4NldxSnVrM29DdXUyRmZrZ3RFSF96SFp4Y2Zwd1R0SXI5WW5PaGFvWmtBNndwMEc1bXRHYWljbk1PbTNOWEEycDBzX205N29WNDZ3cHNQV3RRQkFWa0JIWUJqd29obEhxUUxjSGd3ZlNZWXQtRkl5LW51Rw?oc=5",
@@ -391,25 +262,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8bf32a482b274f50": {
-   "title": "Coinbase CEO Says Most Crypto Tokens Were “Noise.” Does XRP Have a Case? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVRRQWp3Yk5uUnZsaUFKQk9hVXlDZGY5SmQ1ak1LQk9CazkyMUdoeVVhMGlCV3BzLU9QSGdQS3pGVUtpc2FGYnJCUGdmd0ZVYk5XSGRVX1Fqbkd6ZTlmV3MxaTJ2MmdVbXNYYWdCamRvbkpoNzNkSHlkSk1TZ3RqLTV3WEtCMnloV2c2d3U2LWxtLU5qOTNHUktYMHN6Z0pkM0l4ak5IRy01bWkyYTRsekZtYW1aMHZveU9TZkk4MVpMeUEwcGFudlo1Y3R3aWk1UTg0aFgyOEZaV0lZanJhWC1LYWJyMTA?oc=5",
-   "summary": "Coinbase CEO Says Most Crypto Tokens Were “Noise.” Does XRP Have a Case? The Globe and Mail",
-   "published": 1797900179,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797903661,
-   "id": "8bf32a482b274f50",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -637,25 +489,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b6e2d48ad9de1361": {
-   "title": "XRP vs. Digital Dollars: Can Cryptocurrencies Compete Without Native Yield? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVR5R0NtMVBxbG5fQWdKd2tIUWxXRzFYcmpXSzhwdUM0YllET3lhV0ZUMEE3c1hlVnh5bm1sdndsM1BtbUQ2OHFrdy1zcFRRbnVmRUF0VnJWMGh4OE5BRU8xT0Zpc3ZKanpTR240Zk9zSy1WS1ZxMGdUdU5DVFlUX0ZkTXBtVW5DQi0tZmhZcVJ2RXM2T2pLV0c4dldhMDhvNjFERlFYRXJtTnBzM1JR?oc=5",
-   "summary": "XRP vs. Digital Dollars: Can Cryptocurrencies Compete Without Native Yield? CryptoRank",
-   "published": 1797900407,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797905995,
-   "id": "b6e2d48ad9de1361",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -16487,25 +16320,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "cc854656d16d7b11": {
-   "title": "Ethereum ETH - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnUHlLZ1M2dV8zR0psT21nOS1MNVdEcUtINEpQdDBXN3ZEV2lDT2R0dFpkLS1CWGg4ajhMejk5eU5IRTZvaHFCaF9QLUdQc0FUUWtiWlFUVE1fVWMtOG5vcGxicms?oc=5",
-   "summary": "Ethereum ETH Blockworks",
-   "published": 1797900260,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797953487,
-   "id": "cc854656d16d7b11",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "31e9f962e5a2f252": {
    "title": "Jensen Huang’s Year-End Letter Promises Nvidia “Computing in Space.” Here’s What Else He Said - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcHoxa2NtczNpTmdYdEZ4cHR0NV9TRnJrVXotTnlsajZZNHU4RW1vNnQ0dldhSGY2cEE0WkQ1bERoZkNNSV9WMXVXWGI4WUk2cFBUc1JaR1FYTTJ4SzhOSEFSZXJfVE5GQ3RIbG5pUHhzVFZwX2NXbWpvU2ZLTktBUk0za01xOVo0bzdVTkd4Y2lVcEs5UHRQSVdrSzk?oc=5",
@@ -23413,27 +23227,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cd4ce78a33e5b987": {
-   "title": "ApeChain Launches App for Switch to Chainlink CCIP - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa0NBT0FJSFRXV3lPV2Izb3pERVdxWVZ1UWdzeFowZUk3cUZuZmNCMjNBN2U4Y2VhcFFFZmxudDVSd3Y4clZDX3RLSmYzdXhyd01xX0pxczMzSXNHTWs3Q2lNSkFfTWViWmNaWmdTckFRbzZjaUtxSlQtYkpzMk9DcmpQOFlyNEcwWUNNUWVxNTBIQnJmS3g4?oc=5",
-   "summary": "ApeChain Launches App for Switch to Chainlink CCIP The Defiant",
-   "published": 1797900292,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797972069,
-   "id": "cd4ce78a33e5b987",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "4c14888ef4300127": {
    "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
@@ -60567,6 +60360,83 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "77c509efec845973": {
+   "title": "Bitcoin’s Biggest Rebounds May Come When Market Fear Starts to Fade - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbE4zWVpwU3B6VlBEVlhXN0twblN6NEZINERJUC1kMk1yQjBxZGdrRjE3cy0xY09qU0JTWDFnM0N3bzU1TmFFSWZqeFF5VGlZZERKZEFXSFN3N3pqR2l6elJLdVhLWVVzWVQtNmhGUzY4UU1icmtxVFpGZHpvT1MzMWpqeU5nT0hnMExieFpoSzVNU0tUckpjM01Rbk1NekVSMmdjSndhbw?oc=5",
+   "summary": "Bitcoin’s Biggest Rebounds May Come When Market Fear Starts to Fade CryptoRank",
+   "published": 1798070165,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798073463,
+   "id": "77c509efec845973",
+   "score": 0.149,
+   "words": [
+    "fear",
+    "rebounds"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7d2f34e66d4e92e": {
+   "title": "UAE Royal Dumps $500M Stake in Trump Family's World Liberty Financial: WSJ - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGh3QlZkSnlHRk5DOTN3Sks0Y0dMOFVOajVOdVlpWVBoeVVLMmJ5YUI4aXk2Y29Yc25iZE5tVHBtSzNlUmZmcUp6b2tRdFNhNWRYM3J6a0E1SnNsb19RQzJYUFFFb0p5YkpaZHNFMTdRTHZrNFZ6Z1kzN19qbHZvbGw3OWdSY3hNalFtMk9tSWpxVXV3MmdVTQ?oc=5",
+   "summary": "UAE Royal Dumps $500M Stake in Trump Family's World Liberty Financial: WSJ Bitcoin News",
+   "published": 1798061400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798073463,
+   "id": "d7d2f34e66d4e92e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bce3112c58bc792b": {
+   "title": "Gold subdued as US inflation data fuels Fed rate hike bets - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHJKdGh0cEstX1cyemNvemx5aGNReU5FS01qTDUyQnRxQll5QmtER3FDU2JsalNjd2ZQZzFucjF2WFZTQUIwWFdpQXJVNndwNFFYXzFHZmJYbjRWMGhZUjQ0TnRGVHJsMWxjX09Objk3NXpUMVdwN0hKVlh3cDcza2dXRlJvQno2LVVpdEVISGswU3pyV3M2aDdfelhfYjRNeUppQ3psUXZGeE11Y2hvYQ?oc=5",
+   "summary": "Gold subdued as US inflation data fuels Fed rate hike bets marketscreener.com",
+   "published": 1798072933,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798073463,
+   "id": "bce3112c58bc792b",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9eee2bdeae90538c": {
+   "title": "Gold Slips As Traders Expect Further US Rate Hikes - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2drdVRTc0hwcU93S1gyMW9CejRzajBvOEEtamRnMWJQMzV6MGdXc1BTNXJCdEY4NlhTekhSOGllalhtZWNlUnJYdVdoMW12MU9QOWkxaUV5QXB3S0MwdXhuRGhrUUFEWGhhc3g4TWZNTmo1RU5yemlZYmtJejFZOG9FcTBfQQ?oc=5",
+   "summary": "Gold Slips As Traders Expect Further US Rate Hikes Finimize",
+   "published": 1798073249,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798073463,
+   "id": "9eee2bdeae90538c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
