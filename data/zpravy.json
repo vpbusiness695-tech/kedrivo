@@ -1,24 +1,5 @@
 {
  "articles": {
-  "397c3881301f4c33": {
-   "title": "210k Capital raises $55.9M for Bitcoin-focused fund - Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbXQ2Wkp6Tk10bHpXMkdpamFGQzFMZWNrMEE4TFFtRDNGVjFFNDRrTDJsMkZudTBjenY0SjBoSjlvRVBRQ3hKMVJ6MHFDNHlRbUo4TzMtMzNneG9oeDc2UWVBQ3N4RG40a2tYQnVEV0ctbTlLZGptS0dxV2tmaXpLVDZDRVFXZHczdFdJbw?oc=5",
-   "summary": "210k Capital raises $55.9M for Bitcoin-focused fund Dealroom",
-   "published": 1797919066,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797919291,
-   "id": "397c3881301f4c33",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1924ee00c9c3ddeb": {
    "title": "Solana Price Falls 4.56% in 24 Hours, Erasing 74% of a 6 Day Gain",
    "link": "https://bitcoinist.com/solana-price-six-day-gain-december/",
@@ -39,26 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fead716a0d4522b1": {
-   "title": "Cryptocurrencies Price Prediction: Hyperliquid, Ripple & Ethereum – Asian Wrap 22 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOENhSGRCTU4xZ1pTbzVXcjVSWnlPZEFxQlROVkw4T2lqWG1vLW1zcVg5dTlIcTBWTU1PaDlPMnl4WW5YVFZQdVp3VFRoVjhLM2pyTmpJWHpYcUhEUUFBQks4LVpBMVFrRVk4ZWFPQkxJa0ppWjBoOExjcmhaM2JQdldCSnFMT0dXODlZaGtLeFNrRTMtOS1QVU1YNWNBeWVhVEV4ZjRmcHo1em1PT1M4Z1VHYzhRNThGWGFfZXk3dTVNN0VXLUFBVnB1YVYySS1ubEcyWUdIeXV6RlUw?oc=5",
-   "summary": "Cryptocurrencies Price Prediction: Hyperliquid, Ripple & Ethereum – Asian Wrap 22 December FXStreet",
-   "published": 1797918815,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797919865,
-   "id": "fead716a0d4522b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "a6e27e48b0a6cf9b": {
    "title": "XRP price at Dec 22, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -118,25 +79,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7b5a9d565caf9a73": {
-   "title": "Ethereum News Today: BitMine Hit 5%, But Who Is Moving ETH? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0F6M2VTdGsxbVdNYlA0ZG5FeTZUdzZ5NTd4WFRZNzl0bTVDbWxCR3RpQUNwenFMbVExcjZLQTJ6WHhfZnBiZXk4MUcxc1c4ZDQxd0taY2YtYlpuNFBac1U3R2pveTlwOFZ3MGg1Q0RkT3FLN1VkejhzYk9zM1hfTjdIeHUyM3BKcnpGUVhB?oc=5",
-   "summary": "Ethereum News Today: BitMine Hit 5%, But Who Is Moving ETH? CoinGabbar",
-   "published": 1797919200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797919865,
-   "id": "7b5a9d565caf9a73",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fad6a0b245a86390": {
    "title": "Eclipse Sets February ETH Bridge Cutoffs Before Shutdown",
@@ -734,25 +676,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "535b2a8c935c8919": {
-   "title": "1 ETH to MONCHY - Ethereum to Monchy Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kUEVBU0c0YjgzQWtCU2ktUGhfdmZDb25OMGhvVFNWUWNXZ1AyODE2akRQdXFVeGN4aGlIWldNcWFOTTJXN01uTmpkeW1hY3dHVTJueEp3LTE4aXkyVHc?oc=5",
-   "summary": "1 ETH to MONCHY - Ethereum to Monchy Live Exchange Rate Bleap",
-   "published": 1797919083,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797923472,
-   "id": "535b2a8c935c8919",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "25449fb24eb4d2b0": {
    "title": "Dogecoin price on Dec 22, 2026 at 3am EST Crypto Prediction Market - Robinhood",
@@ -6140,25 +6063,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "56479e493dc3a4e8": {
-   "title": "1 CR7 to XRP - The final SIUUU to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xQjhWaDlwS2p6QUNZcTdFeFk5UTN4QlZRX2loNl84eXNqd3puTVRBU1BfNVo0S0xrUE5mc1F3QUxmOW5QSWJId1FENXZGUVVQTlVVa1ZURFdPVUt3aDExNEcwLWtHNVlFYUp6STNCUQ?oc=5",
-   "summary": "1 CR7 to XRP - The final SIUUU to Ripple Live Exchange Rate Bleap",
-   "published": 1797919200,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797938466,
-   "id": "56479e493dc3a4e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "b6cd7c015c4386aa": {
    "title": "Ripple Price Forecast: XRP risks deeper losses despite growing derivatives demand - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeDljNEhlR0wwYzNhTXJhelFIM3V1Y013eVFlLUtYbVRSMUs2MXhaWk5kb0RJWngwSHRZQ0MxajJHNllxcjA2NWstNFRCOVl5bnkxWUVfOVlqUGtLNzd1cTc5YjZsVUgyei1QQ1YwaXZfNGdfdkNuSFZUd1VtdExHaEg0R2xTd2RibjczbVVRMEJzNTQ3VHNpVWtKN0drTndoS0JqWHdEMkd0OVF4ZWg2RjV6bFJCamVoS0JBbE9zd0hCU1FPY1RqR3ZkREUyTmktQ1hhaWlvQmRDdlRwbVJoQUpVbw?oc=5",
@@ -7810,25 +7714,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "043a2bf5f6f78168": {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": 1797919200,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797942547,
-   "id": "043a2bf5f6f78168",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -28188,7 +28073,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ca7192281fc19ea7": {
    "title": "Bitcoin in 2027: 5 Major Crypto Predictions You Shouldn’t Ignore - Coinpedia",
@@ -53689,7 +53574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2822dc70cad3f424": {
    "title": "XRP ETF Price Forecast — XRP ($8.61), XRPR ($6.29), XRPI ($4.09) $9.26 Upside Target on Outflow Freeze - TradingNEWS",
@@ -53941,7 +53826,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1acf26d9834d8bee": {
    "title": "XRP Falls 19% in 30 Days as Binance Spot Trading Volume Drops 41% - FinanceFeeds",
@@ -59829,6 +59714,119 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09df0dbb90c010e0": {
+   "title": "Could Bitcoin price rally to $56K or crash to $37K as Christmas nears? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zVGMxa3NXYzVycnl4V1Q2YURkQUZFd2JVc3lWdjhyakJNQ1IyejJ5VTNoNTJRZ2h1ZkVWRTZYYUw2TkktWnZCenBLQldmQ0hDZEVXYWNaWV9oNzhBemU3dXhaS0hnT0IxaTVuQkJZclB6amlUTjNJcQ?oc=5",
+   "summary": "Could Bitcoin price rally to $56K or crash to $37K as Christmas nears? Crypto News",
+   "published": 1798091340,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798092097,
+   "id": "09df0dbb90c010e0",
+   "score": -0.537,
+   "words": [
+    "crash",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "28b26e17fe91d0a0": {
+   "title": "Crypto Rebound Hinges on \"AI Resilience,\" Bitwise CIO Says in 2027 Outlook - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Eb2MwMFY3bkFrWjdMZU1hVGhxcXZqOF9IM0M5MDMxbkFPVk02YjBDZkhsMDJsTXRaSFVqcGNEcFBYZGMyQ1BJbFV5QjhCbFNjYkJQX3dpT1MzSTJ6SmNkMHktQnhydjlsVGp5N01yN0R5a0RQNFE?oc=5",
+   "summary": "Crypto Rebound Hinges on \"AI Resilience,\" Bitwise CIO Says in 2027 Outlook BigGo Finance",
+   "published": 1798070100,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798092097,
+   "id": "28b26e17fe91d0a0",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e8df4fdbc607f3f": {
+   "title": "Prediction: How High Could XRP Realistically Go by 2030? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbU5YNkZMM3p0bHVnOXVMLW84TWY5dDBjUjJobWNESk1oWnRYc3VfdnF2Qms5TVc1ZGFwaFEwZEFuY3Q0WWZHSldaMDc3eE8xb05ZcVN4NzRnWmJhSTI4WG5XbXBGNlYyNWhvd3dGa21YOGF6U3BQVmJucHo5VXhMMVZDTE5Xa0kwZFVzSjlvbVQxOF9lR1VJSFRhUTVMakltRmpVS1ZlMA?oc=5",
+   "summary": "Prediction: How High Could XRP Realistically Go by 2030? Yahoo Finance",
+   "published": 1798062826,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798092097,
+   "id": "3e8df4fdbc607f3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6d24badcb5079e5a": {
+   "title": "Aster Price Forecast: 100% Buyback Burn Vote Opens, What Happens Next? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10TTdVT2thd2NpR09pdXpTdmhUbDMwWmFSMEtpbTVzQU45RDJEcWJfdTlkanAwcjV5SFlEdU00ODdiUURqUERMX040c3gyZzg2a09zRGk5cHBWY0ZSaElkQjY3VkVrSHJ0LXdMYllCdGVscGd0Qjdj?oc=5",
+   "summary": "Aster Price Forecast: 100% Buyback Burn Vote Opens, What Happens Next? CoinGabbar",
+   "published": 1798090920,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798092097,
+   "id": "6d24badcb5079e5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4cecc4e81cb7d4bc": {
+   "title": "ZEC Price Prediction: Why ETF Buying Has Yet to Lift Zcash - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tNUNmZmpuRUVFLUEwTGd2T3k0TUk3QUNUYjdoT0ZaNFRuTm1sdGtnUFVBcE14OFBmSjBqMjBfTUVWd0liMGVCY3NMUjhmSFJoUlJkN29FaHdWT2dzNWhTQ0Z2Z2hIZEJDZVlEY1hpOHVwbXdXNzFqSUc0UQ?oc=5",
+   "summary": "ZEC Price Prediction: Why ETF Buying Has Yet to Lift Zcash CoinGabbar",
+   "published": 1798090500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798092097,
+   "id": "4cecc4e81cb7d4bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8a92d14759cc5ec": {
+   "title": "Bitcoin News Prediction: Is BTC About to Make Its Biggest Move? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GN19NeGViMjNWNTJqQzdPU255U1Z6ZnU3b2ZIeUNUM2hKWHJoYnZCUFVyajU5NXI2Q2U0THkxSkIxeEVVczVqT0dxQXpEWGkxY2lJWGdmVmVYaDZtWV9UQnVYYUhtN0tpVFF0S3NYZk9Nb2RZSFkwM1dVWQ?oc=5",
+   "summary": "Bitcoin News Prediction: Is BTC About to Make Its Biggest Move? CoinGabbar",
+   "published": 1798091400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798092097,
+   "id": "b8a92d14759cc5ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
