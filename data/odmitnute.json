@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1355.07,
    "entry_ts": 1798025492,
-   "checked": 1798069884,
+   "checked": 1798070495,
    "reason": "„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,673 $; RSI 14: 46",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": "343",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.76,
-   "last_price": 7.715,
+   "unrealized": -10.39,
+   "last_price": 7.725,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist",
    "fees": 0.677533,
    "slippage": 0.271013,
-   "funding": -0.134888,
-   "funding_ts": 1798041600,
+   "funding": -0.271366,
+   "funding_ts": 1798070400,
    "trailing": false,
    "atr": 0.06562944577400522,
    "shadow_rules": {
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 1395.36,
    "entry_ts": 1798027872,
-   "checked": 1798069884,
+   "checked": 1798070495,
    "reason": "„Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist“; sentiment LINK −0,29 (5 zpráv za 24 h); trend: cena 7,670 $ pod 50h průměrem 7,675 $; RSI 14: 45",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": "345",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -9.02,
-   "last_price": 7.715,
+   "unrealized": -10.7,
+   "last_price": 7.725,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -95,8 +95,8 @@
    "news_title": "Chainlink Price at $7.66: Bearish Trend Tests Hourly Support - The Cryptonomist",
    "fees": 0.69768,
    "slippage": 0.279072,
-   "funding": -0.138899,
-   "funding_ts": 1798041600,
+   "funding": -0.279436,
+   "funding_ts": 1798070400,
    "trailing": false,
    "atr": 0.06352774939763445,
    "shadow_rules": {
@@ -23748,14 +23748,14 @@
   ],
   [
    1798066898,
-   331.82
+   328.51
   ]
  ],
  "next_id": 341,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798069884,
-  331.82
+  1798070495,
+  328.51
  ]
 }
