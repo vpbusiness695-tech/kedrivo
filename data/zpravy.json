@@ -42,26 +42,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "43f358e1abd9a5d1": {
-   "title": "SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX",
-   "link": "https://cryptoslate.com/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-edx/",
-   "summary": "The exchange plans to accept SoFiUSD for trading, collateral and daily settlement, with institutional access to SoFi Earn still undated. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797914409,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797915693,
-   "id": "43f358e1abd9a5d1",
-   "score": 0.751,
-   "words": [
-    "institutional",
-    "settlement"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "97175ef8b8e7f25d": {
    "title": "Bitcoin's extra spending at six blocks shrank to a seventh, plus 3 more findings - Buttondown",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYlZjTXg2M2Z4aGRja0wwUm5Ic2JheFZXakhLNTIyQmtLTWpUQWdNcFdvZERZWkVPZm9Xb1djNHBpeHNNX2d5aXVpX1lnczNSU0dHWmJManpfZ3YyRjVhOEJfa0MwUXVBTTRvNDlPN1VEVFVabjd2MlI0c01XREtyOVkyQ20zY2Y3Y19GOHNHV0VjSXZWajFueXM5RklQUQ?oc=5",
@@ -961,25 +941,6 @@
    "words": [
     "warning"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d31e62479d9568c8": {
-   "title": "Robert Kiyosaki Says He Sold Bitcoin at Its Peak After Admitting He Did Not Exit at the Top - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZVRfR2p2cHNJbkh4c2hra2VINExEUjFFVEZFUnhpQy0yWVZOWlpmS0RLdXZESTRWd3BSVGhwVjk3MURaLW1sdjFaUWd1WkpNV0lsYkRBWXBnQkhDLXRMcURRQUxvSTBBRTJLMjVGa2M0cDlJelp5Q2hmVEVnYkdxbDVOS2NaTnJkZ25qbWJ6OWxQalJvSWJ3SE9hcDFvZ2hDRlJjNTNTWklMNUc5aXFlX0lZOURiSW5mYll1eVI5S3VtN3NRd1Y2TjNwbUF6UVVLbEN5ejRLdGhyUGtMd0h0aTN3V0JlN0djZXc?oc=5",
-   "summary": "Robert Kiyosaki Says He Sold Bitcoin at Its Peak After Admitting He Did Not Exit at the Top TradingView",
-   "published": 1797914100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797921084,
-   "id": "d31e62479d9568c8",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -3835,23 +3796,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "78fdb2becef23e9b": {
-   "title": "Howard Lutnick gives Nvidia stock investors a reason to cheer - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZDZ5TlVoOEhFb0FlcGpzckVHNVJOS1JTQzA0LUhxdHNEZS1fNy1VNDFNZm1FbDBabklCNXlLOFk2bUxEZVI4VnNqVElsdGM5dms2RTVPZ3g2a09PUU1jaFFZLWMxSHF2MHo4OWtvbXY5WWlwSXoyTmEzVXgydTkzMFFFTUQzSExabHlxT3hITjFZcHoxbDZMWDhOTlVmQWM?oc=5",
-   "summary": "Howard Lutnick gives Nvidia stock investors a reason to cheer Yahoo Finance",
-   "published": 1797913980,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797929459,
-   "id": "78fdb2becef23e9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7edaa99c5c6730e0": {
    "title": "China Summons Memory Chipmakers Over US Curbs: FT",
@@ -7325,25 +7269,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9e86d53d23ee4dd4": {
-   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UMVJUSk1fWEF3NGFZLUUyT0NETWtvNlktaGtrSGdCSlktOUJ3NFVrN3dDVURyTG9BeHhlVWZIZEY3SDJCVDUwU2ZlOGczVHY0YlFGWkJB?oc=5",
-   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
-   "published": 1797914460,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797938466,
-   "id": "9e86d53d23ee4dd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "f897eaa229250939": {
    "title": "What Litecoin and Bitcoin Cash Inherited From Bitcoin - Coinpaper",
@@ -57987,7 +57912,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9eee2bdeae90538c": {
    "title": "Gold Slips As Traders Expect Further US Rate Hikes - Finimize",
@@ -58285,7 +58210,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d82770006a60b91a": {
    "title": "Standard Chartered doubles Ethereum price target - Startup Fortune",
@@ -59020,7 +58945,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "539b8792766b4f8f": {
    "title": "How Rare Could Owning One Whole Bitcoin Eventually Become? - 24/7 Wall St.",
@@ -59113,7 +59038,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b2a396b84eed6a16": {
    "title": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets - Reuters",
@@ -59248,7 +59173,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "85b89cd9453175da": {
    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
@@ -60298,6 +60223,157 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "913e89f396251e8e": {
+   "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+   "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+   "published": 1798086425,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798087268,
+   "id": "913e89f396251e8e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "636a3fb26e1eb412": {
+   "title": "1 BNB to GENESIS - Binance Coin to GENESIS Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzc056a2pyYi1jYjlHUHY1VGZqblZJTlR1NnlyckQxSWp4SW9fRFRKb0wwQUV3RzAtMlNuQ3VrcURpUFBza05yT2F2cEs4MGRmUjdRQkxJVnZLbktiMzJoSm9oUm5tdWpiaUs1VDRNMVFNazAt?oc=5",
+   "summary": "1 BNB to GENESIS - Binance Coin to GENESIS Live Exchange Rate Bleap",
+   "published": 1798081304,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798087268,
+   "id": "636a3fb26e1eb412",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ddce0f0f01137242": {
+   "title": "What Would Hedera Be Worth if It Became as Valuable as Dogecoin? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPckdTU3lRWUN3OHNvOUswWW9ReHFMMDRGZTUwdkg0RzVYSnppZmFBT2k2WDNXWDJfNkRBWHlxQndRdVFPTjR6Slh2MDlmWlF1OUZsLUlrY0MwS250RmwteV8zZnl4Z1dReUUwQTIzTE1fQ01LeFVjRmpNV0pqMDNFTmdwUVF4aUo2WmFIaDVoNnM5SGtFU3gzYk45dm9rd1h0bkVYbzdLbDBLSVE3V0F1X01zOVJ0cFB3R3d5V3lQbw?oc=5",
+   "summary": "What Would Hedera Be Worth if It Became as Valuable as Dogecoin? 24/7 Wall St.",
+   "published": 1798086540,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798087268,
+   "id": "ddce0f0f01137242",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41bf00c290b84f34": {
+   "title": "Litecoin price on Thu at 6:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wQnFIbG9UWXB5RFlQeG9LLWxSZnBlMmcwNVhwLVQyNmRxc1QyQnFPd0R5RkhDZGg0ZmN1V2Q3LVVYZVJBNUtMTUlPNzZYNDJ4RW53Yl9Cd1UtSm84bGc0R0xuSW04NEtEN0F3WEJqYUNwRWRaMUE?oc=5",
+   "summary": "Litecoin price on Thu at 6:00 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
+   "published": 1798086158,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798087268,
+   "id": "41bf00c290b84f34",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ade5df0cf9ff8aac": {
+   "title": "Nvidia Stock (NVDA) Rises 4.4% on Reports of SpaceX Order (Dec 23) - Gotrade",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRlUyMDBWUXgxUkpDZ2NKN2hKZ3FzWWlBbTZOdWw0V085OU54YWFhejkxSlVtamlCQ0VuNDJhT0F1cVpJZWttUDFvXzI4bm8yalFuekJpbEg2RC1UdUVVc0d0V3d3bjR2Vll1WXNnT2E5Y3pzZXItRTFiMFdzQTZXeA?oc=5",
+   "summary": "Nvidia Stock (NVDA) Rises 4.4% on Reports of SpaceX Order (Dec 23) Gotrade",
+   "published": 1798083000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798087268,
+   "id": "ade5df0cf9ff8aac",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f108f004b85ff4e8": {
+   "title": "Gold subdued as US inflation data fuels Fed rate hike bets - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS1ZmX0R5Q3Rfbm1CVGxlcHlyRmJpa1MyRUpSQVAtNVZ6b1JQLUh1RzZsdXFIN1lIUUtMbHZyWnh4YjQxbGJvRDZ5ZHNQaDJPdFpNakpycXpDT3RRSVl1Rk5KZ2UxQlpueG8tcW5vWUEwamtxYUZBQ25wVDg2aUhxMC01UnIzOEFCd3kwT0dTdlhBajJpUnR1MEh6WmMxQVNVSnE5LTRMM0JteFpxenR0Zl9XbmE1bTZwYVBrbzFqenpuaW9SSTh3?oc=5",
+   "summary": "Gold subdued as US inflation data fuels Fed rate hike bets TradingView",
+   "published": 1798072800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798087268,
+   "id": "f108f004b85ff4e8",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 4
+  },
+  "585baa5e63684a01": {
+   "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets - The Business Times",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1Nvei00ZWRuOUNxRFM2enMxWWdKRHh4WkRzSXN3Uy1mQnotQXYtS1pUUlRDVDJPMzFkUFBfX1JXak02ekxQaW1hLVhvdThpQUZ6Nk5wWnNlNHJmOUdDTnF5ZklPS1gzX0dmQWVYc0xOcEd5NklSRy1IQkNWTmdRYzdPUlNvcElhdG81dTNpYmZSNWJKV1dVYnN0ejUxQzJmdkI3ODhQLWU5UF9uVkRnMDhmamlBc1hVb2JuU3JodkQ3ek91X3RIamlWdG0?oc=5",
+   "summary": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets The Business Times",
+   "published": 1798085580,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798087268,
+   "id": "585baa5e63684a01",
+   "score": -0.635,
+   "words": [
+    "sticky inflation"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8d25fd7f96e51b53": {
+   "title": "Markets Decline on US Fed Rate Hike Fears, Inflation Concerns - Rediff Money",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWURIWVhpc3NIcjVOTW9IQzBDbEhFR0JFT0JkT0ZDQ3l2NEh6YjN6VXcyOXZQTEhSa2ZPR3JkVVVIdHh4c3ljaE4zdjZBaUozV3NZcWtmMFo0NU5MdmI2OTcwOFhKM0JlZGFXVFEwSzFzOXFqT05TbmNjQTNlSFg4RkEwX3pBbG9HZ2VmdTgxam5vSkI5VHFuQi1KOFgtbnlnLW96QTVNLWFidV93cUtSczBB0gG3AUFVX3lxTE9hZGdGOWsxOC1CcHVXNDhnRllENXNsX0RnOXVXeWNaRjgwN29PSTVydzR1aHlpb2Z2bW50NU1nc2NXbzg0TTRNOUE5X1BObUt3S2VmVURnT3o5N1hGeVcwUEVPRzNCS3pJQ19nbUN5WHhmVEp0c3g0VGVjOC1lNXN4c2RubjhOcXEzc3ZPSUZ3SkVLYU05cVR0TzB2WEFPMmZIdkQtZUxiNURLaTlCYTJTNFhXMHg0Yw?oc=5",
+   "summary": "Markets Decline on US Fed Rate Hike Fears, Inflation Concerns Rediff Money",
+   "published": 1798086782,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798087268,
+   "id": "8d25fd7f96e51b53",
+   "score": -0.938,
+   "words": [
+    "decline",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
