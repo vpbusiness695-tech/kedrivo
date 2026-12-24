@@ -16,15 +16,15 @@
    "risk_usd": 19.59,
    "notional": 1558.85,
    "entry_ts": 1798134066,
-   "checked": 1798137085,
+   "checked": 1798137661,
    "reason": "„Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? - 24/7 Wal“; sentiment XRP +0,09 (22 zpráv za 24 h); trend: cena 0,8112 $ nad 50h průměrem 0,7834 $; RSI 14: 67",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.28,
-   "last_price": 0.8095,
+   "unrealized": -16.0,
+   "last_price": 0.8034,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -52,58 +52,6 @@
     }
    },
    "base_risk_usd": 19.59
-  },
-  {
-   "id": 103,
-   "coin": "DOGE",
-   "direction": "long",
-   "entry": 0.050394,
-   "sl": 0.049902933455709376,
-   "sl_initial": 0.049902933455709376,
-   "tp1": 0.05113059981643594,
-   "tp2": 0.05137613308858125,
-   "tp": 0.05137613308858125,
-   "qty": 34190.22866232375,
-   "qty_open": 34190.22866232375,
-   "risk_usd": 19.19,
-   "notional": 1722.98,
-   "entry_ts": 1798135870,
-   "checked": 1798137085,
-   "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One C“; sentiment DOGE +0,05 (15 zpráv za 24 h); trend: cena 0,0504 $ nad 50h průměrem 0,0499 $; RSI 14: 52",
-   "quality": 91,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -10.23,
-   "last_price": 0.05013,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal, Says Analytics Firm - TradingView",
-   "fees": 0.861491,
-   "slippage": 0.344596,
-   "funding": 0.0,
-   "funding_ts": 1798135870,
-   "trailing": false,
-   "atr": 0.0003273776961937496,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +2.2 ATR"
-    }
-   },
-   "base_risk_usd": 19.19
   }
  ],
  "closed": [
@@ -5982,6 +5930,64 @@
    "gross_pnl": -34.35,
    "pnl": -39.52,
    "r": -1.01
+  },
+  {
+   "id": 103,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.050394,
+   "sl": 0.049902933455709376,
+   "sl_initial": 0.049902933455709376,
+   "tp1": 0.05113059981643594,
+   "tp2": 0.05137613308858125,
+   "tp": 0.05137613308858125,
+   "qty": 34190.22866232375,
+   "qty_open": 0.0,
+   "risk_usd": 19.19,
+   "notional": 1722.98,
+   "entry_ts": 1798135870,
+   "checked": 1798137085,
+   "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One C“; sentiment DOGE +0,05 (15 zpráv za 24 h); trend: cena 0,0504 $ nad 50h průměrem 0,0499 $; RSI 14: 52",
+   "quality": 91,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.05013,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal, Says Analytics Firm - TradingView",
+   "fees": 1.714587,
+   "slippage": 0.685835,
+   "funding": 0.0,
+   "funding_ts": 1798135870,
+   "trailing": false,
+   "atr": 0.0003273776961937496,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.2 ATR"
+    }
+   },
+   "base_risk_usd": 19.19,
+   "exit": 0.049902933455709376,
+   "exit_ts": 1798137360,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -16.79,
+   "pnl": -19.19,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -8095,14 +8101,14 @@
   ],
   [
    1798134066,
-   1904.5
+   1883.82
   ]
  ],
  "next_id": 104,
  "streak_reset": 1798035900,
  "pause_until": 1798122300,
  "equity_last": [
-  1798137085,
-  1904.5
+  1798137661,
+  1883.82
  ]
 }

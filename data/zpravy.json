@@ -19,46 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3664590c206d3c0c": {
-   "title": "Holiday Thin Trading Could Amplify Bitcoin Swings - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajNsZ0FxNHlsbUZUS240WHpkQ3V6T2IyeVNxa292UlRwdlA1d295dmZtOGhueDRkaHdsVnIwZnZrRU5YbEtXa3Vqc2xWa1BxbHFzWkZmYlhXYU1zbGR1Tkp2VmpLcFhQMGxEMmtMTG90cTNOZThkbnVQTGRwY1Z3UlluUzhtcU9fVGdoLWJYUDNDdw?oc=5",
-   "summary": "Holiday Thin Trading Could Amplify Bitcoin Swings Briefs Finance",
-   "published": 1797964620,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797965460,
-   "id": "3664590c206d3c0c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "caa54532379a7174": {
-   "title": "Bitmine Forms Post-Quantum Institutional Alliance for Ethereum - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd0dpSDVpcUhEdUVtcHl6M0lVbGZxSmE3TkVpY19PcDJRVVhtNFByTGdDY3lURjJ0TGRiZTVtNnVLekoxcjNrU2Q4NmxqY1hTMW9UaTI2VW5TamRuYnBnVjRVbW9fWDZydm1ndThjOUR6a1BjakQ5UHRNOGVsb1pIZ2Q0YnBVc0FVNmJRM3hJanZ6THJPZHJoZ1podnhCWDBseHRnNUZqbzdxci1HZUxFc3NoYjc3QQ?oc=5",
-   "summary": "Bitmine Forms Post-Quantum Institutional Alliance for Ethereum marketscreener.com",
-   "published": 1797964697,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797965460,
-   "id": "caa54532379a7174",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "2ea5496e6bccebe0": {
    "title": "SOL Strategies shares drop 10% after $4M SOL token sale, equity program end - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1czTjJUZWg1eUR0cW9USDl4RV9QeXhvcDF0bE9VVVhMelRjOVZNcEhvc0JiOUsyYjFYbUVCbUZzTVNsemlielJTdVEtNExFUXhaZ254TDVjR0IxOGpiMi1Ja2xaS0RDT3ktdE1YemhRUFZYemRuWnhvQS1fZzhvcnhpT2lrOGJPaDc0MGZMQTRJZFlYOWpFV0FGU19vWWlmbGc?oc=5",
@@ -79,47 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f603af0e0d8596a8": {
-   "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTmVFcjFCZ09ZNFhkWnllTFVBOWtKVEstOGxFZkZwOVBLOTA4SU9mc0RlSmRwcVVPR2oweHpBMVY3ejhDM2NHY0E2dl90al8zVXdWVVYtRi15enY4eUE0MTlYY2dfTXJtRkJFZUwtNGllR1V0bjJQZWstRFRma09qZ1hLR0tfYnd0bWcwVGlyQnQ2TlBJUWlyaVVxYTZSYTlsbjNrUWZhbHV1bFZBaS1oOVJNUWViV2hPNXJTRThmSWowTXAwWFVaUEtzOTd6UWxpdUFNNVNDSVFTRGdLRm50dmd5SVhIZ29xUEx2U3dR?oc=5",
-   "summary": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? The Globe and Mail",
-   "published": 1797964289,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797965460,
-   "id": "f603af0e0d8596a8",
-   "score": 0.635,
-   "words": [
-    "adoption"
-   ],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "a4e8c5b5eb83d0d5": {
-   "title": "ApeChain opens Chainlink CCIP migration as apeETH route pauses - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OS1RWOWd6T2Y2NGplTmZfWHYtWWpZRUg3bW5obXdiZ1p5bm9GZVZrWmtoMTRwY2d1M29VbUxldUlJOUZBc2xPSUl3ZEtVamFZMi1XeEhTWW9lajREMVBYempjM2tEM2xKUEE?oc=5",
-   "summary": "ApeChain opens Chainlink CCIP migration as apeETH route pauses Crypto News",
-   "published": 1797964439,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797965460,
-   "id": "a4e8c5b5eb83d0d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "86092d3b3e17a129": {
    "title": "EMURGO and Yoroi exit Cardano, putting ADA rewards on hold - Crypto News",
@@ -158,44 +77,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b3d4fe270de0ad83": {
-   "title": "Gold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXkzTW9YWUptUnQ1elh0YzBCVGFCNmVqcmd2cFVyT3dLZWYwUzhJMHhHMlJ3YzRmRkk4Vy0wMHJqUUtYVFNBZ29zeWZoVTRRbFJueG5KS0xSZ3dNZDA2NUdFOW00b1MzOW94S2M5UTJlMVJGOFY4d25sT2xxc3djR2VvS2w2OTEtMHhqb3dXeUF5SlRKcklXeEtyOHY1UGxiY2lzenhFNA?oc=5",
-   "summary": "Gold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations Nasdaq",
-   "published": 1797964800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797966104,
-   "id": "b3d4fe270de0ad83",
-   "score": -0.537,
-   "words": [
-    "rate hike",
-    "slides",
-    "surge"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "d5fb82aef29c2a26": {
-   "title": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTBaSV96bHdoSkZoX2FoaDNySDhBUjhSVk9OTy03TGsyZnBsdms5Um9kcGlnaThLendkTGlRdHFwRFZFSGxKUXpULTgtVzdIWS1kU1RyTmtaemlKMlNocUtieTcxd0FTSWhnMnhwOTh0V2U1TnEteWp5UEU5RzVUb1JpcEpfZw?oc=5",
-   "summary": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh Yahoo! Finance Canada",
-   "published": 1797964578,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797966104,
-   "id": "d5fb82aef29c2a26",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "09c46ef74d050dd0": {
    "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE - FXEmpire",
@@ -341,25 +222,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8e88c662666001e1": {
-   "title": "Solana Mobile grows Seeker ecosystem to 1,900+ apps and adds Ledger as hardware partner - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81QUxGbTNwNFJqVWhGYWFmdC1relowcHRwNzRBdmthT3U3WWlFQklFa2pyUUpieFRaNnVrLVdLMk5pc3o4UEFZdG9YSGx6MktqV3pKa3UtNW5WYWdzYWQ0d0w2N1NobDJTcEdvX08yWXVkc1E?oc=5",
-   "summary": "Solana Mobile grows Seeker ecosystem to 1,900+ apps and adds Ledger as hardware partner Crypto Briefing",
-   "published": 1797964554,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797967274,
-   "id": "8e88c662666001e1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -656,26 +518,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1455a670ba595ab7": {
-   "title": "Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many” - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWNDQUJ0QUQyZGdSMjNxLUQ2SVBNTURQUWJDdnkzQVBRR0VPd1pZSmxKQlZmc1JJM1RqMmtVU2oybDFLSkxyb1pjNGR5eXg3R2hqQ3R1aVJDTkxmZ2NaU2ZKb0diOWZpaHJxZ2tRU3dVNXhDeTVvX0RfMnljbXRzY3NGMnU5N0FsQjFPamxWYmNVaW1TLUtyQU9HRQ?oc=5",
-   "summary": "Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many” Yahoo Finance",
-   "published": 1797964833,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797968471,
-   "id": "1455a670ba595ab7",
-   "score": -0.809,
-   "words": [
-    "falls",
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "b25c0511762e5cec": {
    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
    "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -736,27 +578,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "d62d88d16680b6c4": {
-   "title": "Bitcoin Price Could Drop Below $40,000. Sunday May Decide It - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTGtKSU5RRkd2MkQ4Sm9xdkp5alBwYXBBS1M0VlVhcjg1amVoY1pRZUFMQmxEZTJyQ3czYnFIN0ZjOXZEcGRVdndhVUZncnhHaTJ5OE91SHR3bGRMdXJmV21hQW1tOEhVN0ZYalQ0bER4U2ZRWFZiVk8tTlhXeFY1cHBaMllvRzNDczFhN0VuUXRxeWIxXzdWcTNUcHpkaEtxbjczLWpoS2lzLTBlcGN4T2JuNnl6MGc?oc=5",
-   "summary": "Bitcoin Price Could Drop Below $40,000. Sunday May Decide It TradingView",
-   "published": 1797964444,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797969088,
-   "id": "d62d88d16680b6c4",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c1409d8797e3779b": {
    "title": "Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.",
@@ -1448,26 +1269,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6cf31f2decdc4ce2": {
-   "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQnJpd3RJTElDVFZoRm1VSTlPZWJ4TDV5MVpBNkpuRXdmMUU1NE9OTUdTQWowdkRZMTZ2U2g4SW1RYUNSSDFESDgxTl9JRWxRTkEyRWRPalo2YV83YUR4QnFYblcyVVV3aHNfaUxzVG13VTNGUTdFXzE4R2diZWZmVkVJdDJUenNOeGZPT1MzYjlsOWxzeTZpc1hhSXpRWi1mY0VNVUpB?oc=5",
-   "summary": "US dollar forecast: Fed set to deliver a dovish rate hike? Forex.com",
-   "published": 1797964542,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797972069,
-   "id": "6cf31f2decdc4ce2",
-   "score": -0.291,
-   "words": [
-    "dovish",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -15202,23 +15003,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b650d8637acdc52b": {
-   "title": "Watch Donald Trump urges Fed to slash interest rates to boost economic growth - The Big Money Show - FOX One",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmlxbkQtN1RJOHJtRW5IcE1DT1NiN1FKbTJlMUFxbzRQY2JuR3F3bURhRFpJV2Fub1RsanFHQ3EyOUgyTWRVdXJiaEdrYTczQnVEQW9KLWFzdU1OOWRFOHVBWThfYXkyWXU4Qk4yU1ZnaE5LSmxkUmVkd3cxVXBiaVh6NVQ1OFRtbVNteUFQOGFlRGw4eHZ6Y2Z5cUFwOTk1aEdwRVU4cjdaSmktVnpRZVRkRVlhRTNVQUVjU1B2Rmk?oc=5",
-   "summary": "Watch Donald Trump urges Fed to slash interest rates to boost economic growth - The Big Money Show FOX One",
-   "published": 1797964748,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798025492,
-   "id": "b650d8637acdc52b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -33750,7 +33534,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3b2c3f92f06bdc8b": {
    "title": "Ranked: Real Interest Rates Across 40 Economies - Visual Capitalist",
@@ -44326,7 +44110,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "770f93c7a3f92c5f": {
    "title": "Gold rebounds despite persistent concerns over Fed rate hikes - Latest news from Azerbaijan",
@@ -45252,7 +45036,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a0dfb7a5476eb0d4": {
    "title": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027. - Barron's",
@@ -46252,7 +46036,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fc4eca1a837621c2": {
    "title": "Best High-Yield Savings Accounts of December 2026: Up to 5% - NerdWallet",
@@ -46288,7 +46072,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "be90c336215b0e19": {
    "title": "US inflation data raises prospect of January interest rate hike - Scottish Financial News",
@@ -48588,7 +48372,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "afe0d1a6020059da": {
    "title": "Brad Gerstner Is Buying Nvidia and CoreWeave: “Too Cheap to Ignore” - Yahoo Finance",
@@ -53976,7 +53760,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3d005faa4e262830": {
    "title": "Crypto: Cardano reaches a historic milestone before 2027 - Cointribune",
@@ -55362,7 +55146,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fce3742b8efb44d0": {
    "title": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgrade, governance concerns and China chip restrictions threaten investor confidence and future growth? - The Economic Times",
@@ -55721,7 +55505,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3767ca9feadd4f40": {
    "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - AOL.com",
@@ -55837,7 +55621,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c29bbb225758d955": {
    "title": "XRP price at Dec 24, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
@@ -56069,7 +55853,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "148ded1987e1d6f7": {
    "title": "1 XRP to HUMANSO - Ripple to human social Live Exchange Rate - Bleap",
@@ -56147,6 +55931,173 @@
    "crypto": false,
    "big": true,
    "cluster_size": 4
+  },
+  "f3323d96a5e70dc2": {
+   "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+   "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+   "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+   "published": 1798137180,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798137661,
+   "id": "f3323d96a5e70dc2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ac27732e54b5ecc9": {
+   "title": "Ethereum Price Prediction: Could $1.33 Billion in Options Push ETH Toward $1,770? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWkdkeVdrMHAwOG1OdHlKcWNxYXQyajEtLXRwaExRMUg3eGxtUUVzXzd3dUNiQV8tYUw5TUlvVTJzbFpKYjhuc3RUWlZHSnl1UzBkVmR0MlJrYWNZYjhibzNDTFpmRGhXb0pHdmJVcWhqcGI5cG9Dd2NZNHNQRWpxM2JoMEU4NXpRR0dnWGx5Z3lHdTYtT1daR0xHb0g3R3hTckxuV3NuTHQ?oc=5",
+   "summary": "Ethereum Price Prediction: Could $1.33 Billion in Options Push ETH Toward $1,770? Coinpaper",
+   "published": 1798137511,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798137661,
+   "id": "ac27732e54b5ecc9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "93ec40ed2edd1a06": {
+   "title": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNXzVhM1JNdTlnZkt4VnhPMzlCU0RHQ2JSbFk3RlFqSG9haWx2NHFPcC1WdzgxOHNCUkhmZ1FVWXgwQl9sUThmWnctLWpldGZ0OWNNMExITkF3NHdXVlgxVVRSSl9Ubi04OEZPUTVCUktwcTA2QUczNDhOQmVQZUZtbjRMRl93Vm9iX1EyVG1hYUp4WnlOd1RqdmI5ak9hMzU1TEtyTHFxdk9oLU96aHBlVDJqS3lEUlRTZjZhUzBGMUZXSWFJREZWMzM5WGx3SzdISXVsdDdfRVFTbjZxcUZqeWRhNEYtT3ZLNFNydw?oc=5",
+   "summary": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success? The Globe and Mail",
+   "published": 1798136704,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798137661,
+   "id": "93ec40ed2edd1a06",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8da43d9c536e9afc": {
+   "title": "Convert 0.1 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpYTNCUFhncVR2NjRLbDBDRElJc2FpWlpKT204QjBGS2NDa3pab1ZBcDNvaGtVWV9QNzEtM193YW9KOV9OVmQwdGFSY0ZyREJhSy1ydzVXZnZZekhq?oc=5",
+   "summary": "Convert 0.1 BNB (Binance Coin) to INR (Indian Rupee) Bybit",
+   "published": 1798070400,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798137661,
+   "id": "8da43d9c536e9afc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "f3ba496d9b148f26": {
+   "title": "1 ADA to U - Cardano to United Stables Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51S3NFbl9nRTJNaU10ckw5RG96ZlpZUWJlR3J2WlNKQngtU1M2cWczWHFvd2VkVW1walV4bTJBQU9Ca0o1VzdIdUJjM3pTSURKc0VIc1JlZGdiRGdGdnZFS085RWlfRUI2dV9McGVCdw?oc=5",
+   "summary": "1 ADA to U - Cardano to United Stables Live Exchange Rate Bleap",
+   "published": 1798123086,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798137661,
+   "id": "f3ba496d9b148f26",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "87f234c5eeaacb80": {
+   "title": "Crypto: Countdown begins to Cardano’s major 2027 upgrade - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1FzUGxWM3JNRExNOEN4eEM3WWVKNHNQb3VuZXo0R3kzbVJkcmNVV2JnM0NXMll5dGk1MmNOc3VLWktUUEpocEQyZ1ZWczhzYjR3Y3NBelpUVkhNN2JMc0pIOVNrMWcyUUpDUzFUOFNpdWgzcDFqSHNoZy03R3lsc0d4Vmx0SXBHWjZ2cTFLSTBzalpnbWd3dlhLT01YazVhRC1kcjZCemFVeWlzYXJtc0Z3?oc=5",
+   "summary": "Crypto: Countdown begins to Cardano’s major 2027 upgrade WEEX",
+   "published": 1798131096,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798137661,
+   "id": "87f234c5eeaacb80",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8ebb5739a6f980d": {
+   "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczdQSW9VdkVwb2JlVV9iOXU5WUZPdW5WV29XM29JeUczaV9tMTRvVGFldF9IVi1MTkU4UFR4QlJtenRuTmNfa2VuWnNZQnh5bTY5dTlSQTJHSDhzeHJ6ZWIyNDU5UUFPUkV2ZTJVQVAxenA3ajJpS1ZiVXFHcm9RQkQ5bHl0cHlDS1NVSDE1NGhQU2U4?oc=5",
+   "summary": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) Yahoo Finance",
+   "published": 1798136402,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798137661,
+   "id": "c8ebb5739a6f980d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "29f0f0ad3d9f0eb2": {
+   "title": "Nvidia Can “Do 20 Bucks a Share in Earnings in 2028” Without China, per Brad Gerstner. Time to Buy? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbWdyTUhDMnVWcFZHbktwN0NhMkVoX0RxS3d3T3VTd0lTc2tsemctZF8xekh3Q25SbXRvS2tQd2pBMzlNNGpiQjZkMl9yTkVjMjJvLTc4amtiUTVNaW5rX0p5NnJMM2RqQVlEV21JOVFaM0dfZlNqTEJwVVRPb2prdnkxckQ2R2hUd2lPX3c1ZkREZEltbi1RbTM2OA?oc=5",
+   "summary": "Nvidia Can “Do 20 Bucks a Share in Earnings in 2028” Without China, per Brad Gerstner. Time to Buy? Yahoo Finance",
+   "published": 1798132590,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798137661,
+   "id": "29f0f0ad3d9f0eb2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "893a22f301952669": {
+   "title": "Global markets rally on US-China trade truce extension ahead of Christmas - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDBTVkhRSVhWUFdfdUx6eTJ0ZXh2Q3Y0VlJ0VEtBQ2RBWnpwcmpKWGh3OVRrM2Y1SHlrbVdFd1Y4MDcwNks5bDNFMEk4NjBNaEMxRm5ZZkpfTzVSeWJRbTEwRm1zcUoxRkUyLURERHpYelpnanNFRGV0bm1TczZVSGRRUjNuWlFYN2hvc05zem50elpkQjhYODVFWEtCeGZScGpPMFl1el9PVWQ1X1BnSWx6Vzc?oc=5",
+   "summary": "Global markets rally on US-China trade truce extension ahead of Christmas Anadolu Ajansı",
+   "published": 1798106485,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798137661,
+   "id": "893a22f301952669",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }

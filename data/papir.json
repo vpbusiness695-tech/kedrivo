@@ -16,15 +16,15 @@
    "risk_usd": 20.38,
    "notional": 1570.11,
    "entry_ts": 1798127465,
-   "checked": 1798137085,
+   "checked": 1798137661,
    "reason": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,24 $ nad 50h průměrem 42,15 $; RSI 14: 52",
    "quality": 61,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.88,
-   "last_price": 42.25,
+   "unrealized": -11.66,
+   "last_price": 41.96,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -58,62 +58,6 @@
    "base_risk_usd": 40.76
   },
   {
-   "id": 116,
-   "coin": "ADA",
-   "direction": "long",
-   "entry": 0.131824,
-   "sl": 0.13049888823694894,
-   "sl_initial": 0.13049888823694894,
-   "tp1": 0.13381166764457658,
-   "tp2": 0.13447422352610214,
-   "tp": 0.13447422352610214,
-   "qty": 6753.526094818677,
-   "qty_open": 6753.526094818677,
-   "risk_usd": 10.19,
-   "notional": 890.28,
-   "entry_ts": 1798135299,
-   "checked": 1798137085,
-   "reason": "„ADA climbs higher as buyer support drives intraday upside - Traders Union“; sentiment ADA +0,43 (8 zpráv za 24 h); trend: cena 0,1318 $ nad 50h průměrem 0,1289 $; RSI 14: 59",
-   "quality": 90,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -6.19,
-   "last_price": 0.131,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "ADA climbs higher as buyer support drives intraday upside - Traders Union",
-   "fees": 0.445138,
-   "slippage": 0.178055,
-   "funding": 0.0,
-   "funding_ts": 1798135299,
-   "trailing": false,
-   "atr": 0.0008834078420340428,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +3.1 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 10.19
-  },
-  {
    "id": 117,
    "coin": "SOL",
    "direction": "long",
@@ -128,15 +72,15 @@
    "risk_usd": 10.09,
    "notional": 857.1,
    "entry_ts": 1798136440,
-   "checked": 1798137085,
+   "checked": 1798137661,
    "reason": "„XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - “; sentiment SOL +0,21 (21 zpráv za 24 h); trend: cena 60,74 $ nad 50h průměrem 59,75 $; RSI 14: 56",
    "quality": 88,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.15,
-   "last_price": 60.63,
+   "unrealized": -8.36,
+   "last_price": 60.19,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -7185,6 +7129,68 @@
    "gross_pnl": -17.84,
    "pnl": -20.38,
    "r": -1.0
+  },
+  {
+   "id": 116,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.131824,
+   "sl": 0.13049888823694894,
+   "sl_initial": 0.13049888823694894,
+   "tp1": 0.13381166764457658,
+   "tp2": 0.13447422352610214,
+   "tp": 0.13447422352610214,
+   "qty": 6753.526094818677,
+   "qty_open": 0.0,
+   "risk_usd": 10.19,
+   "notional": 890.28,
+   "entry_ts": 1798135299,
+   "checked": 1798137085,
+   "reason": "„ADA climbs higher as buyer support drives intraday upside - Traders Union“; sentiment ADA +0,43 (8 zpráv za 24 h); trend: cena 0,1318 $ nad 50h průměrem 0,1289 $; RSI 14: 59",
+   "quality": 90,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.131,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "ADA climbs higher as buyer support drives intraday upside - Traders Union",
+   "fees": 0.885802,
+   "slippage": 0.354321,
+   "funding": 0.0,
+   "funding_ts": 1798135299,
+   "trailing": false,
+   "atr": 0.0008834078420340428,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.19,
+   "exit": 0.13049888823694894,
+   "exit_ts": 1798137360,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.95,
+   "pnl": -10.19,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -9322,14 +9328,14 @@
   ],
   [
    1798134066,
-   2008.26
+   1987.27
   ]
  ],
  "next_id": 118,
  "streak_reset": 1798036560,
  "pause_until": 1798122960,
  "equity_last": [
-  1798137085,
-  2008.26
+  1798137661,
+  1987.27
  ]
 }

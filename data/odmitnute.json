@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 348,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 42.24,
+   "sl": 41.750557763465736,
+   "sl_initial": 41.750557763465736,
+   "tp1": 42.9741633548014,
+   "tp2": 43.218884473068535,
+   "tp": 43.218884473068535,
+   "qty": 35.20657733741597,
+   "qty_open": 35.20657733741597,
+   "risk_usd": 19.3,
+   "notional": 1487.13,
+   "entry_ts": 1798127465,
+   "checked": 1798127465,
+   "reason": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,29 $ nad 50h průměrem 42,23 $; RSI 14: 53",
+   "quality": 60,
+   "trend_ok": true,
+   "suggestion_id": "354",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.04,
+   "last_price": 42.24,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge? - Analytics Insight",
+   "fees": 0.743563,
+   "slippage": 0.297425,
+   "funding": 0.0,
+   "funding_ts": 1798127465,
+   "trailing": false,
+   "atr": 0.3262948243561771,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem, skóre kvality 38 < 60, jen 2 zpráv za 24 h (plná váha od 5)"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -24282,11 +24341,11 @@
    425.93
   ]
  ],
- "next_id": 348,
+ "next_id": 349,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798137085,
+  1798137661,
   425.93
  ]
 }
