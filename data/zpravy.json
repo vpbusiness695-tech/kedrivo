@@ -1,96 +1,5 @@
 {
  "articles": {
-  "505e135bcd6cea03": {
-   "title": "BoursoBank Gets MiCA Clearance to Route Crypto Orders",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/boursobank-gets-mica-clearance-to-route-crypto-orders",
-   "summary": "The French online bank can take customers’ buy and sell orders and send them to a third party. The clearance does not cover custody or trade execution by the bank.",
-   "published": 1797972387,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797972471,
-   "id": "505e135bcd6cea03",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f7025d630251fa3d": {
-   "title": "Anthropic publishes Claude’s notes on Bitcoin’s security - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWHFGcnlSMDdxVFNCSlc4eTdSQ0NmZUliSlJiRVd6dGU1QUZpOWxieXRjd2xSYWlyaFRMbUVmU3ZRd3o0Sm9kZ1JXS3p5WXdyYjJrdUM5cG95S3BHeEM1NnBIb2NkOURIb3FmQ1NuNVJIalJaUUFGMkdMQWlRQ0NVRjVaWjNOblVYQ1FyZXQ3QWZsQk10OUpSSjNZUQ?oc=5",
-   "summary": "Anthropic publishes Claude’s notes on Bitcoin’s security TheStreet",
-   "published": 1797972234,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797972471,
-   "id": "f7025d630251fa3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "32e177470cdebbf7": {
-   "title": "Nvidia Slump Shows Investors Still Worried About Leadership, Research CEO Says - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXM2RUhYSDEyTklYbGJhUmtlRzdlOGNveC1BMjZ1bWJ4cUtiRC1ZYlh6WUhxLVlTT1JFVkd4U1N1RVdtNjdOUldELUFUWDJRYTBSbDJLb0ozM1d1eGlLVmtSQmZLTF9EZzhCbGFOMXF4SU5hX0g2N2RlbDFYeEZiYUowZzVNXzMtMHVQZnJ6bnRidFhCWlpXMkN4VHBiLUFhcUE?oc=5",
-   "summary": "Nvidia Slump Shows Investors Still Worried About Leadership, Research CEO Says Business Insider",
-   "published": 1797972300,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797972471,
-   "id": "32e177470cdebbf7",
-   "score": -0.782,
-   "words": [
-    "slump"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2122935f0231c96c": {
-   "title": "Boba Network Plans February Shutdown for Its Layer 2",
-   "link": "https://thedefiant.io/news/blockchains/boba-network-plans-february-shutdown-for-its-layer-2",
-   "summary": "Boba says its standard bridge has a seven-day waiting period. It plans to move its Hybrid Compute technology to Base for a prediction-market app.",
-   "published": 1797972551,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797973296,
-   "id": "2122935f0231c96c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d78502a0751d79a": {
-   "title": "VanEck Targets Stablecoin Reserves With Tokenized Money Market Fund on Ethereum - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONFpFbzByYlpOcW5sSW00T1l5T2hnMWttaHJXRmp2SGxObUZUZk5qZ1Z4LW13cjdrckVfZ3IzcHBXQ29VcWtCMjNBZ3BueFRGQ3hvQ2Z3MEU2aF94NGlpUVFrV05wWk5wT3lDZVRkb0I0a1ZKT2ZGVmtoLXM2STJQR3NmTHJweC1oNVlTOHpYd2xoSnVXSFFDZHR3T1NLbTBuM3pGVXRkYmI?oc=5",
-   "summary": "VanEck Targets Stablecoin Reserves With Tokenized Money Market Fund on Ethereum FinanceFeeds",
-   "published": 1797972468,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797973296,
-   "id": "7d78502a0751d79a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dffaeeee66af8e6c": {
    "title": "Bitcoin Briefly Reclaims $47,000 After $2,000 Rebound in Three Hours - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3VDBxVXBYNEVkNDllNW1YNTNFZ3dqWkZzdlNoS1pZYVBXelhXMXBEZ3NVNXdRZ2ZrYncxbGhmVFhjVWZhekJMdnZaT25ISjVycnBkRw?oc=5",
@@ -111,23 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2c59a7aabc8b8174": {
-   "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUFllMXNfVnV5dkJDU2gtbnQxdS1PMFNCd0JxcUo3WmdvN0k5dTA3Y2Z1ZkduWkFqOUV4STFyN3pYOUU5MnJHdlVMY0FMZG1hV0c3YmxTZmtiWDdoSVFBZjZLZmltWlV4dWJJbHhfb2xyRjRNS2thc05vQ0Y3ZkxzcWd5ZV91aGd5bURORjVwT3FoTGt0RERwRmFIN0t5WlNuVzdyZF9GRlN0REp0UENqa3ZSczBNVG9Ba1VHbVNXVF9Hd3dCVTVlQ0gyMFVnVVBpRE1zaXprQUZWV1BfM2VVcTNGVGZzSTNXUm9sU1E5XzdiZ2lQazROM0tfbkxPQVpUUlpYUERtTUg?oc=5",
-   "summary": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? The Globe and Mail",
-   "published": 1797972648,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797973296,
-   "id": "2c59a7aabc8b8174",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "3d08d06a1ce02e54": {
    "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
@@ -211,25 +103,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "e0c4cde0637860ef": {
-   "title": "Can Bitcoin Sustain a Bull Market When Interest Rates Remain High? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOenZuUExxTFdnQjQwMUVVcWdqMC1UYTlyTGh6c1lNNHBVa0hQRHFtYktyUmFfRE8xaE1Td3JqRWV5ZHhYbGloN0NBYjkycUcwX25kXzhuOXI4aVlTR0ROOHRwSm9paC1zNDdWTXY4Z0wyWU9VXzE1ZFdUclNXWkJJYmRISFV0cl92T2dvZ3JVc2tpRmViZ0V0R21XZElGc1ZiZWltX1ViT3M3T0VwUi1vMlFuLXdnQ1JUM19Wb0FKOTlIc0ZscG9la3JLZmZuazZfVHg1ZVAyOVdBVi00VGtRSmdXbw?oc=5",
-   "summary": "Can Bitcoin Sustain a Bull Market When Interest Rates Remain High? The Globe and Mail",
-   "published": 1797972578,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797973867,
-   "id": "e0c4cde0637860ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ca54e4515ec71c8e": {
    "title": "XRP price at Dec 23, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeDdzTEhEaEpHeVZuT3A5d2h0NkhIVmZPZ2xwY1R4clJBWlVEMUZZaVZtOFh0blV6NHRmWloxWHZEYXRMT05pWDNmX3RDSnYyMXVzc0JScElWR2ttWU56WjZzV25rb01mU25MUGlYeUtySG5HYmk5UWtXalJGSll0aEd4d1lSNFFwVklraDdBTjRXWktGWUhCQWN5Vmxsc0FpbEt6NkJkNXJmeEd5QWc?oc=5",
@@ -266,26 +139,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a06a44bca9cc1825": {
-   "title": "CFTC sues California over Kalshi sports contracts, warns of liquidity crisis - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZk5oWm9DQ3lFcGZzanI4Sl9XdU83VFFESldnTkd3bWpPNGVkdm9Uc1Yyb0JHVm1hZkVMcGdPUHhFdmNOUFp5aF9xUFJOc1VKRmxkdDZ1V2xvWlNfT2RXWV8zcEVNb1ljdk0zTTFySnhSaG54UVloLThXRHNFcGZ6ZHg3dG1GdU1QanhTWHU0eGpobGxNSlZCSzdqWXhQdVJUNThEQ25jbGd5Zw?oc=5",
-   "summary": "CFTC sues California over Kalshi sports contracts, warns of liquidity crisis Cryptopolitan",
-   "published": 1797972600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797973867,
-   "id": "a06a44bca9cc1825",
-   "score": -0.929,
-   "words": [
-    "sues",
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bf08f9b19bd38e0f": {
    "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOWdDbHIzUmU1LTM2eFVpbFktaWo3SmtDdjJIWFFYRXFUaHZtdFdCX2V4M1VfNG1TMUl1UVhNTEhvZklPMkQ1a0pHSjRXek05UXJ5X01FVXAyWlh1eU05dE1hZXZQWUlMZE03N1VDUXZHdFR1UktwWGJNeUd3TG9DOG9DR0VOWEZZRUFOWldkWW43Tk5LSjBUTUU2RE1ScGtha1ZnWDhoOU9qa0JmZjZYSWVSUzVQclhTaXJ4UG5QOHZ2bmowYzRLQW9wOVZNcEl1cWEtWUtaMUhnRU42ZWRCOExmQktGRHhRTlJTemhpbnZVcnFFMWFDUXJza0piS3NYYjJFT0V3?oc=5",
@@ -302,23 +155,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "e14ebbaa8a961b61": {
-   "title": "Will the Fed raise rates in 2027? Its own forecast shows two more hikes, and most big banks agree - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2hTZTB3bVI0UVdFZlFpTXBsS3N5RnY0NUczc1JQZHREdlZjbVAycWY2R3RnT19uajI0LUkzVHFPZFl0WG5ucmsySGdRTWFQNW9WRHV1b2RFUVRodXJCcXlYU0JvbEw1MVVpUjc1MlRZSXctcGtHVHBVcC1NaERuXzZPelFMdUp5OW1MdDhqZml1YkwxOXNsWEF5eTNQWFhacFZtc3JPOU1pLUpyYlRYSHZUV2U?oc=5",
-   "summary": "Will the Fed raise rates in 2027? Its own forecast shows two more hikes, and most big banks agree Nacionale",
-   "published": 1797972601,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797973867,
-   "id": "e14ebbaa8a961b61",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7e72587728bb797c": {
    "title": "Anthropic Shares Slide 11% From Record Close in Two Sessions",
@@ -337,27 +173,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ce9d488b57d196f4": {
-   "title": "Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLMjl2anBNYzUtTEtVZmk0c1Q3VW5VZ05WdV9Md2JxZGxzVWFqdVdQOVIzeGFFMTFOY0xZYmhta1RxUEVxdGl6VDlPWHNYZDd2MmlEM1pvdTZIZw?oc=5",
-   "summary": "Binance Coin Rises 2.25% in One Hour to 454 USDT on Binance www.tokenpost.com",
-   "published": 1797972118,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797974464,
-   "id": "ce9d488b57d196f4",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -710,25 +525,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "80508ef8c7f9299b": {
-   "title": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVUxVGtoblJ2dFd3QThOWVdpNk1IRm1QaUR4THBpcS1rdF9TU0NneTFhTXI3WlM4M2IyMU1uTWJmNnprbTFBX09Za1dzZk9PQlpwSkt6Ty03ZE5iUVU3ZW1tNzZPRFdEMFg3VWFvRk5JTmJDbjVHVmFxd3IySDZUbnRJRGxhT2NRemtFNmdCYmlNellzS09OSG5QWkJldkNzMDlHNmt2NGd0b1docmVQTmZUaw?oc=5",
-   "summary": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? Forex.com",
-   "published": 1797972254,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797975672,
-   "id": "80508ef8c7f9299b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "cc684f2017c2bb1f": {
    "title": "Why Is Bitcoin Up Today? BTC Tops $47,000 as Anthropic Posts Quantum Notes - Around Prague",
@@ -2801,27 +2597,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b733173d54c001ac": {
-   "title": "Coinbase Accelerates Quantum Defense Plans for Bitcoin, Ethereum and Solana - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWUhFOFd5MW1ib2JYTXlvNFdka1ZvY0pEZWxVVndWazJraWZyazVyX1U5Y0Y0WVBEb2VyMjZRMVBnNlFUV1NpT0MyVEhpRG5KR1J4VFJIWm5nNjB1WGZIRk5PWUExZ0dMTnlEcGFZT0lfeTRjZ3o3SFBtWUppcFprbFZiM1RsTC1oemNVSXdUTkJZRUJVUzhvWkhpV050UU5NYzlwXzIzTWdqUHo0VlV0cFVjbFpUU3lqekJVV2hDSVN3ejNnLVUyWU80b3U?oc=5",
-   "summary": "Coinbase Accelerates Quantum Defense Plans for Bitcoin, Ethereum and Solana TradingView",
-   "published": 1797972403,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797984689,
-   "id": "b733173d54c001ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -14643,25 +14418,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "e0cbda8982d06b1b": {
-   "title": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV3plZkV5YTRJeF9lZGdMY194ZVFGZzI1eXZkRHB2cnljSy0tMlhmZHJ0dEp3bjVXUnlqYmNVYS1walFIVjlhNVBRaEl6cXVnbUJDT3k0a056aUl4Mk00VzM3V0NOZ2UyU3RyVWxYaVNoOU9Zc2ljM2xWUFl6MFpIRA?oc=5",
-   "summary": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1797972342,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798029090,
-   "id": "e0cbda8982d06b1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "ef87c5b5f24c7f48": {
    "title": "Dogecoin price on 22 Dec at 5:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -30114,7 +29870,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "78794163de51aa4a": {
    "title": "Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins. - Nasdaq",
@@ -30148,7 +29904,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ca514195e60dbe7d": {
    "title": "Bitcoin Puell Multiple Falls To Levels Last Seen When BTC Cost $16,600",
@@ -42094,7 +41850,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d88b095584af6769": {
    "title": "Ukraine Has Committed to Amending Its Cryptocurrency Law as Part of the IMF Program - Incrypted",
@@ -55925,6 +55681,120 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c816e9b23c4117a": {
+   "title": "Is 0.1 Bitcoin Enough? Here’s What a Tenth of BTC Could Be Worth in 2030 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX1NSRm0xT1RsdWQyMVhXMDZ2NV9ldnI1RGU1TTdVTnM1NTJWUnNid0xiOFczRHIwZHFSMVdjU09VbENFX1dsYVV6QVNBaTRCZV9qMWNMQnNXeXBKeXV6dmx4RFNWMDNrVDN6dnp1aHZ3ZWt1dXMySDRqOHdSaUdqLTRXY0p4eVJ3LU1QZVdzX0VsM3VHcU02TzFCZFlwU2pnNDZxTjRNOXZyb3FyakRjZno1cXE5SVVOckpLM2NCd29IMGhsRlNwaQ?oc=5",
+   "summary": "Is 0.1 Bitcoin Enough? Here’s What a Tenth of BTC Could Be Worth in 2030 24/7 Wall St.",
+   "published": 1798144620,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798145465,
+   "id": "0c816e9b23c4117a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "71712c71fbacd712": {
+   "title": "Bitcoin Rallies as US-China Trade Truce Boosts Markets - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeDBid2ZrNUF6QkVsWHdHWjFsblVJSzlhemt4OE55SHNIa0VnT0luYnFQTEFCT1lOLTVpbHJGRWZ2Z2NmR1RBbXFwWWFtYmtIcDl2OC1GZE5qQVd2RE1OUmY2N2hTcXF2T0poc2JfWGRfME9RYlFhMEZ0ZmdSTUkzOFJZQURCYS1xY0VJWlVJUzFEQQ?oc=5",
+   "summary": "Bitcoin Rallies as US-China Trade Truce Boosts Markets Briefs Finance",
+   "published": 1798144980,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798145465,
+   "id": "71712c71fbacd712",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4278657f0d83e2a5": {
+   "title": "XRPNW - Evernorth Holdings Inc. | News - OTC Markets",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTUhha1FOa2lfQWpqOXJpWWJyRHpTUjB3LVVTNV95VFQtSHBjVEVaVWtRR3FKa0wwMGVYck9vSjBjWGNYNDR6YnI5WnB0RFhWUEdGS0dTNHdGcEJQUVFpSVhaZEdPQ3hoNFBSOUI0eXFYYzBvZFRBZGlLWFJuVDZCNHRRUmk3MG5vbG5pUEF0bTZoYzBFUm5kcWYxR01mSHNTdG1ZYkswb3dfNHh0S2VvWmFQeGJjb3hKTDltUVFqVW9FaURKOEh3TGUtRTdqRWN2eWFJR1lQMXVwU0paZHJTR3hDY1RWVU1U?oc=5",
+   "summary": "XRPNW - Evernorth Holdings Inc. | News OTC Markets",
+   "published": 1798130447,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798145465,
+   "id": "4278657f0d83e2a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e967f8bef5465760": {
+   "title": "Convert 100 AVAX (Avalanche) to KWD (Kuwaiti Dinar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90RDJlNUN0blpBTXFjT2dTTC1xWWhoamhRWEx2Z2RpNjVsYjFKdHg5cGMxUy1xN242NjlKSHlBUUIwcHhNQ3Y1T1VqbGxza1VMQm4xLWJxTWVQNDVNenc?oc=5",
+   "summary": "Convert 100 AVAX (Avalanche) to KWD (Kuwaiti Dinar) Bybit",
+   "published": 1798070400,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798145465,
+   "id": "e967f8bef5465760",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "99bd8c82b234aee1": {
+   "title": "Washington vs Minnesota: Most Rushing Yards - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84LUR1cDR5ei11NW45RmRONEpjaU0zeFZGZEtybjdtbmNTWFRaX252b0FkWVJxYzFrWlZhbWh1QWNLN29LdmZ4TjJ3Ums0TnlOUWxGbi0yR1RqVjdZdFJ4Y1BIZVJpRndKOW4taUp1Q2VweVFsOEZuV2hUUXE?oc=5",
+   "summary": "Washington vs Minnesota: Most Rushing Yards Coinbase",
+   "published": 1798142062,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798145465,
+   "id": "99bd8c82b234aee1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56316b5301d9038f": {
+   "title": "Bitcoin Adoption Gets a New 401(k) Opening as US Finalizes Retirement Rule - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTExSQTk3WDl2Zmt2blNHUmo5aWx3NXBLc0I5WVJpbExvSzI4TnBlMEREcTJzWlZNRC03UFpzUDA2TDNNQW9kTDhvS290YVRLN25aaFdCNFM1bWMybVNXRFRfV25PVWV2cUdwbGZnck40S0dtOXFFNDhSTTJOcm1ITHN4WFB2c0N1OEw0SGxuN2xVbWVIbTdaV0xIdk5fUQ?oc=5",
+   "summary": "Bitcoin Adoption Gets a New 401(k) Opening as US Finalizes Retirement Rule Coin Edition",
+   "published": 1798101124,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798145465,
+   "id": "56316b5301d9038f",
+   "score": 0.635,
+   "words": [
+    "adoption"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
