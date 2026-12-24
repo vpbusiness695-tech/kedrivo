@@ -1,22 +1,5 @@
 {
  "articles": {
-  "97b5567ddba79bd9": {
-   "title": "US Weighs Curbs on Chinese Access to Domestic AI Compute",
-   "link": "https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute",
-   "summary": "A Commerce Department draft targeting remote access to US data centers is under White House review. November’s rule already covers certain advanced-chip transactions worldwide.",
-   "published": 1797900725,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797901300,
-   "id": "97b5567ddba79bd9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "91e76dd64fb2002c": {
    "title": "Kansas Declares Disaster After Unemployment System Hack",
    "link": "https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack",
@@ -92,46 +75,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "184b88044fbd0799": {
-   "title": "Altcoins in 111-Asset Sample Show Deeper Losses Than Bitcoin - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05UGRGZDNDSXNTaDJudnd6NTZTWjdEam5laGVFb0dnN0NDU2lPX3hHTEdWTlRrelU0eG9oWVFHY2g4UWJZNGp1NnBNeE1acThBTlVpOWptQ1JtQQ?oc=5",
-   "summary": "Altcoins in 111-Asset Sample Show Deeper Losses Than Bitcoin www.tokenpost.com",
-   "published": 1797900780,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797901870,
-   "id": "184b88044fbd0799",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4d09b9055699bf13": {
-   "title": "Best Crypto to Buy Now: Top Projects Heading Into 2027 - Bitcoin Sistemi",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGxyU2VjVlZEaXFPV0pDSm9KZUl2QWZUMjkxc1JNOG5fZ3JFSUlhVVM0cm45VGI5M0hIZkY3bkhRVVg4STJBMWRVb3UtdVlXczVEMFVKT2JtOHAwU2hIZHpkVWZLOTBPc19Vb2xrS1cyVWw2WTNHTXZuemUzLTFYOHFlM01iN0h0ZmpuZg?oc=5",
-   "summary": "Best Crypto to Buy Now: Top Projects Heading Into 2027 Bitcoin Sistemi",
-   "published": 1797901226,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797901870,
-   "id": "4d09b9055699bf13",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bc4606f2f978e8a6": {
    "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh - WSJ",
@@ -492,28 +435,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2c21ac93286621d0": {
-   "title": "Crypto Prices on Dec. 22: BTC Drops 3.25%, 币安人生 Rises 3.69% - IT타임스",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mLW55RnAyeksxaER5eHoyTFZCSFp6M2t0WHlud1pRdk1tY2xGalBaaXRjNVBWdmtwbzhLTHlpSWVjS25PVERGeXh4Tjl2LWdFQkhZLUNrVnNIVlgwVXR1Z2pyZFdnWXF1?oc=5",
-   "summary": "Crypto Prices on Dec. 22: BTC Drops 3.25%, 币安人生 Rises 3.69% IT타임스",
-   "published": 1797900913,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797906683,
-   "id": "2c21ac93286621d0",
-   "score": -0.075,
-   "words": [
-    "drops",
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2191a0057eb7b2b8": {
    "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
    "link": "https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/",
@@ -653,25 +574,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "00145f4d3cb003ed": {
-   "title": "Ethereum ETH - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSldtc1JiNUVmd1pYRWw0Y3NfZTU4Sy1DQjFhUEpXamE0ZnRLMk1wM0t3b09RNWtsM1lPelJYYjI3TzM0MjJaTDItaWhqbUNNc1ZPOWRtZkpNcVF3YXZYaVBLdw?oc=5",
-   "summary": "Ethereum ETH Blockworks",
-   "published": 1797901077,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797908497,
-   "id": "00145f4d3cb003ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -18095,26 +17997,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e37c9f44b97fb4b9": {
-   "title": "Chainlink vs XRP Ledger | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxSmU5NWFyYzVyOTJnMW5jeXhxZllYUVZLejVtaEZ6Vk9aTFZILVViT1QyRk1IUmRFYzRZcjBhRzI5QlNQLVJBOTlfN1VXaDkxR0dpY1luNk5fZEl0eUpFb2F6TDg5Nm9qTVE?oc=5",
-   "summary": "Chainlink vs XRP Ledger | Blockworks Intel Blockworks",
-   "published": 1797901019,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797957096,
-   "id": "e37c9f44b97fb4b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "35621437b072241b": {
    "title": "Chainlink in 2026: Moving Institutional Onchain Finance to Production - Chainlink",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5URWh5dW5DZzRYYlgtbWFRSnluQWs0b0x4Wk56NmFfVUJMcGVWaVpPM3RyVnJPcU1oQzdIdjk3T0lRS2RKTlZJNUpSRmQtRXlKZ3pES1Vjdw?oc=5",
@@ -28091,7 +27973,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "190511a459de272d": {
    "title": "Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes - Yahoo Finance UK",
@@ -59532,7 +59414,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2936aefac7a9eedb": {
    "title": "Ethereum Foundation launches AI benchmark for protocol coding - grafa.com",
@@ -59787,7 +59669,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "144b30fda246695e": {
    "title": "Phantom App Referral Code 2027 \"cashback100\" – Understanding SOL Transfers, Fees and Transaction Settings - Steady",
@@ -60010,7 +59892,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2305568c823f1b3b": {
    "title": "What Would Happen to BNB If Binance Went Bankrupt? - Coinpaper",
@@ -60430,6 +60312,95 @@
    "kind": "makro",
    "first_seen": 1798073463,
    "id": "9eee2bdeae90538c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc7d19a0c5284bf1": {
+   "title": "Prediction: What Would Have to Happen for Ethereum to Reach $10,000? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRTJiZmktV1o0Y2JQWVNlX0VaTjA2ZndzT19OTG1UQV9JbWN2QVM2dmRDT2l5NGI3bzZBQ0FsZjBJNHFaMHc2TXFKU1czb2w2WXppUl92N0p5ZDVpMGJwR3oxZWlRVmt3a0RYUlp3SG5vZ3EtVkI0ajhHdGZqWWJaOVZhZUs1RjB3d2RFZURMUGc1anZ6YlFLUzhBMm8tT0tMRXVHOXJWdmlMOUtyWjZzaWpGZG5NbzNneEpqajNOenRQWkxMQlIybVdqYU9hRkJXQ3JBTnpISkMxUS14NDRDVjI4TQ?oc=5",
+   "summary": "Prediction: What Would Have to Happen for Ethereum to Reach $10,000? The Globe and Mail",
+   "published": 1798070492,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798074059,
+   "id": "dc7d19a0c5284bf1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5519e12de219f0ad": {
+   "title": "5 Cryptocurrencies Under $1 That Could Make a Comeback in 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX3lyN2duOXdvbHlkWGthTEx6dXdHVTV6UXBEYnh0Q2k5a2pVTWJIdDBZMHZwUV9fX1pvLXVOdmdPbGlpeUVlY2N3S2xlMHJjNzJvLWw2emhYRks2OHBuamY5S0NQTWVSdzlmMzJTVDB6d3JEWDBnd1V3QXV1bUlzeEhnM2RNeDJpSV8wa0pmX2s2eWpCRnFGMVpxdHJPSm5FWjNjOE1GU1lXT1hINWllaXV5Ymt3cVNOcmRndEFyUFhPYzlMSERMOXFzU0FvWXd0bWszanBTM2J3Z1RlS0xv?oc=5",
+   "summary": "5 Cryptocurrencies Under $1 That Could Make a Comeback in 2027 The Globe and Mail",
+   "published": 1798071451,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798074059,
+   "id": "5519e12de219f0ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "042deecc6a333ab0": {
+   "title": "What Could 10,000 Cardano Be Worth in the Next Bull Market? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2RsTlliOU5QemNNNTFldUVZX3Q4ZmxIV2t3V1BXcklKcEVMaHAxTmpLWXZ0bzl0UUpaNkZMeE9iaEh0ZFZXRHU0aG5saHdScWd2YlN4R0NzVlBoMVkwZ1doUWg4THZPZU1rdTF4bGhEUnJwaGJ6ODVkMEJ5TmVMWm1IMEw4alhEbGt2c1dMUUVDa1dKMXFiYkRXVENha3VxalFQakxMMjNTZnZoS1VPSnNWVzdUaVE?oc=5",
+   "summary": "What Could 10,000 Cardano Be Worth in the Next Bull Market? 24/7 Wall St.",
+   "published": 1798073580,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798074059,
+   "id": "042deecc6a333ab0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e779a9c3313b86c5": {
+   "title": "Upbit to List These 3 Altcoins! - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VRDZlY2pIOExZMWpXVEZMN2dFTXJPY0Z6eFVXMjA5a3gtUU90bTY4aV9uMzVOekVwZVNHcWIzdE1jcVlVRWhXNDRRSkZKX0drVktqUTg2dXB1MGpwdm9VbWlOQndJSTVHNFZhRVJicXBHSExpNjdCOQ?oc=5",
+   "summary": "Upbit to List These 3 Altcoins! Koin Bülteni",
+   "published": 1798010106,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798074059,
+   "id": "e779a9c3313b86c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8908be61ae11b73": {
+   "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFVwWEs4RGVqbTBqNHRzbEFTSHRvc0JNa1ZuZ2pRcXRVSEQ5RmdZUHZxRkpUZC1OeER5UlRrYVBELURKbURpVGszYjNQT1M5MXR0YllRb1BLQnB6d1phR1VHRW45Y3A2eGxXSm9PSV9GX0ZhNjVXQm5KWGV5UU00dlZxX1RhVm9RNjlHbDVRR19OTGZMY29IbWltMA?oc=5",
+   "summary": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia Yahoo Finance",
+   "published": 1798072260,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798074059,
+   "id": "a8908be61ae11b73",
    "score": 0.0,
    "words": [],
    "coins": [],
