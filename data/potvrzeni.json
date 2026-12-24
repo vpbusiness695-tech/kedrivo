@@ -25,8 +25,10 @@
    "direction": "long",
    "since": 1798117869,
    "until": 1798125069,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798120800,
+   "confirm_price": 0.1307
   },
   "LTC-long": {
    "coin": "LTC",
@@ -43,8 +45,10 @@
    "direction": "long",
    "since": 1798111271,
    "until": 1798118471,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LINK-long": {
    "coin": "LINK",
@@ -89,8 +93,10 @@
    "direction": "long",
    "since": 1798110099,
    "until": 1798117299,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-long": {
    "coin": "SOL",
@@ -157,8 +163,10 @@
    "direction": "long",
    "since": 1798120269,
    "until": 1798127469,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798120800,
+   "confirm_price": 0.7938
   }
  }
 }

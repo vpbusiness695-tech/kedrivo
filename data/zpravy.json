@@ -1,45 +1,5 @@
 {
  "articles": {
-  "11d9c391d803c001": {
-   "title": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
-   "link": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
-   "summary": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.",
-   "published": 1797948000,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797948123,
-   "id": "11d9c391d803c001",
-   "score": 0.124,
-   "words": [
-    "strong"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0316d1b8c9bbee7c": {
-   "title": "Top Cardano Price Predictions as ADA Rebounds 5% Weekly - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeXRCN0JJRnRmRmFaTHhLNkJycXptUnlPTnJqZk9iOTY0UzhfWllGOGd6RzdSTzduSnFOaF9WNG45M2tqaEhIMjhyVlZ3WFU0b2wyR1l4RnRHdjFtb0pkd1c0UlF4M1UwUGUwUE5mRHJsY1FOdW5pTVV1ZmU4dzhzY3g3QWh3cnM?oc=5",
-   "summary": "Top Cardano Price Predictions as ADA Rebounds 5% Weekly CryptoPotato",
-   "published": 1797947700,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797948123,
-   "id": "0316d1b8c9bbee7c",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9e076368294473c0": {
    "title": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear - CNBC",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqZE9rcXpPVFd1eWIyVXhCM1d6M1J1WHR3TVc5VklXUXRoM2Q1cWRIUURPZVdoVG12RmNBOF8ybjVnZ3ZGcDlkN0ZMeXBPaFNTN25fb3pBYUE5eGUyZ3VUeEVkaVh1X2NpMm9wVQ?oc=5",
@@ -82,27 +42,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "5469ec8dbeef95f5": {
-   "title": "Michael Burry Says ‘Charlie Munger Was Right’ About Bitcoin Being ‘Rat Poison’ as the Crypto Sits More Than 60% Below Its Record High - Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPXzhydzRrTHV1dmhxR0lpRWJCcjlJZkZRY0FfdjJlaEFvZVFPNTNmLWdWUTQtdnNEUzYycDdySjVxUXBYOGFXWVo0NDFDTkxUdTZrV0VWWGI0OU5KSDFlQlZSbFpXMmdYanRjSUF0Q2cycTMyT29pS3NVTTVqOThzbjlTelVrc0RxczdMUGZydTVDNlNDb25LQ1RqdnBpRUViLTQ4a2xGbUNEYm85V0dmTDRYWV9MOVJxaE5rOXd6TkVlSVYyZjYtYkliTDJ5TEpoOWVnTVhsQWhuNVpKSkJ5WXRZaWRMZFlpX19uZmxyLWZqYUhNRm5DWm9sSEQyYWJCNVE?oc=5",
-   "summary": "Michael Burry Says ‘Charlie Munger Was Right’ About Bitcoin Being ‘Rat Poison’ as the Crypto Sits More Than 60% Below Its Record High Barchart.com",
-   "published": 1797948002,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797948671,
-   "id": "5469ec8dbeef95f5",
-   "score": 0.874,
-   "words": [
-    "record high"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "a1d45377f90b989d": {
    "title": "Bitmine forms post-quantum Ethereum alliance with major firms - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVRRb2VENFVzLVVKMl9GMmpxYkltU2NJVlZXNmFUN0tSWE5ZUXhiM3psUElVOHlOb2QwbmJyQkF1T1QwTExaQ0g5UmFaQjFXOGUxWUplRmVwZkJxMC1ROU5kTGgxMU5hd21ZZFFoSGd4TWdzOC1KNGYtdDBvbWVXV2hZSDQ0N2hmQjZvbE1PYlJVcnh1TDNoVGVSdGtXUERad1g2ZTltbmhCbFlVUEtjYzZPMnpUX2g3?oc=5",
@@ -121,26 +60,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "5eac4bb63f50f39b": {
-   "title": "Polymarket introduces finer pricing for Bitcoin, Ethereum and five other cryptos - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ENjZFQ1FDM0IxemdQd2ktblNUUUE3M3VyVkMxSDhObnU3MTBrUGVBOTJqd09MLXZobmx1Ukl5WWlVZm1HR1NPMENlQkJhM0tVQWdScEJESQ?oc=5",
-   "summary": "Polymarket introduces finer pricing for Bitcoin, Ethereum and five other cryptos Cryptonews.net",
-   "published": 1797947841,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797948671,
-   "id": "5eac4bb63f50f39b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "942fd5a70524dc29": {
    "title": "Bitmine Launches Post-Quantum Institutional Alliance With Coinbase, BNY, Kraken to Back Ethereum Transition - bloomingbit",
@@ -182,60 +101,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 19
-  },
-  "df4ca062868c60e3": {
-   "title": "Binance Red Packet Code 23 December 2026: Claim Guide - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdkZCT0dPUzlwNE5GOWtrY3JBY0dRQ2FlUkR2MlNfRUN0THVoeHRDWHRBMUxja3hBZ0pNQXFfQ2MwWTBLSW95YVBhOC1IMXNMN2hEYUtnaWVVOGVSc1JqWm1oRnNxdjhoOGNKd0VoYVFoVzdWU2FCVjJUS2hGX2Q2Rnhua2ZiZUNTX2c?oc=5",
-   "summary": "Binance Red Packet Code 23 December 2026: Claim Guide CoinGabbar",
-   "published": 1797948000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797948671,
-   "id": "df4ca062868c60e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "69dabbdc0fe94a15": {
-   "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5",
-   "summary": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk Yahoo Finance",
-   "published": 1797947700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797948671,
-   "id": "69dabbdc0fe94a15",
-   "score": -0.809,
-   "words": [
-    "lower",
-    "sinks"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c55cb5bf741e9902": {
-   "title": "Billionaire David Tepper Is Invoking 1929 to Warn About AI Spending. Should You Sell Nvidia and Micron Stock? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdlVoa0VQbkx0T1hsd2xlUExtV1JsSjJNRnlFeFJ0RThCX3lzYUJpLTNZcGloYk16MGtaVmUwaWlVc19ma3Y4bzBkbDdTNXk4dGVLdDFMcGhTbC01SEhDSXI3NElDclEwTHdBczdBbnBsM2J4eGItX3JvNnZDSXFkRkxTeDBLSnlxUXRHUG5aQnAtUEFzYVV5ZFhFdVNSbkkzWjFSRXVoNUJTN2M2ZndIQzFmbXYxSDBHSnB0bg?oc=5",
-   "summary": "Billionaire David Tepper Is Invoking 1929 to Warn About AI Spending. Should You Sell Nvidia and Micron Stock? Nasdaq",
-   "published": 1797947940,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797948671,
-   "id": "c55cb5bf741e9902",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "15312d63316f3c3c": {
    "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
@@ -637,27 +502,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "74ff24628dfc23eb": {
-   "title": "PEPE narrowly topped DOGE in Binance spot volume over seven days, while SHIB retained a higher market value. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclE1cGVKUjJMalZtMFl0dUVWMmhHd1lPeWJfc3hYLWZrdU1Bdk1HdmNfUGpqTjBfSm1BRDRyUW1lWG9oSXdrbjRaUy1vUHlId3c1c2g4bkp1MkxITDlXQUkzTkJvaVE0T0F6TGRnOGg5M3p0V1c1blBKa3pKalhGQm5GeEV6OFhRNEJF?oc=5",
-   "summary": "PEPE narrowly topped DOGE in Binance spot volume over seven days, while SHIB retained a higher market value. Pluang",
-   "published": 1797947489,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797950470,
-   "id": "74ff24628dfc23eb",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -1692,23 +1536,6 @@
    "coins": [
     "DOGE"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "449793690b00b8a1": {
-   "title": "Crypto regulatory affairs: OCC opens GENIUS Act applications ahead of January 18 - Elliptic",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZDY2amtFTWpRUnd5NS1sOVpmTkF0dWNmOVIxV3hRYkM3dDRHd0U5dnFoOW5IZGhidXJJdzFUVnlqUU5PcmNvTk5jX3pldW0zMVVYOThFN2NtZFBUc0xmYU5WVXpQWGxESEdFMVZBNFZaTlhFR1E2YXNrdDcxWUx6dExNRDhLS0cxTVRib1BkRE4?oc=5",
-   "summary": "Crypto regulatory affairs: OCC opens GENIUS Act applications ahead of January 18 Elliptic",
-   "published": 1797948000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797952871,
-   "id": "449793690b00b8a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -4182,25 +4009,6 @@
    "score": -0.809,
    "words": [
     "sues"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "785f0078622929f1": {
-   "title": "Brad Gerstner Still Owns 10 Million Nvidia Shares After a 23% Drop. A Raymond James Analyst Sees 150% Upside - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNckg2aERwVUxGMkpQLXA1cXZtRVFqOG1iVDg5OHRoY0tVUTVHa0lzLVlWMk5vaWhRLXhBVGo4R0VDM1g4akZ5QXF4S3RMYkdGaWh1bjlnRnI4enRsbW81UjNZeDFqbTA5M2dtV21tQjI2TC10VXpDN2FBb3Q0MVFjTTMtWFd5Vng0dkNka0ZMZGdTUWpROGdEN21zM1hncG9UamVCU1RLTVRaVnNJc1lUdHhTa0prS08tTzcyRWJMOHk3UnVYeGQySWlsY1lkR3RLZ0paQ29DS3J4QUwwaDBvMU1Mc2xxT1dMTjVEQkhhVE45bDhESFVHMU1mMmVadGptMjBXRWJrd2FjWng2UW5pMHdaaFplTGRx?oc=5",
-   "summary": "Brad Gerstner Still Owns 10 Million Nvidia Shares After a 23% Drop. A Raymond James Analyst Sees 150% Upside The Globe and Mail",
-   "published": 1797948073,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797958917,
-   "id": "785f0078622929f1",
-   "score": -0.537,
-   "words": [
-    "drop"
    ],
    "coins": [],
    "macro": false,
@@ -8171,27 +7979,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bb36b6ed7d7db4fd": {
-   "title": "Michael Burry Says ‘Charlie Munger Was Right’ About Bitcoin Being ‘Rat Poison’ as the Crypto Sits More Than 60% Below Its Record High - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVG45YTN6Z1lwMTVJc0dWd3dzQXZsZE5zeC1GZkd3TWpjTzJkUjYyRkZPNU5kUnpQVmstb29oS1dOWUhRYjhaMmU1dS1wSjN5Rm5lTFozbW9EMWNoT25HRldoSHl4eHZQenVVb29kYTFpU3hkaTIwOU1lZWw4dWQ0Vkt4cHZsMldMU3R3QVAxTUhRSnJ6TkU3MTloV0UtWEk?oc=5",
-   "summary": "Michael Burry Says ‘Charlie Munger Was Right’ About Bitcoin Being ‘Rat Poison’ as the Crypto Sits More Than 60% Below Its Record High Yahoo Finance",
-   "published": 1797948002,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797973296,
-   "id": "bb36b6ed7d7db4fd",
-   "score": 0.874,
-   "words": [
-    "record high"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "7d78502a0751d79a": {
    "title": "VanEck Targets Stablecoin Reserves With Tokenized Money Market Fund on Ethereum - FinanceFeeds",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONFpFbzByYlpOcW5sSW00T1l5T2hnMWttaHJXRmp2SGxObUZUZk5qZ1Z4LW13cjdrckVfZ3IzcHBXQ29VcWtCMjNBZ3BueFRGQ3hvQ2Z3MEU2aF94NGlpUVFrV05wWk5wT3lDZVRkb0I0a1ZKT2ZGVmtoLXM2STJQR3NmTHJweC1oNVlTOHpYd2xoSnVXSFFDZHR3T1NLbTBuM3pGVXRkYmI?oc=5",
@@ -11077,25 +10864,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "4f0b14cc65792769": {
-   "title": "Dogecoin price on Dec 22, 2026 at 9am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXpyT0ZMLTVFX1MxY3VmQWhNV2dsN0NaTTZEbDljVlA2cjVHWmJlMDUtZG5EVDJ2WEZoTU1vUnZucjFQeklDbDk1Z01WZmdXTWI5VUVmN1kzcmRtSGVGMzZmVjV4MGJnY1JOQ1h2Nm5JUDNZYXJBbXZzbmdsVnpUX1ZiX0hPUTdfUzYxcEVZX3R6YW40aXFxSGxOLXZLZDFHUm0zUllJUGN4dEdmWnFKZHhpVkk?oc=5",
-   "summary": "Dogecoin price on Dec 22, 2026 at 9am EST Crypto Prediction Market Robinhood",
-   "published": 1797948000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797980511,
-   "id": "4f0b14cc65792769",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 20
-  },
   "8c1b07a7b9bb3ff3": {
    "title": "Dogecoin seeks to reclaim $0.05 as developers d... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUGdfT1FQb1lLT3RKRGo2YS15VG5mYlpOODJjYldMSkh4N1FqbmpybEpDaEwzM1dCMHI5bG40dlc0RjUwcEVzV1ZYbzVnNzRleC1oblZUS1VYOEZYbFlnQmRvNGxWSk43TG1Hem8zc0s0NEE4NjROcm1SX2JVNU1IRWNNdWNuZlZsejd4ZHo1QXJJMTg4clF3cg?oc=5",
@@ -11897,23 +11665,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 19
-  },
-  "8315f64409b5729e": {
-   "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXhBenFTOTJZTFFKTk1VV05ib0ZacjJQTmlreGI4LXpiX0FRRXM2Wk5wS2t1TS1lTUNSbDZtbEpoSzFqeGpVcmg2QTJJMmdmVlR1b2JuLWN6UXBOOEx4TXpyNzRfUnM1RTYxVzZmOTczdjlPLW9yanV1VmRNZkpQYmVsWXg2NzdLRkdBQ0UwNVdvb2liazVfRHJhQkhTeXlPSHA3Mk5KSTJ4dw?oc=5",
-   "summary": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? Forex.com",
-   "published": 1797948092,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797984689,
-   "id": "8315f64409b5729e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f5bbf5908d5de415": {
    "title": "BTC 15 min · $48,427.19 target | Prediction Markets - Coinbase",
@@ -28257,7 +28008,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "8df974e3e33a2bb3": {
    "title": "Traders Bet on Further Fed Rate Hikes in 2027 - US News Money",
@@ -28294,7 +28045,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "aafb1572eec6b0cd": {
    "title": "Euro slips as US economic data keeps Fed rate hike expectations intact - FXStreet",
@@ -29860,7 +29611,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6c98cb71e4909359": {
    "title": "Japanese Yen's 162 ceiling has turned back the US Dollar twice in a week - FXStreet",
@@ -31349,7 +31100,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "878f5c09494f8abc": {
    "title": "Higher U.S. Interest Rates Present Challenges for South Korea’s Economy - Korea Economic Institute of America -",
@@ -31442,7 +31193,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3de4ca0b5b60badd": {
    "title": "Dollar sits near 21-month high before last US inflation data of the year - Yahoo Finance",
@@ -32531,7 +32282,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "48e981cdd5a7c424": {
    "title": "New-Home Sales Plunge to 4-Year Low as Rates Freeze Out Buyers - Realtor.com",
@@ -35028,7 +34779,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8e0685f175917801": {
    "title": "Coinbase Warns Fed Rate Hikes, Quantum Fears Could Weigh on Crypto in 2027 - Yahoo Finance",
@@ -47620,7 +47371,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5ffc0703d1d1fd4e": {
    "title": "Gold heads for weekly dip as Fed rate-hike bets weigh - TradingView",
@@ -55085,7 +54836,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "eeba9a43a67c95f2": {
    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
@@ -55467,7 +55218,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "251e5c3a76f8562d": {
    "title": "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone - 24/7 Wall St.",
@@ -57355,6 +57106,122 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "77b8145c4fb1217a": {
+   "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+   "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+   "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
+   "published": 1798120862,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798120897,
+   "id": "77b8145c4fb1217a",
+   "score": 0.358,
+   "words": [
+    "adoption",
+    "institutional"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c4f9637496c6e597": {
+   "title": "Bitcoin Buyers Paid $2,200 Extra in South Korea While Coinbase Offered a Discount",
+   "link": "https://bitcoinist.com/bitcoin-premium-korea-coinbase-discount/",
+   "summary": "Bitcoin looked $64.86 cheaper on Coinbase on December 23. Once both quotes were in dollars, the gap was down to $9.79.",
+   "published": 1798119917,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798120897,
+   "id": "c4f9637496c6e597",
+   "score": -0.075,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8d7fb1ebbc085b4": {
+   "title": "Bitcoin Could Hit $50,000 on Christmas and Still Leave 95% of Calls Worthless - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcmhLenFrSzUwVm8zU1dremZCYlQ2T01oclprbElrYU5pNUd4eVAtc1BLQWJPNU5ya0x6bTRXVFJLTXdiTXk4ZFhZaHhPbHNfN0xSTGxKczRQc29BLXFDMEFSYXkxS0ZfVy00QkYzUzdSZTVycTVRdW01S3Noc3ktd3ZxSFI1R3I3VnQ5d1JCZG4teE1ONmRzM3RpTnlPNTNxN05VTUg2cmw2aEpSWWhWb0psR1BoaExfZkxwVm9IemhpYl9IYktLOXhnUFZ0QQ?oc=5",
+   "summary": "Bitcoin Could Hit $50,000 on Christmas and Still Leave 95% of Calls Worthless TradingView",
+   "published": 1798120231,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798120897,
+   "id": "a8d7fb1ebbc085b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "480632c38ca7fac3": {
+   "title": "Donald Trump’s company makes new Bitcoin move - www.thestreet.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdng2UDkzdjRhR2pGMDZMSm9kRnBPcUtucVYtT2R6QU9GeW5rLTBqbGlpb1NPNFBsTjl4VmRSMkJ4NTAwSnhoYXpLMW5ZM1BMY2stc3Z3YXJOQXQ3ZkVTUTctRnNjWG15WHZqQTctQ1FBZ1cyakxDWkpsSHFIQU9MZDA2QUs0VWJkd01fMHV3?oc=5",
+   "summary": "Donald Trump’s company makes new Bitcoin move www.thestreet.com",
+   "published": 1798120078,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798120897,
+   "id": "480632c38ca7fac3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c7e2f5c690d196c": {
+   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQejVSdlV5WUxRQU9kYmZ6elBXckxWZHVHQmpMN0ZoTFdMLVRlUzRqM3VCU2JjTC10R1gyUGZKUHd5SVl1UGlfeEtGdmt3UjUzX1ZibE5XSTlLLTZJZjdycno3SWFvSHJtLVpRaFd6Rnd6VGx2bGdlMTdqZHl5RVhiRFRvM0xiUVcwS2J3YUtsU3cweVZLLTZnU0hZMFFPZ0dWZFRKUGxiQVp4TElxdlZud1JIZFhhbTVCdFFVdQ?oc=5",
+   "summary": "Gold heads for third straight weekly loss on Fed rate hike concerns marketscreener.com",
+   "published": 1798120092,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798120897,
+   "id": "5c7e2f5c690d196c",
+   "score": -0.929,
+   "words": [
+    "loss",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "7e636c8546f2fd41": {
+   "title": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QSldueTRBeTI4XzBfbjdiSGZTZXV0cDdZNmtZREJvU1dfV0hUSkVCeWRoMDZCQ2sySDd5eno0Y0lGUk9qRGJUUWk5TVduOHU5Zjh0Mjk4OXE1VGtfSTRtYlc3emFsWDl1VG13NHFWaEo1U3hhQzNIdw?oc=5",
+   "summary": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China AOL.com",
+   "published": 1798114427,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798120897,
+   "id": "7e636c8546f2fd41",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 3
