@@ -1,5 +1,5 @@
 {
- "next_id": 349,
+ "next_id": 353,
  "items": {
   "156": {
    "coin": "BTC",
@@ -22076,6 +22076,441 @@
    "closed_ts": 1798035662,
    "tracked": true,
    "trade_id": 338
+  },
+  "349": {
+   "coin": "ADA",
+   "direction": "long",
+   "quality": 97,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 31.6,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 32, shoda zpráv a trendu 30",
+   "entry": 0.130075,
+   "sl": 0.12891069029821858,
+   "tp1": 0.13182146455267213,
+   "tp2": 0.13240361940356282,
+   "tp": 0.13240361940356282,
+   "sl_dist": 0.001164309701781417,
+   "qty": 28688.32419523205,
+   "notional": 3731.6337696948085,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ADA +0,54 (5 zpráv za 24 h)",
+    "trend: cena 0,1301 $ nad 50h průměrem 0,1279 $ (+1,70 %)",
+    "RSI 14: 57",
+    "ATR 14 h: 0,0008 $ (0,60 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni“; sentiment ADA +0,54 (5 zpráv za 24 h); trend: cena 0,1301 $ nad 50h průměrem 0,1279 $; RSI 14: 57",
+   "news": [
+    {
+     "title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fajA3dnpHVFVfX1EyNXNJbk5xMmdRWi1URmJWaGU2SkJ3cXZhREw0bVVZRENoWUxFRzE2STJ1cEFjMk5ZQjQ2Z0MxUmY4Ty1MSm15R0Y5anM5MWR2Z0N3SW5YVWtOS2ZEUFhCRG9KdG5QODhELUhlUEtB?oc=5",
+     "source": "Google News: cardano",
+     "score": 0.834,
+     "count": 1
+    },
+    {
+     "title": "Key facts: Cardano Dijkstra live, approval pending; fork targets Q1 2027; node pre-release ships - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOUdhT0ZFRWRXRGNHVTBldU1raXVfVHF2UWZjM29TNXU1S0tXSEVXazB0QVF2R25mNkNpY0YwUG55RU1JQ1ItRmVPZi1aTUVUR1dybzVzYy1xeW10R3Atam9fX3VybDlqcUg2MWJUUVd5eFgwRXhFbDU4NGNCdUR3RGVyb0ZZQTVGMXFLMFFnQWV2NVdBanQtVHBYLXdSekJ0MVBlYWNiNGI5dnZIUWNYVjk2el9MV0J2cEc0OGtvTEE3ekU2TmJIM0FGNWh2Vmh5T0tZcnVHZnE4NmJJRXpEQVlmNkVZZXBNMEE?oc=5",
+     "source": "Google News: cardano",
+     "score": 0.635,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1289 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1279 $.",
+   "ts": 1798123290,
+   "valid_until": 1798130490,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.12789799999999998,
+   "rsi": 57.202234466731184,
+   "signal_type": "zpravy",
+   "atr": 0.000776206467854278,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 42,
+    "winrate": 42.9,
+    "winrate_low": 31.1,
+    "kelly": null,
+    "why": "zatím neověřeno – 42/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3731.63
+   },
+   "id": "349",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    6147
+   ],
+   "checked_ts": 1798123290,
+   "text": "🎯 <b>Nový návrh: ADA LONG 📈</b> · skóre <b>97</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 32, shoda zpráv a trendu 30\n\nVstup: <b>0,1301 $</b>\nStop-loss: <b>0,1289 $</b> (1,5 × ATR)\nCíl 1: <b>0,1318 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1324 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 42/50 obchodů)</b>\nPozice: 28 688,32420 ADA ≈ 3 731,63 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9fajA3dnpHVFVfX1EyNXNJbk5xMmdRWi1URmJWaGU2SkJ3cXZhREw0bVVZRENoWUxFRzE2STJ1cEFjMk5ZQjQ2Z0MxUmY4Ty1MSm15R0Y5anM5MWR2Z0N3SW5YVWtOS2ZEUFhCRG9KdG5QODhELUhlUEtB?oc=5\">Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni</a> (Google News: cardano, +0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOUdhT0ZFRWRXRGNHVTBldU1raXVfVHF2UWZjM29TNXU1S0tXSEVXazB0QVF2R25mNkNpY0YwUG55RU1JQ1ItRmVPZi1aTUVUR1dybzVzYy1xeW10R3Atam9fX3VybDlqcUg2MWJUUVd5eFgwRXhFbDU4NGNCdUR3RGVyb0ZZQTVGMXFLMFFnQWV2NVdBanQtVHBYLXdSekJ0MVBlYWNiNGI5dnZIUWNYVjk2el9MV0J2cEc0OGtvTEE3ekU2TmJIM0FGNWh2Vmh5T0tZcnVHZnE4NmJJRXpEQVlmNkVZZXBNMEE?oc=5\">Key facts: Cardano Dijkstra live, approval pending; fork targets Q1 2027; node pre-release ships - TradingView</a> (Google News: cardano, +0,64)\n• sentiment ADA +0,54 (5 zpráv za 24 h)\n• trend: cena 0,1301 $ nad 50h průměrem 0,1279 $ (+1,70 %)\n• RSI 14: 57\n• ATR 14 h: 0,0008 $ (0,60 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,1289 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1279 $.\n⏳ Platí do 17:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 39×, úspěšnost 41 %, průměr −0,16R\n🥈 Druhý nejlepší: SOL long se skóre 97\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "350": {
+   "coin": "ETH",
+   "direction": "long",
+   "quality": 84,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 18.5,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 18",
+   "entry": 1562.14,
+   "sl": 1548.016665704827,
+   "tp1": 1583.32500144276,
+   "tp2": 1590.3866685903463,
+   "tp": 1590.3866685903463,
+   "sl_dist": 14.123334295173132,
+   "qty": 2.368217705724211,
+   "notional": 3699.487606820019,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ETH +0,14 (46 zpráv za 24 h)",
+    "trend: cena 1 562 $ nad 50h průměrem 1 532 $ (+2,00 %)",
+    "RSI 14: 61",
+    "ATR 14 h: 9,416 $ (0,60 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,14 (46 zpráv za 24 h); trend: cena 1 562 $ nad 50h průměrem 1 532 $; RSI 14: 61",
+   "news": [
+    {
+     "title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeHA1cEVQTGpuMWF4eTRqTGtlR05Ia0diTUstRUVHWHljY0VTUnRaMVpIVWw3dHE0UDJsRlJxVWVZc2t4Um5TSXNZVFdua0RjVVd5amVQWDdQRmFDYzU4eGhEY1FsVU1Xb2p1RWF5VGNFQWp3YkNBdktXVlF5YlNIMV9FU2xzbFZyQXRMcS1tMTU1dkhMSXdiOWlReTVTMmJtckhUTy0xR3UzZ0VsRzJXVzg0ODhaWUxiY0RNNnpEbw?oc=5",
+     "source": "Google News: bitcoin",
+     "score": 0.635,
+     "count": 1
+    },
+    {
+     "title": "Ethereum Price Forecast Ahead of 2027 Quantum Upgrade: Will ETH Surge? - CoinGape",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdTQweGh0S3F3QVpmc1h2VXBhd2Frc3p0a0xZVXJpM1hfaFNjbnZTUjlocnRQMjdhYkRJWkhEak4tYlZKVGZFcFJ5Wmt6cmhiX3hKTFlRRWJzMm95eWE5aHVBY1FJTFA3NHZDU01oZW5XTlhSNndNWWFSOHFPSjZOZGRGdUx0OHpqZF81c1ByODF0MUplQWx3bUhkMnoxS3c?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.947,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 548 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 532 $.",
+   "ts": 1798123290,
+   "valid_until": 1798130490,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 1531.5278,
+   "rsi": 61.289206282362,
+   "signal_type": "zpravy",
+   "atr": 9.415556196782088,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 42,
+    "winrate": 42.9,
+    "winrate_low": 31.1,
+    "kelly": null,
+    "why": "zatím neověřeno – 42/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3699.49
+   },
+   "id": "350",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798123290
+  },
+  "351": {
+   "coin": "LINK",
+   "direction": "long",
+   "quality": 83,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 17.7,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 18",
+   "entry": 7.87,
+   "sl": 7.8000660558967665,
+   "tp1": 7.9749009161548505,
+   "tp2": 8.009867888206466,
+   "tp": 8.009867888206466,
+   "sl_dist": 0.0699339441032334,
+   "qty": 477.1517077013062,
+   "notional": 3755.1839396092796,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment LINK +0,30 (10 zpráv za 24 h)",
+    "trend: cena 7,870 $ nad 50h průměrem 7,743 $ (+1,64 %)",
+    "RSI 14: 62",
+    "ATR 14 h: 0,0466 $ (0,59 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„Chainlink Under Pressure. LINK Inflows to Exchanges Accelerate - CoinSpot.io“; sentiment LINK +0,30 (10 zpráv za 24 h); trend: cena 7,870 $ nad 50h průměrem 7,743 $; RSI 14: 62",
+   "news": [
+    {
+     "title": "Chainlink Under Pressure. LINK Inflows to Exchanges Accelerate - CoinSpot.io",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVFwclVPdVlvbHBnWWl5RUpPMUR5eHdXYVR0eXcyVXNLRHdnYV90UFVDYnBHYXNCODFudWY5OU5vSUhSV3kxdHY2QnlpOTU3VGxncmtIZjdtYUN3SzBwZDNRSm1KblE5N2ZGbVZ4UnJHS3hXZFlFamZXS1NSclhCTGtfOUdEaU9ONjBvVUdfY2xQc2p0UmFGRHhoTGo?oc=5",
+     "source": "Google News: chainlink",
+     "score": 0.716,
+     "count": 1
+    },
+    {
+     "title": "Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGwzSS1URU00NXFBeHBVamc2NktDV3ZMdHFfeG5Yang3TUpKTWMtTU1qNnJUN0VBa3pONFd0dVJFdzhrb0pyd21TN2dURmt5cG1IaG9rNWxRNFF6OWNiLWl5b0hvTkxvY05EM3dXRHpDaU5aRG9MY1BfZk5RbW1PWlZaeHVTd0xjNHotM2JzNDZsMmhhUW1zdUZBXzNvQmVNQ2Fn?oc=5",
+     "source": "Google News: chainlink",
+     "score": 0.537,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 7,800 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,743 $.",
+   "ts": 1798123290,
+   "valid_until": 1798130490,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 7.7428052,
+   "rsi": 61.99197326141936,
+   "signal_type": "zpravy",
+   "atr": 0.046622629402155606,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 42,
+    "winrate": 42.9,
+    "winrate_low": 31.1,
+    "kelly": null,
+    "why": "zatím neověřeno – 42/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Under Pressure. LINK Inflows to Exchanges Accelerate - CoinSpot.io",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3755.18
+   },
+   "id": "351",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798123290
+  },
+  "352": {
+   "coin": "BTC",
+   "direction": "long",
+   "quality": 79,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 14.1,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 14",
+   "entry": 48310,
+   "sl": 47910.046387868664,
+   "tp1": 48909.93041819701,
+   "tp2": 49109.90722426268,
+   "tp": 49109.90722426268,
+   "sl_dist": 399.9536121313389,
+   "qty": 0.08260725123126966,
+   "notional": 3990.7563069826374,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BTC +0,07 (97 zpráv za 24 h)",
+    "trend: cena 48 310 $ nad 50h průměrem 47 379 $ (+1,97 %)",
+    "RSI 14: 62",
+    "ATR 14 h: 266,64 $ (0,55 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment BTC +0,07 (97 zpráv za 24 h); trend: cena 48 310 $ nad 50h průměrem 47 379 $; RSI 14: 62",
+   "news": [
+    {
+     "title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeHA1cEVQTGpuMWF4eTRqTGtlR05Ia0diTUstRUVHWHljY0VTUnRaMVpIVWw3dHE0UDJsRlJxVWVZc2t4Um5TSXNZVFdua0RjVVd5amVQWDdQRmFDYzU4eGhEY1FsVU1Xb2p1RWF5VGNFQWp3YkNBdktXVlF5YlNIMV9FU2xzbFZyQXRMcS1tMTU1dkhMSXdiOWlReTVTMmJtckhUTy0xR3UzZ0VsRzJXVzg0ODhaWUxiY0RNNnpEbw?oc=5",
+     "source": "Google News: bitcoin",
+     "score": 0.635,
+     "count": 1
+    },
+    {
+     "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+     "link": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+     "source": "Bitcoin Magazine",
+     "score": 0.898,
+     "count": 3
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 47 910 $ nebo se hodinová svíčka uzavře pod 50h průměrem 47 379 $.",
+   "ts": 1798123290,
+   "valid_until": 1798130490,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 47378.644,
+   "rsi": 61.63379413864419,
+   "signal_type": "zpravy",
+   "atr": 266.6357414208926,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 50,
+    "winrate": 40.0,
+    "winrate_low": 29.4,
+    "kelly": -0.2944,
+    "why": "pásmo vráceno do fáze A (ztrátové 326× po sobě)",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3990.76
+   },
+   "id": "352",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798123290
   }
  }
 }

@@ -215,6 +215,22 @@
    "direction": "short",
    "ts": 1798025492,
    "trade_id": 111
+  },
+  {
+   "key": "cardano sees fees surge 75 despite declining trading volume",
+   "title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
+   "coin": "ADA",
+   "direction": "long",
+   "ts": 1798123290,
+   "trade_id": 112
+  },
+  {
+   "key": "crypto today bitcoin ethereum xrp rebound amid mixed etf flows",
+   "title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+   "coin": "ETH",
+   "direction": "long",
+   "ts": 1798123290,
+   "trade_id": 113
   }
  ],
  "moje": []
