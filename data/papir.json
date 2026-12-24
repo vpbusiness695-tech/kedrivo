@@ -6,25 +6,25 @@
    "coin": "ADA",
    "direction": "long",
    "entry": 0.130075,
-   "sl": 0.12891069029821858,
+   "sl": 0.130075,
    "sl_initial": 0.12891069029821858,
    "tp1": 0.13182146455267213,
    "tp2": 0.13240361940356282,
    "tp": 0.13240361940356282,
    "qty": 29085.916440509594,
-   "qty_open": 29085.916440509594,
+   "qty_open": 14542.958220254797,
    "risk_usd": 39.14,
    "notional": 3783.35,
    "entry_ts": 1798123290,
-   "checked": 1798123858,
+   "checked": 1798124494,
    "reason": "„Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni“; sentiment ADA +0,54 (5 zpráv za 24 h); trend: cena 0,1301 $ nad 50h průměrem 0,1279 $; RSI 14: 57",
    "quality": 97,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 21.35,
-   "last_price": 0.1309,
+   "tp1_hit": true,
+   "partial_pnl": 25.4,
+   "unrealized": 47.95,
+   "last_price": 0.1319,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: cardano",
    "news_title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
-   "fees": 1.891675,
-   "slippage": 0.75667,
+   "fees": 2.850212,
+   "slippage": 1.140085,
    "funding": 0.0,
    "funding_ts": 1798123290,
    "trailing": false,
@@ -55,7 +55,8 @@
      "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
     }
    },
-   "base_risk_usd": 39.14
+   "base_risk_usd": 39.14,
+   "tp1_ts": 1798124340
   },
   {
    "id": 113,
@@ -72,15 +73,15 @@
    "risk_usd": 19.57,
    "notional": 1875.38,
    "entry_ts": 1798123290,
-   "checked": 1798123858,
+   "checked": 1798124494,
    "reason": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,14 (46 zpráv za 24 h); trend: cena 1 562 $ nad 50h průměrem 1 532 $; RSI 14: 61",
    "quality": 84,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.62,
-   "last_price": 1571.25,
+   "unrealized": 16.15,
+   "last_price": 1576.69,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -107,8 +108,8 @@
      "why": "BTC za 4 h -0.0 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": true,
+     "why": "potvrzeno"
     }
    },
    "base_risk_usd": 19.57
@@ -9066,14 +9067,14 @@
   ],
   [
    1798122077,
-   1987.87
+   2021.0
   ]
  ],
  "next_id": 114,
  "streak_reset": 1798036560,
  "pause_until": 1798122960,
  "equity_last": [
-  1798123858,
-  1987.87
+  1798124494,
+  2021.0
  ]
 }

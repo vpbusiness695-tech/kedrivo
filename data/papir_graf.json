@@ -16,15 +16,15 @@
    "risk_usd": 37.62,
    "notional": 3659.63,
    "entry_ts": 1798122682,
-   "checked": 1798123858,
+   "checked": 1798124494,
    "reason": "sentiment; sentiment AVAX +0,00 (0 zpráv za 24 h); trend: cena 5,950 $ nad 50h průměrem 5,815 $; RSI 14: 68",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.74,
-   "last_price": 5.97,
+   "unrealized": 30.65,
+   "last_price": 6.004,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -58,25 +58,25 @@
    "coin": "SOL",
    "direction": "long",
    "entry": 60.45,
-   "sl": 59.93316565737482,
+   "sl": 60.45,
    "sl_initial": 59.93316565737482,
    "tp1": 61.22525151393778,
    "tp2": 61.483668685250365,
    "tp": 61.483668685250365,
    "qty": 31.29499239575967,
-   "qty_open": 31.29499239575967,
+   "qty_open": 15.647496197879835,
    "risk_usd": 18.81,
    "notional": 1891.78,
    "entry_ts": 1798122682,
-   "checked": 1798123858,
+   "checked": 1798124494,
    "reason": "„Coinbase Releases Its 2027 Report! It Lists Three Conditions for a Bitcoin Rise, and Evalu“; sentiment SOL −0,06 (14 zpráv za 24 h); trend: cena 60,45 $ nad 50h průměrem 59,34 $; RSI 14: 69",
    "quality": 85,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 11.82,
-   "last_price": 60.87,
+   "tp1_hit": true,
+   "partial_pnl": 12.13,
+   "unrealized": 20.93,
+   "last_price": 61.14,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -87,8 +87,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: solana",
    "news_title": "Coinbase Releases Its 2027 Report! It Lists Three Conditions for a Bitcoin Rise, and Evaluates Ethereum and Solana! - Cryptonews.net",
-   "fees": 0.945891,
-   "slippage": 0.378356,
+   "fees": 1.424902,
+   "slippage": 0.56996,
    "funding": 0.0,
    "funding_ts": 1798122682,
    "trailing": false,
@@ -103,7 +103,8 @@
      "why": "BTC za 4 h +0.5 ATR"
     }
    },
-   "base_risk_usd": 18.81
+   "base_risk_usd": 18.81,
+   "tp1_ts": 1798123980
   }
  ],
  "closed": [
@@ -7907,14 +7908,14 @@
   ],
   [
    1798122077,
-   1902.71
+   1932.73
   ]
  ],
  "next_id": 101,
  "streak_reset": 1798035900,
  "pause_until": 1798122300,
  "equity_last": [
-  1798123858,
-  1902.71
+  1798124494,
+  1932.73
  ]
 }
