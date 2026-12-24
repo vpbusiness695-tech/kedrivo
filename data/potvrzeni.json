@@ -40,13 +40,15 @@
    "direction": "long",
    "since": 1798127465,
    "until": 1798134665,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      114
     ]
-   ]
+   ],
+   "confirm_ts": 1798128000,
+   "confirm_price": 42.26
   },
   "ETH-long": {
    "coin": "ETH",

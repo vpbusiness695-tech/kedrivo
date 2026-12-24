@@ -16,15 +16,15 @@
    "risk_usd": 39.17,
    "notional": 3462.83,
    "entry_ts": 1798127465,
-   "checked": 1798127465,
+   "checked": 1798128097,
    "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One C“; sentiment DOGE +0,05 (15 zpráv za 24 h); trend: cena 0,0507 $ nad 50h průměrem 0,0497 $; RSI 14: 68",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.42,
-   "last_price": 0.050737,
+   "unrealized": 4.26,
+   "last_price": 0.05084,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -37,8 +37,8 @@
    "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal, Says Analytics Firm - TradingView",
    "fees": 1.731415,
    "slippage": 0.692566,
-   "funding": 0.0,
-   "funding_ts": 1798127465,
+   "funding": 0.346986,
+   "funding_ts": 1798128000,
    "trailing": false,
    "atr": 0.000335495778771691,
    "shadow_rules": {
@@ -7977,14 +7977,14 @@
   ],
   [
    1798126286,
-   1956.11
+   1962.79
   ]
  ],
  "next_id": 102,
  "streak_reset": 1798035900,
  "pause_until": 1798122300,
  "equity_last": [
-  1798127465,
-  1956.11
+  1798128097,
+  1962.79
  ]
 }

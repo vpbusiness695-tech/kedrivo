@@ -16,15 +16,15 @@
    "risk_usd": 20.38,
    "notional": 1570.11,
    "entry_ts": 1798127465,
-   "checked": 1798127465,
+   "checked": 1798128097,
    "reason": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,24 $ nad 50h průměrem 42,15 $; RSI 14: 52",
    "quality": 61,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.1,
-   "last_price": 42.24,
+   "unrealized": 2.46,
+   "last_price": 42.34,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge? - Analytics Insight",
    "fees": 0.785057,
    "slippage": 0.314023,
-   "funding": 0.0,
-   "funding_ts": 1798127465,
+   "funding": 0.157383,
+   "funding_ts": 1798128000,
    "trailing": true,
    "atr": 0.3262948243561771,
    "shadow_rules": {
@@ -73,15 +73,15 @@
    "risk_usd": 39.17,
    "notional": 3462.83,
    "entry_ts": 1798127465,
-   "checked": 1798127465,
+   "checked": 1798128097,
    "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One C“; sentiment DOGE +0,05 (15 zpráv za 24 h); trend: cena 0,0507 $ nad 50h průměrem 0,0497 $; RSI 14: 68",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.42,
-   "last_price": 0.050737,
+   "unrealized": 4.26,
+   "last_price": 0.05084,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -94,8 +94,8 @@
    "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal, Says Analytics Firm - TradingView",
    "fees": 1.731415,
    "slippage": 0.692566,
-   "funding": 0.0,
-   "funding_ts": 1798127465,
+   "funding": 0.346986,
+   "funding_ts": 1798128000,
    "trailing": true,
    "atr": 0.000335495778771691,
    "shadow_rules": {
@@ -14967,14 +14967,14 @@
   ],
   [
    1798126286,
-   1904.2
+   1914.44
   ]
  ],
  "next_id": 209,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798127465,
-  1904.2
+  1798128097,
+  1914.44
  ]
 }
