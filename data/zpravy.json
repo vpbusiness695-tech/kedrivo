@@ -1,24 +1,5 @@
 {
  "articles": {
-  "8217360341f7111e": {
-   "title": "Turkey's Paribu Suspends Deposits, Withdrawals After Hot Wallet Security Incident - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KRnUzOXNyNzhVWlVoUWdvUXM1bm1HOXRPdXlYUDY4a3o0WjJDOXNtM2dZeFdSbFYwcDBYWE1UT3lnYmhTMy1SMVVxN3QzZU5GekdMcA?oc=5",
-   "summary": "Turkey's Paribu Suspends Deposits, Withdrawals After Hot Wallet Security Incident bloomingbit",
-   "published": 1797982075,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797982866,
-   "id": "8217360341f7111e",
-   "score": -0.809,
-   "words": [
-    "suspends"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0d5bb3473319f7bc": {
    "title": "House Leaders Press Finance on Post-Quantum Security",
    "link": "https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security",
@@ -1514,25 +1495,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "30578899f222472c": {
-   "title": "US Lawmakers Urge Banks to Switch to Quantum-Safe Security Immediately - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ3kxQWNBYlNJeDVfWC11N3Y5a05sWjdYZUN0aXN0Y3g4czF0TjdXOER3bjJYendkbDRMRTB6bW1NZkQ5SlprZjhwQTg2ODVlX3l4VFpHUkNnS29yTDBxUjNyRGJEVUpiS09XZlBWUkY0c29UenlsSjVjTk1LdTlySmptZjV6d2F4aS1tek1TNDdXbFRCWm5aWnZ4UkZyMGtNV2hSV2QtYjJPWGd3eDFGMnE4Q0pfMkNw?oc=5",
-   "summary": "US Lawmakers Urge Banks to Switch to Quantum-Safe Security Immediately Bitcoin News",
-   "published": 1797982200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797993688,
-   "id": "30578899f222472c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -10025,23 +9987,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0e91318aa2466542": {
-   "title": "1 EUR to BNBGOAT - Euro to Binance Goat Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IMjVBOGlnOXg2SF9EUGppY29JVFlOc0VmMmhnSVdDRXBPZEUxeUZQNjk5Ti1CZC1HTU8zSWhPNmY2ak5YYzJOSU16QTA1UmFfNGhINVRMdmdGVTI1Um4waw?oc=5",
-   "summary": "1 EUR to BNBGOAT - Euro to Binance Goat Live Exchange Rate Bleap",
-   "published": 1797982060,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798026666,
-   "id": "0e91318aa2466542",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "3c43e033c8ae0da9": {
    "title": "Hoskinson says XRP could bridge traditional fin... - Pluang",
@@ -41176,7 +41121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "8fccbbef279457a1": {
    "title": "Daily Observation of Cryptocurrency Policy: T... - ChainCatcher",
@@ -50810,7 +50755,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "32e96131f17a300d": {
    "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’ - CNBC",
@@ -51652,7 +51597,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "aae1587c054a44ea": {
    "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
@@ -51669,7 +51614,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0dfd296dca9c2811": {
    "title": "Bitcoin Price Will End 2027 at $85K — Blockworks' Jason Yanowitz - CoinMarketCap",
@@ -51961,7 +51906,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dc332080c91b4201": {
    "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43% - 24/7 Wall St.",
@@ -51980,7 +51925,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2d9bd7e45f7e3131": {
    "title": "Dollar eyes best year since 2022, yuan rises on trade truce - Yahoo Finance",
@@ -53050,7 +52995,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7aa3187c2e9dd768": {
    "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
@@ -53145,7 +53090,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f270cd3063a5c453": {
    "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - hi99.com",
@@ -53490,7 +53435,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "243aabc9898f0ebf": {
    "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - The Globe and Mail",
@@ -53891,7 +53836,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ce72192515c7ed44": {
    "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. - The Motley Fool",
@@ -54404,7 +54349,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4c8ebe560f67b493": {
    "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Globe and Mail",
@@ -54587,7 +54532,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "de458f5fef057201": {
    "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand - Yahoo Finance",
@@ -54839,7 +54784,137 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 5
+  },
+  "6d89609678e04da3": {
+   "title": "Solana PDA Explained: 3 Inputs, No Private Key - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pVnJabThQU20tczV5cm1OT0pPdVFXbXo4Q2RoSG93T2owTGQwdGtvU2VERmFSbTNlVWliZEpVMGRzVkh6X3YtT2tIRmhHM0tMOFpENy1lYml6MjlVVUpIS3RtMzI2dG56dktmQmVzS0kyczk4eXpr?oc=5",
+   "summary": "Solana PDA Explained: 3 Inputs, No Private Key FinanceFeeds",
+   "published": 1798132934,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798155084,
+   "id": "6d89609678e04da3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d604c3e98f704039": {
+   "title": "Could 100,000 Dogecoin Ever Be Worth More Than 1 Bitcoin? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVkc0UFNYYnV5VEhoWXZMbE1qLWRLRHluYVB5UGVmUnFwNXY2T3JhYlAtUzVoUW8yMGQ3M3lpTFhVaVV3aFFEcGE4dUluMHlwaWtkTEFIdXhCTjZZQzRBRnhXa0RldkxzN2dWNm52el9BakpaRFVyd3EtVkVtdlBSczVrclBlWEVyMGhmZ0g5cVJRc2pRUVE3V2QwZ3pJVVFNUDZQNmNjajFpLW5GM3lvV0tTSTc?oc=5",
+   "summary": "Could 100,000 Dogecoin Ever Be Worth More Than 1 Bitcoin? 24/7 Wall St.",
+   "published": 1798154820,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798155084,
+   "id": "d604c3e98f704039",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ce5848fdb652041": {
+   "title": "Market capitalization · Major market assets - Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvVGtGZTg5SXR3ZXFPQmt3LXlpY0hyalNNX0o0YjVsY3lhN3pDMnBwNWplYkppd1FhVm5Z?oc=5",
+   "summary": "Market capitalization · Major market assets Howl.link",
+   "published": 1798116300,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798155084,
+   "id": "9ce5848fdb652041",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eacf0d12d31b9ae6": {
+   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNWQwX0RGSFlJczlCbTN6VWhnVG9qb2t3RkxGOHUwMWNiUEtkVS1IbXBlQ19waERDSzRPZEtjQ05Bd05vVFFIbjB1aGRvZ0Z0WEhVZlhfcVpSS1IyQUJkanYxZE5FQlZYdGZreTdxSkFrUkU0N3VuTmdldjVLcHZJV2ZxdWNNQUJyYjJNM2E2TkZjSlhhM2RvOW9VNGx4UXhBc3NKMEFka0lmVVhjR255ZEdRbGYxUG9PeHRTUjFvNnlBVWRsYWVwWVZOZW1jMEpfZWdwOEFDSjJXeWRhaThaTkxuOVJtcUY1bU84dWRfeklZYU03cDVTRHJ0cjBPbmFSZEZ4b3RZSldXVVRJcjdwQ1VUZG4?oc=5",
+   "summary": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree The Globe and Mail",
+   "published": 1798152853,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798155084,
+   "id": "eacf0d12d31b9ae6",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "fe4a1150e6ae9170": {
+   "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPSzlDZGtJMFNZRDlJNlhHNEoxaVJQWlZpZ3NZalRhYUJOZHhMUmpQTjZ6SXA4Z2gtRENzVXZxU1M2UnhQMi1hQjJHQWRFclJKaEVuVXA1WmVXa3Q4S3dXT1pNM3VCV0o3am01M0ExNWY3ZTB5U1I0azZPeE5WSDdpRW9RaDQwaDhHOUZwODhlSkpZSmtTMUV4bC1Ob2ZJNllfNjUtLXdqMzdBR1c1NXdabVYzUE5lZG01M1VmbXNWT1RGSVdFUWgyeDJBNkxFTGtJaWplUFdPWGVlVG1LeV9TdkJKM1dQQ2tyRVkwcDRyM2l5MDliTHFHWmphazZyUTlWb1ZZU3FEUExqRmNiRkUzOWE4TFN0dw?oc=5",
+   "summary": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now The Globe and Mail",
+   "published": 1798139148,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798155084,
+   "id": "fe4a1150e6ae9170",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 4
+  },
+  "c23058f17e4e6519": {
+   "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNHhvZXlaYzQyWEFkSWs0dkxLaHJhbVJZNnFZLUFsMExYdlZxY1A3Q25RWk44RHM5OERNMWRPUkZKbHFHTllyWWlQVVZSQngtWkpNYVhwb2plWTU2WEktT0MxcVZQZy1lNU5pRVd1WmRwTl9GY2ZUblJwUG1FWFAwOF8wTlBBMzlmTWdoUE1HdTlSWDA4dGpYZDBFenlDdzhfWndZbWg4cW1zNUtrbU14aFVVZmRUVi00a0ZGZ2VlUVlHY3FoQ2txaWoyVkR4algyTjBIN3M4cVQ?oc=5",
+   "summary": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027 The Globe and Mail",
+   "published": 1798146602,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798155084,
+   "id": "c23058f17e4e6519",
+   "score": 0.834,
+   "words": [
+    "soar"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "49d1446587627a0a": {
+   "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43% - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWFJuQ2k2azJNcjFKZGxYVVRaV3A1X3RNUEZJcFhFenNUVmtRUkVFY1ZxNDVhOTBxNms0QUJqU0lFc3JSMkhTZHhJNGpQdVBEb3dLc3FfeGoxeFNEd1VhU0cyNkppOHlkVDhCUTJjRzFxMmg5NEstc21rMDBFRlktMmFnYnplRWVsSElCdDJSc0psWnNnOWZkdjhCVTllOERHYVYwWE1HczNWZHlrWjBibjcwTDdrUTNSb0gyb0Jaa3hVX1RWc05ZaHIwZjM0Nk15NDNzYk5uRm5WcF85V3hxZFk4eU82VWpycXNUbXV2cHNYSXM?oc=5",
+   "summary": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43% The Globe and Mail",
+   "published": 1798143441,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798155084,
+   "id": "49d1446587627a0a",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
