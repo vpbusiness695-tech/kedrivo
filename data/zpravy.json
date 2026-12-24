@@ -1,62 +1,5 @@
 {
  "articles": {
-  "fad6a0b245a86390": {
-   "title": "Eclipse Sets February ETH Bridge Cutoffs Before Shutdown",
-   "link": "https://thedefiant.io/news/blockchains/eclipse-sets-february-eth-bridge-cutoffs-before-shutdown",
-   "summary": "The network will stop processing transactions on March 31, but users must start official bridge withdrawals by Feb. 15 and claim them on the bridge website by Feb. 28.",
-   "published": 1797920439,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797920467,
-   "id": "fad6a0b245a86390",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8ffbac9f9692102f": {
-   "title": "Crypto speculation is growing up, not dying, executives tell Coinbase's Armstrong - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZkZNS2ZGTTBnR2oxdWZXQ3Jzb0swbFpfUHhWeFprYzdQRGtBb0RRdldQcE1CeERpeXBnYnVra05pVVliZ0lqRWx2emMydU5lWHdMT29iSXhtZ0xPWm1iNjdzbUhSTThIbUZXb09Zc3pmYkxCdEgzbEFFdF95WFFva1VTWDFuOUs3QnNWc2V1SndHcmhUeWRVT3RhUnJmeTNSanZWZFFrUm9xeWF4SXF5TWtFYXIxQi1mWGdNcThUZzByUlhab0hvMmk0Z3J4SFNBWjJVSHB6MGZpN0EwZ1E?oc=5",
-   "summary": "Crypto speculation is growing up, not dying, executives tell Coinbase's Armstrong CoinDesk",
-   "published": 1797920877,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797921084,
-   "id": "8ffbac9f9692102f",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "928a785ca6e56378": {
-   "title": "Solana whale moves $30.9 million worth of SOL to four exchanges - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlpibFk1UXQ2SV9TTDZEcDc4MWJJcmlGZlVBbXNMVVFBTU1ZZ2l0UWZSZWpydW9tWW5oZmZ5UlQxRWFZMmpTZnFzVDRsX2EzRUNsd2Nvc1NRYm9RNk91c1F6ajNaZ05jWEFMajZETHpNRGs2TWUtSjZTYXY3SW1LRTZvMlJJSFQ0Q0Jz?oc=5",
-   "summary": "Solana whale moves $30.9 million worth of SOL to four exchanges Crypto News",
-   "published": 1797920520,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797921674,
-   "id": "928a785ca6e56378",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e8f784332d784cee": {
    "title": "Will Solana avoid deeper losses amid strong downside momentum and sellers dominating the trend? - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHRubElhdmFqWlU4bTlXMnZyVnh3ZTVGYUdMakxwbjdfLVlOYlNBWVo1bGEzanVzUGkxcHZzZXhPYUxCT1EyYVE5dUVVRk1uT1RfSUhVdXBHd2VhZFBmNlFEenctYV81bEVZQUliZGtXUDl6QWVLaGFQeU50Y25KR0I3ZmNJMlFXY19FUElHR0hDckxEX2xURVdvanBDQQ?oc=5",
@@ -73,25 +16,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0c32d5b8746692f9": {
-   "title": "Hoskinson Says ADA Price Shapes Cardano’s Funding Capacity - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rT3pSTDE5MDNEMHBYX1cwVEYwM0ZwSExFcnlrM3Qyd3lDeWp3NXpmTTRHb0lSRXBqZ1FVT2V1MUNiZWVmaU5nN083bVR0eVFNVU40ekZn?oc=5",
-   "summary": "Hoskinson Says ADA Price Shapes Cardano’s Funding Capacity www.tokenpost.com",
-   "published": 1797920787,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797921674,
-   "id": "0c32d5b8746692f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -316,25 +240,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "b85b025c8c29cb11": {
-   "title": "Robinhood Trades Like Bitcoin. Crypto Is 9% Of Sales - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2p2SlBqZDEzRGNBWUFiNld3VkpZbDR0ZkYzWWx1aXBkWmdtNUt5M1NOZ2lobWNoazh1WXNlN0g1Z1VKTUJSWHFqQTA4cXZXYVJPdmgzYzNVaVZJdVV1NW1IdkJIT3luSjJtQ1BkMGhPdlprLThjR3kydkVXUklEYlNNM1FUbXQ1U19sZmQ3N2toUGdCRnhoOFdiU29zUHlVZ1pqUmxQNWtNaUREZERrVDBaWXFsZWFJ?oc=5",
-   "summary": "Robinhood Trades Like Bitcoin. Crypto Is 9% Of Sales Trefis",
-   "published": 1797920589,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797923472,
-   "id": "b85b025c8c29cb11",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "1fb19fed3ae3def5": {
@@ -1001,25 +906,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "1f9675aff129d400": {
-   "title": "1 XRP to C2 - Ripple to 赵短鹏 Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpS1dpS0VIYlhqcTYtMWczN0FsOUl0UmZEbUkyU3dzdWxYY2xHdUgtM25fME9lTkg1S0hQSEt4MXRhbGhsb0pmMm5BZGJ0dHVKc0IySU1IVnM?oc=5",
-   "summary": "1 XRP to C2 - Ripple to 赵短鹏 Live Exchange Rate Bleap",
-   "published": 1797920519,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797925635,
-   "id": "1f9675aff129d400",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 9
-  },
   "9cc487de96455d10": {
    "title": "Cardano (ADA) Price Prediction: $0.12 tests support as Coinpedia flags a $0.25 year-end upside case - blockchain.news",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcm5tc1dFZ3ZxcHNYUzkzZ192Z0I3RHBWZzRRX2FjWUZGWlo0UXlSTVY5V2wwUkh1LVkwajZiNkxEd2J0RUdUTWhqcEh6dWl1N0w5WU5JUkRFUGRqQUhla3VLelFhWUJuRVhUeGt5MEo2WklIaEhYZTNjSmJaeUJSeW5LblpMVUNpd09rZENWdXJiN3BGc1hjelFkdw?oc=5",
@@ -1131,25 +1017,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "53fd5b4479c6da1c": {
-   "title": "Bitcoin Spot Selling Pressure Persists on Coinbase and Binance - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV1dkRUJQV29rbkxEQ2VBSVA3TUduQ3lDNE03SlBzMVVsYURCRWl2aWp4ZkUxbi1SNHduVUxyZk9idjNQanpoVnAyNjZiREtOalNRMTl5cTAwaHBiQnhfWjBEVEEyczZ2TkhzNGRnMTlMdXA1UkdhUzVwS2N6NEdwR04yblBheUFmX1pTdmh2LUY3Q0VnTzJxbUV5WWVHVU1DcGhkOUIzclV5RjVjRnJOS0NfamZzb1dsR1FvcVFR?oc=5",
-   "summary": "Bitcoin Spot Selling Pressure Persists on Coinbase and Binance CryptoQuant",
-   "published": 1797920688,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797926492,
-   "id": "53fd5b4479c6da1c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "cf0ffe31837215cb": {
    "title": "Tom Lee confirms BitMine will stop buying Ethereum - Crypto News",
@@ -1789,23 +1656,6 @@
    "kind": "krypto",
    "first_seen": 1797928286,
    "id": "a06229da99b8e709",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "50a114b339fe9a12": {
-   "title": "Qubic Web Wallet Shutdown: How to Move QUBIC Before December 31 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb08yZDRqdjRxdm96UTV5U3FnbnhxTW4yb3RKTnUtYXhGNVUzd0hTVUMzS2pXZzRHTjhCaWItel9Yb0lOQ2xlRGtUVHp3Z1ozRkZOLU9ZYmRBUXAtVjB0bUdkaFgxam5NWkdoV1lFRHhtWDFZc19tdWNxeVNnV3dfVlB1VmU?oc=5",
-   "summary": "Qubic Web Wallet Shutdown: How to Move QUBIC Before December 31 CoinGabbar",
-   "published": 1797921000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797928286,
-   "id": "50a114b339fe9a12",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -9694,25 +9544,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "dd0c46dc17448f5c": {
-   "title": "1 SOL to ELF - Solana to The Elf on the shelf Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ObktUcU05b3FvbUV3OE16UXRraHF1bW5SeUNkQ1EyVk9uN2szbjZSbTJUdG1HYXdjaGFSU0trOWo0M000eVlDMFhBZ1VPR3F3WnFvdnNQbV9QLXB2Z0RVVzVUck9SYUQwWXJOM3lVSjFfbDVWZWc?oc=5",
-   "summary": "1 SOL to ELF - Solana to The Elf on the shelf Live Exchange Rate Bleap",
-   "published": 1797920439,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797948123,
-   "id": "dd0c46dc17448f5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "399cc55f93448025": {
    "title": "Peter Schiff Says Strategy Should Sell Some Bitcoin to Avoid Bankruptcy - bloomingbit",
@@ -50597,7 +50428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dd800af2141b2133": {
    "title": "Top 7 Cryptos to Watch in 2027: The Announcement Calendar - Cointribune",
@@ -53290,7 +53121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8891237668a2f44c": {
    "title": "Prediction: How High Could XRP Realistically Go by 2030? - AOL.com",
@@ -53639,7 +53470,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "94072b593b5b5b88": {
    "title": "Solana Price Prediction 2027: SOL Targets Quantum Resistance by February - Cryptonews.net",
@@ -57737,7 +57568,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "18db843bccdd810b": {
    "title": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? - 24/7 Wall St.",
@@ -59461,6 +59292,134 @@
    "words": [],
    "coins": [
     "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d77cf1423b15c7a0": {
+   "title": "Starknet Beats Bitcoin by 6 to 1 in a Week. Is There More to Come?",
+   "link": "https://bitcoinist.com/starknet-price-prediction-strk-006/",
+   "summary": "STRK was already climbing before the Bitcoin mining vote. The proposed chain would pay miners in STRK, giving them a way to earn the token without buying it.",
+   "published": 1798093230,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798093891,
+   "id": "d77cf1423b15c7a0",
+   "score": 0.38,
+   "words": [
+    "beats"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b15b3ae8affbc04": {
+   "title": "Bitcoin holds near $47,600 as quantum-security push expands to banks",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
+   "summary": "",
+   "published": 1798092689,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1798093891,
+   "id": "8b15b3ae8affbc04",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7b289368b77e5ccb": {
+   "title": "Bitcoin surges, closing in on $49k and heading for its best day since February",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550",
+   "summary": "",
+   "published": 1797978160,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1798093891,
+   "id": "7b289368b77e5ccb"
+  },
+  "eb0d5bca20e05382": {
+   "title": "Bitcoin holds near $47,600 as quantum-security push expands to banks - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcGZqVGZYMnZlbVdNLVRnN1N3endZRmJFQTZPSmwzeXVQQjFDMEplOXpNcWRsUlczU1MwdjdDalRfeTRURlFQTHFQVTBRblZ5M3RiS0JvTWtZWFA2M25rWUV3TjlJVTMtUnZsdlZxSnJ0NzhCcHprbjRtSGFNLTAzSEdqbnh5QndYLWR4YnF0T25qQmRTaWljX0pTSWpaUzFydkVRRUxZSGNZRnNGQWJHXzJIUE53cS1pM1oyNjVmT1JFUQ?oc=5",
+   "summary": "Bitcoin holds near $47,600 as quantum-security push expands to banks Investing.com",
+   "published": 1798092946,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798093891,
+   "id": "eb0d5bca20e05382",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6d4d2e4633724945": {
+   "title": "SOL Strategies Sells About 35% of Solana Holdings in Fourth Quarter, Sharply Cutting Position - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pLU9XX3VaU2d3NG9QS2xFUmZEMTRIdU0zZUdjcFVZQzdfTEdyWUo3NUpDaVZYeFVEUEIwVGItOWZILVU5ZURfdlNqVi01cG1fcThmZQ?oc=5",
+   "summary": "SOL Strategies Sells About 35% of Solana Holdings in Fourth Quarter, Sharply Cutting Position bloomingbit",
+   "published": 1798093241,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798093891,
+   "id": "6d4d2e4633724945",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "986637a53fdc20c8": {
+   "title": "1 ROBO to SOL - Robo Pad to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ob1dVSVdKWWJlLTVFbkVja1N1SWNBalZJUnd3aGYzbmV4bER6RGlZOWdKSXl5MVJoR2FrUkx1UWhVWXBmUmVteHVNNE5DY2J1dWhNSzRtalVTay01MXNCTllHaU1fQ0k?oc=5",
+   "summary": "1 ROBO to SOL - Robo Pad to Solana Live Exchange Rate Bleap",
+   "published": 1798060542,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798093891,
+   "id": "986637a53fdc20c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "3c299d31f676244c": {
+   "title": "Chainlink holds at $7.66 as bearish daily trend keeps pressure on - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMLWliUkpHNy1KSkhKcld1Y0JQTEFIalgtSWRSQ3VPSW9ncUZwQmR4bFNNUFhZLTlZUDFkMVdVWFFyZ3plcDl0ek5BeEIzRTFjTkltTkFyeWJRVTA?oc=5",
+   "summary": "Chainlink holds at $7.66 as bearish daily trend keeps pressure on Cryptonews.net",
+   "published": 1798055071,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798093891,
+   "id": "3c299d31f676244c",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "LINK"
    ],
    "macro": false,
    "crypto": true,
