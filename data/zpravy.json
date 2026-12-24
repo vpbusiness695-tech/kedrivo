@@ -1,24 +1,5 @@
 {
  "articles": {
-  "31acd94fab68b10b": {
-   "title": "January's dispute season and the first-party fraud it reveals - The Fintech Times",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONUg4SWdVYUx2YzlqbC1mZHJ0NWpQRTdOYVZJT3FsVk5reXd5TkxLNllPQWFzVWpXRG5UcUlwU1NzemFHZ1BoNG8zS19aWnlqQ0ZSdUM1X2dpQXZFRWZ2QS1VaEo3VE85OGhuVjdiT2tzV2VwMndZWmxkWXhkdlBfUGEtUXJpV3BWSENTTjZxX09GeHBYRTQw?oc=5",
-   "summary": "January's dispute season and the first-party fraud it reveals The Fintech Times",
-   "published": 1797928500,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797928715,
-   "id": "31acd94fab68b10b",
-   "score": -0.905,
-   "words": [
-    "fraud"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ffa84736bd075165": {
    "title": "Initia Falls 35% Ahead of Binance Margin Delisting",
    "link": "https://thedefiant.io/news/markets/initia-falls-35-ahead-of-binance-margin-delisting",
@@ -102,25 +83,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "5035d03c851d3b89": {
-   "title": "Upbit Singapore Launches Upbit Futures Paper Trading Service for Crypto Perpetuals - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Zb29VQV9wTHEya2piMjFRQk14U3UyR3h0RndxaFJhbjBZNkhfLVlUeTRQa2xGa2plRmhxZk5NYmRqdU9vejBDYzF3UGxPOHljSjdidQ?oc=5",
-   "summary": "Upbit Singapore Launches Upbit Futures Paper Trading Service for Crypto Perpetuals bloomingbit",
-   "published": 1797928547,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797929459,
-   "id": "5035d03c851d3b89",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "11d6404a1cfaa603": {
    "title": "1 DANIEL to XRP - Daniel to Ripple Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92aVM2QnBOcDNsbUZXdDBiQUdnY0lXejNhTTIxM1FCX1lCc3gzMXh0ekRmT3dEQWpQcE1xR1N0VFdiZ3BmVGpGUnRvd0JZS2hENUtTR2xMNGZORWU4TzJfa1RBZHpac00?oc=5",
@@ -159,27 +121,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "a042822b19eb5994": {
-   "title": "Dogecoin Tests Fragile Support Amid Weak Technicals - TradingPedia",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORHV4VWxHLUFpOGxtSzJvV1NWaExMS3J3QmVGaDVKR1ZoRHk4Z2c1OG5KOEFoMld6RzUwZktTNFhYT2RQRnNzdUdIZWRNTmVRQzh3RDcwOTJod29rUk5TamRqQkdkZm5wVHpWdkFzT2gyVURuMkJ6OElvWDlyQnJqOW5UTUMyQTloUEluYWJ4M1VRd1QxeXMw?oc=5",
-   "summary": "Dogecoin Tests Fragile Support Amid Weak Technicals TradingPedia",
-   "published": 1797928460,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797929459,
-   "id": "a042822b19eb5994",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7edaa99c5c6730e0": {
    "title": "China Summons Memory Chipmakers Over US Curbs: FT",
    "link": "https://thedefiant.io/frontier/regulation/china-summons-memory-chipmakers-over-us-curbs-ft",
@@ -196,25 +137,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6a6bc57286124ee0": {
-   "title": "Bitcoin Heads for Worst Quarter Since the 2022 Crypto Winter - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRUM0SEc1MjhpTGU3Z2hNSHhQYjVLOExyV2JIYTdva1Q0eVNqbFM0NWtJU3dPc2NDUkhsX1RWZDdVckRQWlA2MHVpbENjU1E3MS1rYTFUWlB6TUVFYl9kbnlLOFhSMEt1T2dYc2pKNVpqckx0bnk2WmhkLUR6QzZyMXJTMUZnMHJxVjcyVHhHbXZNd2Y5eDEycWdXSDIwR2lqR3Ffc1RIUGdCeWc3al9oMA?oc=5",
-   "summary": "Bitcoin Heads for Worst Quarter Since the 2022 Crypto Winter Bloomberg.com",
-   "published": 1797928509,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797930100,
-   "id": "6a6bc57286124ee0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "aaf806ddf5d0609e": {
    "title": "Bitcoin, Ethereum, XRP Drag Crypto Market Cap Lower By 4% - MarketForces Africa",
@@ -357,23 +279,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "04b72d82443c3561": {
-   "title": "iPhone Crypto Theft: How Are Coruna and DarkSword Attacking Users? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdkhNa0hiYjdUakRIem5qV0QyWm1pZTRIUzRZWmVlOFRuMW5SUXdURGZTaVVJT0lQdUtRZ3Z5dUFVOTVmVHJpRE00RXo5bC1fVmp6b0hrdWltbXQ1eDliTE53cEYxcnFCclpPdUMtcHNSR3M3Qndjd2stTmJzZ2dsYUVacEFHbTg?oc=5",
-   "summary": "iPhone Crypto Theft: How Are Coruna and DarkSword Attacking Users? CoinGabbar",
-   "published": 1797928800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797930676,
-   "id": "04b72d82443c3561",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "67532dccb614028a": {
    "title": "Hoskinson warns ADA below $0.12 could threaten Cardano investment holdings - Pluang",
@@ -1489,23 +1394,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "127957f9b693c108": {
-   "title": "About TKO Group Holdings, Inc. - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzRJQ3FmVlZjczZNQ2M4XzZRaE9RMnhHeG1uRkhKakVReGE4RFl0M3lqREJBLTJyQklRRUNrUzlRUllicjJ6WHRmWFFuTlFkTG9QWkVyaVZEblktQmhDU2p2SVg2T1lISFdKdmR3R3hFQU56ZFFXNHhMVzl1X1NGYXI1S3Z1YlpNWnpWY2h5SllfamN0b0s2TkxNdE8tRV9yYkx2OTVYLUpkR0E?oc=5",
-   "summary": "About TKO Group Holdings, Inc. Coinbase",
-   "published": 1797928720,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797934270,
-   "id": "127957f9b693c108",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d4bfdc8d7e1a1797": {
    "title": "The UK built the regulatory sandbox. Now it must make it faster - The Fintech Times",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWVFyZXU5ZURDRV9jWHdPeENQMlp1ZWIzMHlBSTc4QXhDNlJ2LU1KdDN2Y1lvLWp5S2hJUjc4Q3JWRVZNeDFGQlI1SkRWLWNYc0FLMDBBZy1HV2dYWEJ0MzdLRVdnbDgxTVpkaDVHUlRqa2M3bU1PenFhckd3MnRHN1AxRWtHRGZpdUxXOTBMZHRtU3NXQ2dqcg?oc=5",
@@ -2448,25 +2336,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "6545320ba8e8dfeb": {
-   "title": "The Zacks Analyst Blog Highlights NVIDIA, Walmart, Merck, Precipio and SOAR AI - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWQxMlJrRkFwTjN2ZjVMV0QyNlQzSDRLeWVTTmd3U1c1cG5PSUsyRjE2aGxLdHFLY3gzTm04R1NmZjJUUmlLdmZleF9OcW1pNVQ0SWEtQjEtY2hNRzV1aEtIdkFhWnBySzBhNnNzT3NlMjBDOFBpTXY5ZjZKcF8tVU5jaC1QWTNTOVJfLXVrNXZ6eVZxbGhjX1J3TjVEdDBpOFhF?oc=5",
-   "summary": "The Zacks Analyst Blog Highlights NVIDIA, Walmart, Merck, Precipio and SOAR AI Yahoo Finance",
-   "published": 1797928680,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797937306,
-   "id": "6545320ba8e8dfeb",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "6b502265f40b27ca": {
    "title": "AUD/USD Rally Near 0.6500 Faces Fed Rate-Hike Risk - Forex Factory",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjQ5T0l0ekRDNmgxTGFEc05iU0plYnM5eWZxc2pZNWF4QU9oZkMzempjdFFlaXdhd3VpQWtVenF4YzF1MFdEOGg3eEJrd01hRldqMkE5UnJ2bjQ5SFJQcFhVWEFZMHF3cUFSRGozTXBqX29TZDV3ZzNoQU16SC1iUnZTZy1kdzgyQWhGRmVRZ3pVN24z0gGaAUFVX3lxTE9jX2RBMUZXNWRGY3dVVFhGMGlUTExiQ2J5b0hIUUpBVjgwRVZLbHBsTmxMVDlTaGJSYTd0RnNFU3pORE1VbThZVVJITllaRkxRTmRaNkxCOFRwSDJSQXdvS3BsQkJhWTQyS0tSbmE3ZkxMS24xLW1vX01LeDNvcVdtUGhSbmE3SGxwSENWWDI3ZXpHOFNYTlJ5WlE?oc=5",
@@ -2770,44 +2639,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "340cd7485a59160b": {
-   "title": "The Zacks Analyst Blog Highlights NVIDIA, Walmart, Merck, Precipio and SOAR AI - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ2ZVVmIwRUozZHF5RVFwMU5TeDY3NzF0UThNOVJKUlh4MlZQVlJPYTF1QnZUb3JveThXN2ZWRVllWmVGYWtpd1hqYzdXQWtkdktpU1lua2NUWnlsU2ZXc0ppWGdpbHZoNV9rX29SQXFvX1hIckI3MW5DZlplMlROcjlxVTJtUEZqczhfanY3ZmhLYURRdUFxLW1ZMk1TYVJGSE1CODZ3?oc=5",
-   "summary": "The Zacks Analyst Blog Highlights NVIDIA, Walmart, Merck, Precipio and SOAR AI Nasdaq",
-   "published": 1797928680,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797937861,
-   "id": "340cd7485a59160b",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "1866e39788e4a32b": {
-   "title": "The Zacks Analyst Blog Highlights NVIDIA, Walmart, Merck, Precipio and SOAR AI - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMndlR1M4UjNKQjJBVUZMSFlSRDU0dm9UcXpzTTBMYUZicFNXNWR2TnZYNnE5V19iaUIyQUJhanlUQU1FcllyNWVVZzV6Y0xNSDdSSC1wb2VtalhKY0dvRXdCZjZ0S2lLMjVMcWdtMTRlQWxpT2dTSWp5MXVlT216bHF3ekhxM1dxd01SN1Bn?oc=5",
-   "summary": "The Zacks Analyst Blog Highlights NVIDIA, Walmart, Merck, Precipio and SOAR AI Yahoo! Finance Canada",
-   "published": 1797928680,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797937861,
-   "id": "1866e39788e4a32b",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "2b779a32a809b039": {
    "title": "Top CD rates Tuesday, Dec. 22, 2026: Lock in up to up to 5.20% - Fortune",
@@ -10388,25 +10219,6 @@
    "id": "a68d776136ad5ca3",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1b7fefb06eac5dd6": {
-   "title": "Analyst Flags EU Delisting Risk for Zcash Over Privacy Rules - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XenA3c0R2dVBucXFPWkJQRkQ1VlYyZkVIeS0tT21GY0ZuSjJCUUxlZmg4dTZBaGRKXzRHcEVyeWlaeGRxbGxYRzNqVVVERllYY192Rk1FQk9TajQ?oc=5",
-   "summary": "Analyst Flags EU Delisting Risk for Zcash Over Privacy Rules www.tokenpost.com",
-   "published": 1797928485,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797955877,
-   "id": "1b7fefb06eac5dd6",
-   "score": -0.874,
-   "words": [
-    "delisting"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -58202,7 +58014,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a7f33029d571109e": {
    "title": "Markets decline in early trade amid rate hike fears by US Fed - bfsi.economictimes.indiatimes.com",
@@ -58357,7 +58169,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9f22d010e2190d37": {
    "title": "Bitcoin Trapped Between $45K and $48K: Which Direction Comes Next? - CryptoRank",
@@ -58407,6 +58219,65 @@
    "score": 0.0,
    "words": [],
    "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ceb2a3b8a1f3c80": {
+   "title": "Researcher Estimates Cost of Quantum-Protected Bitcoin Transactions - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUpZeVZLX0tsbVN0S0NBX3hienh5YnNUMXVsVm0tbGZXLVRTRUMtTEhSZGJ4Q1VBZEFhbDNPSnVHYTlnVFlFYzBvTTFEdG5MRl9LLVllMWp3SGV0TFR6N3EzY3VOWW1TdEpMakM4RTNYUkMzMWp2eGtvSDNGWV9UR1hPWlZMSDNESjd0VzFLTHJ6SHV0cFE?oc=5",
+   "summary": "Researcher Estimates Cost of Quantum-Protected Bitcoin Transactions ForkLog",
+   "published": 1798099586,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798101680,
+   "id": "2ceb2a3b8a1f3c80",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "167c07d83bde7d12": {
+   "title": "Coinbase Adds Solana-Based Altcoin DAWN to Its Listing Roadmap - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMXhXTS1obnNMTVdockt1dUhwY19jclR1SXNtZFJxbGg5V3lsYmFvSEdLcXFjMWFGcUlRZ0RfZUpHOFpzbUZYSnZMSUJaZU94Nm1pRlZJSnRzSmlmUEU2SEhnMzF1bkNfZ0kzSGxDQ2V2LUhZNmdB?oc=5",
+   "summary": "Coinbase Adds Solana-Based Altcoin DAWN to Its Listing Roadmap Kriptofoni",
+   "published": 1798080862,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798101680,
+   "id": "167c07d83bde7d12",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2b63b50e367b7d0": {
+   "title": "BNB Chain Post-Quantum Security: What Has Changed in December? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVdNZWdOSWh2di1laEFwdGNvU3c2ZTMwdHBRZG5aSlZPWDUwMDRqekEwY0k3NGZkWkZxb1R6UGg1RXdzdlBHT2xfeFF0MXZFRklaQXJoR3FFMGhsR0NoRXhpUVVjV2pmVWZ2aldvUzBEa0lmczdxVkVmUF9vT2l4U2sxaTYwUXFOa3c?oc=5",
+   "summary": "BNB Chain Post-Quantum Security: What Has Changed in December? CoinGabbar",
+   "published": 1798101000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798101680,
+   "id": "b2b63b50e367b7d0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
    "macro": false,
    "crypto": true,
    "big": false,
