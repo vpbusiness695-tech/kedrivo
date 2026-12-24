@@ -1,22 +1,5 @@
 {
  "articles": {
-  "591e8e46a87ecd09": {
-   "title": "[Today’s Key Economic and Crypto Events] US ADP Weekly Employment Change Report Due - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FYUZ6VkpaRGdnZ1g3QXppWng2NE1YN0JiZTVTbHdTRTNlcnhUVTE5bl9MTDVySG8zS0ZMMVN0SDJNUVAwZ3pBMmo4d251amFGUDYteg?oc=5",
-   "summary": "[Today’s Key Economic and Crypto Events] US ADP Weekly Employment Change Report Due bloomingbit",
-   "published": 1797898449,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797898870,
-   "id": "591e8e46a87ecd09",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a9b06271ed9cc022": {
    "title": "Bitcoin, Ethereum developers accelerate post-quantum security plans - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbzNfTkhnT1NpZHlaZl90eTJJRHBVM1Q4YmxkLVY1ZG5MZmNPSUU1YklLZ3hpcjM1U2NGUmtEZWtZcUN2R2pvVWxyMVZWNXBsZHg1MmZScWhZcFROcmZhVVFVWUcwbU1aSmtURlpTRi0yNUV3QnVCbm9fVkRWNk5kWnd0UVFCMzFkZnVtZFRZeld4R2Zsclp1QkdB?oc=5",
@@ -886,23 +869,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a66d4fc07928b044": {
-   "title": "Cathie Wood Dumps Nearly $50 Million Worth of Nvidia Stock - GuruFocus",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVUxNDhUMjU3U3VLb0Nqc0tKRkpBSzRIUDc1TUZ0enQxV3F5VHZaVTdDT3JZR3FzVzN3dWJCUUp1UHM5clJVOGh4dFBtOUZ6NUtSQnhEZGRBRHN6WVZpVks0NjNiZ0NGYlFTOVB2MmR3alpLMl9ONEw3RUpWUmNUTWtPV1VYX3FjWVdmcnpsZnB2dUNxeWdzTGZJb1Y?oc=5",
-   "summary": "Cathie Wood Dumps Nearly $50 Million Worth of Nvidia Stock GuruFocus",
-   "published": 1797898374,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797907273,
-   "id": "a66d4fc07928b044",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4c69449a291b30c7": {
    "title": "Financial Health: Fed Rate Hike & Staying Grounded - WENY News",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUkRpSVB1Q2hxRFNfZ0xIY2ZVUkRrdVhHc0hiLVprbkJKREpGZHRVN2VINFZfVl9UNWV3Z293VjRFb0dsdkwwMzB5YVgzTWhYZmZ1MjJJVWdjV0JwT0Faa2hMa29EeTBwVnJHYWQxdm4tZ01rcFNwNGp5V0JBNVZER25LTHdDUDVPMk5YR2pzMWtrU0NoWmF6ZWRyOENvOVRZOUNHYk1KUzBRMDJYeUh4VmxneUNCcHNzVGRVS01zNzd1ZlVNSEo1SDBfdVFRNG1yODZRS25lc2JQdw?oc=5",
@@ -931,23 +897,6 @@
    "kind": "makro",
    "first_seen": 1797907887,
    "id": "9bbb0f8606559a58",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0dd651259ea157c1": {
-   "title": "The Fed Just Raised Rates Again - And Another Change May Be Coming - FinanceBuzz",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92cHNRbXB5a3pVR25fNllxNm42eVZkNzVkV3pOYzBmcXNTcHF4Vjh1MTlwUHlQa3JNREVEZWZTN1B2Z3U3My1yUDJmR3NMNk11OVFTR2h3QTRFREZLTU5ZREV6c2dKZm02ZW5fQQ?oc=5",
-   "summary": "The Fed Just Raised Rates Again - And Another Change May Be Coming FinanceBuzz",
-   "published": 1797898312,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797907887,
-   "id": "0dd651259ea157c1",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -10558,25 +10507,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "92533fc5771c171f": {
-   "title": "1 DAMIEN to BNB - Damien to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YS0pmeWdpc0ZTVWEzMEdoajRTQzdXSDNZN05GMHFCWTl3YTJMY3ZNc0RUcG9pcVZNZ0JjQko0QlBnaFVQbWU4N0ppTTVhZnZSMFA5NFE0UUg0TGZIYl8zbWZHMUZ0enc?oc=5",
-   "summary": "1 DAMIEN to BNB - Damien to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797898424,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797939661,
-   "id": "92533fc5771c171f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "0ffdb46708b5c634": {
    "title": "1 SKYLINK to BNB - Starlink Aviation to Binance Coin Live Exchange Rate - Bleap",
@@ -45427,7 +45357,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ac27f80835172ad7": {
    "title": "Gold Faces Early 2027 Fed Rate Pressure Before Wall Street Banks like UBS and Société Générale See a $5,000 Rebound - TipRanks",
@@ -45775,7 +45705,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8a2be19392cd96df": {
    "title": "Are Traders Pricing About 83% Odds of a January Fed Rate Increase Before the PCE Report? - kalkine.ca",
@@ -46141,7 +46071,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e40c19db06f43095": {
    "title": "PCE Inflation Comes In Hotter Than Expected For November — Economist Warns Fed Could ‘Slow The Economy Unnecessarily’ - TradingView",
@@ -46595,7 +46525,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a4005c17fbea6e08": {
    "title": "US Inflation Exceeds Forecasts as Robust GDP Growth Reinforces January Fed Rate Hike - kaohoon international",
@@ -47313,7 +47243,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0aad688c8489b269": {
    "title": "PCE inflation, the Fed's preferred gauge, rose 3.8% in November - qz.com",
@@ -60333,7 +60263,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "144b30fda246695e": {
    "title": "Phantom App Referral Code 2027 \"cashback100\" – Understanding SOL Transfers, Fees and Transaction Settings - Steady",
@@ -60480,6 +60410,177 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "aff64766e03b9fcc": {
+   "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+   "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+   "summary": "▶ Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1798067720,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1798071670,
+   "id": "aff64766e03b9fcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "698d531bc7e0559d": {
+   "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzF6UV94TzBFODJubzloTVNGMFR5cUx0STk5RVBBdU1yOXBEOTBCZktWZ0VCeElwV3ZMUUt6M0FmNnFVZXBiLTZSQWVUWFZZMHFvNmNlNk1YZFVKVFlFY2RtVUZyQV9fSTZUUWFabmllNUNIMUhzY2tzN0c2V1FtRTNuMnJWcHViRVAtM1VTUUV0QWFqbW9aVm9xSG9TLTh5?oc=5",
+   "summary": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin Magazine",
+   "published": 1798067720,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798071670,
+   "id": "698d531bc7e0559d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1dbebfcfb879168e": {
+   "title": "BNB Chain wants its new Layer 1 to drop Ethereum’s state trie for Lattice Hash - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mUDBXTjk3U0Y1c1duTjhjSXJsSUJvSVVONS0zdnotZE9uYXo5M2ZFaDVrX2pIa1dPa2E2T1lqMERkTndkQ3V0VjFGS3NUNU4ySEtRVG9MaVV4cHdC?oc=5",
+   "summary": "BNB Chain wants its new Layer 1 to drop Ethereum’s state trie for Lattice Hash Cryptonews.net",
+   "published": 1798071550,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798071670,
+   "id": "1dbebfcfb879168e",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "ETH",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab4b76e51227080d": {
+   "title": "5 Cryptocurrencies Under $1 That Could Make a Comeback in 2027 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUFVXaHRoUnJPelkzMlFzYUVmT3RZeTk1dGs1eGM5dW85WnJIQjVoQW9IalVXYUN0RE5vMmlkMVlEMmM0dU1ldE9scEhQOWQ3LWZraUJRRGJXenNmMEpGbW15aktwbGxVcTJLbnlYNVVmYVFDcnV1UlNWSlRzbVhsOWdOc21YM0plbnhPRHM1VGJ5X2VPSnU4ZVhPVHRxN3RjUDhXRGVmOWpaTjVmSk9PazVHMUhEaTl5M2ZjZA?oc=5",
+   "summary": "5 Cryptocurrencies Under $1 That Could Make a Comeback in 2027 24/7 Wall St.",
+   "published": 1798070820,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798071670,
+   "id": "ab4b76e51227080d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2305568c823f1b3b": {
+   "title": "What Would Happen to BNB If Binance Went Bankrupt? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONE5uVTB4Y2tLX3NHbmczVFIzR2VPd001V0pfaGNlSlpwaDVOSFk3U3MyaDRGamZidThWYUFsTkhVN2VIeFRtT2NHWXoydnJCX2Z2YVB6QzZOLXl3YzNsMWJDWDRydTNkRFRxcjdBRmhpNWc3Z0QzUXY5bE1ncmFIZXlFdw?oc=5",
+   "summary": "What Would Happen to BNB If Binance Went Bankrupt? Coinpaper",
+   "published": 1798070861,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798071670,
+   "id": "2305568c823f1b3b",
+   "score": -0.954,
+   "words": [
+    "bankrupt"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "93bb3b1d6140ec46": {
+   "title": "Buffalo vs Denver: 1st Quarter Both Teams to Score - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FVGpJWFlpb3pJYmxCcmNUSkpmaDlEVkdqdy1PXzA2anVzQTlpazM5TG5nUnJGVGRlUlo2RlVIV0JnWnJ5LXNRUWRzWkNmMjgxdlBVSWVZUmoybzU3ZDNacEZ5cFBlOHZiVnhNSU1lczNzUzV6aGx3?oc=5",
+   "summary": "Buffalo vs Denver: 1st Quarter Both Teams to Score Coinbase",
+   "published": 1798065705,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798071670,
+   "id": "93bb3b1d6140ec46",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3d15cfe0f9960391": {
+   "title": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMk0wRGFIZFRJODRxOGp5bDNoZXZpTG1Na3VJanM1akpPWnBxbGI5RUxhS2d0WFJNR1R1U3RKcVVHa0dieGdCek9RcHR6eDNOVjBvbHRjZjZkQVI0dHNqRDluTlYtRTFRVk1rODNmMHZNR1dXZE5rR0E0akFyTW50T1Zza1VBakxSZUdMc2hBbGhGQUhNeUVOWWdLRnd5S0EwWDlnNg?oc=5",
+   "summary": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’ Yahoo Finance",
+   "published": 1798070580,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798071670,
+   "id": "3d15cfe0f9960391",
+   "score": -0.716,
+   "words": [
+    "selloff",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f2a27bb403a894f": {
+   "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+   "summary": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path Bloomberg.com",
+   "published": 1798070760,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798071670,
+   "id": "4f2a27bb403a894f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9df6026a5c6655c6": {
+   "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTVfRUJqd1dOLXB6d1VGdng5aGdROGZZYWZXTGZTS21uUVhfRFpiT1RTNVVrb1plNGlYb1RSUDFRdlhTYXU2eEI5QzRnLWJrWlJKMXp6bWhCU0Z2Rmw3ZElCZHBkdWZaS1dWb25Yd1YwdGs2SmQtVzI0SW1ZY01OcFFZdWExR1kwOUhNeUIzVGd6NEtrcFBubmljV2k5RFVTMllINw?oc=5",
+   "summary": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus Invezz",
+   "published": 1798035585,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798071670,
+   "id": "9df6026a5c6655c6",
+   "score": -0.635,
+   "words": [
+    "inflation rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
