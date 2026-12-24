@@ -1,67 +1,5 @@
 {
  "articles": {
-  "850daa905d9462f1": {
-   "title": "Why Is Bitcoin Going Up? Bitcoin Jumps 7% - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVU9DTWx5WDBuYmg2YmZ4Nnh1ZU9HWHA0UUdzTWljT1hXX1h2YWpQMmp6RDhhSTd6czdnekRQcDRTdGRPYVI0ZkM4YUJaLTBEMmw2ZlFrRnczcEVlTjVZNTdsY3V3ZndCZFk0TWc2MVRMcHF4TzNBRmdiWVNYQ29zaDlpM0kwanBVeThnLTFzcG1HeE9laGJORUMzTWNZeVQtQWljSlVpUldrSjBEeXVVc2FR?oc=5",
-   "summary": "Why Is Bitcoin Going Up? Bitcoin Jumps 7% Bitcoin Foundation",
-   "published": 1797981492,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797981583,
-   "id": "850daa905d9462f1",
-   "score": 0.751,
-   "words": [
-    "jumps",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bc0df588d32af7b2": {
-   "title": "Paribu Halts Withdrawals After Hot Wallet Incident",
-   "link": "https://thedefiant.io/news/hacks/paribu-halts-withdrawals-after-hot-wallet-incident",
-   "summary": "The Turkish exchange also paused lira and crypto deposits but kept trading open. Founder Yasin Oral said customer funds were safe.",
-   "published": 1797981624,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797982290,
-   "id": "bc0df588d32af7b2",
-   "score": -0.604,
-   "words": [
-    "halts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "97547f7388269db9": {
-   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
-   "summary": "Bitcoin rallies after Anthropic research appears to temper quantum jitters CNBC",
-   "published": 1797981478,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797982866,
-   "id": "97547f7388269db9",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8217360341f7111e": {
    "title": "Turkey's Paribu Suspends Deposits, Withdrawals After Hot Wallet Security Incident - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KRnUzOXNyNzhVWlVoUWdvUXM1bm1HOXRPdXlYUDY4a3o0WjJDOXNtM2dZeFdSbFYwcDBYWE1UT3lnYmhTMy1SMVVxN3QzZU5GekdMcA?oc=5",
@@ -242,25 +180,6 @@
    "big": false,
    "cluster_size": 19
   },
-  "f5bbf5908d5de415": {
-   "title": "BTC 15 min · $48,427.19 target | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RSV9od180bkR6dmxHUGV1UWxySnpPbkxydGdEY0IxWjMxOVhvVzhhQXJ2MW5KcUtWLWVmSDNYQ2x1aGxqTnprMk84eE13ZlJzTEVqX2h2VFljS29weVhIckVWdDZOWmZpeUFyaGFCOXk?oc=5",
-   "summary": "BTC 15 min · $48,427.19 target | Prediction Markets Coinbase",
-   "published": 1797981300,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797984689,
-   "id": "f5bbf5908d5de415",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "899d84b15ec079ce": {
    "title": "Nvidia Stock Falls 40% in Q4 as Inverse NVDA ETFs Surge Over 40% - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVU1rWkp0SHZmTTJSR2tpbFJrT0ozZWNKdW11QTVFUU80dVZhNk9YX1NsbmMxdFMwV09kYjNvaUp3QUNHdkpva2p6SUE3ZHRuay1sUGd1SE9RbFYyNnRmRE40MHVvUk9KUEN2bE01MUZRYTVSblFBcXdVckQ5R29oTGRScjUzd2lQcG9yM0hLQU9ndUpMMXM4cmJla2hqQ0xOOGM0?oc=5",
@@ -439,27 +358,6 @@
    "words": [
     "jumps",
     "liquidation"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d7e46958cadd86fe": {
-   "title": "Bitcoin rises 6% to $47,580 - 95.7 KELO-FM",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyQ1gxZWtTaDVFMG91U2hiSERaVC1keFRkc0lRU1JjcFZBM2Q3WF9WUTR2aXhYRERCSlUyOUNLQXFyZnpESE8yaG4ta2lSNnh3MGxCc29tMnZhM1JLbWYybjlSRWlvdw?oc=5",
-   "summary": "Bitcoin rises 6% to $47,580 95.7 KELO-FM",
-   "published": 1797981411,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797987059,
-   "id": "d7e46958cadd86fe",
-   "score": 0.482,
-   "words": [
-    "rises"
    ],
    "coins": [
     "BTC"
@@ -37664,7 +37562,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "da608337d2b082b6": {
    "title": "1 QUALITY to XRP - qualitycoin to Ripple Live Exchange Rate - Bleap",
@@ -53993,7 +53891,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ce72192515c7ed44": {
    "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. - The Motley Fool",
@@ -54506,7 +54404,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4c8ebe560f67b493": {
    "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Globe and Mail",
@@ -54689,7 +54587,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "de458f5fef057201": {
    "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand - Yahoo Finance",
@@ -54812,7 +54710,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "30ef5411229aa58d": {
    "title": "Dogecoin price on Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
@@ -54887,6 +54785,61 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "e5756eb55da5591e": {
+   "title": "Pumpfun App Referral Code \"get10\" – How to Register and Use Pumpfun - Steady",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOREtsMjU2QWMzSjlBdXJ3QV93Z29qNWZnMTlrTFFPdndfRTlqb0llU3hLYlJoSmJiTjJXVnZVX2lhbndDVm0yczhhN0ZDQU1PblJvdUgyRkllRy1qNGVvUHpiWVZNZkw4a0xOTE9VUjRleVh4eE9EdUVMamNHdmNQVmIwTC1kUnZpbFpZ?oc=5",
+   "summary": "Pumpfun App Referral Code \"get10\" – How to Register and Use Pumpfun Steady",
+   "published": 1798150725,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798154483,
+   "id": "e5756eb55da5591e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d74843809b05235d": {
+   "title": "Dogecoin price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSHJlY3RrdmpWajFrZG0tS1FMQVFsTmVabDNxS1RCTGNiWGh4Vktzb1VjLUtpQnMtN0t3cGc0VGwwclhJTWJMMjFxNlZZb1NuSkhDSWRvWi1JV1NKQUNLNWxKTFo3ZmtvbVVqRjNxUmQ3NEtvYXAwc29wWWE3RGpRRUhZMm4zR2RjbUo5dGVYOGFUeVllSkZwRGV3NzFhZWhSLUZzbjB0VThPa2FkOWpMajV1YUY?oc=5",
+   "summary": "Dogecoin price on Dec 24, 2026 at 7pm EST Crypto Prediction Market Robinhood",
+   "published": 1798154098,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798154483,
+   "id": "d74843809b05235d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8f10836b597ea574": {
+   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNb1ZrRVdLR1paSXZZTXBpVjd1bUlOcEk1NUY1eGM5cVdtWVJqVmpSRUdLbnBwcWhQaUhES3l0NzJnV0cyS3p5ekl3S3NRS05GMFQydHJ1OUtkZUlNU2xJRktTalZGN3M3bzRJMTJRWHF3dU1RemE0SHpoVXdOV0NUbS1NV18tQ2cyWUN6R1Q4UXNYSThWeDJQeUl0b1R3Y01hTnFyc1FKaUxtdDFoN1NfSm03d1RuWGhCTkFDMW1oaXltRFI1VkxORUliMkFWUGRod1N6QTNxdGJ4Um9id01VTV85c3pIMnhnQ28wbU9UZWJFUFdCTGVHQzNZNElGRmhGTXRLWElHbUtHd2hpa19kd0lVU3dtWlAyVnFseQ?oc=5",
+   "summary": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree The Globe and Mail",
+   "published": 1798152922,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798154483,
+   "id": "8f10836b597ea574",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
