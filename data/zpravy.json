@@ -1,22 +1,5 @@
 {
  "articles": {
-  "a2d5564cfdc84f9d": {
-   "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
-   "link": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
-   "summary": "The exchange says it blocked earlier attempts involving third-party marketing software and that those attempts did not affect customer assets or personal data.",
-   "published": 1797911318,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797911478,
-   "id": "a2d5564cfdc84f9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9089f4bf932906f1": {
    "title": "For the first time in history, Bitcoin could see its price fall for a second consecutive year - Oninvest",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0l1VWRlV3VoeUtrMEsxR1JFSE1rYUo5TXNMMGMtemx1MGpiZXRYV1R6eVNTTk9adFQwZ29tQTlMNFdSdHV5d1ViblMxM2JyU1JoWkh6UWR3ejIwU0ZqSVB1TmNpbTF3LU40VE5iWnFOTUNJaWxOT0hNLUM4N0N0eks0dGNwUzR1YjRMTVRHR0c1ZUdzOW5WNWt1S2t0dzNHbFpmWjNvSGFxZ3VsRjVVZ1BEQ3dBSm4tbGNOUHpVYVZ3QQ?oc=5",
@@ -334,25 +317,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ea187d3b0d64c90c": {
-   "title": "1 BNB to AKAME - Binance Coin to Akame Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0T2h2Z0dBYWw4aFZQSFpiUU9kT1FVZmRSUFJDVnZadHJGLWlJUnJLZ1pVSXVlX2FweWpkQk1KX2tSbkZPN0hkZkpBNjVsdDc2VFVIWG55RjV4d2NKaTVheGh6ZEQ?oc=5",
-   "summary": "1 BNB to AKAME - Binance Coin to Akame Live Exchange Rate Bleap",
-   "published": 1797911044,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797915065,
-   "id": "ea187d3b0d64c90c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "43f358e1abd9a5d1": {
    "title": "SoFi’s stablecoin takes on Circle’s USDC for institutional crypto settlement at EDX",
    "link": "https://cryptoslate.com/sofis-stablecoin-takes-on-circles-usdc-for-institutional-crypto-settlement-at-edx/",
@@ -410,65 +374,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cfa1051c05ac9b04": {
-   "title": "1 ETH to SPORE - Ethereum to Spore Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hdUtQT18tQVd4QXJSNFh0Sl9nSHZ1Q0FLM3NaRWZORF9Mall2d1lJOUFLRHQ5UDFIdUtlREZ5M19qUDBURk5wQWo3UFl1VTg3eU5jMG1TUC1ueldkZm1Pa2VoQTVWY1JOZTBNVWhPaw?oc=5",
-   "summary": "1 ETH to SPORE - Ethereum to Spore Live Exchange Rate Bleap",
-   "published": 1797911043,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797915693,
-   "id": "cfa1051c05ac9b04",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "c35e35a9451fb56c": {
-   "title": "1 BNB to NOSAAS - Binance Coin to NoSaaS Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXS2t4MHJ3Ym92RTFnd01JeTBKOEhZTS0zUzFfeTBFWDNiQWkxSVNHd21zb01xdmR2cHZGR182d0dQZ3BzUmZRNlNSbkFiV18yR3E2enJUVE5nZmNLTmc?oc=5",
-   "summary": "1 BNB to NOSAAS - Binance Coin to NoSaaS Live Exchange Rate Bleap",
-   "published": 1797911043,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797915693,
-   "id": "c35e35a9451fb56c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "1075c1749ee5a20b": {
-   "title": "1 BNB to FCR - Binance Coin to Filipino Crypto Reserve Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CZE5aMXBHV1hYQUtkNzB2TXdvVkpIQml6UkFRUXNYbW80SFhYUjdCN3A2RnRiV1otWjZsSUU0VFRaU2ZJczRBS1I1a2haUE12eDUyUmNYU05RNG94Slh1V1lyZkY0S0N0ZXBnaGJlVTktMk1n?oc=5",
-   "summary": "1 BNB to FCR - Binance Coin to Filipino Crypto Reserve Live Exchange Rate Bleap",
-   "published": 1797911045,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797915693,
-   "id": "1075c1749ee5a20b",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "34cf83124e07601c": {
    "title": "Nvidia Reportedly Faces Activist Investors' Heat Over Governance — Crypto Bettors Eye Another Boardroom Shakeup - Yahoo Finance",
@@ -3145,29 +3050,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a67374be321b892f": {
-   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana face the risk of further declines - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRE9GMHB4V3JUNy1TeC1Wbk1KTTFoMlk1NkRNUTc2VEZPRnRRQWZNY01sZkd4aVRCLXdnN3FiRmY1NG9GVDFxaU9WeVl1c1ZQekRIWktWM2pYQXRoOF9pRU9sRW1sckFiVGFFN0piX1lqUkNLMktUQ21WbkQ4SENnV1hrOGNOdC1kZ1VmcUU4VmJ3V1I4VFZqZU41R1dwcHk2dmpaOGlrNGFYR0ZmejR6NGx2NmRNajlBT0p2UmRWTnZwSTc3ZHk1SVB0Nkl3T195a2lhVjcwcFBhU1dWM19zR0xlUnh0RXVZ?oc=5",
-   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana face the risk of further declines www.tmgm.com",
-   "published": 1797910880,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797926492,
-   "id": "a67374be321b892f",
-   "score": -0.482,
-   "words": [
-    "declines"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -6670,25 +6552,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "063bfadab8232af3": {
-   "title": "100 BTT to XRP - BitTorrent to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FRlROSjVjOGE3eDFDUVlNem95alliQ0dreVkwa0hTTW84VFFfNG1Zc21IbG1URm1WN0F0NVBxVjlROFpVM3d4dTU0Rk9JR1lSTmV5MGxublAyZnZBUC1IUWpOZExhSmtT?oc=5",
-   "summary": "100 BTT to XRP - BitTorrent to Ripple Live Exchange Rate Bleap",
-   "published": 1797911378,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797936071,
-   "id": "063bfadab8232af3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "ec41bbd0e23ae40c": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRjhFOExVTDVJX1JJUHhYd3NLTndsNUQ5ZjY4MHBwWjRzREVCUUk1eEYtV0hCbU02STFnbE15c0Z6d3JBd2R6UkpYZFFrWWFJOFdvbjNPdEQwMGN0bm5fT1RFV1B5V3Y5MGlGb0Q2dFRpS1NCTVZmVF9PR2plN2RmOUtNN2pWWEdsOGwtZm9sRWl0eDRIZHdxQ0I0RTVYU25iekN4RQ?oc=5",
@@ -6914,23 +6777,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "63bf17518e87cf65": {
-   "title": "Binance Futures Will List USDⓈ-M & COIN-M Quarterly 0625 Delivery Contracts (2026-12-25) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmhfSFpQOVBMRTUtV01NUjIxeFRmRXB4eV8zcHQtcnRvbEhuOV9yeHR1LVJqV3poY2VXUkJEUGlvb1NFR3otWlU1TUZqOWxSSzJEeng4UUtDQ1dBX3I0S0dKM2hqaTBldGpBQl9XX2NjZlpHU2FqN3BPcjB1R1ZWd0pJVUNUY3FGRy1WZlBuTVA?oc=5",
-   "summary": "Binance Futures Will List USDⓈ-M & COIN-M Quarterly 0625 Delivery Contracts (2026-12-25) Binance",
-   "published": 1797910909,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797936670,
-   "id": "63bf17518e87cf65",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "8b3231e8ea595f25": {
    "title": "Ethereum Price Prediction: Can ETF Demand Offset Whale Selling? - CoinGabbar",
@@ -8904,25 +8750,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "e73b002d944bd14c": {
-   "title": "1 PUMPMAS to BNB - Pump.Mas to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ISHZ5T011QnRhM0Z0cnpVOWRxU0VMSHFmdUJyMnhFcTNRM1ZrV0phZHJpTElIX2R3ak5DWEdRZ3J2ZFJiTTEyR1lVMHR5bVZCdWt5c3JRREthSmZKdC1YRA?oc=5",
-   "summary": "1 PUMPMAS to BNB - Pump.Mas to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797911444,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797940891,
-   "id": "e73b002d944bd14c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "3535cc052aaacedd": {
    "title": "Fed Treasury Bill Purchase: $4.199B Settles on Dec 22 - CoinGabbar",
@@ -60527,6 +60354,25 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54c802ec0ab79538": {
+   "title": "US Says China Trade Truce Extended to July 10, 2027",
+   "link": "https://thedefiant.io/frontier/regulation/us-says-china-trade-truce-extended-to-july-10-2027",
+   "summary": "The six-month extension puts off a January tariff deadline. A US official told Reuters the administration expects Chinese critical minerals to keep flowing.",
+   "published": 1798083672,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798084279,
+   "id": "54c802ec0ab79538",
+   "score": -0.197,
+   "words": [
+    "tariff"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
