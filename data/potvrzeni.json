@@ -25,8 +25,10 @@
    "direction": "long",
    "since": 1798092667,
    "until": 1798099867,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798095600,
+   "confirm_price": 0.1285
   },
   "LTC-long": {
    "coin": "LTC",
@@ -103,8 +105,10 @@
    "direction": "long",
    "since": 1798085474,
    "until": 1798092674,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-long": {
    "coin": "DOGE",
