@@ -17,23 +17,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "64960752b7738b31": {
-   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-   "published": 1797907712,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1797908497,
-   "id": "64960752b7738b31",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1df3fc1714aa22bb": {
    "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
@@ -142,25 +125,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9a527265fe901c51": {
-   "title": "US markets today: Why did Anthropic stock plunge 4% while Nvidia, Broadcom and other AI stocks rallied? Explained - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRkV6ZWhjejBGREk4MDM1SFlhM0YwWWVEVUFJUUtnUnZxZEJtRXNHdWhxT0I1TTVuMmlRU3hSdHhTR1NRWVNLMFA5ZFlybnpHc1F3WkVMTThzSG5vM2hSWm4tWVNNUGd0cEMzRld2aFF1UnE2Y1AzQ0c4QXMxUDdaMmItTERmclp5ZHRIQjR5LXg4S3hwNllBZTlfZGM1Tndmb3RZMUY3VldiXzJLUjFuSXgyVFJ4V01yVlcycGlxbDd2dW9RcGdCdHRXTjFwRFREOTlJV2JHTHl3MWNORXhxYlJJTTZRUFpzVzRGZ0ljR0NTdGxOMmI2a0lRY1FKaHJlRzFKMlBMYS1lSjjSAZACQVVfeXFMTnUyN3hzLTVNMkZxYjVDMTNmV1pmZDRlNnlJSnE1eENTdkN3UUw2V2hHTWNhOXQ5Z3FDeWs4MlBteEQxZUNJc2tXaEREaWI1N1lsb283RG1ELWowNXNkSlJjRi1RTGJPc3hJdHRLMG1GcnYtLUtVcmV6bUlWcmRUSXhibnN6Z0RNVEs4NjlSLUc1bWJ0UjJaR2ttbkN2c19xN1lsNk9jNDBXYTJxQ0d4VFVfMUZHa1VmNlJhZW1NUUJobkhDZlVfVGg1NGtUMUxlYk9UOEtlb2xWbVJ1Z01lS0tURGRuMzZRVHRWX3ZJbk9fSmRRYm14SENydk9JVGY0bmc4YmcySXBlbXhCN3p5bTI?oc=5",
-   "summary": "US markets today: Why did Anthropic stock plunge 4% while Nvidia, Broadcom and other AI stocks rallied? Explained Livemint",
-   "published": 1797907477,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797909659,
-   "id": "9a527265fe901c51",
-   "score": -0.874,
-   "words": [
-    "plunge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2422,25 +2386,6 @@
    "id": "8e7dafed3cd6d7fe",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5f6dadfba939dc0a": {
-   "title": "US Federal Reserve Raises Interest Rates, Signals Further Hikes in 2027 - INDIA New England News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjJMNU84M3cwZXB4Unh5UWl1bTcySlVuVmtuaEF3QTRKc3Z5ZXVybkJZUFZ3YjJzcjhYRmxaLWNSMjdCUldGQktPdURvUzNLUlhpaXRXSXpOay1oMk9JWTRDU2pTVDhSdGk2RGVUWnQzTDVPanJmcXN1aVR0MVNaMk1yMlhScU5OQUNmWDJpOWhGZ1ZlNnJvSTR1THdqOG95?oc=5",
-   "summary": "US Federal Reserve Raises Interest Rates, Signals Further Hikes in 2027 INDIA New England News",
-   "published": 1797907619,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797922262,
-   "id": "5f6dadfba939dc0a",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -17772,25 +17717,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "16463ec6883e8111": {
-   "title": "Gold extends losses as dollar firms ahead of U.S. inflation data - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzhsVDlzZzIza2pta21GR0xUNnVVSktaX2g1YVBRbFZCM1Y2N0N1YXU3cDFwYWFhWGNCVWROa2RPbjJiR0wxMHVLRXR3ampWYWFhNVlVbXBTUkRGb1RUNWw2bDRvYmNGV2V4ZWIzSDJKTVZwU3lwUTZPZFJQZ0JZbDR30gGHAUFVX3lxTE5FTlV6cVNDWm95MkFPSld0ZXZiMHpILXlqX09waEdtZVgxa1A4S3VuUk5hNmduaWlHVS15M1lmalptNUFlM2g1WTJnRldMaVAyTXdpU18yY2s3MlFmN2ZYZWRLZkZnYXo3d2FqOG9LLWk2Wjd0LUtETGVEcjNtY19SSWdRdm5sQQ?oc=5",
-   "summary": "Gold extends losses as dollar firms ahead of U.S. inflation data CNBC",
-   "published": 1797907440,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797958280,
-   "id": "16463ec6883e8111",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "dc57e0e35133fd69": {
    "title": "Interest Rate Forecast 2027: 22 of 32 Central Banks Raised Rates - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWg0V1d5SkJHRGx4M2hmTDVkbVNZT2JCSlRWNXFJNlRxSHRLUmN6bEFoZWE0NnQtS0lGVWllQ1NrVjFYQkRSd1ZkMkcyRlRJaXI4WWtaSjdrMXp4LUFwVzYwaDR2aHpUUXl2cDNTSkZNdDFVVlA1MmNzQUJZZk5oYWdtd1o3ZWdiU2JtdDJJRTBQNng1Tmc?oc=5",
@@ -28747,7 +28673,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "5d4dc05945afa3f8": {
    "title": "Bitcoin Treasury Corporation Renews Normal Course Issuer Bid - Yahoo Finance",
@@ -33358,7 +33284,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7496139724d233ec": {
    "title": "Tom Lee Has a New Plan for BitMine After Reaching Its 5% ETH Target - Coinpedia",
@@ -45867,7 +45793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "be69939aed485f61": {
    "title": "1 20267 to XRP - 20267 to Ripple Live Exchange Rate - Bleap",
@@ -57863,7 +57789,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b5fe2c80a6c48adc": {
    "title": "1 GRAB to SOL - Grablab to Solana Live Exchange Rate - Bleap",
@@ -58074,7 +58000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b7c9cb51aba485b0": {
    "title": "Could 50,000 Stellar (XLM) Ever Be Worth $100,000? - 24/7 Wall St.",
@@ -58272,7 +58198,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "16324e97e34ce40d": {
    "title": "Does Donald Trump Actually Support XRP? - AOL.com",
@@ -59398,7 +59324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e779a9c3313b86c5": {
    "title": "Upbit to List These 3 Altcoins! - Koin Bülteni",
@@ -60227,7 +60153,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "11a63d8d05edf62a": {
    "title": "Dogecoin price on Dec 23, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -60485,6 +60411,104 @@
    "id": "a009fd3d1a29d934",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e2161103979eb05": {
+   "title": "A Trader Just Placed a $11K Bet Against Bitcoin Reaching $50,000 in December - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM01PaVFTc2dGNUlZbURmem92RlMtVUpPQTE4Zk1qV2N5NFZzdHRDdXdRWWo0eW83d3hMamdYM0F0YXUtaEVzZ0NvMVZHQVRkTXJnQmoyUzN4cF9jakZZZTNCNmU2STFwUFFLcFkxdGxWSEl6SGpEUkdyWjA3ZGpDY2lWdU91andqTGN5WjdTclgtZ2V3dGVvdUVKRnlQSWZi?oc=5",
+   "summary": "A Trader Just Placed a $11K Bet Against Bitcoin Reaching $50,000 in December Moomoo",
+   "published": 1798080342,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798080686,
+   "id": "6e2161103979eb05",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3da1784508f478ff": {
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NbHVTQkVkNWZ2UGI5S2VENGJhTGVucGhvU3l1cU1jLWQtY2Z3Mm5NbXhyUVQ5am1NelBlV0hYTnpMbVZTcHFQdmFNVTRSd3IwdGh3YkdRdlc5WW5yaFhlLWVGaFNzUWZzbGRXLTdoQXdjd9IBd0FVX3lxTE9NSnJXSUY4c2RxdkJ5ZW9pNmxtVlBjbWJjYkhyM0hWRjREMDJRTGMxb3BreFd5aVlYZHFkWDVRbUd2TTJSdlVybUI4NGJqNmx4X3FPUDdncTZDMlR6M1B2Q3o3XzRtVkRUSEFDU0pfaTVFWmlqbHY0?oc=5",
+   "summary": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses CNBC",
+   "published": 1798071360,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798080686,
+   "id": "3da1784508f478ff",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b3e25cdbf12429b": {
+   "title": "Prediction: What Could 500 Chainlink or 30,000 Cardano Be Worth in 2030? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSDRnMTlWUzNoVHk0VWgwMXNwbVluWEdIQzkwUkRzSFFZUEVpN0MtNUVaNTV4a1hvMnoyNlE5bzFsQUVEaWZhTjRWM0JZaER5a25UWmNYdmZveHNOMHVtdzM1U3R6Nk5lTmtTQndwNWlLeWFIRWw0Q2RSbi1GZXU5Z1BOOF9CdWhHVEFpU0J2bVVXWDNHdWMwUFVrYzlLVl9wb01ZbVpJMlhPalpGTXEtVVhvRjM1WGN1bElGWjFwUUt5aDZnbktPSndLS0QtV3lBZmlYcV9jMUJfeWRhMzk1c2c5OTZUNndtVWdVenFvZmxvYUZ1M1E?oc=5",
+   "summary": "Prediction: What Could 500 Chainlink or 30,000 Cardano Be Worth in 2030? 24/7 Wall St.",
+   "published": 1798080420,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798080686,
+   "id": "3b3e25cdbf12429b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "07bd3314c869deaa": {
+   "title": "1 XRP to MELVIN - Ripple to Melvin The Internet Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JakplenhiUklOZnRkOUpENHRRb0tldEItR3hGc2J3Rm45ajVBMGo2cGR1T2hjSm5FLVZnRk9PbEY4cjhXamwyVVBwQmxJbHdkYmt3T3NUbDNlR1M2R2F2ZUlaZXQ4TWpsWmlhSXNwUQ?oc=5",
+   "summary": "1 XRP to MELVIN - Ripple to Melvin The Internet Live Exchange Rate Bleap",
+   "published": 1798074173,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798080686,
+   "id": "07bd3314c869deaa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "92c924eabe367a32": {
+   "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "summary": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets Reuters",
+   "published": 1798080130,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798080686,
+   "id": "92c924eabe367a32",
+   "score": -0.635,
+   "words": [
+    "sticky inflation"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
