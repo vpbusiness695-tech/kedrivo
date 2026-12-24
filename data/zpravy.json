@@ -1,43 +1,5 @@
 {
  "articles": {
-  "9089f4bf932906f1": {
-   "title": "For the first time in history, Bitcoin could see its price fall for a second consecutive year - Oninvest",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0l1VWRlV3VoeUtrMEsxR1JFSE1rYUo5TXNMMGMtemx1MGpiZXRYV1R6eVNTTk9adFQwZ29tQTlMNFdSdHV5d1ViblMxM2JyU1JoWkh6UWR3ejIwU0ZqSVB1TmNpbTF3LU40VE5iWnFOTUNJaWxOT0hNLUM4N0N0eks0dGNwUzR1YjRMTVRHR0c1ZUdzOW5WNWt1S2t0dzNHbFpmWjNvSGFxZ3VsRjVVZ1BEQ3dBSm4tbGNOUHpVYVZ3QQ?oc=5",
-   "summary": "For the first time in history, Bitcoin could see its price fall for a second consecutive year Oninvest",
-   "published": 1797912000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797912667,
-   "id": "9089f4bf932906f1",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "296db0d11341aa4e": {
-   "title": "Yen Holds in Upper 161 Range as Fed Rate-Hike Bets, Intervention Jitters Pull in Opposite Directions - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aTi12TE1vcXN6bTRKcEtrSlQtNFlRRHdzVWFxMURsMVZHLVB5RFZjT3liX1hHNjdNRklaeXdjVzJYUEdCT1Nrc1NUVDQ1eFhPY3ZEQzhweWJjRFIzU2NtTUtTOWZxZEk4ODcwSndyaWJfUkxIREE?oc=5",
-   "summary": "Yen Holds in Upper 161 Range as Fed Rate-Hike Bets, Intervention Jitters Pull in Opposite Directions finance.biggo.com",
-   "published": 1797911700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797912667,
-   "id": "296db0d11341aa4e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "220c16063ab25b65": {
    "title": "NEAR Moves -6.89% Against Bitcoin's Daily Direction in CMC Data - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jZWZzcGlOVHRCQlJ0a3dwd2ROSzhPNnhDXzdPY0o5NHVISXFoUV9tMXMxZnppMzhZd0VIeXprQWxqR1lOMHFXbzNremdGdkEzYjYwOVI1ajFoUk5oX09NVlRsUDdMWVNMOWR5ejZiWVE?oc=5",
@@ -113,23 +75,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 11
-  },
-  "35923a6e5409da21": {
-   "title": "OJK issues financial integrity rules for crypto industry - IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbDRXOTNKZlFTRnctMm84cUtZMmV5UVBlVnY2MENkNXcxdTBRRDJmdklCanNCbkEwekVsZGNHUFB4N2I3QXNhTG9qWHhhZ2JkZ2J6UU5NbGlraEp4NEw5Tl9HdEFFVlNGcjVpQlFvQ1VqS3ljTnczbXItSmMtcWYwUHRheFIxQWtuaW9vYkJrVzBWUEt3UFRHTHlLcENxZw?oc=5",
-   "summary": "OJK issues financial integrity rules for crypto industry IDNFinancials",
-   "published": 1797912000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797913273,
-   "id": "35923a6e5409da21",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f143a7fdf3e7ba73": {
    "title": "Gold holds near three-week low as traders eye US PCE for Fed rate cues - FXStreet",
@@ -219,23 +164,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e5b82b8deb554949": {
-   "title": "Binance Word of the Day 22 December 2026: Answer and Clues - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOFJSV3VxSGlYN1lmZ21wOVRIY1JPYWxsU3BESW02cEM5UDhoQ2JoLXdaTzZnUnhURWNiZHd0bTVJNEhEUEozUzZlNlVNS0FnRGhkZUdpd1U2b0JXdkJFN0pRejZEZ3hBal90NV9xYXgwV29VYm1UWlJ6ZEtHYmNjYWRPeEZwUnV1?oc=5",
-   "summary": "Binance Word of the Day 22 December 2026: Answer and Clues CoinGabbar",
-   "published": 1797912069,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797914473,
-   "id": "e5b82b8deb554949",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -8461,23 +8389,6 @@
    "words": [
     "delists"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9d6f35a2a8efd097": {
-   "title": "Reuters: Binance’s 2025 Pre-Tax Profit Was Twice Coinbase’s - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pSjRBS1o5c3RfU2NSczhWX2hwa1AxMzV5dG8tLUVTQTV6ZnREeVBkN0Y2cEtFeFRybF9iY3dzRVg3c0d2MEF6MlYxRTR5Q2ZfYTdnOGhhUjdsVWVxamd6bGEzZTEwT3IyYTlSQ0FYZ3NsNGswZnlocA?oc=5",
-   "summary": "Reuters: Binance’s 2025 Pre-Tax Profit Was Twice Coinbase’s Kriptofoni",
-   "published": 1797911700,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797939661,
-   "id": "9d6f35a2a8efd097",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -56178,7 +56089,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0ba3a1b983aa28f9": {
    "title": "1 BUILDER to BNB - Builder Trump to Binance Coin Live Exchange Rate - Bleap",
@@ -60371,6 +60282,149 @@
    "words": [
     "tariff"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51b0dd0e9764f1a2": {
+   "title": "Lean Ethereum: Roadmap, War Mode & ETF Outflows - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbDBObFBaNWhpd0sxcU15OWhGX1JJSkZzbExiMVJBaWo3T1dQaWhLRjdGTlJUcDZpaHNIeWx5VkVpRVdDb0ZvZk1OaF9zZEIyVHEwRkRUQVpKdE5oaWlWQll1YUoxQ3llOG8wU1NIQ19YMkNVNTZtUVJ6SHdSMTR6dnQzd1NTbm9sM0haQUpqeWJxdw?oc=5",
+   "summary": "Lean Ethereum: Roadmap, War Mode & ETF Outflows Briefs Finance",
+   "published": 1798083480,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798084892,
+   "id": "51b0dd0e9764f1a2",
+   "score": -0.947,
+   "words": [
+    "outflows",
+    "war"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f3b3c42067d99aa3": {
+   "title": "21Shares to Shut Down Dogecoin, Sui and Hyperliquid ETFs in January 2027 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlo5ODkzenRRNmtYUl9RTWNxRjBWVEduV2FZVU5jN29PNTRnMWJZd1NKTVVMbGsxUHktdG93Y2NWZ19XVkJWTk12eXk1d3dHeHlwU0RUXzI4QlA4eUd4ZW1wZmw5MlNRNmczbUI3UjRsUlZtZWo3YTBMUVRWb3NYa3lfTXRjU25mWTZ0N2dGUU8zMTdNRW12Ql9EOWI3cGJ0TXpCWXUybkVIREpodGt5Tw?oc=5",
+   "summary": "21Shares to Shut Down Dogecoin, Sui and Hyperliquid ETFs in January 2027 CryptoRank",
+   "published": 1798084100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798084892,
+   "id": "f3b3c42067d99aa3",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03b48a3dcf82bd4a": {
+   "title": "What $1,000 in Bitcoin, Ethereum, XRP or Dogecoin 5 Years Ago Is Worth Now - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLVlWU191bnRiU2VYV2QtVEppTkhfblVtSWJpQ3dSOVRudk9qWWFXd2tpUlhDMHlzN3hPclFOOXl1akNfRmpibjA4NEp0MEtmWFdLLTh1QXY5azhOSUFfTGlUWGtBM0xWcEg3Yi1xS0llWW1mRnctbGNYTzZHVm8yXzM5YW01TVVaTUxVLWlBWVk4N1pSTkVRZHVhRWlaT1JPZzNwN0UtVmJ3Z0hDakVMNVB6WTJFQVUxTmZISFozUFMxLURMN1VTSA?oc=5",
+   "summary": "What $1,000 in Bitcoin, Ethereum, XRP or Dogecoin 5 Years Ago Is Worth Now 24/7 Wall St.",
+   "published": 1798084620,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798084892,
+   "id": "03b48a3dcf82bd4a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c7035e50ec419095": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle for a decisive move - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVE94em1ZWVNkcHJ2QmpWZVdvTGJoZVJGRkJlb2htVXZVR3RlV0p4OXdXYTNfYjVTSTFtLW51SDNzM0tsVUNQTGhON3VKcGsxV2hyUE14aDU0TURWS0FXM2tiQzkwTUtTMzZqSktWSU95Zk16SVBhaERZZFFPeEJyWnFRdjRUbHFUNklkYi15SVpVTFV3cW14YnVubWl1VElSeXJZZDRJOEpRZjc2Nl9rVkl3VjhQZVBjZ0w3ZnNlNXZaN0NIc1p2NXFvaUdydHlRZUY0RWVEUGJBQQ?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle for a decisive move FXStreet",
+   "published": 1798083774,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798084892,
+   "id": "c7035e50ec419095",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ffeff255a40d41c": {
+   "title": "Top Altcoins Price Outlook: Ripple, Cardano, and Solana struggle to establish a clear direction - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMVh2OEdxWnRBSVRrTnZiUnl2T2VtdXRsZmtQY0hUdlFPbmFtNm9OZkdPTEFZWFZ4SWhzSTlLY1ZyRllqbDF6ME1UM3M3aGtpTnVFczZDWTZuYm9heFA5ZlRncmo0T2VGQm1TbTJtTVRnMVhCd1NaR2JOTVZuN3M5cjBJYV9GUFIxM004dkp2a2NWMlAxbzVqRHhjMzg3a0p2aXQ3M1ZOT2haal81NVZZcTYtc3hJNEx2OEg2dVdDc3NNeVFQNENnTmJsZUNHZk8wQTdMSUplUDU3cjhoaXBhUGpfdw?oc=5",
+   "summary": "Top Altcoins Price Outlook: Ripple, Cardano, and Solana struggle to establish a clear direction www.tmgm.com",
+   "published": 1798084052,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798084892,
+   "id": "3ffeff255a40d41c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5dd17bc3c4702bd": {
+   "title": "Altcoin spot ETFs: HYPE and ZEC draw inflows as others hold steady - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42VlZDZlRZd0x4dFVLZ0J6VHNKcGpZcldBZ05QYXE4MlJBVktQMlpvMGNZbm9jT1hEWFB6SVY1cFlQc1d5c0Y4U2h3ODlOeFZVc2RIdHdTMkE3QQ?oc=5",
+   "summary": "Altcoin spot ETFs: HYPE and ZEC draw inflows as others hold steady TOKENPOST",
+   "published": 1798083660,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798084892,
+   "id": "d5dd17bc3c4702bd",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04ec9d37d1d9699f": {
+   "title": "Bithumb to List Notcoin (NOT) in South Korea - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOazhSaGNpX2czaThwYTc2SlA2WmI5MTlLOWFlanpBWEFRTHd1cmNBajVmcV92UmhQcE9VU3VuOXE5R2k5WFRCSnRic0xhX05URVpFa2xhSHZYd1NKemhkTFRRckowdWlfc0EwMGFDTUdtS1BpaXpOcmh6SHdXRXc1UXZwV3htdEsx?oc=5",
+   "summary": "Bithumb to List Notcoin (NOT) in South Korea Koin Bülteni",
+   "published": 1798077517,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798084892,
+   "id": "04ec9d37d1d9699f",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
