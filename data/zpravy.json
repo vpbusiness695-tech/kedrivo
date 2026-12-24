@@ -1,99 +1,5 @@
 {
  "articles": {
-  "85b81e002e062205": {
-   "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
-   "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
-   "summary": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
-   "published": 1797963660,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797964289,
-   "id": "85b81e002e062205",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2c546d803e49b630": {
-   "title": "Coinbase moves Bitcoin cold wallets to single-use keys - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vRXNZRklmYlBITEhmN3FJck1RUExTbVdTc2NUeFllTV93QVYxcHFTRFhxc2JaV3UzOHM4NmxGR0dsUmdUUHVjR3VJaGl3aHJibXM3bXdrVEpfMmJHM3J2cnd5OHM?oc=5",
-   "summary": "Coinbase moves Bitcoin cold wallets to single-use keys Crypto News",
-   "published": 1797963650,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797964872,
-   "id": "2c546d803e49b630",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "835b052fbc513552": {
-   "title": "Bitcoin puts would keep a $738 million edge ahead of $12B Christmas options expiry - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zOGlGWno5N0M0UnRHMk5ZTjVnMzJhOTEyZ0F0eFVMcDNpVzRzdG5iMlppYmpQY0ZRamtqLTBuRFdMMzRVRnVKUndHZjd5cDRrWkNIT3QtVzg?oc=5",
-   "summary": "Bitcoin puts would keep a $738 million edge ahead of $12B Christmas options expiry Cryptonews.net",
-   "published": 1797963818,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797964872,
-   "id": "835b052fbc513552",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "91fab57479620a74": {
-   "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5",
-   "summary": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street Nasdaq",
-   "published": 1797963840,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797964872,
-   "id": "91fab57479620a74",
-   "score": -0.96,
-   "words": [
-    "drops",
-    "plunges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "49ffad460a844d64": {
-   "title": "Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN1VDUFFDNkdDaHhMS2htZXY5cmFZVjlJbnR6cW5GbWtxbGFUOUt5dkZ2SFluV09mMk9XcGtwbjI4cU5ZMGVmUnFYSl96bHlfa2VYaFc1OTVWcDZ4Yk82N3REMHJ5NGdNTFdSd01BdWRzSnMxY2ItbGt0VERpNlFOSG05d0liOFZKV3V1bXE1RHk1VEpkMW9oVTdjaDdhb0IxMm1IZ0ZhZjlXQXJ0dDZFMUMxU3lGejlQcVBLR0pBblZRTnlkc2pWbXZheWFIeUlBaDhZMEZsSXRGaG1iQ1Vfa09PcUNEVVcxSkE?oc=5",
-   "summary": "Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight Yahoo Finance",
-   "published": 1797964024,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797964872,
-   "id": "49ffad460a844d64",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6349bc7e4fac66b1": {
    "title": "XRP Price Prediction: Is $0.72 Next After Two Failed Runs at $0.80?",
    "link": "https://bitcoinist.com/xrp-price-prediction-072-080/",
@@ -215,28 +121,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "9025bbac1d47803c": {
-   "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd1R5bTRVc2hOQUxMZTJsUmVRTWRHeUlCRWg4T3pZTjRER0JJTnY4ejM0VFRFaU92T3l0V2lQcnZKV2c4djg0cm1vbFpETkVXN0VTaEluVDBBeGhwY3BJZHpzcFdjbThXcGhLRXFidFFURFV6SEVreFpLci1Sb2RhN3RwWVQ0X2tOTXNKRTVVNE4xWW44NTkyNTNmeDhqQWVKZDY4MXJNN0xUT05jZEkwejI4amtLb1QtVHdRQndLSnRiRWgwM1UyMnpQbGp4S0txci1abFdreDNmXzc0bzlaTGpqZGdaN1JGRWlXb2g1NA?oc=5",
-   "summary": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? The Globe and Mail",
-   "published": 1797963931,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797966104,
-   "id": "9025bbac1d47803c",
-   "score": 0.635,
-   "words": [
-    "adoption"
-   ],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "86092d3b3e17a129": {
    "title": "EMURGO and Yoroi exit Cardano, putting ADA rewards on hold - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UaHc0bWpSdm9ZUzNITDMwTENCNnl5Qm91NzRnSVd4dXRqcHVHakV3NXQtU1N1TjlWS1JUQlk0eVd5WWNBay0wekpZNVVvT1JaYlJra01qOENSRW0wR3c5ejVzUDJCWDZReWs5RTA1VnpCNGJz?oc=5",
@@ -273,25 +157,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "35794ffd4f8a989c": {
-   "title": "Why did Nvidia stock crash today after S&P downgrade? Will Trump's decision on the US China chip export bi - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQRUV1VVJCYUo1UjhreTJwY2FEM3FpWWZqVHFSMEFMUEdId0xqNmdUYW1UODVSUFhoemo2NkVIaW5waHJMY2VvSG5EWkVNY29JbHhySWFSZUc0OWIyT2FoTHhlTUx5MkY2b0luU2J4YXNhaURDbjhkYmdsaWFtUDhXQnpMYUt3RTFRY1BDVURLRVNzLVFZQi1FV1BCSWhxMXVLRHhjM2Y3VEU5NkEyVktwbk9aNTgtQ1RDLVVDU3hxWHhIMVVQQURpYzVveXJ5dFZuN2taN3FwazZTU3lsUVRxbm0tZFRjaEZ0eTJFZVpfRTBjc1MxWU5IM2Nid3hRVUEtNEVpVVVDb2dvbi1zdTgyWWg1WUZaSW9xdm90SEszLVJDdmZGeTZyTGEwNm3SAbICQVVfeXFMTmZnN3pmS1NmWTVaWVJNUmtlNnFUb1RJeVgycDZLR1hWVlhPTnhDR0N5THd5b1F1Si13MzBTVDZ3Y1YzLVRpaEFsWkhLS3BQQldHcWluei1yalN0R0V1bFVadXBPNXVZSXdmY3pfc3FuRGkxMWk2dG1OOWdtVVFBNFdkamZoTnBRdDlaUU9pNnlkNmN0bXBiQXkyQ0p5OWxyN2pyaUhjWWJ3UzdPSmpyNGhpU1d5VUFOZXAyQXV3S0k5dmo5TW54ZVVubFdKNTVOUmRSOURLT3o1SS11Q05DSzVVVWhoZlZoY1BOeE9lMzBXQl9kODFrWHZVaVBtTEJBYnBuU3BWbzlQYjRQczEyRm43RHU0bzFhb1NCRllXMUhHLWVqVDhPYXV5bnk1Q0ZxR0tB?oc=5",
-   "summary": "Why did Nvidia stock crash today after S&P downgrade? Will Trump's decision on the US China chip export bi The Economic Times",
-   "published": 1797964081,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797966104,
-   "id": "35794ffd4f8a989c",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "b3d4fe270de0ad83": {
@@ -650,28 +515,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "de8e4e1c4c985e46": {
-   "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM3hXNjQ2UG01Nkp0UkZBWDdPekxrcHhFaVl6R0RMZ2pJV0tnbDBWVHpYQ0RNMGZnVVExUlZpVlN6WEFKVmpNamRyN0laWDRaRW1LQ0M5V1J5Q3U3STM4UmRXQkdDdGNpeDlsMWtoOTBaamN2OXgteEQ5b3BFYlVHNzdqV2dQTFZrQmJkenJ4R1lWcVV3cXMySGc5V0lJOEQ2NmE0SEpnanpMdUVPajBtZTFoSl9ad2ExMVdKZnhuLXlCWXd4OGZGQ3ZoLW9nSGNGTFV1QjQwc3RtZlZMRXU4MkNKbzgzbXNaUXFDbWJQYw?oc=5",
-   "summary": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? The Globe and Mail",
-   "published": 1797964052,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797967889,
-   "id": "de8e4e1c4c985e46",
-   "score": 0.635,
-   "words": [
-    "adoption"
-   ],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "e1b89e0d71bf390c": {
    "title": "Fed raises rates again under Warsh after cuts, war and inflation - qz.com",
@@ -6185,26 +6028,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "026b400de84dcfa3": {
-   "title": "Hedera vs. Stellar: Which Benefits More From Institutional Adoption? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSjdxX1d3MnRtbk5PQUhkZk5CejRVOG01QVZhS1JucHAwX29TZ0xNSGdCQ0JJN3NqeWpYWTllT3FOVXdRNW1oQXU5cEN4R2pzVm84RFp1UkY0TTZJcE0xUnJsalgyYmdib0o0ZGd6NThzUm5MaDNXSFhlWVJPREtlRl8tTlFSZTZfc0xmTXNPN3c0WjBOTE41ck1KaUNJUG5SMWVXb3JlZXRCUTU5LThiQm1EOFAzQ2g1TENCSjZ6OFZyTlI1cE5GdjU0Sl9BX2VPblVrendONHgyNndtX3Jjb25sdU5YMHA4ekhuNWxVSXo?oc=5",
-   "summary": "Hedera vs. Stellar: Which Benefits More From Institutional Adoption? 24/7 Wall St.",
-   "published": 1797964260,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797990065,
-   "id": "026b400de84dcfa3",
-   "score": 0.809,
-   "words": [
-    "adoption",
-    "institutional"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "91f6f5638444812f": {
    "title": "CFTC Prepares Crypto Perpetual Futures Rules to Bring Trading Back to US - TOKENPOST",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWUNlTE9DdXpfTnotQ2RFeEw2UUNFV0ZqeEFubWFVOUtjd0NINVFSZko1ZHZ0OVZHN0RvdWlyLVVyVlhsQ3NUc2NyRzg2SkRCajluWXFMQUlZYnc?oc=5",
@@ -9798,26 +9621,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6adca993d0bdbc79": {
-   "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM01ZZHpmWUJEd3psOUZqNXlLWFR4VmRjUHcxTGRTTG9JWjhfSlJfYTBtM01IZG1VdWdZWHIxRTBRdDNZZU9WTmkxdXZIMFcxRzhFWEs2Uk1YNVBoT2s4Uy1FWDJUVTlHZHNLRDJDUjRuWm1HUXROOXJSd1VWcm9ESnB1d2RCRkJ1eXAzTExyeExHUTNwa1E?oc=5",
-   "summary": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street Yahoo Finance",
-   "published": 1797963843,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798008074,
-   "id": "6adca993d0bdbc79",
-   "score": -0.96,
-   "words": [
-    "drops",
-    "plunges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "39ba44f9ef380ebe": {
    "title": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan - CoinDesk",
@@ -34662,7 +34465,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "43c94b53e99390f2": {
    "title": "1 OIAIAIIAI to XRP - OIAIAIIAI to Ripple Live Exchange Rate - Bleap",
@@ -40470,7 +40273,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5ffc0703d1d1fd4e": {
    "title": "Gold heads for weekly dip as Fed rate-hike bets weigh - TradingView",
@@ -43642,7 +43445,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d834d7e0fb6efd71": {
    "title": "1 NATGEO to BNB - NatGeo Trenches to Binance Coin Live Exchange Rate - Bleap",
@@ -44318,7 +44121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4e1ade310e58aa12": {
    "title": "1 QUALITY to BNB - qualitycoin to Binance Coin Live Exchange Rate - Bleap",
@@ -44971,7 +44774,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c2d7ac6ad939770d": {
    "title": "1 TA to XRP - Trump Accounts to Ripple Live Exchange Rate - Bleap",
@@ -44990,7 +44793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "27340569f13201ff": {
    "title": "1 XRP to CHRISTMAS - Ripple to Christmas Is Coming Live Exchange Rate - Bleap",
@@ -45009,7 +44812,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "e21e37a8f49cbd6d": {
    "title": "1 PORTAL to XRP - Portal to Ripple Live Exchange Rate - Bleap",
@@ -45047,7 +44850,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "529214bef04e9d25": {
    "title": "1 C2 to XRP - 赵短鹏 to Ripple Live Exchange Rate - Bleap",
@@ -45066,7 +44869,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "65149fb49ed25c00": {
    "title": "1 STAN to XRP - stan to Ripple Live Exchange Rate - Bleap",
@@ -45085,7 +44888,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "7a02c4cc61ab8b86": {
    "title": "1 ELIJAH to BNB - Justice For Elijah to Binance Coin Live Exchange Rate - Bleap",
@@ -45411,7 +45214,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "f2121c6fd2dffed9": {
    "title": "1 QI to BNB - Quantum Inu to Binance Coin Live Exchange Rate - Bleap",
@@ -45888,7 +45691,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "9289c10e49541c75": {
    "title": "XRP Price Prediction 2027: Can XRP Recover to $1.50 After a 59% Decline? - Cryptonews.net",
@@ -46262,7 +46065,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "27a126fa3c2b2526": {
    "title": "1 USDT to MONKEY - Tether to MonkeyCoin Live Exchange Rate - Bleap",
@@ -46644,7 +46447,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "e72c93a7e848fb45": {
    "title": "1 BNB to LADDER - Binance Coin to Ladder Live Exchange Rate - Bleap",
@@ -46663,7 +46466,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "af02b8c0fb3f6c2a": {
    "title": "Dogecoin Cash Inc. Market Cap – OTC:DOGP - TradingView",
@@ -47755,7 +47558,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -47974,7 +47777,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "50a28bd7aa9bb294": {
    "title": "Coinbase 2027 Outlook Sees ETF Demand Return After a Hard Year - CoinGabbar",
@@ -48998,7 +48801,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "e7916494ff0b7d6a": {
    "title": "1 DISASTRA to BNB - disastra to Binance Coin Live Exchange Rate - Bleap",
@@ -50306,7 +50109,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7e636c8546f2fd41": {
    "title": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China - AOL.com",
@@ -50871,7 +50674,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "e978a0550f036823": {
    "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - Yahoo Finance",
@@ -52925,7 +52728,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "96ec7f6668e89708": {
    "title": "Binance retail traders trim Bitcoin longs as price climbs to $48,299 - Cryptonews.net",
@@ -54173,7 +53976,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3d005faa4e262830": {
    "title": "Crypto: Cardano reaches a historic milestone before 2027 - Cointribune",
@@ -55385,7 +55188,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "68937c7dfbe38c85": {
    "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TradingView",
@@ -55731,7 +55534,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8a575fc2430bdba2": {
    "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
@@ -55937,7 +55740,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3f246ddc0aebd390": {
    "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
@@ -56034,7 +55837,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c29bbb225758d955": {
    "title": "XRP price at Dec 24, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
@@ -56154,7 +55957,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "531122feb3813463": {
    "title": "Commodity Tokens Hit $7.2 Billion, With One Energy Token Driving Two-Thirds of Growth - Koin Bülteni",
@@ -56212,6 +56015,138 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "2cabb281d23253c1": {
+   "title": "Monero Price Surges 11% Toward the $390 Wall That Stopped XMR Twice",
+   "link": "https://bitcoinist.com/monero-price-rebound-xmr-392/",
+   "summary": "Monero bounced 11% from below $350. On two recent runs to $390, XMR failed to close a single hour above that price.",
+   "published": 1798136589,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798137085,
+   "id": "2cabb281d23253c1",
+   "score": 0.664,
+   "words": [
+    "surges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c639e95d2e9f693": {
+   "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+   "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+   "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+   "published": 1798136640,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798137085,
+   "id": "9c639e95d2e9f693",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b88220437cd9398": {
+   "title": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFE5QWx4cGF2OWNkMEtJbTE3Z2JzamRISFBjNVJfLWtKU1k5VEo1UjZxbXozNjJXMVJvczdRUjJDNlFYNG1zbDdUUTFQMGJlYW5XRGNzUEhrRWFySTRzbkpIZ0pXQ1BCYUIzdWotU1Q1SmJnc0hGNk5tSk9TT1NfaEJsdG1VdEdEdEs3WDJlS0RDTG5jaEdfa210TnZFdTVv?oc=5",
+   "summary": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success? Yahoo Finance",
+   "published": 1798135873,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798137085,
+   "id": "4b88220437cd9398",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "148ded1987e1d6f7": {
+   "title": "1 XRP to HUMANSO - Ripple to human social Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MY0VaRWJibFZMWmhqY09jYXJEZFhRVUxjUEFLSkRFejhoRGR3MWRET3BVTG01WFYwV3hVcnoxZlV4R2RxRHZ2YS1XNTVIaVFJdmk1RWt1WUxwbnk1bXBV?oc=5",
+   "summary": "1 XRP to HUMANSO - Ripple to human social Live Exchange Rate Bleap",
+   "published": 1798107807,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798137085,
+   "id": "148ded1987e1d6f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "f785edd526f7edfd": {
+   "title": "Citadel Securities sues SEC over scrapping stock market’s best price rule - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YalUxRVRoOUt3RGNCdEpTVWxKS1JPSlNuUXRrQ3VLcGd5Y25BaGdrS0xnaElyQmR2eDNpTjZvcVp4NzlpWkg5QlJlMk94dUxvMzAyMmhNcVJLcDJDYWtDMWFNRUVBS1l6VWdUSXE5YWxIUVZXWXNDcHJUbw?oc=5",
+   "summary": "Citadel Securities sues SEC over scrapping stock market’s best price rule Crypto Briefing",
+   "published": 1798124445,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798137085,
+   "id": "f785edd526f7edfd",
+   "score": -0.809,
+   "words": [
+    "sues"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d1078308f04a0f1c": {
+   "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX1Q4YlRCTW83bm11WE5JYU93NnVmdE5MUHJMTHdaS0RKWHUwXzZNcTQ5Tnd4a1p2Y0ZlYVdKalYtUTI1aXVwWjlVT3oxc0RrbnNqR0F3SFZURVRSNGtCU0Yyc1BLb3M0ckx4VFdxU05ZRTl6dlBpSVphRTl6UnQ3QTAtYWlzTjA3UTFYX3EyUmlyMnpoTlpKeDU3dWtKTW1qUXBHVEV5Z29vdXkxcklfZmJoR2tycTh0UXVLZGNDQlNvTnhtakwzWDBGMnBRalZLRW5weDNMZi1kcmQ1UmkwX2RzRlQ5Zw?oc=5",
+   "summary": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? The Globe and Mail",
+   "published": 1798135592,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798137085,
+   "id": "d1078308f04a0f1c",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "83c570fb424f4977": {
+   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZVJ3b3VVNWJoQ1lpdndwaWRlY2czUnhlNUt6VGhfdThfTDBwY0hpakg5MXAxM0l1NDNKN1p6bW9HbFBrVktFU0N4eExMaUVKaUxUWnBNQTEwU3FYb2R5c2N1WXV0WGd3OWhzbHg5ZTFWTzBQdWhGUkRnUHRPUHc2V1NfSmcxQ0ROZ09lSGw2S3laNlhTZWtFLXhFRTlUMm96eUlxUzdrdjFjRXdjSXFXbg?oc=5",
+   "summary": "Gold heads for third straight weekly loss on Fed rate hike concerns Kitco",
+   "published": 1798128455,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798137085,
+   "id": "83c570fb424f4977",
+   "score": -0.929,
+   "words": [
+    "loss",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 4
   }
  }
 }
