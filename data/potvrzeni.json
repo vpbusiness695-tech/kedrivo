@@ -26,7 +26,12 @@
    "since": 1798131694,
    "until": 1798138894,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     116
+    ]
+   ]
   },
   "LTC-long": {
    "coin": "LTC",

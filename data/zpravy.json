@@ -1,24 +1,5 @@
 {
  "articles": {
-  "9f5e277a2fd0da1e": {
-   "title": "Bybit extends KuCoin transfer restrictions beyond the EU",
-   "link": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/",
-   "summary": "Bybit has restricted transfers to and from KuCoin on its global platform, extending the impact of European Union sanctions to customers outside the bloc. Binance, OKX, Hyperliquid and SwissBorg have also introduced restrictions involving KuCoin since the EU included its global operator in the latest sanctions package against Russia. The rules vary by platform. According… Read the full story on Cry",
-   "published": 1797962414,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797962496,
-   "id": "9f5e277a2fd0da1e",
-   "score": -0.38,
-   "words": [
-    "sanctions"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ffe4f22d772e3f16": {
    "title": "What ‘Trump accounts’ can teach children about investing",
    "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
@@ -33,65 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "93d375df65bdf161": {
-   "title": "Jim Cramer makes surprising call on a Bitcoin miner with barely any Bitcoin - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSlhuY05GTWdKdHZKX21wb0U0Z0d3MDdPZTlqZ0tld1JPZ3RqZTYyektRZTJBSVhTTXRWekVMSGxuQms1Q2tPTDR2Zm10SmpjWEhWS1NnczhzeF90YWx2R0VQa1ROc2ZBb252ZS15VGpud2Jhckp6RXZxalI5VEYwak56cy1sVEVhcVluX2FCZVJxMUVybEZKWVFSLXBJdw?oc=5",
-   "summary": "Jim Cramer makes surprising call on a Bitcoin miner with barely any Bitcoin Yahoo Finance",
-   "published": 1797962400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797963067,
-   "id": "93d375df65bdf161",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "391200ebe0e4b14e": {
-   "title": "Bitcoin SV: Project plans to release an open-source post-quantum wallet - By 31 Mar 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVTh3M2YySy1JRXFYdjVRWHNqdEFqd0dGcW1tOU9HblNQNy01SWMzZGtEZklRQW5IdlY4ZlIybHdjWUJsbE1KUWFDdXp3ZmhJOFEtVThYSk5zWFFrU0xYcmR4UTVYRzhGaDd2Yk1xNXBJVU0xeFBCSlpYZFJJdUhHQUxPd3VmZXo0Y1QxNU9JOTJTcUVWcnhEWVpZQ2lPMnVVVnBVWFMxWi0xbEFHRWJqX2pFTkN2OS1qNlRNSHQ5T2hGMzJSUktPNmRYX3hnM0VjWVJCQk13MnpwQVRNWXM2cTN3dw?oc=5",
-   "summary": "Bitcoin SV: Project plans to release an open-source post-quantum wallet - By 31 Mar 2027 TradingView",
-   "published": 1797962450,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797963067,
-   "id": "391200ebe0e4b14e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "39dff5a3cea0c791": {
-   "title": "Cardano Foundation’s 25 Million ADA Funding Proposal Fails to Secure Approval - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFFzMWF4YWprREJwS3NqNkYtekNtcEJBR25uRTEySHFwU2RmY0V2ME80QnVwTWoxUEhWczc3UUlLejBxeVpaUXNYLW5BbXlzZnM0Ulp6YTZCTG81R1JJOUxndHRGZ09yU0tzcFR3aG8yWmhpaVl3UHFQUUM4MDBDNWJYSVNRQ3c?oc=5",
-   "summary": "Cardano Foundation’s 25 Million ADA Funding Proposal Fails to Secure Approval Kriptofoni",
-   "published": 1797962100,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797963067,
-   "id": "39dff5a3cea0c791",
-   "score": -0.482,
-   "words": [
-    "approval"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -116,25 +38,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "f46b9e33f67888d1": {
-   "title": "Can XRP Reclaim $1? It’ll Hinge On Point-Of-Control - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9USkRBX0YzUnQ0S1FoMFdKYjhUZnhlLTFid1BIdkVtQXJDWnR1SVN0S1BELS1fUDNtVElEZ0VqZ3BxYnhYWXE5SVlYZktURTZsTmtyY18wWmtpd1NQTEJjVGhTbFBtVUxNRGdBQkxXUTc5ZGxGUXAwNTNKbw?oc=5",
-   "summary": "Can XRP Reclaim $1? It’ll Hinge On Point-Of-Control DailyCoin",
-   "published": 1797962220,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797963067,
-   "id": "f46b9e33f67888d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b514ba0afaf307e4": {
    "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - The Motley Fool",
@@ -297,25 +200,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c3e45ec41bf906a7": {
-   "title": "Glassnode: Bitcoin Settles Into $41K-$51K Holiday Range - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KN3o2cUxNVVJoUGp6NlVnXzRSd0VBUDFRWGprRlhhWWhxeGRfQ2xWc2pEckczX1FMZFVLcnRaQkhqTXR6ZlFBQUxDT1NENTM3djgzR2NEanZnZndYVVBpWlZKS2c?oc=5",
-   "summary": "Glassnode: Bitcoin Settles Into $41K-$51K Holiday Range Bitbo",
-   "published": 1797962400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797964872,
-   "id": "c3e45ec41bf906a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -793,25 +677,6 @@
    "kind": "krypto",
    "first_seen": 1797967274,
    "id": "1d33c96163e10aec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f15292a2c08fa857": {
-   "title": "Ethereum ETFs Attract Fresh Money for 3 Straight Days: Why Experts Aren’t Convinced Yet - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZXhFY1U2RzVqOGpMM182YnJmcUJGblVoOE5lVlE0WTZiUmNpTjh1Y3JNRzhvMTZaSFB5QmMxSEJfRkdiMjBuX2QtRnA2bk90RlBEdDgtUHNBeGlrQ0tReGxqSDNLMnktaFNxam90NVFPdmw2QnZxS1IxTEdTT0VHTEs3dV9XYWtFdUhOaHo0WW1zUzhvSk5PejhIbHBHRGszUkNST01EbTNnUkFBVWJlZUgyWmJHTldsRzE1Und4Y3NzbnlDVERHeEpIQjJLQ2ZVWXhidHJySTVRNDY4TWc?oc=5",
-   "summary": "Ethereum ETFs Attract Fresh Money for 3 Straight Days: Why Experts Aren’t Convinced Yet TradingView",
-   "published": 1797961979,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797967274,
-   "id": "f15292a2c08fa857",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -1352,25 +1217,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6754a52ed5c7c5aa": {
-   "title": "US insurers add bitcoin, active fund exposure to FIAs - Structured Retail Products",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNi14anpVRC1uYU1Kd2UxQnBkRXhOeVo1dGFXclVSaGNXUzk1c0gyU3E4VHJXTF9nV0RvdnhoMWxjbXFVLUhIbTNkblNKdDRKSm04OWpZdFB5U0swZktBM3A4bEp1TW9TX3ljNTdqLUNZQ0VBeURqY0lDS2tKb2MxUUF2eXZhOFAwVTdKUmEtVG0xTXNQUUo5aTZqMm1mZkpCaU5rQ0JKYmpsaV9J?oc=5",
-   "summary": "US insurers add bitcoin, active fund exposure to FIAs Structured Retail Products",
-   "published": 1797961936,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797969708,
-   "id": "6754a52ed5c7c5aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "792fb02b480306e9": {
    "title": "Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes - FXEmpire",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeU1tdGd4SXgtMEpQOWJ3aG43RVBrWGlPQ3Y5U2NiZGZYalNhWWhRM1N1M2V4dHRwdzFLeGFVNTJoQ1hIOXhadldmd0lDbjd1ZnpZNldYSXQyMlVKV0hVcGpYc0xVeXRXSTl0UG90N2JSd0tXMFRBNnJVVDBfZnNNZnBsT1hrVTVEVThMSmdoT0d0MjE2TGI4ei1aQWxETzFkXzFxLWJ1MFhfT1VCbDgzUlJDang4WHM5SDFXZGpDYVp1a1dNalhucUcxbzhjZF9YWHFJ?oc=5",
@@ -1593,25 +1439,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "193d1b3e14c18c64": {
-   "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMV9URW5RdV8xUHliWldKYXpBQ1ZYT1lfd296dVBUZHUyeUdsUFN2ODhjS0tIMkh2N2pFY3JVUUh2Sk9oS3phdFhfZDNydHdESS1naERnYUNXaUpSSWp1a3ROb3FuMDlBWk1ESVJ5TDUwRXlvMVBFSnZ4R2pHVUM4bVhnaGM0TFdzZGVIQS16VjVINncyeEpZazBfWkFHNl8zWUk3TW0ySGhHdlowYjlfUFpaSQ?oc=5",
-   "summary": "Nvidia stock extends losses as S&P cuts chip giant's credit rating Yahoo Finance Singapore",
-   "published": 1797961890,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797970272,
-   "id": "193d1b3e14c18c64",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "00312c43c51dd4bb": {
    "title": "Is Nvidia Stock A Buy Right Now? - Yahoo Finance",
@@ -1971,25 +1798,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4c14888ef4300127": {
-   "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
-   "summary": "Nvidia stock extends losses as S&P cuts chip giant's credit rating Yahoo Finance",
-   "published": 1797961890,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797972069,
-   "id": "4c14888ef4300127",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "e3038ccab53d9bb5": {
    "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Motley Fool",
@@ -4364,25 +4172,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "80f25ebbdfe0c1ac": {
-   "title": "Dogecoin price on Dec 22, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEctbTFjLXlndC1hN1BJOE90ckxNWUY4RUw5Vjh4Mk91SlVESk1Fa0dHS0UxZ0Nzc09oc3lqdlJLd3ZCNWxYZ1FJTVk1YVJxQTUzNW4wSTh1UGJ3c0xoM3JkTTFUcWxMMTRtdzJiS21CTnJiRzhYSWdDNjEtUGhlbXlXd2IzeWV0bm5ORkZzU0RqSnVpd1p0Z1puTG1KY0VIZWpkc09IOEdoZmdUMzNMQ1VSSFA?oc=5",
-   "summary": "Dogecoin price on Dec 22, 2026 at 1pm EST Crypto Prediction Market Robinhood",
-   "published": 1797962400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797978687,
-   "id": "80f25ebbdfe0c1ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 15
   },
   "725399d65a78ea0e": {
    "title": "Dogecoin Ranks 13th Among Crypto Assets by Market Capitalization - www.tokenpost.com",
@@ -55875,7 +55664,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "68937c7dfbe38c85": {
    "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TradingView",
@@ -56086,6 +55875,142 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "55c5ae97c2632ed9": {
+   "title": "Algorand Tests More Quantum-Resistant Transaction Signatures",
+   "link": "https://thedefiant.io/news/blockchains/algorand-tests-more-quantum-resistant-transaction-signatures",
+   "summary": "FNet supports nine native signing methods for single-signer accounts, compared with two on mainnet. An upgrade would let holders switch without moving funds.",
+   "published": 1798134960,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798135299,
+   "id": "55c5ae97c2632ed9",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b6cf2d489b2765ac": {
+   "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+   "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+   "summary": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
+   "published": 1798135140,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798135299,
+   "id": "b6cf2d489b2765ac",
+   "score": 0.0,
+   "words": [
+    "drops",
+    "easing"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89e842554fcad28f": {
+   "title": "Mortgage rates inch higher, offering no help for home buyers limping into 2027",
+   "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+   "summary": "Rates have been stuck in a narrow range and above 7% for several months.",
+   "published": 1798134780,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798135299,
+   "id": "89e842554fcad28f",
+   "score": 0.149,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "731be5a56477d041": {
+   "title": "Bitcoin on track to end year significantly lower - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONm5IN2JEZVlUaF9MUWpQcmotanQyRXdLVVRUazdmUW5reFNQUmNYeUNfeGtpa0t2OHJKbXZNTnRKSHRKMUZrTjNOZjRoTmQzbU93SjFFaWZ3S2pqTnlFbjhlMGN3M29NWFo1TU1hU2IwVlNWNnctdWU5Ul8yV0ZHeV9yRFk3M2FxdlpUNmJteFdEWURpSmlIdnlZUkprZw?oc=5",
+   "summary": "Bitcoin on track to end year significantly lower CNBC",
+   "published": 1798134322,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798135299,
+   "id": "731be5a56477d041",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03ad3df66b9ce1d1": {
+   "title": "Quantum Fears Push Bitcoin Below $41K; Anthropic Lift - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPblRnVVRWNjAxaTUzR0cyVDBPdE81UDRWakg5V1ZuUDdMMWlNY011eEwzTjhHWklqUXpYNDNiV0xEZFpFLWIyMU0tSmhfZldFZDRQQWV1cDF2NWl5bGYzSWJuRXludUF0M0ZKZ3RoeG9VYkN0b0FkeHg3b2Q5ZGtCX1ZVaVlITmtSM3NNMXo0cUw2Zw?oc=5",
+   "summary": "Quantum Fears Push Bitcoin Below $41K; Anthropic Lift Briefs Finance",
+   "published": 1798134180,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798135299,
+   "id": "03ad3df66b9ce1d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "073ea7823ed1a1b1": {
+   "title": "About 1.6M staked ETH worth $2.34B sits in exit queue, CryptoQuant says - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02X0RSNWcxazluRDhYTFRtMVV1YVVSXzFhNlZhellaR2dWYUV2VFp5Y0NrV0Fadll3ZlAzR3NZeFpSY0JBNkdBWjBuOTFOeFVHUkhiblB0SFIwQQ?oc=5",
+   "summary": "About 1.6M staked ETH worth $2.34B sits in exit queue, CryptoQuant says Cryptonews.net",
+   "published": 1798135208,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798135299,
+   "id": "073ea7823ed1a1b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "076fa30dd41bdfa0": {
+   "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczhOajdJVDhrcjFDdHJKMVQ3RWJYa3U4NVV6YWRRWGRiakY5M0xhSUs1YWhOVWk2M1dvRnc2eW8xZ2FtU19QaW1IRHBlYzNCMWp2TmlxOFRSeEM4TlVlVFNLbGR1RFpQRnV4SVVmZ3VaZnRSRjlLLVlZREFvLVB6Ym1wV19ETW5CeE4xZTlTOXpfS0RMQmRlM2hIMA?oc=5",
+   "summary": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? Yahoo Finance",
+   "published": 1798134302,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798135299,
+   "id": "076fa30dd41bdfa0",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }

@@ -16,15 +16,15 @@
    "risk_usd": 39.17,
    "notional": 3462.83,
    "entry_ts": 1798127465,
-   "checked": 1798134665,
+   "checked": 1798135299,
    "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One C“; sentiment DOGE +0,05 (15 zpráv za 24 h); trend: cena 0,0507 $ nad 50h průměrem 0,0497 $; RSI 14: 68",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -9.39,
-   "last_price": 0.05064,
+   "unrealized": -22.36,
+   "last_price": 0.05045,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 19.59,
    "notional": 1558.85,
    "entry_ts": 1798134066,
-   "checked": 1798134665,
+   "checked": 1798135299,
    "reason": "„Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? - 24/7 Wal“; sentiment XRP +0,09 (22 zpráv za 24 h); trend: cena 0,8112 $ nad 50h průměrem 0,7834 $; RSI 14: 67",
    "quality": 89,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 9.17,
-   "last_price": 0.8165,
+   "unrealized": 7.83,
+   "last_price": 0.8158,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -8037,14 +8037,14 @@
   ],
   [
    1798134066,
-   1958.31
+   1944.0
   ]
  ],
  "next_id": 103,
  "streak_reset": 1798035900,
  "pause_until": 1798122300,
  "equity_last": [
-  1798134665,
-  1958.31
+  1798135299,
+  1944.0
  ]
 }
