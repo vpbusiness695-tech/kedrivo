@@ -1,64 +1,5 @@
 {
  "articles": {
-  "86092d3b3e17a129": {
-   "title": "EMURGO and Yoroi exit Cardano, putting ADA rewards on hold - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UaHc0bWpSdm9ZUzNITDMwTENCNnl5Qm91NzRnSVd4dXRqcHVHakV3NXQtU1N1TjlWS1JUQlk0eVd5WWNBay0wekpZNVVvT1JaYlJra01qOENSRW0wR3c5ejVzUDJCWDZReWs5RTA1VnpCNGJz?oc=5",
-   "summary": "EMURGO and Yoroi exit Cardano, putting ADA rewards on hold Crypto News",
-   "published": 1797965586,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797966104,
-   "id": "86092d3b3e17a129",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f67bca651cf9f4e": {
-   "title": "Five of the Best-Performing Crypto Stocks of 2026",
-   "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-   "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
-   "published": 1797966062,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1797966665,
-   "id": "1f67bca651cf9f4e",
-   "score": 0.197,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aa123315d8e1f449": {
-   "title": "A recruiter asked an AI decoy for $50. The crypto wallets took in over $320,000",
-   "link": "https://cryptoslate.com/a-recruiter-asked-an-ai-decoy-for-50-the-crypto-wallets-took-in-over-320000/",
-   "summary": "One suspected job scam gave blockchain analysts a trail to wallets that received more than $320,000 over three days in December 2025. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797966054,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797966665,
-   "id": "aa123315d8e1f449",
-   "score": -0.422,
-   "words": [
-    "scam"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "42d01265ac16067c": {
    "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
    "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -92,25 +33,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1d33c96163e10aec": {
-   "title": "Bitmine may be done buying ethereum after reaching 5% goal - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFByalpMTVo0dTFyekY5VVE5T0lJSW1KMEVwMVFXa2FXMlNWWmhaaURFR3p1bGJldlZEZnVhek9KR3RrdU4zeHltZHdkRmZFQzBueDAwS2VIMTFReEdVTDV4R2Vyd2E5c01DeVdiUV92a1R5NGgyMGpOMFVzZTZDVkNaRnVidw?oc=5",
-   "summary": "Bitmine may be done buying ethereum after reaching 5% goal Yahoo Finance",
-   "published": 1797966000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797967274,
-   "id": "1d33c96163e10aec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -206,23 +128,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "54cf57237aac4814": {
-   "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna (SP500) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVhvRUtmQjVENmxkbmxfWW5MaHBfWE9tcVJWTmNVN0Y1aHR4YjJkTVVodUQ2aWFOYk5RWHlEUkpZRmdmVVdNZzRoaUNLdGZGWVVpYndPdkc5ZkNtUnBILTdlZ0hpLW93cTkwUXVBVU92YjZUOUNpVnFXQTZKYnp0NHlkUmxQVnYzN3doS1JHalRkV19LRGdLcXpWcHcta1JneVNiUGp5b1RHaDRFMFlRaU9ERVdqWEhqU3I2dklKWXR4ZjQ?oc=5",
-   "summary": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna (SP500) Seeking Alpha",
-   "published": 1797966008,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797967274,
-   "id": "54cf57237aac4814",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -567,23 +472,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6278b9b2b7dc07e9": {
-   "title": "What Is Instar (INSTAR)? The AI Crypto Project Building a Robot Body - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXFNbzBVOU1PV210d0d5ZXhtenhBYmRpOHphM3ZGVlFRU21HcFJzMW96X2VETHh5eldnYVgzdE5hLXhtOGJ2OHF3c29Scm1YaW1wemFQTkdWcEIyVnJmVENFSFFOOHlSREI4QzlxbkVjOTk0TTZlS25OamlaM0JPS1ZQQlpWVExHOVkzZzhDY29EeHEzVTFfeG9OUjZtMXJPbGFORy1DUWlzeldxdjNQaUQ5Um1wTURpS1VHV2tuNi0?oc=5",
-   "summary": "What Is Instar (INSTAR)? The AI Crypto Project Building a Robot Body WEEX",
-   "published": 1797965775,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797969708,
-   "id": "6278b9b2b7dc07e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "319c734afd6b8e90": {
    "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash",
    "link": "https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash",
@@ -861,25 +749,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a321f87883ac35b3": {
-   "title": "Tom Lee’s BitMine Owns 5% of Ethereum. What if It Stops Buying and Creditors Keep Selling? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQY0l5YzdzNVJVUVBTWHBlM2sxQkxYS1JkQTF2T3pBNGF4RWU4ZFBVU2Nyb1ZxUi1yb2drYU5teTgtYWFDSEJyTHYxZ0hTczJoQjRuOGhOd0pqRzZYLWdRODBob1VTcE9XTkJMUTZ3MXRsTW40bjBjY0dJOG4wcDN6d3RURU1iaWZMOTNjalRLWFNreXpWV0tBc29fMzRyZTJGeU5Ic1B6UVV5T0lXSE41eVNyTWU5Q29TcHEwYk5ES1RNMVFfVWVwV0xBZEVJemFxUGtNLXpKekV3MFRmSW1LWFNhQUJyVFNBckJxREZyanZHMGI1b0dZX2VWVnp3ZFE5?oc=5",
-   "summary": "Tom Lee’s BitMine Owns 5% of Ethereum. What if It Stops Buying and Creditors Keep Selling? The Globe and Mail",
-   "published": 1797966076,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797970867,
-   "id": "a321f87883ac35b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "928e5f47e2f252c1": {
    "title": "1 SOLSTICE to SOL - Happy Winter Solstice to Solana Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JMFo4NFdCLXJ2bUx6SVFnRlpQU0dtRnJfYUVEb2d3NWpKTnlnczl0VkZSVGoyVjN2NGc1VGhuWkVIX1NsY1l3eFNYeG51Vnd1NHA1TU1mSmlkQ0ROTVJMaU5hXzlvQy0zNXpVQUQwU0dZZw?oc=5",
@@ -1105,27 +974,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "9ea1f33e86cddb6b": {
-   "title": "SOL Strategies shares drop nearly 10% after selling $4 million in SOL to repay debt - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3a2Y1Q3R3YW9SY3FtSF9BVjRVeUJQNk16SkUweWUzZWZtTGVjckJJOXRheGc0am1kTUNFWFlPWl9BWHU3bmJ4LVczTFFEVFNnVTFuLWFUanpwNEViX2VmaHVwU2F6ek9uMkIwcw?oc=5",
-   "summary": "SOL Strategies shares drop nearly 10% after selling $4 million in SOL to repay debt Crypto Briefing",
-   "published": 1797965961,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797972069,
-   "id": "9ea1f33e86cddb6b",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e3038ccab53d9bb5": {
    "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Motley Fool",
@@ -6782,25 +6630,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "262437aa2c5367d4": {
-   "title": "GENIUS Act’s one-to-one reserve rule for dollar stablecoins starts January 2027 - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqYUVhdktOMzVwdXlMNVlsS3YtUm1vSjNldEZmQ3ljN1R5QkVURFJFYmxRTTdiVzl4YU1xZmgtMGY3RjNOUS1CcDlxQnVTUFQ0VUFFeGlfS3YtU2gzZlBPZzZVckZQdDR3Z0x3TGtMbWhFV0Y0X3c?oc=5",
-   "summary": "GENIUS Act’s one-to-one reserve rule for dollar stablecoins starts January 2027 Crypto Briefing",
-   "published": 1797966018,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797996066,
-   "id": "262437aa2c5367d4",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "de58d60ffb2b7a63": {
@@ -29619,7 +29448,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "54fc3e5469460f38": {
    "title": "Olympiacos vs AEK Athens: Total Goals - Coinbase",
@@ -29706,7 +29535,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "13996d67282fd560": {
    "title": "Ethereum Price Forecast Ahead of 2027 Quantum Upgrade: Will ETH Surge? - CoinGape",
@@ -31016,7 +30845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a9ea83c0a3cb07fe": {
    "title": "💥BREAKING: Ethereum Foundation launches EthBench to test how AI can build future $Ethereum (ETH.CC)$ upgrades. - Moomoo",
@@ -31289,7 +31118,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f6077fe3c16bee59": {
    "title": "Fed’s Preferred Inflation Gauge Runs Hotter Than Expected, Lifting Rate-Hike Bets - International Business Times",
@@ -31578,7 +31407,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "837334401089569e": {
    "title": "1 DEEPSEEK to BNB - DeepSeek to Binance Coin Live Exchange Rate - Bleap",
@@ -39909,7 +39738,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5ffc0703d1d1fd4e": {
    "title": "Gold heads for weekly dip as Fed rate-hike bets weigh - TradingView",
@@ -49745,7 +49574,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7e636c8546f2fd41": {
    "title": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China - AOL.com",
@@ -52364,7 +52193,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "96ec7f6668e89708": {
    "title": "Binance retail traders trim Bitcoin longs as price climbs to $48,299 - Cryptonews.net",
@@ -54206,7 +54035,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "666210d8dbf8f1d5": {
    "title": "Robert Kiyosaki predicted $250,000 for Bitcoin in 2026 but sold 25 BTC. Why Did He Sell Despite His Bullish Prediction? - Yahoo Finance",
@@ -54860,7 +54689,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cfee3dce1eacd291": {
    "title": "'You Could Buy a Whole Bitcoin?': Michael Saylor's Prediction for 2140 - TradingView",
@@ -55782,7 +55611,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f3323d96a5e70dc2": {
    "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
@@ -56098,6 +55927,231 @@
    "score": 0.482,
    "words": [
     "buys"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5deea327ba1484b9": {
+   "title": "XRP ETF split could cash out investors with fewer than 10 shares",
+   "link": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
+   "summary": "XRPI will redeem fractional shares after a 1-for-10 reverse split, with brokers handling the proceeds for their customers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798138837,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798138902,
+   "id": "5deea327ba1484b9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "79af1464cfabb69b": {
+   "title": "Will bitcoin make the Christmas push back to $50K? - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQamN2X0xmeUgxekwyUVZCd3I5R2FvUlBuVExMQXJHQkJ5cl9yR2poMnRiaXFUQndHamJ1NmszUTJ6R3BlTU95d3VEYTQxdkZSRElPRTdBdkNlaFpZemRHYjlqbHBjN094ajlLNWRkWFJUT2FyZDh5MEVIRDY4Z3pPUEZySXhhU29G?oc=5",
+   "summary": "Will bitcoin make the Christmas push back to $50K? Yahoo Finance Australia",
+   "published": 1798130036,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798138902,
+   "id": "79af1464cfabb69b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "060213648f07bd43": {
+   "title": "Why are crypto prices rising today? Bitcoin (BTC USD) nears $50,000, XRP, Ethereum (ETH USD) and Zcash sur - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOTW0yR0hkT1d5WGRKMmJKT2dQeWs1V25seEZwVlczcnd0b1JzdFVaMGMzRWk3N2plTVViSjFSaXBTUm03SnpPb19URlhYXzRUcloxWDNFbEMzY1RNR0stZ3g0a3lwbHJfZEJ5SVc4bl9XU01weTc4dkxmVG5WSmpPbFJDSUx3OHAyR2ZGam95eUNzdTM1OU5Lcmo4M2Y4cnNZdF9wYVBhUDktVmpJYXQzcVdQUGM5eUVHeS1BWllUWHNoNC1DendIYWxOZ2RTUU9RNVRROHRwYTR1X0xXLW1yOTFlRjFWcXNqM3kyR19xdExYQzJUSUNmcGtSOGlfemFDM0ZEZG5UanlrUEpWRWM0OWF0S3NXdzNKekV3Yzd4TlU1RnRsVE92NG9CY0hEcDQ1MXNtWFMwcEJlME9jNG1TRmZYSEJXUWUzeXYtZWdtTE9hbThkNUg4ejNmdDF5dU0xN01pMVhPU2VkVnhqV3N2WlFFVXdIUHh2WW9R0gH0AkFVX3lxTE54TmVwMDFMemtvQklKdzh3SjZTb0ZFWUtRTTM5amNYQlY4bkl5MFA5WFp4TmQ3OUhUR1FwY0dvSFBHVzl4MkZzbXVjMHRkY01uOGp4aFlPSGdaMEdPVkplLXlBYm5qdVJzS1pRUUVIdkstMEZfSVlTMFFyellhWFhDb1FCa1JLLXdwWnBtTWplVmxoajY0a1dBTWtwZlc4eV81TmUzcGFEV1hBWDhiOWxwWVE0bnBYNE5VQzl0bG1iakdjejYtdjI5UVVtdHhPcFZPRE1neVY1Y2JkY1ZUU1FWdjFRNTFscFdHRTNpN21tQnc5cDRGS0hTdXZWWmxSdWhkeE1TYXJkUnFMNlB4V2RicTljblh2Z1BYWUhDaDJuTkpac3NZYWdkY1ZJVGpHT3ZVNkVDdjY4di1zemc3NkQwTnRFZmJhb19wdHp2TDhHeHZsWHZMNkZWdGZJbEJsNWZmWC1GVWZVRjkwVTh2b19NakVraA?oc=5",
+   "summary": "Why are crypto prices rising today? Bitcoin (BTC USD) nears $50,000, XRP, Ethereum (ETH USD) and Zcash sur The Economic Times",
+   "published": 1798137771,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798138902,
+   "id": "060213648f07bd43",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c088d6a6e3b2699": {
+   "title": "BTC Near Historical Washout: Scaramucci Urges Patience - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNczF3TkhpU01ESGc4RmYwQ2w1NVJ3ZFdLWkFTZk8tcUdTVmlzLUJ5MV93MGFnVW9RR3ZoX25OaE9NXzNNQ0ZibDNLOENMdGhKRG1qM3NrOWdRbmxNa0o1S1l2UEF6bFBjeFB6WmgzVHJnMVdiT3NEWUFTd1h0MEZwcUxn?oc=5",
+   "summary": "BTC Near Historical Washout: Scaramucci Urges Patience DailyCoin",
+   "published": 1798138500,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798138902,
+   "id": "5c088d6a6e3b2699",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a282370639cad70f": {
+   "title": "Chainlink Price Holds Neutral Daily Bias as Momentum Fades - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGtaODRhWE9SakMzaDZDTlB4XzJHcTN4T21lNzV5TFdWTmVtZ0Nvc3N3NVNLTDh0LVJmVlpHZEt6OEItMXA4Mmp3eGN0UGpFckZGXzliSkh4LXNHMnYxQ2s1b0ZUN3lMVDJqVXdBZ1V1UHJSdzhXOVVBSDJQb01QbkRyVGtqZ2luUHZ5SkM5Njh5SGphZWFZN1VUbGhrWk5aN3k4S2lR?oc=5",
+   "summary": "Chainlink Price Holds Neutral Daily Bias as Momentum Fades The Cryptonomist",
+   "published": 1798138237,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798138902,
+   "id": "a282370639cad70f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8315f64409b5729e": {
+   "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXhBenFTOTJZTFFKTk1VV05ib0ZacjJQTmlreGI4LXpiX0FRRXM2Wk5wS2t1TS1lTUNSbDZtbEpoSzFqeGpVcmg2QTJJMmdmVlR1b2JuLWN6UXBOOEx4TXpyNzRfUnM1RTYxVzZmOTczdjlPLW9yanV1VmRNZkpQYmVsWXg2NzdLRkdBQ0UwNVdvb2liazVfRHJhQkhTeXlPSHA3Mk5KSTJ4dw?oc=5",
+   "summary": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? Forex.com",
+   "published": 1798138665,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798138902,
+   "id": "8315f64409b5729e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8cc2b90469a2f502": {
+   "title": "Solana-Treasury Firm Sells 35% of SOL to Repay Debt: $44 Collateral Risk - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORGh6SlIxT3kxWTlaa2w1THdyUEh4WjAzaElsSkozc01TUWhtaHo2LTRQeUFGV1pjaU1iQnFqQjBqWlhOaFpqOGNRQzJiUVdCNmlSOG9NNnk3WjEyNGV0RlRLVlU1OE5zTXE0TXdrSWo3V1dzeU5SekZGQ1BSQ2xYdi1WNHItUXN1ZDh6MWR3aUJscUphS3NIMFp5VHZCZE1CbldySkRGLUdUaDNP?oc=5",
+   "summary": "Solana-Treasury Firm Sells 35% of SOL to Repay Debt: $44 Collateral Risk Koin Bülteni",
+   "published": 1798093249,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798138902,
+   "id": "8cc2b90469a2f502",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a36f2d06fc28842c": {
+   "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaE5rNGtVZ0FMRzNhYUhYVDNqY2lvTkkzV3lTOU1uSm0yWTRaTlY0WE5oNFRmVlVsS09XMWpzVFFLdTVEWmhRc0Zjbk1ObUdUXzZzU015X09hNDlwWUdxTy05N19CWHc3YVBIUklUNnpRYlJoaE9jcVVxNnVqeTBhbHpYQUdFeGlxZUJvX212M2MtMVZBY3U4S0ptVG5GcHNaVmhKTUxGWHFHUDZFaW9hVEtlOS1EeU8zR0IxUmstQzg3NmNTUHRiYnN3?oc=5",
+   "summary": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now The Motley Fool",
+   "published": 1798137902,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798138902,
+   "id": "a36f2d06fc28842c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32e96131f17a300d": {
+   "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’ - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1JJemJJSmQ2S3N5M0NjVXRJN1B2UlhPQ2Zvc2drUEJsQjFnblRVMHlQekJyMXNTSnpGUnA2dW8zdy1vZnVvY3Z0OXFyNi04OVRoQmFJVTRhSmRIaDNTUmhmNjZLVVNwbEdTalI0WkQweGQ1R29yUkFWMnN3N3BlWGtndkF5RUhKXzJXUmdfeE1CeUM3eXFfamg1clFJV1pSZ2t6d2g2bFlBOHI5eXZ3ZEh0TQ?oc=5",
+   "summary": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’ CNBC",
+   "published": 1798121957,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798138902,
+   "id": "32e96131f17a300d",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "250dfe5658b01eff": {
+   "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzViazZfenFsaXM4OUoyZ3pUY25FVGhKSVFuUDFSdXIyMDJVN29HV21NX1A1Nk9zVW9vRThPb0JOV0dOTEFrdzNYOFprOHpVQ1pTX3d1TGhTd284VGVMWUJFMFRFUDc4eDEzLUZnSFRpdFZrUGRxNHR3TWxHMng5SUVBeENzVWNwTzY5aUFEUlZ4Q1ZGY2k5UjBvRExkWDgyd3Z6TjJrZ1FqbF9HVGVaXzJ5UlhDdlhjMmc?oc=5",
+   "summary": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express. Yahoo Finance",
+   "published": 1798137447,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798138902,
+   "id": "250dfe5658b01eff",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2bcb97d782f5eccf": {
+   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMW9mZHVYZU44TlRnUXNqdE9zVnd2MFBJSWM0SDlOdWczU0ZScmxjM2N0Qkc3N3RvVDNlcjdmQVliUDBCX2F6ZG5qa2J0dkIzYVYwa3FkTDNmTXlCQUN5T0V6M0prWUxHNkhycmhjUnRkRjFyRzNFa1MwOFpaOVBrbFkxdDU2Mk8xSUlNS0FFa0ZVc3VOdURWTkxOLWZNZTFubXkzVDJZbjlWamx0WVc4MmRXemoxRjhZRnZmWHJFT0tValItT3dlbGxhdGxVZVFUOW9N?oc=5",
+   "summary": "Gold heads for third straight weekly loss on Fed rate hike concerns TradingView",
+   "published": 1798129912,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798138902,
+   "id": "2bcb97d782f5eccf",
+   "score": -0.929,
+   "words": [
+    "loss",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 5
+  },
+  "629428dbdb2f2a26": {
+   "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZmNYdUhneEpJTDBCMjJlZm1YQkhSMnBxUXFTbEFtdG45dU5FUDgzUTlnTkxjbUdmalJRRFF3dVdKX2xBWS1jTlQyUWNyYXRqczBNWkFHWlJhVGdIME5WRGtVODZMZFR2RTRfOVRldVBjdWE2LXR2M2J0YmxrU1NKMlE4YlJHYkdYMkJaSVBiUlo1aUhhbVp4amRHWHFYWldTTTlkenpNdkFNcWJJWTYxODlQb2RCR3RDSnZ1ZHRB?oc=5",
+   "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains marketscreener.com",
+   "published": 1798138575,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798138902,
+   "id": "629428dbdb2f2a26",
+   "score": 0.537,
+   "words": [
+    "gains"
    ],
    "coins": [],
    "macro": true,
