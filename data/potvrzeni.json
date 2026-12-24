@@ -59,17 +59,10 @@
   "LINK-long": {
    "coin": "LINK",
    "direction": "long",
-   "since": 1798131694,
-   "until": 1798138894,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     115
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798147269,
+   "until": 1798154469,
+   "status": null,
+   "trades": []
   },
   "AVAX-short": {
    "coin": "AVAX",
