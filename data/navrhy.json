@@ -22105,12 +22105,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment ADA +0,54 (5 zpráv za 24 h)",
-    "trend: cena 0,1301 $ nad 50h průměrem 0,1279 $ (+1,70 %)",
-    "RSI 14: 57",
+    "trend: cena 0,1303 $ nad 50h průměrem 0,1279 $ (+1,90 %)",
+    "RSI 14: 61",
     "ATR 14 h: 0,0008 $ (0,60 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "riziko trhu: 🟢 Nízké (27/100)"
    ],
-   "reason_short": "„Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni“; sentiment ADA +0,54 (5 zpráv za 24 h); trend: cena 0,1301 $ nad 50h průměrem 0,1279 $; RSI 14: 57",
+   "reason_short": "„Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni“; sentiment ADA +0,54 (5 zpráv za 24 h); trend: cena 0,1303 $ nad 50h průměrem 0,1279 $; RSI 14: 61",
    "news": [
     {
      "title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
@@ -22129,7 +22129,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1289 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1279 $.",
    "ts": 1798123290,
-   "valid_until": 1798130490,
+   "valid_until": 1798131058,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.12789799999999998,
@@ -22177,7 +22177,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3731.63
+    "notional_after": 3737.96
    },
    "id": "349",
    "status": "novy",
@@ -22185,30 +22185,30 @@
    "messages": [
     6147
    ],
-   "checked_ts": 1798123290,
+   "checked_ts": 1798123858,
    "text": "🎯 <b>Nový návrh: ADA LONG 📈</b> · skóre <b>97</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 32, shoda zpráv a trendu 30\n\nVstup: <b>0,1301 $</b>\nStop-loss: <b>0,1289 $</b> (1,5 × ATR)\nCíl 1: <b>0,1318 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1324 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 42/50 obchodů)</b>\nPozice: 28 688,32420 ADA ≈ 3 731,63 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9fajA3dnpHVFVfX1EyNXNJbk5xMmdRWi1URmJWaGU2SkJ3cXZhREw0bVVZRENoWUxFRzE2STJ1cEFjMk5ZQjQ2Z0MxUmY4Ty1MSm15R0Y5anM5MWR2Z0N3SW5YVWtOS2ZEUFhCRG9KdG5QODhELUhlUEtB?oc=5\">Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni</a> (Google News: cardano, +0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOUdhT0ZFRWRXRGNHVTBldU1raXVfVHF2UWZjM29TNXU1S0tXSEVXazB0QVF2R25mNkNpY0YwUG55RU1JQ1ItRmVPZi1aTUVUR1dybzVzYy1xeW10R3Atam9fX3VybDlqcUg2MWJUUVd5eFgwRXhFbDU4NGNCdUR3RGVyb0ZZQTVGMXFLMFFnQWV2NVdBanQtVHBYLXdSekJ0MVBlYWNiNGI5dnZIUWNYVjk2el9MV0J2cEc0OGtvTEE3ekU2TmJIM0FGNWh2Vmh5T0tZcnVHZnE4NmJJRXpEQVlmNkVZZXBNMEE?oc=5\">Key facts: Cardano Dijkstra live, approval pending; fork targets Q1 2027; node pre-release ships - TradingView</a> (Google News: cardano, +0,64)\n• sentiment ADA +0,54 (5 zpráv za 24 h)\n• trend: cena 0,1301 $ nad 50h průměrem 0,1279 $ (+1,70 %)\n• RSI 14: 57\n• ATR 14 h: 0,0008 $ (0,60 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,1289 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1279 $.\n⏳ Platí do 17:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 39×, úspěšnost 41 %, průměr −0,16R\n🥈 Druhý nejlepší: SOL long se skóre 97\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "350": {
    "coin": "ETH",
    "direction": "long",
-   "quality": 84,
+   "quality": 77,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 18.5,
-    "RSI": 10.0,
+    "RSI": 3.2,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 18",
-   "entry": 1562.14,
-   "sl": 1548.016665704827,
-   "tp1": 1583.32500144276,
-   "tp2": 1590.3866685903463,
-   "tp": 1590.3866685903463,
-   "sl_dist": 14.123334295173132,
-   "qty": 2.368217705724211,
-   "notional": 3699.487606820019,
+   "entry": 1568.42,
+   "sl": 1554.9301768285613,
+   "tp1": 1588.6547347571582,
+   "tp2": 1595.3996463428773,
+   "tp": 1595.3996463428773,
+   "sl_dist": 13.489823171438655,
+   "qty": 2.4625277856817873,
+   "notional": 3862.277829619029,
    "risk_usd": 38.603,
    "profit_tp1": 28.95225,
    "profit_full": 67.55525,
@@ -22216,12 +22216,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment ETH +0,14 (46 zpráv za 24 h)",
-    "trend: cena 1 562 $ nad 50h průměrem 1 532 $ (+2,00 %)",
-    "RSI 14: 61",
-    "ATR 14 h: 9,416 $ (0,60 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "trend: cena 1 568 $ nad 50h průměrem 1 533 $ (+2,32 %)",
+    "RSI 14: 68",
+    "ATR 14 h: 8,993 $ (0,57 %)",
+    "riziko trhu: 🟢 Nízké (27/100)"
    ],
-   "reason_short": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,14 (46 zpráv za 24 h); trend: cena 1 562 $ nad 50h průměrem 1 532 $; RSI 14: 61",
+   "reason_short": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,14 (46 zpráv za 24 h); trend: cena 1 568 $ nad 50h průměrem 1 533 $; RSI 14: 68",
    "news": [
     {
      "title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
@@ -22238,15 +22238,15 @@
      "count": 2
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 548 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 532 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 555 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 533 $.",
    "ts": 1798123290,
-   "valid_until": 1798130490,
+   "valid_until": 1798131058,
    "paper": true,
    "trend_ok": true,
-   "sma50": 1531.5278,
-   "rsi": 61.289206282362,
+   "sma50": 1532.8804,
+   "rsi": 68.17346397694548,
    "signal_type": "zpravy",
-   "atr": 9.415556196782088,
+   "atr": 8.99321544762577,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
@@ -22254,12 +22254,12 @@
    "sizing": {
     "factor": 1.0,
     "phase": "A",
-    "bucket": "80+",
-    "n": 42,
-    "winrate": 42.9,
-    "winrate_low": 31.1,
-    "kelly": null,
-    "why": "zatím neověřeno – 42/50 obchodů",
+    "bucket": "70–79",
+    "n": 50,
+    "winrate": 40.0,
+    "winrate_low": 29.4,
+    "kelly": -0.2944,
+    "why": "pásmo vráceno do fáze A (ztrátové 327× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -22288,22 +22288,23 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3699.49
+    "notional_after": 3862.28
    },
    "id": "350",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1798123290
+   "checked_ts": 1798123858,
+   "updated_ts": 1798123858
   },
   "351": {
    "coin": "LINK",
    "direction": "long",
-   "quality": 83,
+   "quality": 81,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 17.7,
-    "RSI": 10.0,
+    "síla sentimentu": 17.8,
+    "RSI": 8.3,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -22324,12 +22325,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment LINK +0,30 (10 zpráv za 24 h)",
-    "trend: cena 7,870 $ nad 50h průměrem 7,743 $ (+1,64 %)",
-    "RSI 14: 62",
+    "trend: cena 7,880 $ nad 50h průměrem 7,743 $ (+1,77 %)",
+    "RSI 14: 64",
     "ATR 14 h: 0,0466 $ (0,59 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "riziko trhu: 🟢 Nízké (27/100)"
    ],
-   "reason_short": "„Chainlink Under Pressure. LINK Inflows to Exchanges Accelerate - CoinSpot.io“; sentiment LINK +0,30 (10 zpráv za 24 h); trend: cena 7,870 $ nad 50h průměrem 7,743 $; RSI 14: 62",
+   "reason_short": "„Chainlink Under Pressure. LINK Inflows to Exchanges Accelerate - CoinSpot.io“; sentiment LINK +0,30 (10 zpráv za 24 h); trend: cena 7,880 $ nad 50h průměrem 7,743 $; RSI 14: 64",
    "news": [
     {
      "title": "Chainlink Under Pressure. LINK Inflows to Exchanges Accelerate - CoinSpot.io",
@@ -22348,7 +22349,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 7,800 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,743 $.",
    "ts": 1798123290,
-   "valid_until": 1798130490,
+   "valid_until": 1798131058,
    "paper": true,
    "trend_ok": true,
    "sma50": 7.7428052,
@@ -22396,13 +22397,16 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3755.18
+    "notional_after": 3759.3
    },
    "id": "351",
    "status": "novy",
    "auto": false,
-   "messages": [],
-   "checked_ts": 1798123290
+   "messages": [
+    6151
+   ],
+   "checked_ts": 1798123858,
+   "text": "🎯 <b>Nový návrh: LINK LONG 📈</b> · skóre <b>81</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 18\n\nVstup: <b>7,880 $</b>\nStop-loss: <b>7,810 $</b> (1,5 × ATR)\nCíl 1: <b>7,985 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>8,020 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 42/50 obchodů)</b>\nPozice: 477,06915 LINK ≈ 3 759,30 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVFwclVPdVlvbHBnWWl5RUpPMUR5eHdXYVR0eXcyVXNLRHdnYV90UFVDYnBHYXNCODFudWY5OU5vSUhSV3kxdHY2QnlpOTU3VGxncmtIZjdtYUN3SzBwZDNRSm1KblE5N2ZGbVZ4UnJHS3hXZFlFamZXS1NSclhCTGtfOUdEaU9ONjBvVUdfY2xQc2p0UmFGRHhoTGo?oc=5\">Chainlink Under Pressure. LINK Inflows to Exchanges Accelerate - CoinSpot.io</a> (Google News: chainlink, +0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGwzSS1URU00NXFBeHBVamc2NktDV3ZMdHFfeG5Yang3TUpKTWMtTU1qNnJUN0VBa3pONFd0dVJFdzhrb0pyd21TN2dURmt5cG1IaG9rNWxRNFF6OWNiLWl5b0hvTkxvY05EM3dXRHpDaU5aRG9MY1BfZk5RbW1PWlZaeHVTd0xjNHotM2JzNDZsMmhhUW1zdUZBXzNvQmVNQ2Fn?oc=5\">Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT</a> (Google News: chainlink, +0,54)\n• sentiment LINK +0,30 (10 zpráv za 24 h)\n• trend: cena 7,880 $ nad 50h průměrem 7,743 $ (+1,77 %)\n• RSI 14: 64\n• ATR 14 h: 0,0466 $ (0,59 %)\n• riziko trhu: 🟢 Nízké (27/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 7,810 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,743 $.\n⏳ Platí do 17:50 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 39×, úspěšnost 41 %, průměr −0,16R\n🥈 Druhý nejlepší: ADA long se skóre 97\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "352": {
    "coin": "BTC",
@@ -22507,10 +22511,14 @@
     "notional_after": 3990.76
    },
    "id": "352",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1798123290
+   "checked_ts": 1798123290,
+   "invalid_reason": "RSI 73 je překoupené",
+   "closed_ts": 1798123858,
+   "tracked": true,
+   "trade_id": 341
   }
  }
 }

@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 341,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 48310,
+   "sl": 47910.046387868664,
+   "sl_initial": 47910.046387868664,
+   "tp1": 48909.93041819701,
+   "tp2": 49109.90722426268,
+   "tp": 49109.90722426268,
+   "qty": 0.08260725123126966,
+   "qty_open": 0.08260725123126966,
+   "risk_usd": 38.6,
+   "notional": 3990.76,
+   "entry_ts": 1798123290,
+   "checked": 1798123290,
+   "reason": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment BTC +0,07 (97 zpráv za 24 h); trend: cena 48 310 $ nad 50h průměrem 47 379 $; RSI 14: 62",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": "352",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.79,
+   "last_price": 48310,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+   "fees": 1.995378,
+   "slippage": 0.798151,
+   "funding": 0.0,
+   "funding_ts": 1798123290,
+   "trailing": false,
+   "atr": 266.6357414208926,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 73 je překoupené"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -23818,11 +23877,11 @@
    311.54
   ]
  ],
- "next_id": 341,
+ "next_id": 342,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798123290,
+  1798123858,
   311.54
  ]
 }

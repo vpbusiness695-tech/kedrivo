@@ -16,15 +16,15 @@
    "risk_usd": 37.62,
    "notional": 3659.63,
    "entry_ts": 1798122682,
-   "checked": 1798123290,
+   "checked": 1798123858,
    "reason": "sentiment; sentiment AVAX +0,00 (0 zpráv za 24 h); trend: cena 5,950 $ nad 50h průměrem 5,815 $; RSI 14: 68",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.95,
-   "last_price": 5.951,
+   "unrealized": 9.74,
+   "last_price": 5.97,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -68,15 +68,15 @@
    "risk_usd": 18.81,
    "notional": 1891.78,
    "entry_ts": 1798122682,
-   "checked": 1798123290,
+   "checked": 1798123858,
    "reason": "„Coinbase Releases Its 2027 Report! It Lists Three Conditions for a Bitcoin Rise, and Evalu“; sentiment SOL −0,06 (14 zpráv za 24 h); trend: cena 60,45 $ nad 50h průměrem 59,34 $; RSI 14: 69",
    "quality": 85,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.01,
-   "last_price": 60.46,
+   "unrealized": 11.82,
+   "last_price": 60.87,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -7907,14 +7907,14 @@
   ],
   [
    1798122077,
-   1878.19
+   1902.71
   ]
  ],
  "next_id": 101,
  "streak_reset": 1798035900,
  "pause_until": 1798122300,
  "equity_last": [
-  1798123290,
-  1878.19
+  1798123858,
+  1902.71
  ]
 }
