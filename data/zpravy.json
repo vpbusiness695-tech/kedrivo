@@ -22,25 +22,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "adce759a6afc6bb7": {
-   "title": "Moderna is this year’s top stock. Here’s what next for its personalized cancer vaccine.",
-   "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-   "published": 1797970740,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797971477,
-   "id": "adce759a6afc6bb7",
-   "score": 0.245,
-   "words": [
-    "approve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c347caf08461b5c2": {
    "title": "Gemini expands prediction market business as crypto trading slows",
    "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -77,26 +58,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6cc875a7b223a8aa": {
-   "title": "Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORURyQ3dEVjJDbkhWNDBkbnZxX2stV09RTW1uVHdtQWJPSWFid2RPc3AwWjFwaVVsbHJvcDdzSjRROUpWaWVNWHZLUXpXRHp3ZENuTjhrYS1rRzBSb0hNeVhJZ1FKOXVJWEtGbHdzbzVOVTZURXVUX0N2dFdnN3l5OUdQUnV1UVM3TmpxMmtyNk5hT0JnbE1QWnVRVGNSRWNranJwZHlKQ3lHM2pp?oc=5",
-   "summary": "Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance Bitcoin News",
-   "published": 1797970667,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797972069,
-   "id": "6cc875a7b223a8aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e3038ccab53d9bb5": {
    "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDJPR2Y4NFNjVVBNYTIxRVBWdW4zODBVVUFHUnFhZ1h4cEZCbHVwUThnQWZ5SEpnTnd0RDZ5VE9vVVpONW1DQWN4MTFwbmVoNEJYMXlsTGNMYWxaZm8yQ1p2R0N5MzdTOW5XSnQtOVdGcjJKNE5URkoyTlFHaGI2R3lCYURqYVkyRlU4TGlCTXRSQUNjXzgyTXpXVVFpdjlZWUo0ZWJ1UjVaVl9sUkk1YTZFWmEzdURVb1BZTnY0Wkp4VWw2LXlSaTNFVDQtUQ?oc=5",
@@ -113,23 +74,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "fc6594b992d4fa48": {
-   "title": "Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDhTOUFYNHlnS3NrR01YNlN1dTlPZjB1WlZjekhuYnFncDhBcFVfTnZuRGRLSUFwbUZuQ0l4TVJEQlNvMElveXhqMlkyNGFualJ4MTZNTE1Jdm5PRmxobVd3T2lRVTVzVkp4UnJEbWlXQ3lSc2xTQ0FFN3A0SDJNYTJmNk1sdnVXTzhoMFE0SV82YjRjV2Fr?oc=5",
-   "summary": "Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast Yahoo Finance",
-   "published": 1797970632,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797972069,
-   "id": "fc6594b992d4fa48",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "505e135bcd6cea03": {
    "title": "BoursoBank Gets MiCA Clearance to Route Crypto Orders",
@@ -186,25 +130,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3eca7d0e8ed5f580": {
-   "title": "1 BETKOIN to SOL - BETKOIN KETS to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0td2ppNDR5SjFpU3JVTTRySngyLXQ4cUNBTUVKdDZ5OGc2bmk3UzRoRmhfZlI5VFA3YlEwSG1OOHoyajdaUkFZNFlfcHlXSUVDdWVkNTdjd3JrQ2dXbUJB?oc=5",
-   "summary": "1 BETKOIN to SOL - BETKOIN KETS to Solana Live Exchange Rate Bleap",
-   "published": 1797970338,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797972471,
-   "id": "3eca7d0e8ed5f580",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "52c68f5990353277": {
    "title": "Gemini Expands Prediction-Market Clearing Business After Spot Trading Volume Slumps 65% - bloomingbit",
@@ -1500,29 +1425,6 @@
    "words": [],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2d3e5278b4292c69": {
-   "title": "Bitcoin Fear Coincided With Recovery in a Sideways Market: What Happened During the Sharp Sell-Off? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON0dXazU1YkM5cWhnbGlFY1FQaTFNcHNESTBrcDdDeHFxTGNsSnZxUTNsYTNoaTY4R190elVld3VWaHNxbzZPM1A2eDR5N19BbmVDaThPYUpPSDgwNVpreDVDRkZMNDRMdzhNcHVmSVdVOUVfTVZ0SENqLWF0dHR5bzVkbmNxOTZUNXhGRElSY0puRExzQi1qeVpSOWZBajBxUUExYXhGZUFwdUFKVHU0a3lfS2VXcDVpaUZlMXdGelVwSWFJZ2trcE9kSF9rTHdtdGc?oc=5",
-   "summary": "Bitcoin Fear Coincided With Recovery in a Sideways Market: What Happened During the Sharp Sell-Off? Koin Bülteni",
-   "published": 1797970485,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797976901,
-   "id": "2d3e5278b4292c69",
-   "score": -0.809,
-   "words": [
-    "fear",
-    "recovery",
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -13012,25 +12914,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f838b9f5aba3d40a": {
-   "title": "1 BETKOIN to XRP - BETKOIN KETS to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UOFhTYzFsTVhPdGc1ckRHZG9qejJ1LTEwTHhPV0tYcS1lTm5USEhkSUNwMzhOTG9pZ2NacVc1ME8zcVRpUGJucnFSYjhYREJyQ2JnbHZQazAzMG9aNjdr?oc=5",
-   "summary": "1 BETKOIN to XRP - BETKOIN KETS to Ripple Live Exchange Rate Bleap",
-   "published": 1797970338,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798024273,
-   "id": "f838b9f5aba3d40a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "ceb82edbe05b9c6f": {
    "title": "U.S. Shuts Down 48 Websites Allegedly Used in Crypto Investment Scheme: How Did It Work? - Koin Bülteni",
@@ -28377,27 +28260,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "dc355a9eb2d7761c": {
-   "title": "Dogecoin Crosses 421M Transactions but Network Activity Down 54% - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3RtWHFzUlRJal94WDZtOTJLR05FaVU0Wks1R2lvRTdoejF2U21STmxzZ3pOaE9KR0dqcjhpQ2kyTG50MW1BckVXcGRzZk0wQnlJRzBLWTdvNUoyREx1YXFLb1NjMUJqV1Fib2xNd0o3WGVuX0dRSHBoSXVQUTRQbUEwU0UycUJBbmYzZzlMb2FaaGIxV2N3Sk1qUXQ3V3paa3lXNDRKWEZsbmMzSHYzVk02M3cwVVhBcmtF?oc=5",
-   "summary": "Dogecoin Crosses 421M Transactions but Network Activity Down 54% NewsBreak: Local News & Alerts",
-   "published": 1797970734,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798054890,
-   "id": "dc355a9eb2d7761c",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "086605e80295bf31": {
    "title": "Cardano founder Charles Hoskinson joked that Op... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdVA4OHdGNkp3T1RQX3RGWGtGSDJxeHV1WGJDV3BVV08zWTRkNlBZX0UwdzhqYnRkZm5XQTR2X2VDdXNuYzQ0aklKTWVDNmJfNWhjRFFGUWJaZlRwZGlrdHJnMF9rZUthX01yNXg2TlhoaFRVUDRmdGViSE5hVEVodkJJVkdIdlBfLWtFNEtFSlUxeVVYdjJPQQ?oc=5",
@@ -32478,7 +32340,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f7fe59277831d09b": {
    "title": "Nvidia Stock Forecast: Why Wall Street Is Divided on NVDA in 2027 - CryptoRank",
@@ -43552,7 +43414,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "83f8157c9d0d6f25": {
    "title": "Bitcoin Rebounds on Extended U.S.-China Trade Truce; Can Year-End Santa Rally Continue? [Kang Min-seung's Trade Now] - bloomingbit",
@@ -46072,7 +45934,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c83a0e6b266120d2": {
    "title": "Losing Hyperliquid traders add $28.8 million in Bitcoin longs, analyst says - Cryptonews.net",
@@ -46769,7 +46631,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6fa3845b9d4d18c5": {
    "title": "How Nvidia tumbled from its perch as America’s most valuable company — in one chart - MarketWatch",
@@ -46803,7 +46665,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d80285d68258d415": {
    "title": "Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You. - Nasdaq",
@@ -47284,7 +47146,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "08a45ec4ec2f196a": {
    "title": "Bitmine Launches Ethereum Quantum Security Alliance: What It Means for ETH - WEEX",
@@ -51903,7 +51765,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7fa5b26280d667b9": {
    "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31 - CryptoSlate",
@@ -55555,7 +55417,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e70d5c5187d27f7a": {
    "title": "Crypto Sellers Without a W-9 Face 24% Backup Withholding Jan 1 - Cryptonews.net",
@@ -55606,7 +55468,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7cb443e3066a96e2": {
    "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - Yahoo Finance",
@@ -55968,6 +55830,256 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c1a956ac22ec7ea4": {
+   "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+   "link": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+   "summary": "▶ Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table. This post How to Talk Bitcoin to Your Relatives Over the Holidays first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": 1798140624,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1798143669,
+   "id": "c1a956ac22ec7ea4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0459cd8c0cd6546e": {
+   "title": "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
+   "link": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
+   "summary": "If relief ends Dec. 31, the instructions a broker has at sale time could decide whether a US investor realizes a gain or a loss. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798143602,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798143669,
+   "id": "0459cd8c0cd6546e",
+   "score": 0.245,
+   "words": [
+    "gains",
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75c0ee6357a364d6": {
+   "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQmhYZjFPejVrZlNoV3Q0SzdYS2NmcGk4XzhWbXdyX3g1Wm1hNmFIV3RRcjJ0Q25LbXNBVTZWcHlzQTBqOUVqbnVBYWFEVTdmVzF5Y3c2WHJsYXFUcnNOSTY2d29FcEtRT2ZvaU1FbTNhQU5FOV9CVlZ1QXA2UnJIM2l5SjllWVUycGlyamFDRQ?oc=5",
+   "summary": "Anthropic Posts Quantum Notes on Bitcoin and Zcash The Defiant",
+   "published": 1798132333,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798143669,
+   "id": "75c0ee6357a364d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba75e4e8001767c4": {
+   "title": "Bitcoin (BTC) - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUEtoMmZfZDZEN25LNHh3UTJOc2dsMllvX3EzdHVSWTJfLTlqQU9IeENRQjdDN1F6YUt6YTVydXlEaXNLbndOTXJrdGRiZElKY0hfdl81d0NrVW5MRDdQa3ZPQ0VlUXR4ZlZHaHEtZTgtVHM0OFRheUxYRlQzckZtNFhUMzFJRURKQ2JLR1ppaldMcVRNQVVrZ3lCLWVyMzdiSlJfWllrZzRfazktcnpWT0czM0p4VjFuN194OXVQZW5mQ2o3Zm1TejduS1hCX0xGVzR4T0E4eF9kd0dyVmpnVnFmQW9tLV9zZ0U3cnQ1RlFTZEpzVDVKazVWajJmUVRCYno0dk9YZVpsYjVaU3hRb1JGRERLMVhNcnhSMjNySi0?oc=5",
+   "summary": "Bitcoin (BTC) Moomoo",
+   "published": 1798140552,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798143669,
+   "id": "ba75e4e8001767c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "bdbcce8b34f06a50": {
+   "title": "Bitcoin Kiyosaki sold for $2.25 million is now worth about $1.24 million - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlZyUVBVUkUzWHo0TDVjVTVQbE11NGxMY1djNGxnMWFZYkVheHd5LTJBTW5CQlZvbVI5R2VHMU56bmlPem12allueVJBODFfV0Yxa2RqaDkwY2hUY3AzOTRMRU9VNUR5ZTJuOGtnVkRzQkxXcFZxTi1hZTNuNG1MbFEteDdOeXlkdkg2azU0SDAzRlU1a0FtcEEwZzZOUQ?oc=5",
+   "summary": "Bitcoin Kiyosaki sold for $2.25 million is now worth about $1.24 million PrimeXBT",
+   "published": 1798142524,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798143669,
+   "id": "bdbcce8b34f06a50",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ebfad28870469a0": {
+   "title": "Ethereum ETFs Finally Flip Green After $3.4 Billion in Outflows as Institutional Demand Shows Signs of Life - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmJadVpkUzJoTThPM3FybHVLSm9Qb3BhWTdxQnBVZVVKeElLVkpCVFRrODVYNXpaTFlUU3VaRmFGZS1jRGdRMWFYMlBLZlo0eGNnYmNLWFJOM2planlVa2NyWFZIMzlvX2dtZGN5a0M0WVVaRE1YWWZxbHFjZ3N6ZWExWG9uRmVMdjBYR2V3?oc=5",
+   "summary": "Ethereum ETFs Finally Flip Green After $3.4 Billion in Outflows as Institutional Demand Shows Signs of Life CryptoRank",
+   "published": 1798139137,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798143669,
+   "id": "7ebfad28870469a0",
+   "score": -0.482,
+   "words": [
+    "institutional",
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8e168705f64e7a2": {
+   "title": "Three Letters, One Joke, and Why Computers Need Both to Work - Burlington Free Press",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRDVBblJrQzhiTjA4MHFXYWlrbDE2dTlWTXNhMUJlNVVXeFpHTDVMM0FjR2hmX0pVWXpGNFYtaU1fVkdYTFk3cElTYW5vN2NRRFpiVUU4Si1pUlBOckJfTElYeWk2LXNkNDhocUJMX2xOMEtIZi1HT1M1aDUyWXg4QUNqZ0E1VTFxOEpQRXZwamxXSk1OR3BlMk9ybEJQVUFRanlpZ0V2cWh4UFI4aWlZZzBsdXpUMnlpdXZCZUJnQUtScnBVRFVJRmFMLW02UTJkZk5ucDhRb2c0ZzBTNXpSX1NuYnNaMGc?oc=5",
+   "summary": "Three Letters, One Joke, and Why Computers Need Both to Work Burlington Free Press",
+   "published": 1798137000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798143669,
+   "id": "b8e168705f64e7a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f3ddbe7b63904010": {
+   "title": "Hedera Is Down 57% and Cardano 62%. Which Has the Better Chance of Doubling in 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkt2aXhXUDROa09iT3FKQzZDcUJpODJrZnQtZWhTMU9SekwyazJyRk1yQ1F2TVJpVTVJdkpiQTFXcFhyY2NZZVVkTXVzaHowa01JcGdnTmR3ZUZZM2tGMDlVVmtqcW1aZWFSSW5hWkxDaDVNblZvNkNqRHlHMkVSaTJvOWJfZGx5QS1URFQ3MFRIeFpfaUdnVVpiV1ZNNk42a2RZZFFrOERXWEJWdHdUNlNQN2tNMkljeE9qUGprc1g1cmEyMWR3MkJKaXRNQzllNWtZWE5R?oc=5",
+   "summary": "Hedera Is Down 57% and Cardano 62%. Which Has the Better Chance of Doubling in 2027? 24/7 Wall St.",
+   "published": 1798143180,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798143669,
+   "id": "f3ddbe7b63904010",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d93031588e0b9fdf": {
+   "title": "Crypto Year in Review 2026: Five Numbers for Christmas - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE85a1lzLWdyZWtEc2xBaVlIaDlCYU01SnB6bEtwZGdpRjNRampHVUFkMy1GUUZLRHFjeWdQVlhOc3RtMVdpR3RSY3R3N1h1WXpZWkZVMi1mMmJDcDZwd0JDM1p2cTQtZk1CbFVPa09ZNS1rUQ?oc=5",
+   "summary": "Crypto Year in Review 2026: Five Numbers for Christmas CryptoTicker.io",
+   "published": 1798106800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798143669,
+   "id": "d93031588e0b9fdf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9a6c1e21c21f319": {
+   "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVXpKbVBvQkF3RHpGUFVGMmdnVmI2WTV5cnBJOTluTXVTN2N6V0xVM2cxZmlUa3Jlc1RPTkYxb2RTdWoxV1RyUG9CWDFGdXhXd0RxYzVJN3ZIWnVZbHBBcHc4al9KX1kwV2YyRW5Kd0taMFo1anVMbFhQbXo0VW1wMzB0Y3dyUlpnemtndzlDUXNuS2tuWGEwTmRVWVE2MWdUUG03MXpQSzNqOHBhUWUxdms2eVlPUWEzdHdteEpGSmctcEk?oc=5",
+   "summary": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price TradingView",
+   "published": 1798139900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798143669,
+   "id": "f9a6c1e21c21f319",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3d90ad86159b0f55": {
+   "title": "Dollar eyes best year since 2022, yuan rises on trade truce - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+   "summary": "Dollar eyes best year since 2022, yuan rises on trade truce Reuters",
+   "published": 1798123303,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798143669,
+   "id": "3d90ad86159b0f55",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e448f5c165bf33e5": {
+   "title": "Silver (XAG) Forecast: Silver Rises for Second Day Despite Fed Hike Outlook - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcC1sV0V5M0hOTHE1NldIVHN1YVVsVDZMemczQ21Pc3p1bzN6VWNJZ1g4elJKQ3ZUemxkMDgtZU9weS1KQzFaa3p3R2JmSXJ3aFYwX3VMUDN4TkVCMk9xRVZfRW5LVmkzc20ycG1Id3p0QmRIUlVOMGRwdmFJZ2ZQQlNFRFNoYUVfSmJ0NzVaZHJBSk5qX0l3NVdwMUtmaVRlQjg4cnd6TEN1R2pfa1diMG9oOEk4WGRVS2R0UUxld1o?oc=5",
+   "summary": "Silver (XAG) Forecast: Silver Rises for Second Day Despite Fed Hike Outlook FXEmpire",
+   "published": 1798143502,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798143669,
+   "id": "e448f5c165bf33e5",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e60151c132b84b94": {
+   "title": "Yen Rebounds in New York to Upper 161 Range; Position-Adjustment Buying Dominates, Fed Rate-Hike Bets Cap Gains - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HNEwwQ294OWRxQmdBdjV3WjRQZEctYjBBTy0yN1FWWWkxdFlaUjgzVHNDa29VV2FwZDdqMkQ2VDE2b0xRM3VGVE9qdThvdnlKNUNyNzJpRDhWMUhpdGwyTjRGZm0zRzVieExSVU1LZlh6V2RPbVE?oc=5",
+   "summary": "Yen Rebounds in New York to Upper 161 Range; Position-Adjustment Buying Dominates, Fed Rate-Hike Bets Cap Gains BigGo Finance",
+   "published": 1798125115,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798143669,
+   "id": "e60151c132b84b94",
+   "score": 0.874,
+   "words": [
+    "gains",
+    "rebounds"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
