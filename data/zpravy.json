@@ -1,43 +1,5 @@
 {
  "articles": {
-  "08a7834908db0768": {
-   "title": "XRP price at Dec 21, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLU1FZFlYdG5mSVpEN0Z5cEY4U3hFcEpidXAtVjVfeFprTUc2eHBYdjh4RUsxNHNRaFJ6ZFF1NHhLLVpQSnNSZVlYTmZZQlZCbEgweXZzNVpzeGhucHg0ZWdacmlpREJzdTNGODBTYzVuSXozZ0hmX0UtazFYbWtINy1vZGVQNUVzZjFqZVlmaFp6VGNNV3EtSU11MWl3eWotX05mclFwU3c2NzFqYUxB?oc=5",
-   "summary": "XRP price at Dec 21, 2026 at 11pm EST Crypto Prediction Market Robinhood",
-   "published": 1797909237,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797909659,
-   "id": "08a7834908db0768",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 24
-  },
-  "9e691faf8c6e4ac7": {
-   "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdV90VXBzQzlTRzVvN0RLVUxCUGpVVkVXdXZGaWN2eFFpSGVwMWM4cXlNX0lkYnBNZTE2UmFYZTVLbjl6c2xES2ZUTDgwR2lZd0VSVElhN25ROWNzZmY5N0Y1T1RfNEdXVG9pdWtCanRoaE1KdjJjUUtmU1RBVm1XYkpTYm9TRGtaNGxPQVpibGxucG11RmlleXdJOFJoVGpyTUk2WHNB?oc=5",
-   "summary": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit The Defiant",
-   "published": 1797909535,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797910285,
-   "id": "9e691faf8c6e4ac7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8f33031e56a8cbab": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana Face Risk of Further Declines - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSFFGWkJiTUlnMDVRajVWRW5ybW9iQUxtSEY5Vk1LZlVUMnpZdGFRRWM4blh5VnY4X0FkQXUwYXpCTmttcnNoRjlBQ1N6OXpacG91OEozeHl1MC1OUXZ3NVZKYVA0d3gwUlR5eWxTWjRpMzU2Q2JvVjdWcTBtdEN6d2FNemRoc0FGMmJXM09SU2dhNF9nNFFoNG9jMXdEdlg4RlVGcTJZd2N6VElTT3FOS05LUEtuM05qY3lmZzlGc25xdng0djVMN2N4b0E2R2l2aEotMkpNbmxfNGhqejgyakVTeWNuQQ?oc=5",
@@ -194,25 +156,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f261103a0e1519de": {
-   "title": "1 XRP to FOMO - Ripple to fomo Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nNEd0RTZlcTVxS1IyZ3EzSEVFcDI2cThhclkzbjk4TktWcHFFeEdicUlCcUU1UXRFdHc5U3NldUZqUDlKaFdwbUNhR2l6QktpOG9pSmRYeHYzSTlreUItdFBQcFV1Uk1ZVjNxRTAxU1o?oc=5",
-   "summary": "1 XRP to FOMO - Ripple to fomo Live Exchange Rate Bleap",
-   "published": 1797909501,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797912667,
-   "id": "f261103a0e1519de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "296db0d11341aa4e": {
    "title": "Yen Holds in Upper 161 Range as Fed Rate-Hike Bets, Intervention Jitters Pull in Opposite Directions - finance.biggo.com",
@@ -454,25 +397,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "99c89415bae75df6": {
-   "title": "1 BNB to MEW - Binance Coin to mew Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FbjhsbjJYTjMwTXJDbVVWQ2hscmNkY3E1SVVhSnl4TTFyNVZETmZ1YVNUZUtWTGhIcWVPUnNXNFpTNjloRmdNWmVuZFZYN08zbmJWYjllX282b1JndkpLazQ0LTIzWElZdjFQUDBUbw?oc=5",
-   "summary": "1 BNB to MEW - Binance Coin to mew Live Exchange Rate Bleap",
-   "published": 1797909501,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797914473,
-   "id": "99c89415bae75df6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "d34de6c16b814614": {
    "title": "Binance Plans Five COIN-M Quarterly Futures After Dec. 25 Settlement - www.tokenpost.com",
@@ -985,25 +909,6 @@
    "kind": "krypto",
    "first_seen": 1797917480,
    "id": "ba5665fa5430aa17",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b9f3002ff1156080": {
-   "title": "Ethereum (ETHUSD) Receives a Positive Boost – Analysis –22-12-2026 - Economies.com",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWXp2RWdEc2RvMnNOaDNUV0VZM1dRMTd5eHd1X2VaTlBtZzE0X29zUnYtUkNIWkMyUkZNaUdXbzFGWDNISFVSZ09ZVHVBOG1PMmphUkNrNnhxazJkSGNfLWtRUVZBSEs5MnZqblN3X3RGSGFwZ3h6aC03c0dpajZlcVpDUEZhX205NWk2aklBYzlIdXFEdmh5VkNpUnU0YUh0X3dzS3ktZks4LUpOWUxkUzBJQ2V2QUpNNDdtMWJ6TlQwLVQzdnZLZkh1cw?oc=5",
-   "summary": "Ethereum (ETHUSD) Receives a Positive Boost – Analysis –22-12-2026 Economies.com",
-   "published": 1797909422,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797917480,
-   "id": "b9f3002ff1156080",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -8880,25 +8785,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "6865b9ba879dfb45": {
-   "title": "1 LAMPORT to BNB - Lamport Robotics to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aVnVnSzVDQ3Fsc0RraEMxSzF3NTVYVWNmTnNvTUVkaWJINDRaRl82LTNKSm1iTzhyUHpmSTJHcnotU3laS2V4UTVxS0pNU3Vqd1pDbE50OTdzdHZrc3pwSC1FaHNoVDFNOXhV?oc=5",
-   "summary": "1 LAMPORT to BNB - Lamport Robotics to Binance Coin Live Exchange Rate Bleap",
-   "published": 1797909500,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1797939661,
-   "id": "6865b9ba879dfb45",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "706de020a39df5e0": {
    "title": "HyperScale signs $1.5M deal to acquire 1,000 Dogecoin and Litecoin mining rigs - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EMFBiU25OYl94M1NwQTZaa3N2Q005ZnJ2bjJYanVjVzB3Skg4UU5WYm1DcDdjSG1VeGZwcVI1RFFQcHF6WDExX1FCNXRNY05XVko3Mm9kdmZoRk8zRWxuSVhrVC1BcWFiaGtTa1BCUnNVSUh6WVlzLQ?oc=5",
@@ -9663,26 +9549,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9dfe6a78a32a5096": {
-   "title": "ZEC Whale Loses $15.18 Million in Just Over a Month, Sells for Nearly Half the Purchase Price - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnJzVVd0RmJNODI5dkJwUzVEMFFSYUZrcU9Sd0x0MHBOZ2ZjYkozNm92d0JqT1dRdGRaa0IzNkk4T1Atc3VTVDRUcHRhWHF0S2R3bVVFZDlmbTBjRHV4QXVhOUE0S0hHLTZKaVdvRFU2SC1VaFdVRDN0dHpzaFlRaVllMXJhY3R6cGdLSFdJYUppNWRycmF5djdyM3RlYm9KRVpjdzAtWVF1ZTZ0bW1sZ0lMdFNLMDZHeXBSY2kzQkR0cnFBMkpkUXlB?oc=5",
-   "summary": "ZEC Whale Loses $15.18 Million in Just Over a Month, Sells for Nearly Half the Purchase Price Koin Bülteni",
-   "published": 1797909332,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797941470,
-   "id": "9dfe6a78a32a5096",
-   "score": -0.149,
-   "words": [
-    "loses",
-    "purchase"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -35751,7 +35617,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "668fecbff1e6a58b": {
    "title": "Pushpendra Singh: India crypto tax rule taxes gains despite losses - Traders Union",
@@ -59104,7 +58970,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e779a9c3313b86c5": {
    "title": "Upbit to List These 3 Altcoins! - Koin Bülteni",
@@ -60255,7 +60121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "07bd3314c869deaa": {
    "title": "1 XRP to MELVIN - Ripple to Melvin The Internet Live Exchange Rate - Bleap",
@@ -60413,7 +60279,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ff4706146519f73c": {
    "title": "Two-Thirds of U.S. Crypto ETFs Below Break-Even, With Fee Revenue Concentrated in Two Funds - Koin Bülteni",
@@ -60505,7 +60371,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3b7ac88905ed13bc": {
    "title": "Philippines Sets Joint BSP-SEC Oversight to Close Crypto Regulatory Gaps - bloomingbit",
@@ -60594,6 +60460,96 @@
    "crypto": false,
    "big": true,
    "cluster_size": 3
+  },
+  "500c11f59de34fa9": {
+   "title": "GENIUS Act Rule: Who Gets 12 Months as Stablecoin Rules Shift in 2027? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUG5qWUJmWG9Bd3YxODFxeG54R2NmWnZpNU5IZmtUc01xNHhUSnNVOGlIa1BoMVpiVFgwdDlDRExfbmZkNW50UTNkbHJHQXlQNF9ibXJzZnZ6dHBUa2NjdEdxZTdkMEk0OTNGRHFoVjRwTlNKNTNiYVBSdzdNWUNzY1VLaHpydw?oc=5",
+   "summary": "GENIUS Act Rule: Who Gets 12 Months as Stablecoin Rules Shift in 2027? CoinGabbar",
+   "published": 1798081200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798082473,
+   "id": "500c11f59de34fa9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fc992ed1d853111": {
+   "title": "Prediction: What Could 500 Chainlink or 30,000 Cardano Be Worth in 2030? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU2JDRUtxY2pCVHRhamd4WXBNenF5ZVcxZnItbjRUb2hrd21qbXcxd2w2akFMaFoxeV9pNEVSUEdQUWx4X1FzN1I3S0xPaG5oYnllU0dSYnI5MnlOVHZEX3ZVeWo1S05IbkdhVGxVV0JUV2IyaV9WNlFCTnVnUHl2MllGZ3ZJMWUtc0kzc01zN2MyRlBxbW1iQUZ1YmJlS3A4eEZoaFd2LS11UGNRYWJyeFRSSmtaZ2JxcEF1RTR4VHRMT2ppNW9LTXB3QzZqMUE1UDdaLUZITGZZdktEMTZDczNVdW1NN0JOTUE?oc=5",
+   "summary": "Prediction: What Could 500 Chainlink or 30,000 Cardano Be Worth in 2030? The Globe and Mail",
+   "published": 1798081052,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798082473,
+   "id": "1fc992ed1d853111",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "26ef243f2b8b2238": {
+   "title": "Lite Strategy stock files annual report for latest fiscal year - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZTUwQ3h0RmstTDdnX1FPWkN5em80emE3UzM4SmJUQzlWc1haU2txZGJxWlJXUE1KaVlZNU1ERldBWmsyUHZiZWFxRVY5MERRQmNPVjI1NWN4Vy1YMExSSXlEYWNHRGl1XzZXVWI5QkJrVnB0WlFiVVNLRS1tWXRfNDZTdGRNVTBnOS1GVDZRSmFrT2JicVRlU2NZSWpnRjVnWDEzU0UxMWtiM1ZFNV8yeklfLWdfMUhtcXBzYUVR?oc=5",
+   "summary": "Lite Strategy stock files annual report for latest fiscal year AD HOC NEWS",
+   "published": 1798081481,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798082473,
+   "id": "26ef243f2b8b2238",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "414d33044b869e21": {
+   "title": "Trump calls the US Fed a bigger problem than China. Why is the man he picked raising interest rates? - Open Magazine",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWlIOWFiUTBFa3BHNmZvWmh6M3NmQlBac0Z4OEEwRXdqbmFPblNsazBITGgwLUE3eERwbWlZVXRmWGNwWi1GRWtIQWVtSEl3VWVjRjBhSy1hOGQwTDU0MzdMa1RGU3I4UXpCdTA2aFdTaWxNY2FNVE15dkhZdHNvNkk2UGp5Z0wtUGF2OUkwUjJXVGJuNVJ2OTZxdk1Kb2lBUU81SFcwaW0ySC0zZFBJek45Zm5YZDZBNVdzQVJUZ2gzYXF6MHNlRGc3NlpDOVZ0?oc=5",
+   "summary": "Trump calls the US Fed a bigger problem than China. Why is the man he picked raising interest rates? Open Magazine",
+   "published": 1798081158,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798082473,
+   "id": "414d33044b869e21",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "149fc1a20d458591": {
+   "title": "United States Dollar Index declines to near 106.00 despite rising Fed hike bets - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ2h4YllTd0tZY09zYlViWWFLNTFtMDVROE1sNWlUN05nMTd2T2ZNVHBXaVJMWkJTT05zRDVoaFBnQTE4YUNRMVlvOGFJTnNHSnpCRnQxTDFGbVVXT09QWHBvYklJVXNBelk5MFVfb0pKVDlnWTNuOUM1b2VxTmEyWmhiNlFBeGgyU2o3RnlEemxUZzJ2bkJfQVFoRXpzSDhsVWtUN015NXpvODJvdWRSb1AxSXU5bFdLRE8xY0h3?oc=5",
+   "summary": "United States Dollar Index declines to near 106.00 despite rising Fed hike bets FXStreet",
+   "published": 1798080371,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798082473,
+   "id": "149fc1a20d458591",
+   "score": -0.482,
+   "words": [
+    "declines"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
