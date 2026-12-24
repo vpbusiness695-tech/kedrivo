@@ -1,99 +1,5 @@
 {
  "articles": {
-  "845245efa310c595": {
-   "title": "Cardano founding entity exits voting role, putting nearly 554 million ADA in voting power in play",
-   "link": "https://cryptoslate.com/cardano-founding-entity-exits-voting-role-putting-nearly-554-million-ada-in-voting-power-in-play/",
-   "summary": "Some ADA holders need a new governance choice to withdraw rewards. Their decisions could also shift Mithril’s Dec. 30 funding vote. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797958844,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797958917,
-   "id": "845245efa310c595",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "fa1492f859cd322c": {
-   "title": "BNC Stock Jumps 12% on First Day YZi Labs Can Buy More Shares",
-   "link": "https://bitcoinist.com/bnc-stock-yzi-labs-share-purchases/",
-   "summary": "BNC stock broke above $2.80 on heavy volume. YZi Labs has permission to buy up to 487,744 shares, but the filings leave the identity of Tuesday’s buyers open.",
-   "published": 1797958551,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1797958917,
-   "id": "fa1492f859cd322c",
-   "score": 0.519,
-   "words": [
-    "jumps",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "71940db505babc10": {
-   "title": "Ongoing tightening may restrict crypto demand for Solana under current policy conditions - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSDI3Sk1tZXdBeEliTmRhMm9lOERpZmdmd1lhM1ZZM2c3ellFc1dYWEwxM2RGNUlkTUtpQzZFTGhCNVVUQi1GY2lwRmR0NGtIcjJITVVmV0RFbUN5V3E4UW9ZYjV6SnJiT19Hek93c2VoUllDbUZDeHVBdGpoWm55Q2NRMktXMFZOdzF6TnJRWXNoRXc?oc=5",
-   "summary": "Ongoing tightening may restrict crypto demand for Solana under current policy conditions Traders Union",
-   "published": 1797958429,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797958917,
-   "id": "71940db505babc10",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "edee1ce1be89cfe5": {
-   "title": "Cardano’s Mesh funding bid fails despite 70% support - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9iRXJjc0tRZGVCb0s2Z091Z3V5X0NETGZvTGhQT29uV0lfekwtVTFFUlV6ZkRSeTRDakdQZGNaV3N3a3hKUUtDZElwd3BEa3BTSUt3M0VmU1ZFWkJWLWNHLWFMVQ?oc=5",
-   "summary": "Cardano’s Mesh funding bid fails despite 70% support Crypto News",
-   "published": 1797958348,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797958917,
-   "id": "edee1ce1be89cfe5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3f902bcd1332692d": {
-   "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-   "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-   "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
-   "published": 1797958863,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1797959468,
-   "id": "3f902bcd1332692d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "38332e671a99d3e4": {
    "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
    "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
@@ -175,25 +81,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "8f56f5ec1d5a368e": {
-   "title": "BNY, Coinbase Join Bitmine Alliance to Ready Ethereum Validators for Quantum-Safe Keys - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZkhfVldpbzZyQXlOSUI3UlNYV1B5Y2dpV092U04wVEV1YzdDQVYzbDFfOXNyUFVVYmNUSDBTLWtxcE9XRVBBaW12RmQ5dEdDTXpvQzZINUxIUTJmRlF1aGVIN2NiMHZkZkZhT2VoUlJpNDJtb3NPeTl3cXZhWDJFVzljUldLWWNtbXVneWpmeDRMaDNGMEF5R3lRN2JtVElLLUlYR0dBQXducmVBeEVsc0hIUjA?oc=5",
-   "summary": "BNY, Coinbase Join Bitmine Alliance to Ready Ethereum Validators for Quantum-Safe Keys unchainedcrypto.com",
-   "published": 1797958800,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797959468,
-   "id": "8f56f5ec1d5a368e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "bae256418166ed1e": {
    "title": "GetStake brings 2 million users onchain via Solana with tokenized US healthcare real estate - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVl9XaC1HWTBMcm8yUlB0TnVxbVY2V0VPdnJpem0zanpseExQUEtwa0diVFRRUFVWaU91V3pDMXIwWU5kT1hSY2FTT0NxZ2tWVmJ4MkpNLXJrTGN2SEZNNmdjUWFfVHZtZWh0V1JNaUhJLVhqaUx3eFM4ei1iN3doNFNB?oc=5",
@@ -231,42 +118,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 15
-  },
-  "38d8713e109b7126": {
-   "title": "Cardano founding entity exits voting role, putting nearly 554 million ADA in voting power in play - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRlhseFZkRXczMUo4SC1FVkQ1ZVJOV0x6UTU2cE02YldTRlUtQWgxdGM4VGlKZmhyNmNqejBIMDZOZFpZbmVodGMwdm5qR3JNeWcyaGsxOFJzUUR4R3pZLVlRQ194Y3hGVF9sWU5FMUFwZmdjczUtanp0LWlOS0pzbE1XVGU3dFhpMGhSMHJoRW5FbDJCaV9nTGRKc1kxY2tTU3hVZWlQMTlyNFhuZlRnWkJqNnB6bG5CVE9aRDBn?oc=5",
-   "summary": "Cardano founding entity exits voting role, putting nearly 554 million ADA in voting power in play CryptoSlate",
-   "published": 1797958844,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797959468,
-   "id": "38d8713e109b7126",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "03c3162ab43fb323": {
-   "title": "Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It’s Sliding 4% as Congress Sends China Chip Curbs to Trump - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNEJGdGhhSnVzX0U2VWJwMmR2d05rLTRlM2wwMHE1Zm5xeENOMUNHTWZsMVY4enU4aGd0UEs2QU5Vb1ZZNmN2RjZZRE1qNHRHcWdVSmtmUlNFenBoSXV2NkdoV3VuSDkzUEplaUt0cWtCbTJ5UWJQZGduR05rLUZfU1ktT2JVcEVONHhtemowT0xSaWNrZkZtb2ZVU2NvT2tS?oc=5",
-   "summary": "Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It’s Sliding 4% as Congress Sends China Chip Curbs to Trump Yahoo Finance",
-   "published": 1797958485,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797959468,
-   "id": "03c3162ab43fb323",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "be5814b051be3d7d": {
    "title": "EMURGO and Yoroi Retire as Cardano Voting Delegates",
@@ -975,25 +826,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9205398e80a380eb": {
-   "title": "Altcoin Exchange Deposit Address Count Rises 204% in Five Days - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05empDUU1fOUJ6OWV0NWwtbEhXZ2ZnMlMzY1ZicXlaVHhFVXNSWC1UWExmR2hnQzIwbG94ZnRpUFpiVG14RXdieUJVMGFieW9mc09jV1BOdWpjUQ?oc=5",
-   "summary": "Altcoin Exchange Deposit Address Count Rises 204% in Five Days www.tokenpost.com",
-   "published": 1797958436,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797963067,
-   "id": "9205398e80a380eb",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bef71ac1e1d79616": {
    "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWNYS2ZLOERHUnJWemx3RFNvbmJNU3pvUWQyNHlqX2hzRVA0LXlWMGQxdUNJN2lueHBOMV9JTXd4MjF5RW1wRWVlaXY0MjhrUC05Z3M1ZWFWMzc5MXJBU0lfOFB3aTUydWpDcUpOZ1o5VExkU19GanZxSG0tYmtodGJCcEVNS1g0QlVZSFY5Qkl1M19IV3hKZXpFOWtjNjZFSUJWd1JkV0hOYmI2NGltYkI5eHpGVHRyWmM0b3M5b3YxYlpGcmV3Z3NEbGQ?oc=5",
@@ -1266,23 +1098,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9b9959739182301e": {
-   "title": "Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGs2OG1YbzU4ZldtM1kyeTJNclkybnFqblFQei0xQVdDajVFV2RkSmY0cnpwWDYxWGdtcnhUcG44UmRBVjdKcXc0VS1MMWFBeDZ3NU4yZG9KQkpNUVZ0RDlpdnYweWJXdzE2bTFSZkpnVEEwcWJ1UE9WSDl5SFEtMXhSaXpvOTdVcTJzbktsX0tiTFdqd1E?oc=5",
-   "summary": "Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target Yahoo Finance",
-   "published": 1797958612,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797964289,
-   "id": "9b9959739182301e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2126,25 +1941,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f6a55f09b9137535": {
-   "title": "Gold, Silver Prices Drop on High Yields and Fed Rate Expectations - News and Statistics - IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkxNQS03dTY2WjVCdjMyVl82R1B4Uk4yY3B3ejJSRTdQd25zNUFQeXRrb3pKQXZvTndhZGRIQk1YVFNlTHRSaDZYQ2ZRV1plOHFDV2Y0enVtZi15SEVuRU12S1VHeDkxbWpGbmdDWENNZW13bGdacFJYYjFLMHEza0xNRnVGRUpBMXlRdXYwYVlCekZXdTJn?oc=5",
-   "summary": "Gold, Silver Prices Drop on High Yields and Fed Rate Expectations - News and Statistics IndexBox",
-   "published": 1797958435,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797967889,
-   "id": "f6a55f09b9137535",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "63c21ddf0c6424fd": {
    "title": "OpenAI Discloses Nearly Six-Week Pause on One Model’s Agent Fleets",
    "link": "https://thedefiant.io/frontier/ai/openai-discloses-nearly-six-week-pause-on-one-model-s-agent-fleets",
@@ -2952,25 +2748,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "0e2a24a142898b67": {
-   "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1c1OXdldVhCaE9CRDdZblprMXRZd0JDdTJ4QVp1bjN1RmNUdHNsWGNsQU5jeHdYcUIxQ3hVT09Ic3BXX0x4Wm9VNkc0SF96SGVaTXNHdlBxNjItNUpycXhnVXI0WGsxSUhDYmNTbHg1aUtkOURVaEhUdnZOTk41OS1zbTFUSXJiMTNqVWFudnNnMW1ISGw3M0Y1ODViMVExanNfZDdhMEdZOVE3VWtGYWJ6eHROLVdWd3c?oc=5",
-   "summary": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go? Nasdaq",
-   "published": 1797958860,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797970867,
-   "id": "0e2a24a142898b67",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "9e68a3a24efac2ea": {
    "title": "Nvidia: Forget About The P/E (NASDAQ:NVDA) - Seeking Alpha",
@@ -10583,23 +10360,6 @@
    "kind": "krypto",
    "first_seen": 1798003888,
    "id": "d9ea711e5c1501eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cf88c75c1e2c62f9": {
-   "title": "Circle's (CRCL) $300M Variational deal targets booming perpetual futures market - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeHhjVXp3emVSM2dxOURlOF9COEVMeEFza09lNXVqUGhZeTNyUzE5UmpxMTYwc2h5NGNvWXZtNTRna3l5MXdOZXhLWnhCSzJhWnR4MUx1M2RnY3pONmRmNTRnYmJ5bk1CWGZDOHUzNXh0dndOc3doOHA1WU9RMDlhZXRyaVVyQlhta2tBT3NaLTFla0xWTDN6UGZLSTZneTlMajdqelIxZTUyb2lOdGVyRDM1UHYwQlBqV1RGQ0xpYU40ZGF3ZE5iX1dreEZPMERTZldheTFn?oc=5",
-   "summary": "Circle's (CRCL) $300M Variational deal targets booming perpetual futures market CoinDesk",
-   "published": 1797958445,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798003888,
-   "id": "cf88c75c1e2c62f9",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -28520,7 +28280,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "5ad045c9d374ecb3": {
    "title": "Proshares Ultra Bitcoin ETF declares monthly distribution of $0.0158 - TradingView",
@@ -29595,7 +29355,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "217a02f93c6a4d2f": {
    "title": "Over 500 Million XRP, 5 Directors: Ripple-Backed Evernorth Fixes Board Error in New SEC Filing - TradingView",
@@ -29838,7 +29598,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "939df9f64e706f69": {
    "title": "Bitcoin Price Stalls Under $50K After Third Short Squeeze - CoinMarketCap",
@@ -30044,7 +29804,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "310a2211c70b0bb3": {
    "title": "The Fed Is Poised for Its First January Rate Hike in 21 Years - Barron's",
@@ -34075,7 +33835,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6fc2353dc1d17f0d": {
    "title": "Interest rate odds: traders see 88% chance of Fed rate hike in January - Kalshi News",
@@ -38995,7 +38755,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c975e934c6668722": {
    "title": "Bitcoin 2027 outlook: 5 forces that could shape the year - Yahoo Finance",
@@ -39130,7 +38890,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "edeb701c02213fb4": {
    "title": "SEC and CFTC face political pressure over crypto and prediction market rules - Traders Union",
@@ -40950,7 +40710,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ade5df0cf9ff8aac": {
    "title": "Nvidia Stock (NVDA) Rises 4.4% on Reports of SpaceX Order (Dec 23) - Gotrade",
@@ -51550,7 +51310,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3c785405876986cb": {
    "title": "1 QQQX to BNB - Nasdaq xStock to Binance Coin Live Exchange Rate - Bleap",
@@ -54160,7 +53920,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "aae0d156a72f1d6b": {
    "title": "Convert 0.1 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -56109,7 +55869,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7b8a0d67446a5407": {
    "title": "Atlanta Fed lowers Q4 GDPNow estimate to 0-handle territory (US10Y) - Seeking Alpha",
@@ -56120,6 +55880,193 @@
    "kind": "makro",
    "first_seen": 1798131065,
    "id": "7b8a0d67446a5407",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f804221565fcd9dc": {
+   "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+   "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+   "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+   "published": 1798131662,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798131694,
+   "id": "f804221565fcd9dc",
+   "score": 0.124,
+   "words": [
+    "strong"
+   ],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fa0cb48570f5046a": {
+   "title": "One Token Is a Third of Tokenized Commodities",
+   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+   "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares have […]",
+   "published": 1798131600,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798131694,
+   "id": "fa0cb48570f5046a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec487f274288833a": {
+   "title": "Evernode plans to shut down after hack and warns against buying EVR",
+   "link": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/",
+   "summary": "Evernode says changing its contracts takes more than five days, and fewer voters could help an attacker divert remaining EVR. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798131600,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798131694,
+   "id": "ec487f274288833a",
+   "score": -0.941,
+   "words": [
+    "down",
+    "hack",
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "96649fafa08606bb": {
+   "title": "Microsoft Warns of Unpatched Windows File-Sharing Flaw",
+   "link": "https://thedefiant.io/frontier/technology/microsoft-warns-of-unpatched-windows-file-sharing-flaw",
+   "summary": "Microsoft recommends workarounds for affected Windows 11 and Windows Server systems while it develops a security update.",
+   "published": 1798131277,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798131694,
+   "id": "96649fafa08606bb",
+   "score": -0.336,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5568d3fdd912b2a": {
+   "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+   "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+   "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+   "published": 1798131300,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798131694,
+   "id": "f5568d3fdd912b2a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5bad1e336b286a1": {
+   "title": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSnVKUEhsbGZHZl9RVDRRRU16WTZrYlNUdDhEb0Q4S1dfQ2c5LU52b0pULXVsVk5pckRZaWVobWo1LUlidHpjeTVkWjd1Yjd2QWVZcGhRSkNYWm0zY005NWxDbWVVTDN3NXl2ZDRnS211eUdGa0I1eHRJemNOZ21RMnRrVkc4YzhtTmVBeUVZeHRHcDBPOVNaaTBwWmg5bXRQWkg4aVNPTV9ERm5uVEpWdXJfWnd2NUZy?oc=5",
+   "summary": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List CryptoRank",
+   "published": 1798127566,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798131694,
+   "id": "f5bad1e336b286a1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1c37083c13fac5f4": {
+   "title": "LINK: a +6.93% Week Contrasts With a -8.45% Month in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IUlpabTlPZmlJTU1jQy1ZQ3E2ckk3SzAtcTZON21oWHYyaGVoU3pFVjJpbkJNd3hnOHdxaFVkRWpON1RlbXZOVTBkdTlrRVpMbmVMSnY4R3ZEeXVTUEJsb0cwWlpPVS1MQzZmYThESjI?oc=5",
+   "summary": "LINK: a +6.93% Week Contrasts With a -8.45% Month in CMC Data CoinMarketCap",
+   "published": 1798128180,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798131694,
+   "id": "1c37083c13fac5f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bd25c532bf4f3d89": {
+   "title": "Litecoin price Today at 11:15 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yMG1TQ3JELWtoM1Z6UkhxUzdGTXRUTG1SQlBlWWd3YmhCWUpzc3poNmVLY01hTWI1eUlUbm9aV1QwYWZNN3Q1TDRlVEFYNTJWcmI5Mi0zU2djOW43bkY1RnQ1dWZaVGEycEM1bXhOanZPLUF2cmRJ?oc=5",
+   "summary": "Litecoin price Today at 11:15 am ET Prediction & Odds - Litecoin OG Prediction Markets",
+   "published": 1798128503,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798131694,
+   "id": "bd25c532bf4f3d89",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "22f799fce076532c": {
+   "title": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgra - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOcTN6aVB0MmMwb1RzeHhVbHBBY1hQakFJZ2tqTURBY1VQNU10T3VidXJ3YWZYRS1FaFZ0TGRKYS1CX3FQS1h2djhEQU5wcVRvRmRnX3M4WjllbkJqS3EtRDNobWpLalRoOHNWQ2Z6SDdBa3hnODRpdDFKM0dmNUNSN1BIZTN4OC0tQXU4ZkJjSHNQMEN0dVpicE00WWppLUVJT3Jva213S3JNRjBEa3VRUURpVGlKWVJILTFVZ1VqTTRHb0Y0MFFNaDFTV2R3MThJRlVpeF9TSnN3WGctNzFMcnNmX1R2UF9rR0JLNUYxZ1dXU0FOb3lkMmhGOEptNGxKaUZfMmRiSzhhQmRRSVNUUy0zUkY5dGRwRDdwU3RJNUw0Xy1uRzBJc0FtMWxhLTRGN2hjbXB1RTBEVnpWVnB6UTJ3ME5BdHFmM3JDMWdIal8wYXlUSW9GYlZRRWRteThFSmVaN1ZHdWQwb1VfNk5Ybng5d3lFYjZXRU1fSEpSNmE4VDjSAYgDQVVfeXFMTkhNTnFmZDRHSDJ5dnFsejBITDFiWC1oNDdjbE5Hd0FZWl9hRi1nZVpqdE0zS3FtWUI5RWswZXZJWnVuQmozUlMtaUJnV0k5RW5EUERrNzVLUkVjZjhiSjBoWHIyUW9ET3paRkstVjdObllrdFBfNTN1dTZPRUtkZ19WN1JFdUZkSFJUUHpHTWdJQmtDNE0wWmpnOGJYRXVLeUNQTHNsTmRJcTFxY2o3dkVKOFhPYnc5ZU5wTDI2X1RJaUZTdTY5SXFUemUxMHItSmVnRURBUlJMLW9ybjk1TzVuSGstNjVvdGZJYjBOOWtfaTRSdGdWNmlDbGNaZmRiV0RXWVNmTUN3QnpkcnRsanVXX0pMZFhPQThHV1IxbEVvZEI3R1lnTjdwQURKVlJBRlFvZHg0YU1ob1JsTl84R0pwdkRyX2E5eVhJSXA5MDFCNlh2Uy01OXBJVkxNdzhFWGRvdTc1ZlVYVFFwd0sxMXhTRW04dU5JTkhpN2IyeVMwSW94a194VFA?oc=5",
+   "summary": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgra The Economic Times",
+   "published": 1798130395,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798131694,
+   "id": "22f799fce076532c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "df3a4ba9a7a6fee4": {
+   "title": "Goldman Sachs Sees One Last Fed Hike, a Weaker Dollar and an S&P 500 at 8,700 - The Dark Side Of The Boom",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa0NwaHI4ZzU4ZlZrd1VGUWdHZFA0YlZwUm9vSlBxRHd0aDVDNW9CeHM2bFlsMExVdUFwZmhVNTlCSWFPTWVKcEFrZTNyQ3VoTzNEMEp6VUU4REYxZTRuT2MteTlNMHJCdnZfWXN0cktfOUgxb2dMcUVxTEF4azFiVmRRcU9aT3c?oc=5",
+   "summary": "Goldman Sachs Sees One Last Fed Hike, a Weaker Dollar and an S&P 500 at 8,700 The Dark Side Of The Boom",
+   "published": 1798131573,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798131694,
+   "id": "df3a4ba9a7a6fee4",
    "score": 0.0,
    "words": [],
    "coins": [],

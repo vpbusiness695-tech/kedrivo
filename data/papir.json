@@ -16,15 +16,15 @@
    "risk_usd": 20.38,
    "notional": 1570.11,
    "entry_ts": 1798127465,
-   "checked": 1798131065,
+   "checked": 1798131694,
    "reason": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,24 $ nad 50h průměrem 42,15 $; RSI 14: 52",
    "quality": 61,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.88,
-   "last_price": 42.25,
+   "unrealized": -1.63,
+   "last_price": 42.23,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -56,6 +56,62 @@
     }
    },
    "base_risk_usd": 40.76
+  },
+  {
+   "id": 115,
+   "coin": "LINK",
+   "direction": "long",
+   "entry": 7.99,
+   "sl": 7.911700806695141,
+   "sl_initial": 7.911700806695141,
+   "tp1": 8.10744878995729,
+   "tp2": 8.14659838660972,
+   "tp": 8.14659838660972,
+   "qty": 227.87110060632926,
+   "qty_open": 227.87110060632926,
+   "risk_usd": 20.38,
+   "notional": 1820.69,
+   "entry_ts": 1798131694,
+   "checked": 1798131694,
+   "reason": "„Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT“; sentiment LINK +0,30 (8 zpráv za 24 h); trend: cena 7,990 $ nad 50h průměrem 7,770 $; RSI 14: 70",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.27,
+   "last_price": 7.99,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT",
+   "fees": 0.910345,
+   "slippage": 0.364138,
+   "funding": 0.0,
+   "funding_ts": 1798131694,
+   "trailing": false,
+   "atr": 0.05219946220323974,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +4.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.38
   }
  ],
  "closed": [
@@ -9144,14 +9200,14 @@
   ],
   [
    1798130460,
-   2036.98
+   2034.96
   ]
  ],
- "next_id": 115,
+ "next_id": 116,
  "streak_reset": 1798036560,
  "pause_until": 1798122960,
  "equity_last": [
-  1798131065,
-  2036.98
+  1798131694,
+  2034.96
  ]
 }
