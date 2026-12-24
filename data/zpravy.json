@@ -1,60 +1,5 @@
 {
  "articles": {
-  "796e542ae4851d17": {
-   "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
-   "link": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
-   "summary": "Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin. This post Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy first appeared on Bitcoin Magaz",
-   "published": 1797975900,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797976273,
-   "id": "796e542ae4851d17",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ac5a45052346c77b": {
-   "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSaHhMY1pTR0dLclF4N1BVQ2E4NmJmeWlYOWdsd3BUQ1VuX3RvSDVoUFdnX0NoM1R0cjF4MklLRFBsaG9nYmxPVml5d0ZFb2lQVk82R0Q2bVI4Y0Q1aXlFZ3ZLbF93MjJ0NmxEN1RzX1pUMV85VEE?oc=5",
-   "summary": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Bitcoin Magazine",
-   "published": 1797976038,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797976273,
-   "id": "ac5a45052346c77b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4b14ef15105fca26": {
-   "title": "Looputo Security Alert: DeFi Protocol Sets Loan Limit to Zero - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakY0ZXFoVW52RWpvbnBSNk1MMUpfallkaEFIQS1sQTJzVFd4M2NYMFdIYzNzWEc4RlVIdjgwemUwSUx0d1JqUzVSUlFhcEF0U2lrTE02Q3o2Sk9GajlxMlJCbDU2Z1ZLQ1Vvc25LSmhacjVLaGJmSHZ0aXhvZnBSclB0T3c?oc=5",
-   "summary": "Looputo Security Alert: DeFi Protocol Sets Loan Limit to Zero CoinGabbar",
-   "published": 1797975750,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797976273,
-   "id": "4b14ef15105fca26",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "406f5890528386de": {
    "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5%",
    "link": "https://thedefiant.io/news/markets/zcash-jumps-29-in-two-hours-as-bitcoin-gains-5",
@@ -79,27 +24,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "443ae53eba044ad4": {
-   "title": "Bitcoin rises 6% to $47,580 - KELO-AM",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43c0FhWFRpcndQaEVGd2g0YmJtMWpfSG5idzZ1cDktdTRHeFZzY2UxS3hXQ1Z3TkRhd0pOdXJWMkNxbWdqWjFXb0wxN2N4UEZ4bXNiem1tUUZIUThGdk9ISF9scw?oc=5",
-   "summary": "Bitcoin rises 6% to $47,580 KELO-AM",
-   "published": 1797976242,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797976901,
-   "id": "443ae53eba044ad4",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "03fec6c8e1247317": {
    "title": "Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - Seeking Alpha",
@@ -141,25 +65,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "413689ed5f7a0b4d": {
-   "title": "Ripple's David Schwartz Revives the $589 XRP Meme - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ05VaUVMbHkxNG81S19FRFRFbmRmRWJXSnR4a1Jadk56Tm9rSEZ2S0EyZzlqcXIxb0dVNm9qWHJ3STQ4SjJSbjdGZ2xkN05JWTBlVFNKckJQNzZBOVBnZnZRS3cxUjZJQnZmSkx1eXF0aEE0clRRcERQTEFfTGQ2OV9B?oc=5",
-   "summary": "Ripple's David Schwartz Revives the $589 XRP Meme Coinpaper",
-   "published": 1797976249,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797976901,
-   "id": "413689ed5f7a0b4d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "07cefab454452b60": {
    "title": "TDOG: SEC Form 424I filed by 21Shares Dogecoin ETF - Quantisnow",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjE3WDMweEZEb0swbXl3QlZlZ3FYNU9sa3NKMmlMbEZHU1VwRkhOWHFFeTA1WlhBMGRoSUpkSTRGTnhhTzNjOXh2dXFCN1cwZzVUd095ZXJzQzdNZk04ZGdEVnd5MEdESW5sMDYzMGdUYmVoaENDWmQtZk50TWRzSXpDbm5KNUp1ZnVfS2NmRHY?oc=5",
@@ -178,26 +83,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1cea1d7a91d338da": {
-   "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
-   "summary": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due Investor's Business Daily",
-   "published": 1797975780,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797976901,
-   "id": "1cea1d7a91d338da",
-   "score": -0.938,
-   "words": [
-    "falls",
-    "tumble"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "1f697f2459105d46": {
    "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat - CoinDesk",
@@ -280,28 +165,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 20
-  },
-  "c846ba81d0bc6698": {
-   "title": "XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRmVwbnJYZlhERERnYUdwZl9PcENNZlBNdXRfNFVYM0lGUk1rZWtCSGwwdUZnOTlaUm1UMXJ1Yl9tVTAxSFltVmdrakkxMUJ5VmRZbmpLVDFvQnpsNFJ4Um9aa01uUVA0R1BWVWVRVWFDZHdFS2NQVkNZajM0cFo4b28yemQ0YkRWbmNzbmZRR01xWVBiWmVqODhDc2t4b3AtVDlyeg?oc=5",
-   "summary": "XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 Coinpaper",
-   "published": 1797975949,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797977474,
-   "id": "c846ba81d0bc6698",
-   "score": -0.291,
-   "words": [
-    "bearish",
-    "recovery"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9e2fbeb96e8e6112": {
    "title": "TDOG: SEC Form 424I filed by 21Shares Dogecoin ETF - Quantisnow",
@@ -418,27 +281,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7aea4eea38a65489": {
-   "title": "Bitcoin rises 6% to $47,580 - WNWN-FM",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50akQwVTJyNFAzUUxMc1F1WjFFV0lGbGJhREhacWp0c2JPeWdYeGxxTzF3a0JnRWIxYzdabjRBcWZ3ZUZTQ2M4WXRWYXhialJ0dElrUU5lZWNvOHdEcndCQlJUQjdxZEgtTlRV?oc=5",
-   "summary": "Bitcoin rises 6% to $47,580 WNWN-FM",
-   "published": 1797975955,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797978069,
-   "id": "7aea4eea38a65489",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4c79d9cae408499c": {
    "title": "Ripple vs. Ethereum: Can XRP Ledger Capture a Larger Share of the Tokenization Market? - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYU9UT2wxSk8yWU9va2pXS3dmTFZKYVB1SldPYlIyTlBkZTdidnE1VjBRRFVma2NBRGpLeUUzckdEV19renBUUHJ2RUJHWnNMZDIxZzMwNmJHVE5DdXpJU0FHUkJhXzQ4WkpBVTYtNzZhTjAtbmRnbUVfTk1BQUtfMnFvdzRFOWhZNzVCQ2NhVmVZVnZzelpLNVluLTAtY1Bpa1RqQ0h1WGFGWWFOaU9zQTktTQ?oc=5",
@@ -475,25 +317,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "72be8da760b12970": {
-   "title": "Chainlink Ranks 16th Among Crypto Assets by Market Value - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hYVJVald4MHZZQ0J3SDlYUl9IU2J1V21UQTh5Y0lodEJwdXpKT0pBZHBiZC1nVmstM3ZHN1RaSTJub2RnQ0NwaWtnRWJfSWVtZWVmQklTQ1NfQQ?oc=5",
-   "summary": "Chainlink Ranks 16th Among Crypto Assets by Market Value www.tokenpost.com",
-   "published": 1797975739,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797978069,
-   "id": "72be8da760b12970",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -617,25 +440,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "725399d65a78ea0e": {
-   "title": "Dogecoin Ranks 13th Among Crypto Assets by Market Capitalization - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FU3c0QTcwd0YwYUcyNTNsNlJSV0ZwNVNYckdUeU1aMDRnNTF2bWItRkRpbGZsT2lBblRxUnpoOWt1amJhTjVXVFllTEZLb2dqNVBRMVhmeTJpZw?oc=5",
-   "summary": "Dogecoin Ranks 13th Among Crypto Assets by Market Capitalization www.tokenpost.com",
-   "published": 1797975770,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797978687,
-   "id": "725399d65a78ea0e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d03d5711cc34dc04": {
    "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules - The Motley Fool",
@@ -1145,25 +949,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 19
-  },
-  "83c60fbffaf06718": {
-   "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
-   "link": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
-   "summary": "▶ Bitcoin Magazine Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand DVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spending could force the Fed's hand in 2027. This post Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1797975928,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797981583,
-   "id": "83c60fbffaf06718",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "87bcadc2eb8ee082": {
    "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - Nasdaq",
@@ -3192,27 +2977,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a31aecda8e988fce": {
-   "title": "Bitcoin rises 6% to $47,580 - WHBL News",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16eVZzYVZXaGNoeWF4dzhSbTdHZnFnNFQ0aHJTZkpwZ0pucDZjZHN6WXN3WUVRaDJEdWpqU1c4QUJVQWpDbWx5VXhLbERXUU9TRnBwNnNJRldYVEZJdEJMeWlvNA?oc=5",
-   "summary": "Bitcoin rises 6% to $47,580 WHBL News",
-   "published": 1797976244,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797994274,
-   "id": "a31aecda8e988fce",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ae12a76797a28889": {
    "title": "Ripple vs. Ethereum: Can XRP Ledger Capture a Larger Share of the Tokenization Market? - Cryptonews.net",
@@ -35027,7 +34791,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ade5df0cf9ff8aac": {
    "title": "Nvidia Stock (NVDA) Rises 4.4% on Reports of SpaceX Order (Dec 23) - Gotrade",
@@ -50356,7 +50120,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "22f799fce076532c": {
    "title": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgra - The Economic Times",
@@ -50507,7 +50271,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7004ef9f810f9531": {
    "title": "Cardano’s Dijkstra upgrade remains targeted for Q1 2027 as a constitutional amendment goes to a community vote. - Pluang",
@@ -51462,7 +51226,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ae5ab99a90e62979": {
    "title": "Convert 1 LTC (Litecoin) to EUR (EUR) - Bybit",
@@ -53452,7 +53216,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f2bc9c39c597cdd2": {
    "title": "XRP ETFs Attract $615 Million in 2026 as Bitcoin ETFs Post Outflows - WEEX",
@@ -54747,7 +54511,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "857d6dce9b48e966": {
    "title": "XRP price targets $0.815 – Can tokenized stock debut fuel the next rally? - AMBCrypto",
@@ -55434,6 +55198,146 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "564ee9c181ae52ef": {
+   "title": "Can XRP and Dogecoin Rally While Bitcoin’s Dominance Remains High? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTFhpMVpXRnNVdDZHMEFEQlpFZW1ESUNMeUt3VDFnMjc1bFlDSzdXVERoVUR2VmFITDF0NDFqbEhUaFk4YVpSWXQwbmREcXNORUY0RmpSNHJ0Q1pGZlJVQ0ZpbE8wR19uU0w3T1R5RkxPWjRpbVlPbUpjeElYUERIMFBEczliWFR0clZtcE9weGozTnJVdVJFSG9xY0tnQXRJYVZYYmd3VXpucUZvd2pKajNOUWpMTE9yNE1uOUJlT3I?oc=5",
+   "summary": "Can XRP and Dogecoin Rally While Bitcoin’s Dominance Remains High? 24/7 Wall St.",
+   "published": 1798148940,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798149068,
+   "id": "564ee9c181ae52ef",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea084d603ba63368": {
+   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNMkVFVmlNaGl3ZGpITDVpNWwtVVJnVWxFVmprNjlpYkJpdVU5TW5LS2FKUTR5aU44bFR5eTVlLVRnN253VkJiLUtObmptV2RwMDlDb19CTVRSNy1tcE0xenZxWkRZWEZqMEQ4Y0lPNWx2cmE4YmdUZnVFd0x2bWVzeUVGVmU3OUoxd3Rsb1J4TklTVm9pU01heWliX1RHVE4zRFFVZVh3RmxvbzFaeVFuN3lnS0l0eV9BZl9LUkZJQ3JJLVZqRnQyQndJSGVIeW5FUDl3UWl1bGJ1MmtuTTVyZEdZTTZ5Z0RIRG5XckVUZHU0MWRkMXdwWDk4ekt4R1FuLVBjTFhuaEFTeV9yY0lKMlN0SGlGaHNLY29CZGVVQ2E0QQ?oc=5",
+   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
+   "published": 1798145995,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798149068,
+   "id": "ea084d603ba63368",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e521ba0266b5644e": {
+   "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMWhIR3hzbmxwSUdMdmpVR3VOUDU4UHdiQ08ySldXMWtaaVlnWnNrVmc0NHg0ZG1QV3lVaGNwS1ltMDZFWWhORkdmRW8wRkFvRzVvb3Y1NjR5cnk5aUVNbXVRMVdyZVNoQmRPdlJiMEZZTDFEcDU5TEdGQXIzV2JkY21xbThRb0pWMVZSVmZXMDBYWUNzNWRaUnFCNzBGVW1uVTdMUUdWN0hGV0NndzliV0J6cGN4Y3lJVWxn?oc=5",
+   "summary": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges The Sun",
+   "published": 1798144697,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798149068,
+   "id": "e521ba0266b5644e",
+   "score": -0.947,
+   "words": [
+    "crash",
+    "plunge",
+    "surges"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "f1e30c87939e038f": {
+   "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43RkRzZW0zTWM1ZDJDcGZmNU5ibEQ3ZkQ4cVVNdXpuNTBzeTJadW5uS3MtTXlpOXUzc1E5al9IajB6VlcxRVR0YWgzZU8yTXdyd3p5S3dR?oc=5",
+   "summary": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History Yahoo Finance Singapore",
+   "published": 1798076723,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798149068,
+   "id": "f1e30c87939e038f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a869a92339bed022": {
+   "title": "Dogecoin price on 24 Dec at 2:45 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvVEtrUmYwWjJGODk4UFhyMHV4bTUta1lFVENKcHBLYkR6eDRmTlBfdkZTeF9na0g2eHo2ZzNRS3V4LU5aQ3NYNWU1VE9zc3JZakJfbUU3a2VtV0p0cUpFeVJqQ1poYVNDTTJhcmZaNHJYOTdjZmc?oc=5",
+   "summary": "Dogecoin price on 24 Dec at 2:45 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1798141502,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798149068,
+   "id": "a869a92339bed022",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "7a8cde5ca0f28b3f": {
+   "title": "Buy Ethereum in Canada | How to Buy ETH with Credit & Debit Card in Canada - Changelly",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GeC1XM1VlWXM1MVBKLUxXT01KRk04by1WYlJQcXlleWdVUFZKTFRUUUFVdHBlRHRHQmJGYnhPaUhES0hqLXNR?oc=5",
+   "summary": "Buy Ethereum in Canada | How to Buy ETH with Credit & Debit Card in Canada Changelly",
+   "published": 1798129881,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798149068,
+   "id": "7a8cde5ca0f28b3f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b677f3e918f4cd40": {
+   "title": "[2026 Year in Review] Jen Bilango: Amid Tighter PH Rules, Binance Bets on AI Security and Remittance Utility - BitPinas",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRkFwRFJpTVItQWI4WWVqMEEyR21lM2YtR3NPek1tU253V01fbEpIbWpFQ19iNmRkNkZmVmxsREVwbUU1V1RYcXV5eEFtY3hTSzN1Q29tcVZNNlRreHBQcmx5MlRlZDNxeGZZag?oc=5",
+   "summary": "[2026 Year in Review] Jen Bilango: Amid Tighter PH Rules, Binance Bets on AI Security and Remittance Utility BitPinas",
+   "published": 1798069800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798149068,
+   "id": "b677f3e918f4cd40",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
