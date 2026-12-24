@@ -1,6 +1,111 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 99,
+   "coin": "AVAX",
+   "direction": "long",
+   "entry": 5.95,
+   "sl": 5.897123731993868,
+   "sl_initial": 5.897123731993868,
+   "tp1": 6.029314402009199,
+   "tp2": 6.055752536012265,
+   "tp": 6.055752536012265,
+   "qty": 615.0638950013309,
+   "qty_open": 615.0638950013309,
+   "risk_usd": 37.62,
+   "notional": 3659.63,
+   "entry_ts": 1798122682,
+   "checked": 1798122682,
+   "reason": "sentiment; sentiment AVAX +0,00 (0 zpráv za 24 h); trend: cena 5,950 $ nad 50h průměrem 5,815 $; RSI 14: 68",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.56,
+   "last_price": 5.95,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": null,
+   "news_title": null,
+   "fees": 1.829815,
+   "slippage": 0.731926,
+   "funding": 0.0,
+   "funding_ts": 1798122682,
+   "trailing": false,
+   "atr": 0.035250845337421566,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.5 ATR"
+    }
+   },
+   "base_risk_usd": 37.62
+  },
+  {
+   "id": 100,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 60.45,
+   "sl": 59.93316565737482,
+   "sl_initial": 59.93316565737482,
+   "tp1": 61.22525151393778,
+   "tp2": 61.483668685250365,
+   "tp": 61.483668685250365,
+   "qty": 31.29499239575967,
+   "qty_open": 31.29499239575967,
+   "risk_usd": 18.81,
+   "notional": 1891.78,
+   "entry_ts": 1798122682,
+   "checked": 1798122682,
+   "reason": "„Coinbase Releases Its 2027 Report! It Lists Three Conditions for a Bitcoin Rise, and Evalu“; sentiment SOL −0,06 (14 zpráv za 24 h); trend: cena 60,45 $ nad 50h průměrem 59,34 $; RSI 14: 69",
+   "quality": 85,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.32,
+   "last_price": 60.45,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "Coinbase Releases Its 2027 Report! It Lists Three Conditions for a Bitcoin Rise, and Evaluates Ethereum and Solana! - Cryptonews.net",
+   "fees": 0.945891,
+   "slippage": 0.378356,
+   "funding": 0.0,
+   "funding_ts": 1798122682,
+   "trailing": false,
+   "atr": 0.3445562284167884,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.5 ATR"
+    }
+   },
+   "base_risk_usd": 18.81
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -7802,14 +7907,14 @@
   ],
   [
    1798122077,
-   1881.15
+   1877.27
   ]
  ],
- "next_id": 99,
+ "next_id": 101,
  "streak_reset": 1798035900,
  "pause_until": 1798122300,
  "equity_last": [
-  1798121472,
-  1881.15
+  1798122682,
+  1877.27
  ]
 }
