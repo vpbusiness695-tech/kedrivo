@@ -1,81 +1,5 @@
 {
  "articles": {
-  "b9fcc94eb9c7c762": {
-   "title": "Eclipse announces wind-down 2 years after mainnet launch",
-   "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.",
-   "published": 1797936792,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1797937306,
-   "id": "b9fcc94eb9c7c762",
-   "score": 0.245,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a1d0df9e5d4ee23": {
-   "title": "Coinbase could bring stablecoins to 43 million users without convincing them to own crypto",
-   "link": "https://cryptoslate.com/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-to-own-crypto/",
-   "summary": "Eligible Kakao Pay Securities customers earn interest on won cash, while South Korea proposes barring stablecoin issuers from paying it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797937227,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797937306,
-   "id": "2a1d0df9e5d4ee23",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "389c9d3140bb653f": {
-   "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export restriction laws, though analysts say China may wait before retaliating.",
-   "published": 1797937020,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797937306,
-   "id": "389c9d3140bb653f",
-   "score": -0.291,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "ba7623e33eeedd1c": {
-   "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire. - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTlJJV2NUVzYzdEtZcXE5eVRJZ0R5SGp6bjFteTEwc1IyZFlYSEs4VDR0QXNwX3FRMmIzbWVRbXQ2UG1tNkhHVUV6WHRoemZBaDlIbUtqVFBzRUc0Vm02eTBJMEQyUExKUGxySm5PNkVSdld1SHpYQ3dBbmx3ZFNBem5WOE5GSTk0YkQ0S2p4YUFhSW9jRzlZcUlTbXA1a09EbTBwdGR4Nm5hMW1WV0FkSlFaeE42ZEdobHBMRjRPc0wyejA2S00teXU3SGk1TG44?oc=5",
-   "summary": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire. MarketWatch",
-   "published": 1797937020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797937306,
-   "id": "ba7623e33eeedd1c",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "1805bc84831a4db7": {
    "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
    "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
@@ -92,25 +16,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "41cbe7ad850e0ab7": {
-   "title": "‘Is Bitcoin Going to Make It?’ - New York Magazine",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51Unh2M0JVNGJqaktJLVBOakNudk0xY1pseF9MX3pEd2NtaXNlWHpwN0V0RDFIeGpSdzd0eWRKTkd4MUJPb1p4djhPdVFHV0V4b3IxLTN0enllY3ZKRTVsdEpiOEtWSVhxRWg1RTg4eVZNajdCTnFTeg?oc=5",
-   "summary": "‘Is Bitcoin Going to Make It?’ New York Magazine",
-   "published": 1797937208,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797937861,
-   "id": "41cbe7ad850e0ab7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -174,26 +79,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d052098fd67cd08c": {
-   "title": "Eclipse Foundation to wind down Eclipse Mainnet two years after launch - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtb3JhTjFud2pKRmI2WEEtZjZ4WHcwbVJPNlg3Xzc2Uk5wWFlNNnZlMTd3MGJEQmtJUzE0eW9nT0pmVzJUM2R0M1NpVWJKcEtHVFc0dG5jTDlYRlZuOVJha1BqZ0JTNGxXSnR2aUxZc1JNdVR1di10dk5iNEo?oc=5",
-   "summary": "Eclipse Foundation to wind down Eclipse Mainnet two years after launch Crypto Briefing",
-   "published": 1797937210,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797937861,
-   "id": "d052098fd67cd08c",
-   "score": 0.149,
-   "words": [
-    "down",
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e8c6e78a6152391d": {
    "title": "XRP price at Dec 22, 2026 at 7am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQUp6d1FOZ2pLMTRpMGpaRkp3SkVLMnlHa1pJYndDaEUxa2xhWDRZczJrSzVHdF9uekhLZzZtLUxULXhVMWxHZlVnQVhNOVJBZERkZWE4RDBpN3FUWGZWNk10SGJhcjZDTERZMjN1cVNhS1c0WFQ2aGJxUDF0dldTemcxN0p4N0NtQXdMVnF1TGh5MEhERTRNbktBTjFRRGg3bEg1cE5MaUpRYTBDcHc?oc=5",
@@ -213,59 +98,6 @@
    "big": false,
    "cluster_size": 23
   },
-  "b7ed6e47a6646ef8": {
-   "title": "Remittix Launch Status: Has RTX Reached Its Launch Stage? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLXo1ODI0Q2I5ZEVaY0tCazRIUzNRQmVOWlE4WHB0Uk11elBmSjlDblFJQmdxbGpIcDBsRFh1M2NFRmpUVHdkLWV0YVVISmRjTjdLMHByN2hhUVd0MU9PSHkzcVhzY2IxWlNkUFYtOG5fb0wtWUU3cGstRHZBY1c2MTJZMlo?oc=5",
-   "summary": "Remittix Launch Status: Has RTX Reached Its Launch Stage? CoinGabbar",
-   "published": 1797937140,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797937861,
-   "id": "b7ed6e47a6646ef8",
-   "score": 0.635,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2b779a32a809b039": {
-   "title": "Top CD rates Tuesday, Dec. 22, 2026: Lock in up to up to 5.20% - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UclUtTGRLUzc3cE04dWwwZkxSc05leGpmQ05NZlZidUlTTXU5dzZ0a09hTUpaUXlsMFE4SW9PbGU4Um96cmM0alVrUkt4ZW05eC03VkhOcVF5dw?oc=5",
-   "summary": "Top CD rates Tuesday, Dec. 22, 2026: Lock in up to up to 5.20% Fortune",
-   "published": 1797937260,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797937861,
-   "id": "2b779a32a809b039",
-   "score": 0.422,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d0b6c695be239451": {
-   "title": "Trendy na CoinGecko: Ondo (ONDO), Sui (SUI), Artificial Superintelligence Alliance (FET), Hyperliquid (HYPE), Bitcoin (BTC), Zcash (ZEC), Initia (INIT)",
-   "link": "https://www.coingecko.com/en/highlights/trending-crypto",
-   "summary": "Nejhledanější mince za posledních 24 h (bez sentimentu).",
-   "published": 1797937200,
-   "source": "CoinGecko trending",
-   "kind": "trend",
-   "first_seen": 1797937861,
-   "id": "d0b6c695be239451",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "big": false
-  },
   "751d7fbe3f8f43fb": {
    "title": "Aave Labs Proposes Legacy Status for Older Releases",
    "link": "https://thedefiant.io/news/defi/aave-labs-proposes-legacy-status-for-older-releases",
@@ -280,25 +112,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7c615a69c0f64d59": {
-   "title": "BitMine secures 5% of ETH supply – Why its Ethereum bet isn’t over - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOODZvSmpSRGo2X2xJQkt0Uk9TdjNPWG1URGpmalFKSzhTYzQxYlpSbUZVVlp2ZWRsaWJ1azVKTkNvZE1JOHhZUlpBdWtuaGhXMmhSUzFhYzR0UW1IVXFrUlgtRFNnUGEwLUZNSVRyWTI2WDJpbUZ6S3pwYk9kX1BqUF9HcmhPd3NTOGNPTTBB?oc=5",
-   "summary": "BitMine secures 5% of ETH supply – Why its Ethereum bet isn’t over AMBCrypto",
-   "published": 1797937211,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797938466,
-   "id": "7c615a69c0f64d59",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1337,25 +1150,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fc00a77c29d6d1ec": {
-   "title": "Jupiter launches Portfolio Wrapped so users can share their portfolios - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94N0ttUGRpS1NvcFRlMEhtQmFQVDNMVE1FTGgwTXdkVEdFX0ZZY0VVNXJqTmpPTHUxbkhMSW00NXlNTkc3eFlfNFNYV2lPYXdXak81d1dfeFVYWmVvR1plVk9WbnBURUpjcHpNT1Uwcw?oc=5",
-   "summary": "Jupiter launches Portfolio Wrapped so users can share their portfolios Crypto Briefing",
-   "published": 1797937263,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797941470,
-   "id": "fc00a77c29d6d1ec",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d67b0aa27f87803d": {
    "title": "XRP price at Dec 22, 2026 at 8am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQnhuVm43UFlMTVFTWjJVS3dzSFBGN0Y3M2ctMnhEckt5SFJjTDMyWVY2eHBJcFBaalRFeDZLY3FCeGtibEFoS2VEcGVxNVNmN2dtTHEwS25ZSHhtY1V2ejZBdjQtUUFrMmdBTVpEM0xkM1oyX29qeWJndE1yMllwTG82QzlCazh3VHlfbm1oZEJaZTBYUW5KVFkwOERpVm9ycVJ5Vm04MWpnMHFhS0E?oc=5",
@@ -2011,25 +1805,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "cb272caf4f7c8399": {
-   "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire. - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcHk5WkdRMlg3R19oLW5HNUdCM3lEVExMY2xyV0FZTlBzVEdmSEozUlhMRmpieFQ1d3pXT3FUWWdRWlZXZnA5MnFQSTVjamtyTHRzYzYyNXJ2VnhvU2VMQlVnMXZqbXJJZ2NYZGh2MnU0ZGczdHg4Zi0xejRTVlctQkphY29YMEZWTmV0OU5mbzNSMGlSZzR1b0JxVjlyVkxNbGtOY2U5dFpWcEozajc5MEpJeUx1OVVLY3BNQkpDQ0xSYVpDRDhaUE1Qdnh6SUphNm1nVGVTODZYaHY5czZZZHlSMjMzMXdCUTlZ?oc=5",
-   "summary": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire. MarketWatch",
-   "published": 1797937020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797943283,
-   "id": "cb272caf4f7c8399",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "9c48db626ce34652": {
    "title": "Nvidia Peer Looks To Ring In New Year With A Breakout. These Clues In Focus. - Investor's Business Daily",
@@ -6088,23 +5863,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c79a32d49ec4451e": {
-   "title": "REGULATION | Hong Kong Orders Crypto Brokers to Strengthen Security or Suspend Withdrawals After Hacks - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmxTN0hxZWhjTGtrWDRIcndTQ0xhRkoyc1picTB3QXc3djVBZXYwQ1poUVZyRk9URHh0V2ZDTklJNjZPUUdGcy1nTWh6WWNVWnF6NXk4TjdwVTIzeW82TEN6cHRvcnVPT2ZrcWk3RFYtOGJUYU1pX1AwUTVncnMxcnV2UGNNOVVOZWtoag?oc=5",
-   "summary": "REGULATION | Hong Kong Orders Crypto Brokers to Strengthen Security or Suspend Withdrawals After Hacks BitKE",
-   "published": 1797937246,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797954069,
-   "id": "c79a32d49ec4451e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3ff7c9042c9db9fa": {
    "title": "Why Nvidia Stock Dropped on Tuesday - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUZBa0ZYanBYMjRMYW9QVWNuVVhlZHg2dWtyMEJYQlVuemR2NmhHbUpaN3pMc3NCcklodGJjUG5OYm5zbko2SUt1YkcxM0ZfWmx2ZEM2bHF4X1d5OXdkWDRxOEMwdXBiTzVyOFZ0ZUY5SElSY3drQ1BzMEN4amI0VG4zcHU?oc=5",
@@ -9974,25 +9732,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "c95d554caefa1274": {
-   "title": "Best high-yield savings interest rates today, Tuesday, December 22, 2026: Earn up to 4.6% APY with multiple offers - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZzcwR01XelNXQnoyMEpYU0tzc1BVQmh3UElUaWJSOGZVdjBQQWN2M1RaaVFaWHB4enJQdHZTWDdSTlZtZFpuR2Z1QVp3Y0JUWHRNbm82MXlQZGtVMzdRTGRPSG1iX0toNF9iSzZRcFhvdmtpRjJVOFRDNTAxQ3MtTmVMa1B4WVhtbGVhSlgxZm5oVk9mSWpwaXZIX3czbWxqVlBFTXNhNGItZUhna3Noc0hremcydWwxbXNiY3dZSVVtYk1mTW1zMmZPWkoxUXlicTJtZUxDcWdDblJQTlRrblo1NlN6dUlwRlJoRjlsWjFlaktOR1BFV0ZVT2FQeTNQYWFSRmhwNm1UcGEwekIw?oc=5",
-   "summary": "Best high-yield savings interest rates today, Tuesday, December 22, 2026: Earn up to 4.6% APY with multiple offers Yahoo Finance",
-   "published": 1797937200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797963067,
-   "id": "c95d554caefa1274",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "0c498ce8cbeb3588": {
    "title": "Fed may pause rate hikes before hitting 2% inflation target: Delphi Digital - Crypto Briefing",
@@ -27750,7 +27489,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "b8712571beac3264": {
    "title": "Why is Bitcoin price up today, December 23? - Crypto News",
@@ -28372,7 +28111,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1a5a3560fb47655f": {
    "title": "Key facts: Bitcoin Anthropic proposed defenses; Strategy bought 1,500 BTC; firms sold BTC - TradingView",
@@ -28730,7 +28469,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6bdb0dec0f0d2f0e": {
    "title": "Cryptocurrencies Price Prediction: Ethereum, Bitcoin & Crypto – European Wrap 23 December - FXStreet",
@@ -36620,7 +36359,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f755e6540cc27d57": {
    "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs - Bitcoin Magazine",
@@ -47664,7 +47403,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "21f4ef084bfc8f0b": {
    "title": "Spot Bitcoin ETF Outflows Hit $2B; Ether Sees Flows - Briefs Finance",
@@ -57835,6 +57574,25 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "34de17680e58b8c0": {
+   "title": "US Treasury finalizes rules for state oversight of stablecoins",
+   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+   "published": 1798109782,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798110099,
+   "id": "34de17680e58b8c0",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
