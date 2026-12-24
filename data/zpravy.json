@@ -1,77 +1,5 @@
 {
  "articles": {
-  "36c6875b647c6324": {
-   "title": "Solana Foundation, Sovico Group to Examine Tokenizing Vietnamese Assets - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FdUpZOGkxeTV6am91QnJEWE96eVJxbG9xZDQzdXJVX1ZYb3FyYThqR0cxUUs5YTZiNnZadTFDMUlHUGdBWVM2eHdGdVpwdzBFMWxhUWE4UmdFODI0ZjN2MVloZFgzU3YzN3U3cFYxdWtPRG1NeUE?oc=5",
-   "summary": "Solana Foundation, Sovico Group to Examine Tokenizing Vietnamese Assets BigGo Finance",
-   "published": 1797957300,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797957667,
-   "id": "36c6875b647c6324",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2d3c45f38353369a": {
-   "title": "Blockchain Privacy Emerges as Crypto’s Biggest Next-Cycle Narrative - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNThXQmM5dGZyQTg2UjR4WGFGQkxYTlZJdll2M1pRbmozT2I2NjM2QzZYTC13b0xfTlJEeHpGOUlTTnZUS3UweGxwRFUtNDVELTRvZXFkOE1UX18xWW1yQXNmVnNMOG5KejlzTU5hVm5PU3FsX2N0eGxhbFJid1MyU0otRFJtWWI5YnZzbzB2elJueWFfUFRmMlRjc3FVUmfSAZ8BQVVfeXFMTTU4V0JjOXRmckE4NlI0eFhhRkJMWE5WSXZZdjNaUW5qM09iNjYzNkM2WEwtd29MX05SRHh6RjlJU052VEt1MHhscERVLTQ1RC00b2VxZDhNVF9fMVltckFzZlZzTDhuSno5c01OYVZuT1NxbF9jdHhsYWxSYndTMlNKLURSbVliOWJ2c28wdnpSbnlhX1BUZjJUY3NxVVJn?oc=5",
-   "summary": "Blockchain Privacy Emerges as Crypto’s Biggest Next-Cycle Narrative Coinpedia",
-   "published": 1797957091,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797957667,
-   "id": "2d3c45f38353369a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "06dd0745c65b0765": {
-   "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
-   "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
-   "summary": "Protecting against quantum attacks was once thought of as a research question. Now, it’s starting to become an investment reality.",
-   "published": 1797957600,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797958280,
-   "id": "06dd0745c65b0765",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ce9b12a1df84e457": {
-   "title": "Could Pepe Become as Valuable as Dogecoin? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmRrVGpLa3Q1cTg0LUpxaVhITUM2MkxlUUhxVnA1V3dJejBIaDFnYnBBLUdvQ041R284WWVjZzZ2a2tvc0VGcjZKUzJ2cGM0SlNvSHpqamZ0UE94ZU43cFlvMzhYTTVxbzJSdkJxVHF6OVRVTFNMZXg2elJjTHhPSF9WXzBUcE11YkZxWWhFODFhd25TRXpPYVVZVE1GQmYySUE?oc=5",
-   "summary": "Could Pepe Become as Valuable as Dogecoin? 24/7 Wall St.",
-   "published": 1797957540,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797958280,
-   "id": "ce9b12a1df84e457",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3cee856f4ca0e02c": {
    "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQODh1RFFyamlFbWxYOG5BcmJRa04ySjhQRDJjQVc1dXBtLVNkUkZ2QUlNSnZITlAyajc2bUhTT2ZmUUxWMXRldUk4R0ZhVDZhcURvOXpXdEZlbVpKX2l6M0k3RkhZb09qalZwLUJnMFl2UHdzbGI2cFpEbmJaMlUyblJQemYtUDhFVHR6VlBaT3BlanVZb25tbDdxTFdoVmcxcFNZaUJNd284QjItck5fNFF1eFFGcm5xVE5qYl9TcjJiOGdIMXB4RVpQVXBBOWRZOFVVc2ZDeTg?oc=5",
@@ -165,25 +93,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9c6c561a5e2f3a39": {
-   "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXVhXzZiUTBKakRSM1pWVXAxTVhXUXZQS0ZMUHBibVZqTi14bjhHX1hySmtiSmRaLXlIeGJ1Q0JMZmQzZGY5YUFvcGZNT3phMHhaVEk4Mzl3cFY1YWUzUnkySDd0MjBPNjhhd0d2UWZIQmVYelpUQ2JvZXlyalBBbDYyaXItQTVvNU51eVYzUDRXNV9JSGRuMzA4U0RXMXV1amFYQWRKTFRoTEJScmNJLUlzNTdKOW9RREd4Sk5YZkRMcHFJZk5J?oc=5",
-   "summary": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting CoinDesk",
-   "published": 1797957560,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797958917,
-   "id": "9c6c561a5e2f3a39",
-   "score": -0.809,
-   "words": [
-    "sues"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -522,23 +431,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "1bac7a1f42d99a45": {
-   "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom) - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVHBXOWtMR0RkUDBrUnJyZVBoR3Q5Wk91eHNPVW1aWEJJRi0xX3RWbEhoX0l0cXBxbVFnT1NlSDFFdFNYUUJaR19DeDUyWnlOX3c0aTBLQmZjZk9ENGprVjNYbUVmZ2tySXpwejFTdG12YmlVcXBReGxOeUhxejlTRGlEend1OVRWWUljc3dmMUE5Ml9qaFlDbGRNblY?oc=5",
-   "summary": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom) Nasdaq",
-   "published": 1797957120,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797960695,
-   "id": "1bac7a1f42d99a45",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "03ff323dcf1ff790": {
    "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go? - The Globe and Mail",
@@ -942,23 +834,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "29076c924c6c67ac": {
-   "title": "Bitget Bags 2 Crypto Licenses in Dubai and Austria, Expands Global Business - VOI.ID",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUbXhlS3AyTUJzY1pzclRGeE03Z25ycXYzTGhkMXd1ajU0QzVYRThneDNuVXFIX252S3FrVDFmMENhcmVjdFIw?oc=5",
-   "summary": "Bitget Bags 2 Crypto Licenses in Dubai and Austria, Expands Global Business VOI.ID",
-   "published": 1797957640,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797961875,
-   "id": "29076c924c6c67ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4d6003d5c79bd8f5": {
    "title": "Tanker Attacks Lift WTI, Heighten Fed Rate Odds - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEFBZUN2clVnZUl3Smphb25pMzRCS0xMeXpPY3dSMWlQWlBCX2NCWmF2M01MZnFRRURuc2JZLXlCR2lJVHQxRGVTYS1tdzB2Rmk0a2g2eGNkR0xDZjFlOUVKNHppaXlIU1RuWEpULTBOZ3RlOU1QNWtzYkxZOE1YVVoxS25WLU01eFJYMUtPR1NVUQ?oc=5",
@@ -1030,23 +905,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "925d6f2341ce0347": {
-   "title": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom) - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHdyelNqQXVxNzZRZDRLSURsOTJBcEJCMXVHcGZEb1RRVC1EamQ4VGhBdHNWNEM5QWJMQjNnS1U1ZmdpUDNpbGNxYUwwSEFhcTFIMkhXOTlONkZULXR5dXJSN1lNbWUya05FUVZOT1BOVmtBVjQ1VzJhdHJIVzdZa2JDX01URzEtRkZnWmszNkoyT2xS?oc=5",
-   "summary": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom) Yahoo Finance",
-   "published": 1797957121,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797962496,
-   "id": "925d6f2341ce0347",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "82a7137a51d14b4d": {
    "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns - Yahoo Finance",
@@ -2281,25 +2139,6 @@
    "words": [
     "fall"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8363dd8521dbc605": {
-   "title": "JUST INu: Bitcoin dominance dropped to 54.36%, the lowest weekly close in over 2 years. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPT01uZDYtSVpqN0hOcURfQm9qRXBCYndhNk5WbkZFbUs2Rk1CcEQ5TVQzcXg2YmZTWm5CZ3l2VFBhVFVpckFLMnNfdUxFZGd6cXl0NUZLOElvQl9FWURCUUF6YjJMNkNpaGFoajVzRWNsVW1xR08tWTB5Q193TEh6SlNodVNJaDFSaG1WS0xRXzl0SzkwMm9uM1pXZzBGZ2otaVlrZTJROHhzS2tzSDJOX1I1dGRQekVGYnJjOFFoQ0h1bWFnVmV2STNnamp5NkFnYzczdzVqVlp3TUh0ZHY3Y3ZPUW5zSUFLcTNtS2VqX1ZXOXBxX1BuZFBqNS14Q0hEa3pQakNuTHN6Y1lhNGpGQUFNalRNaUVETFBCRmdFWnBWLWptNFJOWFZzV3d3Zm5UU084U3NndXR5X09kWHJTVk5MM1U1aGxVTV9qbS1Yam9HSXZfTThwSVZrNGZ6c2lTQ3BYUGtCbmZHV1JpeEx1T1dRcXM2M25YanVFTFRla2ItLWk5UE1qTWJPU25hN1k?oc=5",
-   "summary": "JUST INu: Bitcoin dominance dropped to 54.36%, the lowest weekly close in over 2 years. Moomoo",
-   "published": 1797957152,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797967889,
-   "id": "8363dd8521dbc605",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -5439,23 +5278,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8eeb5e5f06346fc5": {
-   "title": "Prediction: A $5,000 Investment in Nvidia Will Be Worth This Much By the End of 2027. (But There’s 1 Caveat). - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPeFBvWmlyVjE3ZEh3Z2NrNThEVXhha1RlM1VyNE5KVzNNVzZVWUxzWUx2VHJRNzhDaGgyeF94Q085MnVCUVlRNXZTbmlUblhyVGlWVzl6M04teU40eDFNZUFQcnh1UENBUGZzU3ZGeU9VdVNCblY3UkUtYnBIcDducGhvS21VZVd2eDdFemVmZDFUeS1ZLWRWektyU1N2S0x4N1ZHc3JxcTJOVmpuVTVqUTZBNXhVQThpbi1OeFdMbFJYWUloWlV4RUtWRUNQQXRvZDVwc0FnUDltcU9URzNVS3lmNk9SdUhPdTFsXzJ1X0ZrWTJKRkh6ZnFJS1hQcVd2VmJ2TVBsRWxrakN4MU4yQU9YTWZCT1RS?oc=5",
-   "summary": "Prediction: A $5,000 Investment in Nvidia Will Be Worth This Much By the End of 2027. (But There’s 1 Caveat). The Globe and Mail",
-   "published": 1797957206,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797977474,
-   "id": "8eeb5e5f06346fc5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "e187844037337c97": {
    "title": "Australian Dollar holds 0.6500 as RBA warns on sticky inflation - FXStreet",
@@ -12708,25 +12530,6 @@
    "kind": "krypto",
    "first_seen": 1798011100,
    "id": "45843e22affba6dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b2055035b8713a23": {
-   "title": "Who Delegates 550 Million ADA Now? Cardano DReps Exit - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DU1pjVUo1ZG5XV3J4a0FuTmczUGZmODVXdnRMdHQ4bGJ2Y29RRTVqZHgwTk91dzVUSExUUU1YQURXdWJZcmkzajJXc25pcHZ1VGk4X2k1emdUbmljQkNGYm5oaU9ZNzVrWV92cF9PV05JeExlV0o00gF8QVVfeXFMTU5qTmF6UjdCdVFjVW5adzJURU5uVmhzNmtJSVowRWJGUGJxM1B6a1YtOE1ILTI5aFRlN3FoM2dveGkwMnROMkNRQ3pxU04tT2U4dVI1ZWNKTDZ3eDBzLWpUWTM4X18tdW1SX2E2a3dJQWRWYlVydG92enhlZA?oc=5",
-   "summary": "Who Delegates 550 Million ADA Now? Cardano DReps Exit U.Today",
-   "published": 1797957525,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798011100,
-   "id": "b2055035b8713a23",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -32702,7 +32505,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ad6bfb7bd61aa3ca": {
    "title": "Convert 1000 JPY (Japanese Yen) to BNB (Binance Coin) - Bybit",
@@ -41975,7 +41778,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3e2c14ccbb40a69e": {
    "title": "XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever - BeInCrypto",
@@ -50210,7 +50013,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "21bb1b5fa5d92d27": {
    "title": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears - CryptoSlate",
@@ -51565,7 +51368,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "34bc430be03caae9": {
    "title": "Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT",
@@ -55321,7 +55124,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9a26bfbfea5a612e": {
    "title": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Yahoo Finance",
@@ -55400,7 +55203,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "347979835a5e25f1": {
    "title": "Bitcoin rallies toward $50,000 on Christmas Eve as shorts are liquidated - PrimeXBT",
@@ -55756,7 +55559,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4b422ef083ef9f9f": {
    "title": "Michael Burry is betting on this top chip stock as he sees Nvidia’s reign fading - Business Insider",
@@ -55771,6 +55574,257 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3f52218fae9f7f1b": {
+   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+   "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+   "published": 1798129560,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798130460,
+   "id": "3f52218fae9f7f1b",
+   "score": 0.588,
+   "words": [
+    "lower",
+    "rally",
+    "recovery",
+    "weak"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c4c44d62249545e": {
+   "title": "Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeW5tbC1VU25ydHYxbFJYaGJOWmU1SFV2a0lFdWo1M1hKYndTY0lGZFNLR0N6ZHBSTzlKbks3ajRvdV95SDJSTW5YQWNTQ0owaVJUZmo0VmJkVlBsMExNbV8zX01xQndaX3JQb2FzVU1NMGNEWENWaWxrTTI4My1PdGhabURyNzQ0QmVrejUyNENHc0hJcVBPVjRqdWs3eU5hWWRz?oc=5",
+   "summary": "Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In Yahoo Finance",
+   "published": 1798127828,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798130460,
+   "id": "2c4c44d62249545e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7e19b8891d6c5995": {
+   "title": "A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQUZfOWdaVzAwbTFlM0lmcWI2b0t5aU1oR3dzX1UtS2tKXzNkcDZSQWNLTFNhRUhsS0JaZFRrX0VYZkVkaEhHX2hwMTN4ZG5IV1lNZ0RVV3hFRkMtZEtqckhEa2tLSUU0S3RlcmhfY19NS1FrZFN3Vld5MmljcmhTOTlOdW9QWHo4b256eExHdVlyQnhPTnZiTGRvYjRZc0lJSk9UckVEa0RxRHlFbXY5YlpxOThkTzF1QmpURjJnNmhfNWlqNW45dGFtZ3pIcnZNREtZa1JPWV8zWTJBSEtMcHdZQ0Y2aFZGTFlRMnl0M1lrWlN4V2RLeURUOTJlSHM?oc=5",
+   "summary": "A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry? The Motley Fool",
+   "published": 1798129322,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798130460,
+   "id": "7e19b8891d6c5995",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d5f0bcc8881b1ae": {
+   "title": "Was there even a bitcoin supercycle after crypto hit 2026 bear market? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb3FJZGY5VFhfMUJSMGpHNHJERThxSFQxUDN2M05qZGJHVktPSE1vNW1Sd2RXeDBtTXZNMF9vTmxwbnllbUpfUnEyY1psdHFKUnNtT1pBdy1KZWREZWpJbkJKYmNrWGk3d2pIaUVuWG5fUWV5c041NWxjU0g5dmNVQXhOOVdoNkNLMWlncjRndHhtOXpha3lOOVRjdWdaWkxBWl9zQ3gxVk1pbUtTUWo1bVl5bV9iV0U?oc=5",
+   "summary": "Was there even a bitcoin supercycle after crypto hit 2026 bear market? Yahoo Finance",
+   "published": 1798128000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798130460,
+   "id": "0d5f0bcc8881b1ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "716e0815ee7647c5": {
+   "title": "Cryptocurrencies price prediction: XRP, Bitcoin & Dogecoin – American Wrap 24 December - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWVfRzBCYnFmT3R1dWZfU1JBYU44blpUV19YX3czTWtwdVB0RHJ0b1p3NXBoZXdhUFRydDh0Zk9rdjlpR0hCY0tyemd0c2lkUFVudVJ2QUdkVG1QR2l3RGt1NnBDT1V6c3JkdDZpQWFqVTRJbEplLUEzOFR6d1dpeGlYaWZQUWhqNl93SkVnUmV5SWlUSGtWMjh6SGFYdnBKOFBCQ2J6WXdEZ2hMQUdmcEJKTS1RTW5kcVUyTXU5NEwwcDF1eXYyZHVfTVF3MldpN3oteWl4VQ?oc=5",
+   "summary": "Cryptocurrencies price prediction: XRP, Bitcoin & Dogecoin – American Wrap 24 December FXStreet",
+   "published": 1798127823,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798130460,
+   "id": "716e0815ee7647c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "398614102e4fddce": {
+   "title": "Bitcoin Futures Activity Moderates Amid Potential Holiday Thin Liquidity - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVzBBY2NDQWk2aFRSeWlSZDhtWGFONlM1NnpiVGVRbUREeWtxY241Si0xNmNyenRSa0FmdnFSY3hrbWo1eDVJeEUzOEdLR2Z6MF9KOUFGOVpyejJuX3MtTXpBRTBmT3VXZnEtMzVNOVJSMzNwNWU2QXEwNHJEcFJ3V19wX2NSLTNTWEw0VHdJS0lFdnhKR1ZMdjBVcXozLXo1eFFJVEFic2RYZ2kza0xwMVBGVW52LTFEVFpxUVdsektlMGMtTlVPNEFxZXZQeHc5YU5ia3F5VQ?oc=5",
+   "summary": "Bitcoin Futures Activity Moderates Amid Potential Holiday Thin Liquidity CryptoQuant",
+   "published": 1798127811,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798130460,
+   "id": "398614102e4fddce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c066c9e1aae4675e": {
+   "title": "Ethereum Price Prediction 2027: Can Ethereum Outperform Bitcoin Next Year? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNalhyellpV0RFRVgzOHlxdFZXbFBidEJHVVpsWG85QlV3QWdfc0RvY0twem1lX1NEVTEwdWxUdUdOTFpFN3lmemktb2w4RWlGRXNodFdTelFuLVJxREdMb3dRNnVJRWUtNVJScUV4WElTY0oxWC1DNVJlZE5FSENSTVR1eFRVeGt0dkZHUEFWeDJ5WEI2TE1oOHBIUXkwajlBOEFZYzBmS01TZTc2U09J?oc=5",
+   "summary": "Ethereum Price Prediction 2027: Can Ethereum Outperform Bitcoin Next Year? CryptoRank",
+   "published": 1798127566,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798130460,
+   "id": "c066c9e1aae4675e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "298e215c9f2b6372": {
+   "title": "Can Solana sustain gains with U.S. ETF outflows signaling reduced institutional support? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUTR0d055d1N4TEltblRlOXR3Tml1cm0tZUJsNGZZTjR2dzM3UlJ3aHpwRXFCa0N0OTVzNl9zRkZtejJvMXg1MlVZTzFZSzBWMXZlTlQ4SWJlaEJVTExNblpCcWJpNC15blU3N1d2UTZXQmNOTmlnNnIwMGt1YkRYLU5uMWNJTlFkSFJEV1BFaTlaVkx5aDdVag?oc=5",
+   "summary": "Can Solana sustain gains with U.S. ETF outflows signaling reduced institutional support? Traders Union",
+   "published": 1798130082,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798130460,
+   "id": "298e215c9f2b6372",
+   "score": 0.075,
+   "words": [
+    "gains",
+    "institutional",
+    "outflows"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5ce52ce402e90ee": {
+   "title": "Convert 0.01 DOGE (Dogecoin) to MDL (Moldovan Leu) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzYjRPUGhwN1ZWREx4cDBHQXpkYnlIRjF3SjVkQmJrZG9xTk9vY015WlhIMWZXMWJHaGVWUmU1ZzUzd2YtWWRPd0laeE9jelZQQ0g4ZUtLTGNuQllGNldR?oc=5",
+   "summary": "Convert 0.01 DOGE (Dogecoin) to MDL (Moldovan Leu) Bybit",
+   "published": 1798070400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798130460,
+   "id": "a5ce52ce402e90ee",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7a329b6dc75cb40b": {
+   "title": "DOL 401(k) Crypto Rule Effective Feb. 16, 2027, Leaves Fund Choices To Plan Fiduciaries - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLVpkZ1VzVzFKMC03b0o2OW9hZEQ5M2QyLW9OUEktTjQ5SmM5ZVJkN0VSeEdoWVJMNWdBS2FvZ2VvRWc0bXB1N3ZJMVpCMGFUSk9jb3dZdFZYYThpQmJucEVNVzdOOWlxa0hodW9UODhZRWNDa2V0S3JWSDlpbC1DVzVZQU1FSGh6bkg4QklvSHFPZmRGSjQ1clRRX3h1Ti02b3p4UmVWY1FBaGw1Z2NmN05CZnB0NExoWk56bFkxNi0?oc=5",
+   "summary": "DOL 401(k) Crypto Rule Effective Feb. 16, 2027, Leaves Fund Choices To Plan Fiduciaries OneBullEx",
+   "published": 1798119232,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798130460,
+   "id": "7a329b6dc75cb40b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "379e6b2bf6f009cf": {
+   "title": "I’m 71 And I’m Buying A Lot Of Nvidia - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUWdBSm5SQnJlR2FwSmRJcmF1WmtiYmw4NV9iTmdBYndpRU0yWmJCNkx0dmhlcERvWUZNSHhSQVctX3hqa1M3LW90R0FJUnRoeEFRZFRXa1ladDlQbDc0Q0VCRjZlVENkY0d6OVpfVE85d1A5bzN3OENUZzRJX0E1eG81R0lic3J3YXpMck5qam9GTnNXZWw4SjVYbE5Qd0lOdl9reTFaeUJtY0hmSms2QUx5anJNVU9rVmc?oc=5",
+   "summary": "I’m 71 And I’m Buying A Lot Of Nvidia The Globe and Mail",
+   "published": 1798128693,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798130460,
+   "id": "379e6b2bf6f009cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4ec3de04e6711f7b": {
+   "title": "NVIDIA Corporation (NVDA): Underweight Position Weighed on Relative Returns - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlJrMUFnbzdXSWhwdWtQNmRQTzFlVE01Z2ZIcFNhdW10eDh3UC1uZGUxdG55eE84VW40Y3FFVnpGZE1OSjBad2xjN2dpd1VZdk5GUWVmWVJoVWd1b3pSQVJvSmZPdVNxODJKVGtWSUJNMWFzcU1qSlVYYUw5THhwQU96dFRXVzhoMENIcVJnMkZPLV9GNUVPMHlJUkN3YWFuSGowZHhVQUk1NV9TSWc?oc=5",
+   "summary": "NVIDIA Corporation (NVDA): Underweight Position Weighed on Relative Returns Yahoo Finance",
+   "published": 1798128648,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798130460,
+   "id": "4ec3de04e6711f7b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4fc06c6d614faf9f": {
+   "title": "Japanese Yen underperforms amid wide interest rate differentials - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmEwb25BSWVSVTA1dUNKcjFhQ3lITUJIYkFoZk9ncGQ1UVFQb0VuR0ZxY2IxRnVzQ2J1aHhISmtlMkFZUFRHVDJ5UHNqbWFOM0R5SnVzUl9TMlNZU19wMWt6VXVabS1QM2E2LWdudVMtZjMtN0RTTlpqdGQxSlQ1TGVCR1hIYk9QemhyUkRlWmlqZTdzTktNQVFCQkFodTMwbDRrcVJyRGIwakU?oc=5",
+   "summary": "Japanese Yen underperforms amid wide interest rate differentials FXStreet",
+   "published": 1798128471,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798130460,
+   "id": "4fc06c6d614faf9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
