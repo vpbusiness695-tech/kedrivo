@@ -16,15 +16,15 @@
    "risk_usd": 20.38,
    "notional": 1570.11,
    "entry_ts": 1798127465,
-   "checked": 1798130460,
+   "checked": 1798131065,
    "reason": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,24 $ nad 50h průměrem 42,15 $; RSI 14: 52",
    "quality": 61,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.95,
-   "last_price": 42.38,
+   "unrealized": -0.88,
+   "last_price": 42.25,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -9144,14 +9144,14 @@
   ],
   [
    1798130460,
-   2041.81
+   2036.98
   ]
  ],
  "next_id": 115,
  "streak_reset": 1798036560,
  "pause_until": 1798122960,
  "equity_last": [
-  1798129885,
-  2041.06
+  1798131065,
+  2036.98
  ]
 }

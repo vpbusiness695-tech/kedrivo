@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3437.46,
    "entry_ts": 1798127465,
-   "checked": 1798130460,
+   "checked": 1798131065,
    "reason": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,12 (49 zpráv za 24 h); trend: cena 1 572 $ nad 50h průměrem 1 536 $; RSI 14: 69",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "353",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 21.17,
-   "last_price": 1583.12,
+   "unrealized": 15.2,
+   "last_price": 1580.39,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -24142,14 +24142,14 @@
   ],
   [
    1798130460,
-   543.86
+   537.89
   ]
  ],
  "next_id": 346,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798129885,
-  540.01
+  1798131065,
+  537.89
  ]
 }
