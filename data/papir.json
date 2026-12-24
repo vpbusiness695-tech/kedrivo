@@ -7129,8 +7129,8 @@
      "why": "BTC za 4 h +1.1 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 10.09,
@@ -9347,6 +9347,10 @@
   ],
   [
    1798141873,
+   1976.68
+  ],
+  [
+   1798146104,
    1976.68
   ]
  ],

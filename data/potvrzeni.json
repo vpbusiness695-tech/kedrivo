@@ -36,17 +36,10 @@
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
-   "since": 1798127465,
-   "until": 1798134665,
-   "status": true,
-   "trades": [
-    [
-     "papir",
-     114
-    ]
-   ],
-   "confirm_ts": 1798128000,
-   "confirm_price": 42.26
+   "since": 1798146104,
+   "until": 1798153304,
+   "status": null,
+   "trades": []
   },
   "ETH-long": {
    "coin": "ETH",
@@ -113,21 +106,25 @@
    "direction": "long",
    "since": 1798135870,
    "until": 1798143070,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-long": {
    "coin": "SOL",
    "direction": "long",
    "since": 1798135870,
    "until": 1798143070,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      117
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-long": {
    "coin": "DOGE",
@@ -184,8 +181,10 @@
    "direction": "long",
    "since": 1798135870,
    "until": 1798143070,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-long": {
    "coin": "AVAX",
