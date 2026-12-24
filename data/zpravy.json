@@ -1571,29 +1571,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b51b9277a6753c09": {
-   "title": "BTC, ETH, and XRP Whales Are Buying Big: Is a Rally on the Horizon? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS1ZjQnd4UHFMQlpSYVNvNzBabFRJanI0LTdfNGpOYkhjcjR2WURTZDdjRjhiaGxYZW5ZcWxGTm1GY004bFNMMXhJMWpxNzhpaG5TRW93UjZlMUZJbktUdko0emh6a3hPeHdNZWd6MERrbF9yTVY0R1RQZjNHWTAtbHJCUy1xeFZsa2RQZGFDd0ZqcmxoLXYxMGNGaFhoanlHYjJv?oc=5",
-   "summary": "BTC, ETH, and XRP Whales Are Buying Big: Is a Rally on the Horizon? CryptoRank",
-   "published": 1797940437,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797946286,
-   "id": "b51b9277a6753c09",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "47a25ab7778ee26d": {
    "title": "Bitcoin, Ethereum, XRP, DOGE Could See a Santa Rally — But There's a Catch - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SblY0LU4yYTh0YV9JMko4QVhjenM3U1U0a1ZTeFRMX2pTTXl5MjNFay01WEFmNmd1SUFPZGJ5eEdlNk83eWxlTGdUQ1d6OTNULUFDeExIQUJMN1k?oc=5",
@@ -1646,23 +1623,6 @@
    "kind": "trhy",
    "first_seen": 1797946286,
    "id": "69554d93161bd3c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "18c7221d66162af7": {
-   "title": "A $500 Investment in Nvidia Could Be Worth This Much by the End of 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZjZ4SXdaQ002TEswZDB3QlQwaEhHTkN6aXVScXpaMmJmdG1QUWtOdGgxLUR2eXRDdzhXS2g1bS1CSHh2Z2VxbHZDd3JCdFhtS3Y4M0VjNl8yN21LcUpJTHlaai05WEVkaWxnMktZT1VPWDdfa0Y2bDFzeDhzWEhEZHJqOXlORDU3dGtLSkdwQndwMzh3YVF5YlF6U1FsUjJDWkdvOTk3ZlcwcGFUcF95SjFqWjd4d012M29SU1hLSWxiMmRjeVBCZHlHSE8xSWV2QlFXaFJqMnpGNnRhUTBpdUN6TlB3RXcxbVNv?oc=5",
-   "summary": "A $500 Investment in Nvidia Could Be Worth This Much by the End of 2027 The Globe and Mail",
-   "published": 1797940265,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797946286,
-   "id": "18c7221d66162af7",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -5802,25 +5762,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c80466256233c79b": {
-   "title": "Gala Price Prediction: Bridge-exploit pressure keeps GALA pinned under heavy bearish structure - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWHNqOFZweERJSU9fbEVFWFhlVkYtZ0xyalIwSUpMUzBGM3FZLTEzOUQ3d2pJVjFiMkhXdFdjNG9aSFBOT0FLZnFBT0dpM1RsMnNQUnJEdW9vNk00SmNlYnIwaElVZFY3YnFST2Y0Vk8zeXR2TWpwY0xzUFZQUTc2SlpLai1xcXJYYXdNeEdOWTBHdmV4SkhCMzIzb0FQTnROMHlxd3kzN3Q4d0wtc1R0WGl6WEljcGJQbDc0SVRDNVZzc1d4UVBTMHludHpnLXpvS3dxZQ?oc=5",
-   "summary": "Gala Price Prediction: Bridge-exploit pressure keeps GALA pinned under heavy bearish structure NewsBreak: Local News & Alerts",
-   "published": 1797940413,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797956487,
-   "id": "c80466256233c79b",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "d268ec16038bd2f6": {
    "title": "CFTC sues California over Kalshi ban, its 13th state suit - Cryptonews",
@@ -32888,7 +32829,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "271b23f531d663ed": {
    "title": "Forget Nvidia. These 3 Stocks Offer a Different Way to Cash In on the AI Boom in 2027. - Yahoo Finance",
@@ -34127,7 +34068,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "2eeeaef2fd9b1dc6": {
    "title": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock? - Nasdaq",
@@ -35877,7 +35818,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "6f9059703db13032": {
    "title": "Nvidia CEO sends clear message to stock investors on comeback - TheStreet",
@@ -36868,7 +36809,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "eb0ea2ac806ae264": {
    "title": "Fed's Favored Inflation Measure Shows Prices Climbed 3.8% Last Month, Above Central Bank's Target - U.S. News & World Report",
@@ -37043,7 +36984,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "2ebef7ffaef09b5c": {
    "title": "1 LANA to BNB - Lana to Binance Coin Live Exchange Rate - Bleap",
@@ -37267,7 +37208,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "5c3e4bc48a34fd9c": {
    "title": "SpaceX Will Fuel Most Of Nvidia's Growth In 2027 - Investor's Business Daily",
@@ -37852,7 +37793,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "619ccb9926e8c1ac": {
    "title": "Leaving Nvidia? What To Decide About Your Company Stock - Trefis",
@@ -39832,7 +39773,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fa690f43d86be787": {
    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ - CNBC",
@@ -42336,7 +42277,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "a7b00d4fa5e17807": {
    "title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print - Bloomberg.com",
@@ -44142,7 +44083,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6720be17a1498a4e": {
    "title": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View? - The Globe and Mail",
@@ -52866,7 +52807,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e2acd205c1cca059": {
    "title": "1 PQC to BNB - Post-Quantum Cat to Binance Coin Live Exchange Rate - Bleap",
@@ -52885,7 +52826,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a7a094e664095f0f": {
    "title": "Indian shares fall after US inflation data intensifies Fed rate hike bets - TradingView",
@@ -53873,7 +53814,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "bce546d4dde62c56": {
    "title": "1 TRUMP XMAS to XRP - Trump Xmas Duo to Ripple Live Exchange Rate - Bleap",
@@ -54942,7 +54883,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "f5056bf2cf15a5e3": {
    "title": "1 USFF to BNB - United States Federal Fund to Binance Coin Live Exchange Rate - Bleap",
@@ -57446,6 +57387,137 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "081ec45aee95c883": {
+   "title": "Solana Foundation sets new validator requirements for Delegation Program starting January 2027 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzNVLTFrbG11V2ZtX3lPaE9MQTdsRGFYdmd6QzB5U1h0dmhQaHh5b1gwMWEtYzdMVExxb0hYWEpsQl9wNnF1X2U0a0Z4OHA1MlJGdWU5WEZ0bXp1RnB5azM3VE9WbjUzQlRjWVJkdThuQkJSd2pOWGxpNm1ZQ010eUpENTZpbk1MX05CY3RR?oc=5",
+   "summary": "Solana Foundation sets new validator requirements for Delegation Program starting January 2027 Crypto Briefing",
+   "published": 1798112624,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798113503,
+   "id": "081ec45aee95c883",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb5e936f2180a299": {
+   "title": "CertiK confirms why XRP cannot be frozen, verifies 35-validator list - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzU0FkVWJyS1NDal8tb0p6amNDSHhVbDM1U0U3Rl9lLUkxWVZzal9ZSE4yZFQ1MlJnVE1jdEZrbTM3SVJPR19nZUlDSEdTRW9fU19QZEhqdmFSQWhMMS1aUFRFcnZ0aTk0WjhsaVVvcDBscnp4aEJKenp1S2M?oc=5",
+   "summary": "CertiK confirms why XRP cannot be frozen, verifies 35-validator list Crypto News",
+   "published": 1798112683,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798113503,
+   "id": "eb5e936f2180a299",
+   "score": -0.782,
+   "words": [
+    "frozen"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43d7ae84bb5e4ea1": {
+   "title": "1 TEXT to XRP - Text Bags to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXeXhNckJJWUt5MmwyS3hZSEJ1SmdzeTJYWUZtZ1ZyMUVWQW9NZHJfa1BSVUhJMHJhbTRFMHAwNkg1Y1NpUzJMOENldHVFQ0htY1c2OVhVV0lrVkhkbVR5UjFR?oc=5",
+   "summary": "1 TEXT to XRP - Text Bags to Ripple Live Exchange Rate Bleap",
+   "published": 1798081454,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798113503,
+   "id": "43d7ae84bb5e4ea1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "2cf732943c0a713a": {
+   "title": "Bitcoin Rose in 5 of the Last 9 Q4s; Down 44% in 2026 - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFlOY296S2stVTNCVWc5MVpBR3pLa254cnhvaUlGSmstOXlFVjBRbVhpdEx5b09yNWx5V1JKYm9OVzVFMVVtX1pjNmxWR1c2UHdVOXllRDY5T1JVWFFFX25Nbks5NkxEbzBlTFo1VkRqZG5HR3d4M3JGZ015NGlQV3NYdHJTZXR2ZGFSRlRzVWoxdG5X?oc=5",
+   "summary": "Bitcoin Rose in 5 of the Last 9 Q4s; Down 44% in 2026 Koin Bülteni",
+   "published": 1798099200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798113503,
+   "id": "2cf732943c0a713a",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc0617ba98252e6a": {
+   "title": "What's Going On With NVIDIA Stock Thursday? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPenlkRi1hX0pNYWIyZTlWVnlyd2FSZ1VmajQyY1liUk1NNDVVQTJpREVkZkRvNkdlUEU0dzIxaTREMFh3MTJCTFZ0SmdQOUpSdDllZ3ZxNlNpelctaUNYdW52b1lSc244RWhmRWtsbmNnbW9ISUUwanM5YXZtQ2ZzRnRxUzlYejRhbmFJQ3RWSDhxMjRiN3gwTFlFNXBmLVU5dGlVODl2Qk1EbmRwRU8wYkt5MWNpblF6Y1ZWeGh1ZmhYTUc0R1A0TQ?oc=5",
+   "summary": "What's Going On With NVIDIA Stock Thursday? Benzinga",
+   "published": 1798113256,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798113503,
+   "id": "dc0617ba98252e6a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5fcd2840f49a2847": {
+   "title": "Good News For Nvidia Stock Investors - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPOWlkVklsS2R2QmlHVlFDYXduMF9vY3VQRnFYZDZ4MXVfV2o3aEt4dk0yQnRrWTFpcDU0b3JsV052eFB3TVU1ZVpMQ2s1S2ZSQTYwMW05TE82dngzZ3c4TElrVzE0QmdnckJ4UlJYT1hkY3NvMkxaUFBHTTVBVzRSRmhQbzBxOHlFVnlVTTd1eUVQTXllbW5FOWFqZmNTRnNOTW1yWEhWTC1zVzV1UHBlM1VvVlRHZXBsVTJ5M2w0VE5yaG1ZOEdKelBsZmZjSzFub3JqSGczQTQwSHhWY3ctMTZhTzZPQXFjWk9DcVZJUVRVWk05MmhHVXliUkZNWHROT1c0aF9tUnZBd1p2eUE?oc=5",
+   "summary": "Good News For Nvidia Stock Investors GuruFocus",
+   "published": 1798113212,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798113503,
+   "id": "5fcd2840f49a2847",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cebaf64296cccf70": {
+   "title": "5 Best Cash Management Accounts - NerdWallet",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55UmxDRk80ZDUtZFVPUlZmRzViek9nYVVUb3BhbzJwbXY4T1RZdjVFbnlwSU9ZMnhEM1BlRElzdnNiVE12ZG10anZCc3YzeF9nQWFRVnVRQUo2QkJvN0JTeENZWkNpRUJEbmpSWTVCUGdTdw?oc=5",
+   "summary": "5 Best Cash Management Accounts NerdWallet",
+   "published": 1798110361,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798113503,
+   "id": "cebaf64296cccf70",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
