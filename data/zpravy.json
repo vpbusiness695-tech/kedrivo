@@ -1,62 +1,5 @@
 {
  "articles": {
-  "08bfcd3b60b56752": {
-   "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
-   "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-   "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
-   "published": 1797925399,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797925635,
-   "id": "08bfcd3b60b56752",
-   "score": 0.462,
-   "words": [
-    "jump"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "54ba2e612bced616": {
-   "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger - The Block",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcU04cDZkOXI2SjJzV2JOWnBvTm9mMnRyQjFIWkliRU5YRzVwUTV2bUdNQlJURzRDSGFGWmE3Z21nZ05hWkJVa19JTWdhelRRT3M4YThCRG5lUlBqbXhWamJpZzhWVmRqcmphYlc0MWlsdVU1aGo3NVF5Wkl3OU11VHNLSDNiY29aV19MTjduUlNiOExmZWZ6YU5lZlJOWkE3?oc=5",
-   "summary": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger The Block",
-   "published": 1797925380,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797925635,
-   "id": "54ba2e612bced616",
-   "score": 0.635,
-   "words": [
-    "jump"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "39959bdd5036f3d2": {
-   "title": "Gold Hits Near 3-Week Low On Further US Interest Rate Hike Expectations - Forbes Middle East",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeG00X3JuUjRIWHMwUlppNTZaUkk3VnNuYTRTeDUtR2VDNERaQVg1X0hGMWUtVW9NUmlDMGN6c2IxZ19FZmRkbnJpcFNrZ0RuZkllbU1NOGE3UDZ3ZjBfX3dLd09SU202SEJUTE9UeDZVSEdtUURmYTJlbjhKX2VMQWdYZWE0Y0FhWE9mUTZhbWJWWGdKTndPZ29UWDFzRkZxbkhjOW9najRvUQ?oc=5",
-   "summary": "Gold Hits Near 3-Week Low On Further US Interest Rate Hike Expectations Forbes Middle East",
-   "published": 1797925418,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797925635,
-   "id": "39959bdd5036f3d2",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "a3eca97b526aa011": {
    "title": "South Korea Plans Rules for Cross-Border Stablecoins",
    "link": "https://thedefiant.io/converge/regulation/south-korea-plans-rules-for-cross-border-stablecoins",
@@ -106,25 +49,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cf0ffe31837215cb": {
-   "title": "Tom Lee confirms BitMine will stop buying Ethereum - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SLUIzcE1XZWdmLU9fUU1DTWJMOHRUbU5FS0VNaFRJbHlNRGNhMFdyTmQ2QTJOQ3hobFVVSjdxalFPRDNyTEFMU1NCcmxoUWJCMmlqR2ktSXpYcHhJWkcwQ21VSDBnUHVzQ1BlZWlNTHlDZ1dQYmFpOFJ0cw?oc=5",
-   "summary": "Tom Lee confirms BitMine will stop buying Ethereum Crypto News",
-   "published": 1797925860,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797926492,
-   "id": "cf0ffe31837215cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -190,27 +114,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "cc1e9e156a163d1d": {
-   "title": "Japan's Remixpoint Buys Additional 10.73 Bitcoin for About $495,000 - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Bb2N2aXg1VzhOb29VY3Zhem0tc1FLaDhFeHJkSEJmcm9OaXVmcHd3ZEJLcUJKdmNJSmxhN0RrUmJ2WjZxNTJxRlRQSTh2SGltSzVXVg?oc=5",
-   "summary": "Japan's Remixpoint Buys Additional 10.73 Bitcoin for About $495,000 bloomingbit",
-   "published": 1797925738,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797927068,
-   "id": "cc1e9e156a163d1d",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "473477e3661b5cd0": {
    "title": "Coinbase Applies One-Time Keys to All Bitcoin Cold Wallets, Targets Completion Before January 2027 - bloomingbit",
@@ -310,27 +213,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "e1a4ca027a507bcf": {
-   "title": "Chainlink (LINK) Price Prediction: $7.50 tests support after a 4.57% daily drop, with $8.00 still the first upside gate - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0p1aExEZjUyckRLZDc3dFY5bXdqeVFrWi1HNk9xU2tfc296aGg3c1VDUjhHNzFSOXZTVV9tSlhBYnU0WXU4c0YzeFdUOWxRbElyMG9Sa2Z6dWlvS3RudjZocy0zaEY1UnFVTzJsNlZYX09NZHBxLXg0cEU4dnM1M2sxd1RyRzJHZzQtYlhWYWZBOGM?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: $7.50 tests support after a 4.57% daily drop, with $8.00 still the first upside gate Blockchain News",
-   "published": 1797925620,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797927068,
-   "id": "e1a4ca027a507bcf",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bfcf8a993daba688": {
    "title": "Mastercard and PingPong extend Card-to-Account payments globally - The Fintech Times",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUEVCRXRSV0ZWMW50Y1pLUDlZQ1J5ZndmRXpsWGZaUDdTbW00UUI5dmNZaWtlOHZ5eDBNWWhmdHhpVUhyX2dOTXJfcHBWOVlZT29ZZDQ3eXBhdjlvM2w4RkZvRXZzY1IyUmIxY0gtbjNmMU1OR1dVUUtuWUNsMElYbzg4b3ExZlJUZ2dvRnExQWhBVG5ZVWxWV3JUbUpSMmc?oc=5",
@@ -364,23 +246,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "030e3c3f7fe1bec1": {
-   "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXJraXlrRE5idHFWTkgyM3pjYURDUUN6RzNpMjA0OWlqS2FfVXRyemx2YkZaOGxNblJIaFhOTkNLVGhhVHE0NEZWSmdhaW1nc3B3eEI5dzdLYlhTSnJYLWt3MUNUWlhDRTVGMnFTM2VYc2pKOW1DbjVvQlNDYTA4aFh0NE5iNjRMUDhMRTh6dTZyUE0?oc=5",
-   "summary": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? Nasdaq",
-   "published": 1797925680,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797927068,
-   "id": "030e3c3f7fe1bec1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "3de747a40ac2f161": {
    "title": "US Dollar: Fed rate hikes and debt ceiling shape 2027 outlook - BNY - FXStreet",
@@ -1053,23 +918,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "045e56fcacbd7527": {
-   "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONkltaW5ZM3NYcTNvdzgtNno1RTJwRWFOeWM0a1lYWndlaWFrMXFHcmdtQTZ0Vk9SYUVMWEVlWVVVM2duN2l2Tm5lU0Y4YktuZk5UZnF2LXJad1ZRVXlDMXZHU2xYSTlibXdtS3NMcGFqS3ppX3cwcmM1ejNVb1hGNEJ1SVliR3RKaDVDQ0UtUXZES3QxWDVtN2FUYVpQcWh0bWF0cnFDbnhjbkItYmdFTmNnVVZhbU4zcjhaSF9wdUVqOC1tdXp1bkJCQXd2UDZrWnRPN2RqOW00VXpjWHVFczd6bUxxb0x2Znc?oc=5",
-   "summary": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? The Globe and Mail",
-   "published": 1797925716,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797929459,
-   "id": "045e56fcacbd7527",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "7edaa99c5c6730e0": {
    "title": "China Summons Memory Chipmakers Over US Curbs: FT",
    "link": "https://thedefiant.io/frontier/regulation/china-summons-memory-chipmakers-over-us-curbs-ft",
@@ -1105,25 +953,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "68758a0967d618ec": {
-   "title": "Bitcoin Spot Selling Pressure Persists on Coinbase and Binance - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUUxwZ08wQ2FVaEpVdkYwenluYW5LU3dVakp5WEQtZDFMcWlWLU53cEhQRDFxWWh2RkJveFNTQWF4NzlMbThJWmlZeUZGbUxwLVJtcWZtZTFNd2o0MzM3WW0xbHcycDZmeDBVRWZhZWFzS2pCWUlJTXZtdHV4elU3eXZvdDltWUF6S0oyUTJQOWtYQ3VzaHZxSllVbnFyd1M0Z19tczlVeFYzUXlTRUI1cTFnZmMzYllLSzQ5c0xxLWhNdTdabHhSUm1R?oc=5",
-   "summary": "Bitcoin Spot Selling Pressure Persists on Coinbase and Binance CryptoQuant",
-   "published": 1797925584,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797930100,
-   "id": "68758a0967d618ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "aaf806ddf5d0609e": {
    "title": "Bitcoin, Ethereum, XRP Drag Crypto Market Cap Lower By 4% - MarketForces Africa",
@@ -1773,23 +1602,6 @@
     "AVAX",
     "LINK"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "407a34890766e4fc": {
-   "title": "Sui Price Prediction: $0.55 price tests support as sellers keep control - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUJReTAwT1JUNUpFZDJ4eGJjMEdsYjhTTTVMb3NyVlItTGN3bUlVeU4wZnJqTUxoRnVISVFyOTNSVGw3S3JBcFAtdzJtZEJmTERBa3ktUHZuLUJ4TVJ4QWJ5bFcyX2JsYVc5elZuZ0IwQW1pVGMySndqcElTZW1KRVQ2a1V5TEZxcXFxYzVOdXpSR1kzVFlOUjRCalNLSkE?oc=5",
-   "summary": "Sui Price Prediction: $0.55 price tests support as sellers keep control Blockchain News",
-   "published": 1797925860,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797931694,
-   "id": "407a34890766e4fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -7999,23 +7811,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ba65fec7f65aebe6": {
-   "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX0FaRThadlVTMGh5b2R4SkNnNHFsNmoweVRLX09OU1VvbDFVQ2RpTl9kTE1nMHBsUzJOcEgyME5tYnpJSF9BX0tkZ0VyUVE5VmlWbG5CcW5ERkhTUGE2Z2pyeUluUUNrT05XVVFOQXdXS3BuREJHemgtZHkxLVhjT2hDQ19ONHFTM2FFNVNfQ0pJcloteGw2Qw?oc=5",
-   "summary": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? Yahoo Finance",
-   "published": 1797925680,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797947472,
-   "id": "ba65fec7f65aebe6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "cefaf562c2e9b10e": {
    "title": "Billionaire David Tepper Is Invoking 1929 to Warn About AI Spending. Should You Sell Nvidia and Micron Stock? - The Motley Fool",
@@ -14496,23 +14291,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "642ba479d2446d98": {
-   "title": "This Altcoin’s Binance Margin Trading Ends Today - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWWtvVERPSlo4SmhlWkRPOTZvQzBmRzQ2ZFFuS1F0WTJvZk00c0Z0SmtEck02dnlfTHJGcWtlRGpPbG1VNDBBbHdmb01abGdSR0ZRQkxKdXgxaHdaaTBkZGs4SVBER1NtTzFMM0U4bDdsNUpNcUROZlF3OXpFWFBUdm94OVl6MVRRVzZONUxnMA?oc=5",
-   "summary": "This Altcoin’s Binance Margin Trading Ends Today Koin Bülteni",
-   "published": 1797925348,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797962496,
-   "id": "642ba479d2446d98",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -53605,7 +53383,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1f64547d602802b8": {
    "title": "5 Cryptocurrencies Under $1 That Could Make a Comeback in 2027 - 24/7 Wall St.",
@@ -57833,7 +57611,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7b289368b77e5ccb": {
    "title": "Bitcoin surges, closing in on $49k and heading for its best day since February",
@@ -57862,7 +57640,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6d4d2e4633724945": {
    "title": "SOL Strategies Sells About 35% of Solana Holdings in Fourth Quarter, Sharply Cutting Position - bloomingbit",
@@ -58883,7 +58661,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d085a7cc22fd2312": {
    "title": "Hyperliquid Becomes 2026’s Best-Performing Altcoin With 146% Gains - Coinpedia",
@@ -59017,6 +58795,139 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "2f74391a0883b842": {
+   "title": "Bitcoin holds near $47,600 as quantum-security push expands to banks - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1l1LUVsZHAwdlExajFwbjYtSng4d2RrMUVrUHRkaU1JekhCaXkxVXBVWTFPVnRSSlJiTHRpdmY3Q3YtamJKUFg0bV9IMVR0RjVoZ3FfOXRLOUlLZjAtMHVvNmJFS1RBYTBuS1N4TXVaMVRpOWxEQXZ4UUVDUXc2QXI0dk50MS1OdUtkOEpjSVdIdHpk?oc=5",
+   "summary": "Bitcoin holds near $47,600 as quantum-security push expands to banks Yahoo Finance",
+   "published": 1798094489,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798098665,
+   "id": "2f74391a0883b842",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "54cb1e18a88cbf6d": {
+   "title": "Bitcoin Coils in a 'Tight Triangle' After Its Plunge From $60,000. Here's What Happens Next - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdDF4b0VuY2FYOVJVUEoxVTc3NjRKTWZmVmJBblB2QWEzMVNFYUx6TUVGd3VzcXNuSjdJNUU0d0h6R3ZPZUZHdjdqN2RvcWNIaUlCZGNOQnpRekI0SE9WbmstVHhHX0E0c2hyaFkza09vaG5uV0dvcWR4LTRIN3d0YkxYWFFSZmFtcFVzbEVMMEh2MGVIMTRLNHRqX0JHbV96?oc=5",
+   "summary": "Bitcoin Coils in a 'Tight Triangle' After Its Plunge From $60,000. Here's What Happens Next Moomoo",
+   "published": 1798098452,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798098665,
+   "id": "54cb1e18a88cbf6d",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8fd2704f180234ed": {
+   "title": "BTC price analysis: Focus on triangular pattern - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR29qc3JjRlNnNHpBeHdLcHFOcTZVMjB6Rk9kVUlUOExKWHhUOHBuY0hHT2tXamJ4Q2dPd3RyVDY5aE5idUJmWjQtc1NMaUhOYkdnOE03RV91U3N4TUd1VXJLYVVkTEtrMG5oTE9vS2c2X044R3ZxTkhaYUZueS02bG1BMmVIU254UDRLUzV1cjhPbGZXQ2w4WGVJWDJCbW8zd2VMWG92b3dQSWtkcGd3MkQ2TTZMVENwMF9BYU00NENHU0RnUFgyS0lrTlk4UHM?oc=5",
+   "summary": "BTC price analysis: Focus on triangular pattern CoinDesk",
+   "published": 1798098072,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798098665,
+   "id": "8fd2704f180234ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "079d8f72ae5ab734": {
+   "title": "Worldcoin Rallies, Outpaces Bitcoin — Sam Altman’s 5 Principles For A New US AI Safety Agency And Eightco’s Massive WLD Bet Draw Attention - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2ZIbWdUWmNlczBock45RnVQV0hCUVRhN196WGNIbVpoSHU4VzN6U3R1dWNuczZpWk9IYml0d3NMcjBla05UMXZCeHVyaEdkT2RoaGtTOUxYVDgyNGZkeXhDMFB6ZExfOGVWd3NMM0ozV3ZCNmVlVGRpTDB1LW9Hb0ZteDMtdHNqVks3X09UemtmV1NOOWk2d1ZMWXRfNzlyLWRGWQ?oc=5",
+   "summary": "Worldcoin Rallies, Outpaces Bitcoin — Sam Altman’s 5 Principles For A New US AI Safety Agency And Eightco’s Massive WLD Bet Draw Attention Yahoo Finance",
+   "published": 1798096800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798098665,
+   "id": "079d8f72ae5ab734",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "87d7596063cace45": {
+   "title": "Trump Family Crypto Ventures Lose $8.5 Billion in Market Value This Year - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43eTNMemtZNHRLSDZLUGVHS2g4ZzFZYVYyQWp0aFF4UUN2QjVWQkgtb0xjNE1feHhyU3Z6Xy1ZX3RtQ0dHUjkyV3pfcU4wWjVod2hQdA?oc=5",
+   "summary": "Trump Family Crypto Ventures Lose $8.5 Billion in Market Value This Year bloomingbit",
+   "published": 1798098434,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798098665,
+   "id": "87d7596063cace45",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ac6bceab131140e": {
+   "title": "Shiba Inu (SHIB) Price Prediction: Virtune ETP inclusion and a mixed Binance setup keep December’s range in focus - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORlFRcHA3RWN4NWNoM3pTSWg3dmh0U2Vvclk2UUlCaG9DbldYclNyTTZnTlBGZXAtUWZCRzNwT09vR3RiTWV1ZXpwcFljUmZ2NEF4WVR6OGNlZzJLeklwVi1uN1VEcklsU2hzaXF5Z1NjVTQ2UlNIM1VwVG1Uald4bVlMM3BNRnJaenJzWS1JLTJyaWhIN2xKbw?oc=5",
+   "summary": "Shiba Inu (SHIB) Price Prediction: Virtune ETP inclusion and a mixed Binance setup keep December’s range in focus Blockchain News",
+   "published": 1798097767,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798098665,
+   "id": "0ac6bceab131140e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8747b6505f7e213d": {
+   "title": "Ukraine Crypto Law Sets 23% Tax From July 2027 - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRHlCaFM0Um5sU21uQlVFT1R3Ym16VE5KUmNTZHRtejJmUEdSUnoySFNoTFFIOGZLSWp1c05DcldRbmhDWHJuaktac2sxMmZEVm93UWpXVUxoa2c2RE02dFZBRmk4bmN4Yjh1bW9qU00xOWtiSy1uZmtHWnFKVVpLNzFtQXFEQTlfR1R0VDNNMmJJNDZHa0ppRmV5M3NRdEJNdXg1dXdJOXNZai1QRzJFMG45WQ?oc=5",
+   "summary": "Ukraine Crypto Law Sets 23% Tax From July 2027 Bitcoin Foundation",
+   "published": 1798098519,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798098665,
+   "id": "8747b6505f7e213d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
