@@ -1,41 +1,5 @@
 {
  "articles": {
-  "2d3d24cff1d0b572": {
-   "title": "Bridge Exploits Cause Nearly $10 Million in Estimated Losses - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xU0tua0lnLXhncG0wZ09kM2ZudF9wRUk5M2JVaGowQjB4cWJjODVvN1hMaG01XzF3WF84ZWR4Z3Y4RW1UWE1XbGJxcWdNQUtCWW5KMDNhUUFiRFk?oc=5",
-   "summary": "Bridge Exploits Cause Nearly $10 Million in Estimated Losses www.tokenpost.com",
-   "published": 1797902040,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797902469,
-   "id": "2d3d24cff1d0b572",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8ad02c45052088dd": {
-   "title": "South Korea’s Democratic Party Pushes Won Stablecoin Payments, Circulation Bill for Early 2027 - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QX19tdFFKNkhmUFV0Q09pbXMxaVJ2Rk1lRE4xU1RKTFhMU3pzc0oxcGRDUUhZckxvOHB5YWs2X2NaNE5WWFFuaGxyMjV6RXhvM0tySQ?oc=5",
-   "summary": "South Korea’s Democratic Party Pushes Won Stablecoin Payments, Circulation Bill for Early 2027 bloomingbit",
-   "published": 1797902467,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797903089,
-   "id": "8ad02c45052088dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a29480788dad38a8": {
    "title": "Howard Lutnick gives Nvidia stock investors a reason to cheer - TheStreet",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmxYMDFNSE5UOTZCczNNdnhfc0VwMUNNSjVzY3U3bkRlS3ZpMWR1UzdqNVNxOXlGTjAwaUhlS0xvSjdVbVJFTzNMdXdxUnlaUXhhVTdvMVV6OHh1aWlneVRKY0I3Tjc0bi1ZWnpMcmZQN2dDQnpyeld4ZHZxSmJrTFpjMEF0ZjVRMUtkQWVFR3BWeWFyaWh2X2cwb2hSY0pYaWFWNmJPQXJDaHlocDhlQndqeEJpTTRuLTZLaklWemtmUTh1?oc=5",
@@ -52,23 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "58135bec483900ca": {
-   "title": "Why Beyond Meat Stock Skyrocketed by Almost 10% Today - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFFvcmhqQ0JqXzY1Tlc4RHNxUEZVYWF1WkV5SkFlOXFjajJ5ampxTjRnWWs1a3ZIbHc0SjQ0cHdhMWs2cW1nWXFZQUJ5VEI0X2dTTFI5eFl2Sl9CRThMRjBoWkFMYzluNjZlZjdzZU1CUzF3blZaajFFRXE3RzhhZzBtQnpjZ29kbXRaTmFBdVBucmY5VE0zRnpvTXo0SkE?oc=5",
-   "summary": "Why Beyond Meat Stock Skyrocketed by Almost 10% Today Yahoo Finance",
-   "published": 1797902040,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797903661,
-   "id": "58135bec483900ca",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "bd9f843100dd67cc": {
    "title": "Ethereum Early Investor Dormant for Over 6 Years Moves 100,000 ETH (About 24.5 Billion Yen) to 20 Addresses - BigGo Finance",
@@ -473,25 +420,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "44dafc699c99de8e": {
-   "title": "Stage Five signs MOU with Solana Foundation to bridge telecom and blockchain - 헤럴드경제",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IVjNkeGEwOXB5RVNRbUZIYm80aFc3VUpfR1NfYlNUTmp0WVlLMjFsVXFaT293VlZFbkw5SldsMmY5S0pMRTBQMEYydi03cVRvR0k4OVNycw?oc=5",
-   "summary": "Stage Five signs MOU with Solana Foundation to bridge telecom and blockchain 헤럴드경제",
-   "published": 1797902447,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797909659,
-   "id": "44dafc699c99de8e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -28462,7 +28390,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e712248ba545b39d": {
    "title": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears - Investing.com",
@@ -35882,7 +35810,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "10dd6e19330a16fe": {
    "title": "Bitcoin Not Reliable Inflation Hedge -- Market Talk - Moomoo",
@@ -48049,7 +47977,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c646595f4c3ad018": {
    "title": "1 XRP to MARIAHCARE - Ripple to Mariah & Carey Live Exchange Rate - Bleap",
@@ -50498,7 +50426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "db40166a78318192": {
    "title": "1 KIND to XRP - Kindness coin to Ripple Live Exchange Rate - Bleap",
@@ -52689,7 +52617,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "8bc8e955e39244d9": {
    "title": "Ripple and XRPL Foundation Move Quantum-Resistant Signature Transition Up by One Year… Validator Vote in March 2027 - BigGo Finance",
@@ -56935,7 +56863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1cf271e034ae20e9": {
    "title": "Dow Jones Futures: Stocks Rally On China Trade Truce, Anthropic, SpaceX, Nvidia Lead - Investor's Business Daily",
@@ -58438,7 +58366,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e26c296a0be4723d": {
    "title": "1 ASSTHROPIC to XRP - Assthropic to Ripple Live Exchange Rate - Bleap",
@@ -59493,7 +59421,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "daea593479a23e29": {
    "title": "Chainlink Price Prediction: Can LINK Buybacks Outpace Token Unlocks in 2027? - Coinpaper",
@@ -59584,7 +59512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "aff64766e03b9fcc": {
    "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
@@ -60070,7 +59998,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9eee2bdeae90538c": {
    "title": "Gold Slips As Traders Expect Further US Rate Hikes - Finimize",
@@ -60198,7 +60126,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "28b9bd87b0691df3": {
    "title": "Bitcoin Rebounds After Anthropic Quantum Security Study but Faces $9 Billion Options Expiry - Businesskorea",
@@ -60238,7 +60166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c24348ea11a753d4": {
    "title": "EU Crypto Sanctions Will Hit Exchanges Brussels Never Named - CryptoRank",
@@ -60294,6 +60222,81 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "093e24c0b206ec54": {
+   "title": "Drift Hack Suit Tests Circle’s Duty to Freeze USDC",
+   "link": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
+   "summary": "A federal judge kept both claims alive and asked Massachusetts’ highest court when a crypto firm may owe a duty of care to people who aren’t its customers.",
+   "published": 1798074875,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798075278,
+   "id": "093e24c0b206ec54",
+   "score": -0.952,
+   "words": [
+    "freeze",
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "b490d0f6a019659d": {
+   "title": "XRP price at Dec 23, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGhMMXpzaVFOVGhBQ2pwdFI5Zk1lR0x0Y0dEc3NKTG9Lbi1COTRPaEhNdnllRmVKZ3pydHlXX3VPQ0gwbEZzMnNuVkNmWTJHdUlrYmh1eXh3Q3Q0d3ZVUUg4NlpsVUtIeV9kTC1hdTY3bl8wcHJ1R1J6Z3UtVTlJVjNPQWNvWFJPNEFZd0cyLWpDMnlJSWN3UUE1VUJsUGpWNUg4V3ZQOU1nckJabVE?oc=5",
+   "summary": "XRP price at Dec 23, 2026 at 9pm EST Crypto Prediction Market Robinhood",
+   "published": 1798074218,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798075278,
+   "id": "b490d0f6a019659d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "0d8d66d773c918a6": {
+   "title": "Ukraine signs law setting crypto market rules - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaXRNbEVwUlZFYVpMQ3VJb2xqd0ZOMFJhN1NLaFJzV0NpM2VIMHZSYmhXU2NQb2lZa1gyWkNlN1dRbU9UWFRLd3Jja01KSGxKZm1LZmxjV0p4b2hHaUlhcjZMNl8xNlcxR0RnaVRNdTlraUJwS0x1VU4yYU5WazdkVQ?oc=5",
+   "summary": "Ukraine signs law setting crypto market rules grafa.com",
+   "published": 1798075242,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798075278,
+   "id": "0d8d66d773c918a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b85ff39509653264": {
+   "title": "Gold subdued as US inflation data fuels Fed rate hike bets - The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOUzhSOUlMdnAtSnhfWTdEUVNUWldPR1V3SGVnNFNzTkxqbDYtaXd1Rk1QRlZ2UUw4Zk1RcmhZd1E3TTcwUjZSaTRjMGJxNnFB?oc=5",
+   "summary": "Gold subdued as US inflation data fuels Fed rate hike bets The Edge Malaysia",
+   "published": 1798074859,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798075278,
+   "id": "b85ff39509653264",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
