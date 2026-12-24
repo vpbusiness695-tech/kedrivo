@@ -1,181 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 345,
-   "coin": "ETH",
-   "direction": "long",
-   "entry": 1572.22,
-   "sl": 1556.7540931397177,
-   "sl_initial": 1556.7540931397177,
-   "tp1": 1595.4188602904235,
-   "tp2": 1603.1518137205646,
-   "tp": 1603.1518137205646,
-   "qty": 2.1863721893893784,
-   "qty_open": 2.1863721893893784,
-   "risk_usd": 38.6,
-   "notional": 3437.46,
-   "entry_ts": 1798127465,
-   "checked": 1798135870,
-   "reason": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,12 (49 zpráv za 24 h); trend: cena 1 572 $ nad 50h průměrem 1 536 $; RSI 14: 69",
-   "quality": 74,
-   "trend_ok": true,
-   "suggestion_id": "353",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -9.33,
-   "last_price": 1569.17,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
-   "fees": 1.718729,
-   "slippage": 0.687492,
-   "funding": 0.257021,
-   "funding_ts": 1798128000,
-   "trailing": false,
-   "atr": 10.310604573521507,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +2.6 ATR"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "RSI 74 je překoupené"
-  },
-  {
-   "id": 346,
-   "coin": "LINK",
-   "direction": "long",
-   "entry": 7.99,
-   "sl": 7.911700806695141,
-   "sl_initial": 7.911700806695141,
-   "tp1": 8.10744878995729,
-   "tp2": 8.14659838660972,
-   "tp": 8.14659838660972,
-   "qty": 431.65419099968244,
-   "qty_open": 431.65419099968244,
-   "risk_usd": 38.6,
-   "notional": 3448.92,
-   "entry_ts": 1798131694,
-   "checked": 1798135870,
-   "reason": "„Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT“; sentiment LINK +0,30 (8 zpráv za 24 h); trend: cena 7,990 $ nad 50h průměrem 7,770 $; RSI 14: 70",
-   "quality": 74,
-   "trend_ok": true,
-   "suggestion_id": "356",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -35.22,
-   "last_price": 7.914,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: chainlink",
-   "news_title": "Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT",
-   "fees": 1.724458,
-   "slippage": 0.689783,
-   "funding": 0.0,
-   "funding_ts": 1798131694,
-   "trailing": false,
-   "atr": 0.05219946220323974,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +4.1 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "RSI 72 je překoupené"
-  },
-  {
-   "id": 347,
-   "coin": "AVAX",
-   "direction": "long",
-   "entry": 6.02,
-   "sl": 5.95974045517962,
-   "sl_initial": 5.95974045517962,
-   "tp1": 6.1103893172305686,
-   "tp2": 6.140519089640758,
-   "tp": 6.140519089640758,
-   "qty": 281.17703975015723,
-   "qty_open": 281.17703975015723,
-   "risk_usd": 19.3,
-   "notional": 1692.69,
-   "entry_ts": 1798133481,
-   "checked": 1798135870,
-   "reason": "„Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Unio“; sentiment AVAX +0,89 (1 zpráv za 24 h); trend: cena 6,020 $ nad 50h průměrem 5,861 $; RSI 14: 68",
-   "quality": 66,
-   "trend_ok": true,
-   "suggestion_id": "357",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -9.34,
-   "last_price": 5.991,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: avalanche",
-   "news_title": "Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Union",
-   "fees": 0.846343,
-   "slippage": 0.338537,
-   "funding": 0.0,
-   "funding_ts": 1798133481,
-   "trailing": false,
-   "atr": 0.04017302988025275,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +3.8 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "RSI 71 je překoupené"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -22133,6 +21958,198 @@
    "gross_pnl": 58.4,
    "pnl": 53.1,
    "r": 1.38
+  },
+  {
+   "id": 345,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1572.22,
+   "sl": 1556.7540931397177,
+   "sl_initial": 1556.7540931397177,
+   "tp1": 1595.4188602904235,
+   "tp2": 1603.1518137205646,
+   "tp": 1603.1518137205646,
+   "qty": 2.1863721893893784,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 3437.46,
+   "entry_ts": 1798127465,
+   "checked": 1798135870,
+   "reason": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,12 (49 zpráv za 24 h); trend: cena 1 572 $ nad 50h průměrem 1 536 $; RSI 14: 69",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "353",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1569.17,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+   "fees": 3.420551,
+   "slippage": 1.368221,
+   "funding": 0.257021,
+   "funding_ts": 1798128000,
+   "trailing": false,
+   "atr": 10.310604573521507,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.6 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 74 je překoupené",
+   "exit": 1556.7540931397177,
+   "exit_ts": 1798136280,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -33.81,
+   "pnl": -38.86,
+   "r": -1.01
+  },
+  {
+   "id": 346,
+   "coin": "LINK",
+   "direction": "long",
+   "entry": 7.99,
+   "sl": 7.911700806695141,
+   "sl_initial": 7.911700806695141,
+   "tp1": 8.10744878995729,
+   "tp2": 8.14659838660972,
+   "tp": 8.14659838660972,
+   "qty": 431.65419099968244,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 3448.92,
+   "entry_ts": 1798131694,
+   "checked": 1798135870,
+   "reason": "„Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT“; sentiment LINK +0,30 (8 zpráv za 24 h); trend: cena 7,990 $ nad 50h průměrem 7,770 $; RSI 14: 70",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "356",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 7.914,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT",
+   "fees": 3.432017,
+   "slippage": 1.372807,
+   "funding": 0.0,
+   "funding_ts": 1798131694,
+   "trailing": false,
+   "atr": 0.05219946220323974,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +4.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 72 je překoupené",
+   "exit": 7.911700806695141,
+   "exit_ts": 1798136280,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -33.8,
+   "pnl": -38.6,
+   "r": -1.0
+  },
+  {
+   "id": 347,
+   "coin": "AVAX",
+   "direction": "long",
+   "entry": 6.02,
+   "sl": 5.95974045517962,
+   "sl_initial": 5.95974045517962,
+   "tp1": 6.1103893172305686,
+   "tp2": 6.140519089640758,
+   "tp": 6.140519089640758,
+   "qty": 281.17703975015723,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1692.69,
+   "entry_ts": 1798133481,
+   "checked": 1798135870,
+   "reason": "„Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Unio“; sentiment AVAX +0,89 (1 zpráv za 24 h); trend: cena 6,020 $ nad 50h průměrem 5,861 $; RSI 14: 68",
+   "quality": 66,
+   "trend_ok": true,
+   "suggestion_id": "357",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 5.991,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Union",
+   "fees": 1.684214,
+   "slippage": 0.673685,
+   "funding": 0.0,
+   "funding_ts": 1798133481,
+   "trailing": false,
+   "atr": 0.04017302988025275,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.8 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 71 je překoupené",
+   "exit": 5.95974045517962,
+   "exit_ts": 1798136280,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -16.94,
+   "pnl": -19.3,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -24262,14 +24279,14 @@
   ],
   [
    1798134066,
-   468.8
+   425.93
   ]
  ],
  "next_id": 348,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798135870,
-  468.8
+  1798136440,
+  425.93
  ]
 }

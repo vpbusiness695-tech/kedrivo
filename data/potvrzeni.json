@@ -120,7 +120,12 @@
    "since": 1798135870,
    "until": 1798143070,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     117
+    ]
+   ]
   },
   "DOGE-long": {
    "coin": "DOGE",

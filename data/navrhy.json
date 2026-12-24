@@ -22771,14 +22771,14 @@
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 25",
-   "entry": 0.131824,
-   "sl": 0.13049888823694894,
-   "tp1": 0.13381166764457658,
-   "tp2": 0.13447422352610214,
-   "tp": 0.13447422352610214,
-   "sl_dist": 0.001325111763051064,
-   "qty": 25586.288345449186,
-   "notional": 3372.8868748504933,
+   "entry": 0.131046,
+   "sl": 0.1296375310940918,
+   "tp1": 0.13315870335886232,
+   "tp2": 0.1338629378118164,
+   "tp": 0.1338629378118164,
+   "sl_dist": 0.0014084689059082071,
+   "qty": 24264.158916705805,
+   "notional": 3179.7209693986288,
    "risk_usd": 38.603,
    "profit_tp1": 28.95225,
    "profit_full": 67.55525,
@@ -22786,12 +22786,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment ADA +0,43 (8 zpráv za 24 h)",
-    "trend: cena 0,1318 $ nad 50h průměrem 0,1289 $ (+2,24 %)",
-    "RSI 14: 59",
-    "ATR 14 h: 0,0009 $ (0,67 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "trend: cena 0,1310 $ nad 50h průměrem 0,1289 $ (+1,64 %)",
+    "RSI 14: 53",
+    "ATR 14 h: 0,0009 $ (0,72 %)",
+    "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„ADA climbs higher as buyer support drives intraday upside - Traders Union“; sentiment ADA +0,43 (8 zpráv za 24 h); trend: cena 0,1318 $ nad 50h průměrem 0,1289 $; RSI 14: 59",
+   "reason_short": "„ADA climbs higher as buyer support drives intraday upside - Traders Union“; sentiment ADA +0,43 (8 zpráv za 24 h); trend: cena 0,1310 $ nad 50h průměrem 0,1289 $; RSI 14: 53",
    "news": [
     {
      "title": "ADA climbs higher as buyer support drives intraday upside - Traders Union",
@@ -22808,15 +22808,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1305 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1289 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1296 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1289 $.",
    "ts": 1798131694,
-   "valid_until": 1798143070,
+   "valid_until": 1798143640,
    "paper": true,
    "trend_ok": true,
-   "sma50": 0.12894174,
-   "rsi": 58.670199568090894,
+   "sma50": 0.12892618,
+   "rsi": 52.89618701178435,
    "signal_type": "zpravy",
-   "atr": 0.0008834078420340428,
+   "atr": 0.0009389792706054715,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
@@ -22858,7 +22858,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3372.98
+    "notional_after": 3179.72
    },
    "id": "355",
    "status": "novy",
@@ -22866,9 +22866,9 @@
    "messages": [
     6178
    ],
-   "checked_ts": 1798135870,
+   "checked_ts": 1798136440,
    "text": "🎯 <b>Nový návrh: ADA LONG 📈</b> · skóre <b>98</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 35, shoda zpráv a trendu 30\n\nVstup: <b>0,1324 $</b>\nStop-loss: <b>0,1310 $</b> (1,5 × ATR)\nCíl 1: <b>0,1345 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1352 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 44/50 obchodů)</b>\nPozice: 24 267,40018 ADA ≈ 3 213,90 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9fajA3dnpHVFVfX1EyNXNJbk5xMmdRWi1URmJWaGU2SkJ3cXZhREw0bVVZRENoWUxFRzE2STJ1cEFjMk5ZQjQ2Z0MxUmY4Ty1MSm15R0Y5anM5MWR2Z0N3SW5YVWtOS2ZEUFhCRG9KdG5QODhELUhlUEtB?oc=5\">Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni</a> (Google News: cardano, +0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNbk01SHcydUlQaUpxZDIyeVFwVWFTaURmNExqSkZSc2lybHNHeXlqZ21lbXJ4NmJPd0FRRF9FYm9yZkJnbzEzdGx5OXV2QndueXNIOWVRU2Q3UWswMHJ1cUhiUkpWMmRsNHhBaHJWa0FDcTNtaTN4dklicHhHUWMwUGJMSGZoaEpScjZxT2RMV2VFanF2c2lpMjNwd195Zw?oc=5\">ADA climbs higher as buyer support drives intraday upside - Traders Union</a> (Google News: cardano, +0,75)\n• sentiment ADA +0,63 (6 zpráv za 24 h)\n• trend: cena 0,1324 $ nad 50h průměrem 0,1287 $ (+2,92 %)\n• RSI 14: 64\n• ATR 14 h: 0,0009 $ (0,71 %)\n• riziko trhu: 🟢 Nízké (26/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,1310 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1287 $.\n⏳ Platí do 20:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ADA long): 5×, úspěšnost 60 %, průměr +0,27R\n🥈 Druhý nejlepší: DOGE long se skóre 96\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1798135299
+   "updated_ts": 1798136440
   },
   "356": {
    "coin": "LINK",
@@ -23103,14 +23103,14 @@
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 18",
-   "entry": 7.95,
-   "sl": 7.872357412859895,
-   "tp1": 8.066463880710158,
-   "tp2": 8.10528517428021,
-   "tp": 8.10528517428021,
-   "sl_dist": 0.07764258714010508,
-   "qty": 435.11910473152335,
-   "notional": 3459.196882615611,
+   "entry": 7.9,
+   "sl": 7.816212531710953,
+   "tp1": 8.025681202433573,
+   "tp2": 8.067574936578096,
+   "tp": 8.067574936578096,
+   "sl_dist": 0.08378746828904787,
+   "qty": 407.25268229750884,
+   "notional": 3217.29619015032,
    "risk_usd": 38.603,
    "profit_tp1": 28.95225,
    "profit_full": 67.55525,
@@ -23118,12 +23118,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment LINK +0,30 (8 zpráv za 24 h)",
-    "trend: cena 7,930 $ nad 50h průměrem 7,793 $ (+1,76 %)",
-    "RSI 14: 57",
-    "ATR 14 h: 0,0532 $ (0,67 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "trend: cena 7,900 $ nad 50h průměrem 7,792 $ (+1,38 %)",
+    "RSI 14: 52",
+    "ATR 14 h: 0,0559 $ (0,71 %)",
+    "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT“; sentiment LINK +0,30 (8 zpráv za 24 h); trend: cena 7,930 $ nad 50h průměrem 7,793 $; RSI 14: 57",
+   "reason_short": "„Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT“; sentiment LINK +0,30 (8 zpráv za 24 h); trend: cena 7,900 $ nad 50h průměrem 7,792 $; RSI 14: 52",
    "news": [
     {
      "title": "Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT",
@@ -23140,15 +23140,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 7,872 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,793 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 7,816 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,792 $.",
    "ts": 1798134665,
-   "valid_until": 1798143070,
+   "valid_until": 1798143640,
    "paper": true,
    "trend_ok": true,
-   "sma50": 7.7934605999999995,
-   "rsi": 59.697628718768954,
+   "sma50": 7.792460600000001,
+   "rsi": 52.42094114875955,
    "signal_type": "zpravy",
-   "atr": 0.05176172476007006,
+   "atr": 0.05585831219269858,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
@@ -23190,7 +23190,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3370.21
+    "notional_after": 3217.3
    },
    "id": "358",
    "status": "novy",
@@ -23198,9 +23198,9 @@
    "messages": [
     6190
    ],
-   "checked_ts": 1798135870,
+   "checked_ts": 1798136440,
    "text": "🎯 <b>Nový návrh: LINK LONG 📈</b> · skóre <b>79</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 18\n\nVstup: <b>7,980 $</b>\nStop-loss: <b>7,900 $</b> (1,5 × ATR)\nCíl 1: <b>8,100 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>8,140 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 50/50 obchodů)</b>\nPozice: 422,95643 LINK ≈ 3 375,19 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGwzSS1URU00NXFBeHBVamc2NktDV3ZMdHFfeG5Yang3TUpKTWMtTU1qNnJUN0VBa3pONFd0dVJFdzhrb0pyd21TN2dURmt5cG1IaG9rNWxRNFF6OWNiLWl5b0hvTkxvY05EM3dXRHpDaU5aRG9MY1BfZk5RbW1PWlZaeHVTd0xjNHotM2JzNDZsMmhhUW1zdUZBXzNvQmVNQ2Fn?oc=5\">Chainlink gains 10.8% in a week as Binance futures exposure in LINK shrinks - PrimeXBT</a> (Google News: chainlink, +0,54)\n📰 <a href=\"https://bitcoinist.com/chainlink-link-price-open-interest/\">Chainlink Jumps 10.8% in a Week. Why Are Futures Traders Pulling Back?</a> (Bitcoinist, +0,46)\n• sentiment LINK +0,30 (8 zpráv za 24 h)\n• trend: cena 7,980 $ nad 50h průměrem 7,794 $ (+2,39 %)\n• RSI 14: 65\n• ATR 14 h: 0,0534 $ (0,67 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 7,900 $ nebo se hodinová svíčka uzavře pod 50h průměrem 7,794 $.\n⏳ Platí do 20:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 41×, úspěšnost 44 %, průměr −0,09R\n🥈 Druhý nejlepší: DOGE long se skóre 100\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1798135299
+   "updated_ts": 1798136440
   },
   "359": {
    "coin": "AVAX",
@@ -23215,14 +23215,14 @@
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, RSI 10",
-   "entry": 6.0,
-   "sl": 5.941404729278494,
-   "tp1": 6.08789290608226,
-   "tp2": 6.117190541443013,
-   "tp": 6.117190541443013,
-   "sl_dist": 0.058595270721506366,
-   "qty": 576.5578387528532,
-   "notional": 3459.3470325171193,
+   "entry": 5.96,
+   "sl": 5.8971190149927795,
+   "tp1": 6.054321477510831,
+   "tp2": 6.085761970014441,
+   "tp": 6.085761970014441,
+   "sl_dist": 0.06288098500722065,
+   "qty": 542.3219283516339,
+   "notional": 3232.238692975738,
    "risk_usd": 38.603,
    "profit_tp1": 28.95225,
    "profit_full": 67.55525,
@@ -23230,12 +23230,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment AVAX +0,89 (1 zpráv za 24 h)",
-    "trend: cena 6,000 $ nad 50h průměrem 5,868 $ (+2,25 %)",
-    "RSI 14: 62",
-    "ATR 14 h: 0,0391 $ (0,65 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "trend: cena 5,960 $ nad 50h průměrem 5,867 $ (+1,58 %)",
+    "RSI 14: 53",
+    "ATR 14 h: 0,0419 $ (0,70 %)",
+    "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Unio“; sentiment AVAX +0,89 (1 zpráv za 24 h); trend: cena 6,000 $ nad 50h průměrem 5,868 $; RSI 14: 62",
+   "reason_short": "„Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Unio“; sentiment AVAX +0,89 (1 zpráv za 24 h); trend: cena 5,960 $ nad 50h průměrem 5,867 $; RSI 14: 53",
    "news": [
     {
      "title": "Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Union",
@@ -23245,15 +23245,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 5,941 $ nebo se hodinová svíčka uzavře pod 50h průměrem 5,868 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 5,897 $ nebo se hodinová svíčka uzavře pod 50h průměrem 5,867 $.",
    "ts": 1798134665,
-   "valid_until": 1798143070,
+   "valid_until": 1798143640,
    "paper": true,
    "trend_ok": true,
-   "sma50": 5.8681600000000005,
-   "rsi": 61.99900613519684,
+   "sma50": 5.86736,
+   "rsi": 53.269132395159886,
    "signal_type": "zpravy",
-   "atr": 0.03906351381433758,
+   "atr": 0.041920656671480434,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
@@ -23262,11 +23262,11 @@
     "factor": 1.0,
     "phase": "A",
     "bucket": "70–79",
-    "n": 50,
-    "winrate": 40.0,
-    "winrate_low": 29.4,
-    "kelly": -0.2944,
-    "why": "pásmo vráceno do fáze A (ztrátové 347× po sobě)",
+    "n": 51,
+    "winrate": 39.2,
+    "winrate_low": 28.8,
+    "kelly": -0.3057,
+    "why": "pásmo vráceno do fáze A (ztrátové 348× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -23295,14 +23295,14 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3459.35
+    "notional_after": 3232.24
    },
    "id": "359",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1798135870,
-   "updated_ts": 1798135870
+   "checked_ts": 1798136440,
+   "updated_ts": 1798136440
   },
   "360": {
    "coin": "SOL",
@@ -23332,12 +23332,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment SOL +0,21 (21 zpráv za 24 h)",
-    "trend: cena 60,93 $ nad 50h průměrem 59,76 $ (+1,96 %)",
-    "RSI 14: 60",
-    "ATR 14 h: 0,4112 $ (0,67 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "trend: cena 60,74 $ nad 50h průměrem 59,75 $ (+1,65 %)",
+    "RSI 14: 56",
+    "ATR 14 h: 0,4202 $ (0,69 %)",
+    "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - “; sentiment SOL +0,21 (21 zpráv za 24 h); trend: cena 60,93 $ nad 50h průměrem 59,76 $; RSI 14: 60",
+   "reason_short": "„XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - “; sentiment SOL +0,21 (21 zpráv za 24 h); trend: cena 60,74 $ nad 50h průměrem 59,75 $; RSI 14: 56",
    "news": [
     {
      "title": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT",
@@ -23356,7 +23356,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 60,31 $ nebo se hodinová svíčka uzavře pod 50h průměrem 59,76 $.",
    "ts": 1798135870,
-   "valid_until": 1798143070,
+   "valid_until": 1798143640,
    "paper": true,
    "trend_ok": true,
    "sma50": 59.756631999999996,
@@ -23404,7 +23404,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3352.13
+    "notional_after": 3280.01
    },
    "id": "360",
    "status": "novy",
@@ -23412,43 +23412,43 @@
    "messages": [
     6195
    ],
-   "checked_ts": 1798135870,
+   "checked_ts": 1798136440,
    "text": "🎯 <b>Nový návrh: SOL LONG 📈</b> · skóre <b>88</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 22\n\nVstup: <b>60,93 $</b>\nStop-loss: <b>60,31 $</b> (1,5 × ATR)\nCíl 1: <b>61,86 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>62,16 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 44/50 obchodů)</b>\nPozice: 55,01608 SOL ≈ 3 352,13 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXlZQ3F1aWdaWUtsdlpfTzlVWHJHOEdiYW02d1RFb0trSG5MU29Wa2RjSEV5T2pTLUpyNEVGUVEtc2dOQ2ZRMWtVUHhBMkdKNzBZRWlVZXdQZUF3cWtFeHkzS3d5d01CcDhuTGpNb3VwaXBaVENJUGxoNFMwVTdCUl82SWJzczE5cEk2SjhpWXVuek1UMmdEOEVJamk5MXJBRFN2WnNqZ3R4S0U?oc=5\">XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT</a> (Google News: solana, +0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQOXhPbW5YYXp2MXNJTTNsaTAyUmFrdm9pOExJVldJdW83OWJBcFhhWUdBX2FGbHoxNUFWREkyQ1ZWbDY4TU01QzVVdUlQWnJlZHZMa0NMMUpvNFZacW4wWWdVUUtXZkF6RGZ6a1pEaklKLWllbVNCc0VoX2JDWDlvN3RpRFd1MHoyMHB3UA?oc=5\">Solana climbs back above $60 as the $62 area caps its rally - PrimeXBT</a> (Google News: solana, +0,95)\n• sentiment SOL +0,21 (21 zpráv za 24 h)\n• trend: cena 60,93 $ nad 50h průměrem 59,76 $ (+1,96 %)\n• RSI 14: 60\n• ATR 14 h: 0,4112 $ (0,67 %)\n• riziko trhu: 🟢 Nízké (27/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 60,31 $ nebo se hodinová svíčka uzavře pod 50h průměrem 59,76 $.\n⏳ Platí do 21:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 41×, úspěšnost 44 %, průměr −0,09R\n🥈 Druhý nejlepší: DOGE long se skóre 91\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "361": {
    "coin": "BTC",
    "direction": "long",
-   "quality": 83,
+   "quality": 86,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 20.9,
-    "RSI": 7.4,
+    "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 21",
-   "entry": 49266,
-   "sl": 48773.58683508043,
-   "tp1": 50004.61974737936,
-   "tp2": 50250.82632983914,
-   "tp": 50250.82632983914,
-   "sl_dist": 492.41316491957,
-   "qty": 0.06880603833286102,
-   "notional": 3389.798284506731,
+   "entry": 48947,
+   "sl": 48420.40826365186,
+   "tp1": 49736.88760452221,
+   "tp2": 50000.183472696284,
+   "tp": 50000.183472696284,
+   "sl_dist": 526.5917363481415,
+   "qty": 0.06490638076580998,
+   "notional": 3176.9726193441015,
    "risk_usd": 38.603,
    "profit_tp1": 28.95225,
    "profit_full": 67.55525,
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC +0,19 (95 zpráv za 24 h)",
-    "trend: cena 49 266 $ nad 50h průměrem 47 782 $ (+3,11 %)",
-    "RSI 14: 64",
-    "ATR 14 h: 328,28 $ (0,67 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "sentiment BTC +0,19 (92 zpráv za 24 h)",
+    "trend: cena 48 947 $ nad 50h průměrem 47 776 $ (+2,45 %)",
+    "RSI 14: 57",
+    "ATR 14 h: 351,06 $ (0,72 %)",
+    "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebou“; sentiment BTC +0,19 (95 zpráv za 24 h); trend: cena 49 266 $ nad 50h průměrem 47 782 $; RSI 14: 64",
+   "reason_short": "„T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebou“; sentiment BTC +0,19 (92 zpráv za 24 h); trend: cena 48 947 $ nad 50h průměrem 47 776 $; RSI 14: 57",
    "news": [
     {
      "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
@@ -23465,15 +23465,15 @@
      "count": 2
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 48 774 $ nebo se hodinová svíčka uzavře pod 50h průměrem 47 782 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 48 420 $ nebo se hodinová svíčka uzavře pod 50h průměrem 47 776 $.",
    "ts": 1798135870,
-   "valid_until": 1798143070,
+   "valid_until": 1798143640,
    "paper": true,
    "trend_ok": true,
-   "sma50": 47781.905999999995,
-   "rsi": 64.38743064404343,
+   "sma50": 47775.526,
+   "rsi": 57.40960009739701,
    "signal_type": "zpravy",
-   "atr": 328.27544327971333,
+   "atr": 351.0611575654276,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
@@ -23515,27 +23515,31 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3389.8
+    "notional_after": 3176.97
    },
    "id": "361",
    "status": "novy",
    "auto": false,
-   "messages": [],
-   "checked_ts": 1798135870
+   "messages": [
+    6199
+   ],
+   "checked_ts": 1798136440,
+   "updated_ts": 1798136440,
+   "text": "🎯 <b>Nový návrh: BTC LONG 📈</b> · skóre <b>86</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 21\n\nVstup: <b>48 947 $</b>\nStop-loss: <b>48 420 $</b> (1,5 × ATR)\nCíl 1: <b>49 737 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>50 000 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 44/50 obchodů)</b>\nPozice: 0,06491 BTC ≈ 3 176,97 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound\">T. Rowe Price’s Blue Macellari: Fed Pivot &amp; Quantum Upgrade Prime Bitcoin for a 2027 Rebound</a> (Bitcoin Magazine, +0,90, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdDVndW1TdUwwc2F4UWNFR3pTb0tmbTN0TDJNQXNqTjBUUXNKMHNlWkw4NlQ1WkpYS2wtdHlvWkFJdUZ3bllMZUExNkJoMWU5S29mMEYwNFd5SG1mZ09WSHlrOGl6eDV2dEhXV2hNUjV0elpXV3g5bUJUQlR5MEtycGNJT0VPWEVna05wSmh4UnV0VVBWaDhtT2tkNy1sRVVlbHRwRFpGX0tKSVZtVl95LTNLUUdSbnRsVXFudlJhREpha1ktX1NVVldRRkhyeDNLbDJz?oc=5\">Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks - TradingView</a> (Google News: bitcoin, +0,69, 2× zdroje)\n• sentiment BTC +0,19 (92 zpráv za 24 h)\n• trend: cena 48 947 $ nad 50h průměrem 47 776 $ (+2,45 %)\n• RSI 14: 57\n• ATR 14 h: 351,06 $ (0,72 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 48 420 $ nebo se hodinová svíčka uzavře pod 50h průměrem 47 776 $.\n⏳ Platí do 21:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 42×, úspěšnost 43 %, průměr −0,11R\n🥈 Druhý nejlepší: ADA long se skóre 90\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "362": {
    "coin": "XRP",
    "direction": "long",
-   "quality": 78,
+   "quality": 77,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 19.5,
-    "RSI": 3.3,
+    "síla sentimentu": 17.0,
+    "RSI": 5.1,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 20",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 17",
    "entry": 0.812324,
    "sl": 0.8035165166021919,
    "tp1": 0.8255352250967123,
@@ -23550,13 +23554,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment XRP +0,16 (22 zpráv za 24 h)",
-    "trend: cena 0,8123 $ nad 50h průměrem 0,7846 $ (+3,54 %)",
-    "RSI 14: 68",
-    "ATR 14 h: 0,0059 $ (0,72 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "sentiment XRP +0,12 (25 zpráv za 24 h)",
+    "trend: cena 0,8112 $ nad 50h průměrem 0,7846 $ (+3,40 %)",
+    "RSI 14: 66",
+    "ATR 14 h: 0,0059 $ (0,73 %)",
+    "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - “; sentiment XRP +0,16 (22 zpráv za 24 h); trend: cena 0,8123 $ nad 50h průměrem 0,7846 $; RSI 14: 68",
+   "reason_short": "„XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - “; sentiment XRP +0,12 (25 zpráv za 24 h); trend: cena 0,8112 $ nad 50h průměrem 0,7846 $; RSI 14: 66",
    "news": [
     {
      "title": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT",
@@ -23575,7 +23579,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,8035 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7846 $.",
    "ts": 1798135870,
-   "valid_until": 1798143070,
+   "valid_until": 1798143640,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.7845740800000001,
@@ -23590,11 +23594,11 @@
     "factor": 1.0,
     "phase": "A",
     "bucket": "70–79",
-    "n": 50,
-    "winrate": 40.0,
-    "winrate_low": 29.4,
-    "kelly": -0.2944,
-    "why": "pásmo vráceno do fáze A (ztrátové 347× po sobě)",
+    "n": 51,
+    "winrate": 39.2,
+    "winrate_low": 28.8,
+    "kelly": -0.3057,
+    "why": "pásmo vráceno do fáze A (ztrátové 348× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -23623,13 +23627,13 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3155.2
+    "notional_after": 3136.39
    },
    "id": "362",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1798135870
+   "checked_ts": 1798136440
   }
  }
 }
