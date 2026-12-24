@@ -16,15 +16,15 @@
    "risk_usd": 20.38,
    "notional": 1570.11,
    "entry_ts": 1798127465,
-   "checked": 1798137661,
+   "checked": 1798138269,
    "reason": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,24 $ nad 50h průměrem 42,15 $; RSI 14: 52",
    "quality": 61,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.66,
-   "last_price": 41.96,
+   "unrealized": -7.2,
+   "last_price": 42.08,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -56,62 +56,6 @@
     }
    },
    "base_risk_usd": 40.76
-  },
-  {
-   "id": 117,
-   "coin": "SOL",
-   "direction": "long",
-   "entry": 60.74,
-   "sl": 60.10973478749709,
-   "sl_initial": 60.10973478749709,
-   "tp1": 61.685397818754375,
-   "tp2": 62.00053042500583,
-   "tp": 62.00053042500583,
-   "qty": 14.111014214056679,
-   "qty_open": 14.111014214056679,
-   "risk_usd": 10.09,
-   "notional": 857.1,
-   "entry_ts": 1798136440,
-   "checked": 1798137661,
-   "reason": "„XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - “; sentiment SOL +0,21 (21 zpráv za 24 h); trend: cena 60,74 $ nad 50h průměrem 59,75 $; RSI 14: 56",
-   "quality": 88,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -8.36,
-   "last_price": 60.19,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT",
-   "fees": 0.428552,
-   "slippage": 0.171421,
-   "funding": 0.0,
-   "funding_ts": 1798136440,
-   "trailing": false,
-   "atr": 0.42017680833527526,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +1.1 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 10.09
   }
  ],
  "closed": [
@@ -7191,6 +7135,68 @@
    "gross_pnl": -8.95,
    "pnl": -10.19,
    "r": -1.0
+  },
+  {
+   "id": 117,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 60.74,
+   "sl": 60.10973478749709,
+   "sl_initial": 60.10973478749709,
+   "tp1": 61.685397818754375,
+   "tp2": 62.00053042500583,
+   "tp": 62.00053042500583,
+   "qty": 14.111014214056679,
+   "qty_open": 0.0,
+   "risk_usd": 10.09,
+   "notional": 857.1,
+   "entry_ts": 1798136440,
+   "checked": 1798137661,
+   "reason": "„XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - “; sentiment SOL +0,21 (21 zpráv za 24 h); trend: cena 60,74 $ nad 50h průměrem 59,75 $; RSI 14: 56",
+   "quality": 88,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 60.19,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT",
+   "fees": 0.852657,
+   "slippage": 0.341063,
+   "funding": 0.0,
+   "funding_ts": 1798136440,
+   "trailing": false,
+   "atr": 0.42017680833527526,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 10.09,
+   "exit": 60.10973478749709,
+   "exit_ts": 1798138020,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.89,
+   "pnl": -10.08,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -9329,11 +9335,15 @@
   [
    1798134066,
    1987.27
+  ],
+  [
+   1798138269,
+   1990.01
   ]
  ],
  "next_id": 118,
- "streak_reset": 1798036560,
- "pause_until": 1798122960,
+ "streak_reset": 1798138020,
+ "pause_until": 1798224420,
  "equity_last": [
   1798137661,
   1987.27

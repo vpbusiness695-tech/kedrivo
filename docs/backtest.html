@@ -108,7 +108,7 @@
       ${row("náklady z hrubého zisku", (x) => share(x.overeni.costs))}
       </tbody></table></div>
       <p class="hint">Denní varianta: stejná pravidla a stejný kód, jen na denních svíčkách (UTC). Průměr ${D.sma_days} dní, stop-loss z denního ATR,
-      vstup na otevření dalšího dne, časový stop ${D.max_hold_days} dní, stejné poplatky, skluz a limity rizika. Jen pro porovnání – naživo běží hodinový graf.
+      vstup na otevření dalšího dne, časový stop ${D.max_hold_days} dní, každý další obchod stejným směrem ${K.num((D.corr_factor || 0.5) * 100, 0)} % velikosti, stejné poplatky, skluz a limity rizika. Jen pro porovnání – naživo běží hodinový graf.
       Průměrné R a dolary se můžou lišit: limit celkového rizika zmenšuje obchody otevřené vedle jiných, proto rozhoduje výsledek v dolarech.</p>`;
   }
   const gapTotal = Object.values(B.gaps || {}).reduce((a, g) => a + (g.pocet || 0), 0);

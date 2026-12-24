@@ -1,59 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 102,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.81116,
-   "sl": 0.8020978958979769,
-   "sl_initial": 0.8020978958979769,
-   "tp1": 0.8247531561530347,
-   "tp2": 0.8292842082040462,
-   "tp": 0.8292842082040462,
-   "qty": 1921.7506465193826,
-   "qty_open": 1921.7506465193826,
-   "risk_usd": 19.59,
-   "notional": 1558.85,
-   "entry_ts": 1798134066,
-   "checked": 1798137661,
-   "reason": "„Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? - 24/7 Wal“; sentiment XRP +0,09 (22 zpráv za 24 h); trend: cena 0,8112 $ nad 50h průměrem 0,7834 $; RSI 14: 67",
-   "quality": 89,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -16.0,
-   "last_price": 0.8034,
-   "sign": 1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? - 24/7 Wall St.",
-   "fees": 0.779424,
-   "slippage": 0.311769,
-   "funding": 0.0,
-   "funding_ts": 1798134066,
-   "trailing": false,
-   "atr": 0.006041402734682073,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +3.5 ATR"
-    }
-   },
-   "base_risk_usd": 19.59
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -5988,6 +5935,64 @@
    "gross_pnl": -16.79,
    "pnl": -19.19,
    "r": -1.0
+  },
+  {
+   "id": 102,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.81116,
+   "sl": 0.8020978958979769,
+   "sl_initial": 0.8020978958979769,
+   "tp1": 0.8247531561530347,
+   "tp2": 0.8292842082040462,
+   "tp": 0.8292842082040462,
+   "qty": 1921.7506465193826,
+   "qty_open": 0.0,
+   "risk_usd": 19.59,
+   "notional": 1558.85,
+   "entry_ts": 1798134066,
+   "checked": 1798137661,
+   "reason": "„Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? - 24/7 Wal“; sentiment XRP +0,09 (22 zpráv za 24 h); trend: cena 0,8112 $ nad 50h průměrem 0,7834 $; RSI 14: 67",
+   "quality": 89,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.8034,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? - 24/7 Wall St.",
+   "fees": 1.55014,
+   "slippage": 0.620055,
+   "funding": 0.0,
+   "funding_ts": 1798134066,
+   "trailing": false,
+   "atr": 0.006041402734682073,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +3.5 ATR"
+    }
+   },
+   "base_risk_usd": 19.59,
+   "exit": 0.8020978958979769,
+   "exit_ts": 1798138020,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -17.42,
+   "pnl": -19.59,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -8102,11 +8107,15 @@
   [
    1798134066,
    1883.82
+  ],
+  [
+   1798138269,
+   1880.23
   ]
  ],
  "next_id": 104,
- "streak_reset": 1798035900,
- "pause_until": 1798122300,
+ "streak_reset": 1798138020,
+ "pause_until": 1798224420,
  "equity_last": [
   1798137661,
   1883.82

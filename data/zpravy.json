@@ -1,45 +1,5 @@
 {
  "articles": {
-  "6349bc7e4fac66b1": {
-   "title": "XRP Price Prediction: Is $0.72 Next After Two Failed Runs at $0.80?",
-   "link": "https://bitcoinist.com/xrp-price-prediction-072-080/",
-   "summary": "Only 10 of 576 five-minute XRP candles closed above $0.80 over the weekend. Buyers now have to defend last week’s low near $0.72.",
-   "published": 1797965157,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1797965460,
-   "id": "6349bc7e4fac66b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2ea5496e6bccebe0": {
-   "title": "SOL Strategies shares drop 10% after $4M SOL token sale, equity program end - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1czTjJUZWg1eUR0cW9USDl4RV9QeXhvcDF0bE9VVVhMelRjOVZNcEhvc0JiOUsyYjFYbUVCbUZzTVNsemlielJTdVEtNExFUXhaZ254TDVjR0IxOGpiMi1Ja2xaS0RDT3ktdE1YemhRUFZYemRuWnhvQS1fZzhvcnhpT2lrOGJPaDc0MGZMQTRJZFlYOWpFV0FGU19vWWlmbGc?oc=5",
-   "summary": "SOL Strategies shares drop 10% after $4M SOL token sale, equity program end Crypto Briefing",
-   "published": 1797964997,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797965460,
-   "id": "2ea5496e6bccebe0",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "86092d3b3e17a129": {
    "title": "EMURGO and Yoroi exit Cardano, putting ADA rewards on hold - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UaHc0bWpSdm9ZUzNITDMwTENCNnl5Qm91NzRnSVd4dXRqcHVHakV3NXQtU1N1TjlWS1JUQlk0eVd5WWNBay0wekpZNVVvT1JaYlJra01qOENSRW0wR3c5ejVzUDJCWDZReWs5RTA1VnpCNGJz?oc=5",
@@ -56,61 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "30ee95f0f3055c66": {
-   "title": "Vietnam Partners With CertiK and Tether for RWA Tokenization Training - Crypto Economy",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeEtRWEM4QjBWOV9LRWxNX2ZDUmZQREoxXy13Q3AtbnVOaGxfNklvMUdrRFdKRTV5aDhKUi1RdE5aY3E1Z3pQa19fSTU1akZwVkJxWC10MnZERG9oWEFtQ0ZUdzlVMHdLcVRVeDJJZzlhNmt3bGlyN3JQVVpmc0V3V195dkdKT1E2NW1PSVdyNm40WkhPV3FKTFBhRnJTdw?oc=5",
-   "summary": "Vietnam Partners With CertiK and Tether for RWA Tokenization Training Crypto Economy",
-   "published": 1797965329,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797966104,
-   "id": "30ee95f0f3055c66",
-   "score": 0.422,
-   "words": [
-    "partners"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09c46ef74d050dd0": {
-   "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
-   "summary": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE FXEmpire",
-   "published": 1797965311,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797966104,
-   "id": "09c46ef74d050dd0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8bffa75a12cd9b41": {
-   "title": "Why did consumer confidence drop in December? Job worries, falling stocks and more Fed rate hikes - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVDE3Zk9uVk9fUUt6VXdnQ09oMWZ0WDk3TGFfMDlCQ282SWxrOEowVG80NmNqdEdnSXRKZWtCOFZja2J6bXlYMnlBOFlVcEd1cjVNSlZTOTdGX1o2bndPM1ZMR1lBNXpMeFdkM3RrQzhEOFg3cDdwaFdwd293U3lUZ293MXp5ZzU0czJaM0JXMEcwZThiUEJmXzdWR2NmWGhRcndOSFRWbG5jcnlrd29odEpkYVNOYUE1dnp2SEc2aw?oc=5",
-   "summary": "Why did consumer confidence drop in December? Job worries, falling stocks and more Fed rate hikes Nacionale",
-   "published": 1797965140,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797966104,
-   "id": "8bffa75a12cd9b41",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -500,23 +405,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "94489a05a44ed5ec": {
-   "title": "Michael Burry Says He Used No Indicators To Exit Nvidia, ‘Though Sometimes I Cannot Help But Read The Room’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRVVfSE1iSHo3N1B0dFZDVG4yeFFOMmt6bWdjaktiOHg1NFNQbHhwbmpWLWxDSjZjODFwNEZ4RUxrTHNzTmlfdTk0ZVNvbnpXM0hSTHhVQXVCRFh4OTAtV0xEWmNUU3FheUJmTkxaazkzelprVjJWbHhQdWZlT0dkRHNabmtiZkNlTHBPc0hqSjJ6LWstSVE?oc=5",
-   "summary": "Michael Burry Says He Used No Indicators To Exit Nvidia, ‘Though Sometimes I Cannot Help But Read The Room’ Yahoo Finance",
-   "published": 1797964862,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797968471,
-   "id": "94489a05a44ed5ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "b25c0511762e5cec": {
    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
@@ -1573,25 +1461,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "87f6faa30a48411b": {
-   "title": "Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak - The Morning Call",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53dDJUemV4VXMwOHJhTGFYNllrYkNEVXF3OGN1WXB2cnlBZXdDb3prYmhNLXZzenhxZFlZZHVieFNpeGhrVXJTTnE3RUZMSXRCc19WUm02LTNCR194aXNxS2F0bmp2aUU?oc=5",
-   "summary": "Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak The Morning Call",
-   "published": 1797964993,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797973296,
-   "id": "87f6faa30a48411b",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3d08d06a1ce02e54": {
    "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
@@ -2676,23 +2545,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f6aad122491ea6cc": {
-   "title": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh - Toronto Star",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaDZkMlBwbl9vbk12T05hM3FLYVZ3akZtck9xeURKd05xMDlwZHA5SjJ1eFBUMll4NmtJZWtOZGFYbWNnVmU4VEw2eGhYZXM4YmtYRTNDd3JzNlpmS3RJVWpydUYwRkJpcHZPSkJ3c0ZLYVRQWU56cVRMMTlaWEkyV1BhWGo5R1o1Q3hvRTAyZ0NncWQxWXpha0tuWmd5Z2NmY1U2ZHNrV3FhUllMOUJmQXRlUWY5bUhuMUxYRG5id1lPaDJjY2lBZnBybFo4a2twT1hqN2VVam5RZ2otM1E1a0ttMnZoUzlpdUlUQVFiWUZKa1k?oc=5",
-   "summary": "Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh Toronto Star",
-   "published": 1797965260,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797976273,
-   "id": "f6aad122491ea6cc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "406f5890528386de": {
    "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5%",
@@ -33041,7 +32893,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "884dce96768c140f": {
    "title": "DBS Moves 1,900 Ethereum (ETH) to OKX in $2.89M Transfer - Cryptonews.net",
@@ -34656,7 +34508,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "acbb47f505dc6600": {
    "title": "XRP price at Dec 23, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -34694,7 +34546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ba5ce6fc54d22a67": {
    "title": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -36775,7 +36627,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "10d77cad295a6245": {
    "title": "Fed Rate Hike Plus Stronger Dollar Pushes SHFE Copper to Second Bottom Near 86,500 Yuan, While Spot Premium Surges to 3,500 Yuan - finance.biggo.com",
@@ -38413,7 +38265,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "64668997cb74b9df": {
    "title": "Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious By Investing.com - Investing.com Australia",
@@ -43884,7 +43736,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7dc55ab53ea46ee1": {
    "title": "1 UP to XRP - UPONLY to Ripple Live Exchange Rate - Bleap",
@@ -45904,7 +45756,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "512c1f14452c016a": {
    "title": "1 SOPHISTICAT to XRP - Sophisticat to Ripple Live Exchange Rate - Bleap",
@@ -48966,7 +48818,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6d13df940de02dc1": {
    "title": "Dogecoin Bridge Exploited: 2 Septillion Fake DOGE Minted, $4.9 Million Drained - BigGo Finance",
@@ -52664,7 +52516,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2f6cf4c4bf68d7a3": {
    "title": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ -- Market Talk - Moomoo",
@@ -55621,7 +55473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c29bbb225758d955": {
    "title": "XRP price at Dec 24, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
@@ -55853,7 +55705,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "148ded1987e1d6f7": {
    "title": "1 XRP to HUMANSO - Ripple to human social Live Exchange Rate - Bleap",
@@ -55985,7 +55837,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8da43d9c536e9afc": {
    "title": "Convert 0.1 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
@@ -56098,6 +55950,160 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "080cbf161c629be1": {
+   "title": "Which AI Understands Ethereum Better? The EthBench Platform Has the Answer! - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM2hnVXRPRzVNd3JKaE1wZkRrU0FPcloxWVJuV20tY3NLVHkydWQ5LURZQlN5NDA4eWNzVjRSdk9RUUVmRno1Mk9lUjFvVGNzWFZoS3NNelB0YV9SWGxiMWVfek1lQndPYjVaWGt2SkRtT0t1aWZNcnB3eEdHUk0tZlNEREFWeGdUQzQycUVoTl9IM1Y0Uy00SmlrR3hOZ29Hek11dHlGeUpOYlpEUEdqUVotOTN2bkY2VTVPeE1BN0dqT3Q2YzNZT0Q1RQ?oc=5",
+   "summary": "Which AI Understands Ethereum Better? The EthBench Platform Has the Answer! WEEX",
+   "published": 1798131098,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798138269,
+   "id": "080cbf161c629be1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3181c6cbe42edbbc": {
+   "title": "Solana Price Prediction: Clear Post-Quantum Roadmap Could Push SOL Above $60 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR3pBYWlOUTNyQ2pzektjRW5JcDM0NWpXYXdjeHJhMFdFU2tTNTRtSlhtcFdyQjVkRkdsN2ZrcnlFc1FKYWNzN1FTSnNOOUMtTF9JRmZuTGNTYkhYTTRxREMwUW41LWlodXJQRHAweEFVcHppcVB3WTNFQlVxMjZjTVduYnVkU1QzLWk5WGN4RTIwd2UwNXZqY0hsZ1FfaTlM?oc=5",
+   "summary": "Solana Price Prediction: Clear Post-Quantum Roadmap Could Push SOL Above $60 Yahoo Finance",
+   "published": 1798117969,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798138269,
+   "id": "3181c6cbe42edbbc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5527fd3f29520fa8": {
+   "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPWkhmM0hVcEVQTGpXM19HNHk1eDhkaDNSQVBSVnRqTjZlcmtlOXM2MFozUUwzQmFrbEtYZjhZNjZNR1pXVHR0c1RMenBkam12cHpQZGVPaEFrRV9pVS1qUHMwMjVfRzhJazJZTjhScDEzNGtEQ2VrNTM1Z3RfSXpLdWo2VVJUM2I3bnNYeEdwWVJqRm93U1VWcF9OWWg0TTF0amplVlh3UEh6bUtyV0R3RWNQVFozUlVZblFLRVNFel9mYVhxcDRocjlCQV9naURjUVQ1RVRSZFlHQ0xsbnVwaVE0Wjh4cmFXTWVnTzljRVNnUk56WVc1VG5aajhHS0lnSnhCV2dVYy1sQ01BSkJnNGdkcnZLdFZLYUtRMA?oc=5",
+   "summary": "Ripple (XRP) Price Today | Quotes & News Moomoo",
+   "published": 1798134368,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798138269,
+   "id": "5527fd3f29520fa8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ff350edf4c428ee6": {
+   "title": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success? - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHJITVFLLWgzN21CLTZIZGdvOU02cm12U3hmakZPX2xNdDJ4eGJ6MjhDZUFNcGV6a2F1eTVESFpvU0Voa29HVm1TWEMwTTZWVWRJVWFiYkZSazRhTmRIbUYzRHFaVVNqUkJ6YkMxdUh4dUFBV3FqYjRrOUdKdEEybERIcEU?oc=5",
+   "summary": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success? AOL.com",
+   "published": 1798135873,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798138269,
+   "id": "ff350edf4c428ee6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "cfa476e07ffe0b07": {
+   "title": "1 XRP to SC - Ripple to Santa Claude Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PMVBYeGZnd29JMzQyWXRiT2dqN19pYzJYeDhJRHFReUNUdlhiaVdfb2NzV1diS3FNR3AyejJwczBjZmdielpoQ1R5bE1lWk0zNzdILUVBX3RxVDhFMHZGVFE2enBuR2V0VVE?oc=5",
+   "summary": "1 XRP to SC - Ripple to Santa Claude Live Exchange Rate Bleap",
+   "published": 1798108137,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798138269,
+   "id": "cfa476e07ffe0b07",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "6427e4e1a20a6e8f": {
+   "title": "How Much Could Staking Cardano Have Offset ADA’s Losses in 2026? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVkVVbWdZdm1HTThRekxpZkFwa0h2b2c5Y3R5R1JfNy1DQ0lwcWFRZmZOaUNuWjJWZW50djQtenBoWG1BU2RjUGwyVUxrRW9EOGJ1R3l6NUZKMTE5VHJhTkV2YnM3NHZ6OW1HLTRweUtweVhwb0lkY1A0Wm41UlA2eFNkMXgtc1MyZGNjejlHSndSMVMwVElyUkl6UXVCQWkxUkpBZTc0RnAwWWNqdVVJME9nT3dROU1maGFZZVdB?oc=5",
+   "summary": "How Much Could Staking Cardano Have Offset ADA’s Losses in 2026? 24/7 Wall St.",
+   "published": 1798137420,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798138269,
+   "id": "6427e4e1a20a6e8f",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "86fcaa122ec07d84": {
+   "title": "Gold Advances as Traders Weigh Oil’s Decline, Fed Rate Path - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdlhSdzl0TnFMVmtEc182akVIZFpxV2lCdzdyOENIenMwMnVsVE01djhObWZaR3plVVdzWHN3WlBzTVp6OGZHZklEMjhGdU1GOFg2cFNRODN6X0tOaVowa0RKUGJpMlBMVmZTNzFjQ1U5ZXQyb2RadnlJRWE5aUtTZm44dWh0d01URjFqOXVOdUhpY0HSAZgBQVVfeXFMUGVuS3pEQmNiamZONlhFR2l5TUpCcGJrbkM4UmoxalBQSFRRcHdCV0JIQjd4eEZJZTFvV05ZY2J4UnFiM1FJOG53dk5KQ2xVNGkxOUsyUTlFbjl4V0V3SHU2VkVzSDRCZWl0NFVzZ21MTktURFpYZHpNS2hxcnFhcHRJT1N1MWpMQUlrZmdkNEx5STNNUzFPUTQ?oc=5",
+   "summary": "Gold Advances as Traders Weigh Oil’s Decline, Fed Rate Path Forex Factory",
+   "published": 1798123200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798138269,
+   "id": "86fcaa122ec07d84",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a1e170e0701a4b2b": {
+   "title": "Why this strategist buys stocks but would change course on Fed hikes - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWpIYUxKUG05cWwyLXVyckwyY1NBVFQ4YmZRaE5ldExkXzJnZ0R4U1EzdFhMWlBtQkxmOFo3Z2dodlZCTEp0NkFEaTFDdkJUTkxFUV9BUUgyQndmQmRnVHRaRHBIRGNOS3RIRjF3dEZiSVA3aEwzVDFOaWx2N2d5ODRVMmRMZkxxWm9kcVVYbnJZYlpiTHJKYUVFSmhsX3lzR1l6TjRVOA?oc=5",
+   "summary": "Why this strategist buys stocks but would change course on Fed hikes TheStreet",
+   "published": 1798137490,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798138269,
+   "id": "a1e170e0701a4b2b",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
