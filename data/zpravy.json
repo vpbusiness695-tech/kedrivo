@@ -1,64 +1,5 @@
 {
  "articles": {
-  "9cfd0c9b3766612c": {
-   "title": "Strategy's Saylor warns against rushing Bitcoin's quantum upgrade, Ethereum OG moves $152 million, and more - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DRkI5THFtSzBxMzdvNndfeU9YWC1YN2szU2I1MGJRU3VDYV9KOUlqT0VLb0syWlN0SzgzZ3UtemYyWV9raDZZckl6ZGw4ZnZUa0VOWHZzX2I?oc=5",
-   "summary": "Strategy's Saylor warns against rushing Bitcoin's quantum upgrade, Ethereum OG moves $152 million, and more Cryptonews.net",
-   "published": 1797923840,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797924067,
-   "id": "9cfd0c9b3766612c",
-   "score": 0.075,
-   "words": [
-    "upgrade",
-    "warns"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "db8fedf494d30a4e": {
-   "title": "Anthropic Stock Slips to $148.50: Could It Follow SpaceX’s IPO Slide? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZl9CMi1KX1R2TS1ZbEctZm5JYjQyZ2Z0cDdudFFVdUJtd0pLTF83alZPNk5udjFiUm9odWdORllVcElOa3I5NW1fMm81T19ZMVBaRlpoOUlBVk1ZalhFdFVPTGJZWjgyT21EbHFPcjc1RjBwMkhsWjFRX2NIRGNYdWlyYUlqRVdZbnNWS1R3?oc=5",
-   "summary": "Anthropic Stock Slips to $148.50: Could It Follow SpaceX’s IPO Slide? CoinGabbar",
-   "published": 1797923700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797924067,
-   "id": "db8fedf494d30a4e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d31718594db1e19f": {
-   "title": "‘Don’t Come Back Tonight’: Jim Cramer Takes Aim at Nvidia’s ‘Pajama Traders’ as NVDA Stock Slides - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU2lfNlJuS1lSbUxBSDNsc1MxQ0R0WFVHX0ZDM25MLUNWV0dBUGF6XzVTaTRlVmlscUllcU45NVREUGRfejl4MWF0WHZaXzdKeGc5aThXWHNzZGJCRHdVVnpKRUJYYkVfclZ5bkJrTlc4S3lfR19CdTdXX0xGNEJma19aemZpZXZva0ExdnVhRU5UZkU1dEgwaHhHZ1IzS0tPZnhzSTdmZmxPbjlpVklVNjNfZ2t2bG5O?oc=5",
-   "summary": "‘Don’t Come Back Tonight’: Jim Cramer Takes Aim at Nvidia’s ‘Pajama Traders’ as NVDA Stock Slides Benzinga",
-   "published": 1797923735,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797924067,
-   "id": "d31718594db1e19f",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0ad93b88bd20757c": {
    "title": "Bitcoin Falls Below $45,000 as the ETF Exodus Continues - www.trendingtopics.eu",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GanduR1AtaURUeVdPSTlabWp1VVhUM1c1QUdSSUJ5VUhKSFY3WTJ5cExLMzBMQzd0bkVnUzFFbk1FU09fUDkyT0JxdjdpTnhuRjh4NlBnZFEyN0tTUUVtN0NnXzU3LXhTWEJqUGViaVB4c2R2S0JVTGFsWQ?oc=5",
@@ -1833,23 +1774,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5aecb08adec7d4d0": {
-   "title": "Fed interest rate forecast 2027: 5 percent or the big turnaround? - AktienCheck.de",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzMVlURVRKX3FOeXh0Qk1HVGdWdFBlWGVYOG1CbkpSem9sZ2JGMExDRUcwdFBsaUZBT1ZkSHJma3BzQXpCLVlLeWdRdWRqV3J0ZUFqWEE4V245djNmelVrbXpDclNEZw?oc=5",
-   "summary": "Fed interest rate forecast 2027: 5 percent or the big turnaround? AktienCheck.de",
-   "published": 1797923577,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797930676,
-   "id": "5aecb08adec7d4d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "594d380f5095be3f": {
    "title": "Bitcoin ETF outflows hit $7.4bn as institutional enthusiasm wanes - Hedgeweek",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONl95QUhRczlYY2lzamg3ZmtndXJEVC1rMUhoRG9MUDh6LXoyWHZpT1pFR3ZKemt2cmFheUhTUWdJUHpLUC1sR3cwTWNKT1VqRWJCRkhlclduWHI2ZWtrR0tmeHdLMnpFR2tDVjlQWDliYzYxblVVUlJQR013RDlDREJSZ0Jyald6WFdOcWM1YmVXcHZKR2c?oc=5",
@@ -2151,27 +2075,6 @@
    ],
    "coins": [
     "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "505f3355ba5cfbcd": {
-   "title": "ETHEREUM $Ethereum (ETH.CC)$ LAYER 2 ECLIPSE TO SHUT DOWN MAINNET ON MARCH 31, 2027 DEPOSITS CLOSE JANUARY 15 AND USERS MUST INITIATE OFFICIAL BRIDGE WITHDRAWALS BY FEBRUARY 15 AND CLAIM BY FEBRUARY 28 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNUHRiMFFTTjdvdjhpYlg5ak1RUmt0dTAtLTU3TVlRT0VhbjNXeHY2QjJHdnlfU01NMjAzX0JhUFVQR0s3Q1BhYnVjSEpsbjZVeXM0UG9kYnRJaENjbVhPY2ljOVRpVEYxdEVpN3d0NWVfQ05GMmZDV0t2TnFJLUVTeGVUNWUyZVE4cmhyclRsMWdxYnkwa3p6MlR1ajZtbm5ncnA0ZktZRkFNRzIzSnR3NXlXTDF5cnlmRGFmczdqR0UtZDc5c0NkYXNRMGRZdmRabWJ4MDNRN1VFWnRIbHVGXzRZWEFNTkFObzdOTEs2aFN4bC1UY2REQzl5MFN0U1pYdEZVNUJNaHFTOHhEVkFrMU5vT0E2YzBwT2lYZFM4ZGxBaXIzNmdGVlROajdKSmdOYlpRRkhWWEpxVXNPSGlsVkN2SVREYTBQelVLVnExUjdKNTJwcW9YY0dEUm96WFNqQ1BhREkwTUtwdnFXdXJYdjR4WS1aLU0xdTB4cQ?oc=5",
-   "summary": "ETHEREUM $Ethereum (ETH.CC)$ LAYER 2 ECLIPSE TO SHUT DOWN MAINNET ON MARCH 31, 2027 DEPOSITS CLOSE JANUARY 15 AND USERS MUST INITIATE OFFICIAL BRIDGE WITHDRAWALS BY FEBRUARY 15 AND CLAIM BY FEBRUARY 28 Moomoo",
-   "published": 1797923782,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797932464,
-   "id": "505f3355ba5cfbcd",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
     "ETH"
    ],
    "macro": false,
@@ -7248,25 +7151,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d776c5a23a76caa3": {
-   "title": "Ethereum (ETH/USD) CFD Trading - ThinkMarkets",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zeVZQVXJKTjNfdlFFT25lNC1vVjlnU1pKUnlMRFdJMzBEMlVCc2dzaDdFYTNEQ01kYzF1RVdZOHpGOW5hT2NTYVlNR2haMVJ5ZHEzblpxbW13Q2o5NEp4cldpMUhlOTFKYlE?oc=5",
-   "summary": "Ethereum (ETH/USD) CFD Trading ThinkMarkets",
-   "published": 1797923543,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797945071,
-   "id": "d776c5a23a76caa3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9200701af73ee010": {
    "title": "XRP price at Dec 22, 2026 at 9am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcVBkb2h0MnQ4X1FOQ2Fhb2NWSG9MLUdGemxGRzR3VGtKN29iSl83Y1c4SGNKWXhmVXRuLTMwMnJxdlZ1b2RzSDBDdFJBR0tJeUhBUGt6WE5haHM1SHdzMW9rX3o2cXJtNHg5NVVzUmpRNGE4UjVjQlNTZnUyUTlfYjM2SW1VTXN1bklOdnZBbDd5VlB3Mlh2dmxaeGhMZE8zeEdENUY2bDkwd2VRV2c?oc=5",
@@ -8225,25 +8109,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "86ecc4b8c9ae0ad2": {
-   "title": "Dogecoin (DOGE) Hits 421 Million Transactions as Daily Use Halves - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuZ2JfQS1DYWFiZF8xWFU0YTB0dDJiNzNmUjBwbE5xcHF3MlhLWGFjZEctRVBoV0dLejZYb2NqQXp4YWFhSUtaS2JvdEpjYlQydG4xb0J5VGZmQQ?oc=5",
-   "summary": "Dogecoin (DOGE) Hits 421 Million Transactions as Daily Use Halves Cryptonews.net",
-   "published": 1797924000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797946868,
-   "id": "86ecc4b8c9ae0ad2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2a6bc5053338fd0c": {
    "title": "Aave and Avalanche Could See a $257 Million Increase in Stablecoin Supply Caps - Kriptofoni",
@@ -18079,27 +17944,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
-  },
-  "169c82a3013b2eb9": {
-   "title": "ETHEREUM $Ethereum (ETH.CC)$ LAYER 2 ECLIPSE TO SHUT DOWN MAINNET ON MARCH 31, 2027 DEPOSITS CLOSE JANUARY 15 AND USERS MUST INITIATE OFFICIAL BRIDGE WITHDRAWALS BY FEBRUARY 15 AND CLAIM BY FEBRUARY 28 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQjhpdkdWTkw5bi1DWEtQV0xwQVhJT3RRWWFlU2ZHeW9SMlRsSHlDeG5PV1ljZG5ra3NVNGZZUFl5TThoVlhpeXpDQnAzMDNBMjlSLThEVEtDRXhOVUpZd21Qemw4WVZjWTdNYmJiRm9yYTBnQl9CRDdRNnVMVzZiV01JMmRqNWlpNEdlRlc0TXk3bWMwanJmWUlUdVl0TUtCU2t1T1NFVVprMEk?oc=5",
-   "summary": "ETHEREUM $Ethereum (ETH.CC)$ LAYER 2 ECLIPSE TO SHUT DOWN MAINNET ON MARCH 31, 2027 DEPOSITS CLOSE JANUARY 15 AND USERS MUST INITIATE OFFICIAL BRIDGE WITHDRAWALS BY FEBRUARY 15 AND CLAIM BY FEBRUARY 28 Moomoo",
-   "published": 1797923782,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797973296,
-   "id": "169c82a3013b2eb9",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 2
   },
   "7d78502a0751d79a": {
@@ -29559,7 +29403,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1a89ef29a28733af": {
    "title": "Gold, silver prices today: Bullion cautious ahead of US PCE data, Fed rate hike fears - The Financial Express",
@@ -59079,6 +58923,160 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "9866c7402713e2dd": {
+   "title": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNjdIYmxvZmJEX2hpR3lqamQyY04zQWFmVThGS2Q3N1l0T3BBMDBaLXZJeFFIMHZGSHpOa2x3eTRyM0JOUWZyc2hhU2lPR0xVNFhtQ3RwOE1WMmxEX2prZ2YtMFg5MXJnZzZwV1l3Rm5LTnRwd1FuSzBsWHJJSTJPS0FjMnRyUUo0MmV2bnhXZHFiMzlqUmZfa2JJcXFfVFJ2RF9kMzlsUjNHY1E?oc=5",
+   "summary": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns Bitcoin News",
+   "published": 1798084800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798096870,
+   "id": "9866c7402713e2dd",
+   "score": -0.809,
+   "words": [
+    "panic"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45beab145255aeee": {
+   "title": "SOL Strategies posts C$102 million annual loss - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVzNOOGNDUC0wNWljTnpoMDhzRkxiR1FJTVNXVy1oWEtrMzdsTm4xMkpsRGd1VDEzOHVyS2ZjUm5SMFRWZEtDODBfZVRWcWREZ3hqN2IwT2JoYWJpU2Ywd2xUNWdYTEZldzY1WWJWTl96M0VNOXFzWXZmcFN4V0RGOFRB?oc=5",
+   "summary": "SOL Strategies posts C$102 million annual loss grafa.com",
+   "published": 1798096287,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798096870,
+   "id": "45beab145255aeee",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "764db236f395c35f": {
+   "title": "Ethereum Price Prediction: Can EthBench Push ETH Past $1,582? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1NXTHNVeEpBb3pmSnU3WHgzOFRPcHFUWG1MQmd5WUpkaDJmSmNSQk1zUkxSazdMX0x5ZnBMUFMybklQTlFPenJxcklSNW9lLTZuWGg0ZjcyWHdUMmx1ajdOMXc2RVVHY3VuVDF5QVo5Mi1LTWp3YUtJc2IwVW5hZEtQTTE?oc=5",
+   "summary": "Ethereum Price Prediction: Can EthBench Push ETH Past $1,582? CoinGabbar",
+   "published": 1798096140,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798096870,
+   "id": "764db236f395c35f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e299ea1f27d83cf0": {
+   "title": "Chainlink (LINK) Price Prediction: $7.78 tests near-term resistance as Binance derivatives lean long - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMUkxSVI3SG0xUzNoSEFoRTYxTDh2QkpkdnctUWpQaEFjX1p1NW83d3V4Znk2RGxEdVJmV3hvNHU5cmk0RTZjcjJJd3FmallxMUFLdmJ4d0JGMTNTNmlWZUxabmZLanFkZzdpRzZ6Unl5NGdlQXZGVmwxd0pENW9jMzk4ZHVuRXJGYWF5cDZiQm54ME55TzJfQw?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: $7.78 tests near-term resistance as Binance derivatives lean long Blockchain News",
+   "published": 1798096500,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798096870,
+   "id": "e299ea1f27d83cf0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3822715e63e41ac4": {
+   "title": "Tokenized Securities to Start With Won Settlement as Stablecoins Remain Premature - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5NlhiQ2Rvc3oyTFNNNTMzTGlEWHlpZ3UxTzlyTFNmQzNSSFo5S3Vtek5CbndlNFh5dDRjRllHYkoyUEo2OXUtTHpzT1JnRDgyUzZoQw?oc=5",
+   "summary": "Tokenized Securities to Start With Won Settlement as Stablecoins Remain Premature bloomingbit",
+   "published": 1798096272,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798096870,
+   "id": "3822715e63e41ac4",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb736c7ccbf37a11": {
+   "title": "MEXC On-Chain Daily Report: U.S. Finalizes Stablecoin Rules, Granting State-Regulated Issuers Up to 12 Months of Transition Time - MEXC",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmVHTHY5N1V3WXlHVENlZG42bEo1TWw2ck1fZF9BM1BKZXdaVVMtRTBLX1A4akN0VFV4d0hHamdQQy1UMG0tTjRIY0dEbWIzb2R0NkxUSmp5elZ0THhJbXZhZ1BfUWkySG84YU03M2tBUkRiOTlSUEtZNk9EM2t4eGg0cGxXXy10UkpLS3JFQklfMjdJZTlBUDYzOHdYVHc?oc=5",
+   "summary": "MEXC On-Chain Daily Report: U.S. Finalizes Stablecoin Rules, Granting State-Regulated Issuers Up to 12 Months of Transition Time MEXC",
+   "published": 1798069923,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798096870,
+   "id": "fb736c7ccbf37a11",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a9a023addbf3a35": {
+   "title": "Zelenskyy Signs Law Regulating Ukraine's Crypto Market - BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HTXNYb253V19iaVRmazBzZnhFcXBBb1hTdllWcGFwWDhQWmloZDhNTlFESXF3N3J2S3diMGxZM29tVTktR2g2UktpQnpvNnhZQzRjUDNhTnh6YnYtbnk0M1QyZ3VscWhodGhQV0RRY095R0hXNHc?oc=5",
+   "summary": "Zelenskyy Signs Law Regulating Ukraine's Crypto Market BeritaJejaring.co.id",
+   "published": 1798071167,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798096870,
+   "id": "4a9a023addbf3a35",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3b80889bd499206": {
+   "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEFqQWp5QWs1RE01aXVIU1YyaXlWX2VmT1QtM21vdXctbHhkeFlWeHhyeDVJUEFRUDhjb0dzV3Z4MWhfVUtvNHJ2UGp0VUgzMjFuNVBIU1VBSXdBOC0zRmhQNHc1bVB3QmZrd0hqZlN5QU5ac3VGeEM3XzFHcHpFa3VEdmtZUEwzM0s1YzBEMFM?oc=5",
+   "summary": "Could Nvidia Stock Really Fall to $62 a Share? The Motley Fool",
+   "published": 1798096621,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798096870,
+   "id": "c3b80889bd499206",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
