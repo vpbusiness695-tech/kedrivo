@@ -1,120 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 112,
-   "coin": "ADA",
-   "direction": "long",
-   "entry": 0.130075,
-   "sl": 0.130075,
-   "sl_initial": 0.12891069029821858,
-   "tp1": 0.13182146455267213,
-   "tp2": 0.13240361940356282,
-   "tp": 0.13240361940356282,
-   "qty": 29085.916440509594,
-   "qty_open": 14542.958220254797,
-   "risk_usd": 39.14,
-   "notional": 3783.35,
-   "entry_ts": 1798123290,
-   "checked": 1798124494,
-   "reason": "„Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni“; sentiment ADA +0,54 (5 zpráv za 24 h); trend: cena 0,1301 $ nad 50h průměrem 0,1279 $; RSI 14: 57",
-   "quality": 97,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 25.4,
-   "unrealized": 47.95,
-   "last_price": 0.1319,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
-   "fees": 2.850212,
-   "slippage": 1.140085,
-   "funding": 0.0,
-   "funding_ts": 1798123290,
-   "trailing": false,
-   "atr": 0.000776206467854278,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.0 ATR"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 39.14,
-   "tp1_ts": 1798124340
-  },
-  {
-   "id": 113,
-   "coin": "ETH",
-   "direction": "long",
-   "entry": 1562.14,
-   "sl": 1548.016665704827,
-   "sl_initial": 1548.016665704827,
-   "tp1": 1583.32500144276,
-   "tp2": 1590.3866685903463,
-   "tp": 1590.3866685903463,
-   "qty": 1.2005194488334348,
-   "qty_open": 1.2005194488334348,
-   "risk_usd": 19.57,
-   "notional": 1875.38,
-   "entry_ts": 1798123290,
-   "checked": 1798124494,
-   "reason": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,14 (46 zpráv za 24 h); trend: cena 1 562 $ nad 50h průměrem 1 532 $; RSI 14: 61",
-   "quality": 84,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 16.15,
-   "last_price": 1576.69,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
-   "fees": 0.93769,
-   "slippage": 0.375076,
-   "funding": 0.0,
-   "funding_ts": 1798123290,
-   "trailing": false,
-   "atr": 9.415556196782088,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.0 ATR"
-    },
-    "A4": {
-     "ok": true,
-     "why": "potvrzeno"
-    }
-   },
-   "base_risk_usd": 19.57
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 3,
@@ -6942,6 +6828,132 @@
    "gross_pnl": -15.3,
    "pnl": -16.74,
    "r": -0.99
+  },
+  {
+   "id": 112,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.130075,
+   "sl": 0.130075,
+   "sl_initial": 0.12891069029821858,
+   "tp1": 0.13182146455267213,
+   "tp2": 0.13240361940356282,
+   "tp": 0.13240361940356282,
+   "qty": 29085.916440509594,
+   "qty_open": 0.0,
+   "risk_usd": 39.14,
+   "notional": 3783.35,
+   "entry_ts": 1798123290,
+   "checked": 1798124494,
+   "reason": "„Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni“; sentiment ADA +0,54 (5 zpráv za 24 h); trend: cena 0,1301 $ nad 50h průměrem 0,1279 $; RSI 14: 57",
+   "quality": 97,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 25.4,
+   "unrealized": 0.0,
+   "last_price": 0.1319,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
+   "fees": 3.812982,
+   "slippage": 1.525193,
+   "funding": 0.0,
+   "funding_ts": 1798123290,
+   "trailing": false,
+   "atr": 0.000776206467854278,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 39.14,
+   "tp1_ts": 1798124340,
+   "exit": 0.13240361940356282,
+   "exit_ts": 1798124640,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 59.27,
+   "pnl": 53.93,
+   "r": 1.38
+  },
+  {
+   "id": 113,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1562.14,
+   "sl": 1562.14,
+   "sl_initial": 1548.016665704827,
+   "tp1": 1583.32500144276,
+   "tp2": 1590.3866685903463,
+   "tp": 1590.3866685903463,
+   "qty": 1.2005194488334348,
+   "qty_open": 0.0,
+   "risk_usd": 19.57,
+   "notional": 1875.38,
+   "entry_ts": 1798123290,
+   "checked": 1798124494,
+   "reason": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,14 (46 zpráv za 24 h); trend: cena 1 562 $ nad 50h průměrem 1 532 $; RSI 14: 61",
+   "quality": 84,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 12.72,
+   "unrealized": 0.0,
+   "last_price": 1576.69,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+   "fees": 1.890216,
+   "slippage": 0.756086,
+   "funding": 0.0,
+   "funding_ts": 1798123290,
+   "trailing": false,
+   "atr": 9.415556196782088,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "potvrzeno"
+    }
+   },
+   "base_risk_usd": 19.57,
+   "tp1_ts": 1798124640,
+   "exit": 1590.3866685903463,
+   "exit_ts": 1798124940,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 29.68,
+   "pnl": 27.03,
+   "r": 1.38
   }
  ],
  "equity": [
@@ -9067,14 +9079,14 @@
   ],
   [
    1798122077,
-   2021.0
+   2037.86
   ]
  ],
  "next_id": 114,
  "streak_reset": 1798036560,
  "pause_until": 1798122960,
  "equity_last": [
-  1798124494,
-  2021.0
+  1798125064,
+  2037.86
  ]
 }

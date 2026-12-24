@@ -1,181 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 342,
-   "coin": "ADA",
-   "direction": "long",
-   "entry": 0.130075,
-   "sl": 0.12891069029821858,
-   "sl_initial": 0.12891069029821858,
-   "tp1": 0.13182146455267213,
-   "tp2": 0.13240361940356282,
-   "tp": 0.13240361940356282,
-   "qty": 28688.32419523205,
-   "qty_open": 28688.32419523205,
-   "risk_usd": 38.6,
-   "notional": 3731.63,
-   "entry_ts": 1798123290,
-   "checked": 1798123290,
-   "reason": "„Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni“; sentiment ADA +0,54 (5 zpráv za 24 h); trend: cena 0,1303 $ nad 50h průměrem 0,1279 $; RSI 14: 61",
-   "quality": 97,
-   "trend_ok": true,
-   "suggestion_id": "349",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -2.61,
-   "last_price": 0.130075,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
-   "fees": 1.865817,
-   "slippage": 0.746327,
-   "funding": 0.0,
-   "funding_ts": 1798123290,
-   "trailing": false,
-   "atr": 0.000776206467854278,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.0 ATR"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "RSI 70 je překoupené"
-  },
-  {
-   "id": 343,
-   "coin": "ETH",
-   "direction": "long",
-   "entry": 1568.42,
-   "sl": 1554.9301768285613,
-   "sl_initial": 1554.9301768285613,
-   "tp1": 1588.6547347571582,
-   "tp2": 1595.3996463428773,
-   "tp": 1595.3996463428773,
-   "qty": 2.4625277856817873,
-   "qty_open": 2.4625277856817873,
-   "risk_usd": 38.6,
-   "notional": 3862.28,
-   "entry_ts": 1798123290,
-   "checked": 1798123290,
-   "reason": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,14 (46 zpráv za 24 h); trend: cena 1 568 $ nad 50h průměrem 1 533 $; RSI 14: 68",
-   "quality": 77,
-   "trend_ok": true,
-   "suggestion_id": "350",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -2.7,
-   "last_price": 1568.42,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
-   "fees": 1.931139,
-   "slippage": 0.772456,
-   "funding": 0.0,
-   "funding_ts": 1798123290,
-   "trailing": false,
-   "atr": 8.99321544762577,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.0 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "RSI 72 je překoupené"
-  },
-  {
-   "id": 344,
-   "coin": "LINK",
-   "direction": "long",
-   "entry": 7.87,
-   "sl": 7.8000660558967665,
-   "sl_initial": 7.8000660558967665,
-   "tp1": 7.9749009161548505,
-   "tp2": 8.009867888206466,
-   "tp": 8.009867888206466,
-   "qty": 477.1517077013062,
-   "qty_open": 477.1517077013062,
-   "risk_usd": 38.6,
-   "notional": 3755.18,
-   "entry_ts": 1798123290,
-   "checked": 1798123290,
-   "reason": "„Chainlink Under Pressure. LINK Inflows to Exchanges Accelerate - CoinSpot.io“; sentiment LINK +0,30 (10 zpráv za 24 h); trend: cena 7,880 $ nad 50h průměrem 7,743 $; RSI 14: 64",
-   "quality": 81,
-   "trend_ok": true,
-   "suggestion_id": "351",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -2.63,
-   "last_price": 7.87,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: chainlink",
-   "news_title": "Chainlink Under Pressure. LINK Inflows to Exchanges Accelerate - CoinSpot.io",
-   "fees": 1.877592,
-   "slippage": 0.751037,
-   "funding": 0.0,
-   "funding_ts": 1798123290,
-   "trailing": false,
-   "atr": 0.046622629402155606,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.0 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "RSI 70 je překoupené"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -21938,6 +21763,201 @@
    "gross_pnl": 57.82,
    "pnl": 52.19,
    "r": 1.35
+  },
+  {
+   "id": 342,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.130075,
+   "sl": 0.130075,
+   "sl_initial": 0.12891069029821858,
+   "tp1": 0.13182146455267213,
+   "tp2": 0.13240361940356282,
+   "tp": 0.13240361940356282,
+   "qty": 28688.32419523205,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 3731.63,
+   "entry_ts": 1798123290,
+   "checked": 1798123290,
+   "reason": "„Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni“; sentiment ADA +0,54 (5 zpráv za 24 h); trend: cena 0,1303 $ nad 50h průměrem 0,1279 $; RSI 14: 61",
+   "quality": 97,
+   "trend_ok": true,
+   "suggestion_id": "349",
+   "tp1_hit": true,
+   "partial_pnl": 25.05,
+   "unrealized": 0.0,
+   "last_price": 0.130075,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
+   "fees": 3.76086,
+   "slippage": 1.504345,
+   "funding": 0.0,
+   "funding_ts": 1798123290,
+   "trailing": false,
+   "atr": 0.000776206467854278,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 70 je překoupené",
+   "tp1_ts": 1798124340,
+   "exit": 0.13240361940356282,
+   "exit_ts": 1798124640,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 58.45,
+   "pnl": 53.18,
+   "r": 1.38
+  },
+  {
+   "id": 343,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1568.42,
+   "sl": 1568.42,
+   "sl_initial": 1554.9301768285613,
+   "tp1": 1588.6547347571582,
+   "tp2": 1595.3996463428773,
+   "tp": 1595.3996463428773,
+   "qty": 2.4625277856817873,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 3862.28,
+   "entry_ts": 1798123290,
+   "checked": 1798123290,
+   "reason": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,14 (46 zpráv za 24 h); trend: cena 1 568 $ nad 50h průměrem 1 533 $; RSI 14: 68",
+   "quality": 77,
+   "trend_ok": true,
+   "suggestion_id": "350",
+   "tp1_hit": true,
+   "partial_pnl": 24.91,
+   "unrealized": 0.0,
+   "last_price": 1568.42,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+   "fees": 3.891345,
+   "slippage": 1.556539,
+   "funding": 0.0,
+   "funding_ts": 1798123290,
+   "trailing": false,
+   "atr": 8.99321544762577,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 72 je překoupené",
+   "tp1_ts": 1798124940,
+   "exit": 1595.3996463428773,
+   "exit_ts": 1798125060,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 58.13,
+   "pnl": 52.68,
+   "r": 1.36
+  },
+  {
+   "id": 344,
+   "coin": "LINK",
+   "direction": "long",
+   "entry": 7.87,
+   "sl": 7.87,
+   "sl_initial": 7.8000660558967665,
+   "tp1": 7.9749009161548505,
+   "tp2": 8.009867888206466,
+   "tp": 8.009867888206466,
+   "qty": 477.1517077013062,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 3755.18,
+   "entry_ts": 1798123290,
+   "checked": 1798123290,
+   "reason": "„Chainlink Under Pressure. LINK Inflows to Exchanges Accelerate - CoinSpot.io“; sentiment LINK +0,30 (10 zpráv za 24 h); trend: cena 7,880 $ nad 50h průměrem 7,743 $; RSI 14: 64",
+   "quality": 81,
+   "trend_ok": true,
+   "suggestion_id": "351",
+   "tp1_hit": true,
+   "partial_pnl": 25.03,
+   "unrealized": 0.0,
+   "last_price": 7.87,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: chainlink",
+   "news_title": "Chainlink Under Pressure. LINK Inflows to Exchanges Accelerate - CoinSpot.io",
+   "fees": 3.784382,
+   "slippage": 1.513753,
+   "funding": 0.0,
+   "funding_ts": 1798123290,
+   "trailing": false,
+   "atr": 0.046622629402155606,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 70 je překoupené",
+   "tp1_ts": 1798124640,
+   "exit": 8.009867888206466,
+   "exit_ts": 1798124940,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 58.4,
+   "pnl": 53.1,
+   "r": 1.38
   }
  ],
  "equity": [
@@ -24055,14 +24075,14 @@
   ],
   [
    1798122077,
-   363.73
+   522.69
   ]
  ],
  "next_id": 345,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798124494,
-  363.73
+  1798125064,
+  522.69
  ]
 }
