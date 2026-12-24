@@ -1,5 +1,5 @@
 {
- "next_id": 353,
+ "next_id": 355,
  "items": {
   "156": {
    "coin": "BTC",
@@ -22531,6 +22531,225 @@
    "closed_ts": 1798123858,
    "tracked": true,
    "trade_id": 341
+  },
+  "353": {
+   "coin": "ETH",
+   "direction": "long",
+   "quality": 74,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 17.3,
+    "RSI": 2.2,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 17",
+   "entry": 1572.22,
+   "sl": 1556.7540931397177,
+   "tp1": 1595.4188602904235,
+   "tp2": 1603.1518137205646,
+   "tp": 1603.1518137205646,
+   "sl_dist": 15.46590686028226,
+   "qty": 2.1863721893893784,
+   "notional": 3437.4580836017685,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ETH +0,12 (49 zpráv za 24 h)",
+    "trend: cena 1 572 $ nad 50h průměrem 1 536 $ (+2,38 %)",
+    "RSI 14: 69",
+    "ATR 14 h: 10,31 $ (0,66 %)",
+    "riziko trhu: 🟢 Nízké (32/100)"
+   ],
+   "reason_short": "„Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet“; sentiment ETH +0,12 (49 zpráv za 24 h); trend: cena 1 572 $ nad 50h průměrem 1 536 $; RSI 14: 69",
+   "news": [
+    {
+     "title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeHA1cEVQTGpuMWF4eTRqTGtlR05Ia0diTUstRUVHWHljY0VTUnRaMVpIVWw3dHE0UDJsRlJxVWVZc2t4Um5TSXNZVFdua0RjVVd5amVQWDdQRmFDYzU4eGhEY1FsVU1Xb2p1RWF5VGNFQWp3YkNBdktXVlF5YlNIMV9FU2xzbFZyQXRMcS1tMTU1dkhMSXdiOWlReTVTMmJtckhUTy0xR3UzZ0VsRzJXVzg0ODhaWUxiY0RNNnpEbw?oc=5",
+     "source": "Google News: bitcoin",
+     "score": 0.635,
+     "count": 1
+    },
+    {
+     "title": "Ethereum Price Forecast Ahead of 2027 Quantum Upgrade: Will ETH Surge? - CoinGape",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdTQweGh0S3F3QVpmc1h2VXBhd2Frc3p0a0xZVXJpM1hfaFNjbnZTUjlocnRQMjdhYkRJWkhEak4tYlZKVGZFcFJ5Wmt6cmhiX3hKTFlRRWJzMm95eWE5aHVBY1FJTFA3NHZDU01oZW5XTlhSNndNWWFSOHFPSjZOZGRGdUx0OHpqZF81c1ByODF0MUplQWx3bUhkMnoxS3c?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.947,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 557 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 536 $.",
+   "ts": 1798127465,
+   "valid_until": 1798134665,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 1535.73,
+   "rsi": 69.10405614043621,
+   "signal_type": "zpravy",
+   "atr": 10.310604573521507,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 50,
+    "winrate": 40.0,
+    "winrate_low": 29.4,
+    "kelly": -0.2944,
+    "why": "pásmo vráceno do fáze A (ztrátové 333× po sobě)",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.6 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3437.46
+   },
+   "id": "353",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    6163
+   ],
+   "checked_ts": 1798127465,
+   "text": "🎯 <b>Nový návrh: ETH LONG 📈</b> · skóre <b>74</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 17\n\nVstup: <b>1 572 $</b>\nStop-loss: <b>1 557 $</b> (1,5 × ATR)\nCíl 1: <b>1 595 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 603 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 50/50 obchodů)</b>\nPozice: 2,18637 ETH ≈ 3 437,46 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOeHA1cEVQTGpuMWF4eTRqTGtlR05Ia0diTUstRUVHWHljY0VTUnRaMVpIVWw3dHE0UDJsRlJxVWVZc2t4Um5TSXNZVFdua0RjVVd5amVQWDdQRmFDYzU4eGhEY1FsVU1Xb2p1RWF5VGNFQWp3YkNBdktXVlF5YlNIMV9FU2xzbFZyQXRMcS1tMTU1dkhMSXdiOWlReTVTMmJtckhUTy0xR3UzZ0VsRzJXVzg0ODhaWUxiY0RNNnpEbw?oc=5\">Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows - FXStreet</a> (Google News: bitcoin, +0,64)\n📰 <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOdTQweGh0S3F3QVpmc1h2VXBhd2Frc3p0a0xZVXJpM1hfaFNjbnZTUjlocnRQMjdhYkRJWkhEak4tYlZKVGZFcFJ5Wmt6cmhiX3hKTFlRRWJzMm95eWE5aHVBY1FJTFA3NHZDU01oZW5XTlhSNndNWWFSOHFPSjZOZGRGdUx0OHpqZF81c1ByODF0MUplQWx3bUhkMnoxS3c?oc=5\">Ethereum Price Forecast Ahead of 2027 Quantum Upgrade: Will ETH Surge? - CoinGape</a> (Google News: ethereum, +0,95, 2× zdroje)\n• sentiment ETH +0,12 (49 zpráv za 24 h)\n• trend: cena 1 572 $ nad 50h průměrem 1 536 $ (+2,38 %)\n• RSI 14: 69\n• ATR 14 h: 10,31 $ (0,66 %)\n• riziko trhu: 🟢 Nízké (32/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 1 557 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 536 $.\n⏳ Platí do 18:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ETH long): 5×, úspěšnost 40 %, průměr −0,03R\n🥈 Druhý nejlepší: ADA long se skóre 90 – RSI 73 je překoupené\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "354": {
+   "coin": "LTC",
+   "direction": "long",
+   "quality": 61,
+   "components": {
+    "shoda zpráv a trendu": 13.8,
+    "síla sentimentu": 12.0,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 14, síla sentimentu 12",
+   "entry": 42.24,
+   "sl": 41.750557763465736,
+   "tp1": 42.9741633548014,
+   "tp2": 43.218884473068535,
+   "tp": 43.218884473068535,
+   "sl_dist": 0.48944223653426566,
+   "qty": 35.20657733741597,
+   "notional": 1487.1258267324508,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment LTC +0,52 (2 zpráv za 24 h)",
+    "trend: cena 42,24 $ nad 50h průměrem 42,15 $ (+0,22 %)",
+    "RSI 14: 52",
+    "ATR 14 h: 0,3263 $ (0,77 %)",
+    "riziko trhu: 🟢 Nízké (32/100)"
+   ],
+   "reason_short": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,24 $ nad 50h průměrem 42,15 $; RSI 14: 52",
+   "news": [
+    {
+     "title": "Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge? - Analytics Insight",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd0tDQnc5WmgzS3lWaHkxS2h4bzZRTDB4akFDbVlsNk9VeGIzYUN0VmdORDg5S2RnNFFrMExwRzNPXzBfM1hUV2g1SUNIdHYtVU1nanRmallqWW1saGdjOUVQa3V0N3RmM3VaUFJLMW5qNFpZMmI0V3RDbnNMQnFEeTFwRU04ZnFRM3d3WXJPclVYUW44UjhmY29uZHQtbGk1RWhmVy01VHgtTnhLbmotUkt6VEJWb0lBd2pVeFlmNWhEUmdYTVBrR1JWaDlZVEVUNGt0QktJVVp6bDdQUG52VlN1NVBFSjlL0gH2AUFVX3lxTE92aXpTbkttcE54SUhsUE53TnBOOGFiMzRtZEhPMVVncVdVVlFaLTh5bDd2Qm9rTWVhemNUc2ktVW0xUlo4QkRCUXB3MUFYbjJiNzdaQjRvNWJHOW9ZczNRbk9EZmlNS3pqQ2xzeEVTRUdVdElPVkpKR2JBcVZQTXlWUG0tMFIxd2JZRUJVVG1RdGVfMnEwYXVINXJPcEFwRWd3eVN1REVOUU5iTnF5VmI2ZW9pb1FVVFgyOTBGMzRBRG5hMUN3TXN2OS1ONHpreG41OV94QTluOFZHa09kTHVBWUxYV3NiRmRRZGhqREJHaTJNWFlTUQ?oc=5",
+     "source": "Google News: litecoin",
+     "score": 0.978,
+     "count": 1
+    },
+    {
+     "title": "Litecoin Transactions Rise for Second Day as LTC Trades at $42.15 - TOKENPOST",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xU1p0eUktVGU5Ym5TZ2J2eGNqOU5PMEdaRUcxZ3pfMkpoTjJHZHZvaHUtMHdaUVdhMEVfc0tGVUZ1eVQ4WlhtQkRJOEczVV9XNWJlQy1rTzlwUQ?oc=5",
+     "source": "Google News: litecoin",
+     "score": 0.422,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 41,75 $ nebo se hodinová svíčka uzavře pod 50h průměrem 42,15 $.",
+   "ts": 1798127465,
+   "valid_until": 1798134665,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 42.145792,
+   "rsi": 51.68197959434364,
+   "signal_type": "zpravy",
+   "atr": 0.3262948243561771,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 19,
+    "winrate": 36.8,
+    "winrate_low": 21.4,
+    "kelly": null,
+    "why": "zatím neověřeno – 19/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.0",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge? - Analytics Insight",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1487.13
+   },
+   "id": "354",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798127465
   }
  }
 }

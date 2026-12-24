@@ -1,6 +1,59 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 101,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.050737,
+   "sl": 0.05023375633184246,
+   "sl_initial": 0.05023375633184246,
+   "tp1": 0.0514918655022363,
+   "tp2": 0.05174348733631507,
+   "tp": 0.05174348733631507,
+   "qty": 68250.59548820432,
+   "qty_open": 68250.59548820432,
+   "risk_usd": 39.17,
+   "notional": 3462.83,
+   "entry_ts": 1798127465,
+   "checked": 1798127465,
+   "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One C“; sentiment DOGE +0,05 (15 zpráv za 24 h); trend: cena 0,0507 $ nad 50h průměrem 0,0497 $; RSI 14: 68",
+   "quality": 87,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.42,
+   "last_price": 0.050737,
+   "sign": 1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal, Says Analytics Firm - TradingView",
+   "fees": 1.731415,
+   "slippage": 0.692566,
+   "funding": 0.0,
+   "funding_ts": 1798127465,
+   "trailing": false,
+   "atr": 0.000335495778771691,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.6 ATR"
+    }
+   },
+   "base_risk_usd": 39.17
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -7924,14 +7977,14 @@
   ],
   [
    1798126286,
-   1958.53
+   1956.11
   ]
  ],
- "next_id": 101,
+ "next_id": 102,
  "streak_reset": 1798035900,
  "pause_until": 1798122300,
  "equity_last": [
-  1798126871,
-  1958.53
+  1798127465,
+  1956.11
  ]
 }

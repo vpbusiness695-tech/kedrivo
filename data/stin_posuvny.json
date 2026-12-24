@@ -1,6 +1,117 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 207,
+   "coin": "LTC",
+   "direction": "long",
+   "entry": 42.24,
+   "sl": 41.750557763465736,
+   "sl_initial": 41.750557763465736,
+   "tp1": 42.9741633548014,
+   "tp2": 43.218884473068535,
+   "tp": 43.218884473068535,
+   "qty": 37.171243526579026,
+   "qty_open": 37.171243526579026,
+   "risk_usd": 20.38,
+   "notional": 1570.11,
+   "entry_ts": 1798127465,
+   "checked": 1798127465,
+   "reason": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,24 $ nad 50h průměrem 42,15 $; RSI 14: 52",
+   "quality": 61,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.1,
+   "last_price": 42.24,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge? - Analytics Insight",
+   "fees": 0.785057,
+   "slippage": 0.314023,
+   "funding": 0.0,
+   "funding_ts": 1798127465,
+   "trailing": true,
+   "atr": 0.3262948243561771,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 40.76,
+   "orig": "papir:114"
+  },
+  {
+   "id": 208,
+   "coin": "DOGE",
+   "direction": "long",
+   "entry": 0.050737,
+   "sl": 0.05023375633184246,
+   "sl_initial": 0.05023375633184246,
+   "tp1": 0.0514918655022363,
+   "tp2": 0.05174348733631507,
+   "tp": 0.05174348733631507,
+   "qty": 68250.59548820432,
+   "qty_open": 68250.59548820432,
+   "risk_usd": 39.17,
+   "notional": 3462.83,
+   "entry_ts": 1798127465,
+   "checked": 1798127465,
+   "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One C“; sentiment DOGE +0,05 (15 zpráv za 24 h); trend: cena 0,0507 $ nad 50h průměrem 0,0497 $; RSI 14: 68",
+   "quality": 87,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.42,
+   "last_price": 0.050737,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "graf",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal, Says Analytics Firm - TradingView",
+   "fees": 1.731415,
+   "slippage": 0.692566,
+   "funding": 0.0,
+   "funding_ts": 1798127465,
+   "trailing": true,
+   "atr": 0.000335495778771691,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.6 ATR"
+    }
+   },
+   "base_risk_usd": 39.17,
+   "orig": "papir_graf:101"
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -14856,14 +14967,14 @@
   ],
   [
    1798126286,
-   1907.72
+   1904.2
   ]
  ],
- "next_id": 207,
+ "next_id": 209,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798126871,
-  1907.72
+  1798127465,
+  1904.2
  ]
 }
