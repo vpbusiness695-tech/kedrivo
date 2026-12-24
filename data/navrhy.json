@@ -22652,7 +22652,7 @@
    "direction": "long",
    "quality": 62,
    "components": {
-    "shoda zpráv a trendu": 15.0,
+    "shoda zpráv a trendu": 15.4,
     "síla sentimentu": 12.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
@@ -22675,12 +22675,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment LTC +0,52 (2 zpráv za 24 h)",
-    "trend: cena 42,26 $ nad 50h průměrem 42,15 $ (+0,27 %)",
+    "trend: cena 42,27 $ nad 50h průměrem 42,15 $ (+0,29 %)",
     "RSI 14: 52",
-    "ATR 14 h: 0,3044 $ (0,72 %)",
-    "riziko trhu: 🟢 Nízké (31/100)"
+    "ATR 14 h: 0,3051 $ (0,72 %)",
+    "riziko trhu: 🟢 Nízké (27/100)"
    ],
-   "reason_short": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,26 $ nad 50h průměrem 42,15 $; RSI 14: 52",
+   "reason_short": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,27 $ nad 50h průměrem 42,15 $; RSI 14: 52",
    "news": [
     {
      "title": "Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge? - Analytics Insight",
@@ -22699,7 +22699,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 41,75 $ nebo se hodinová svíčka uzavře pod 50h průměrem 42,15 $.",
    "ts": 1798127465,
-   "valid_until": 1798135297,
+   "valid_until": 1798135866,
    "paper": true,
    "trend_ok": true,
    "sma50": 42.145792,
@@ -22747,7 +22747,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1582.41
+    "notional_after": 1579.46
    },
    "id": "354",
    "status": "novy",
@@ -22755,7 +22755,7 @@
    "messages": [
     6167
    ],
-   "checked_ts": 1798128097,
+   "checked_ts": 1798128666,
    "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>62</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 15, síla sentimentu 12\n\nVstup: <b>42,26 $</b>\nStop-loss: <b>41,80 $</b> (1,5 × ATR)\nCíl 1: <b>42,94 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>43,17 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 19/50 obchodů)</b>\nPozice: 37,44452 LTC ≈ 1 582,41 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd0tDQnc5WmgzS3lWaHkxS2h4bzZRTDB4akFDbVlsNk9VeGIzYUN0VmdORDg5S2RnNFFrMExwRzNPXzBfM1hUV2g1SUNIdHYtVU1nanRmallqWW1saGdjOUVQa3V0N3RmM3VaUFJLMW5qNFpZMmI0V3RDbnNMQnFEeTFwRU04ZnFRM3d3WXJPclVYUW44UjhmY29uZHQtbGk1RWhmVy01VHgtTnhLbmotUkt6VEJWb0lBd2pVeFlmNWhEUmdYTVBrR1JWaDlZVEVUNGt0QktJVVp6bDdQUG52VlN1NVBFSjlL0gH2AUFVX3lxTE92aXpTbkttcE54SUhsUE53TnBOOGFiMzRtZEhPMVVncVdVVlFaLTh5bDd2Qm9rTWVhemNUc2ktVW0xUlo4QkRCUXB3MUFYbjJiNzdaQjRvNWJHOW9ZczNRbk9EZmlNS3pqQ2xzeEVTRUdVdElPVkpKR2JBcVZQTXlWUG0tMFIxd2JZRUJVVG1RdGVfMnEwYXVINXJPcEFwRWd3eVN1REVOUU5iTnF5VmI2ZW9pb1FVVFgyOTBGMzRBRG5hMUN3TXN2OS1ONHpreG41OV94QTluOFZHa09kTHVBWUxYV3NiRmRRZGhqREJHaTJNWFlTUQ?oc=5\">Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge? - Analytics Insight</a> (Google News: litecoin, +0,98)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xU1p0eUktVGU5Ym5TZ2J2eGNqOU5PMEdaRUcxZ3pfMkpoTjJHZHZvaHUtMHdaUVdhMEVfc0tGVUZ1eVQ4WlhtQkRJOEczVV9XNWJlQy1rTzlwUQ?oc=5\">Litecoin Transactions Rise for Second Day as LTC Trades at $42.15 - TOKENPOST</a> (Google News: litecoin, +0,42)\n• sentiment LTC +0,52 (2 zpráv za 24 h)\n• trend: cena 42,26 $ nad 50h průměrem 42,15 $ (+0,27 %)\n• RSI 14: 52\n• ATR 14 h: 0,3044 $ (0,72 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 41,80 $ nebo se hodinová svíčka uzavře pod 50h průměrem 42,15 $.\n⏳ Platí do 19:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (LTC long): 7×, úspěšnost 57 %, průměr +0,05R\n🥈 Druhý nejlepší: ADA long se skóre 90 – RSI 71 je překoupené\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
