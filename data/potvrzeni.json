@@ -109,22 +109,18 @@
   "BTC-long": {
    "coin": "BTC",
    "direction": "long",
-   "since": 1798121472,
-   "until": 1798128672,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1798124400,
-   "confirm_price": 49056.3
+   "since": 1798135870,
+   "until": 1798143070,
+   "status": null,
+   "trades": []
   },
   "SOL-long": {
    "coin": "SOL",
    "direction": "long",
-   "since": 1798085474,
-   "until": 1798092674,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798135870,
+   "until": 1798143070,
+   "status": null,
+   "trades": []
   },
   "DOGE-long": {
    "coin": "DOGE",
@@ -179,12 +175,10 @@
   "XRP-long": {
    "coin": "XRP",
    "direction": "long",
-   "since": 1798120269,
-   "until": 1798127469,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1798120800,
-   "confirm_price": 0.7938
+   "since": 1798135870,
+   "until": 1798143070,
+   "status": null,
+   "trades": []
   },
   "AVAX-long": {
    "coin": "AVAX",

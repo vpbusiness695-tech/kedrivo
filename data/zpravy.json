@@ -1,64 +1,5 @@
 {
  "articles": {
-  "ffe4f22d772e3f16": {
-   "title": "What ‘Trump accounts’ can teach children about investing",
-   "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
-   "summary": "Introducing investing during childhood gives young people a chance to start building wealth years before retirement planning typically begins.",
-   "published": 1797962700,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797963067,
-   "id": "ffe4f22d772e3f16",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bef71ac1e1d79616": {
-   "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWNYS2ZLOERHUnJWemx3RFNvbmJNU3pvUWQyNHlqX2hzRVA0LXlWMGQxdUNJN2lueHBOMV9JTXd4MjF5RW1wRWVlaXY0MjhrUC05Z3M1ZWFWMzc5MXJBU0lfOFB3aTUydWpDcUpOZ1o5VExkU19GanZxSG0tYmtodGJCcEVNS1g0QlVZSFY5Qkl1M19IV3hKZXpFOWtjNjZFSUJWd1JkV0hOYmI2NGltYkI5eHpGVHRyWmM0b3M5b3YxYlpGcmV3Z3NEbGQ?oc=5",
-   "summary": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? 24/7 Wall St.",
-   "published": 1797962580,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797963067,
-   "id": "bef71ac1e1d79616",
-   "score": 0.635,
-   "words": [
-    "adoption"
-   ],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "b514ba0afaf307e4": {
-   "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc29UNWkwUGw1d2NLWGYtRUJ6X0w1MVkyeHEtbzRmOXA3MmcxUGl0MklDVFB2T18wdUNrZ1RqR3l1dER4RWkwbkJNdGlrbzJVR205cHF4dG9oeUp0QkVBcFY1X3EwYWhHMnhGU05rNW1XNjZpM0tFaXJuYVBJbXI0bmpxOHFrV3BlYUlEeVBnZ0RXNEU1RWNabUdKWVVMMXc0REswWVVLYk9ETWRBWTM1d2lHOFVJQXlIMVZMa3BPcWZvMzhfTlhZbV9QOTlLQ0F1UlZTcXFBSXlwVFJocW80Uy1qWkxDS3U2OUdUbUpWM0hHWVZEa1V0d1ZmaEozb3c?oc=5",
-   "summary": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street The Motley Fool",
-   "published": 1797962643,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797963067,
-   "id": "b514ba0afaf307e4",
-   "score": -0.96,
-   "words": [
-    "drops",
-    "plunges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "9ebe29e68503eb5e": {
    "title": "Crypto firms join forces to protect Ethereum against quantum computing threats - A News",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYjhMMUZxX09Tam1DWFpva2tyWTM3ckM0RnNZMnhISVRWeGpFSnVhaVVaN0hZd1ZPTXdPZnRXRlpyT2hfWktHVzRpRVpmOWpibXdSVDhvUjZPUzJncGRvWDdRdDB5bnEyQlA5R180Y085enBnX1dDbUE4WkVlcVVfdDNsZGZSeld5RXJYZkZDemFsS3NNdll4ZkFFX3RUVUFHWGJDUHZhQmVYa0VkaE9jMDFRVW4yX1VpT0xj0gHAAUFVX3lxTE5kWWg4UU5ya3ZKSGxXd195eTBheVJQREtsRFFKSW1YNDZfN3FDVURfYV80Nkt0MFk1UHFzaHlUQTNXNGw3V3ltSThKQ29acTBJZG9XUmFRekJxcXNRcTNVOEx4TFlXUHFnSXdUSndHVFJzSVFUZlBEWGM0Rk8wSDJoS09iUUJIaldldEwzMnV5R3JvMGJTeDZnaldXZXBaVEo1VDVuNVM1MHVBQlRjYjhlcUxjWEdfXzVPRmhDemgzWg?oc=5",
@@ -72,63 +13,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f9a7b60681148df8": {
-   "title": "Ethereum's Vitalik Buterin Pitches Private Account Abstraction to Unlink Wallets - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVSVFuaHVuZEFWajZaRkJtdks3SnFHOUk5eGg0N2JaT0pzR3JOWVlLTGdDTmU4R0lPVVJVU0hoVE0yR1RqbEk1R2duQ1pia2E5WjBnbm54Y05JQnBFSTZ3Y25zbGZKaHFPX0gtRndiMlNxV2NUbFE?oc=5",
-   "summary": "Ethereum's Vitalik Buterin Pitches Private Account Abstraction to Unlink Wallets BigGo Finance",
-   "published": 1797962700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797963489,
-   "id": "f9a7b60681148df8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0f85745df86f7130": {
-   "title": "XRP price at Dec 22, 2026 at 2pm EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0xxaHdoZklIRDJlTXpJaTRrWnZ3SV92MktycG9KMzRBelJWZjJzMFRtTllnYXc3dzRHblJRUVc3WDgwUUtPS2lMbVVHZ0hOZW5FaG52N2Jad0xZY0tUN0x2RmVwdThja0U0dkdSZ3Y0VVZ1MzVxeU9HOC1FTjc2cllCS3JPZDhMbUMzZW1qay1sdkdPTDVaYTZSMWFGalNnUHI0bnZ2aUtDclNqWWc?oc=5",
-   "summary": "XRP price at Dec 22, 2026 at 2pm EST Prediction Market Robinhood",
-   "published": 1797962773,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797963489,
-   "id": "0f85745df86f7130",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 15
-  },
-  "28f3f0517132de59": {
-   "title": "XRP Price Forecast — XRP-USD ($0.7423) $0.83 Upside Target on 97M Whale Buying and Jan. 1 Escrow Unlock - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbURhNldjYUMtbTgyQ0hJbWxocGRCbWJBTVNTTU1pX2lCR0V1ZVpRei1XMk9ldnlPNWo4eHRiZjdwYnhQVS0xZUlaRDVuZm40eVBNQ04zdzBoR2tEQ0Nsa2ZxWGhDNzg1b1I2SGVabzVFdm9LRFRCd2J6Ul8wRWR3azVfXzRoYmlfWjU2WFJkaF9RWUd5Y1Nmd09kUGpsSy1vWHBLUUo2NXFvdXgyRFM5MS1KOV9hWUQyU0lLSQ?oc=5",
-   "summary": "XRP Price Forecast — XRP-USD ($0.7423) $0.83 Upside Target on 97M Whale Buying and Jan. 1 Escrow Unlock TradingNEWS",
-   "published": 1797962964,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797963489,
-   "id": "28f3f0517132de59",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -151,42 +35,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "f6a48fbf67a3b447": {
-   "title": "Crypto bull market could return faster than expected in 2027 says Bitwise CIO - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tSmNCSHgzaGF5LXpXOGtuT0x1dlJWLUU0NlZvQmtqdHA4YzIzZE00Wk4zYmxoZXRZSUM4RHQweTR3YWJsMnBuYTdtSVI3di0tMjVaR3Fhd05jSlJzTy05RW9CN2otRjlmaVRr?oc=5",
-   "summary": "Crypto bull market could return faster than expected in 2027 says Bitwise CIO Crypto Briefing",
-   "published": 1797962700,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797964289,
-   "id": "f6a48fbf67a3b447",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5cedb53d51cefb3c": {
-   "title": "EMURGO and Yoroi retire as Cardano voting delegates that held 553.6 million ADA - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbjU1MVZNNDlRbnZjbkliUmF4bXZXV3hOMGJWQzRRaExUaHRQbEI1VlRsb2RVaDJwc3JIUURiQl9fMXR0Y0RaTnFMZ3RacnY5MmFEblY4ZVJkZHpBb2c0Tmp3WGZQV2w1c1M3ZTZQaW5TdkxrTmgzZmV3dGtwaWE3b1RROTdlQ1lIY3lNUTliZGp1VkFsZTRueU4xQURNMFpIYVNQQUlOMF9pZw?oc=5",
-   "summary": "EMURGO and Yoroi retire as Cardano voting delegates that held 553.6 million ADA PrimeXBT",
-   "published": 1797962539,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797964289,
-   "id": "5cedb53d51cefb3c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7dbd5b2e2da40e8f": {
    "title": "SEC Rule 611 Repeal Could Spur Competition With Crypto Markets - BlockTelegraph",
@@ -403,25 +251,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "c8b67335b67c4c27": {
-   "title": "Chip-Trade Restrictions, S&P Downgrade of Nvidia Push Tech Stocks Lower - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
-   "summary": "Chip-Trade Restrictions, S&P Downgrade of Nvidia Push Tech Stocks Lower WSJ",
-   "published": 1797962820,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797965460,
-   "id": "c8b67335b67c4c27",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9025bbac1d47803c": {
    "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd1R5bTRVc2hOQUxMZTJsUmVRTWRHeUlCRWg4T3pZTjRER0JJTnY4ejM0VFRFaU92T3l0V2lQcnZKV2c4djg0cm1vbFpETkVXN0VTaEluVDBBeGhwY3BJZHpzcFdjbThXcGhLRXFidFFURFV6SEVreFpLci1Sb2RhN3RwWVQ0X2tOTXNKRTVVNE4xWW44NTkyNTNmeDhqQWVKZDY4MXJNN0xUT05jZEkwejI4amtLb1QtVHdRQndLSnRiRWgwM1UyMnpQbGp4S0txci1abFdreDNmXzc0bzlaTGpqZGdaN1JGRWlXb2g1NA?oc=5",
@@ -479,23 +308,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bdb2f7da9291c885": {
-   "title": "Jensen Huang ends Nvidia holiday email with 3 blunt words - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjJJUGtWYm9la1ljY3dkc2w1YnhIQWplSEgxRktqU2dKdkFhQ1AwTFc2bFZta3NsTmhXNTRVRFNobVVZWTA5d1hwTkd2X1hNczRsMmdEdWNKa0RXdmJfT0ZFNzFhOUllckxXbFZva2hVWEFBc1dMS1JJMERhdWI1ajM3MHZNUWVNYWlxeC12dEozclg1MWNJN2tDSG1nZw?oc=5",
-   "summary": "Jensen Huang ends Nvidia holiday email with 3 blunt words Yahoo Finance",
-   "published": 1797962820,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797966104,
-   "id": "bdb2f7da9291c885",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -5182,25 +4994,6 @@
    "score": -0.809,
    "words": [
     "suspends"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "00b5de4701c2e71b": {
-   "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUnBKRHpDNnNScmdtSGFpd1JfUnd4dWdEYkxIRG5ZVmlYVEhFRm5ScjRJLUZIcFVFQWNWT1U2T0Fxa0pCT2pRdTh6RmRnZlpOWGVXOGtUbm5Od0p6NERIVVNWUXZPNUNkWUNwRS04ZUprclRRUUZhdmtsekNCNVN2ZUFxRVZoZ0RtNmFxNUU2MG8wU3d3VzVjN3ItazN6Vy1CQ0wzS3l3ZG5MX3BLZ0E?oc=5",
-   "summary": "Nvidia is trading at a steep discount. I'm not passing up this opportunity CNBC",
-   "published": 1797962777,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797982866,
-   "id": "00b5de4701c2e71b",
-   "score": -0.156,
-   "words": [
-    "up"
    ],
    "coins": [],
    "macro": false,
@@ -12113,23 +11906,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "4665dc13617438b0": {
-   "title": "Bendhia vs Biolay | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWVQSFVveUpHX1hIUXBVWmZjTGZ2b1cwTG1JNXlRWGpUTWZ3Q1UtVlRkUWRPdWFKeko4LUNZMDJYdnlrY1J2eDFpN0RuMGZabF9DUUw4TzlfRUw5d3Y0eFV5ajZfeEtyMTRzbUNEVXNjdk5xakxBUlM3T3lEYnhkSmdsbVppYXU3ci1UMW9lci1SQkRlVzZxd1N6YUFRelhEOVJWWW9ZSUprZlBOMElaWDRmTWNMZWltZ0E?oc=5",
-   "summary": "Bendhia vs Biolay | Prediction Markets Coinbase",
-   "published": 1797963060,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798015271,
-   "id": "4665dc13617438b0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 3
   },
@@ -41443,7 +41219,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c3b80889bd499206": {
    "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
@@ -42746,7 +42522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c245b95dae24e462": {
    "title": "1 BNBGOAT to SOL - Binance Goat to Solana Live Exchange Rate - Bleap",
@@ -43453,7 +43229,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "35d9ba9969e7485e": {
    "title": "XRP Takes Center Stage at The Wall Street Journal Amid Brutal Crypto Winter - TradingView",
@@ -44315,7 +44091,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "43d13c0d24d87fb7": {
    "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments - Cryptonews.net",
@@ -47783,7 +47559,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "01cf90298c3dac73": {
    "title": "What's Going On With NVIDIA Stock Thursday? - Benzinga",
@@ -55664,7 +55440,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "68937c7dfbe38c85": {
    "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TradingView",
@@ -56010,7 +55786,213 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 3
+  },
+  "8a575fc2430bdba2": {
+   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+   "published": 1798135200,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798135870,
+   "id": "8a575fc2430bdba2",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "adb48437ac8c3a03": {
+   "title": "The Best AI Large Language Models of 2026",
+   "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+   "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
+   "published": 1798135263,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1798135870,
+   "id": "adb48437ac8c3a03",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "abbbde6ebce17e3d": {
+   "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
+   "link": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
+   "summary": "Through Dec. 23, a wallet with an unchanged balance saw its share of total ETH supply shrink by just 0.81%. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798135231,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798135870,
+   "id": "abbbde6ebce17e3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 2
+  },
+  "c814b2b078adf19c": {
+   "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders? - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMEw3ak9Ubk1NazE1TFhQZDgyWUZDWGE2dGJoYnEwcm1iUUVqamN1Ym9jNzF3V29yUUttLXBjakRqem1BZjIwT3NiZXBEQ0JINklQby16TGhvRHlxTGJ3Q0NRRHB0cnFaSFdGWXhWVkdGSUZhRl81SWNVODJmNlJmOHhwaFRYRUVURnpGa005Y1hrallrWTlKWQ?oc=5",
+   "summary": "Ethereum added nearly 1 million ETH. How much did that dilute holders? CryptoSlate",
+   "published": 1798135231,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798135870,
+   "id": "c814b2b078adf19c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4ef80c3f989e007f": {
+   "title": "ETH price range on Dec 24, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPODdIMFVfOXhTVlJhSVQzY1RvVWhCVjBDLUktcXgzV1RUQ0EwdllRV2ltV1RpTVhUc3Nwa216MHdCMGNNQ0JZZy03YkpvY0VkUHg1RUd5dWNlNXpBd0NRZmVNN0RTeEhpZGJuNDQ2b014N2oxWGg5M1BDODZwdHhJaUZCN2lDLXhvcF9aTlA5cjdGUF9wc01MTHk0ZFVpeWlUa180SFhoYnZ1ZzJzU3RMNVdoSXE4UQ?oc=5",
+   "summary": "ETH price range on Dec 24, 2026 at 1pm EST Crypto Prediction Market Robinhood",
+   "published": 1798131874,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798135870,
+   "id": "4ef80c3f989e007f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 16
+  },
+  "7dd53c71889864d6": {
+   "title": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXlZQ3F1aWdaWUtsdlpfTzlVWHJHOEdiYW02d1RFb0trSG5MU29Wa2RjSEV5T2pTLUpyNEVGUVEtc2dOQ2ZRMWtVUHhBMkdKNzBZRWlVZXdQZUF3cWtFeHkzS3d5d01CcDhuTGpNb3VwaXBaVENJUGxoNFMwVTdCUl82SWJzczE5cEk2SjhpWXVuek1UMmdEOEVJamk5MXJBRFN2WnNqZ3R4S0U?oc=5",
+   "summary": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground PrimeXBT",
+   "published": 1798135324,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798135870,
+   "id": "7dd53c71889864d6",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "882a57054f9e02b4": {
+   "title": "1 SOLG to SOL - Solana Genesis to Solana Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12bVVkRWkyQU9nX1g4RlRiN2pLM2xxZzhqbjJBbjNCRlQxUDFraVpWWHBQX1NOa3JQVjFRLUlILU0xTWkzZm1wSG9hOXRSdmE1Y1dLUEt6MERjTkU?oc=5",
+   "summary": "1 SOLG to SOL - Solana Genesis to Solana Live Exchange Rate Bleap",
+   "published": 1798100089,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798135870,
+   "id": "882a57054f9e02b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "a01c8e94d8b82f35": {
+   "title": "Cardano price: Blink Labs releases Dingo v0.102.0 with Leios node changes - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWU1mRkt3V3dldzZMSGt0X2lUZE0tdFlIdVEzWXhnazZNTnBfTVlnREY4NEVPNkdsMmo0cUNuNG5uOFAxWGZFWEVqd2hwV3lhSlh2T1NJb0dLaGVFSHVYUkVqX2dVU0ZKVTVzSmpJbDh5aDBsV25ERVczVDBGOE1UNXY3TlFZN04xRUJ6bXFDek1XN2FMdkRLWk1HTUVvQV9qYVVsV2VRcjNBNEdFUmc1N0luMDkwaEJvTGRfNWpTTTRnY0xrZUNIOU1KMjFJT1k?oc=5",
+   "summary": "Cardano price: Blink Labs releases Dingo v0.102.0 with Leios node changes AD HOC NEWS",
+   "published": 1798133894,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798135870,
+   "id": "a01c8e94d8b82f35",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f429c39cc630016c": {
+   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wY2luWmJ2LWZwOGFzT0ptWk1wVGNnaURESUREV1FyVW8xS0hMVVRRZ2podWF1c3M4b1JzVDA1NVBEbFRIRjJvSG5aMjZ2ZTFmeFdrVWJ3?oc=5",
+   "summary": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits Cryptonews.net",
+   "published": 1798056301,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798135870,
+   "id": "f429c39cc630016c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5eeab4663c0dd036": {
+   "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaEpabmsyVWVDUERlcjI1RjEtMC1nX1JQMEozTHNjcW9LcjdSX2wxd0I0MjNOX2x5U2ZudWNrMHhTbWxtaF9RZUtkMm9nWWFQTUxONi1CXzZ3X0pUd1dQZEZpUDlqVHJfWWxhY2JDUjBEM3RFMURKakxtNmtPNU5LRV9sQWVwQkZsM1pucnEwR2xKdVgyUWV4aERzeVFkdTdkdEJTbU9taElSazBwNnpTSm1tSnJqME1IdmQyd0ltMWxIWHNmV3c3UHE5NEdYSUhmYkhKeFFmSlpHM1ItZTBwMXh5eHAzWFlxcE5Mdl9pcHk?oc=5",
+   "summary": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) The Motley Fool",
+   "published": 1798135202,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798135870,
+   "id": "5eeab4663c0dd036",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3767ca9feadd4f40": {
+   "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yOHpPdUZvdW42TkxsZXdSU3NLWUdkT2tyVmhmcHF3MXY4Z0hZTVRqTjlGei14VmE5aHRCQmI2Q2pCZWRGb09FbnBUYTZsQmEtT09RUWVsNi1LbFItd1lUcU5LdHlSWHk0U2FvbXlySzI1cmwxRkJNVDFlVURlWW8?oc=5",
+   "summary": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? AOL.com",
+   "published": 1798134302,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798135870,
+   "id": "3767ca9feadd4f40",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
