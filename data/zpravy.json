@@ -1,39 +1,5 @@
 {
  "articles": {
-  "0d5bb3473319f7bc": {
-   "title": "House Leaders Press Finance on Post-Quantum Security",
-   "link": "https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security",
-   "summary": "A bipartisan letter urges financial institutions to start switching to quantum-resistant cryptography now but sets no completion deadline and asks for no progress report.",
-   "published": 1797982983,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797983469,
-   "id": "0d5bb3473319f7bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e924866374173160": {
-   "title": "Stripe is moving its stablecoin business into a bank with rules on who can cash out",
-   "link": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/",
-   "summary": "The OCC cleared Bridge to move reserves and liabilities, while access to dollars depends on issuer terms and the withdrawal services holders use. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797983441,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797984102,
-   "id": "e924866374173160",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4ac5e848e73dcb37": {
    "title": "PJM’s Projected Capacity Gap More Than Doubles to 16.3 GW",
    "link": "https://thedefiant.io/frontier/technology/pjm-s-projected-capacity-gap-more-than-doubles-to-16-3-gw",
@@ -48,25 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dac8c3685e3a9c16": {
-   "title": "Bitcoin and the world economy, from inclusion to regulation - Meridian Star",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQTNlR25WLWFxdjJvSWVZY2NMNmp3WURzR2gzd0JQM3o0UllhZ1FFeHlocVVHeVdIRkFiLWpCYU1fY1RXOTlYZ0xoQUZxcW8xVGZKZmVjcTh6cmpmYzRob3RBRUNjcjFKU1pEaEdTOEdQajUtemMxRC13bmhLWjZiQVhYRS1vSFpkRFlVbkczaV9TVkxGcFd3WmF5bVVUc3ptVkpN?oc=5",
-   "summary": "Bitcoin and the world economy, from inclusion to regulation Meridian Star",
-   "published": 1797983151,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797984102,
-   "id": "dac8c3685e3a9c16",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -107,40 +54,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9e43e0f188b62517": {
-   "title": "House Committee Leaders Urge Financial Firms to Start Quantum Transition - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WY1AtYTBweUtkd2JOdkt5eVNpLVp4SlcyZERJdE5MejVqN2U3eUZKSE9Qd291TlVuR3JIdUtGNGx4NUhKRnB6YmxlSDc4ZkRsRTUtczJIX2ZTWEk?oc=5",
-   "summary": "House Committee Leaders Urge Financial Firms to Start Quantum Transition TOKENPOST",
-   "published": 1797982959,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797984102,
-   "id": "9e43e0f188b62517",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c2f91545051dc1fb": {
-   "title": "Payward names Abra and Virgo for first xPO offerings - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ1QxWXNQOVhyTXNfbUtnbHc4QWJleDlyOTl1TFNOMl9OMnhQbjNickI1azZNOHBZYUJDb2VIbmVQZnlralI1RzZkZ2dtd29KdXoxQWM5QnpvZE0zMEpDdkowZ3ZvVHZBR3J0eHZwcmJxV0FQWXY4TWxjUEprdUZnbTQ0WUhTRWVqb1E?oc=5",
-   "summary": "Payward names Abra and Virgo for first xPO offerings grafa.com",
-   "published": 1797982976,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797984689,
-   "id": "c2f91545051dc1fb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "ad583d9a3a8cf8cf": {
    "title": "XRP price at Dec 22, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -366,23 +279,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "ce2d13c25a48f7ce": {
-   "title": "Stripe is moving its stablecoin business into a bank with rules on who can cash out - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUl5dzFTWTR0WUMzeU5ISE5QX1ptUmxycWhzYTE4OGNZY1ZMMmtRWEUxWFo0Y09OVlkxajl6QjFsQzB0bGhKa2xPWFZrSTVqTDcyY2RuaWhQbFRpUXhmd1RzRXFXTldkdnNEc05VNEhvaTE1a0RiMnpMaEhyV01Ia1NGQUVJTHNtdjdUUm9PUU5SeWFRbW1RM2h1d05zb1VLLXh1dENybklDZlpa?oc=5",
-   "summary": "Stripe is moving its stablecoin business into a bank with rules on who can cash out CryptoSlate",
-   "published": 1797983441,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797987059,
-   "id": "ce2d13c25a48f7ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "01164735b5d8337a": {
    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
@@ -716,23 +612,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "2c9df312698c006e": {
-   "title": "A proposal would let Liqwid lenders exchange ve... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWTdqWjRaUm5rYXZSYTUtZVdhUEFmMEhfcVBqcUNNZC00ZS1WZkR1OEhmVDlIaEpWYWgyR05XUmpGaDZZeHhlMGw2dnhzbmJWT0ZObTh1NmpsZFdsNllTZTFLeUNPRzd0d2dQaEgxT1plZkx2MHFiRTlONEwycFg2eW1jYzJYYzFzUXNLOHRib0I?oc=5",
-   "summary": "A proposal would let Liqwid lenders exchange ve... Pluang",
-   "published": 1797982911,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797989481,
-   "id": "2c9df312698c006e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b9dc9c5b6e3a2a85": {
    "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - Forex.com",
@@ -2145,23 +2024,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 18
-  },
-  "77141e2922d04167": {
-   "title": "Buy Tron in India | How to Buy TRX with Credit & Debit Card in India - Changelly",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oMWpUV0xZM2tPWXFiX2dGWDA0VmJsNnlRMldQdnF6bktfNlAwY2xQUTlRdGd0cURKM0xDQW9rWDliaHNMZkNn?oc=5",
-   "summary": "Buy Tron in India | How to Buy TRX with Credit & Debit Card in India Changelly",
-   "published": 1797983040,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797998497,
-   "id": "77141e2922d04167",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "1b8950436ea7fe5b": {
    "title": "[2026 Year in Review] The Resistance Trader’s Plan for Accessible AI - BitPinas",
@@ -10878,23 +10740,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 18
-  },
-  "6ca53636dc6568f6": {
-   "title": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iUGw3dC03cTl6c0dRTHMxTjBqWnBMR2V5V3dkSWh0QkpwM0I2OGF3TlFoMVBSZ2FpMTJrVzFVb1phQ0cybkNfOGRmb2VMbHdlWmZHcG81dkFkb3UwaXlfMGtxWVJhRUNKSDZoVkN2S0s?oc=5",
-   "summary": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1797983460,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798028471,
-   "id": "6ca53636dc6568f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c42098fefd3d5bca": {
    "title": "Binance and BNB Chain Sign Digital Asset Pact With KGI Financial Holding - TOKENPOST",
@@ -30616,7 +30461,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5519e12de219f0ad": {
    "title": "5 Cryptocurrencies Under $1 That Could Make a Comeback in 2027 - The Globe and Mail",
