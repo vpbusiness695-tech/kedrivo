@@ -1,60 +1,5 @@
 {
  "articles": {
-  "1df3fc1714aa22bb": {
-   "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
-   "summary": "The South Korean company aims to exchange all 551.5 bitcoin for Tether by the end of December, reversing its strategy of holding bitcoin for the long term.",
-   "published": 1797908509,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797909070,
-   "id": "1df3fc1714aa22bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "13e9a39d997ab8c4": {
-   "title": "Dogecoin price on Dec 21, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdEdSWDUzRTZTTTFpenNtWmFNanVfeEhwaFNnN2RhN3BfdUp1WDFFS1VlSG93YmxTQUo4aUJfaUlNcU0tcDlodVplZW9ZeklyT2ZSSjh6bmdOend2di15VGs0c1pkdldjZFVCMEdvbVVqOFRpM2FGZi1Nc2pyQ3cxZlZ6YUd1NXh0X2hSRXgxLXN0TFA5NzBlWmdBb3RuQ3VNRTRCSHk2dVJmRUVrWUw0VnpBaTJQdw?oc=5",
-   "summary": "Dogecoin price on Dec 21, 2026 at 11pm EST Crypto Prediction Market Robinhood",
-   "published": 1797908750,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797909070,
-   "id": "13e9a39d997ab8c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 23
-  },
-  "08422a106db15c3d": {
-   "title": "[2026 Year in Review] CrypTito: Representing the Philippines Globally While Rules Tightened at Home - BitPinas",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zOGVETEJPREpUTlhTY0NnQWFtOVZLLUphUzJ2NzkwQkxjcVJKX2lOZURxdkMxVHJQRnFFNjVkNExLNDM2WUlPck81NUdGUUtkYmtYbTBoeUprZk5NLW1EdTc0WjNYYWEz?oc=5",
-   "summary": "[2026 Year in Review] CrypTito: Representing the Philippines Globally While Rules Tightened at Home BitPinas",
-   "published": 1797908896,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797909070,
-   "id": "08422a106db15c3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "08a7834908db0768": {
    "title": "XRP price at Dec 21, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLU1FZFlYdG5mSVpEN0Z5cEY4U3hFcEpidXAtVjVfeFprTUc2eHBYdjh4RUsxNHNRaFJ6ZFF1NHhLLVpQSnNSZVlYTmZZQlZCbEgweXZzNVpzeGhucHg0ZWdacmlpREJzdTNGODBTYzVuSXozZ0hmX0UtazFYbWtINy1vZGVQNUVzZjFqZVlmaFp6VGNNV3EtSU11MWl3eWotX05mclFwU3c2NzFqYUxB?oc=5",
@@ -73,23 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 24
-  },
-  "aad1cd091c3f573b": {
-   "title": "Elizabeth Warren Backs AI Guardrails, Says ‘We Need To Rein In AI’ — Could It Spell More Regulatory Heat For Crypto? - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORGo0OUUwVmhhMUp4SjNDM1JmOG5kbkVwRUpyQS1vZmxJYkJVd0twUEFtd1FEZjNZMmlHb3JxMFpjb21mNUV3a19fLWhWVUVuWGp4bFFqZ0NiN29UemhJSUxaYkd0Y0pvdTNDU1pPVXBuaF90SmNkM0dhRkJGUllOcnhsdjZwTkZkOFFkQnlzelZna1lZWktjTGlRUUlaOTkxbThmUlZrZU9LTm5OTFhadzVOalN4SzVlZzZWV0ExcFpoTU1JZkxwM3h0TQ?oc=5",
-   "summary": "Elizabeth Warren Backs AI Guardrails, Says ‘We Need To Rein In AI’ — Could It Spell More Regulatory Heat For Crypto? Stocktwits",
-   "published": 1797908811,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797909659,
-   "id": "aad1cd091c3f573b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9e691faf8c6e4ac7": {
    "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit - The Defiant",
@@ -149,23 +77,6 @@
     "XRP",
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "0be71173fbaecb23": {
-   "title": "AI's Crypto Disruption Is Growing — And Elizabeth Warren Is Preparing A Regulatory Push, Says ‘We Need To Rein In AI’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOHFIbE42SUszcHRGa0U5VFpqV3I3NFFSNXNXMnhjeWl5RmZnZ1B5S1l4YmtLUE9Mc1N2dk04T0FzNDdZSGlJNkVrWFZBZDNXVzRRZXh4cnl4cHJsV1NjcTlNcktTME03amtHOGxrMkR3TDc5YTlFYjJuWUgxVjE5cjJaS2l3djk4dVRvQWRHVTItRkV5b1FxUnl3b2NCS1cwRE9GWjZ3UQ?oc=5",
-   "summary": "AI's Crypto Disruption Is Growing — And Elizabeth Warren Is Preparing A Regulatory Push, Says ‘We Need To Rein In AI’ Yahoo Finance",
-   "published": 1797908640,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797910285,
-   "id": "0be71173fbaecb23",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -2393,23 +2304,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "498825d2f9f0fac9": {
-   "title": "AI's Crypto Disruption Is Growing — And Elizabeth Warren Is Preparing A Regulatory Push, Says ‘We Need To Rein In AI’ - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPa3NONGZ2ekVnZTBkUFNhZFQzUzJUQ0lXUE1GRGRJdmw4N3NfS3RqQWZ1N2FkZFQtclltVXRhSHhZSmpvQXF2SmlRdFNoeW1RZHA4aXM3aWY0ZXpfeDZFS0ZBSDdCOEo3NDI1aXNpX2s0VW1oQl9ZakZYUWxFOHBQUWJtRUhyTHo5YzJ6b083UlRMRHoyWmpJZjVQMUpNLWlSV2hzY0RuVkZMTTRtdlY1ZGVTQlZ6ajNUZnJMNkdBb0cydVl0bW1iNVMwV0V2T0tMaHMxeEd6dkRrWDJUZV8wVjJ1N2cxUlVNaFBNX1ZmUENlb3NkRDIwQ19MUlJyT0hFMWc?oc=5",
-   "summary": "AI's Crypto Disruption Is Growing — And Elizabeth Warren Is Preparing A Regulatory Push, Says ‘We Need To Rein In AI’ TradingView",
-   "published": 1797908675,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797922903,
-   "id": "498825d2f9f0fac9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "bf2c6e7c075ac31f": {
    "title": "Bitcoin Selling Pressure Eases but Sellers Still Lead by $85M a Day",
@@ -7051,26 +6945,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 3
-  },
-  "04e7e4523f380bce": {
-   "title": "1 BEACH to ETH - Solana Beach to Ethereum Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LZWptV0tjXzlOb09OdDc2Uk1udXVVZlZZU0VRY002dW9vSkVWc0Z4QnVLczJjcTlsdy16QTQ5UXJQOTZoaXVhNUdJYzNWMFJ0TFlFdzBTWjNsV1NFNWJUR0JmVHRSQQ?oc=5",
-   "summary": "1 BEACH to ETH - Solana Beach to Ethereum Live Exchange Rate Bleap",
-   "published": 1797908964,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797936071,
-   "id": "04e7e4523f380bce",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "0baec9a13711ccd1": {
    "title": "1 OFFICENOUN to SOL - Office Noun to Solana Live Exchange Rate - Bleap",
@@ -29212,7 +29086,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "f49d6b302d1f7bb3": {
    "title": "XRP Ledger Tests Three Quantum-Resistant Security Systems Ahead of 2027 - Coinpaper",
@@ -30013,7 +29887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "24c7f4a00a418d10": {
    "title": "1 BNB to WIFC - Binance Coin to dogwifhat classic Live Exchange Rate - Bleap",
@@ -33266,7 +33140,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "1c27cae490cfc2cf": {
    "title": "Bitcoin Pulls Back After 6% Bounce; ETH, XRP Hold - TradingPedia",
@@ -34268,7 +34142,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "fa63754c32f47163": {
    "title": "1 XRP to ZANT - Ripple to Zanthropic Live Exchange Rate - Bleap",
@@ -35711,7 +35585,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "8818b21a1a3e4014": {
    "title": "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto",
@@ -36497,7 +36371,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "82df738831193f20": {
    "title": "1 LONELEGEND to XRP - The Lone Legend to Ripple Live Exchange Rate - Bleap",
@@ -37219,7 +37093,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "de0cf037eb654338": {
    "title": "XRP Price Prediction 2027: Can XRP Recover to $1.50 After a 59% Decline? - Coinpedia",
@@ -37600,7 +37474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "d0beff5da0ed1688": {
    "title": "Ukraine Signs Law Regulating Cryptocurrency - ForkLog",
@@ -38111,7 +37985,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "fe918ecb5ec15816": {
    "title": "Why is Ethereum poised for extended correction below $1,500? - FXStreet",
@@ -38691,7 +38565,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "26e089dd1921c2fa": {
    "title": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders - The Globe and Mail",
@@ -39206,7 +39080,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "b1be3b43f299ed86": {
    "title": "Altcoin Selloff Warning After 204% Jump in Deposit Address Count - TradingView",
@@ -40385,7 +40259,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "60b659653dc9b166": {
    "title": "How well can AI build Ethereum? New benchmark puts 17 models to the test - Crypto News",
@@ -41354,7 +41228,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "e02289f940e89830": {
    "title": "XRP falls 19% in a month as sellers take the lead on Binance - PrimeXBT",
@@ -43203,7 +43077,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "bf455a9fe03419bb": {
    "title": "数据：2025年10月以来美国现货比特币ETF累计流出140亿美元 - CryptoRank",
@@ -44640,7 +44514,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "73dc008e8111acce": {
    "title": "SimpleSwap Launches Gem Hunter to Detect Crypto Market Manipulation and Wash Trading - FF News",
@@ -44884,7 +44758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "317a41c8cf4c5133": {
    "title": "Bitcoin 2027 Forecast: Why Dragonfly's Haseeb Qureshi Sees $80,000 BTC - TradingView",
@@ -44998,7 +44872,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "d96794c05ecbc851": {
    "title": "Dogecoin leads way as most big cryptocurrencies post declines - MarketWatch",
@@ -45304,7 +45178,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "d7c4f8428b96c124": {
    "title": "1 HEYPCB to XRP - HeyPCB to Ripple Live Exchange Rate - Bleap",
@@ -47137,7 +47011,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "c646595f4c3ad018": {
    "title": "1 XRP to MARIAHCARE - Ripple to Mariah & Carey Live Exchange Rate - Bleap",
@@ -49586,7 +49460,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "db40166a78318192": {
    "title": "1 KIND to XRP - Kindness coin to Ripple Live Exchange Rate - Bleap",
@@ -51148,7 +51022,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "99a204c166ac9546": {
    "title": "Ukraine Crypto Law Signed: 23% Tax Hits Profits in 2027 - CoinLaw",
@@ -51777,7 +51651,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "8bc8e955e39244d9": {
    "title": "Ripple and XRPL Foundation Move Quantum-Resistant Signature Transition Up by One Year… Validator Vote in March 2027 - BigGo Finance",
@@ -54558,7 +54432,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "581c144a2d8b4ba8": {
    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition - Cryptonews.net",
@@ -55892,7 +55766,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "884dce96768c140f": {
    "title": "DBS Moves 1,900 Ethereum (ETH) to OKX in $2.89M Transfer - Cryptonews.net",
@@ -57526,7 +57400,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "e26c296a0be4723d": {
    "title": "1 ASSTHROPIC to XRP - Assthropic to Ripple Live Exchange Rate - Bleap",
@@ -58180,7 +58054,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "af39efd51904db70": {
    "title": "How a Christmas Day Theft Brought Dogecoin Together - The Crypto Times",
@@ -58581,7 +58455,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "daea593479a23e29": {
    "title": "Chainlink Price Prediction: Can LINK Buybacks Outpace Token Unlocks in 2027? - Coinpaper",
@@ -59326,7 +59200,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "c24348ea11a753d4": {
    "title": "EU Crypto Sanctions Will Hit Exchanges Brussels Never Named - CryptoRank",
@@ -59420,7 +59294,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "0d8d66d773c918a6": {
    "title": "Ukraine signs law setting crypto market rules - grafa.com",
@@ -59626,7 +59500,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "10d77cad295a6245": {
    "title": "Fed Rate Hike Plus Stronger Dollar Pushes SHFE Copper to Second Bottom Near 86,500 Yuan, While Spot Premium Surges to 3,500 Yuan - finance.biggo.com",
@@ -60021,7 +59895,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "cdcb89f1fc8eac38": {
    "title": "1 PEPEINU to XRP - pepeinu to Ripple Live Exchange Rate - Bleap",
@@ -60078,7 +59952,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 22
   },
   "a620c5a66c651f39": {
    "title": "Silver Price Forecast: XAG/USD hovers around $42.00 despite facing Fed rate hike pressure - FXStreet",
@@ -60153,7 +60027,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "07135265c299aa46": {
    "title": "Jim Cramer Questions What's Driving NVDA's 4% Rise - NVIDIA (NASDAQ:NVDA) - Benzinga",
@@ -60304,7 +60178,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a009fd3d1a29d934": {
    "title": "Inflation eases slightly, but prices remain high as Fed signals more rate hikes - WILX",
@@ -60576,7 +60450,150 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 3
+  },
+  "42f06f56a8d041de": {
+   "title": "AI Cryptography Fears Send Bitcoin Tumbling - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNmxLcUNDdlhkOEQ5eTFKMm1VNDhzbnRTa2NFUUpUNUI5Q0lxemJ6aU1TZXpWSTdITW1fTzBCMXN3N3U5dzJOQUk1T2s2Vk4xOTdMRDFKTGFQSFBPcWU0a0JhN3FpUnNvNXZfYldzdEk2VHVtU0VBWU1qS3ZjNHRDcFRQUzFhTENRaVU5aFhqc2N1dw?oc=5",
+   "summary": "AI Cryptography Fears Send Bitcoin Tumbling Briefs Finance",
+   "published": 1798081260,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798081892,
+   "id": "42f06f56a8d041de",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfd4dec085cb495a": {
+   "title": "XRP price at Dec 23, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkd3WEIzcUQ0LUNLc2hsRU95SmJxbC1rVHZzeUZtVjNuMjJMOXVWaEQyQkdCeDNzMXhEM1lGamhLUWFlZTJValVON001WXRvXzhqa1FvLXFBQkRVN2h1RndQQnV0WWlMZzc4ZWpRUndOSzQ1MjZfU01yYTR2RVBoNzRGal9IUFlmT2hXMkhjUTBCdWd3WWpzZkt4d1FaSjhjMlZHQU1IWHhnM2hZSHln?oc=5",
+   "summary": "XRP price at Dec 23, 2026 at 11pm EST Crypto Prediction Market Robinhood",
+   "published": 1798081433,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798081892,
+   "id": "dfd4dec085cb495a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21dd4cd82ad59108": {
+   "title": "Houston vs Philadelphia: Spread - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYSDA3TlVMd0lsUWhiVEVIaGdEZm1Ia1hib0ttb1hQT0NNaTRsQkNFR01HSTRSWW9jY1hGNUkxTi1LWmQwS0FxYUFFTTM2VVBWbWU2bUhYRWVzWTlPbS14QnN6dFVCeGNDcFlzTEJyZl8zTEdNSnRr?oc=5",
+   "summary": "Houston vs Philadelphia: Spread Coinbase",
+   "published": 1798049045,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798081892,
+   "id": "21dd4cd82ad59108",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 2
+  },
+  "3b7ac88905ed13bc": {
+   "title": "Philippines Sets Joint BSP-SEC Oversight to Close Crypto Regulatory Gaps - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CUWd2V0g1dlRPVGlYSVhTbVVhcGJsR1hvWUo3elNSUERuclg3M0ZpOER5aHcxTGlnZWdhQldEWmoxV0c4dk5hUVRnNTlabFUxeWJZbw?oc=5",
+   "summary": "Philippines Sets Joint BSP-SEC Oversight to Close Crypto Regulatory Gaps bloomingbit",
+   "published": 1798081435,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798081892,
+   "id": "3b7ac88905ed13bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94799b131cfab0e2": {
+   "title": "Here's Where Nvidia Will Be by 2030 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOUF3WHVsUi1pMUhwb0ZybEFIMUhvb0FMTXhpNUtRZFFlMHJ4VFJaTG04V21mSlpSNzlva0hETjhJVy1udVlOcU5wbEJWODMycEFJU09kbUFKR1Z4MFZlbE1NNlVXVGpMa1d0SGYzbkQwN0J3cDlMM3Z3Zy1nZ0hZdFFRSElUSG16STM3WTBHRktfUQ?oc=5",
+   "summary": "Here's Where Nvidia Will Be by 2030 Yahoo Finance",
+   "published": 1798079700,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798081892,
+   "id": "94799b131cfab0e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "87088c8886abead1": {
+   "title": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0Q4c0M1bThhSVg5RDExWFBoVDZZZWh2V2tZMXMzU3JGM09HT2g4enRpWDNtaHRpVHZMNFBHbWJYVzdNT1l6N3I2QjJKbHdRdjFpZG03ZktZbkVBWmdGazRycmU1dUJ4dG9qSlJFdXhZWVBTOGJlb3Z5eG9SUl9yMkRXMWUxQ3FBdEo4OG5ES0dHc3B0ODZNM2hIakkxZw?oc=5",
+   "summary": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. Yahoo Finance",
+   "published": 1798058289,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798081892,
+   "id": "87088c8886abead1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5ea49505b134004d": {
+   "title": "Trump calls the Fed the ‘Biggest Problem’ - The Hill",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTFkeHkzbjVCVFJXNkdRaG1wbnpETXNHYkROVy1uTTV2bEViVTVXYzhMd1pqSkpQVkM1UmtVVTJjTEpsNkxEelI4VTdWMEpwT2wxaTFmdVktQlpUOHJLd2sxM2liNHNlbV9RMkJhSld5TlZ1SGhfWEYzLWl2T09HcUFkb05pZHNEXzRGRNIBkgFBVV95cUxNTTZYQV9sa3FoRFhfLTNSWlVQOUN5LW1jeno3TmRhMkR3bUdRcEhaTTc2V1ZzenA1dXBPQmMtSWRMblZHeFhJTWROcE5QUm9lV2NwOFBZeHhKcXNqV3IwNkpJVW5RUXNtSVhGajltLW1WNjllLWNpTzYzN1A1ZktuX1hPT0EyRlRWQjA2TFcwanNaZw?oc=5",
+   "summary": "Trump calls the Fed the ‘Biggest Problem’ The Hill",
+   "published": 1798080960,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798081892,
+   "id": "5ea49505b134004d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e77c01e6c6262f21": {
+   "title": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeW5XdEFWQ2pEMUtJNk9OT3BIR05sNFJsdjR1YlJxVmVZTjY0UFVabnNFaE92YjRXazk2bE4xdWowZy1ITVk1R3BCRk9XcHlpNUMzWWJnZlNzNGtkY1NQdVFVMHFiaUp1Z2VnSUE4Nnhsd05JYXBsVGhZTFRUOUs1UU93NDVDT0VrMkdMX3doS0VyOU94OVdhSWlDckNnYUZLbXFhQUxHQmV2SFd6U09BRC14bjFmbmhXNWJNcm5KYW9ZXzkyMG1mZHltMXpybFczZ3Q2cnFEajZrUTRGcFhlR3dwUQ?oc=5",
+   "summary": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets TradingView",
+   "published": 1798079160,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798081892,
+   "id": "e77c01e6c6262f21",
+   "score": -0.891,
+   "words": [
+    "lower",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
   }
  }
 }
