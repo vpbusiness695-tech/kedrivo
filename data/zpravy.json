@@ -1,212 +1,5 @@
 {
  "articles": {
-  "319c734afd6b8e90": {
-   "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash",
-   "link": "https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash",
-   "summary": "Claude reviews an earlier Bitcoin signature plan and tests ways to preserve private Zcash payments. Neither note is a formal proposal or changes either network.",
-   "published": 1797969718,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797970272,
-   "id": "319c734afd6b8e90",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "c46447779325c8c1": {
-   "title": "What You Need to Know ABout Bitcoin's New $41,000 to $51,000 Range - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3hzMDZpTGhLbGtGQlk5NFNhdHdybDBEdUhIVWR4YXdIdktDQk9GZTBaNUl2NW1nVTdHN25oQWl2VzhHNzgzRWR4b0c4VXdZM1JVd3NDX09lM3VPZlY4MkUzM2tIVVBlNHlpZzE5QjZoZWIwTmYzYzg0dExhSUNxeE9Wc25vZzQ3OEFYQXZVNHVTaEdiQ3NPNmx5VGowZXdGYzBvSEM4MlZnYm8zbnV2Mk1CV1UtMGdDZGh4NkdsY3I?oc=5",
-   "summary": "What You Need to Know ABout Bitcoin's New $41,000 to $51,000 Range Benzinga",
-   "published": 1797969605,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797970272,
-   "id": "c46447779325c8c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "75c0ee6357a364d6": {
-   "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQmhYZjFPejVrZlNoV3Q0SzdYS2NmcGk4XzhWbXdyX3g1Wm1hNmFIV3RRcjJ0Q25LbXNBVTZWcHlzQTBqOUVqbnVBYWFEVTdmVzF5Y3c2WHJsYXFUcnNOSTY2d29FcEtRT2ZvaU1FbTNhQU5FOV9CVlZ1QXA2UnJIM2l5SjllWVUycGlyamFDRQ?oc=5",
-   "summary": "Anthropic Posts Quantum Notes on Bitcoin and Zcash The Defiant",
-   "published": 1797969928,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797970272,
-   "id": "75c0ee6357a364d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "637e4bca120c1afd": {
-   "title": "Vitalik Buterin Says Ethereum Could Enable Asset Management Without Exposing Links Between Accounts - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0YUxuczlsQUJMVTk4bnZta0tkZXI4YTdSR2JHcnh1N2RvLWlXTkFZa0JaNzlvZkZJOWxtMm5TbUZtSTFLX2JjVWFObGk1MHBWaVhXZw?oc=5",
-   "summary": "Vitalik Buterin Says Ethereum Could Enable Asset Management Without Exposing Links Between Accounts bloomingbit",
-   "published": 1797969941,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797970272,
-   "id": "637e4bca120c1afd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a63327194d73b66a": {
-   "title": "XRP price at Dec 22, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWxLdlJmRnVjMHc4dG9BY3pvcjFwd19mU29FTTZacWp1WkhDQ0ZqamhncktyeGtzbzhOOEJYSWx2YUVleFJ6bVd2NVJBSHg0ZDV2MHZaRldUR3ZOWWVBT2hmVURXLV9HT3lWZUNwUmk2SWprOVdJbnVReUJSVjBlZVl2Ml9mS0RlUHkzR3c4SlpTWWNxdkI1QmI0elpmYjJ1aTh3SnBOQWIwTVl6UlE?oc=5",
-   "summary": "XRP price at Dec 22, 2026 at 4pm EST Crypto Prediction Market Robinhood",
-   "published": 1797969939,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1797970272,
-   "id": "a63327194d73b66a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 12
-  },
-  "877e2e5740afa99e": {
-   "title": "Why Crypto’s 2027 Winners May Not Be the Biggest Names in Adoption - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAweGZHVmtkNm9NRXNyY3FFVUdxNkRSMHRkbDlzaTNpNE9IRmhZTFl2cDZTbTRyQ2FZS2QwaVBMTGd1WV9pZ3MwOXl4WHNBRjEwdXJPenFSQ3l5d09hX0ltOWl5OG1jUzA?oc=5",
-   "summary": "Why Crypto’s 2027 Winners May Not Be the Biggest Names in Adoption DailyCoin",
-   "published": 1797969600,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797970272,
-   "id": "877e2e5740afa99e",
-   "score": 0.635,
-   "words": [
-    "adoption"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7ad5893454b0ba53": {
-   "title": "Jensen Huang Apologizes to Nvidia Employees as Stock Plummets - Futurism",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXc2WUdkdjItcklPZjFwN2hsVEhVRzlNaEw2MEJ6SzdvNE1jNi16NUN4cF9aZWhpRWF2R2tlWGg0MUVaOWNCV3VTeDdKdFhxTXdWUm1HeEd1RVhJZVBqR3JJVTQtSW5qdmNZVmZaVk9Eck9XZVUyVmpyTE5jVVNEMGpsSU91MXJuQ0UzdG1DcDhKMG9Ta1JMbnM0VWp1RHZBTGpoNG1CbkRMUQ?oc=5",
-   "summary": "Jensen Huang Apologizes to Nvidia Employees as Stock Plummets Futurism",
-   "published": 1797969533,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797970272,
-   "id": "7ad5893454b0ba53",
-   "score": -0.874,
-   "words": [
-    "plummets"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1032f477fa0ad4dd": {
-   "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
-   "link": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
-   "summary": "The Kosdaq-listed company estimated it would receive about 25.77 million USDT, with the final amount set by trades on a crypto exchange. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797970222,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797970867,
-   "id": "1032f477fa0ad4dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6bce322bf289e97": {
-   "title": "Can Bitcoin Sustain a Bull Market When Interest Rates Remain High? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcmFqZGJsNVQwMlhfU0NPYkJoM1Q1WHNYTXNRSXB1RFFla1REd09TUTJVY2pOQ3ZETU9qSW9Ubk93Z01IdzZFN1MxWmV5TTV1LWItX05sYXNVMHA1Q2xmemQtVzl0bEJSQVUzMjRtcVFqbUJBT0pudkNYWTZveFRXX3VIV0xYc1dMNWowVVVTRnJYdHVSYnd0ak5hUFNhbk8ybjhzcnpTZEFOcjlBQjZzQVBUS0ZfbHR1ODRYaHhLV1lXdw?oc=5",
-   "summary": "Can Bitcoin Sustain a Bull Market When Interest Rates Remain High? 24/7 Wall St.",
-   "published": 1797970140,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797970867,
-   "id": "e6bce322bf289e97",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "431aa93518df21f3": {
-   "title": "Strategy Reports $629.5 Million Stock Sales, Bitcoin Purchases - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeHFhU3hVSnRRSkFyeTV3NVYwWk52NnJEOWdwRGk3bDZxMktXNnA2bk53WFBFcjVnMkEzMEwtX2VVN2MyMkpkTGEyendPczdXVmFGWDZjeVFNeUFWX25GWUtSak9abk14RFFpeDV4bWFHSFA0eUpUQ1NwZGxOY054OVlGVmJpQnpIaDN5cmRYbDJvcGZ4U21iZVV6dzF0RTNMMXN4ZERRZDdrdWhpU3ZNTnRXZGhod0ZMb290ZjM2Q1VONXdPNEloY2U5NF82VXJzWEtPRnVjbElKd1FucmRPeg?oc=5",
-   "summary": "Strategy Reports $629.5 Million Stock Sales, Bitcoin Purchases The Globe and Mail",
-   "published": 1797970174,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797970867,
-   "id": "431aa93518df21f3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9e68a3a24efac2ea": {
-   "title": "Nvidia: Forget About The P/E (NASDAQ:NVDA) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyNWNnb3F3T25GWHZfcjFjTjEzd1B5Uk9MMnNYZGRIcngwWWNkWjhnd2djTzluR3Y1UDlwZTNLTzFYSEE5TEVkb0t1RG12djBqQXdZb2NJdGZrbEpVd1YxWFlqMGNROEFsVUFsa2ZsWEhicFJkOVE?oc=5",
-   "summary": "Nvidia: Forget About The P/E (NASDAQ:NVDA) Seeking Alpha",
-   "published": 1797969739,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797970867,
-   "id": "9e68a3a24efac2ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "d8696f3326a15790": {
    "title": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
    "link": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
@@ -645,25 +438,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cdd8d54d5d9ae533": {
-   "title": "What You Need to Know ABout Bitcoin's New $41,000 to $51,000 Range - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVlVqeHN5ZU53MHh6OGdlSzJDcG9rSURCdHNtYlFQX0dUcDhCUjJWVzlQUU9NejdqZzFWTEo0UVdXRjVCYjV3a09VdEhwZ3FaTXk5Z2NEWm4zb2IzclJHaklWVkRuNnd6bUpYUVVTblhqVFI3UU5ISU5qdWR5MHJWMHZjeW9SSEE1eWNXY2wzMEhpNnlnQ2hIUHZXeHB2T2U0bGxKZFctNmFxNWtvMjNQcFh4d1FPZW9PSGZYT0djNGE?oc=5",
-   "summary": "What You Need to Know ABout Bitcoin's New $41,000 to $51,000 Range TradingView",
-   "published": 1797969605,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797973867,
-   "id": "cdd8d54d5d9ae533",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ca54e4515ec71c8e": {
    "title": "XRP price at Dec 23, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeDdzTEhEaEpHeVZuT3A5d2h0NkhIVmZPZ2xwY1R4clJBWlVEMUZZaVZtOFh0blV6NHRmWloxWHZEYXRMT05pWDNmX3RDSnYyMXVzc0JScElWR2ttWU56WjZzV25rb01mU25MUGlYeUtySG5HYmk5UWtXalJGSll0aEd4d1lSNFFwVklraDdBTjRXWktGWUhCQWN5Vmxsc0FpbEt6NkJkNXJmeEd5QWc?oc=5",
@@ -827,28 +601,6 @@
    ],
    "coins": [
     "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "219b2fbdab337cd3": {
-   "title": "Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNElzaTh4RnVFNmxUaXpuUVdOa25mdnh0bThIeURCdVBWTTNGNFpTQml2NVlNQTBRNlZPT0RVNTJyTU1iUkVWdDRlbGF2Tk1jU1IwUGl2LUZrNjY2NmVmZkx6M1B2ekstSDgwRHJOQ1pMWWJ2YUhFLWF5SU5PNGtTTGQ2RWVpX01YeUJEQkwtckI3VGxyTmFibjQzdlY4TlBlRGo0cjdlZ1k2YWFsdDJfSW1ZUEgtUQ?oc=5",
-   "summary": "Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run CryptoRank",
-   "published": 1797969993,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797974464,
-   "id": "219b2fbdab337cd3",
-   "score": 0.782,
-   "words": [
-    "record",
-    "upgrade"
-   ],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -1918,27 +1670,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "98ffd9cb807f4f87": {
-   "title": "Metis Reopens Ethereum Bridge, Vows to Cover User Losses - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb0E5Z3IzeGFwZDdlNHJ5TUNpSGhYdEZsakNQYmpOa0lyUkEzbEJFR2hxLTV0VVJKOEpwZVZxUGh1Y3I5NV9uV1JkWlJWUXVIS2JIaVhfaUM5aFNoT0x4VVpfbFpQcDVYMVhNSlAwV0hueDd2dXpiRE5zYjRkaTRWZTV2SDJYSGtxQ0tj?oc=5",
-   "summary": "Metis Reopens Ethereum Bridge, Vows to Cover User Losses CoinMarketCap",
-   "published": 1797969600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797977474,
-   "id": "98ffd9cb807f4f87",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bb2eee5fa0a4cba9": {
    "title": "1 NBC to SOL - NBC to Solana Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84Umw4em9jZ25FS0k0eGU0RFlsT25DVHdBR2R6U3lEYVpQRVozOUl4LUpYSGFmN0l4cVZDS1RtdVhkSWI4SlhCUV84bTAyeU5FVk1UNVB0Zms4bnkxRmFncXhQejZoektvTFZ2cmgzMA?oc=5",
@@ -2978,23 +2709,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "91447bdac3562748": {
-   "title": "Crypto summary for December 22: Mixed market, Near Protocol -4% - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XUWpuZi11ZDVhRjJiaUVtS0M3RjY3THg0Y2N3SFBSdm05aUNqNjhSZHFGOVM1S2N4YVYtcF9pVUFyd3RkaW05dFF1OVA3ZEdLMng2cWJGMnBjeUh6WEpHV3pMVkg?oc=5",
-   "summary": "Crypto summary for December 22: Mixed market, Near Protocol -4% Bit2Me News",
-   "published": 1797969621,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797980511,
-   "id": "91447bdac3562748",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5c2a14844c8c1f1e": {
    "title": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk - AOL.com",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSTlabHNUalhLYlMzNjcxXzV2VjllTTdPRnoyS3IxWEN2Q2VBM2RSeGQxTGlNbUtaTmsxXzJJZXNEd3h6WTl5eTVXVTN1aXZBZm9ZTElmWGp0amdGeG5uZ3A3UFlsMGlFTWFVM2xqSW9UWXY2Q016cjR1Q0dqZkp4dWh5OEZRTWtwX0drRk5WR0ZBUkpoaEE?oc=5",
@@ -3572,23 +3286,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4a183feb60a3c5d2": {
-   "title": "Today's Cryptocurrency Prices by Market Cap - MSN",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeE9zZGxqNlA4NVRUVHdXc0s1Z1BpYnctMHVGVlBEUFQxYmNKR3Jvd2pjYjVLS3hrZzJxM2FhWGV4c09Cbjc2a3p4ZWxraVZPR29vOUx5dGlvX0RhUjBTNlk0M0czcXRQM0M5MVlndktOX1RoNUcwU0UybXJnSm1pSV9laWY?oc=5",
-   "summary": "Today's Cryptocurrency Prices by Market Cap MSN",
-   "published": 1797969605,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797984102,
-   "id": "4a183feb60a3c5d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9e43e0f188b62517": {
    "title": "House Committee Leaders Urge Financial Firms to Start Quantum Transition - TOKENPOST",
@@ -13164,26 +12861,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "88bdaacc18c01d5d": {
-   "title": "1 BTC to XRP - Big Titty Christmas to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMSVgxNDJIc2JiVUJ4emRzVkNuRDFaX2lER0VkWGVwemU3eUw5bHVUVEEwTHhjeWg4QzNrLU1jalFfMmtLRlE2MmRfSlpMV052S2xWWmRrQ2tmQUNGRTZFTnJpMHBXUUJwaUtrUm0zYw?oc=5",
-   "summary": "1 BTC to XRP - Big Titty Christmas to Ripple Live Exchange Rate Bleap",
-   "published": 1797970245,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798023693,
-   "id": "88bdaacc18c01d5d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "0e554e13159bce51": {
    "title": "Cardano founder admits he misunderstood XRP for years, reveals its potential - Finbold",
@@ -33359,7 +33036,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "acbb47f505dc6600": {
    "title": "XRP price at Dec 23, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -33397,7 +33074,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ba5ce6fc54d22a67": {
    "title": "XRP XRP (XRP-AUD) Live Price, News, Chart and Price History - Yahoo Finance Australia",
@@ -39454,7 +39131,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c3b80889bd499206": {
    "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
@@ -42587,7 +42264,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7dc55ab53ea46ee1": {
    "title": "1 UP to XRP - UPONLY to Ripple Live Exchange Rate - Bleap",
@@ -43701,7 +43378,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f2121c6fd2dffed9": {
    "title": "1 QI to BNB - Quantum Inu to Binance Coin Live Exchange Rate - Bleap",
@@ -44588,7 +44265,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6ecab3b46a1268ef": {
    "title": "1 MUTT to XRP - Mutt to Ripple Live Exchange Rate - Bleap",
@@ -44607,7 +44284,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "512c1f14452c016a": {
    "title": "1 SOPHISTICAT to XRP - Sophisticat to Ripple Live Exchange Rate - Bleap",
@@ -44915,7 +44592,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "12195e610fe0fb66": {
    "title": "1 BNB to XMAS - Binance Coin to XMAS Live Exchange Rate - Bleap",
@@ -46815,7 +46492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2af278a8f3c3f78a": {
    "title": "1,000 BNB to CAKE - Binance Coin to PancakeSwap Live Exchange Rate - Bleap",
@@ -48106,7 +47783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8868c7dfeef67a44": {
    "title": "Current price of Bitcoin for December 24, 2026 - Fortune",
@@ -50425,7 +50102,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e436d49e7d098065": {
    "title": "Convert 1000 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
@@ -52463,7 +52140,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3d005faa4e262830": {
    "title": "Crypto: Cardano reaches a historic milestone before 2027 - Cointribune",
@@ -53342,7 +53019,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9fca9d04d74405cb": {
    "title": "SOL Strategies Sells 35% of its Solana Holdings to Repay Debt - Yahoo Finance",
@@ -54425,7 +54102,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "98cfb29cc6be43a0": {
    "title": "1 XRP to 67 - Ripple to 67 Live Exchange Rate - Bleap",
@@ -54726,7 +54403,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "87f234c5eeaacb80": {
    "title": "Crypto: Countdown begins to Cardano’s major 2027 upgrade - WEEX",
@@ -56001,7 +55678,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bb64effc031f69cc": {
    "title": "Trump says this US institution is America’s ‘biggest problem’ — not China - AL.com",
@@ -56033,6 +55710,264 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ce50044b2865bd5": {
+   "title": "The year in data: 5 charts that show how crypto changed in 2026",
+   "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+   "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+   "published": 1798142462,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798143081,
+   "id": "1ce50044b2865bd5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7ccd301fb664173c": {
+   "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbE5fTmViN2dnMGRyRWdZRVE5QjZBNEFrUlNTYm9XdWw1alFUSTk3UGkyZXFVZ3RBek54a05WMEdQaHpWQWVxQTlxZ0w1NmlCSmJPWFJhS05CTFNCOENxc2lldzJlUC16dnpadzVwRzhNZThnWEZEckFTdFpMR2RmMDUxOU9xa2ZmLVNCeWhCSlpwQUdsYlFnRnJrY0lFQXBGZ3R6N1hEZEdqUncyMUow?oc=5",
+   "summary": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? Forex.com",
+   "published": 1798123612,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798143081,
+   "id": "7ccd301fb664173c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "2692c3975837ec9a": {
+   "title": "The future is becoming bitcoin's biggest challenge - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORUFkZXJ3NVcyYXRjM0hQTTI5MTNuamg1UWpCR1JsWU9TQUctSU41UGVHRVdpM0UwdGMyZFVPdnU3dFRUVDhGbmJUQVJmNk1LSXNDN3dzT3ZCYi1FMHkxSzRqLXJJNmhEX0h3VU9rRnFTT09NbkhiWTJ5bXJKekk1cjFwSnc5aU1WTE1rd0F4VDZ6bTQ?oc=5",
+   "summary": "The future is becoming bitcoin's biggest challenge Yahoo Finance",
+   "published": 1798142400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798143081,
+   "id": "2692c3975837ec9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc54148a14a697f3": {
+   "title": "Crypto Tax-Loss Harvesting in 2026: Wash-Sale Rules for Bitcoin and ETFs - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVNOZHBPUEpucUpkRFZBNjBHZEtoaW9FcC1GcXFwemNtbHZoYmVRRUJyS2wwV0NhUDZ0VFpKTnc1Rmx3bU1vTmg0MDFDTDBqaUp2LWlscHhzOVc2OEFMaFZqQ1l2aWFOVDg1ejlqTmQydVhZRUdYZk9McEhvUFpMZmtNRE5rek81a2s5dWZrRVZEZEZNelo5a3pNZkhuRnZFcDNhZjQ3a0VVdVlYUDI4dEZR?oc=5",
+   "summary": "Crypto Tax-Loss Harvesting in 2026: Wash-Sale Rules for Bitcoin and ETFs unchainedcrypto.com",
+   "published": 1798142400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798143081,
+   "id": "dc54148a14a697f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e5e2c4560953584": {
+   "title": "Bitcoin and Ethereum Trading Lands in Sberbank App - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX0pHM1VhODhQM3NGVDA2Q19aYjhRMG9ScjVycDlQbDJkUXdzUjdfdldvMlA0a3JGMzA1cnBkVkdvcTRiTkFNSW43MU9HRjZfX0s2dExfSENTUXB4bkVvSEEyNG9ENVB4UUdrSE5vdnBzUk5CMVh2bS1Da0dkbWY5RERMd2lxWWlSNlBKUjdsckdfR3c?oc=5",
+   "summary": "Bitcoin and Ethereum Trading Lands in Sberbank App CoinMarketCap",
+   "published": 1798142400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798143081,
+   "id": "6e5e2c4560953584",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b943616b9e6d50e": {
+   "title": "How Significant Is Owning 10,000 XRP Compared With Its Total Supply? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHhEV1lES3ZsWVY3QWZqUHhEb0hVNU04U0RZVUZBbDRYV1lEQnJNZjVzbG53QjhQcURVVl9WN2RpOWxaTFcwWGN0SGZxUDFoTHVFZnBrT3llMlY5Mjlta2RQWnFoOEFHRVl0SUg2Ri0tamRvMXJiNHZ6RGFjVDJjY09aSFpIT1RoTi1fQjdXMHlPZWV1X3Z3ck93?oc=5",
+   "summary": "How Significant Is Owning 10,000 XRP Compared With Its Total Supply? Yahoo Finance",
+   "published": 1798141646,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798143081,
+   "id": "6b943616b9e6d50e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3e99f1945713dc62": {
+   "title": "1 T&M to XRP - Justice For Tiki and Mao to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xS08yTUFvb1JIWWVqOTN6d2k1WEZySVctRTVwZHBpTElsZTUzNC1Ta3V3elctcENGZGZKOHgxcVUyRlc4VnN3RmNTanpZamJSY0plamxuZkhhSTJnd0tF?oc=5",
+   "summary": "1 T&M to XRP - Justice For Tiki and Mao to Ripple Live Exchange Rate Bleap",
+   "published": 1798108151,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798143081,
+   "id": "3e99f1945713dc62",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "f202efb6c664bde9": {
+   "title": "Toobit Futures Exchange live Markets and Listings - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45dVpkeld1MFBSNkYyTnJyWk9sazJaYUZiVkFIWm1kQVo3TUlOYnlrNlh3emtNUFRNSkhEUllseUY5Sjc3UkZVUWNpYjlGbkoyWGc5TG9aNC1NZw?oc=5",
+   "summary": "Toobit Futures Exchange live Markets and Listings CryptoRank",
+   "published": 1798072080,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798143081,
+   "id": "f202efb6c664bde9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00857cafc463c8aa": {
+   "title": "Coinbase Overtakes Robinhood in Tokenized Nvidia Trading - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSURCLWdSTWhXZk9XUXBvay1mR2h0R1REaGJYYzJ6SHZSbEVDeGFGY3dQR2l0VnhRRW1HUFNCV25nNkdPOXpCSnFlWXkwOUdLRmJMN0R5cmUxUjczY0hUSzZoTXZ6Zm1fTkQ5S19FRnd6Mko3QnVWQ09yNHdJWktEM0Vza0JGczVGNmExeDk2TjNhbFMyY3Nzb0hPQ2YtamRMTkZyQlhlZUM0dlJ3Q0lIVzhLRWh3ckRuaGc?oc=5",
+   "summary": "Coinbase Overtakes Robinhood in Tokenized Nvidia Trading Benzinga",
+   "published": 1798142405,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798143081,
+   "id": "00857cafc463c8aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "272cb476a890613d": {
+   "title": "The year in data: 5 charts that show how crypto changed in 2026 - The Block",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTNiTjY0VDRQMXR3aEFiWW81eTNzZUZMdm83MFB4elBJSWVSYzNycWlhM2hjWkhlLVdoS29WRmJiQk1OLWZfREFJak1RTkFsZmlsd3N4M2xyaEg3MEVnMEt0dURYM0lDWUpXMlRCbjRyRXhXVG9rYkUxR0pNS2RkZzhaZS1VNjN1NWFWNkFRQmhvOVA5MWNJRGJ3LXFrVDFyZjljemxTRXZEYmpCWGR1TVFEMjk4Yjlw?oc=5",
+   "summary": "The year in data: 5 charts that show how crypto changed in 2026 The Block",
+   "published": 1798142460,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798143081,
+   "id": "272cb476a890613d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4d80f0c885324573": {
+   "title": "Coinbase Presses Canada to Keep Third-Party Stablecoin Rewards Legal - Crypto Economy",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3B3UmtNSXU2OWdhQk1raUwtM296T2dOQ1BZeElNTVZRdDVHc1JDYXp1SjNISkFpVkJfRkN2YUJwbXJZN3RnbDFhT0hLMEwtNjNYc094M1lNblZUenkwNGhDVlZQTHVickJ4MHB2b1ZsNWJiWnk5cm5nc2I5TzJWaHNaSWFwSXk4SHVrdFhtTEh4NncweWNDZUtiVzQ?oc=5",
+   "summary": "Coinbase Presses Canada to Keep Third-Party Stablecoin Rewards Legal Crypto Economy",
+   "published": 1798123800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798143081,
+   "id": "4d80f0c885324573",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1ef02f32e0981d1": {
+   "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43% - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSnBtVFdLbU9FSWVTNWRuMU53c0hHLUtYclV6YUlsN1BDZHlNaWhXUXo4TlpkcmlwZUcxYzVvck1NclM2Y0huNU9wOW1VV1FtelhPTTcwY2x6VDNkNXBPd3RqYl9kVUlQRDFDMDU0V3FwSHA1UUhsTlJPRWNTN3dfUXpQWmx1UVVaVmlBcDVtRjVuZFNfOXVyUkV5SQ?oc=5",
+   "summary": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43% Yahoo Finance",
+   "published": 1798142554,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798143081,
+   "id": "c1ef02f32e0981d1",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dc332080c91b4201": {
+   "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43% - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTW15aW5kVzdULTBWeWFSenRCMU5LSmhqVmpJWkVIWk1hWnVaRTk2aFN5Mm9oUkJmNGdveFVuMlBqTzFiOXF5MXNnLTQtdGFxNEJYWEtqSjBqRi1lMGRPbG1CbmZaNVRNck1ialdrWEJZeFE3RlVESDVpOXZPWTdfT0xtVnNWRXhnMGJpcTAtbmtWbkZvU3M1ajZqN1E0UVV4NExKSFhrMnZybDNOazQtRVhWWXZERU5NbUJxQQ?oc=5",
+   "summary": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43% 24/7 Wall St.",
+   "published": 1798142520,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798143081,
+   "id": "dc332080c91b4201",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2d9bd7e45f7e3131": {
+   "title": "Dollar eyes best year since 2022, yuan rises on trade truce - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQlY0Sm53T2N6aDJnMzBFU0Z4aDlCSEJLVllweDRrNGdDVVFCdnlGNUM4ZTBHV3BIYlRKcE5WNE9CeEZRVWlzSG5HMXU1UnJZSW5pU2llUEt4emYydFZHUkh2bVB6MmpHNWQ2TldaX3A3c2MxWFNxQlNOZk9SM1lESW5LY2lEcnBpdm5mYTJTVjByZ1RISGE5bEFYcVk?oc=5",
+   "summary": "Dollar eyes best year since 2022, yuan rises on trade truce Yahoo Finance",
+   "published": 1798123206,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798143081,
+   "id": "2d9bd7e45f7e3131",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1

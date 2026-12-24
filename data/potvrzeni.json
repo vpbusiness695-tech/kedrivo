@@ -23,13 +23,15 @@
    "direction": "long",
    "since": 1798131694,
    "until": 1798138894,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      116
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-long": {
    "coin": "LTC",
@@ -66,13 +68,15 @@
    "direction": "long",
    "since": 1798131694,
    "until": 1798138894,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      115
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-short": {
    "coin": "AVAX",
@@ -188,6 +192,16 @@
    "direction": "long",
    "since": 1798133481,
    "until": 1798140681,
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
+  },
+  "BNB-short": {
+   "coin": "BNB",
+   "direction": "short",
+   "since": 1798143081,
+   "until": 1798150281,
    "status": null,
    "trades": []
   }
