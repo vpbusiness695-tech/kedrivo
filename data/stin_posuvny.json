@@ -16,15 +16,15 @@
    "risk_usd": 20.38,
    "notional": 1570.11,
    "entry_ts": 1798127465,
-   "checked": 1798129259,
+   "checked": 1798129885,
    "reason": "„Litecoin Rallies Nearly 25% in Two Weeks as Bitcoin Remains Flat: What’s Driving the Surge“; sentiment LTC +0,52 (2 zpráv za 24 h); trend: cena 42,24 $ nad 50h průměrem 42,15 $; RSI 14: 52",
    "quality": 61,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.51,
-   "last_price": 42.26,
+   "unrealized": 3.2,
+   "last_price": 42.36,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 39.17,
    "notional": 3462.83,
    "entry_ts": 1798127465,
-   "checked": 1798129259,
+   "checked": 1798129885,
    "reason": "„Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One C“; sentiment DOGE +0,05 (15 zpráv za 24 h); trend: cena 0,0507 $ nad 50h průměrem 0,0497 $; RSI 14: 68",
    "quality": 87,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 23.37,
-   "last_price": 0.05112,
+   "unrealized": 19.96,
+   "last_price": 0.05107,
    "sign": 1,
    "kind": "stin",
    "signal_type": "graf",
@@ -14967,14 +14967,14 @@
   ],
   [
    1798126286,
-   1930.58
+   1930.88
   ]
  ],
  "next_id": 209,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798129259,
-  1930.58
+  1798129885,
+  1930.88
  ]
 }

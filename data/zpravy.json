@@ -1,222 +1,5 @@
 {
  "articles": {
-  "2da97222042abace": {
-   "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-   "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-   "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis.",
-   "published": 1797956612,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1797957096,
-   "id": "2da97222042abace",
-   "score": -0.987,
-   "words": [
-    "crackdown",
-    "lawsuit",
-    "sues",
-    "warning",
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "828fd4879305f1fc": {
-   "title": "Ethereum Picks PQ-Orbit to Lead Its Izar Upgrade",
-   "link": "https://thedefiant.io/news/blockchains/ethereum-picks-pq-orbit-to-lead-its-izar-upgrade",
-   "summary": "The plan would switch validator votes to quantum-resistant signatures, but only votes from a core group would count toward finality.",
-   "published": 1797956664,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797957096,
-   "id": "828fd4879305f1fc",
-   "score": 0.38,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fdc10084248147db": {
-   "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-   "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
-   "published": 1797956700,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797957096,
-   "id": "fdc10084248147db",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d68f0c4c5e136203": {
-   "title": "Bitcoin Back Over $45k Despite Sinking Equities -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnhjR1ZITk1nd0luTHc4U285UUtMVklKZnVVNThHODJDUUtueWpaeGM0cW9WdWhITHFheU56UGZER0QyWXp6SkJfUmIzbS1mdE43YUNzY1JIZ3BsYnFPZjV6VjA1MlEyVGNOVmdRS0lGeXZzV2NaRlJaX2o5MUlOZkZfWEl4dE81TEZCazN4Q204NnlSY0dRWVRtTlk4TktJN3JSWA?oc=5",
-   "summary": "Bitcoin Back Over $45k Despite Sinking Equities -- Market Talk Moomoo",
-   "published": 1797956913,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797957096,
-   "id": "d68f0c4c5e136203",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5e7324d08185c57a": {
-   "title": "Cryptocurrencies price prediction: XRP, Ethereum & Bitcoin – American Wrap 22 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEpscXp0dzFIUnotSHZyZXBOZmFoT2c2MXBCMVY0cldnRDZTRURsVnZTblpudkxiYVRGUDRaeFdsM2lKTml4UW0zMWdsMGUxdTJ5bjU1My1xT1gwaVdnZUhBcE8tbVM2TllsWko5ZXZJUUhZeDBMUFNOcUNaZ3Bqa09WWVJZV0w4OGszdU5MbUgxVVVYY2NwU2hEZzhRbThMQnBKWnVqaUZ0MXFpRnJyOHdDQmNIdEdPS09vRTZBcnpDVU56N3VqR3ZBOU00MGhRNFdzN1VfWQ?oc=5",
-   "summary": "Cryptocurrencies price prediction: XRP, Ethereum & Bitcoin – American Wrap 22 December FXStreet",
-   "published": 1797956465,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797957096,
-   "id": "5e7324d08185c57a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "5e4553882499623a": {
-   "title": "Ethereum Picks PQ-Orbit to Lead Its Izar Upgrade - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORGotUlRESmtRNXBTMXpuYWJ1QWRyaWlNeXNQblR1MllnenA2VVNvbEtMOHdGbktfaWd5RzdNS0pNM2FwN1g1VmFPRzhvOFgxaHI4c0lneDRaNG8wR3RDMUpUZGEyQVV4c2QzVkRiVy10NVdDSkxKcy1hVjcwM2lGYlJtVVR4YlZzZ3I4TElqOFU?oc=5",
-   "summary": "Ethereum Picks PQ-Orbit to Lead Its Izar Upgrade The Defiant",
-   "published": 1797956796,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797957096,
-   "id": "5e4553882499623a",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4d816d5b718eb85d": {
-   "title": "Swedish Prosecutors Open Rainbet Probe as Customer Deposits Top $3.5 Billion - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BUkpuSTZTOHl4XzBUNVBaWmVIV0h5YnA1UzRKNmFtUkJuU21JaDlFa0ExTnNjZmVOVS1WSTFxOVJERGhXRUNfVTR3b0t3MGlGWk41RA?oc=5",
-   "summary": "Swedish Prosecutors Open Rainbet Probe as Customer Deposits Top $3.5 Billion bloomingbit",
-   "published": 1797956558,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797957096,
-   "id": "4d816d5b718eb85d",
-   "score": -0.635,
-   "words": [
-    "probe"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d77a6eafee038b12": {
-   "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could 'spark a liquidity crisis' - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkZWTnR2YnRKbWxOUFFTVnp5UnZWSVJzZ1F6R0RUbHJMYUVmVjU1TDByM3BvSnQ2VExCeUF6R2ZWWFpwelNVcmtYdHktelVaTS02VTBET0NKaFQ5SjI5RWQxVHFMa2JHMnF6d2xrb2lJM0ZtR09Qc2IybXF6M011bG4tMkhzV0kyY09FbFZhOVROcnM0SFN2QmxPNzVRZUxtd3pFZHdUckpGWjhZWHM0NDBlWXNrZkhqMmNVbTF2d1BCUXNCLTBPV0x0YjBJd0RCd2Rlc3Y3VQ?oc=5",
-   "summary": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could 'spark a liquidity crisis' The Block",
-   "published": 1797956580,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797957096,
-   "id": "d77a6eafee038b12",
-   "score": -0.995,
-   "words": [
-    "crackdown",
-    "sues",
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "87ed277359a43fc8": {
-   "title": "Prediction: A $5,000 Investment in Nvidia Will Be Worth This Much By the End of 2027. (But There’s 1 Caveat). - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbi04QjZJZXF1anBkdEpQYkUyMXV3SXhoTnNJWWlnNWoyVFZ1ckNmdmRFYUhjUC1qbWtaYkhacUVPUTNfRmo5ZFdkbWZUZDFxNS00dHlDbTBEYU5hMkxoVUZiRDRnYXhuTnRFenAzdHNQS2J6b3VJOVZIZUgyek1MeVVlNUdsbjVURjh1dUJyT2YwZTluZnpVak1HM25aeW40?oc=5",
-   "summary": "Prediction: A $5,000 Investment in Nvidia Will Be Worth This Much By the End of 2027. (But There’s 1 Caveat). Yahoo Finance",
-   "published": 1797956701,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797957096,
-   "id": "87ed277359a43fc8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e72933abd65e9475": {
-   "title": "Fed rate hikes and AI: investors' biggest fear for 2027 - Citywire",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaXVmOHctd3dHNVRwVTgtVFRnY1luNGNuUkFyc25VZWVTOFVuQU9NakVlWDF6c0ozNU04eFM0Tkg3amlfeUpqTUVlYmNkc2NMUVlWTkxILTZNOE13dUdOdWo5dDQzRXYxbWhreUJsZmxQWFhCbWNEUl9YODdjZjNJdS13cFpHR1U2MHJmdWdlcWZGZkhKem9UZWZnSGRUQQ?oc=5",
-   "summary": "Fed rate hikes and AI: investors' biggest fear for 2027 Citywire",
-   "published": 1797956989,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797957096,
-   "id": "e72933abd65e9475",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "80688e0a6e88ee84": {
-   "title": "Coinbase, BNY, Kraken Join Ethereum Post-Quantum Alliance - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjllWlRmQVFSMWJwMDRVNG9LNUM0VWctMDhBTFQtRTRfMklMOG9tRUhUQUNCNzZmUTFQeEJ4SGxNQkNWWWpIaV9Mc1FTSDJQaExLWEZrTmVZemdiSTU4VkhmSDdDdS1aMDRoMVNYUF9aN1p4ckRZc3pXdEVCc3dyRlpvYVhHM1NwM3kwSUdmbmNVT1NtWHI0NGtNRzItX1NtYU9JNFdCZ3J2dmdRNm00VUZpNGQ?oc=5",
-   "summary": "Coinbase, BNY, Kraken Join Ethereum Post-Quantum Alliance CoinMarketCap",
-   "published": 1797957000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797957667,
-   "id": "80688e0a6e88ee84",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "36c6875b647c6324": {
    "title": "Solana Foundation, Sovico Group to Examine Tokenizing Vietnamese Assets - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FdUpZOGkxeTV6am91QnJEWE96eVJxbG9xZDQzdXJVX1ZYb3FyYThqR0cxUUs5YTZiNnZadTFDMUlHUGdBWVM2eHdGdVpwdzBFMWxhUWE4UmdFODI0ZjN2MVloZFgzU3YzN3U3cFYxdWtPRG1NeUE?oc=5",
@@ -253,25 +36,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6dc241d11b61c000": {
-   "title": "CFTC Sues California in Fight Over Kalshi’s Sports Event Contracts - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaWlYZE1GZXpnVjRRazVjQnpETkJscEMxUjdkLWtEZC1YNDN0V29kNEFxTldRU2l4UkJXVWdjdmwwQzYzQmh6cmpZSzU2R0NMcnRuSDNiaGJjVC1ZeUVoR28yLXprV1NGbGFYNDZ3Q3BGbEpoNDhyNUY5bjNSekc1NjVnUHlBbmJhS09VaGxWV2ZXTHVhaXFpMUV3ZmlRVXlzbkdHUURHcw?oc=5",
-   "summary": "CFTC Sues California in Fight Over Kalshi’s Sports Event Contracts The Crypto Times",
-   "published": 1797956931,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797957667,
-   "id": "6dc241d11b61c000",
-   "score": -0.809,
-   "words": [
-    "sues"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "06dd0745c65b0765": {
    "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
    "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
@@ -286,42 +50,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bdd9e61e7222410e": {
-   "title": "Bybit Pay Introduces Crypto Bill Payments in Selected LATAM Markets",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets-5100645",
-   "summary": "",
-   "published": 1797956913,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1797958280,
-   "id": "bdd9e61e7222410e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "553247f0abc42967": {
-   "title": "The Right Time to Retire Your Ethereum Key? - Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlJkQ2hvT3o3QnNERXNlV3RPUkZ4T3h2cW9XcUw4dDFPdERTWnlNbnZTZFFzd1J1VnpHeVplTmRXMG5NTGNHRnFBTWpvUmMwS3BVODFjUzVCUDY3Nk5nU0ZEb2ViZi1WN1libHV5S2RFVC1OS2k5d2RDTzJPOWFZa2dxdXJOSjhXc3EzcG93?oc=5",
-   "summary": "The Right Time to Retire Your Ethereum Key? Yahoo Tech",
-   "published": 1797957052,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797958280,
-   "id": "553247f0abc42967",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -399,25 +127,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cfea0c021462b8df": {
-   "title": "Does Bitcoin’s Next Halving Still Have the Power to Drive a Bull Market? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMXdYTndMMVJxMGlHS1g1cGxOQWZSSGZYRFBJX0ktcmhEQno1YWVXcUE4TkdFWEViTFJvZ1RCX2RxWU9FQXQ5Zy02Y3BoM1VKa0o3ZW9IMlFxcjNoVktfU19ISjVGNUMyT2hCY1RaZEl1cmNLb3Frb1pESUVtazZHZklEanVZODZnV1VlT2FFMEd4dGdEYTBjazI5U3p4UHBpdnRvV2U5MHVHWnFyalo1c1hPOV9ETkRPZ2xlX1pCWUFOMlF6V2NfQW9HNzFJUDRkcjZZdGd2d0VsS1BpSU5iZkhrN1VISXZNR3NZ?oc=5",
-   "summary": "Does Bitcoin’s Next Halving Still Have the Power to Drive a Bull Market? The Globe and Mail",
-   "published": 1797956916,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797958917,
-   "id": "cfea0c021462b8df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1305,26 +1014,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c4a684b8fb7bd428": {
-   "title": "What Is Cheese Tiger Crypto? Ethereum vs. Solana CHEESE Tokens Explained - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVnVLU2p2ZktyRWlRZFVaNGU5TkV3ZXRTTnNhaWtJRGl6dGg1XzlUOHR3TDRlcWYyR3N1TnRjd1YyYUozS0FxTXZ3OXdoNi14WENCQ1NpTWV6WjF1aVVJRi0xaEZYSk1pTlJnVzlLOW9OR2h5S1ZYV0d5VXcxWGFYSzFNbjRIY2tDNUFBdEhJZTVuRVBZam9pQXJwX0NvNW5wcjNNUDZqczVCQXhKVWR6S0V5Q1ppYkVZN3dFOXlUaTJlVFJuQWJR?oc=5",
-   "summary": "What Is Cheese Tiger Crypto? Ethereum vs. Solana CHEESE Tokens Explained WEEX",
-   "published": 1797957011,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797962496,
-   "id": "c4a684b8fb7bd428",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3dbce3773eee3cbe": {
    "title": "Jensen Huang says his ouster felt like getting 'hit by a bus' — and Nvidia now has an emergency succession plan - Business Insider",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEFteUV5Nl85SUc1SUJnOE55bVNXY3FTeng2alVBLXFJaGNIZjVPUktNQTc5djBuak56WUNWZk1YOG9FdmVZZ2I4LXFTVDVhN1ZWZ1p1UGZVUlJQcnlDeTN3NE9XMnNoVmlMbjgzNVpTSHktQzRtTjU5d3o5YlpfWW5US1BjR3VGTUhrV1kzYm8wclBNNVZmVEt2dHA?oc=5",
@@ -1692,23 +1381,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "344d7a38f195e541": {
-   "title": "Weekend Traditional Asset Futures Volume on Crypto Exchanges Rose 86% in November - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObTJROU5RclItTDVoTEIxdWJFYXZZX2RhLUpKYUl4RVVmSFhfektEaEt3QkhxVWMzQklzSTRlR081RWUyaHE2am9IWnRiekllX0VubUI0Ymg5RFFXaUk5aExpbklmRk5WQ0htTnduVjNRUmxtai1oeEx2RWYzNFVYZ09BVnhFRVJDX0lJcy11d1lWakdUd2NxLVM1Q0F3Rnl1V3ZJSnRFM0F2b2RsYUU1RjcyVElMamxzT1ZB?oc=5",
-   "summary": "Weekend Traditional Asset Futures Volume on Crypto Exchanges Rose 86% in November Koin Bülteni",
-   "published": 1797956872,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797963489,
-   "id": "344d7a38f195e541",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -2830,25 +2502,6 @@
    "words": [
     "falls",
     "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9359f0ef0d2c058b": {
-   "title": "Federal Reserve to deliver more tightening in first half of 2027 - Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yZURTT1hmbzFibEFDeGlGdjVhQ0x4cDhxV2JSYzlWM0dHSDFtc0p6Sl9aNG40QzE5N29QLVJocGdZaTZYRHA2UnBMREV2dXFESENzaWpMa0tVUHBVYTJJMy1hLXhhQUFXSzNIdE9vSGE?oc=5",
-   "summary": "Federal Reserve to deliver more tightening in first half of 2027 Financial Times",
-   "published": 1797957001,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797968471,
-   "id": "9359f0ef0d2c058b",
-   "score": 0.422,
-   "words": [
-    "reserve"
    ],
    "coins": [],
    "macro": false,
@@ -7895,25 +7548,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "72e078a533ec7b86": {
-   "title": "why dogecoin ETF failed despite other crypto funds - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS1daSmZTZTJzd25nbGQ1VnlxeGdzd2x4LWYxM2d0MnAxWlk5VVpoOVJUdEUyU3dQV0l2ZU52Y0FwUC1id0h2cDN0NFV6eXZrOGVVbER0Q3pfS284T0FYS1FxTzZQWm1QVUNqTGYybHlvMmE0aUxyRHU4TFdsdmpweVFITlBPRlVWNkE?oc=5",
-   "summary": "why dogecoin ETF failed despite other crypto funds Startup Fortune",
-   "published": 1797956873,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797987059,
-   "id": "72e078a533ec7b86",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ce2d13c25a48f7ce": {
    "title": "Stripe is moving its stablecoin business into a bank with rules on who can cash out - CryptoSlate",
@@ -14928,25 +14562,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "13eb83854b81e169": {
-   "title": "Ripple Price Today, Historical Data & Market Cap - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrdGlReC1rWEtGWm1lYjdGODYzb0xoQ2J2ZE12eW1XZE1PWGxuT21aRkZNZG9ubkk0QWpVcE1WQVdlXzJia3hSTTFPMVN1eUNINlptZURWWmhxRzBu?oc=5",
-   "summary": "Ripple Price Today, Historical Data & Market Cap Bleap",
-   "published": 1797956760,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798017070,
-   "id": "13eb83854b81e169",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2cc391d88e515bcc": {
    "title": "1 BACK to BNB - Crypto is back to Binance Coin Live Exchange Rate - Bleap",
@@ -29547,7 +29162,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5c3e4bc48a34fd9c": {
    "title": "SpaceX Will Fuel Most Of Nvidia's Growth In 2027 - Investor's Business Daily",
@@ -34616,7 +34231,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a7b00d4fa5e17807": {
    "title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print - Bloomberg.com",
@@ -50304,7 +49919,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "daf8d6cbc36c0eac": {
    "title": "Tron Inc. Stock Token Goes Live on Poloniex; Withdrawals Dec 25 - CoinGabbar",
@@ -54684,7 +54299,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a92e17acb10505fd": {
    "title": "ADA climbs higher as buyer support drives intraday upside - Traders Union",
@@ -54864,7 +54479,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6d8fcb5c63cf6fd7": {
    "title": "What's driving Dogecoin gains? - FXStreet",
@@ -55537,7 +55152,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "56f983669278877a": {
    "title": "I’m 71 And I’m Buying A Lot Of Nvidia - Yahoo Finance",
@@ -56055,6 +55670,110 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "a187c3c354c8c318": {
+   "title": "Kamino Says $19M Called Back From Commodity Loans",
+   "link": "https://thedefiant.io/news/defi/kamino-says-19m-called-back-from-commodity-loans",
+   "summary": "Kamino expects repayment by mid-to-late February. The vault processes queued withdrawals in order as funds become available.",
+   "published": 1798129360,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798129885,
+   "id": "a187c3c354c8c318",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "843fac16a47e36b6": {
+   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iV25tdjlPemRJLWQ2dXVIbmoyMk94eHNKZGxXbWNxOHFwd0Q5NGliRy1VQk44bDJTY21tVnhMWmRzTmVpdTVhQ3U5dS1LNGpiLXc?oc=5",
+   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798061760,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798129885,
+   "id": "843fac16a47e36b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "233df7b8c01ffe91": {
+   "title": "Convert 1 USD (United States Dollar) to ADA (Cardano) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAySzZjNWxHcGxGZjRneTBkb3hRaUdPR0NBekZoT09naldtSmxENm9BX1ItZ0hPWGtDN1JVR245VVByTXhyMi0yX1NWVU5JbTI3MTBMcHk0eEdQQQ?oc=5",
+   "summary": "Convert 1 USD (United States Dollar) to ADA (Cardano) Bybit",
+   "published": 1798070400,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798129885,
+   "id": "233df7b8c01ffe91",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "cd9df263fedb62f6": {
+   "title": "UK Crypto Users May Face Trading, Withdrawal Curbs if Tax Data Isn’t Filed by Dec. 31 - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vRGl5NHNHY0ZKdHZvN29jMjdDWG9TR2twQk15OVFmR2ZBX2Vpb09sTkJ2Ym9IemNZZnFPUTRyVjMzZkhfUmFuNnVXTEU4OTdESTBXOA?oc=5",
+   "summary": "UK Crypto Users May Face Trading, Withdrawal Curbs if Tax Data Isn’t Filed by Dec. 31 bloomingbit",
+   "published": 1798129397,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798129885,
+   "id": "cd9df263fedb62f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e72aa780c726ef1b": {
+   "title": "I’m 71 And I’m Buying A Lot Of Nvidia - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXZmOFBBWEFONEVubGJYQVhsbUlDYU82ZFEzYVFuQ0NBclBjbWNMZ3pDZDlweU92cnB6MHdJZkdUUjJIcFZNaFBWQ2tPRXRyMW9ha2FzTEVpXzBDemdRcExHTkZ6MXZBXzZyWXdGWm5Tb3BSUWVJZE9fRDZwMWpuSC1EaFlpZTZ4SDBsWkpFdHI4U1pnNTV3ZmlweWttb0VscV83VXdhc1ZtQ0FJOVhVaU5SczNqY0JvR0RnWQ?oc=5",
+   "summary": "I’m 71 And I’m Buying A Lot Of Nvidia The Globe and Mail",
+   "published": 1798128079,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798129885,
+   "id": "e72aa780c726ef1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b422ef083ef9f9f": {
+   "title": "Michael Burry is betting on this top chip stock as he sees Nvidia’s reign fading - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdzcyLU5hc05BTVVucGVkOW5tZlBhTTMtUkpXSjdldWtfNzhwS0JqVm94X2liaXBnVG5Vb0lKOEpBS3h0STU5YURDVXFvN3VaUlJwZW5TNWtiQTE5V0lndG9KN2tTQXVNYjNnV0JuUGRWVnBOenJ6UXppeHNCYXNubE9TQ0hYLTV2aTUwMU9hdldvUlU?oc=5",
+   "summary": "Michael Burry is betting on this top chip stock as he sees Nvidia’s reign fading Business Insider",
+   "published": 1798129380,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798129885,
+   "id": "4b422ef083ef9f9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
