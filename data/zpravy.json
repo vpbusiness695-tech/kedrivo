@@ -1,105 +1,5 @@
 {
  "articles": {
-  "c8fb0ed6f6c42a42": {
-   "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
-   "link": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
-   "summary": "Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027. This post Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin first appeared on Bitcoin Magazine and is w",
-   "published": 1797978600,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797978687,
-   "id": "c8fb0ed6f6c42a42",
-   "score": -0.501,
-   "words": [
-    "stolen"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0315b7cf339d6f21": {
-   "title": "Flare’s 148 million XRP vault reveals why backing and liquidity are different",
-   "link": "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different/",
-   "summary": "The Core Vault held 17.94 million XRP in its wallet on Dec. 22, and the two redemption routes set different conditions for payouts. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797979249,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797979275,
-   "id": "0315b7cf339d6f21",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a13797d1f2a557a4": {
-   "title": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlJHcG82QWltMjkwX2EyZVdWVXpITWFWWlkxd1FoVjYxV0JmNkF3TzZvaEx0QTlmc2NVaGhlWEZuME9QVk5Na1l2RHBzQ1o3Qmx5Q1RFNnMwYkhySWdjdUdxNTVZVk1IYjItLTZFQmVPZVBoMmkwZTlsWXM4c3kxVGpfUmhaY0E2MVVBXy1TZVdURkhfR0Z6NmZMbW52bU91eGw1NFJNZUU0Wm9FRS1rWE5GaHRnaFU?oc=5",
-   "summary": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? Forex.com",
-   "published": 1797978768,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797979275,
-   "id": "a13797d1f2a557a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "3050b1224cb6dd1f": {
-   "title": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXVpOHQwT1VkU3BzaWFMOVE5VFNQUkVTcjFjamY2VEdsYU9Xa2RPMDZtT2s2bTdZVEJta3N0dm4xbERxR3dIaDFCbHBHWkJBZlM3Qjd2RkR3Qk1jMWpMR3Y5QklwSUF5S1p0X2dpcjNaLTN4eWt1QjBQOTRiaGl2T3dTSHN4QjR2b2NMUFZGcWs2X0hHSFV4Tw?oc=5",
-   "summary": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds Coinpaper",
-   "published": 1797978980,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797979275,
-   "id": "3050b1224cb6dd1f",
-   "score": 0.96,
-   "words": [
-    "rebounds",
-    "surges"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b728e9c09329e259": {
-   "title": "Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanhMcnRmUEdtU3Frb0J3QVJucXdwT2l3NVhRTUNNV2EwNXVpM1NtQVNwdGdDS09oMWFmdVBWUjF2Q0RWRFk2anRGaXZLbi1md2Q5LXl6RXVuRVh0dUh2T01SWnR1T3Bwd25QdW02SmJ5TzdPVHVkck5OblVaNmFhN1hhMFh5OWpLNzhnUmUxVVR6cW9mMDFudlNBNzh1eEoxU3o5NXJhUTBwOWJXQmJtMUs0OE0zelZVaHVaWkpXX3JiSVNSY1pyRVZqaGpnSEMt?oc=5",
-   "summary": "Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets TradingView",
-   "published": 1797978603,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797979275,
-   "id": "b728e9c09329e259",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "fb4662f351c780a7": {
    "title": "Zcash rallies 15% as Anthropic research puts quantum-resistant crypto in focus",
    "link": "https://www.investing.com/news/cryptocurrency-news/zcash-rallies-15-as-anthropic-research-puts-quantumresistant-crypto-in-focus-5101378",
@@ -118,65 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "95812f40d34c6d95": {
-   "title": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5",
-   "summary": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research Bitcoin News",
-   "published": 1797979203,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797979861,
-   "id": "95812f40d34c6d95",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ca8e4a74b32289da": {
-   "title": "Solana Price Prediction 2027: SOL Targets Quantum Resistance by February - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONzVxTmluVVo0eVZLMmtESVRmUXk0OXpfdExXNGhWY0FLZ0hYR2dJcmNCLWtvMERYNFdWODFkdDlvTFVWQUhuRXltaGg5M2tBVEhBTUwwVkpvTE5nSTNqMVNNSklpRmFZLXdjZlpkR1hqbF9wYzV5M0pnYnNvRUNHVVF4ZzhxVU9aUm9kUVR4YmFNVDl6WnBrcER0T2ViV2NG?oc=5",
-   "summary": "Solana Price Prediction 2027: SOL Targets Quantum Resistance by February Coinpaper",
-   "published": 1797979250,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797979861,
-   "id": "ca8e4a74b32289da",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e62bd66bd03ad326": {
-   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHp4ZXg1M0sxZjhxVFdNZzNsTHBuUTlSZGhWQjVhdW1RdENmSE9nZ2Q4UnkyMGduc3NpYXVEeVY0SVhxMVRDUDNvLUl1QXJoem9TZ0VSRGVTenkxQnd0MFJmaFFVV1RFWjB4dy1rOEM4SHZNTktnUnZYdFFsZ2VPLVZOcl9Galh3Qk82M0hrS2ZkMVFUbmhzdEo3N1llQlB3V0hucWcyQS1pZlZqOHlENjRDQ2llVjNpNEhj?oc=5",
-   "summary": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules Nasdaq",
-   "published": 1797979200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797979861,
-   "id": "e62bd66bd03ad326",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "76a1533ddfbebc10": {
    "title": "Bitcoin Tops Its Recent Range at $49,500 as Ether Rallies",
@@ -331,23 +172,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5c2a14844c8c1f1e": {
-   "title": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSTlabHNUalhLYlMzNjcxXzV2VjllTTdPRnoyS3IxWEN2Q2VBM2RSeGQxTGlNbUtaTmsxXzJJZXNEd3h6WTl5eTVXVTN1aXZBZm9ZTElmWGp0amdGeG5uZ3A3UFlsMGlFTWFVM2xqSW9UWXY2Q016cjR1Q0dqZkp4dWh5OEZRTWtwX0drRk5WR0ZBUkpoaEE?oc=5",
-   "summary": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk AOL.com",
-   "published": 1797978615,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797980511,
-   "id": "5c2a14844c8c1f1e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "bd12fa3a5243d303": {
    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -398,28 +222,6 @@
    "score": 0.635,
    "words": [
     "jumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "112b723b88f8cbaf": {
-   "title": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTk1MVXhOVGdLODlsbVNYb21GQUNPYVBUeGJXd1c3Z3dyUEtDdURfSmxBQnpkUkZvX1JDOU1tWlhsRW5wWHoxeU9pUGwtVl90bWJmUVJVVi1BWHo0a052dFR3S0FJVVpmSG5Cd1ZBTFBBbEhoYjlMU0RraXNWMzBzRTUtdVJfc0lXaTk2cV9XX2VLLW5RUHZjMUtMSy1QZ24ySlpFMlQyc3ZyVXUyanJpWFRkSC0zcDdzZWkzbGgxREM?oc=5",
-   "summary": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research Investing.com",
-   "published": 1797979012,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797981067,
-   "id": "112b723b88f8cbaf",
-   "score": 0.947,
-   "words": [
-    "jumps",
-    "rally"
    ],
    "coins": [
     "BTC"
@@ -571,25 +373,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "504aaca8008695ec": {
-   "title": "Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets (GLD:NYSEARCA) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlM4NVF4My1QeVVyODZheTA0bi16bTgxZ3pYRnlWVnJ0ZEt6Qk5LbzlPbUk5bUZaWmZQNm9vVGlYTlZwek1GSW5PWERjbnVBMmxJS2JzWnotTE9BblBsSW5KUjRNcDNBSUtRM2VHckhab3RfMVRtWmViUTRGRFduX2tWeERvY1lIQVI5NWV2eldPWnpzTG4tUjRiTEpWS3NPMU14Um01NXNiVjQxRVE?oc=5",
-   "summary": "Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets (GLD:NYSEARCA) Seeking Alpha",
-   "published": 1797978603,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797981583,
-   "id": "504aaca8008695ec",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
   },
   "bc0df588d32af7b2": {
    "title": "Paribu Halts Withdrawals After Hot Wallet Incident",
@@ -911,48 +694,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6595665e8b462bfc": {
-   "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
-   "link": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
-   "summary": "▶ Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon first appeared on Bitcoin Magazine and is written by Patrick G",
-   "published": 1797978634,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1797985285,
-   "id": "6595665e8b462bfc",
-   "score": 0.987,
-   "words": [
-    "all-time high"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "a22f01130fa4c06f": {
-   "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High On The Horizon - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZHBZV291OWYxcHZHcmUxb1Jmc3RrbTJHU3hNRXB3aHNLa0FKUTdJOVlzVHNNZkVXTU1VRWdxYzFoeWhPTWk4eFpCcmh3OGxFTkFfbE1UQWRxa1ZKUEp2M2lXb2tYc2lhNGlUYWJTVm1ZTnhqVkNJU2tHTUVWNGloQjRLR3lhalhKb3ZObGZxZ2I4YlRYRXpQdlZXbW5lV19uUEJSSFRDUHV0T3M?oc=5",
-   "summary": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High On The Horizon Bitcoin Magazine",
-   "published": 1797978634,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797985285,
-   "id": "a22f01130fa4c06f",
-   "score": 0.905,
-   "words": [
-    "all-time high"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "eb2c3772a9890894": {
    "title": "[Today’s Key Economic and Crypto Events] US November PCE Price Index, Final Q3 GDP Due - bloomingbit",
@@ -1641,23 +1382,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b7da0b057c114cc9": {
-   "title": "Interest rates in 2027: Why short-term bonds look like a savvy bet - Finimize",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlkzdkFhd3lDNFBQWmpLVnV6NHdQZkF4Q2VicUx3V2JSbC1vQ3lGNHYzZVBqVm9DN1I1dENPaHFHZDlSNHVVMkpLeVRxVmc5MWJLWU9hb2g5U3BzanJPbGVXSHpfOGE4akxCNDJIVzhEbzg0V1FUM1JLLU5VWktkS0RvQl8zVl9kWlVuMF9pLVU1UUY3V0VpejJ6SHl5cUhvU2d2c1NUWEJidw?oc=5",
-   "summary": "Interest rates in 2027: Why short-term bonds look like a savvy bet Finimize",
-   "published": 1797978775,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797989481,
-   "id": "b7da0b057c114cc9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e10da9642e85b92d": {
    "title": "Rabobank sees Fed rates peaking at 4.50% in March 2027 - JournalArta",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1RSU3RHNW9INDUtZl9mTEdyN1R3X3Q5LUpnbURSU0xoWElhQWVzM3ljWkZXSzRjSWM2YWVOLXJRazJRMS1lUm9LTlNwcjBnbXFJZXVWUGpzV3RpT0tYenI1c0MyS1NaekdhVnlKWWFwSWtjYlZZbUt1YmUza1kxbnZfcHRnOFNpc2pUVDg3VFd5TWxsc2Nv?oc=5",
@@ -1923,26 +1647,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "833ad10875b63c35": {
-   "title": "Blackrock, Vaneck and Wellington Earn AAA Ratings for Solana Funds - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEtIclpNODlOZVBpMnF5bmRkWmUzWlZzYkFUYkZWQ2x4S3hiYldSOWFHRkdxV3lMOUVjaDMtSE45WGp2T196Z21UMW8ySEJ2YjlRdjRvZElaV212ZUp2WlJoMFVxR1Z3LUs0QUx5N21Ua3F1OGwwcmJnMW5RME40SllGSktzOXUtQ3hNX2lkMFBaZUpXMERB?oc=5",
-   "summary": "Blackrock, Vaneck and Wellington Earn AAA Ratings for Solana Funds Bitcoin News",
-   "published": 1797978600,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797990674,
-   "id": "833ad10875b63c35",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "86c256c88cd2292c": {
    "title": "Eleven Solana tokenized funds received independ... - Pluang",
@@ -2716,26 +2420,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "de6dca89a4b7286e": {
-   "title": "Sell Avalanche (AVAX): Cash Out to Bank or Card - Bitcoin.com",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zZE9lVVpMaTRTRFZyTGNJQWZLbFF6R2YtTkVvZjNKSXltV2pqdGRnenpzSkVfYUtQWlo1LXFlSmlYN0tHT0lZOEJR?oc=5",
-   "summary": "Sell Avalanche (AVAX): Cash Out to Bank or Card Bitcoin.com",
-   "published": 1797978613,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797995469,
-   "id": "de6dca89a4b7286e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "df16f0e7bf044a54": {
    "title": "US Justice Department Seizes 48 Domains Linked to Alleged Crypto Ponzi Network - Crypto Economy",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQclRVRzZndzJlVXp3NDZ6UnZZZ08yd3o1Wm1ielBNQUNOQjRiSUIxZE9uWlBJd2xORmpMdHFlaWo4UUJYbm5GeEJPajgzTUo3b1RyVG16dF9iQXpLNDR4MEN2c3dlYVJJWWJtR0JBbzlha25KZTFEOGQ2N3ZMMkM5OUtUaG1FRFZoQ1RzR1NNMHJGR2hYRFE?oc=5",
@@ -2895,25 +2579,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4aa5c4109b673f64": {
-   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTM4S1NFR3FQSzVKVmgwamUxanJjS291c0Fscy1PTlU2ZlRFVUFmMVFsdXg3QnltaXJfcG1VWHVzeWc5WW1ZY0pqaFJEcTR0MW5pQ0pxVDNlMzZpc3Y4QjNGNnR2UUphdkpIeEVIOWtZZy11aVVyVGg5TzRZV2RVSi16NHRoXzhUdENtUW03N1EwaVp3?oc=5",
-   "summary": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules Yahoo Finance",
-   "published": 1797979202,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797996688,
-   "id": "4aa5c4109b673f64",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "8a7b3b8e3ff9a9b1": {
    "title": "Peter Schiff Says Strategy Should Sell Its Bitcoin And Become An ETF To 'Avoid Bankruptcy' – Saylor Is Buying Back Preferred Shares - Yahoo Finance",
@@ -4475,25 +4140,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cae6772ba030ff5e": {
-   "title": "Sell XLM (Stellar): Cash Out to a Bank or Card - Bitcoin.com",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ySTBFQThwY0E1R3liNEoyTXRVQmNmN1JDdERwYkl1Z1k2dGpWQU11Z0FPU1NFTGNqVWZQV3hJcFdhdDBMRVptTg?oc=5",
-   "summary": "Sell XLM (Stellar): Cash Out to a Bank or Card Bitcoin.com",
-   "published": 1797978613,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798005069,
-   "id": "cae6772ba030ff5e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1df22492c6c0fd56": {
    "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
@@ -5564,23 +5210,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "510f81abe1fbf880": {
-   "title": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk - AOL.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHRJSWRJR21ZaTlwSnFpdGNCbVNaaUtOQ3JpSzVROXV2aXBuMzZnbU1FWDJEeU1UX3N0b2tTM0dKdzRQTEhJUlNfUk13WFFVMnBlc3Z3YWhLSDdiczVkdzh5Vm1JdXZZLTI3aVVkcDdrNmJpUlZlblFKMFI1M2pzXzRvWUR1dUJ1S3BLUTlfMzlIc2d6UkdUUg?oc=5",
-   "summary": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk AOL.co.uk",
-   "published": 1797978615,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798009870,
-   "id": "510f81abe1fbf880",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "a3832c3a7ede1c7a": {
    "title": "Crypto Regulations: Russia Approves Criminal Penalties for Illegal Mining - The Market Periodical",
@@ -24843,23 +24472,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "505b413a3ab19f1a": {
-   "title": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk - AOL.ca",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWi1DdEQ0aVlrcUxoYlg5REtWQXFONTFzWjJuM21oZjcwX3BpMW1QNlJIWnFKN216b3FNc3I1WVZyTURvYzJna1hzZDZMQk1aY0JPYlZEOGdFUVFfdDBYV0kzdVREWkg0ZkEzTFhwZndNUnRiLUNPMWw4cThnbWttUDVVbjRIVDN4NTQ1R0JGcEV5V1F5?oc=5",
-   "summary": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk AOL.ca",
-   "published": 1797978615,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798053062,
-   "id": "505b413a3ab19f1a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "1a2223a8c3cb1da6": {
    "title": "Ukraine Crypto Regulation Enforces Taxes and Oversight in 2027 - The Cryptonomist",
@@ -55176,6 +54788,42 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d723d03bc2d2495": {
+   "title": "How Ethereum Control Will Impact Bitmine Immersion Technologies (BMNR) Investors - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlNOZEtGNGFNd1BuME5fQW1icGUwSW0weXVQM2JWdkJEVWMxcG1pU21ZOU5GN0djVnJ6SDNtMDBkTUwyYTM2aWtFaTBjQ3VvUmZsa0RpaS1WcEtlb2ZkaHZSb203YU5uVUUweFp0QlRNUkU0aW9nUzVmN0xNOGNOaUotTW9rVmlQOTdUcmh6ZmZYWURsUlZOM2hSbnBTWUZ6UWxSSG9pNW9ZQQ?oc=5",
+   "summary": "How Ethereum Control Will Impact Bitmine Immersion Technologies (BMNR) Investors Yahoo Finance",
+   "published": 1798150238,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798152062,
+   "id": "7d723d03bc2d2495",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "04b540c85bc1f3e5": {
+   "title": "Ukraine Enacts Crypto Law With Most Rules Starting in July 2027 - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lS0Y5T2pTSkc3d0h4M0FkWEdlQ01ySFpZS2U4NnBVOFVJb19JdnhBNnRxemRxVmx0ZU9TelNaT1l3MGZnWU1iZ0VOTW9OczNKclA3enFodnU1MVE?oc=5",
+   "summary": "Ukraine Enacts Crypto Law With Most Rules Starting in July 2027 TOKENPOST",
+   "published": 1798150350,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798152062,
+   "id": "04b540c85bc1f3e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
