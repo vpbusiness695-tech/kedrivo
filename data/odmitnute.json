@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 769.71,
    "entry_ts": 1798134665,
-   "checked": 1798160509,
+   "checked": 1798161070,
    "reason": "„Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Unio“; sentiment AVAX +0,89 (1 zpráv za 24 h); trend: cena 5,930 $ nad 50h průměrem 5,873 $; RSI 14: 47",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "359",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.94,
-   "last_price": 5.942,
+   "unrealized": 1.98,
+   "last_price": 5.95,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -60,65 +60,6 @@
    "reject_reason": "papír: pauza po 3 ztrátách v řadě"
   },
   {
-   "id": 352,
-   "coin": "SOL",
-   "direction": "long",
-   "entry": 60.23,
-   "sl": 60.23,
-   "sl_initial": 59.545091930354225,
-   "tp1": 61.257362104468655,
-   "tp2": 61.59981613929154,
-   "tp": 61.59981613929154,
-   "qty": 25.10762156987675,
-   "qty_open": 12.553810784938374,
-   "risk_usd": 19.3,
-   "notional": 1512.23,
-   "entry_ts": 1798135870,
-   "checked": 1798160509,
-   "reason": "„XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - “; sentiment SOL +0,21 (21 zpráv za 24 h); trend: cena 60,23 $ nad 50h průměrem 59,84 $; RSI 14: 44",
-   "quality": 70,
-   "trend_ok": true,
-   "suggestion_id": "360",
-   "tp1_hit": true,
-   "partial_pnl": 12.9,
-   "unrealized": 24.99,
-   "last_price": 61.32,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: solana",
-   "news_title": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT",
-   "fees": 1.140623,
-   "slippage": 0.456249,
-   "funding": -0.003971,
-   "funding_ts": 1798156800,
-   "trailing": false,
-   "atr": 0.4566053797638471,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +2.2 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
-   "tp1_ts": 1798151040
-  },
-  {
    "id": 353,
    "coin": "BTC",
    "direction": "long",
@@ -133,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 1481.41,
    "entry_ts": 1798135870,
-   "checked": 1798160509,
+   "checked": 1798161070,
    "reason": "„T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebou“; sentiment BTC +0,19 (88 zpráv za 24 h); trend: cena 48 608 $ nad 50h průměrem 47 822 $; RSI 14: 50",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": "361",
    "tp1_hit": true,
    "partial_pnl": 12.93,
-   "unrealized": 23.53,
-   "last_price": 49406.9,
+   "unrealized": 24.1,
+   "last_price": 49444.0,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -22585,6 +22526,71 @@
    "gross_pnl": -17.29,
    "pnl": -19.3,
    "r": -1.0
+  },
+  {
+   "id": 352,
+   "coin": "SOL",
+   "direction": "long",
+   "entry": 60.23,
+   "sl": 60.23,
+   "sl_initial": 59.545091930354225,
+   "tp1": 61.257362104468655,
+   "tp2": 61.59981613929154,
+   "tp": 61.59981613929154,
+   "qty": 25.10762156987675,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1512.23,
+   "entry_ts": 1798135870,
+   "checked": 1798160509,
+   "reason": "„XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - “; sentiment SOL +0,21 (21 zpráv za 24 h); trend: cena 60,23 $ nad 50h průměrem 59,84 $; RSI 14: 44",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": "360",
+   "tp1_hit": true,
+   "partial_pnl": 12.9,
+   "unrealized": 0.0,
+   "last_price": 61.32,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT",
+   "fees": 1.527279,
+   "slippage": 0.610911,
+   "funding": -0.003971,
+   "funding_ts": 1798156800,
+   "trailing": false,
+   "atr": 0.4566053797638471,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +2.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1798151040,
+   "exit": 61.59981613929154,
+   "exit_ts": 1798161000,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 30.1,
+   "pnl": 27.97,
+   "r": 1.45
   }
  ],
  "equity": [
@@ -24738,14 +24744,14 @@
   ],
   [
    1798158075,
-   452.86
+   457.45
   ]
  ],
  "next_id": 355,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798160509,
-  452.86
+  1798161070,
+  457.45
  ]
 }
