@@ -1,124 +1,5 @@
 {
  "articles": {
-  "b115107415ddbde1": {
-   "title": "How Much XRP Do You Need to Make $100K Profit? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPREEzWFU1R052MzdBekNJYnB6RkJseTFFU2ttT1NZc3BiWWVhYy1rZUdGRVZNazUxMFNfd2ZyUWZWNXJBbjY4WHZNdVE4T3ZlelVSajJWODBIM2FkTDFQXzlhaVlQRGhKMWVZTVNXNm54TWpXM05zckM3aFBZWEgyUThn0gGCAUFVX3lxTE9EQTNYVTVHTnYzN0F6Q0licHpGQmx5MUVTa21PU1lzcGJZZWFjLWtlR0ZFVk1rNTEwU193ZnJRZlY1ckFuNjhYdk11UThPdmV6VVJqMlY4MEgzYWRMMVBfOWFpWVBEaEoxZVlNU1c2bnhNalczTnNyQzdoUFlYSDJROGc?oc=5",
-   "summary": "How Much XRP Do You Need to Make $100K Profit? Coinpedia",
-   "published": 1798009628,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798009870,
-   "id": "b115107415ddbde1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "99fdc766d5ef6794": {
-   "title": "A third-party Dogecoin bridge lost nearly $4.9 ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRUFTajlrT3VIMUs3SV9nbFd4X1IxYVU1Y3RlZzloUS1PX3pmVjkyWFpUaC1PUkliN2RtTkpFaHItSGFaNUFpNVA5NlFwZ0N5M0FYNm5IeFFZdzRielhqVUliQVl1TTFXS2NmUXlRaVFZdlVad1RxWHRmdHUwTGFPbERvNjZGekJudFVkWllsb09WaEFrUjNiOUprTGFDdw?oc=5",
-   "summary": "A third-party Dogecoin bridge lost nearly $4.9 ... Pluang",
-   "published": 1798009541,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798009870,
-   "id": "99fdc766d5ef6794",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0f2aa075297da761": {
-   "title": "Ethereum developers pick pq-orbit to headline the Izar upgrade - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjdlZ3lPcUtFQlUwbkxFZzdKN2J4a2daQV82cElTRFhxRUxQN1RsMGpyV29tbmZMZnRGbDFoR0RuUVNJSUwyVEZuSGVHM0pZd0V0LWN5SWdobEJzSV9SYmdVelcwTjI4OEdvdnB3SHhqSTNSdHVxc2JzVTQybnV5eXZVN3RvVFhabnVzOEVqaHRfVGc?oc=5",
-   "summary": "Ethereum developers pick pq-orbit to headline the Izar upgrade PrimeXBT",
-   "published": 1798009348,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798010466,
-   "id": "0f2aa075297da761",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f248a1127ff7e0b4": {
-   "title": "Dogecoin says hacked third-party bridge was not an official link to Ethereum - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRVhHejVuY3JJbktrbGx4dHVfTXVNcDlCWnFiNXBTU1J0S201RnRMYU5VcEw4cEU4ZW5Tb2lrdDVPVmNxZzRpcWNsYnVRakdlU09LR2NBeVhVZUtjYUZra3FidjA3enZnaXhxamZlczhRUlJ5c2dwMXY2enRQQ1VyTXJ6UlNhc1F3amRLZU93YUNkZlZmNl94b0tNdkdxZFJQbUpZZk9R?oc=5",
-   "summary": "Dogecoin says hacked third-party bridge was not an official link to Ethereum PrimeXBT",
-   "published": 1798009347,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798010466,
-   "id": "f248a1127ff7e0b4",
-   "score": -0.954,
-   "words": [
-    "hacked"
-   ],
-   "coins": [
-    "ETH",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "7894c65f94405c96": {
-   "title": "How Much XRP Do You Need to Make $100K Profit? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Vd0pOa3F2MUJORE9yMDYycjVyM0hxUy1BV3JwdFBwS2VCMmc1Q290VmJKS1Y1eUJmSXVLQ0N2OWFVejIwVTlVRGs1ZkVtb2h0Snk5V0FENHNWcjYwWGtIa3lzdFZXU2k0b0NDYjhYY2I1eFdDSW0xSm81cGXSAYIBQVVfeXFMT0RBM1hVNUdOdjM3QXpDSWJwekZCbHkxRVNrbU9TWXNwYlllYWMta2VHRkVWTWs1MTBTX3dmclFmVjVyQW42OFh2TXVROE92ZXpVUmoyVjgwSDNhZEwxUF85YWlZUERoSjFlWU1TVzZueE1qVzNOc3JDN2hQWVhIMlE4Zw?oc=5",
-   "summary": "How Much XRP Do You Need to Make $100K Profit? Coinpedia",
-   "published": 1798009585,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798010466,
-   "id": "7894c65f94405c96",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f0bb87d1960070ac": {
-   "title": "Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance flows improve but leverage is still being unwound - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVlwZ084eng1SEZoZ3phWE4xdmxLLUZOM2tBMERITXJDTmxpbkRldW5vdjVSck9CNDF0MnVETTh0UThpSTh0MEV6dHpVdUQ3OUktU1dVc0V2bHVZUXEzLUlRT2wtRW9XS0V6Y09VLVVYeFA1TmRDWDdXYmZ5cnhiY01xc05RU0tmeXlvbmhNcEdBRVh0NXNSYUN3?oc=5",
-   "summary": "Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance flows improve but leverage is still being unwound blockchain.news",
-   "published": 1798009800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798010466,
-   "id": "f0bb87d1960070ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c6d91d74a585add7": {
    "title": "Bitcoin Pulls Back After Anthropic Research Sparks Rally - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEtkMFVlVUtYYjJxQU1iTmVQRGJUYXZDU3Z0ek43M0Z3TWpHOUt2NnZIY2h3YzhfX0FOeHA4NjNNVFNrckIxOUFzZl9Sc1lUSG4ycGIySkJPdlVHaXY2LVhfSklWajVfRVlUZzJtczc4VDZlcXNnYU95aTM0eFcyY0FNWF9DdFNtRmV4RG1NTVJpdHZ0X0dCWGpCeHd1QXBtZ1E?oc=5",
@@ -131,27 +12,6 @@
    "score": 0.782,
    "words": [
     "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7a6622065dafbe33": {
-   "title": "Following Bitcoin's sharp decline this year, $9 billion in options are set to expire; the liquidity vacuum during the Christmas holiday may amplify market volatility. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjBJdkdCeTdIbW95LV9zWkJsRTFLYndLUlZ0aTBkY3NwcG1TOEFoTzdRYzJCN0tRX202eU04MEt2RTdhMm9JV2h3NUU4MFV2dUsyd2hPUTlVMVVfZS1DdWFLQXNKbldyVTlFRG8xcVVOeGwydW90Wk9aRVdJbWdkbmVZRm1kSHM1NzltSHUyY2YxU2VPZDRRMlc3N0dldHNKeFE?oc=5",
-   "summary": "Following Bitcoin's sharp decline this year, $9 billion in options are set to expire; the liquidity vacuum during the Christmas holiday may amplify market volatility. Moomoo",
-   "published": 1798009677,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798011100,
-   "id": "7a6622065dafbe33",
-   "score": -0.482,
-   "words": [
-    "decline"
    ],
    "coins": [
     "BTC"
@@ -202,44 +62,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "fe86bbbb7f78d2f4": {
-   "title": "SKYAI Price Forecast: Can a 45.52% Rally Reach $0.1856? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wdUdKQ19sR2hWXzdaeGE1R1c5S3RNUExPUjJ1dnRLbjJTbGlrQXZZMUdSVm5VRnlkeGkta2hYd05YSU9oQzBJVWh5X1RPUlRucV9JVlUtYnpucGFNajlGMjBjZnlaMUx2TFFPV1R3?oc=5",
-   "summary": "SKYAI Price Forecast: Can a 45.52% Rally Reach $0.1856? CoinGabbar",
-   "published": 1798009740,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798011100,
-   "id": "fe86bbbb7f78d2f4",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "45843e22affba6dd": {
-   "title": "Cardano (ADA) Price Prediction: $0.13 Pivot Holds as Binance Positioning Stays Long, but Volume and Momentum Lag - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeHR4ZmVLaFp5dEdFc0R5X1JCOXZFVTVZc0Y3N3p3RHp0dXVRcExoVkRaTWZmRTV6Y2tFVlI2NlYxMTliazlBUGRqU0RJZ1d6VWtSWi1NR0RoXzN1Zm45ckFodUJ4d2RVZkJ2NzJZWV9EOXhGczEyOXY5SmVERVFxNmxodDk5Ymljbi1jOVp4M2ZLWWMtWEpsRmtfWm1aQQ?oc=5",
-   "summary": "Cardano (ADA) Price Prediction: $0.13 Pivot Holds as Binance Positioning Stays Long, but Volume and Momentum Lag Blockchain News",
-   "published": 1798009860,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798011100,
-   "id": "45843e22affba6dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "f64a4f7e445043ef": {
@@ -635,25 +457,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "7496139724d233ec": {
-   "title": "Tom Lee Has a New Plan for BitMine After Reaching Its 5% ETH Target - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUW5WRTZFM0R4T0xUWFdjNEhTVE41VVh4SWVQZktXYVBlRUxtUi1YWFMzazVzRTI4cVNJSDJucEs5NG5za2VYME45WmNMeGtZeGVRRXBtV1ZsT2tGUHJuLWY1Zy1qbTZXSm1LSURENkdjaUpZR2F0OUEtOWNzX1ZhYmJzRU9VdzJMSTMtQno4eWlseTVoS0NlUHJB0gGfAUFVX3lxTE1LeU5nZEpJSXRDT3RESnNHMzFEZFUwbF9Kbm5vclMyaXhneDN0NGxEVmdFTF84LU9haWNjd3kwMTloaU1reVBrYkthOXBnZXJGUFVPckU3TFBFb011bTI5N2Rqa29pWl95Ml9DRGt5QVhLbEZfX2Z5X0JQYURENmkwZWtQQU03Wl80Q2V1OGtzMEZmZ1RrdmNYOS1GOWRNcw?oc=5",
-   "summary": "Tom Lee Has a New Plan for BitMine After Reaching Its 5% ETH Target Coinpedia",
-   "published": 1798009515,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798013465,
-   "id": "7496139724d233ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "61aec622e7cf02d4": {
@@ -3719,27 +3522,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b47f54e96cf92c69": {
-   "title": "Company Holding 5% of ETH Could Make Up One-Tenth of Ethereum’s Decision Group - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXZxbF95MEN2dDIzNXMyVlREUVh1dUV5UVJKenhPX2RhN2FzRzF3aFNIZVhRUkN2SUJOZTktQ1ZTUHVfY1FIV0hFNGRubUFFMWd2R0lKLVdOdzNpamhPdDdVNXU3LWdqbzF3VVg5NXJ2MGl2NFp2MWJhZHd6MUJsbWh2REFuVUNacTJEWEVGcTZXQXpNWlA5YmwwZDhJM0l6aDlwbk85R1JBdjBGM1pveTVMb3NFQQ?oc=5",
-   "summary": "Company Holding 5% of ETH Could Make Up One-Tenth of Ethereum’s Decision Group Koin Bülteni",
-   "published": 1798009761,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798024273,
-   "id": "b47f54e96cf92c69",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6ae1d0661bf1c75b": {
    "title": "This Altcoin Is Listing on Bithumb: South Korea’s Latest Move - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTU9KVmRsSF9qWDZxNzJtQ0FCZ0RiR09RT3JCTElXQ0ZTX0VlUGY5UXFCVWFtQkZMMlo3OVFFOEpRQVd0QkpWcW5JXzNLYUQ3Ui1WZFdHdXhfMzhoNllsQXlzT28zYVM4cDRrcllQUWNiRzlCN3NZNmR1NUNNTGlkV1IxcFlELVhBMFdKWVFzZExPUEU4VzgtaW5VRU9RaHc?oc=5",
@@ -6626,25 +6408,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "3f7d86521f7e1d10": {
-   "title": "Ethereum to Concentrate Finality Authority in Top 1% of Validators to Counter Quantum Computing Threat - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TZU1WM1hYRGF6dTd4a1dUM19QVlJxbW9sYmE1OWl1QndIOC1jeXNSWFBXTmhKc09PQmJ1SHFKTUxjQTREa0JfV2xIdExTZk1YMzQyRGxmSUN2YlVXdVAxQ2xxTlAySlB5Qm9KMmJjOWg3bE5ud3c?oc=5",
-   "summary": "Ethereum to Concentrate Finality Authority in Top 1% of Validators to Counter Quantum Computing Threat BigGo Finance",
-   "published": 1798009500,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798031468,
-   "id": "3f7d86521f7e1d10",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "07c4ee520e7ba0c8": {
    "title": "1 ETH to PIPENV - Ethereum to Pipenv Live Exchange Rate - Bleap",
@@ -35413,7 +35176,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "50a28bd7aa9bb294": {
    "title": "Coinbase 2027 Outlook Sees ETF Demand Return After a Hard Year - CoinGabbar",
@@ -38310,7 +38073,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e978a0550f036823": {
    "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - Yahoo Finance",
@@ -40102,7 +39865,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d03fdc5c998cec2f": {
    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
@@ -45010,7 +44773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "352ebdcd8dffde5f": {
    "title": "Three Letters, One Joke, and Why Computers Need Both to Work - Burlington County Times",
@@ -50552,7 +50315,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b83d6471673450e5": {
    "title": "Good News For Nvidia Stock Investors - Yahoo Finance",
@@ -51556,7 +51319,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c99fb8f1d53cad09": {
    "title": "XRP Ledger clears quantum-safe upgrade tests – What’s ahead? - AMBCrypto",
@@ -51915,7 +51678,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cbc6c1fed4f229d4": {
    "title": "XRP and Solana spot ETFs drew net inflows of $4... - Pluang",
@@ -52096,7 +51859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "dddebc59577b1064": {
    "title": "1 FCR to BNB - Federal Crypto Reserve to Binance Coin Live Exchange Rate - Bleap",
@@ -52117,7 +51880,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1271cf01a2d23c1e": {
    "title": "Convert 50 ZAR (South African Rand) to BNB (Binance Coin) - Bybit",
@@ -52891,6 +52654,165 @@
    "id": "26004a3b5eedeec6",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc854656d16d7b11": {
+   "title": "Ethereum ETH - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnUHlLZ1M2dV8zR0psT21nOS1MNVdEcUtINEpQdDBXN3ZEV2lDT2R0dFpkLS1CWGg4ajhMejk5eU5IRTZvaHFCaF9QLUdQc0FUUWtiWlFUVE1fVWMtOG5vcGxicms?oc=5",
+   "summary": "Ethereum ETH Blockworks",
+   "published": 1798160840,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798182662,
+   "id": "cc854656d16d7b11",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "65e3656479ba2ee4": {
+   "title": "Hyperliquid Generates $748 Million in 12-Month Revenue, Exceeding Ethereum, Solana and BNB Chain Combined - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPelVBMTlxYjd1YXhqTDBaNEg5ZTFjMkZQeTZoUzZfcWFkX2Q2emZNM0E0ZUc3WXkwM29TM3VwV0ZNeXEyZVRXVnRPaHVyUWFLSUZtRWpuUlNkX0I5MzlRVWxJUE05aFh1V3ptekdGY2N1VHQ4Y093UXpoRFlhWjN5aW1FUTVoeWRyTVB5a2JWaGdSVEpYU1RpZXZLQ0tZQVJfLVQ2UVg3NHNWRU5aNG5HYjBVaDJIV1ZfUVhLcXZfaWFiUS00OWpXSFllSWV3MEpuWWJUVVhuQnpXd1FkUU5DTnVSY3M5ZDlmcXliWHJhQkJFdmpRYlhTcw?oc=5",
+   "summary": "Hyperliquid Generates $748 Million in 12-Month Revenue, Exceeding Ethereum, Solana and BNB Chain Combined TradingView",
+   "published": 1798124515,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798182662,
+   "id": "65e3656479ba2ee4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fcbaea5229268920": {
+   "title": "Crypto on Christmas: Bitcoin (BTC) Nears $50K as Ethereum (ETH) and XRP Extend Recovery - Brave New Coin",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEp1VGZ0WVJBTVliQ2lkM2lKN1FxNEY1VDJqUHFtYkNkV0g3b3BOQjBCZ1ZaREdBSGZkbGh6LXpyQktOcDNBNnBzRVd0WnhvRUN1OFBPRnIyOFVIaGI4WmVKeUVrQmpKcUFZWlFrTjhTZk5WOWlSbE01akZBUlhXdDdDNXRQY1RjZnJEekFsb2psdXJsRUoxUWFFdmZnMXpva3JkUkU5Y0JiQW5NQ1BTb3VpM3ZVQQ?oc=5",
+   "summary": "Crypto on Christmas: Bitcoin (BTC) Nears $50K as Ethereum (ETH) and XRP Extend Recovery Brave New Coin",
+   "published": 1798182044,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798182662,
+   "id": "fcbaea5229268920",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72e7ee8269d35a61": {
+   "title": "XRP price at Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWdLdWFQSmlpaDJ1elJ5RDI5MzBrNUNCS0Jid3hKcEl3QjFLVlB6MVhRc2pZZFh5c29KYktTSjJqRlJPREpIZUdNd21HV2hxYnh3NDFscTBYZWM3TDZtUC1KVEtRNXZFOFlkZFBQN0ZjUXphVXhNSDIzVjVlZ001T0JFblZvb1ItVm1RS0FIUll6Nl84Y0xnaWt1U1Flb2VvX0xISVpUSE1rZm5OQWc?oc=5",
+   "summary": "XRP price at Dec 25, 2026 at 3am EST Crypto Prediction Market Robinhood",
+   "published": 1798182285,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798182662,
+   "id": "72e7ee8269d35a61",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1a18cd86597d31a5": {
+   "title": "1 FCR to XRP - Federal Crypto Reserve to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NQnJ3ZVZaSUo5TTZ0LUNCSktSN0d1YWdvQmd6YWVFc2diWnlad25RM0dnNzdobzdfSUJoZmdBdUFoT1dDOFNSYjJWbkdabURMQlhlU0k1dXF6MFJhY0gzSFdLUXFhdDA1dWZWUl9VWjRGMnVkRHFWZQ?oc=5",
+   "summary": "1 FCR to XRP - Federal Crypto Reserve to Ripple Live Exchange Rate Bleap",
+   "published": 1798175747,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798182662,
+   "id": "1a18cd86597d31a5",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "de78991b844db696": {
+   "title": "XRP Price Prediction: Can XRP Reclaim $1 After 40 Days Below It? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTU1leUNGM28yel9zS0E2cko4bTg5dHV6bEx6R1dEYS1RUTJrT0sxUXh0cFVfcTlGM2dGSlZ3RG1kd3otN3BPNXhFd05IdXhOR1pPRWVoQmsxN0NGTFRGZDdnZHhlamtab1JyUHNaSU5pQmNKQWRjSm0zVmpJdDdhblRwcFB5eEI5RThpUGYxc3c4VHNPaTFKQVZadXFFeC1W?oc=5",
+   "summary": "XRP Price Prediction: Can XRP Reclaim $1 After 40 Days Below It? CryptoRank",
+   "published": 1798153053,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798182662,
+   "id": "de78991b844db696",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9cbf49dfcaf428e2": {
+   "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTG9weHBzcFlXc0Z0Q01TN1l0VHVzSDNmOGFncUh4SEotREhEWk54dzRUYXc1Rk5MQzBGekhsd0JWU2h2Y19sVE5pXzh3WXpybURZaGVEWEhvWFZjTXFHdHQtckN1VE5EN3dzVGx5M1FkYmhDdGxUYjRBZFRRbjhiYzFrZ2d0VzFfSWZ3bV9adU9yZGh6ejFTY3BIamp5WUVDVTdEVmN6R3AzcHBNaUptZXFZRF8wb29WcXVjT0ZNZ0FSS1F5SnF5OXBpTXJnX2tzQ0Z4OGxmUzBPN0RQYUptZFg5X0RoZw?oc=5",
+   "summary": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket Stocktwits",
+   "published": 1798179003,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798182662,
+   "id": "9cbf49dfcaf428e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fa3420c92618a237": {
+   "title": "Lazard's 2027 Outlook Sees Lower Expectations for AI Boom, Higher Interest Rates - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS2VtSDQzQ2lvaUp4LTJxUFBiLUVHbldoRUdaZFhwcUdsdzJmVVVMWlZ0dW8tSW9aS2FKXzJOa1BJTmR0YVd4ZGVLSGlNLWZjT2tVczR6RE9WZVFMNzNNTmswc0E4REZpOUlkM2RoM21vVzRDajdHLTUzUWVDVHY1UDQ4R244bzBhMTk3TWxIbzNEZzlqUXF2d251dFg?oc=5",
+   "summary": "Lazard's 2027 Outlook Sees Lower Expectations for AI Boom, Higher Interest Rates Yahoo Finance",
+   "published": 1798159800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798182662,
+   "id": "fa3420c92618a237",
+   "score": -0.0,
+   "words": [
+    "higher",
+    "lower"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
