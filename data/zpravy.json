@@ -1,162 +1,5 @@
 {
  "articles": {
-  "2b18fb584987483d": {
-   "title": "France offers Bitcoin holders lower tax penalties but wants their wallet histories",
-   "link": "https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/",
-   "summary": "From Jan. 1, eligible applicants need exchange records for hosted accounts and sworn histories for coins they held themselves. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798045231,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798045300,
-   "id": "2b18fb584987483d",
-   "score": -0.149,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a0be0a94dd94f508": {
-   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-   "published": 1798045140,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798045300,
-   "id": "a0be0a94dd94f508",
-   "score": 0.197,
-   "words": [
-    "surge",
-    "war"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6d45c5caf303e049": {
-   "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
-   "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
-   "summary": "“Prepay” energy municipal bonds are a new frontier for AI funding.",
-   "published": 1798044900,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798045300,
-   "id": "6d45c5caf303e049",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b940ee70f7620b95": {
-   "title": "Bitmine launches post-quantum alliance for Ethereum - The Paypers",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2RFeTVCTl8wOV85UE5rX3BaS21PVzlFNW5KNXpfWkpMWmJiZWEzOVNvYXEtQmtLV0JUS2M3YWQ4YVFLLVVBMmFaUVdJQjVSVkdINnd2LWFfT255eHdsTFlJSXRCZS1mQjZhOExHcXNoVC1RRmFZWGhOdlp0d3JSNTYxaEsydkdmNnd2a0hqMy02RlZ2X0N1LVdrN0w0NWlua2dHZEo1aVRCNVJnZ2c1NVVkSU8?oc=5",
-   "summary": "Bitmine launches post-quantum alliance for Ethereum The Paypers",
-   "published": 1798045133,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798045300,
-   "id": "b940ee70f7620b95",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "94657969ea39cda9": {
-   "title": "SWIFT's New Ledger Coordinates, Not Settles, Payments, Reviving XRP Speculation - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJWFFuNjFOMHJWNGlCSGNqQTJiSnpjYS1ackpCQUE5Si1nTGYwZjM3U2pRck5zXzlKWmhid2FpSHRiazY0YVlNMjR0VHUtM3dOdHJRSGdSa25NMnAwYzZPWlFoS1p1Y2IwMW1HZEpGZmpESUkzOEE?oc=5",
-   "summary": "SWIFT's New Ledger Coordinates, Not Settles, Payments, Reviving XRP Speculation BigGo Finance",
-   "published": 1798044900,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798045300,
-   "id": "94657969ea39cda9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c4e1319417c49980": {
-   "title": "Solana advances amid reduced ETF demand and institutional risk signals in the U.S. market - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUxsbVR6UVRIUERSbnJnRjJZNHYwRThVWVpLeFdMejdZNE51Xy1HSVlnLXhPUHdSZmI3WnZqenR5LTE1V0VlQjBya2dkQ29RWVIzU2ZHSEhESHV1NFp5RDZJamhmSFFMQUtWSC1RVU9Wa1FCSDY1ZE5zNmpodW1wNnFiLVRJblllZTUxXzFYM2xzSlk?oc=5",
-   "summary": "Solana advances amid reduced ETF demand and institutional risk signals in the U.S. market Traders Union",
-   "published": 1798044823,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798045300,
-   "id": "c4e1319417c49980",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "5db88c90bb270240": {
-   "title": "XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZjdPRXhmZG8yRXNxQllqd21sSGF3dHJwaU9pSmhHY19PWE1VODR0YWFMYzc5cWFidGRtZ0NCWGtLSGZzQUFIUS02X3pGTzc2Y2ZHZHNuaGctTTU4RGhEZVNLMkxFSjRqSXJkZW1HbVl4MzEzdzBpSmRvNDNHZnh6eVNHM1ZLR1RsanhEcmhzTXJ3azN4RVpWQktn?oc=5",
-   "summary": "XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans CryptoPotato",
-   "published": 1798045080,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798045300,
-   "id": "5db88c90bb270240",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f471e9bb225c1fe4": {
-   "title": "Gold News: Spot Gold Tests Tuesday’s Low as Hot PCE Keeps Rate Hike Bets Firm - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHpfbHdYMDU2SndCclpVQWxTYVYyWFBjMlBDNG5yX1YzQWZBajBYTnBUTnlhZXl1ZlBfZF95NlFPdkRrdl9sei10Vk90V0dhWUtrc1UtSmZuVEllNFNOaThaSHJaeHRQbW0tWHU3UFl2eGtSNzdsVW9FREt5T0dueXFwQ1FocjF5QlBGeDQtemZ1ZHlYdnNvMUFWc1g4WDBJRnZVSHNVQ3pYWTZ6WTRoVE9YdmdRU0hCY29NQ2YyZF9wc1V3?oc=5",
-   "summary": "Gold News: Spot Gold Tests Tuesday’s Low as Hot PCE Keeps Rate Hike Bets Firm FXEmpire",
-   "published": 1798044686,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798045300,
-   "id": "f471e9bb225c1fe4",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "19e6f2b33042705d": {
    "title": "Anthropic flags flaws in Bitcoin's quantum upgrade - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcDdnVUpGSmswclRzWWZwa3o4djk4b2JKQ0diNGU5LWIyQUhEem5tRXFfNkhRMERXek9UZGRNMWNvR3ZzN1IxUjlQa2doWTUybW9pbzlZYmNUZXFaRElPaG1rNXVxSjF0eGJrS1lZM2xVOEJEek5JR0pqZHRRWGRYOUJiSFQzbUU?oc=5",
@@ -177,46 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5ad045c9d374ecb3": {
-   "title": "Proshares Ultra Bitcoin ETF declares monthly distribution of $0.0158 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVG9GblpLd1ZjbElPTUxlSl9hcjJCWHFlUEgxd1EtNGVPQTlDcWlHOVVscnVhZVlJbnAwVmtpTFFuVHZpZG1tSTl2Z2NDak1JV3phZ1RqcTBzaXdaZ01YMi1haGFsUWRFUlNMazNiT3U3RWpQM0QzS1dIdGpsaUdQRUVpZG5BMGNkZFp1NllPOEVXZ1FoZ2JOVE1JWWpBYi1ra3E0RnVTQlNVQk5yZGtIaFp2WW9qcnlGbzNWdGtnZEZkQ2w4U3lsbmpB?oc=5",
-   "summary": "Proshares Ultra Bitcoin ETF declares monthly distribution of $0.0158 TradingView",
-   "published": 1798045000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798045871,
-   "id": "5ad045c9d374ecb3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "99b6789096046daf": {
-   "title": "France offers Bitcoin holders lower tax penalties but wants their wallet histories - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaUdYal85Zl9xUEg1NXZGSjZJSWZlYWhqTGg3bFJIVjZrQXBpTVBESV9nNWtlT1Q4WEtDRlQzemF1S25mRktfWVktcUoteEtJU1NWMFJ4X0l6alVhV2NmM0NmWC1jeW9ZZnpsbFEyR3VTcFp2WTIyWVpIZzcza2dmQ0VkVDQ5eEVrUDFLY24tM3l1VjUyYWdBTHp2dlRqTVIyRXFaY2tRRkFLTXM?oc=5",
-   "summary": "France offers Bitcoin holders lower tax penalties but wants their wallet histories CryptoSlate",
-   "published": 1798045231,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798045871,
-   "id": "99b6789096046daf",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ab923f8bd12aa3dc": {
    "title": "XRP Open Interest Drops 55% on Binance: What Is Going On? - Benzinga",
@@ -258,44 +61,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f25371aa77c3b458": {
-   "title": "Litecoin Price Prediction: Does LTC Have a Path Back to $200? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZTIteUJqWXNIMHhua1NVZ2hoOVhwcFcyVTBORVhyaTFyS0ZoS3ZTNEVzbFc3aVYxZFZvRlVhTWdVcTQ2R3ZydG5FY2s4YlgtNWYxSTRuU0RIRkVLbjlEN0FNaU90blB3WXp2NTk2djlrYjQ5cDFrZnhMMmJGYmlCajJPRFZKVkRmVTItZHZNYjI3UHkxU25OclRTWFM4anRucGlYQzdEb2VNS0FMNVNoRFcxNC0zMEFYSG9jOA?oc=5",
-   "summary": "Litecoin Price Prediction: Does LTC Have a Path Back to $200? Benzinga",
-   "published": 1798045207,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798045871,
-   "id": "f25371aa77c3b458",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "edc38538163a4976": {
-   "title": "Brazilian Police Accuse Former Minister in Crypto Fraud Case - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZZmFwdkJLWk11LXNXY05EMkNJU0FjYzNkbXZleFdmdDlZalBHam1oODlhSG5UaE5XQjFNVGxBWnNER3BLdU1BbGRPTWVuNmlWX3N1TjN1Wjg2dmc?oc=5",
-   "summary": "Brazilian Police Accuse Former Minister in Crypto Fraud Case www.tokenpost.com",
-   "published": 1798045077,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798045871,
-   "id": "edc38538163a4976",
-   "score": -0.905,
-   "words": [
-    "fraud"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "21808c3673c7f9c2": {
    "title": "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYVgzMnZYdTBJdzBGSHhVR1Z6dXVVckZMLUtYYmNtU2puZXpydG1pbUFxV0ZORkVDSjdDQWRwZXRlNndHUU85WlZyR3Ntd0E4V3ZnUHkzUXpjNVg5dkJ4N0lxN1B3TGRNQlkxTWFnbkQxNDRISXVUbjBZM05zM3V6bHQyM3RuYkhEM2otWmRVYkdTb3ltZ0RqMl90VGt1U1I3Uk1VMTFvOGtwdkpfYkVyeVFsZndUMEVSUWdKdGt3eHJXc3VlTHlrMTlfYXNQa0hpLVBFNmRCakplMHpkdFpaN2JLYUllRk0?oc=5",
@@ -329,23 +94,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "8e10e4539bfcb122": {
-   "title": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkp2cEs3RVlvMkhQeTM3TzhWcW1leXh0OWRxUkJ0VTNVZ3B1QlZZV0F5SHdYMWpOWHh5aURSY0J5ZU1nUExCNHNENGJUNFpNQTVqbmt3d3hfcUFUcmFzaUVvVDVOQzJ2RVZ5X2toRnN2bXF1VnVabmN2Mm1ZQkZtTkdRa1JwTk5NSjVkZnhELXBkMnFvT0JWWGZhSU55M3NqZjhnbjg3eVktRDJFNGpBQTRzRTluMk9sZUhCLTRiTGlNUQ?oc=5",
-   "summary": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club The Motley Fool",
-   "published": 1798045203,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798045871,
-   "id": "8e10e4539bfcb122",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "a655467516ff5ac1": {
    "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
@@ -579,23 +327,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "22e58b8f47e01a4f": {
-   "title": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0N6cGh1ZmxZOTFrZU9RdDB6bWRjcVNDOFg5WWM1V2hwRHhBamN3M2VPbk8wZGcxd3A5ZU13Z2VGWVRPdmRJRUdYQmVJckxJRHlZTXRkMGgwR255VWRCcjg2SUgzb2M5b1AtOU1ONzhjZWluMU9razBmYXc3c1EzekY0bTBEOThnLXVHdWljSTIxOFlSMy1wQWFPbkc2cGFoWTRFS0pNN3AxNXhfdlFjQTFB?oc=5",
-   "summary": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk Yahoo Finance",
-   "published": 1798045238,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798047090,
-   "id": "22e58b8f47e01a4f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9ae1617be1b7eed1": {
    "title": "Zelenskiy Signs Ukraine Crypto Bill, Exempts Simple Bitcoin Holdings From Tax Reporting - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tR1NwVzVxV1otWWkyRUM2d0lLbXJCRW9QbG9UT0t2TGxuNE9vUm52anBMUzNWY2tLUlhCUHhmNENMMTh0MGl6VzFVdEdGTDZvOTlXXw?oc=5",
@@ -631,23 +362,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "619ccb9926e8c1ac": {
-   "title": "Leaving Nvidia? What To Decide About Your Company Stock - Trefis",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVXJOeXhaVmFUbFJjSXh2aEdJTDlkNmRmejRPcWFuSHFmVDRZQVBHV0FoS0pFLUFXZ0M4M1RYVzhwellTSnN6RlhFSjJGUVBGVXhkUXc3empEUzk0akZlLUU5a2hiUHhXZkkyMllTbzR0OTZkeFpCb2ktNU1ZYmYtR3UwWS1pX0RnNnRSVG1tSElIYWlkREQtOERyYnY2UzdjNk9DRktySVE0MTVjZlF5Q2NScFdyZw?oc=5",
-   "summary": "Leaving Nvidia? What To Decide About Your Company Stock Trefis",
-   "published": 1798045246,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798047090,
-   "id": "619ccb9926e8c1ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "b2cb4d57bb170428": {
    "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan - Yahoo Finance",
@@ -1114,48 +828,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3a4d808dd31e8324": {
-   "title": "Anthropic flags flaws in Bitcoin's quantum upgrade - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1lrdnFWWllVem5acXdzd1hPaHlMNFJZTGlQa0J0YlllbF9janJxVmh1SzB4WXhqSThGckhCNkJleWZPb3JvMmI0QS03bnVuT2NBUE42N2h4dnlYbDIwc2FuVXhESlZBcU5jclVxc3cxSUh3aU9BM0FHbXVDM21jenNyaGFTYVRfdzl0YXg5a01mZw?oc=5",
-   "summary": "Anthropic flags flaws in Bitcoin's quantum upgrade Yahoo Finance UK",
-   "published": 1798045024,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798048760,
-   "id": "3a4d808dd31e8324",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "7b67cf58380cc21d": {
-   "title": "Anthropic flags flaws in Bitcoin's quantum upgrade - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnkwRFdlVU1pWm9DZEoxR2xycnlWUmllRTl4aXZrM3lLbkdodjhOeDZ5cGNHc1JsT1dSM0NreVR1WlpLVC15eVpUNmxvaVZfN0VsTjdvTGhhYTdWTG01c0hNdTJMaEpmOVdXSTdaRHhtMEZhZmJ4YXA3TGRCWWduem0zOXJZY0d5RWRCQmFn?oc=5",
-   "summary": "Anthropic flags flaws in Bitcoin's quantum upgrade Yahoo Finance",
-   "published": 1798045024,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798048760,
-   "id": "7b67cf58380cc21d",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "64c8f1cba7dfb3b3": {
    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations - TradingView",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcm93bUh1WkxfWmM2R1l2cm8wcU0ya2xuRF9vbzVXTHVvY05SWWZPbUNCbnZpMU9reXNybE55aEhPUFlyV0l3NUxMcVBrSm4wX2FTY2hJQnVDSzVpdnZhTDNJS1VTNUc2WVYzcGFRcE9wZTF2anpPMEZkU3d1N3l3bndhUkZjUEFyVXVjcFg3cnZ4N0VQNHhqYTZySTdxOXJYdmNFZm1kTzBkYkF4cGhSVjd2N2JZNGQ1aF9na0s0dVV6TnBtTDFPZklfY1Y?oc=5",
@@ -1213,25 +885,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c5f9c891b7b59454": {
-   "title": "Bitmine forms post-quantum alliance to secure Ethereum validators - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdTV3TXk4WTVnODBnUkdDM2JONE5sdWJyNV9nNHBuZFh4UHF6YkRTa2xPejZjZFA5UVhpREtTLTJFcy1HVEtjRWMxWWNSbnJianFoMXVsZjlmcHZPeTJtS3h5UnVEMXlDZHYzcWRaenNRUHNuTU8xSEVCUndoOFV0UWRPdXBBQjZadm1qMTEteFpUOFFMYS1fZFZkOG5wb1ZZZXc?oc=5",
-   "summary": "Bitmine forms post-quantum alliance to secure Ethereum validators Yahoo Finance",
-   "published": 1798045037,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798049469,
-   "id": "c5f9c891b7b59454",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1294,23 +947,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "99a204c166ac9546": {
-   "title": "Ukraine Crypto Law Signed: 23% Tax Hits Profits in 2027 - CoinLaw",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jMjRXVnlpMEg5OUt1RnNaUGlmZHZsaWRLMjJucDV6TGxVZ1hEd0xzLW9KaDl4WTVqSmZicS03WUJTQ0Vkcm50VkZXSDRlV05iNkMwUkZDSVh5OENZM1E?oc=5",
-   "summary": "Ukraine Crypto Law Signed: 23% Tax Hits Profits in 2027 CoinLaw",
-   "published": 1798044776,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798049469,
-   "id": "99a204c166ac9546",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ed4f795fdb433fcf": {
    "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
    "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1364,25 +1000,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e44ed6e01fe824eb": {
-   "title": "Litecoin Price Prediction: Does LTC Have a Path Back to $200? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWm5BYTdjSG1pbVoyWUVnbm1IOWtTOFlTZThDbHJEalpHbllxV3pMblhaNmZKV3V2WndIWmdZd1BCSzBCTDJnQkpHUFZOMDVzLWFxWmNQVlB2TUwycjRGR1UzNWh0NThYQ2pHbXFhZXNQZF9PRm5Rd19fa3NaNjBHUWZ2RkxHMHhRZVVlNHRTMUloajZTV09DT3ZjWUZXanc2?oc=5",
-   "summary": "Litecoin Price Prediction: Does LTC Have a Path Back to $200? Yahoo Finance",
-   "published": 1798045207,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798050066,
-   "id": "e44ed6e01fe824eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -1816,23 +1433,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0090e8b9f0184d79": {
-   "title": "Cryptocurrency Regulation 2027: GENIUS Act, Clarity Act, MiCA and CARF in Canada - Forex Quebec",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WUkVBSEJ0RTVOVElGdEJydVpSTmlibXY2X2tDTDJqeUkyaS1ZSzdScVp1cDJxRFFGMGdKejM1ZXRDYUdFSG1TVldpaWdHM1dBdzdfanlrekNDamlfZTY3RWh6WXg3dw?oc=5",
-   "summary": "Cryptocurrency Regulation 2027: GENIUS Act, Clarity Act, MiCA and CARF in Canada Forex Quebec",
-   "published": 1798045085,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798051884,
-   "id": "0090e8b9f0184d79",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -3928,23 +3528,6 @@
    "words": [
     "warns"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "18b430fd5a379ef2": {
-   "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNaVMwMlg1aDQwRnBnb0NOSGlMY3hPOVZEWmtWblJOY2dYd0JrNXRXcUZfMXR4ai10aE51Uzl1QnIyWWo1dHl0alVBRFc4N1ZiWU10UTJIRGUzd2Y5VHNUdVBzbWFFZ0xKLVUyZm8zV1dXWWo1UXAzS2FPbHhUbUZuby1UcHFHV2tfeW1TQ2EwRGN6ZFZvYlEzOFg1TGtmbTc2SjY1cEJnSUZOc1dqdnZ5c0g1VlR2M1I3Z1BFdHhKWVVWVlVWLUpRaUc1T1BuMVFqMXFSMHQtSk9RaFNlYTltZkYxbkF2SVFRcmM0WmNRWmdNSWNFRVU2M05WazEtMUdlMlc5Q1dZcVpFWGM?oc=5",
-   "summary": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 The Globe and Mail",
-   "published": 1798045006,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798059068,
-   "id": "18b430fd5a379ef2",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -9585,25 +9168,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 30
-  },
-  "87a9ef91fb732c2a": {
-   "title": "TWOCF ETF | 21Shares Cardano ADA ETP - GuruFocus",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfZXpULUJRdlY2VnNucU44cWtUNDlmQlN4WnFWXzZ1dHFlWGFMNVlTX2cyd3k1U05VR1VJOHNGa25oN2FnazkwOUw2ZS15LTl3cjlIR0xR?oc=5",
-   "summary": "TWOCF ETF | 21Shares Cardano ADA ETP GuruFocus",
-   "published": 1798044957,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798086073,
-   "id": "87a9ef91fb732c2a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1ed53e67fb2aebf3": {
    "title": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View? - The Globe and Mail",
@@ -24276,25 +23840,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b30409ddc66f8b43": {
-   "title": "Sell Polygon (POL, formerly MATIC) for Cash - Bitcoin.com",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HYTBDck9VcW1zMHd2MUxONURYTW1ic2hPOXJyU0FVUHZfZDZSbGN3ckZzdEluUXJrSGczQUo3S1JiZGFlcnFySA?oc=5",
-   "summary": "Sell Polygon (POL, formerly MATIC) for Cash Bitcoin.com",
-   "published": 1798045132,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798131065,
-   "id": "b30409ddc66f8b43",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0d050dad857f3ba8": {
    "title": "Treasury Limits GENIUS Act Safe Harbor to State Stablecoin Issuers Active Before Dec. 1 - unchainedcrypto.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlRPTzcwT3pteTZ1TWhWeEJDNVprZTRqSGFFY2dvaTZ0ZFg3SUpzQXhSby05VkZObXN4Y0hGQmRrSWVkdk5BZnVldHBST0JkY2lsSTRsc1ZPZThUVm1KdEphTlQ2RjYyaVNsNWM1b0o1WVRaS1dtY1pwa1dfRDNtT183eUpUU3RhUmVWU3NPX0lzenlidXZWem9qZGlWTnNWR3VvcDdHQ0tNOUFvU0h2bUpjRWVDQQ?oc=5",
@@ -28642,7 +28187,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ad70346dec902bb9": {
    "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco",
@@ -29231,7 +28776,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 7
   },
   "849adc41621569c9": {
    "title": "Ether Isn’t Another Bitcoin – You’re Betting on What People Pay to Use Ethereum - Money Crashers",
@@ -29411,7 +28956,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f67e5a086d0f3e9b": {
    "title": "Binance Puts Eight Coins on Watch While Adding Stock Collateral - Crypto Economy",
@@ -29735,7 +29280,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "074a1b350bd42f46": {
    "title": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success? - AOL.co.uk",
@@ -36578,7 +36123,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT to USD Price, Chart & Market Data - Binance",
@@ -38524,7 +38069,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8d853c2d9643e0e1": {
    "title": "Cardano Seeks Vote on Governance Rule Changes Ahead of Dijkstra Upgrade - bloomingbit",
@@ -39391,7 +38936,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2b14c8f5ba1b2bbd": {
    "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power - Yahoo Finance",
@@ -40795,7 +40340,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "47a9427050fb6733": {
    "title": "Dogecoin price on Dec 25, 2026 at 8am EST Prediction Market - Robinhood",
@@ -42940,7 +42485,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "97bf3ee2e321db4d": {
    "title": "Cardano price on 24 Dec at 5:15 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -44713,7 +44258,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c84486112be70c1a": {
    "title": "Bitcoin Surges 5% on Christmas, Nears $50,000 Mark Again After Half a Month - NewsBreak: Local News & Alerts",
@@ -44734,7 +44279,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "238a913809e7f0f3": {
    "title": "Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap",
@@ -46375,7 +45920,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "493a3b157fa8fb39": {
    "title": "Convert 0.001 BNB (Binance Coin) to MXN (Mexican Peso) - Bybit",
@@ -46411,7 +45956,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "6423d42b514cb097": {
    "title": "Dogecoin price on 25 Dec at 2:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -47088,6 +46633,143 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62c6fd0612a92ab6": {
+   "title": "Ether supply hits record 122.33 million as staking rewards swamp fee burns - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pV1FvMUlxZ1dZaHV2R0x5NGlMTzItWGJ4bjJzckZ4ZXFHLVVMRGRVZTRzaHZTcm5JVjFZeVFqbE5IWHNlMnBseDVUR3ZLejVHMzAyVGl3WUc0Nm5UU3ZLZmNXLVExTno2bTRsZjRsMzhReEotSXc?oc=5",
+   "summary": "Ether supply hits record 122.33 million as staking rewards swamp fee burns BigGo Finance",
+   "published": 1798217700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798218120,
+   "id": "62c6fd0612a92ab6",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98f6ca9e4fb970f9": {
+   "title": "Zcash Is Beating XRP and Solana in One Key ETF Metric - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXFneWdtOXI0SzFHRVdkRmhjbE11cGg3YmFKWGtLa0xlY3BCdnpOdUM4S0RUSk9QcVE3SnBweEJhbXRhTzBodkRReWpWaXNqbGkweVNVd0N6Z3NBNzIxU0xuLW5TOFNxSDRZaE9uak1UVWo4RkdyeUEwaWR1R2k0RWFyYU44VFFUMFJRNVlWWmFmZ0FjRWc?oc=5",
+   "summary": "Zcash Is Beating XRP and Solana in One Key ETF Metric CryptoRank",
+   "published": 1798217865,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798218120,
+   "id": "98f6ca9e4fb970f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c6994b07b03b6e55": {
+   "title": "Bitcoin Surges 5% on Christmas, Nears $50,000 Mark Again After Half a Month - TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXByT0NOMGxTNGZsZmJNUlFVOEc1WEp4bGZnbDBrN0t3dEpPS0gwMUZlN3o2ejJEX2lETmN6WXQ0bkdDVi12YXpYRkpCLVVTVHZfQlRQRk41eWQ5ZHhtaExTS21DSzN0VTh0TGlTUWxqRVpkQU5PSXRZS0hXekF6QmdobVkyY0t2VjlUd1FFQU5Bd19CSFN5UXp1VWRRNVpielBBbFFGd2lpSnNNM0M0VFhXdkFxSlRN?oc=5",
+   "summary": "Bitcoin Surges 5% on Christmas, Nears $50,000 Mark Again After Half a Month TradingKey",
+   "published": 1798162854,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798218120,
+   "id": "c6994b07b03b6e55",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b4646d78c9dda4ff": {
+   "title": "Cardano Community Gets Key Node Upgrade at Christmas: What’s New? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaTFJcXIzTFZVSno0Y09pZENxTHVkdnJTZXJPOEV1aVM2RFg4UFlLMi1QRkZzYS1fdnRFdGZ1UjVycVkxT3N3dEptdXhERlJlRnYySEFDZEFzNXV2V1VsVzZ3eEo2Q0loNnZDdndZczBJVmYwU0VIdV9laU56RkNKZ2txd0Jzdmg1RmlMLUZTM1hCdzM4N0ZXVTJZZGJyWVN2elZWeEJsejNJeWJ0MkVOYzVIU0dNWm00S3k4NERn?oc=5",
+   "summary": "Cardano Community Gets Key Node Upgrade at Christmas: What’s New? TradingView",
+   "published": 1798212649,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798218120,
+   "id": "b4646d78c9dda4ff",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8fb1e41ef853d146": {
+   "title": "US Crypto Regulation Hawks to Chair Key Senate Panels, Complicating Next Year's Legislation - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYUXMwM1AzRkY1VEJsMFFJdmxhNGNtYmNSNnRjZW5CdHhLUlk0U3ZwTTU5d2JOcWx0RHVDTm9uQWZ4Y2VPS1NmSnZ3Zlk3MW03QklwVg?oc=5",
+   "summary": "US Crypto Regulation Hawks to Chair Key Senate Panels, Complicating Next Year's Legislation bloomingbit",
+   "published": 1798217243,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798218120,
+   "id": "8fb1e41ef853d146",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "332a37da2b1e8486": {
+   "title": "Initia intends to cover losses from $3.5M exploit as its blockchain stays halted - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85Uy10b2J3emIyczgwT3l5RExQcEZXNUgtSUR1eFdJdnZ3UWh1eWJIY3pydHhYQTdwQkhaci1FUEZXX0ZxTXpETDJkZ0xQWDRjRjY4Y01WNWRBa0JWQUR1ZXlwVEtDWE1ZNjlfdVlPZUFwUl9rNFlKN3hVSjY?oc=5",
+   "summary": "Initia intends to cover losses from $3.5M exploit as its blockchain stays halted Cryptonews",
+   "published": 1798215186,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798218120,
+   "id": "332a37da2b1e8486",
+   "score": -0.984,
+   "words": [
+    "exploit",
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "95a5739baed38af8": {
+   "title": "Incoming Senate Chairs Put Crypto Market Legislation in Focus - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NWGk5MTd6cU90SnJfbXQxa3VQNzMtMkxGYlBqbFJ1ckNYOUtKOUZJY0J3NzlVR0RTYmRSUlkxZ0E3cVF2R1kyLXZmYmNfR0xWYlJLZ3kzc1lvOEk?oc=5",
+   "summary": "Incoming Senate Chairs Put Crypto Market Legislation in Focus TOKENPOST",
+   "published": 1798216509,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798218120,
+   "id": "95a5739baed38af8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
