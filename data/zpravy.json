@@ -1,41 +1,5 @@
 {
  "articles": {
-  "359dd80bac587fb9": {
-   "title": "Altus Added to Canton Network’s Official Node-as-a-Service Provider List - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBES29Vc2hIaGxiOUJWQ1N1YWs2QWx5cDM2NXNiRmVkUTE4ZnlhcW5hQnFpdnJFN1lKazJ5VGViY093c0xHVmc5X0l1cUI1bk8zN1JsYg?oc=5",
-   "summary": "Altus Added to Canton Network’s Official Node-as-a-Service Provider List bloomingbit",
-   "published": 1798000419,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798000876,
-   "id": "359dd80bac587fb9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a3e76dd8c52bd562": {
-   "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
-   "link": "https://cryptoslate.com/hong-kong-crypto-users-could-face-a-24-hour-wait-to-withdraw-funds-to-new-wallets/",
-   "summary": "Hong Kong’s SFC asks firms to consider a cooling-off period of at least 24 hours and lists an additional address check as another option. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798000845,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798001468,
-   "id": "a3e76dd8c52bd562",
-   "score": 0.149,
-   "words": [
-    "lists"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f1ce200fb80851ee": {
    "title": "Bitcoin’s 6.6% Rally Can’t End a 48 Day Losing Streak for Short Term Holders",
    "link": "https://bitcoinist.com/bitcoin-short-term-holders-loss-streak/",
@@ -76,23 +40,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d1ac948473bb2caa": {
-   "title": "Trump's Nvidia Trades Amid CEO Turmoil - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVklOUXFDUDVORDhRWXJjTktrVU9UUTV1OWxPUzBIX3hOX3cyeFRfS1RocXJyUnEtM0l5SkVUanp2QjYzWG40VWl6bUxybHpYWW92S0cyczR1RE9JUlpWUTgtQl8xdjFhbVZhWm1wV3RmOGhTRHdwS0RzbmtmQ0M0SldFbEVxakVHRnRkcDhDRDFwUQ?oc=5",
-   "summary": "Trump's Nvidia Trades Amid CEO Turmoil Briefs Finance",
-   "published": 1798000620,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798001468,
-   "id": "d1ac948473bb2caa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "21328c4dcc779c19": {
    "title": "Zcash News Today: NU8 Goes Live, but Holders Must Move Funds First - CoinGabbar",
@@ -503,25 +450,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7d449fd9e9be2ed5": {
-   "title": "Strategy (MSTR) Stock May Be Cheap Despite Fresh Bitcoin Transfer Concerns - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHhpNEFsZnBIYXFCalhsbUxuYl9mWU11Tk5yRWlvZ3c0d0ExLVkzTzVuX3pLN2JQOUdsbGpuWm1rcVF4MVZpdzZrZTF1Q1R6Uy1yT1ZIVlppWnhZckFiYkxRRG1NOUtKWWgtUFFDbHd1R09uSFo0WHVDREIxUlVGV0NtYVA?oc=5",
-   "summary": "Strategy (MSTR) Stock May Be Cheap Despite Fresh Bitcoin Transfer Concerns Yahoo! Finance Canada",
-   "published": 1798000860,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798005069,
-   "id": "7d449fd9e9be2ed5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "37390406bc113927": {
    "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GZGYyOHpwclZtY2ZuNkZ5emRhSkR3aDB0TzBSbE04MXFzb29CMnBwclhXcW82MzdqM2VQSERQbDBpWnJfX2FCUHRaSXNQdXpacUlvUFpaSktfQQ?oc=5",
@@ -716,23 +644,6 @@
    "kind": "makro",
    "first_seen": 1798006273,
    "id": "875d712d20f425f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "36bb07920d0c9be3": {
-   "title": "Gold rate today MCX: Prices remain below ₹1.24 lakh; key factors investors should watch for next move in yellow metal - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdms5TnZDZXBNcmtfdGxtLXFBd29Cd3BmNEkzZmJlZUljNW5KZDYtZG5vS21oMHdueGdsbVVNTklGMERHV1l1aTJDUV9uSW9ocnlSSHAwSVVYbGg3RHZVZ0ozSGJsR01aNUltRzdJamFWenZ0dEk2WHhNRTBpUV85ZnQzNUNfbmhsaW93VVRnQTUySk1EM2JhYUNTUHZIdmRIeE13bG9kejh1cWMzNHFoT1NHZi1JcVJVMDRqbm8yTGp4SFZ2c1NQdWkzX3gzby1SVnYtS253bjgtWmNFMkRUdnhvN2lYMVhPakE3ZGVXcDhiWHVYSWNFNm1hVlh4TmJxMXhISjQ2ZDZndzY3YlU00gGUAkFVX3lxTE9KZ3YzeWNGZjRaVVlnSzVYYVRMTkxaSW5TNVEwZXV5aU5FOWhVN2R0bzNacHFrRlN0akFYRGhfa1NhV0Q0Y0xEbGRTMVZwaWhZNldxbWhPaDc2U0hnaFpZWEF2cjZFNk1IdE1sSHJSR0pHNEE1VjZGem9Tc2dxZUVucWlmYU1Jdl9JdDQ5ZlNxb2NjcVBEcGhucVB6clFWTjY1cDE1S1dDRGdoMUNNaFBRUHZBV3JqR2ZHSS05VVl3dzdNZHFzbGRoTS1kVldycWhNTmNDV2hwU0JZSHRfU1JSODBYSFkwWkRqTXBvTGxyVEV6UkZfMnlNOUUzM1ppeXBiYy1BamtOTDlOQ2NWQjNudTZYMQ?oc=5",
-   "summary": "Gold rate today MCX: Prices remain below ₹1.24 lakh; key factors investors should watch for next move in yellow metal Livemint",
-   "published": 1798000716,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798006273,
-   "id": "36bb07920d0c9be3",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -24487,25 +24398,6 @@
    "big": false,
    "cluster_size": 8
   },
-  "94072b593b5b5b88": {
-   "title": "Solana Price Prediction 2027: SOL Targets Quantum Resistance by February - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MOHNYZHZwM0ZqeWZoX1cweG1qQVYyMUdsdjB4VnhUY1NnbVQ4N3JVbXh5NldlUGlWYzliQi1jZUE4akJCRzNOaHZFRUliWFlRZTh4OXJzVndLQQ?oc=5",
-   "summary": "Solana Price Prediction 2027: SOL Targets Quantum Resistance by February Cryptonews.net",
-   "published": 1798000723,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798065678,
-   "id": "94072b593b5b5b88",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0ba3a1b983aa28f9": {
    "title": "1 BUILDER to BNB - Builder Trump to Binance Coin Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WRW1pMWpNUFNSMHZXQ3pHR0FILVhyb0dmMEdYYjdqbnFnNml4NFFPd08yQnBFcUQyRFhGZmFhZGl3TVYwYldWdnF4MnpfbTRETmVsWVJISlVoWVVjQWM5MldYOE1LeW8?oc=5",
@@ -24773,28 +24665,6 @@
    "big": false,
    "cluster_size": 9
   },
-  "5bd25e44246f6c58": {
-   "title": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SY1BMNmxrb0VKRy1aVms5Znh5d1JNV29fWVNSWERPQV9xbFB2XzZiRXJVb0lKUlBHU29FWU8zUEJSMlhOTThOZElvRW8wWksxVWo5OXpLaXRQdnM?oc=5",
-   "summary": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds Cryptonews.net",
-   "published": 1798000723,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798066261,
-   "id": "5bd25e44246f6c58",
-   "score": 0.96,
-   "words": [
-    "rebounds",
-    "surges"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "327eb0408d374a37": {
    "title": "Crypto Flows to Sanctioned Entities Fell 32%; Excluding A7A5, Trend Reversed - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0JCQktEYnhhU3gxQmVkSXl2U19xc2tjVDFjUjNQNS03RU41bTM3ZlZnbTJLVlFpN3AtVHY4dnFDVHdZRmY3ZGFuUEttUk41SGVQSWtWUTJtbTFaRGN6Yl9EWEx4LXhaSmNSWXZOa3lid2cxbTBZeElHb1ZCeFFscW52TTZvcUNwX19URFJSVXRzVUo4TVpVdFV3WnkyZXAxQ19WMGlBS1JBMzNiRG1HWm5n?oc=5",
@@ -24906,29 +24776,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "4e3b06515bcc2bde": {
-   "title": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GRGg4TjJYX19vam1la04tZG0tbzA4c2RVOUlGT3diQWwwWDRJQkVIbDlQUVFITkVyVEdJZWxfbm5helI2MVREbWZPZDYzaTJPSDR5d2xuZDZ2bG8?oc=5",
-   "summary": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally Cryptonews.net",
-   "published": 1798000723,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798066898,
-   "id": "4e3b06515bcc2bde",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fa6e7093c38c8131": {
    "title": "XRP Ledger passes Avalanche and Arbitrum to rank fifth by total RWAs - PrimeXBT",
@@ -53882,6 +53729,64 @@
    "id": "8dc211177761d6df",
    "score": 0.0,
    "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "163e0a9333d4e57d": {
+   "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWZlbE0teHlMZ0xtX0YydjM3SEJGc0ZUaTctYVh0NnRjTlltMVl0cmlmbHVBdTk4WjhEMkFpamt1N0JKZ1g5dnYxOUxiMkpwRzllRlltdnN3akRybVJCSXQ0cmJoZXVSZ1V4T1BjUXAxRG81RHlCYkkzdUgwZkhMamEzdHFCRThTa012a0tURE93NWZKcVNSQXBvTDVxRHRwRXprd0pfUzF2bllNcnd6R2lkT00za2lVenJDaHFpZ3R1RTdBNGt4eXViTWJiSzdX?oc=5",
+   "summary": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen The Motley Fool",
+   "published": 1798173000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798173669,
+   "id": "163e0a9333d4e57d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0aa38ed58c18604e": {
+   "title": "Crypto News: Russia’s Sberbank to Offer In-App Bitcoin and Ethereum Trading - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjNaVzlWX3hxZW56QWgwTHF3UUtPUEZiTS1Kc1IyTDAyeVJYWm9YTlhLS0dsenZXRTNxeTNWdzFvbVJwSUd2b094ZXZtMkVSSUh4QlNjTWJNQVFyZ19yNWhHaVB4Um5yY0p4RllHNS11MG5wbHF2QWYzc3NIS2FrREVFOU1lNndiaXdncmhQRTRvWnVyaHBoTElxRUdQQUt5U29rMUk2eElTWTUyYTNySjVBdGdBczJqMVE?oc=5",
+   "summary": "Crypto News: Russia’s Sberbank to Offer In-App Bitcoin and Ethereum Trading CryptoRank",
+   "published": 1798171185,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798173669,
+   "id": "0aa38ed58c18604e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32ab7542d0c8f153": {
+   "title": "Bitcoin ETFs Saw More Than $6 Billion in November Outflows: Which Crypto Markets Grew? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWdyMVVCMmpoWEo0Sk52bFE3T3NqRGR4TXRiUFFZMmFDcHZndE5JVkpsOENfUXJGSWZMT0o5NWtHVmx3S3hIZm42NlQwR2pGYkhnSmJuNGd0WDRuZWh5UFFfYXRuemxuWnowaWdxSzEyMkc5OEFHdFpUVWd3ZVdzcmRsbWl1SGhGdWJCeExCWmN3TF90dno5RzRiMGMxLTZIS1ZFSm9uRXVMcGcyUFM3TzlJYy1HUGVzUW41MGN6dw?oc=5",
+   "summary": "Bitcoin ETFs Saw More Than $6 Billion in November Outflows: Which Crypto Markets Grew? Koin Bülteni",
+   "published": 1798142964,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798173669,
+   "id": "32ab7542d0c8f153",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
    "coins": [
     "BTC"
    ],
