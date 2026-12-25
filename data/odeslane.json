@@ -12,8 +12,6 @@
  "navrh-ETH-long": 1798225874,
  "navrh-DOGE-short": 1798226472,
  "navrh-BNB-short": 1797447061,
- "zpravy-8365f12d9a6c1e0a": 1796413860,
- "zprava-8365f12d9a6c1e0a": 1796413860,
  "zpravy-8cd3e7382c3ecd1b": 1796415067,
  "zprava-8cd3e7382c3ecd1b": 1796415067,
  "zprava-a0ce2bf549efeb0b": 1796415067,
@@ -4644,5 +4642,7 @@
  "zprava-7cfc396abf20e14d": 1798224070,
  "zpravy-e19d2906d7cae8a5": 1798225296,
  "zprava-e19d2906d7cae8a5": 1798225296,
- "zprava-2ee3530b4aaceba0": 1798225296
+ "zprava-2ee3530b4aaceba0": 1798225296,
+ "zpravy-495e04385efb46bb": 1798228272,
+ "zprava-495e04385efb46bb": 1798228272
 }
