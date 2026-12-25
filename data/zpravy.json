@@ -1,22 +1,5 @@
 {
  "articles": {
-  "2031527f4f63beb8": {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "summary": "“I cannot get my head around spending.”",
-   "published": 1797985800,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1797986254,
-   "id": "2031527f4f63beb8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "ae30ec6eb6da9fd8": {
    "title": "Solana Lender Lavarage Vows Full Payouts to Outside Stakers After $260K Drain - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GY25nVFZJZDFUOW5qOTV1SThUMWFXR29iNWZITVhIX2JuZHRFRDVteXRwNGl3Z3MyTDNaWUx1WURGWWQ3WENnT2VBMHpzS3A2b3FsbFotYkdXSFZPVUJ5ZFhyRG9obXVjcTc3MktTcGtVUlRoWXc?oc=5",
@@ -166,23 +149,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c689120a99a0b00b": {
-   "title": "Gold could turn months before the Fed does: TD Securities' path to $5,000 in 2027 - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmN5aWlHOUNFZUVJekRZSXBMRUJNbjl4RUpBUXJJU050RGE1TGxDQ3A1S0E3eElyd1RqeGlPVThHc05CcnB5TGhNMDhhbWk0SXdwODVmREIxX0hicTVIbDJpbktLVzdkXzB4ZlpxejNuTWFqcExUWlBCUlc2ZEszWTg1dm1heHRUbjZVYU5SQ2h2Z0YyYkhQMS1iQVlMOU1RaGJNZHU3ZXZHdmZ3aUUzdVdRUnIwdnRz?oc=5",
-   "summary": "Gold could turn months before the Fed does: TD Securities' path to $5,000 in 2027 investingLive",
-   "published": 1797985615,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797988272,
-   "id": "c689120a99a0b00b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -29853,7 +29819,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "c24348ea11a753d4": {
    "title": "EU Crypto Sanctions Will Hit Exchanges Brussels Never Named - CryptoRank",
@@ -29947,7 +29913,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "0d8d66d773c918a6": {
    "title": "Ukraine signs law setting crypto market rules - grafa.com",
@@ -30548,7 +30514,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "cdcb89f1fc8eac38": {
    "title": "1 PEPEINU to XRP - pepeinu to Ripple Live Exchange Rate - Bleap",
@@ -30605,7 +30571,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "a620c5a66c651f39": {
    "title": "Silver Price Forecast: XAG/USD hovers around $42.00 despite facing Fed rate hike pressure - FXStreet",
@@ -31141,7 +31107,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "21dd4cd82ad59108": {
    "title": "Houston vs Philadelphia: Spread - Coinbase",
@@ -31865,7 +31831,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "9546c1baf2a604b7": {
    "title": "1 ZANT to BNB - Zanthropic to Binance Coin Live Exchange Rate - Bleap",
@@ -32318,7 +32284,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "fa8b38ef3f1b98b2": {
    "title": "1 BRINGER to XRP - Binance Bringer to Ripple Live Exchange Rate - Bleap",
@@ -33558,7 +33524,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "088b19edce5fe1b4": {
    "title": "Fed Rate Hikes: Trump’s Fed Clash Puts 2027 Borrowing Costs in Focus - CoinGabbar",
@@ -35496,7 +35462,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7baeb8376acd165f": {
    "title": "New Zealand Dollar rebounds as US Dollar weakens despite rising Fed rate hike bets - FXStreet",
@@ -35691,7 +35657,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "15b5381c4c0e2f2d": {
    "title": "Polygon (MATIC) MATIC - Blockworks",
@@ -37211,7 +37177,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "a508dec6365f0fb0": {
    "title": "XRP Wallets Hit a Record High. So Why Is the Price Down 60%? - BeInCrypto",
@@ -38824,7 +38790,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "cefce84f93cf8523": {
    "title": "1 CURVEBALL to XRP - curveball to Ripple Live Exchange Rate - Bleap",
@@ -39117,7 +39083,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "eba6dd070419bacb": {
    "title": "Fed’s rate pivot and quantum upgrade could drive Bitcoin rebound by 2027, says T. Rowe Price - Cryptonews.net",
@@ -41122,7 +41088,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "563bd68b91b26e62": {
    "title": "1 ETH to PUMPSCROLL - Ethereum to The Pumpscroller Live Exchange Rate - Bleap",
@@ -41605,7 +41571,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d6539b0a74974cc7": {
    "title": "Trump Says ‘The Biggest Problem We Have Isn’t China, It’s the Fed’ As Interest on the National Debt Costs $245 Billion in Last Two Months Alone - Yahoo Finance",
@@ -43605,7 +43571,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "657a9ade2083ebf1": {
    "title": "Convert 0.001 BNB (Binance Coin) to NGN (Nigerian Naira) - Bybit",
@@ -43641,7 +43607,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bc779ff9fdb37da3": {
    "title": "Asian Regulators Advanced Stablecoin and Crypto Rules in 2026 - www.tokenpost.com",
@@ -47502,7 +47468,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "723f2f3306739537": {
    "title": "1 DOUGH to XRP - Dough to Ripple Live Exchange Rate - Bleap",
@@ -48103,7 +48069,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "b813468aba1cb216": {
    "title": "Convert 500 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
@@ -48779,7 +48745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "7dd53c71889864d6": {
    "title": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT",
@@ -48970,7 +48936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "f53c2112b630ed49": {
    "title": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success? - 24/7 Wall St.",
@@ -49008,7 +48974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "977f447f201ec587": {
    "title": "Ripple veteran calls XRP-linked firm’s collapse ‘a punch in the gut’ - www.thestreet.com",
@@ -49958,7 +49924,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "a7c56ecb03458879": {
    "title": "Convert 0.001 BNB (Binance Coin) to EUR (EUR) - Bybit",
@@ -49996,7 +49962,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "f77688d6c77023ee": {
    "title": "Chainlink’s Daily Trend Holds Neutral as Short-Term Momentum Weakens - TOKENPOST",
@@ -51684,7 +51650,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "382acd2ebc564705": {
    "title": "5 Cryptocurrencies That Could Explode in the Next Bull Run - 24/7 Wall St.",
@@ -51917,7 +51883,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "dc07acb3dc9bbc5a": {
    "title": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
@@ -52261,7 +52227,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "e7e872c95fdfafb2": {
    "title": "XRP Ledger Moves Post-Quantum Target Up a Year to 2027 - CoinMarketCap",
@@ -52772,7 +52738,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "bae68ab48fe67850": {
    "title": "Solana ETFs trail XRP by $360 million despite an earlier start - Cryptopolitan",
@@ -52811,7 +52777,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "1677a7edf295b062": {
    "title": "Sberbank Opens Bitcoin, Ethereum Trading in Online Banking - CoinLaw",
@@ -53650,7 +53616,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "26ecf23d0792ba46": {
    "title": "XRP price at Dec 24, 2026 at 7pm EST Prediction Market - Robinhood",
@@ -53688,7 +53654,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "793ff9f042846b52": {
    "title": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026 - TradingView",
@@ -54354,6 +54320,156 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d297263306b696d1": {
+   "title": "ETH price range on Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMmpVNm5uSE5oakNadGE3MXVUN25XVXZnQlNmcF9KM0ZseXVXNjVla2Fub2dSZUFVdFBJclhyU2Qza1FoV0ZvaFh3SWRlV3dDSUl6cTdUT3pKNzJRYTZpc2JEQ1o1VzFteXVLenpzS3hScjlTRGJQLW9vbmRqdXk3eXRLT2I5Z2JBRFNYLXgxRktqYUdEcVBvNDRBZGJyRTAxSHJwcl9UdVZjWUI3bk1uUkFWR1R5QQ?oc=5",
+   "summary": "ETH price range on Dec 24, 2026 at 6pm EST Crypto Prediction Market Robinhood",
+   "published": 1798150115,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798158686,
+   "id": "d297263306b696d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 25
+  },
+  "6c41518e9b3e423f": {
+   "title": "How Often Has Holding XRP for 3 Years Beaten Holding Bitcoin? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa3Zlc1hpeF9aVkxZT0RDMm9TOFZKUTNRVmFEWlRqSXdMdmRfT0k2S2hKMVB4NU1XTHdYM1ZjMFJ2YlhBdTMxRC1INjZWNUVaa3B0LWtLUTBTNnY4Vnk5WUlEUGNVc3NOeGxvTllkbG5LRjZTVWR2NWR5OVNHQTBCTWk2V2d0cjMtN1FlTmVrXzdOc2tzTkI1ZXliYkRienpmY3Jmb09wWm9xaTdzUnVqVHZLSEEwLWtHY0ZZ?oc=5",
+   "summary": "How Often Has Holding XRP for 3 Years Beaten Holding Bitcoin? 24/7 Wall St.",
+   "published": 1798157820,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798158686,
+   "id": "6c41518e9b3e423f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec06762dfb3e261f": {
+   "title": "Ethereum Attester Slashing: How Will Prysm v7.5.0 Change Things? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYkVvLWFyQjg4c3VDX1EzVlo0UnROeUNtVnZCQWxOTEozbTFKX29YMUR4a0x6dTR4azFKZDRrMm83d0NPcF9lckRUNDJuQlcwZ2pMbFJpcmh5NVRpTXpGZ1IzUi13S2J3czNuNUVnVnV4YXNhWF9sbWlRdWU1U012dkVR?oc=5",
+   "summary": "Ethereum Attester Slashing: How Will Prysm v7.5.0 Change Things? CoinGabbar",
+   "published": 1798110000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798158686,
+   "id": "ec06762dfb3e261f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4b0101c4c7e4f30f": {
+   "title": "Russia’s Largest Bank Sberbank Launches Crypto Trading Service for Bitcoin, Ether - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zT2g2YkxvbXNDUEJPSml5elhJT2kzbkpLbHYzaVRoLU1ucTVDTDBFWFc5RUs0UWFrZ2tWdVBLaEdrSlduYkpqTTNOcEV6TDU2RTU3bw?oc=5",
+   "summary": "Russia’s Largest Bank Sberbank Launches Crypto Trading Service for Bitcoin, Ether bloomingbit",
+   "published": 1798098800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798158686,
+   "id": "4b0101c4c7e4f30f",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "09b407b9dbc7754e": {
+   "title": "Dutch court to rule on suspending Meta smart glasses sales in the Netherlands - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zRDE0OFdtdmFnMDJUb0ZJTUVvT0Z2NGV1VlB2OFR3ZWJxM05jV3FsRjI4Rkc3VEwyNTg2RnFUdlVqMVgzUE8tNmE4ZFFBWDFFa3RfYnpzZUhnQ0RvWU5NekVoVGdjLXM5NUFMOWZmNTFaOGFkX183Wg?oc=5",
+   "summary": "Dutch court to rule on suspending Meta smart glasses sales in the Netherlands Crypto Briefing",
+   "published": 1798110464,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798158686,
+   "id": "09b407b9dbc7754e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b972083acb65e6b6": {
+   "title": "Why Has OpenAI “Substantially Slowed” AI Progress? Sam Altman Explains - The Market Periodical",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbXdueGpwVDJYT2JBMU1neXBjZG9tUnhwSXRkQVhZRFFKVWVrRnZRbFlfTGp1Z2Qxb0wzSWgzWldka3dPclVCa3JheFNXWkpZc0h0TnZZOEpIWVprN0trRjJkYkdkWERCTEpRRi1CbzVUVEw2NW9fNXdIUUJCYUs2Sm15NW1QcUdMRGNBVF8wWUZhWmFxckdVWW9NUEVZM2tDODdHbFl5U1NkSmppYkd3Ug?oc=5",
+   "summary": "Why Has OpenAI “Substantially Slowed” AI Progress? Sam Altman Explains The Market Periodical",
+   "published": 1798128001,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798158686,
+   "id": "b972083acb65e6b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a66b2429a641212": {
+   "title": "CryptoUK Advocates for Regulatory Clarity on Cross-Border - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHVuTnRjdGJRbVAwdDZMTzhiZThPejVyZzMxc2t3WnNWclhaODd0OW5IdHdNcFMxQ3NYS0dnNG1CTFphUVlWRDgxV04wc1d4WlZpOUVFb1ZvM1NnX2pXNklONjBHajdNdGdkU0JnVHNESlBPRzgyME9JY1Nrb28xMG9xSGVWbTYzZFE?oc=5",
+   "summary": "CryptoUK Advocates for Regulatory Clarity on Cross-Border Coinfomania",
+   "published": 1798126630,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798158686,
+   "id": "1a66b2429a641212",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "70add3fd3011f07d": {
+   "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbURPalhNNXZyYmd5NzVDX0hEdjBDTElHYkd0NFZieHR1d09FeVdnNzExMFV6dFVZcmlwVHJqOFBZblgwRlpBMng5aVllOU9qdkpPM3QxcjlJdmpDZkpHSFpOVjN5WGN0RnBvRUhHNTY0d1BlNE12bFQ0RDYteDJ2MmtZNDdRSEVUMjR1RUliTnBrRmltZDQyQ2pnNEtEaHRPSVJnTVBfZGR0MzZwbzYwM1VieXpIVERVdVBUZ0p3Y3VRNE1XWlBCdV9fV2Jvb1ZnbE9STUg0aVRXbkxxXzI1cXRkbXNWa2d2cDRjRkxXZ3VsYzBkREZJamVfaWlJNmwz?oc=5",
+   "summary": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm Stocktwits",
+   "published": 1798157841,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798158686,
+   "id": "70add3fd3011f07d",
+   "score": -0.635,
+   "words": [
+    "sticky inflation"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
