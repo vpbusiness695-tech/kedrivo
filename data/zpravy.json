@@ -1,63 +1,5 @@
 {
  "articles": {
-  "f1ce200fb80851ee": {
-   "title": "Bitcoin’s 6.6% Rally Can’t End a 48 Day Losing Streak for Short Term Holders",
-   "link": "https://bitcoinist.com/bitcoin-short-term-holders-loss-streak/",
-   "summary": "On December 16, the loss on recently moved Bitcoin was $128 per $1,000. By Tuesday it was $4.70. Why can’t that tell buyers their break-even price?",
-   "published": 1798001112,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798001468,
-   "id": "f1ce200fb80851ee",
-   "score": 0.501,
-   "words": [
-    "loss",
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7964c4613956cf26": {
-   "title": "'Bitcoin Doesn't Break Under Pressure..It hardens': Anthony Scaramucci Says BTC Developers Are Uniting to - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFRPa2ZNSllfNUwyLUNCWFdGYTk3SWlZZGZzeDBtRjdhcFhVUVF2WnU3cTFLUTVsQm5qSnIxVl9OcFNaZGxIZ0RSRzNmbzFGSnc0RHlvWWRKVmV0d2ItcUdrVG1wRmgxeVFwaGZCc2d6SWc3QzlWbmlmVVBSRDlzTzdZX3cxdmdZWVg3bGRoaElHSUhNV2FPMkxRNjljTXlEVE1wN3BubkU4dXJFcTRqM2YzeFdpVzdGbGU1bnB0cVN5ejF1OVoxbjBWSm5VdDdIV3lzVThMd245Zw?oc=5",
-   "summary": "'Bitcoin Doesn't Break Under Pressure..It hardens': Anthony Scaramucci Says BTC Developers Are Uniting to Benzinga",
-   "published": 1798001087,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798001468,
-   "id": "7964c4613956cf26",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "21328c4dcc779c19": {
-   "title": "Zcash News Today: NU8 Goes Live, but Holders Must Move Funds First - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rbm1vdE14OXV0eE51eV9oNUoxUzdHV1R1UUVCd0ZCTldpR2dPakF5UnBJc1RVYVpfRTgyUkpWTkY2M09YcWRUUnBnSlByU2VNeW1CclJuM0VKdTNLNmUwSHp2TDF2YlY0N1dUNExsSmpYbWE2?oc=5",
-   "summary": "Zcash News Today: NU8 Goes Live, but Holders Must Move Funds First CoinGabbar",
-   "published": 1798001361,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798002105,
-   "id": "21328c4dcc779c19",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "45ecfc96f711ba19": {
    "title": "Solana targets Asia with key deals – Can SOL turn RWA growth into gains? - AMBCrypto",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSkxzTXFpZDFNTjRONXAyLVZuaTNoN3M3N2NlZ3NMSTNkTHlUd3JGT2dybU9CM2thLXgya3RJMkQ5TDZaWlBMaGxkYW5aSUxaZ0Z1aXZIREkwVm5SSlJCWEJmV0NDMGczMUtVekZQMkJEMnIyTnlZNkpucGVYN2c4UU5DclRxa0ZIOWhxZFh1bDVabGFtWk9j?oc=5",
@@ -206,25 +148,6 @@
    "id": "8e000a3bfd64029c",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb2e8d5873ae580a": {
-   "title": "Ambios Network Wind Down: What Happens to the Token and Sensors? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SQlFMSzJXemJKdGd4R01nMFlDYi1BOFR0NGZSa0puME80WmFnR0x3SExfQVk1RTRSVkhKZklBampocmhRYnVYTzFUa081ZUlOVFdWMnBfb3k5dGhvV1duVGkxRG43OGxIV3pUV1VIVlI2aFVUMW12cnUxNXg?oc=5",
-   "summary": "Ambios Network Wind Down: What Happens to the Token and Sensors? CoinGabbar",
-   "published": 1798001400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798002671,
-   "id": "eb2e8d5873ae580a",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -492,25 +415,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a291fc0f39e29c78": {
-   "title": "'Bitcoin Doesn't Break Under Pressure..It hardens': Anthony Scaramucci Says BTC Developers Are Uniting to Tackle Quantum Threats - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQRUJtRzdFTGRYdEIxQWFqV1lGalJrZnp4MmlSdENsY00zSUs4QjlOcUZXR0U0RWZBU2JlYnhsVE54ZV8yeVk2OEllWmJsUVNfeXNWd3RMMVVnRXZkS0lNMFVvS1o0QmpRbkRPOHY2Y1BpUXB2ZXpNT1o5d3A2cFVIYS1SMDZKQV95QkExWGJnVEd1V09FM0pQclhNQ2RlSlZTWGRGanNYRmlJVkZzdUJQSllqSlVfdXkxR3JXMnJEVVlGYXk3WE5Lb05vMmlTcy1KUlFfcFFzZEVSb1VYMzdiY0RNYzh3VG53b3hsdlpISVpKY2lWSG1UU3k5OTBTYlV0a19lOFVMeVBuQkM3SXhhZw?oc=5",
-   "summary": "'Bitcoin Doesn't Break Under Pressure..It hardens': Anthony Scaramucci Says BTC Developers Are Uniting to Tackle Quantum Threats TradingView",
-   "published": 1798001040,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798005689,
-   "id": "a291fc0f39e29c78",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "79d1c95af4efb6cb": {
    "title": "Battered Bitcoin Braces for $9 Billion Christmas Options Expiry - Bloomberg.com",
@@ -6169,23 +6073,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d0ea4be1c7d6e2d8": {
-   "title": "Gold holds ground as markets await U.S. inflation data - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
-   "summary": "Gold holds ground as markets await U.S. inflation data CNBC",
-   "published": 1798001160,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798025492,
-   "id": "d0ea4be1c7d6e2d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "4aa484e29c38deb5": {
    "title": "Japan Said to Use 3.9% Rate to Calculate Debt-Servicing Costs - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN1NrZ2RzejBDNEpqejlPdFRtS0txUTdQMGNiZnJQeEZtVkFJZmtHekEwQnY1cTZzVm1nbnNaMUpSSXhIc05WT3BYaUwzWnhSQjBic0tkX2VvTS0td29ONUtyNXRqZFRNbkdxd2diYTVhbW9sRWxYOEpaLVhiZkdkaXdpN0R1TnFfdHhGYlIzUDhqRkV5eGFtLTZDQi1iRDFzZWtGZ3NNMlVSQ1pMQkxnNg?oc=5",
@@ -10625,25 +10512,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "c2e08a8e567218fe": {
-   "title": "1 BNB to BRIT - Binance Coin to Britcoin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FemRhVzVGTVZTeVdzcWJVck9FSjYzRUFoVHV5NTZxZ0hQS09nTjEtQnM3TVdnSzFidFVybk5KNEREN0ZJdXEyS3d3RkdUYTA3TFd6RFdwUmpOZ2c?oc=5",
-   "summary": "1 BNB to BRIT - Binance Coin to Britcoin Live Exchange Rate Bleap",
-   "published": 1798001004,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798034491,
-   "id": "c2e08a8e567218fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "e001b7d7de97a35f": {
    "title": "Avalanche C-Chain Records 42.1% of Its Lifetime Transactions in 2026 - Hokanews - Howl.link",
@@ -28860,25 +28728,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bc8588642a093fdb": {
-   "title": "ApeChain Ditches LayerZero for Chainlink. Which Tokens Need to Move? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05cmJBT3NGVTFCQjJpaVF3QmtVSjd6Zk5BQ3hlUWUzVThHVF9FUlN6MWNESW9YYXN0ZUs3MnRuUnBaUF9MalBXWnRiUVk1b05QbkRLNDQ2a0hWVUh2THVzelV2WndNX1F5b1dtbW90SGh0UlVjSkE?oc=5",
-   "summary": "ApeChain Ditches LayerZero for Chainlink. Which Tokens Need to Move? CryptoRank",
-   "published": 1798001126,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798086700,
-   "id": "bc8588642a093fdb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0156cffb23a5abea": {
    "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75% - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYURNSmdBT2NJU2UzUW9pdEFfc2tTWkpLanJYQlZ1WTdmdXNNejJfc1RjRWRjX0ktOFpiUjYxODdHbWg1S18ydmg4c0w0cFlRenlOQnZPbG9YeG56c0JlRldieWk0WVRZRGZCZURaVTRjdUVTczB0Y0sxbnE4cDNubkRoVEtzNk1tVEFuOWpGYVJjMDA?oc=5",
@@ -46232,7 +46081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "93ec40ed2edd1a06": {
    "title": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success? - The Globe and Mail",
@@ -53789,6 +53638,44 @@
    ],
    "coins": [
     "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ac8dbd928a2bf89f": {
+   "title": "Ethereum Price Prediction: Could $1.33 Billion in Options Push ETH Toward $1,770? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3FfM1lvRHBybHZneEx4VkpLTW9NeFVUOS1WbnhYY0xOZlE4czRMbDAySnYtd0hTRGhQTy1xRklIQU5qNXcydE1VdEVjUlFibmowcVJzX0JxMUNFd1JhdkJRaXF6bDRUSmxwTFhXNUQ5WUhMSlc2NFpSTm9abDg3cTdkMUNOZkZDV1c3ZzEzQzhhSnFzSUlZMTF4NTgzMUhTXzYwRHVNUDZBWXowalY1VE1lOWdFQQ?oc=5",
+   "summary": "Ethereum Price Prediction: Could $1.33 Billion in Options Push ETH Toward $1,770? CryptoRank",
+   "published": 1798169739,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798174272,
+   "id": "ac8dbd928a2bf89f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ccaa93f27a6814de": {
+   "title": "数据：ETH 突破 1600 美元 - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1TGprYzllbWNIZTBJdEtmcGpmZjNONzhONDk2UFZUWm5yRGt0RURsc0lzS2RQcFBJZkZNbkE3MWNLcVJXQmljVDNOZjVMdzl5c2czZFVXLU0?oc=5",
+   "summary": "数据：ETH 突破 1600 美元 CryptoRank",
+   "published": 1798159440,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798174272,
+   "id": "ccaa93f27a6814de",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
    ],
    "macro": false,
    "crypto": true,
