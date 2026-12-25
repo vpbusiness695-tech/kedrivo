@@ -43,13 +43,15 @@
    "direction": "long",
    "since": 1798222872,
    "until": 1798230072,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      119
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LINK-long": {
    "coin": "LINK",
@@ -116,8 +118,10 @@
    "direction": "long",
    "since": 1798223487,
    "until": 1798230687,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-long": {
    "coin": "AVAX",
@@ -144,8 +148,10 @@
    "direction": "short",
    "since": 1798222872,
    "until": 1798230072,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-short": {
    "coin": "AVAX",

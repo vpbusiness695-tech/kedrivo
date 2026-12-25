@@ -1,26 +1,5 @@
 {
  "articles": {
-  "ecd83ff9a3f1ce0d": {
-   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-   "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-   "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-   "published": 1798059663,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798060267,
-   "id": "ecd83ff9a3f1ce0d",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "34d011b617f188df": {
    "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
    "link": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
@@ -56,64 +35,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7d6654d682de34f7": {
-   "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-   "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-   "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-   "published": 1798059240,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798060267,
-   "id": "7d6654d682de34f7",
-   "score": -0.896,
-   "words": [
-    "drop",
-    "hack"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "b363f1d51274a6eb": {
-   "title": "Zcash co-founder says Bitcoin must adapt to quantum threat or risk going obsolete",
-   "link": "https://www.investing.com/news/cryptocurrency-news/zcash-cofounder-says-bitcoin-must-adapt-to-quantum-threat-or-risk-going-obsolete-5102854",
-   "summary": "",
-   "published": 1798059381,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1798060267,
-   "id": "b363f1d51274a6eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9b1871f923c6305e": {
-   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSkE1N3lJTVQyQzFRTmF0QTZvV1dIUGZfQmpyMWU5MnJib2d1dDNJWjk0MFpCQ3NoaTh6a29PNlZfZlFsXzh6QVhZLTlScFplR3RWdlhUWHpSNUtwTXRhOXdRWHpzRXdhQUhNWlJrenRlZTJ2ZzJ4aTFJRkpFZkRuMzQyUEJuVUZ2a2FPb1ZRb2pPcXZCMGZCRTY2S1RuN2RkQ0N3a0oyVHF2UQ?oc=5",
-   "summary": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats Decrypt",
-   "published": 1798059663,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798060267,
-   "id": "9b1871f923c6305e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "12c8c2ba18a26ebf": {
    "title": "Ireland appoints BlackRock, Ripple and Kraken parent executives to digital asset advisory group - PrimeXBT",
@@ -174,25 +95,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "5c33a4180f0b0b26": {
-   "title": "Zcash co-founder says Bitcoin must adapt to quantum threat or risk going obsolete - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU3NMRklVWXBGb1owcGh4c21zMnpnRFR1V0xhcmR1MGRiTHhQVXA0VllTN2FGQ1FkbDQ1dkc0b0lIQ3IzMWFzTlpRSXdfN0RCVkt0TzlJQWw2WGtPT0E2T1p2Rk50enpReWk5TThCUVhkdExXdjVKVW1VZDFrTVBTN0xvX0JBNTJLY2hjNGl2bVpETTVHQTFhckxzUFlQTDZja013U1VYUWJzQkFvY0IyN21KZ1FJR3NCV0JLT1NUTHVjTFphUXhnQldSa2dnVmlYQTFYdFN3?oc=5",
-   "summary": "Zcash co-founder says Bitcoin must adapt to quantum threat or risk going obsolete Investing.com",
-   "published": 1798059429,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798060867,
-   "id": "5c33a4180f0b0b26",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a73f21f93982ce44": {
    "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking - CryptoSlate",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOakRnQXNBckJEdHJYdFFGcDlvS28wU0hsYlNkc293cXVqcVBoaGRCSm4ySU1NWVI2dHFCTzdEWW1Kbnd3cTZJbDRLQ1l6ZlpNcHdtdFpzbXRtbEFmcWprWWljQ3BSaEM3cVRWOGpYNHFlTVBSSVNpYnRSRzNGZTdiWGtNMmVsYzNEZVB5aGQwRURBWDdxcFRZdnViMUdXeGFvUkJzaTBoY1Y?oc=5",
@@ -246,25 +148,6 @@
    ],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "813ee52af41de74c": {
-   "title": "VanEck Announces Significant Staking Update for Its Avalanche (AVAX) ETF - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xWTVHWkVidi1sa3AyZmJwZDVRbEJmY0RkeEk0czdpSG5OSUVXeGtQSjlnQ3JFWkE1YkRyRjZIUTB4b1lad2drbFQyeVBTdm9hRDZ2RDJ6RmFxaXVueFNHbHhMOHdMbkY2RUVSTmY4S21zazRKUG80VlhPYw?oc=5",
-   "summary": "VanEck Announces Significant Staking Update for Its Avalanche (AVAX) ETF Kriptofoni",
-   "published": 1798059420,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798060867,
-   "id": "813ee52af41de74c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -593,26 +476,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ff14d01321d729df": {
-   "title": "Why Ethereum Could be Gaining Relative Ground on Bitcoin - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbHF5MWtiZ1NqY04yT3hob0ZZSU51Zk1zRzQ0NWVzdU5ObHRzdG81dXJvU1NfLTFDOHdNdnI4U1N3bEd5My14TTh6TlpIOWwxOWpKNnhBSG1fUFduVVRqcXhtUWVoUWxNbUlZX0NLNU11UnIyM3ZHWTROcWxDTHVoSXFvWkR0RWZ0VHBVR1d2RXhpelNE?oc=5",
-   "summary": "Why Ethereum Could be Gaining Relative Ground on Bitcoin CryptoRank",
-   "published": 1798059482,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798062062,
-   "id": "ff14d01321d729df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "aaa1d9e00f9b6162": {
    "title": "Charles Schwab Calls XRP a \"Show-Me Story.\" What Would Change Its View? - 24/7 Wall St.",
@@ -1117,25 +980,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "09366687940098b4": {
-   "title": "Morgan Stanley names two rivals beating Bitcoin on one big threat - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUWs4eDk0Z0piUWpTVVAtN2F5VTJmckt4Z3FwLUR2akxzNmpWN2FudFFOMlc0MUtEbjZ2TGlxb3I4Rkg4eVd1TEVLLUkybHNFdkdOOWRUcUZPRlU3T2Y5TENiLUNOYVk5V3pSbGZyeG5hY0pLQ2JhSXYtRGw1cGE3N2tTdURZd0tTNEgzeUpQU3ZxX1huTjZzN0ZvWTQ?oc=5",
-   "summary": "Morgan Stanley names two rivals beating Bitcoin on one big threat Yahoo Finance",
-   "published": 1798059600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798064471,
-   "id": "09366687940098b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3e5e9c51d753c25b": {
    "title": "Hashstone Bitcoin Quantum Proposal - App Developer Magazine",
@@ -24697,7 +24541,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "bea0b5315d4e1436": {
    "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027 - Yahoo Finance Singapore",
@@ -25649,7 +25493,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c7763d3ed407950e": {
    "title": "Silver edges higher with Fed rate hike expectations and US-Iran tensions in focus - Traders Union",
@@ -25871,7 +25715,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c6a0f3d021f1b114": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -25993,7 +25837,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "d93cb16f83334ace": {
    "title": "Gold fluctuates as traders weigh Fed rate outlook - The Star",
@@ -26606,7 +26450,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "437d1477ae41cd14": {
    "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
@@ -27937,7 +27781,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "7f7e7ffc98a877ad": {
    "title": "Bitcoin is about to close its third consecutive red 6-month candle for the first time in 11 years... The last time this happened, $Bitcoin (BTC.CC)$ rallied over 11,500% in just 2.5 years. - Moomoo",
@@ -28071,7 +27915,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1dfa5abe22f5a7d1": {
    "title": "ETH price range on Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -28873,7 +28717,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "75b7945b6e7cefc9": {
    "title": "XRP price at Dec 25, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -29514,7 +29358,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "7637c7d43b0862d1": {
    "title": "Convert LINK to GYD | LINK/GYD Conversion Calculator - KuCoin",
@@ -30446,7 +30290,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "31d7c98057407f7f": {
    "title": "BNB Chain Post-Quantum Security: Can It Handle Quantum Threats? - CoinGabbar",
@@ -31197,7 +31041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "aef61746b24d38f6": {
    "title": "Bitcoin nears $50k as crypto extends Christmas rebound - Investing.com",
@@ -31754,7 +31598,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -33683,7 +33527,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8d853c2d9643e0e1": {
    "title": "Cardano Seeks Vote on Governance Rule Changes Ahead of Dijkstra Upgrade - bloomingbit",
@@ -34550,7 +34394,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2b14c8f5ba1b2bbd": {
    "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power - Yahoo Finance",
@@ -34641,7 +34485,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "010ad16552297475": {
    "title": "STONK (stonkfun.xyz) Price Today | Live STONK Price, Chart & Market Data - Binance",
@@ -35419,7 +35263,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4216b8ab0c8a11b4": {
    "title": "Harga Bitcoin (BTC) Melejit Nyaris 5%, Dekati Level Psikologis - investor.id",
@@ -35721,7 +35565,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3826f6b2eae924ea": {
    "title": "Key facts: Bitcoin Strategy bought 1,500 BTC; Sberbank trades; Gemini moved 99.87% - TradingView",
@@ -38099,7 +37943,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "97bf3ee2e321db4d": {
    "title": "Cardano price on 24 Dec at 5:15 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -38810,7 +38654,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "677c5c637e983713": {
    "title": "Naira Appreciates to N1,397/$1 in Christmas Eve Trading - Business Post Nigeria",
@@ -39420,7 +39264,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "7ee14015f1ecdc33": {
    "title": "Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover? - Yahoo Finance",
@@ -39872,7 +39716,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c84486112be70c1a": {
    "title": "Bitcoin Surges 5% on Christmas, Nears $50,000 Mark Again After Half a Month - NewsBreak: Local News & Alerts",
@@ -41026,7 +40870,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "fdb44a8d35d80570": {
    "title": "Forget Nvidia: 5 chip equipment stocks could face bigger risk from new China chip bill - moneywise.com",
@@ -41308,7 +41152,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "b22399c6ef8daa3b": {
    "title": "Binance Wallet says its cross-chain vendors do not route through affected contract - Cryptonews.net",
@@ -41344,7 +41188,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "e110dfaf62ac6a52": {
    "title": "Binance Red Packet Code 26 December 2026: Claim Guide - CoinGabbar",
@@ -42482,7 +42326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "6006544fff644699": {
    "title": "Cardano price on 25 Dec at 4:15 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -42824,7 +42668,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "b414ee6ba0788d8c": {
    "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
@@ -43276,7 +43120,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d60762c91fb01ee2": {
    "title": "Quantus Price (QTC/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43684,7 +43528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "217a81a3177c38e8": {
    "title": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - NewsBTC",
@@ -43962,7 +43806,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "14763c872b22b93c": {
    "title": "No Fed Official Has Leaned Dovish for 158 Straight Days, Bloomberg Economics Warns Rate Hikes May Overshoot - BigGo Finance",
@@ -44376,7 +44220,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "df52017608b28938": {
    "title": "Can Chainlink reclaim $7.84 as short-term momentum fades? - Cryptonews.net",
@@ -44567,7 +44411,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "df4c11c6d36eddb3": {
    "title": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? - Yahoo Finance",
@@ -44603,7 +44447,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "a74aea1acf82babd": {
    "title": "Convert 10 ADA (Cardano) to JPY (Japanese Yen) - Bybit",
@@ -44703,7 +44547,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "56930f3dac80ae8b": {
    "title": "Dogecoin Casinos for 2027: 10 Platforms Compared on Minimums and Network Options - Crypto Daily",
@@ -44799,7 +44643,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "0ca91d73ee78d6a6": {
    "title": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? - AOL.com",
@@ -45083,7 +44927,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "495e04385efb46bb": {
    "title": "Binance Wallet launches $1M program to cover cross-chain bridge exploit losses - Crypto Briefing",
@@ -45183,7 +45027,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "7a5bb2cda1668593": {
    "title": "Mortgage Rate Predictions for the Next 6 Months: January to June 2027 - Norada Real Estate Investments",
@@ -45238,7 +45082,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "3b368d35df3bb099": {
    "title": "Prediction: Could 5,000 XRP Become a Six-Figure Holding by 2030? - 24/7 Wall St.",
@@ -45825,6 +45669,105 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "8ef9f506e9165851": {
+   "title": "ETH price range on Dec 25, 2026 at 3pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWxIV3BKMHRKQ1FZaUxqbVhoSXBrdTBBMG9UWnJBMmpqOWdvNTlUeHUyWXAxMWtoUnA0cGdnbTFvUjhQbXNPUTZLU29Qc2Z1OVRYbmRpRWhiN0c5d3hjWjJHSTNGMlA2SlR5a3VEem5lOXNvM2NiOGVNWVJKa3RqU3lyRW5pNzBuUGZ1SHVEaFB3ZjFvQkVEWG8wcGxpOFNEejFDc1VZWXhfcWZzaTFXSThaRXdwQQ?oc=5",
+   "summary": "ETH price range on Dec 25, 2026 at 3pm EST Prediction Market Robinhood",
+   "published": 1798225362,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798232493,
+   "id": "8ef9f506e9165851",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 11
+  },
+  "f781871486bc7417": {
+   "title": "XRP price targets $0.815 – Can tokenized stock debut fuel the next rally? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqSDM0eVo0V21fWVRfTzViMXVnd2VRT2JDajdoWUNCYXBsd2NiNUZsMWN5Vnp2Y0JPVjFWaEVhMFlIamdmaF82QjNTZTVoaVQxV1ZnMlRlcFo2Z0E?oc=5",
+   "summary": "XRP price targets $0.815 – Can tokenized stock debut fuel the next rally? Cryptonews.net",
+   "published": 1798159803,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798232493,
+   "id": "f781871486bc7417",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c2645bb264d73b6d": {
+   "title": "Cypherpunk Technologies Tokenized bStocks Price (CYPHB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EY2xITjJkY01helhoTDVqeUh2aDlsanZPYnB6TkVPN0M3TDhFYkloNE45dHpxSVFmYWttWnB0Y0hfUTN5MjVmRlRqc2tJdklYc3dxMHNCSmFzeG1CWjVYMGQ2SGloUEF5UXdDQllYSFB0aWQ2SVBIUmY1U2NTcTQ?oc=5",
+   "summary": "Cypherpunk Technologies Tokenized bStocks Price (CYPHB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798188840,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798232493,
+   "id": "c2645bb264d73b6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "85febc83fb83c475": {
+   "title": "Prediction: What Would It Take for Chainlink to Reach $100 or Solana $1,000? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaHBzOHlLVzM4eEtYcmJ2X3l0dWpTLURpM0VtMkxRdXR3d01zTjg0T3hQTFM4dnFOSWZhZVg1RkFZXzNXMjVHdTZHWGQ4SXg2ZzJmSVNLTUZkdmVSYTNteEN6VWhaelhJWFVCQXpjSWpaNW9POWVRckxFYlZqYTdsU1dDM1hJaVhzb3R4UEVSNzZ5SlR1cUxKUTZxeHNHSWJ5MTdkbjhzaHhIMzRKSVhjQ0Zja3VtVmxoZHNVRElsaDFRQUZQcXJZWTR3?oc=5",
+   "summary": "Prediction: What Would It Take for Chainlink to Reach $100 or Solana $1,000? 24/7 Wall St.",
+   "published": 1798231740,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798232493,
+   "id": "85febc83fb83c475",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ecbaf7921f5b7ab": {
+   "title": "Does Chainlink Still Need Ethereum to Recover Before LINK Can Rally? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaWplb2xLYkxadkdtQ3U1bWlmSDgwR2dkNE5uYWRlYXVnSU1KXzdmb2dzbVZiVmFLODB1aE5ORXFyLW9IeEpiZndYYV9oUXpZbTJZOHZWZWh6WVRNcUdTQ18wWm1iMTJBVEFDalZOam9FOGFIX25jWXFPei1KNmZibkx3Z2FvNVVMRElDaHlySHh2eE5TVjVNclVrUlNId19wQXB4X3FEUVpnaXFmRU9NeVBrMHJYRmZOaElyRi1wUUl0b3RwOU9yTEFPSWxHWGg2LUFpdVdmRVEweE4xTnctNHdpWjc3dw?oc=5",
+   "summary": "Does Chainlink Still Need Ethereum to Recover Before LINK Can Rally? The Globe and Mail",
+   "published": 1798156911,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798232493,
+   "id": "0ecbaf7921f5b7ab",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "ETH",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
