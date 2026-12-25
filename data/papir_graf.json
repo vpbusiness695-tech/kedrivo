@@ -2,30 +2,30 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 105,
+   "id": 106,
    "coin": "DOGE",
-   "direction": "short",
-   "entry": 0.050066,
-   "sl": 0.05055081898219405,
-   "sl_initial": 0.05055081898219405,
-   "tp1": 0.04933877152670892,
-   "tp2": 0.04909636203561189,
-   "tp": 0.04909636203561189,
-   "qty": 66371.09384576418,
-   "qty_open": 66371.09384576418,
-   "risk_usd": 36.85,
-   "notional": 3322.94,
-   "entry_ts": 1798236108,
-   "checked": 1798236108,
-   "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment DOGE −0,04 (5 zpráv za 24 h); trend: cena 0,0501 $ pod 50h průměrem 0,0502 $; RSI 14: 49",
-   "quality": 70,
+   "direction": "long",
+   "entry": 0.050453,
+   "sl": 0.04993421673209166,
+   "sl_initial": 0.04993421673209166,
+   "tp1": 0.051231174901862506,
+   "tp2": 0.05149056653581668,
+   "tp": 0.05149056653581668,
+   "qty": 61311.15382236593,
+   "qty_open": 61311.15382236593,
+   "risk_usd": 36.12,
+   "notional": 3093.33,
+   "entry_ts": 1798236671,
+   "checked": 1798236671,
+   "reason": "„1 FCR to BNB - Federal Crypto Reserve to Binance Coin Live Exchange Rate - Bleap“; sentiment DOGE −0,04 (5 zpráv za 24 h); trend: cena 0,0505 $ nad 50h průměrem 0,0502 $; RSI 14: 57",
+   "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.33,
-   "last_price": 0.050066,
-   "sign": -1,
+   "unrealized": -2.17,
+   "last_price": 0.050453,
+   "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
    "config_version": "v6.1",
@@ -33,25 +33,25 @@
    "max_hold_h": 24,
    "quality_factor": 1.0,
    "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
-   "fees": 1.661468,
-   "slippage": 0.664587,
+   "news_source": "Google News: BNB",
+   "news_title": "1 FCR to BNB - Federal Crypto Reserve to Binance Coin Live Exchange Rate - Bleap",
+   "fees": 1.546666,
+   "slippage": 0.618666,
    "funding": 0.0,
-   "funding_ts": 1798236108,
+   "funding_ts": 1798236671,
    "trailing": false,
-   "atr": 0.00032321265479603534,
+   "atr": 0.0003458555119388923,
    "shadow_rules": {
     "A2": {
-     "ok": false,
+     "ok": true,
      "why": "denní závěr nad 20denním průměrem"
     },
     "A3": {
-     "ok": false,
-     "why": "BTC za 4 h +1.4 ATR – neshortovat altcoin"
+     "ok": true,
+     "why": "BTC za 4 h +2.4 ATR"
     }
    },
-   "base_risk_usd": 36.85
+   "base_risk_usd": 36.12
   }
  ],
  "closed": [
@@ -6104,6 +6104,64 @@
    "gross_pnl": -32.66,
    "pnl": -37.6,
    "r": -1.0
+  },
+  {
+   "id": 105,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.050066,
+   "sl": 0.05055081898219405,
+   "sl_initial": 0.05055081898219405,
+   "tp1": 0.04933877152670892,
+   "tp2": 0.04909636203561189,
+   "tp": 0.04909636203561189,
+   "qty": 66371.09384576418,
+   "qty_open": 0.0,
+   "risk_usd": 36.85,
+   "notional": 3322.94,
+   "entry_ts": 1798236108,
+   "checked": 1798236108,
+   "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment DOGE −0,04 (5 zpráv za 24 h); trend: cena 0,0501 $ pod 50h průměrem 0,0502 $; RSI 14: 49",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.050066,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+   "fees": 3.339025,
+   "slippage": 1.33561,
+   "funding": 0.0,
+   "funding_ts": 1798236108,
+   "trailing": false,
+   "atr": 0.00032321265479603534,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.4 ATR – neshortovat altcoin"
+    }
+   },
+   "base_risk_usd": 36.85,
+   "exit": 0.05055081898219405,
+   "exit_ts": 1798236240,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -32.18,
+   "pnl": -36.85,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -8318,9 +8376,13 @@
   [
    1798233065,
    1840.3
+  ],
+  [
+   1798236671,
+   1803.61
   ]
  ],
- "next_id": 106,
+ "next_id": 107,
  "streak_reset": 1798138020,
  "pause_until": 1798224420,
  "equity_last": [

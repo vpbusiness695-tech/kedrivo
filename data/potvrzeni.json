@@ -51,12 +51,10 @@
   "LINK-long": {
    "coin": "LINK",
    "direction": "long",
-   "since": 1798203068,
-   "until": 1798210268,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798236671,
+   "until": 1798243871,
+   "status": null,
+   "trades": []
   },
   "BNB-long": {
    "coin": "BNB",
@@ -77,12 +75,10 @@
   "SOL-long": {
    "coin": "SOL",
    "direction": "long",
-   "since": 1798203695,
-   "until": 1798210895,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798236671,
+   "until": 1798243871,
+   "status": null,
+   "trades": []
   },
   "DOGE-long": {
    "coin": "DOGE",
@@ -110,7 +106,12 @@
    "since": 1798234865,
    "until": 1798242065,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     120
+    ]
+   ]
   },
   "AVAX-long": {
    "coin": "AVAX",
