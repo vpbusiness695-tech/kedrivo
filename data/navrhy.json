@@ -20824,7 +20824,7 @@
     "trend: cena 5,890 $ pod 50h průměrem 5,953 $ (−1,05 %)",
     "RSI 14: 36",
     "ATR 14 h: 0,0315 $ (0,53 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "riziko trhu: 🟢 Nízké (26/100)"
    ],
    "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,35 (3 zpráv za 24 h); trend: cena 5,890 $ pod 50h průměrem 5,953 $; RSI 14: 36",
    "news": [
@@ -20845,7 +20845,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,927 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,954 $.",
    "ts": 1798225296,
-   "valid_until": 1798238462,
+   "valid_until": 1798239070,
    "paper": true,
    "trend_ok": true,
    "sma50": 5.9544422,
@@ -20864,7 +20864,7 @@
     "winrate": 39.2,
     "winrate_low": 28.8,
     "kelly": -0.3057,
-    "why": "pásmo vráceno do fáze A (ztrátové 506× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 507× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -20901,7 +20901,7 @@
    "messages": [
     6420
    ],
-   "checked_ts": 1798231262,
+   "checked_ts": 1798231870,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 11\n\nVstup: <b>5,900 $</b>\nStop-loss: <b>5,948 $</b> (1,5 × ATR)\nCíl 1: <b>5,828 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,805 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 51/50 obchodů)</b>\nPozice: 689,04604 AVAX ≈ 4 065,37 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5\">Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.</a> (Google News: XRP, −0,48, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE94U1NYN3Q3SXdGMUVVMk9yUV9UdE1xcDhpZ3AwaGlyaWZwRzRWa05iMkpGZ1hSekVjYklEZFBHZFV2dTBzclNLZlVUWk1sU0FieUViZXNPY3hLVGQ4X3ZqVll6X3d4MHFlVUNveXB0Sk9DbkRpTHozXw?oc=5\">BlackRock's BUIDL Fund Records $166 Million in Net Outflows on Avalanche - Kriptofoni</a> (Google News: avalanche, −0,72)\n• sentiment AVAX −0,33 (3 zpráv za 24 h)\n• trend: cena 5,900 $ pod 50h průměrem 5,962 $ (−1,05 %)\n• RSI 14: 37\n• ATR 14 h: 0,0318 $ (0,54 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,948 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,962 $.\n⏳ Platí do 22:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 72×, úspěšnost 40 %, průměr −0,05R\n🥈 Druhý nejlepší: ETH long se skóre 71\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798230073
   },
@@ -21255,7 +21255,7 @@
    "direction": "short",
    "quality": 62,
    "components": {
-    "shoda zpráv a trendu": 16.9,
+    "shoda zpráv a trendu": 16.7,
     "síla sentimentu": 10.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
@@ -21277,13 +21277,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC +0,07 (77 zpráv za 24 h)",
-    "trend: cena 49 349 $ pod 50h průměrem 49 498 $ (−0,30 %)",
+    "sentiment BTC +0,07 (76 zpráv za 24 h)",
+    "trend: cena 49 353 $ pod 50h průměrem 49 498 $ (−0,29 %)",
     "RSI 14: 43",
     "ATR 14 h: 288,62 $ (0,58 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "riziko trhu: 🟢 Nízké (26/100)"
    ],
-   "reason_short": "„Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torq“; sentiment BTC +0,07 (77 zpráv za 24 h); trend: cena 49 349 $ pod 50h průměrem 49 498 $; RSI 14: 43",
+   "reason_short": "„Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torq“; sentiment BTC +0,07 (76 zpráv za 24 h); trend: cena 49 353 $ pod 50h průměrem 49 498 $; RSI 14: 43",
    "news": [
     {
      "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - Yahoo Finance",
@@ -21302,7 +21302,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 49 718 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 478 $.",
    "ts": 1798230073,
-   "valid_until": 1798238462,
+   "valid_until": 1798239070,
    "paper": true,
    "trend_ok": true,
    "sma50": 49477.942,
@@ -21350,7 +21350,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1896.22
+    "notional_after": 1896.36
    },
    "id": "367",
    "status": "novy",
@@ -21358,22 +21358,22 @@
    "messages": [
     6438
    ],
-   "checked_ts": 1798231262,
+   "checked_ts": 1798231870,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>64</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 19, síla sentimentu 10\n\nVstup: <b>49 295 $</b>\nStop-loss: <b>49 718 $</b> (1,5 × ATR)\nCíl 1: <b>48 660 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 449 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 20/50 obchodů)</b>\nPozice: 0,03919 BTC ≈ 1 932,08 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPRl9UZ2dkLXdRcHp1ZVktcUVmWF8xMVJEc2ZvbGl4U3o5OE5sNUdxYU9lWTlDY0RSV20yWlY2YzVXTlN5RDBnOThmVVJkRW9hUm45cC1UVmtsa2lJZHNHd1J6czBEOGpfbDhic0Q2UTRZZFRnWW9EX1RZUmV5T2NmeW8td0FRclFwVmVLRmFpdWYzTFdjcWpIYXp1b25xVVBncWk1cw?oc=5\">Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - Yahoo Finance</a> (Google News: bitcoin, −0,93, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlBiRDFESExZZTRRYm11MVVDZzcwNG9KcVowUlcxdnpjWXBmLUJVUUp4WUh3cHk2VU1KRWQ1NUJBLVItS2FiX2pXVHRUODFfWE4zZnVvSkNOQ25YZHpuLTNLTUE2VEgwX3ZZRXRLdnJNdGhPMFc2Qk0xTTlhSFRpdVhhajluX0hnRTY3VTJYYW5oQWxneEJqZ3hvWTdWazd2cU5JaEZiVzBtSW94aTZBdzVZVGZMeVgwYXFiREt1VkV2U0k?oc=5\">Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView</a> (Google News: bitcoin, −0,93, 2× zdroje)\n• sentiment BTC +0,06 (78 zpráv za 24 h)\n• trend: cena 49 295 $ pod 50h průměrem 49 478 $ (−0,37 %)\n• RSI 14: 42\n• ATR 14 h: 282,10 $ (0,57 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 718 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 478 $.\n⏳ Platí do 23:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 25×, úspěšnost 48 %, průměr +0,16R\n🥈 Druhý nejlepší: AVAX short se skóre 72\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "368": {
    "coin": "DOGE",
    "direction": "short",
-   "quality": 75,
+   "quality": 76,
    "components": {
-    "shoda zpráv a trendu": 28.5,
+    "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 11.2,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 28, síla sentimentu 11",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 11",
    "entry": 0.04976783,
    "sl": 0.05025125781433233,
    "tp1": 0.049042688278501494,
@@ -21389,12 +21389,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment DOGE −0,02 (6 zpráv za 24 h)",
-    "trend: cena 0,0497 $ pod 50h průměrem 0,0502 $ (−0,89 %)",
-    "RSI 14: 40",
-    "ATR 14 h: 0,0003 $ (0,65 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "trend: cena 0,0497 $ pod 50h průměrem 0,0502 $ (−0,99 %)",
+    "RSI 14: 39",
+    "ATR 14 h: 0,0003 $ (0,66 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
    ],
-   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment DOGE −0,02 (6 zpráv za 24 h); trend: cena 0,0497 $ pod 50h průměrem 0,0502 $; RSI 14: 40",
+   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment DOGE −0,02 (6 zpráv za 24 h); trend: cena 0,0497 $ pod 50h průměrem 0,0502 $; RSI 14: 39",
    "news": [
     {
      "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
@@ -21413,7 +21413,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0503 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0502 $.",
    "ts": 1798230689,
-   "valid_until": 1798238462,
+   "valid_until": 1798239070,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.050184720599999996,
@@ -21432,7 +21432,7 @@
     "winrate": 39.2,
     "winrate_low": 28.8,
     "kelly": -0.3057,
-    "why": "pásmo vráceno do fáze A (ztrátové 506× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 507× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -21461,13 +21461,13 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3469.49
+    "notional_after": 3433.07
    },
    "id": "368",
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1798231262
+   "checked_ts": 1798231870
   },
   "369": {
    "coin": "ETH",
@@ -21572,10 +21572,14 @@
     "notional_after": 1788.72
    },
    "id": "369",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1798231262
+   "checked_ts": 1798231262,
+   "invalid_reason": "cena je pod 50h průměrem, skóre kvality 53 < 60",
+   "closed_ts": 1798231870,
+   "tracked": true,
+   "trade_id": 358
   }
  }
 }

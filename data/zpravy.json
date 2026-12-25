@@ -1,77 +1,5 @@
 {
  "articles": {
-  "fbb0f6a8b4bd659c": {
-   "title": "Binance.US Reaches CFTC Milestone as It Expands Its Regulated US Crypto Offering",
-   "link": "https://www.investing.com/news/cryptocurrency-news/binanceus-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering-5102841",
-   "summary": "",
-   "published": 1798058475,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1798059068,
-   "id": "fbb0f6a8b4bd659c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "49fbcaf50a7ef745": {
-   "title": "XRP Ledger targets Q1 2027 for post-quantum vote proposal - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Id2NWNFhhYzRTVHlmVGk4RGdxMVZab1lRclIzNkpCQXVrVEtvLVBQUVNxTDh5bS1McVNES1lwdlNHaXpPUXhqVWl1U2x2V2N1QjVVdng5TDRWNjZVeFNUYVFJLWpPcG1F?oc=5",
-   "summary": "XRP Ledger targets Q1 2027 for post-quantum vote proposal Crypto News",
-   "published": 1798058823,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798059068,
-   "id": "49fbcaf50a7ef745",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d6cd5d50db49b86a": {
-   "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnNfYkdvWldzdl9NV0wzQnZGb0tNdkQyNFNsYzgzZW5XSWRLV2trWjgtRFE3OXV4X1BkUk96amN6NkdGZl9lY3hxT1Qxdlp4aTVxR1hPcEpWV2Q5bDduZWJJbWRYaUdTN2FSTlB0SFRqcTQ5cmpSSkJfeWxpdG9TNXR2UFlkX1NCNUNIbDV5Umd6WGVpSTZrUEI4WmpLengya2JCdUJabUZYck5YVTE4RkJDSkZwU3c4WlpnXzdVNTMtdzdi?oc=5",
-   "summary": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? The Motley Fool",
-   "published": 1798058641,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798059068,
-   "id": "d6cd5d50db49b86a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "6fc2353dc1d17f0d": {
-   "title": "Interest rate odds: traders see 88% chance of Fed rate hike in January - Kalshi News",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zOWs2RWJEQk5na3h5TzhDdU83WXc5OFN3djFxUUljdlJPTWNvSldCUFpka3NRZ3lpd1FMcDIxdUxBblJXYnV1Y3ZRNktBUVFXMGhGLVdjVTFGZ3FFN3hXd3RHUDhTYWFKcFg1ZjV3?oc=5",
-   "summary": "Interest rate odds: traders see 88% chance of Fed rate hike in January Kalshi News",
-   "published": 1798059023,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798059457,
-   "id": "6fc2353dc1d17f0d",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "ecd83ff9a3f1ce0d": {
    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
    "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
@@ -1142,23 +1070,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "df590fc6ff0bd33f": {
-   "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl2YkR5M0JHVzZZLUl5VjZPb1FPR3BnODJoREI4LXlyMmFpa2VTYnBSblNZZUVDUkhqUDljSkVkWnFJdzZybHc4ZTg0bTFFRUhGNmhTb0NBa09MX1RqR2hxNHBoZG9TelVmUWIyOGNnZ2psbUxUdkFtUTdNSTBVS2ctTzFKdnVGdVh1N0UyMDk2dHpUSFBVMEpFRGwtd2ZITFpLU2ZnN3dDVUYxT1BUazRqZEN2cjFwTFFPUm1wUUN3MlNR?oc=5",
-   "summary": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show Reuters",
-   "published": 1798058990,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798063870,
-   "id": "df590fc6ff0bd33f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -35508,7 +35419,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4216b8ab0c8a11b4": {
    "title": "Harga Bitcoin (BTC) Melejit Nyaris 5%, Dekati Level Psikologis - investor.id",
@@ -38188,7 +38099,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "97bf3ee2e321db4d": {
    "title": "Cardano price on 24 Dec at 5:15 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -39999,7 +39910,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "befde40e8dd040c0": {
    "title": "Binance Wallet says its cross-chain vendors do not route through affected contract - Crypto Briefing",
@@ -41079,7 +40990,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "be71b2aad9549289": {
    "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - Yahoo Finance",
@@ -41659,7 +41570,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "6423d42b514cb097": {
    "title": "Dogecoin price on 25 Dec at 2:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -43644,7 +43555,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "12d15ff40dea031b": {
    "title": "3 Stocks That Could Benefit From U.S. Interest Rate Volatility - Yahoo Finance",
@@ -44258,7 +44169,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7cfc396abf20e14d": {
    "title": "Ethereum Rebounds to $1,610 but $1,600s Resistance Threatens Slide Back to $1,300 - BigGo Finance",
@@ -44465,7 +44376,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "df52017608b28938": {
    "title": "Can Chainlink reclaim $7.84 as short-term momentum fades? - Cryptonews.net",
@@ -45119,7 +45030,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d8a9fdfcf0657060": {
    "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation - Washington Times",
@@ -45827,6 +45738,93 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "ab72c6428fdcfa82": {
+   "title": "TRON (TRX) Sees Notable Exchange Activity as Binance Records 70.4 Million TRX in Net Inflows - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YTm4zQVF1MmIxRkRmeXduN2dYSTZBTEhRb3VidXRVcF90eVRWcGtMaUZOem9VN2o0T2dVQ3lleGsxdlBraUFNakFiaW8taXNyOUN2c1hWdGFCYXZraEZreVBvLUk0ZHpCakxwNkc5NE5MenEtamc?oc=5",
+   "summary": "TRON (TRX) Sees Notable Exchange Activity as Binance Records 70.4 Million TRX in Net Inflows Kriptofoni",
+   "published": 1798230180,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798231870,
+   "id": "ab72c6428fdcfa82",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7fbd6db4fd1b997": {
+   "title": "Criptocurrencies.com Puts Quality Comments at the Center of Bilingual Crypto News Coverage - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcG9zbVFvT1l4QkpZckRkcFdZbTljMF96eGhIbHZieHBRYUNGd2ZwSDl4cGhXLURaSVhfRk9rSExJdk5FalNJSkhBNWxrU3VCd2c0b0JJei1EWjVvcjU3ak45UGx0emd5Skc1NHBYcWh5TTh0SUVmXzZpanI2Q0RKcldEaW5XN3ZMUmhaeHFNdGx3UFJCdkx3U1Qyb0R5Rm82SFlVS3VBcGNidTc1czhqbDBmdlJjU3FING4wZ1FpdEFkbVM4RkRYZXJhVWNnMVY4dk1XWkJXc1hIdERPdmJROXBhSUtxTFRsaXYzVkNLSVFyd9IB9wFBVV95cUxQSlVYYVRhd2NQZHVwLTBUYldlMWJYeG1SR1l2U3Y3WUw1LV94R1h0eTFwZ2pRT2I3TVRDaC1jWDlJUEo3MUdwSURVM3hULTF6VHktUFVwRzNxTUlhcFBTbFRWOG9tbzdrRDA3U3MzNnNabkZHa0RyZHE3anNvUFVXZ2tkNENyZ2g4Rm5mVGxJN29TanBQaXVsOUZYaTBDaXJyRXNyemJramEySnlQUWxnZ3hlNnRrcEN1SHNXODJsMExJclZVbTVfeTRiaEstOHA2T24tZC0yWXBqY2VOandKTE1RVlp5V2JTZVdOdmg3UFlsUmRjNUVB?oc=5",
+   "summary": "Criptocurrencies.com Puts Quality Comments at the Center of Bilingual Crypto News Coverage The Manila Times",
+   "published": 1798230832,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798231870,
+   "id": "b7fbd6db4fd1b997",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "074ec17dc23d7ad1": {
+   "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdmRBckpTRUwzQmt5SEQ1NmM0ZjIxTVFSRWdhaTgzM08yWkR3TXlrLUxtQ1kzSnYydGxPeXBlQnktUm5HT1d5RUQ5clVoUG1YRm8wQWs1OTNtMFZvdGhBTEhtdzA5Q2E1Tm8xNm5CSHFJaWZpVVZEYUFmU3M1ZDVZeXQ2VHN1VWpjSDN1N2lfUS0?oc=5",
+   "summary": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia Yahoo Finance",
+   "published": 1798221781,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798231870,
+   "id": "074ec17dc23d7ad1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "489270f007dad14b": {
+   "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
+   "summary": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report Yahoo Finance",
+   "published": 1798229385,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798231870,
+   "id": "489270f007dad14b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "512fcf08cf248da3": {
+   "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVDlDMWhxWWxEVmx6WVE5aGYtVDQwVktuQW5Pc19WM0ZQR0hDaWpoMkoxdTFIQm9VM09uN0tuejFBMGNJUXZqMlU1REVOM2hYaTZEZDVTRmFNak5KVFNxLXZndmhhc3loeWI5NGNHYW5idExJYnBldXZLUXg5MllKczkwWV9vVUx4SjM5TnZjbERta2RjS2pyNmx0TkhFUWVwU1VpQnNOZ09WZw?oc=5",
+   "summary": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once Yahoo Finance",
+   "published": 1798213122,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798231870,
+   "id": "512fcf08cf248da3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
