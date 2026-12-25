@@ -1,24 +1,5 @@
 {
  "articles": {
-  "ca3a85e1f9eb38c4": {
-   "title": "ApeChain's Chainlink Migration App Opens With a Route Offline - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FZEFDaTBreTR0Q29jdUVpcWRnWmRfZXQ5djYzdnF4dmhuOHNBOUFhS3ZxYWc1ZXVxZl9tYU5Jb1hhX3RPY2JLUG5KMkVZb1lybHRKUjRuOG9UYUt3TF96Uzc3NzNJQzNBcnJtVzBzVkF0QQ?oc=5",
-   "summary": "ApeChain's Chainlink Migration App Opens With a Route Offline Altcoin Buzz",
-   "published": 1798015279,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798015870,
-   "id": "ca3a85e1f9eb38c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e4e53587c096d98a": {
    "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments",
    "link": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments/",
@@ -32,25 +13,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "41deac7e5881fcc1": {
-   "title": "Quantum Computing Threatens 80 of Ethereum's Top 100 Tokens - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGZsR0xBYkdodkc5MHJiMEZ6VC1FVnZiZkUwb05YLTBLZjI0NXQxUExManpIcVlwMDBUeXlFZzMtWERUeF8zakZPcktjUzFTNmdNNTB2TnlTX3gxc3ZoVlZjQ1VaNXJHY2RiR0ZOU0RjdTdUUFRSZnl5bllNcmVKQ09UQVVXdVpsWkJoNi0yOEY?oc=5",
-   "summary": "Quantum Computing Threatens 80 of Ethereum's Top 100 Tokens Coinpaper",
-   "published": 1798015867,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798016493,
-   "id": "41deac7e5881fcc1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -75,23 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "886be4318cd915a6": {
-   "title": "Nvidia’s Jensen Huang Just Pledged to Do This in the New Year. Here’s What It Could Mean for the Stock Price. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZGFSRmxPZW1hUUR0TnRCLWJBQm9XMmVaUzNfQkV3bGJvd2t1cEgwWkRLaEdaN0pVWEpLVEE0cVZJcXEzbFBGZVJnMy1jZGN1RmxXaVdoWVAtQm5DUk5FREdwd1ZHTG5UTGpVejdReXNTQm8zLThFQlJ6ZGRhQUJEeFh6Q1hYbThFeFY2dC1zQ2w0QVhSQmV6djVPRC14d1d0N1NVbVFmMzVjb3ZJQ1dNZ3luNUVUdHRyY3hUVXRRUTFLZS1BcjhWMVpvcG9jRkJHczF2Qmx6amw2ckF2TEJOYnJqOW0?oc=5",
-   "summary": "Nvidia’s Jensen Huang Just Pledged to Do This in the New Year. Here’s What It Could Mean for the Stock Price. The Motley Fool",
-   "published": 1798015802,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798016493,
-   "id": "886be4318cd915a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4d07341df53f4aa0": {
    "title": "China takes another swing at Bitcoin mining, this time targets rig production",
@@ -535,23 +480,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "12c55e3ceb4857a5": {
-   "title": "Coinbase Crypto Market Outlook 2027: Regulation, Markets, and Technology as Key Themes—What Deserves Continued Attention - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUNwd2pPbEZHbUZOUTFWUjhsMFc1VVlydkowS1Vhc3VlQlNxazZTaGtNaHcyT0hUYWhwLUdic29XZzg3NWI5d05hdGxXNWp4OGllY2c2WW41X1hCUEJXdlg4eG5Ga0VXTEJFYXlnTGJ5QU9wcEpyMFdtUHZFa2ttMXhzOVpPNGplTDFYbjRXbWhFX0l5RlRSU2ZZVDBITXBKSks4ejdyclZxZzJKdjR1X0c0c25uUQ?oc=5",
-   "summary": "Coinbase Crypto Market Outlook 2027: Regulation, Markets, and Technology as Key Themes—What Deserves Continued Attention 富途牛牛",
-   "published": 1798015873,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798018290,
-   "id": "12c55e3ceb4857a5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c49d341d7f722ab5": {
    "title": "China Tightens Crypto Mining Curbs, Moves to Ban Mining Machine Production - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRenl5aUZ6am5tMkx2TGYzREEzSldDVHJnaEdlOUc4dWhaV2NaUEI5MEEyU0QycVJrZWRId1BPYXJRUVcxNndlNDFENC1odTlfMnJsNQ?oc=5",
@@ -683,23 +611,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e0d144276a83deae": {
-   "title": "Asian Shares Mixed Ahead Of US Inflation Test - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzdGd5Sm9qUHV1Vnlma0hPeVRYOUVtbDBiaGRnRGdTMWVpVkZvaWxEUXJQdnIzVUpaM29vekV0OUpJLWNjLTcxX281NTQwcGNrSmVfV1MzdF9HSVJEenBLZThpLXdGSDBsbGI5NmQ4TXNBSjAzLVB3ME1VSTdSLUk?oc=5",
-   "summary": "Asian Shares Mixed Ahead Of US Inflation Test Nasdaq",
-   "published": 1798015440,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798018874,
-   "id": "e0d144276a83deae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1656,25 +1567,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "492e1e3d15a1fcb0": {
-   "title": "BNB Price Today | Live BNB to USD Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sS3kyS0RHQk9NTkRNbnIybUJYTWhCa25RU0VOdndoN1ZHbHdCenRQVDRjWGliaFZfdWc0SXRqRjBQVmpxdnQ1Qnl6QjNoTHp4?oc=5",
-   "summary": "BNB Price Today | Live BNB to USD Price, Chart & Market Data Binance",
-   "published": 1798015837,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798023071,
-   "id": "492e1e3d15a1fcb0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "caf51fd063ba8d9d": {
    "title": "1 BNB to TRUMP XMAS - Binance Coin to Trump Xmas Duo Live Exchange Rate - Bleap",
@@ -7295,25 +7187,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "7a7480024972e612": {
-   "title": "Ripple vs. Tether: Dubai's New Stablecoin Requirements Take Effect on January 1 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3BYSzR6T0ZDSTBuMW40NDNYUW5zN0hYcTFkSXBQdDl5ejBkQVZlSlY3dnNvNGFTRjRWQkNKaUJHNzd4eTNIV0FqZHo1WGNrbVF6bVRjSTU3a2dNZHV5bmJjZzd1U0VCS3VIRTctUFExaWlITGhkeDBoRVdITHBONWRSSVg0VUJzWWQ2TVkycDkwR25OYTdjMU5sWHhGUDhfRk05Z2VFUy03SllMM0VUZVJIbHREUQ?oc=5",
-   "summary": "Ripple vs. Tether: Dubai's New Stablecoin Requirements Take Effect on January 1 CryptoRank",
-   "published": 1798015400,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798036284,
-   "id": "7a7480024972e612",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2998168ce6ac162b": {
    "title": "Cardano Founder Charles Hoskinson Reveals Three Altcoins He Likes for Their Work Against the Quantum Threat! - Bitcoin Sistemi",
@@ -32047,7 +31920,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "af02b8c0fb3f6c2a": {
    "title": "Dogecoin Cash Inc. Market Cap – OTC:DOGP - TradingView",
@@ -33139,7 +33012,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -33358,7 +33231,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "50a28bd7aa9bb294": {
    "title": "Coinbase 2027 Outlook Sees ETF Demand Return After a Hard Year - CoinGabbar",
@@ -34382,7 +34255,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e7916494ff0b7d6a": {
    "title": "1 DISASTRA to BNB - disastra to Binance Coin Live Exchange Rate - Bleap",
@@ -36255,7 +36128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e978a0550f036823": {
    "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - Yahoo Finance",
@@ -46692,7 +46565,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "8f664af9460b57f7": {
    "title": "XRP price at Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -48764,7 +48637,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "22219d05fed97341": {
    "title": "Bitcoin ETFs Reverse Course With Fresh Inflows: Is BTC Finally Finding Support? - CryptoRank",
@@ -50062,7 +49935,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1271cf01a2d23c1e": {
    "title": "Convert 50 ZAR (South African Rand) to BNB (Binance Coin) - Bybit",
@@ -50943,7 +50816,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "de78991b844db696": {
    "title": "XRP Price Prediction: Can XRP Reclaim $1 After 40 Days Below It? - CryptoRank",
@@ -51359,7 +51232,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 10
   },
   "aef61746b24d38f6": {
    "title": "Bitcoin nears $50k as crypto extends Christmas rebound - Investing.com",
@@ -51899,7 +51772,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT to USD Price, Chart & Market Data - Binance",
@@ -52442,6 +52315,276 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "ee9808a2de329a14": {
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+   "published": 1798188247,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798188674,
+   "id": "ee9808a2de329a14",
+   "score": -0.291,
+   "words": [
+    "inflows",
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8605517c6282641a": {
+   "title": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMV9fNTdYbXJlaTVUeVhkTVVzRTJkZzJvMklyTi1nTW1XTW01T1UyaXh1VE1peURJYWg4dERHcGFqTTlDQUpMaDBiUm5zRVIySHJJMHpiM292b0F6Smwzd21nWDlZb0RfSjFJcnQyc1Z0UExyMTNxNkhIZjVtaXlicEhFZ0Nvd1Z4VU92c0ZfdmlVdWxRR2loVktxT3pWVFpZc1JIb1FpTDhEZw?oc=5",
+   "summary": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next? CryptoRank",
+   "published": 1798185099,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798188674,
+   "id": "8605517c6282641a",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "415f016c20bf7de7": {
+   "title": "Curve Finance attacker loses $63,000 after nearly four hours and 296 transactions - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5R3VROXAxM3VjbTZ5UFgtWjFRaHRldEtvMGxuV1dERmg5WjFrRGhnUUNHdU0zd3hTUFdkSTJFMkduUjM0c3M0WVhyaDZheTdUZTNtbmhLM0VnaDNvX1dGaWdHTkJNclBleUJHcW1ESmZEcE5DdjJNcnZWVQ?oc=5",
+   "summary": "Curve Finance attacker loses $63,000 after nearly four hours and 296 transactions Crypto News",
+   "published": 1798187920,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798188674,
+   "id": "415f016c20bf7de7",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb4ba102cf390c4e": {
+   "title": "Why Is XRP Price Up Today? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sb3hqWklOcFF5RmJhYzRuV0ZpVGR0bXI5ZmNoN001VEhNRDZjRWNPUkt0eVlYZ2tIQTR5U1J4bEZQc1pBcVM2MVFJZFF4WFlwR2t1X2xxWWdlU0hIT0pnbFRiMTA3YkkxZExVQ2JxZzM?oc=5",
+   "summary": "Why Is XRP Price Up Today? CryptoRank",
+   "published": 1798185098,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798188674,
+   "id": "eb4ba102cf390c4e",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "612356a08bd3bba6": {
+   "title": "XRP Ledger Upgrade Secures 94% Validator Support Ahead of December 31 Activation - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazlNQk1BOEN3b283UnRDQnJCTXVIbUtWcjY2bF85VzlMZlRVMkxJejRCWnhRNDlRaUlxdmd4S0JIZC1sb09YU0dnOVVDTHZyNjdXb1ZXY1dLZG93TDlWM3VsTXF2R3JfM1NnX01WaDBjN1lQMkJHV3NlM3cxb3NUSUEydEhhZVc0dDFqWmxMRkY2Y2E5UDM1NjRhU2xjaW1ieWJN?oc=5",
+   "summary": "XRP Ledger Upgrade Secures 94% Validator Support Ahead of December 31 Activation CoinGape",
+   "published": 1798188208,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798188674,
+   "id": "612356a08bd3bba6",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9a6d8f93d6c6422": {
+   "title": "1 TAKEWORK to XRP - Takework to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QdHNPa1F3V0x2TXV2bTBtTVJCZVlKQlYzREZwS0JhYVVMOXNpc29uS0VTZWpLLVA2N0VpUjNnR3Q4Q3drdk56SE5mYWkwRTA5aVV5RE81VWlZMzQybHk1dQ?oc=5",
+   "summary": "1 TAKEWORK to XRP - Takework to Ripple Live Exchange Rate Bleap",
+   "published": 1798111153,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798188674,
+   "id": "f9a6d8f93d6c6422",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "fcc2507dca4f8396": {
+   "title": "BNB USD CFDs: Trade BNB/USD With Live Price and Specs - ThinkMarkets",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZSXdQVzVaWWZYbWx4TTFIQ2xuTzFDdFJfbF9RZ2oxbzB6VTVNS0s3QTBfSWgwNmp4cmhob2xNeDI4VERvd2JDbHVmZjFIVGF1d0hUanRnc2hfWWM0ejFBaUVXeC1pQ0I1TVE?oc=5",
+   "summary": "BNB USD CFDs: Trade BNB/USD With Live Price and Specs ThinkMarkets",
+   "published": 1798138847,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798188674,
+   "id": "fcc2507dca4f8396",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d53e3a0c252387d1": {
+   "title": "Salesforce Tokenized bStocks Price (CRMB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkUlVDWFg5cXlkc3R1aTBZNEw5VU5IVllxWXBzMGxOYWJwMTlPNkFRZHg3bHdaVEpyY0tGX2htTVU2YVZnSEJhamU2bllFWlRHMFFiV0hYZnZWXzNZQjdFU2VzTzVVSzVjSGttSWtB?oc=5",
+   "summary": "Salesforce Tokenized bStocks Price (CRMB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798106095,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798188674,
+   "id": "d53e3a0c252387d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bcd400cc75aad984": {
+   "title": "Bitcoin Recovers to $47,000 Range, Surges Over 6% After Anthropic Research Release - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90a2tiQ0NhMVgyazBwVEtZc2N5bFJ2M2lYU1gwS1RjM3d4c1k2ZUxuZGdac3ZwOFBoQUlZMHRhSUVFSlNoOFBOUldiODZhaWlJLWl0LU1CS29XekZFY2lfbEN0TVJST1ByQjVOc2N1WEV4UlVLOXc?oc=5",
+   "summary": "Bitcoin Recovers to $47,000 Range, Surges Over 6% After Anthropic Research Release BigGo Finance",
+   "published": 1798130838,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798188674,
+   "id": "bcd400cc75aad984",
+   "score": 0.96,
+   "words": [
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9682a6a2fffcfac6": {
+   "title": "WalletConnect Data Breach: Pay User Details Exposed - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52Y01IcUFtYUFsSExPWVdmMGJFVU1KaFEwQktzVkM1TDd1cVJma091LUY1R1hIbURjSUhGOHBXNEVVUHA4WDBsbnRudFlOZzAxRlhsODlNX1FxUEpqN2xhT0FrdnZaMC1sZTRfWGpHcThBZVYxVjIzbQ?oc=5",
+   "summary": "WalletConnect Data Breach: Pay User Details Exposed CoinGabbar",
+   "published": 1798186560,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798188674,
+   "id": "9682a6a2fffcfac6",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a1850eaea5ea445": {
+   "title": "OCC weighs changes to $1.3B stablecoin expense rule - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45YS1COU0zRm9YUlRMZnNnR1A1bDVrcmVDRmtwaGxYeWgxN3JidzhLMnpYc3lrcDJlRVZ4V3hJU3NLdWV5WXI0dFk3VHVMMWRBVDBlYXd5LTM4Q0daNkxESWQtN0EzWU5TWmhnUjNVWlpFLWNmdVBF?oc=5",
+   "summary": "OCC weighs changes to $1.3B stablecoin expense rule Cryptonews",
+   "published": 1798188258,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798188674,
+   "id": "4a1850eaea5ea445",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e24ca04d3989154": {
+   "title": "U.S. Treasury Finalizes State Regulation Rules for Stablecoins Under 'Genius Act' Effective January 18, 2027 - Iolite（アイオライト）",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5LVFKc2hYLWs1WHVyYUJwVUktOHVwMVRiNm1IdktBU0ZQX3MxMU16bXlXSnY0VUMySUZBWGJRR0lnV29qVTUxcnF1d2FLNy00NUpoOA?oc=5",
+   "summary": "U.S. Treasury Finalizes State Regulation Rules for Stablecoins Under 'Genius Act' Effective January 18, 2027 Iolite（アイオライト）",
+   "published": 1798183558,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798188674,
+   "id": "6e24ca04d3989154",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7cf4ee53f0b3c8cc": {
+   "title": "BitTorrent Price Today: Live BTT Price in USD and EUR - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMMEJhOExmTzk0cXRJV29NbjJuWlZHSDJhc1JCOW9ZVC1rRmFuNVJYVUJRT1JkQnJQVlVsRy1MbkxSMGJ1YmJaLVFXbDRVeUVqclBQSjF0Yw?oc=5",
+   "summary": "BitTorrent Price Today: Live BTT Price in USD and EUR CryptoTicker.io",
+   "published": 1798188495,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798188674,
+   "id": "7cf4ee53f0b3c8cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ee1f6daf0a65597": {
+   "title": "Sen. Mark Kelly Calls for Ban on Crypto Trading by Senior Officials - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsRzItU1lXblNIaFRvemd4cUpQTzhDRW5RYjlvemNQczBmQlBzdTg4V2pyVmFfRWw1MlFRSmNudTA0c2RtOUlMMDdoQlk2ejFLVGs4bUdoRTNldWs?oc=5",
+   "summary": "Sen. Mark Kelly Calls for Ban on Crypto Trading by Senior Officials TOKENPOST",
+   "published": 1798119200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798188674,
+   "id": "9ee1f6daf0a65597",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
