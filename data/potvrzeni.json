@@ -41,12 +41,10 @@
   "ETH-long": {
    "coin": "ETH",
    "direction": "long",
-   "since": 1798180279,
-   "until": 1798187479,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1798185600,
-   "confirm_price": 1577.51
+   "since": 1798198304,
+   "until": 1798205504,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
@@ -69,12 +67,10 @@
   "BNB-long": {
    "coin": "BNB",
    "direction": "long",
-   "since": 1798185703,
-   "until": 1798192903,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798198304,
+   "until": 1798205504,
+   "status": null,
+   "trades": []
   },
   "BTC-long": {
    "coin": "BTC",

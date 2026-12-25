@@ -1,22 +1,5 @@
 {
  "articles": {
-  "dfdc7c5c17903c07": {
-   "title": "Circle’s $300 million bet on derivatives trading faces a $200 million liquidity test",
-   "link": "https://cryptoslate.com/circles-300-million-bet-on-derivatives-trading-faces-a-200-million-liquidity-test/",
-   "summary": "Variational Research projects more than $200 million in USDC deposits and liquidity, with new Omni accounts expected to settle on Arc first. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798025442,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798026075,
-   "id": "dfdc7c5c17903c07",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "978761dbdaf22590": {
    "title": "Dogecoin led five crypto perpetual-futures mark... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVEN1aTdYU1lYYktUZkNXa1RVWHZ2RnZtamxiYlhtSU1fVEVabzRqMk5vWGFTM3RRRkZRSG9wTVBfWWtXY01VRUpMSXJ3ZWJ1Y0xqbGFBc2pDdEpDbVotR3NyNFlNSFUyOGd2VG53eEVGYnhyaHM2ZEp2YS1lbVRDSS1wTnkxZWZD?oc=5",
@@ -50,27 +33,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b08afb393154800a": {
-   "title": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYnFPMXhaR0o5OWNNY0ZJRTk2R0JDN3Z6dzFva0hhSmVYRTJNNHFBUTk5MjZlMVpIazQ2ZGFqQUhvTEM5OHpXZEM1WG1ZRndlbHpzQXlmeFpxNDhMLTZUa2JlMHNyLTdWRjZEYTdZVzJfTHJoSTF6Q2NqZFdMRFhVRTg3Wl92ekwwUDQxM2RXcjNNdjljR0NndjF1b0pWNzFCRXA1MlhQcVNCX3ZzcjdDUmxjSjBtU3RtcVB6aDdBdXNBTjVKTnNYTkwtRlRBeTVlcWt3aXpDQ2Q5UDVNQmJDMlA1NzRFUkthUlE?oc=5",
-   "summary": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders The Globe and Mail",
-   "published": 1798025276,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798026666,
-   "id": "b08afb393154800a",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -109,23 +71,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5e5f4fada204ab9c": {
-   "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVRvWXpnWGd4cURvSzZfYW5YT09ibkMyVG9rakpSM0psRFJoZlBRaGUxRFVfRWgtYUtMUlhTZkFoOHlNXzNPN000cHVqOUdhVTJiQ2tfR2d0c1A5MTFLRXZDaS1mS2RJVlRYQzZ5cXphTjZmZWNGWE5RQkpLbnEtel9qRmoweUFPdk1OUS1GcThZUXlDcTZoVHo5YUZVQlh4WmctN3ZRblFuRHd4U3NycW5LVnlsX25xYzBoZ0k4X0xXR2h3WjNyd1lwU3F0Z3ZrMXA3eFd4RE5vcm1hUEE?oc=5",
-   "summary": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario The Motley Fool",
-   "published": 1798025402,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798026666,
-   "id": "5e5f4fada204ab9c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 9
   },
   "9bd1a1d5bf413bb1": {
    "title": "Nvidia, Anthropic, KB Home, ExxonMobil and More Stocks Than Explain Today’s Market - Barron's",
@@ -336,25 +281,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "06faf7b24fcfa60f": {
-   "title": "Plume USDT on Solana: Deposits Now Open Across All Vaults - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XaTZFMEpIVW00WV9tODdJSDdUUEROeVQ2SWJsZS1pYm44WVNKeGIyVU9XV1ZYWFZaUVNhTUFfYVNMdXkxRHRDR2VIQjJjRDRZeFdQcVFna1dqekZ5TUI3a3dJMS1wWHN2WHVjSVRwOG1kZjB4RWNsam9B?oc=5",
-   "summary": "Plume USDT on Solana: Deposits Now Open Across All Vaults CoinGabbar",
-   "published": 1798025280,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798027309,
-   "id": "06faf7b24fcfa60f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "90d1da48ddc2bb19": {
@@ -821,23 +747,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c3b1be5b3dbdb4fb": {
-   "title": "Banco Central BR Announces Joint Supervision of Tokenized - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd2l6cV9fdnFnZUlKdUlLUm5rWVhMU05aa1JhY01TdnAteWJBLW4xeDk3LWVNYmdKZ2p2cVNOQkVfUk1UUnRCeTkxTHR3VGVSRHNMaVZoeFRXd2kwcXBmYUNEcjBRcU9WaTRnNThHRFNLZDFmTEFGVVMzWXBGZ3FSeWVQandlblJNZkE?oc=5",
-   "summary": "Banco Central BR Announces Joint Supervision of Tokenized Coinfomania",
-   "published": 1798024927,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798028471,
-   "id": "c3b1be5b3dbdb4fb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2518,26 +2427,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0c1e04a17adf80da": {
-   "title": "Nvidia Premarket: NVDA Stock Edge Higher After Tuesday’s 4.6% Drop - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQlMtNzI4ajhNbFdmV1BBcEVOZmJwMjVubkRESUpOVTFub2l3NF8wSmp6ZnczVnhldk9NMHJnYlBFcVBQVmp5OFNJdWRWM0NYSnEwRUdzTFdoa1AwYUJTOXdsOUZtWmdjVm82cWFiZDNUMFV6NTBPVnkyUkRHMHVScUFpOW13WGVfam9EaGE4Yl9LNFRvZzFyNl84aWZ4NDJ3aEpyckZaVdIBrAFBVV95cUxPMDJKMkNpcGdMVF9RaU9QRTBpNFpMcmE5VE0zbDlxVEZXbi1ycFMyUVNPNmJZcXB3VHlMSjVfOXQxdWJtLXNEWkR2cUR1SmViOVdHN01pdFkySl9lMGFGbll6a0NqMGlkVGR3UDJLS3FTVlQtZWViVkRhRGRfTnpGUU9WYV9rd3BHN0l5YVhkMWg1T1FfdFI2NVVkVUl5eWFWTG9oQTFIT2VLbG5i?oc=5",
-   "summary": "Nvidia Premarket: NVDA Stock Edge Higher After Tuesday’s 4.6% Drop Coinpedia",
-   "published": 1798025453,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798032073,
-   "id": "0c1e04a17adf80da",
-   "score": -0.358,
-   "words": [
-    "drop",
-    "higher"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -35869,7 +35758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "7fa5b26280d667b9": {
    "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31 - CryptoSlate",
@@ -40015,7 +39904,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "bdbcce8b34f06a50": {
    "title": "Bitcoin Kiyosaki sold for $2.25 million is now worth about $1.24 million - PrimeXBT",
@@ -40383,7 +40272,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "82219c87734ae5a9": {
    "title": "1 ETH to USDC - Ethereum to USD Coin Live Exchange Rate - Bleap",
@@ -41900,7 +41789,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "5bd47aa8ba8ea974": {
    "title": "Prediction: What Could 10,000 Cardano (ADA) or 20 Solana (SOL) Be Worth in 2030? - 24/7 Wall St.",
@@ -42264,7 +42153,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "55a8e3e80c345167": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -43241,7 +43130,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "8f664af9460b57f7": {
    "title": "XRP price at Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -44648,7 +44537,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "7f7e7ffc98a877ad": {
    "title": "Bitcoin is about to close its third consecutive red 6-month candle for the first time in 11 years... The last time this happened, $Bitcoin (BTC.CC)$ rallied over 11,500% in just 2.5 years. - Moomoo",
@@ -44782,7 +44671,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "1dfa5abe22f5a7d1": {
    "title": "ETH price range on Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -47908,7 +47797,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 8
   },
   "aef61746b24d38f6": {
    "title": "Bitcoin nears $50k as crypto extends Christmas rebound - Investing.com",
@@ -51854,6 +51743,120 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "6304e3767b00b1f7": {
+   "title": "Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qMW1qUzUyem9ZMXJuMWtFeEs0V05IdVJBcU1VVTdMTGYwcTFkZnFtS1BxR2VSMlhlczlBRXlfSS1tSHlmLXFGME13UWJwYXFPWTREX1ZTWHlHek9pNHczLWVtQWVFNEFGQ194dlozOFFhQQ?oc=5",
+   "summary": "Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin BeInCrypto",
+   "published": 1798189200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798198304,
+   "id": "6304e3767b00b1f7",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52197139d4c67449": {
+   "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks. - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVjJiTFVPQ0RaLWstQjlfOFVWZEJXbEtMTlAxYmV4V01rcFBtS1ZrQ3c5R1dJWlBZZnFYcUFkNXhPcWJRNjc4bVlvT1gxTkdLdERzVXYxWUdNX3o2WHdCMWlWXzBUaVp2V3V5VEVSdWNLakdNUlp3T19MX01zb2lFRDZCWERmR3dsOWJSQ09B?oc=5",
+   "summary": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks. International Business Times",
+   "published": 1798197061,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798198304,
+   "id": "52197139d4c67449",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7dda936a2068adae": {
+   "title": "Bitcoin Price Breaks Above $50,000 on Christmas Day for First Time Since December 10 - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5obkgyNlRKdkNIUEJpbDN3STRqYkJ0M3lwUVktNmtuX28yWmRnZ1ZvMFB0QzVpR1hpMVZ4SEFkQ05GRlB3UWJUdzYxTkJEX2Q2TEhVQ18tOE9xT1VmRmQwMlYzWGJGZkRqSGhF?oc=5",
+   "summary": "Bitcoin Price Breaks Above $50,000 on Christmas Day for First Time Since December 10 FinanceFeeds",
+   "published": 1798197391,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798198304,
+   "id": "7dda936a2068adae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "66d137a67a027b22": {
+   "title": "Cardano Proposes Constitutional Amendments for Dijkstra Upgrade with 15 New Parameters - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRk1mM25fTTB4TF9taVBiWURhc09lTTNqMjk4WHZOQ1RYU1Rqa1pMMmNDOUNuelh0SF84Y2tTaGxXa3VfdWRBQ0JzcFVqYml2ZjQtN1ozNURZamZYME1mWG9sM0VXanZiN25LOFgtSk5SYjJueUtnNmFUNjZGMzFzakk4RVZiWVVqU21nT0xHVUlGWVpqR2dYc05NNUpCX3BDOTNWX0tsNk85Sk96Ni1pVFF3V1diU0s3ZlZpNA?oc=5",
+   "summary": "Cardano Proposes Constitutional Amendments for Dijkstra Upgrade with 15 New Parameters KuCoin",
+   "published": 1798192833,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798198304,
+   "id": "66d137a67a027b22",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e4288a54c3e5156": {
+   "title": "Nvidia Stock Outlook Into 2027: Can NVDA Earnings Beat AI Doubts? - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSllOc2QtRlMtVF9vdWpyVXJSRWJkLTF6RjROUm8xVmhNUFNLUkFjQmFhVTZaR1pESkc4SU91enVRUmJ3VHUxQVZsallhdVdtOW15XzBkLVZrdkVaeVA0SjJLWF84UVJSV0lzXzNfSm80RWM1dHJaX3BJNlNyUE1SSWVMdkdZdS1SMVc2eG1COWhGVEE2SE5SNEs1U1o5NnZYS2tmRUNiMHlyR0lUMkp5R1QtaEg0T3lPTEd0cEFSX3EyZw?oc=5",
+   "summary": "Nvidia Stock Outlook Into 2027: Can NVDA Earnings Beat AI Doubts? NewsBreak: Local News & Alerts",
+   "published": 1798194170,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798198304,
+   "id": "4e4288a54c3e5156",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d459e8f9e990920": {
+   "title": "Fed's \"Warsh Era\" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGNVF4Sm56OUwyTGF0SF9GaWhuNmxJclZhVUtjTFZ0dHAtNk00dmJjWVFVYy13ME9pMWo0b0RaY19taGg2V2V2em1JRDNnZ2EwQzZSNjZ2cG8tYndpanZpWjNJamE3Q1JvejhnemhGSzFHSEstZkE?oc=5",
+   "summary": "Fed's \"Warsh Era\" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half BigGo Finance",
+   "published": 1798181700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798198304,
+   "id": "5d459e8f9e990920",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
