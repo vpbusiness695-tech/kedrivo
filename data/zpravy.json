@@ -57,27 +57,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "2936aefac7a9eedb": {
-   "title": "Ethereum Foundation launches AI benchmark for protocol coding - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmV2djZXTWpsS24yRXVVa3pwQlIwT1BhSnJ2cFpiTldGcGt5MzFLOU1XUmVkRlF3dkkwWWtJcDRxQnZESlVQNHVoNGZDa01IZEhkc3MwUldQajlIbUJPRms5dllMRTJaR0VUbGl1S0djdlAzUjJGSXNtY3NDUkl2QlhmXzhuWjhGY214WXRpRW5NbDhLV2c?oc=5",
-   "summary": "Ethereum Foundation launches AI benchmark for protocol coding grafa.com",
-   "published": 1798068929,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798069884,
-   "id": "2936aefac7a9eedb",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b8b9bf0557dcd500": {
    "title": "Could XRP Become Quantum-Resistant Before Bitcoin and Ethereum? - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWR5Q1h3OWtlTXJkNG1VTTJ3VzBNMHFUZGhsOFBDaXZlMXZHdGFoYkhiUHI3bGdnaU5pdU5sVHpPN3dfaUt1VEViT1BwMXcydk5MNGlzcGhOYk02NzE5akRKUFM0Wks0UGJiNUNzSnZycUo4RlBFWmJCbF95eFF0U3RyUnhmcTQwT2dHb1kwa0hiOGh6?oc=5",
@@ -44237,6 +44216,25 @@
    "words": [],
    "coins": [
     "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dad0b9185bae9167": {
+   "title": "Dogecoin’s 2026 Milestones Failed to Spark Demand as DOGE Slumped Below 5 Cents - SSBCrack",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMjI5RWlTRU1JWWVfV05rcUNZaFkwTHJFSnA1WUM2SzFtQ2JBa1pFVElLSzRVTl9oc3hLbUlqT1ByT0t4NDluR3A5TmJRblZLbmtodnpnbkk0MFZzOVFGWlg3SzdWdkRHNDFCRkJRbTBfN1l3MkM2YndodzhKa0VHSEhialMtQ0ZhYVNSV2hZNFBFMVdTTDFzT3FGRDctMWlDc2RWUi0zQ0k?oc=5",
+   "summary": "Dogecoin’s 2026 Milestones Failed to Spark Demand as DOGE Slumped Below 5 Cents SSBCrack",
+   "published": 1798219818,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798241953,
+   "id": "dad0b9185bae9167",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
    ],
    "macro": false,
    "crypto": true,
