@@ -220,25 +220,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "090f7b89b296c472": {
-   "title": "Bitcoin Tops $48,000 as Anthropic Posts Claude Notes - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTG1NbUF0OE8xMEE3Z3JiSDJUUlZMX3BlVWRNNDdNVVhYcWV4OS1Ya1FNdjdIYWNNbUNlR01HSUlRNmpuRnBLLUUzekFCaVEzNDN2SGdMUFd4QWdMOXVjYVFya25qT2JyekVWc29fTVdOWjRHaUxnd2MyVzdJY2JyLUlYUUMwZ1l0S2dEYlkxY0dnRF8wLXZF?oc=5",
-   "summary": "Bitcoin Tops $48,000 as Anthropic Posts Claude Notes shattered.io",
-   "published": 1797986306,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797989481,
-   "id": "090f7b89b296c472",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "d83b88a0bfa17b51": {
    "title": "Dogecoin price Today at 9:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OOThLTWZid0tKSXJhdnd3TVljLXl3cG1CNDZKSGRhdGV2RkFZNml1UlpDdmc1NEVmeU1vYzRxSEFiQlk0LW9CSXoxZGpoVWN0a2FXS1EwMjRKdXhYMkQzZnlzSVZkM1Q5cjk3Wms1NV82M0EzNEE?oc=5",
@@ -295,25 +276,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "d031c4de5012b90e": {
-   "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnZnM0U5UGlBVVRLV1JPYTZMYmY4LU96X25RLVFfMWFMelF2LTlDUzZKNWFXYk52OUtBQ2dMSmVUYzF4Rjk0U0Y3N3dwY0FMZ2RoTXcxUlZoTFZSS3R6ZWtyQWNJN3hOVVRibnNQdnNOd3oyNjRBUG9lbDBuT19NTU9vQ2hHd3RDTGxEU19R?oc=5",
-   "summary": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound Yahoo Finance",
-   "published": 1797986340,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797989481,
-   "id": "d031c4de5012b90e",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "5e2137294134cfa8": {
    "title": "Chip Stocks Slide 4.6% the Day After House Passes Export Bill",
@@ -1179,23 +1141,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "df16f0e7bf044a54": {
-   "title": "US Justice Department Seizes 48 Domains Linked to Alleged Crypto Ponzi Network - Crypto Economy",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQclRVRzZndzJlVXp3NDZ6UnZZZ08yd3o1Wm1ielBNQUNOQjRiSUIxZE9uWlBJd2xORmpMdHFlaWo4UUJYbm5GeEJPajgzTUo3b1RyVG16dF9iQXpLNDR4MEN2c3dlYVJJWWJtR0JBbzlha25KZTFEOGQ2N3ZMMkM5OUtUaG1FRFZoQ1RzR1NNMHJGR2hYRFE?oc=5",
-   "summary": "US Justice Department Seizes 48 Domains Linked to Alleged Crypto Ponzi Network Crypto Economy",
-   "published": 1797986948,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797995469,
-   "id": "df16f0e7bf044a54",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ea8ae9d0baef15e8": {
    "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong]. - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOWkIzRC1LTlNybDJDd3NraWUxVDlvaUliRE5wSDJ3U21rcVhzMkRKeGJVWG1PdGlJSnFZeGJ4S2FHWkhoLXdGMXFuV21rUnFsbDlwRWtOUzhTRnZ6SHoyOTlYZHYteExFOGdKRU8wME1lN1gyc2w4eVdWSjBxU1huOE0teTcxaFA3NV9BZWVieElUemxHYlBmTW9BdGJFektQWUV2NWVfR19sXzhXUlJDSTQxaHNaTXRLR0p6VHhsYmQxQlhMRHh0alJBYUNWT25HcF8zaG1RYTJURGdjVWtnRzdpRVRhOW9FejlFUnhJLVpGeHkybGVWMXM2ZUJIdXAzZW5veWRrS1EzTDh2TkxPOF9aWjBvUQ?oc=5",
@@ -1583,25 +1528,6 @@
    "id": "1b8950436ea7fe5b",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9e0465513e8f50d5": {
-   "title": "Michael Burry Is Betting on Nvidia’s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmJfZ0VDRFViSzBNc1g5R2J6TlVDTTM2MzhmN0ZJTDM5WE5NcHJ5OU9wbnA0TktvR2pYT0tOeFU0NmRMdFo0Y1Q4Uno4cTFhR3Bjb2dxT28yNk1Oc2FLbUF1ay1LaDlOTTJzN011Ml9URFlIRmV6RTVoZC03Wkt5eXUzNEswTFF4bTlrVS1VVG50LV9McFF5dWN4Rkc3cDhKTnc?oc=5",
-   "summary": "Michael Burry Is Betting on Nvidia’s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch? Yahoo Finance",
-   "published": 1797986400,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797998497,
-   "id": "9e0465513e8f50d5",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -2046,25 +1972,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "0c1afa529a63b194": {
-   "title": "Dogecoin vs Shiba Inu | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xOHUtUjhPUXZ0Y3B4WVFETC1KajNZc1NKc05zWThCZHM4UzJqOFlsY3hJbkxxeWZzVGx2VGZ5OFhobW9VVlRWRXh4NVZmaWwyT1JYRldSellCUUVVY3dqeDVPZTFxd1E?oc=5",
-   "summary": "Dogecoin vs Shiba Inu | Blockworks Intel Blockworks",
-   "published": 1797986942,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798001468,
-   "id": "0c1afa529a63b194",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d0586a09d440798d": {
    "title": "XRP News Today: $2.5T Invoice Giant Eyes XRPL as XRPI ETF Split Nears - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0RsbExmTkFsOElFb1lRcDFxbXNpWGF4M1M2bXZBMVdPLTZKRGJCakxkWGlMcUk4bHE5WVFmcEJRMGl6WXFRME9WT2E2RmtPVzh1Ty15cWpTbVVNUEZhdHRhVHBVbnlkWjExTWgweTBHR0lRa0tfcGpIVnA4eFFSb0dUOUVHOEU?oc=5",
@@ -2423,27 +2330,6 @@
     "down"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "abcd6b9bed672052": {
-   "title": "Bitcoin Rebounds 6.8% as Anthropic Publishes Quantum-Security Research Notes - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2cjEwMTFmblZELU1mQmw4QzRUM3VSZER4a2lDaDFnc0pCOEsyOF9zM19ULXJxOGpoY2ktblNmOTJJbTM4NHlmR2dYbnpUM2ZydW9idFFmOXMySGxDdjNGc05QYkxtNFJhbUxyY3F0WDE4RkUt?oc=5",
-   "summary": "Bitcoin Rebounds 6.8% as Anthropic Publishes Quantum-Security Research Notes Businesskorea",
-   "published": 1797986587,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798003273,
-   "id": "abcd6b9bed672052",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -4910,26 +4796,6 @@
    "words": [],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4580088d446e9170": {
-   "title": "Stellar (XLM), Cardano (ADA) and Litecoin (LTC) Price Analysis for December 23: Unexpected Outliers on Crypto Market - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMG8xbmJhTDVSVnYwQUtjV1Q0NEF1NnRMeFIxeEg4clNnOTJzSGlqX3FPemN4aFVSOWpCQ0d0eXZPMkhzYnUyc2U4bVlfRHVVZ0hZWm16S2s0aXRaSFo3T2l3cjhxZG1lNzZVT0tNU1VGZF85QlEyNU9mU1ZkcmU2dk1nMEZUNHRyUUVxVnJoaGF0Wm51SGlHVXlTdmo0TXNQTHQxT2NZVFRNZW5LTDAxbWdiMDI4WWFHSzlOcjRJVHFxLW_SAcgBQVVfeXFMTTFpcDZrQUZrTV9BaFlRdEVETE9rdGYxeWlEVlB2US1sQlRzNHZSZWdQVUplR0FFYnR1c0tCRk1KQXR2Rk53Qk1sQllFRllQYVlub09QalNPeW9hcU9lcTBLSXk3eUliaUI1X0ZaU2dzVlpyNHZ3N0Y1SEdkMnF3UTlsbGZ0aUgtTmdKeFJFMkxrajZaWjF3Nm0wNk1pZjVnR3k5V2hRS1dHTmVPbENBMlFzN1hDaFVheUxFTTU3S0pUM3NBSmFYa0M?oc=5",
-   "summary": "Stellar (XLM), Cardano (ADA) and Litecoin (LTC) Price Analysis for December 23: Unexpected Outliers on Crypto Market U.Today",
-   "published": 1797986336,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798012895,
-   "id": "4580088d446e9170",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA",
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -29892,7 +29758,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "d82770006a60b91a": {
    "title": "Standard Chartered doubles Ethereum price target - Startup Fortune",
@@ -30627,7 +30493,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "539b8792766b4f8f": {
    "title": "How Rare Could Owning One Whole Bitcoin Eventually Become? - 24/7 Wall St.",
@@ -54415,7 +54281,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a4a8fa1aa8928d68": {
    "title": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins - Yahoo Finance",
@@ -54587,6 +54453,160 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "5f1733d17cb35a9e": {
+   "title": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket - Chron",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aTV92X042TTBCUFBrU0lEb0o4OTBWZDlsM1oyVUZvZlJIb0I5Um9LN0lVYjJEUGRnUVF0MlB1b0RsMV9QNnhxTkFZVWJZRWZFWlRSRkxqeHZyeXNqTWxLdXpNdnZPSU43NmJHZkFwU0RDRW5Td2o1Rg?oc=5",
+   "summary": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket Chron",
+   "published": 1798159272,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798159862,
+   "id": "5f1733d17cb35a9e",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "fcb7fc2ed1e2a124": {
+   "title": "Jupiter Exchange Overtakes Kamino in Solana’s Lending Arena - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iMlhjZWR3WHR4NUpaZFMxeGpXYUFkRXpxaGxHNENKU0RoUmQxdnlIbG9BM09pSTJkVlhneGx0T3NLZE1aLXhBcVRrX0ZseHhEWjJpSmlkMA?oc=5",
+   "summary": "Jupiter Exchange Overtakes Kamino in Solana’s Lending Arena Cryptonews.net",
+   "published": 1798159261,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798159862,
+   "id": "fcb7fc2ed1e2a124",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8cb5c39355e7efb4": {
+   "title": "Cardano released Node 12.0.0 to support testing for the planned Dijkstra upgrade on its Preview network. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYjdER2ZyVzRhRUI2Y0VkcEg5N3hiQ09iQ0NhbmFjWHFCMlJUX2JnMnN0MDQxeEVzZlNlNUNFSEJfSmNuQVJHMEpyNTFVS0l3ZzZBZFFfdkoxZmRMRzY4SUs4cUZTTnhYMl80VHU5czNPRVNFMUN5czdFZEpFZi1tYVNSWlA?oc=5",
+   "summary": "Cardano released Node 12.0.0 to support testing for the planned Dijkstra upgrade on its Preview network. Pluang",
+   "published": 1798159294,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798159862,
+   "id": "8cb5c39355e7efb4",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27199e95e11385ad": {
+   "title": "Cardano Ships Node 12.0.0 as Dijkstra Hard Fork Preps for Early 2027 - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04bHZOQkNVMHVlVkt6M25JS2g0VEM4U1BEUFl5OHdQWjZfY0l4VDEwM2tSQTBIME1hX1dvb3lLVDAwa1pyQ2ZycUZlSFVpeDNKNGd1bFVHdTR3ZEV2QmNTY0VZUjFoeFNRcWFZZGNmbUJMcnhtV2c?oc=5",
+   "summary": "Cardano Ships Node 12.0.0 as Dijkstra Hard Fork Preps for Early 2027 finance.biggo.com",
+   "published": 1798158900,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798159862,
+   "id": "27199e95e11385ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4eac0ef2f142ac3": {
+   "title": "Cardano released Node 12.0.0, which supports pr... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMVJEc1I0ZmNaOE80elVrckdrQ0xLU1h0SERYTlVPckg1bXlaVk93aW13Qmw5Z1JnLXEtS0xpUVdDTGlIRHB2TFlHM0c4ekR0U1pXeG44SzZ0ZHlGTmlrTmdmbWxhSHNMalRvSW03ZVJwdXYtMGdTcWZCQTFSbEtiZXdn?oc=5",
+   "summary": "Cardano released Node 12.0.0, which supports pr... Pluang",
+   "published": 1798159294,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798159862,
+   "id": "a4eac0ef2f142ac3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "777a86f1c1007f12": {
+   "title": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWU9BTkR0TWEtdVJiV0hjS1lrSG0wY3N2dkxua2t2akJCMVJ0enF2Mm5DOU13aWtMTzkwUzdGUUtjTWFPZnFtaHZXVXVlYTJLY3BTdGVZUWQwZG13cjJTZ2l6YUlQYU5abTFKNTY0RDB4SDJYRU1jLWJxVzlfbHpUOXA3M1J1V3djVkhRSWlWT3hRTml5NkxiLVpQc3lVNzBoc3lCYmdnR2dGTnc4Yk5BT3JxUlN6UnlCNl95a1RYS0VwaDRobnJ1dV8tV0wzLU1OLUdneVZmMm00TGt5bEpkQzNR?oc=5",
+   "summary": "Can Stellar Succeed as a Payments Network While XLM’s Price Stays Low? 24/7 Wall St.",
+   "published": 1798147380,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798159862,
+   "id": "777a86f1c1007f12",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "701b5afcc2913372": {
+   "title": "France’s BoursoBank and Fortuneo receive MiCA approval to accept crypto-asset orders - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXl3T1FzdTloaFU5alI1Rld4RjRSUzVqcmtPb3VKRGRuQUVVM1d2dXpQeTdSTjQ2c0s4aFFzWXBkRnc4bmRqTWJ6M2s5S0pldWNhMllWVmxCQWt2MS1FeDV6cm4tR05Uc3NnelQxMEtvaDBjUjczOGptYmpfRkZyRy1uamFXRFZZSVVUN3gxMkZLd01xWVpyUVNTeUFTV3ZEODNoampYamJzMG52RC1UeXgwc0JuUlplUl84NzdsdEk3cXN1bUE3aGRPdHZKNGdpZlhaQnFDZlA?oc=5",
+   "summary": "France’s BoursoBank and Fortuneo receive MiCA approval to accept crypto-asset orders WEEX",
+   "published": 1798092693,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798159862,
+   "id": "701b5afcc2913372",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fdabcb0d76ed16a4": {
+   "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSFktV2traHZFNmdwdkdUa0ZIXzdqX3hRUmlqVDVILUw4Y0RlOFZ4RUV5NmNzdE5pcE5rUDBUc2hPZUpCenE2UkpuQ2VUSFJ0TmRTSGVNR0luRUdFcDNhSE9wQlV2WG5nUGFtbVl4dkZsMGtpd202QkhROHZUXy1WOE0tS1lMR3Z1ZTgwakRfclBTMlM4ZEpMTzhpM1FTdVYxZTg5bC1uUVBJT2NEaHRyeW01eC1zeEJFUDBycXZmejY1QnF0NTY5RTFvODlPYkN2QmtTUEJLd3dySHhpb0NTWWNCRVhYeERRU05xS0NnNTN4OHFaRkdSUFlob08?oc=5",
+   "summary": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm TradingView",
+   "published": 1798158120,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798159862,
+   "id": "fdabcb0d76ed16a4",
+   "score": -0.635,
+   "words": [
+    "sticky inflation"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
