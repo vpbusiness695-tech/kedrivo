@@ -1,64 +1,5 @@
 {
  "articles": {
-  "6ec268c08973f0f4": {
-   "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
-   "link": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
-   "summary": "Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China’s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as mining, with comments due by Jan. 21, 2027. This post China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repair",
-   "published": 1798041600,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1798041693,
-   "id": "6ec268c08973f0f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fc1dc782a1e98db5": {
-   "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
-   "link": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
-   "summary": "Bitcoin Magazine Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat Nic Carter said Tuesday he moderated his freeze-fork view after broad community opposition, and he and Lyn Alden expect a well-vetted post-quantum proposal in the first half of 2027. This post Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat first appeared on Bitcoin Maga",
-   "published": 1798041540,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1798041693,
-   "id": "fc1dc782a1e98db5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c34945e29a9663f8": {
-   "title": "Anthropic Shares Jump 9.6%, Erasing Tuesday’s Loss",
-   "link": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-9-6-erasing-tuesday-s-loss",
-   "summary": "The Claude developer had recovered about 77% of its two-session slide by 10:45 a.m. ET, when the Nasdaq-100 was up 0.43%.",
-   "published": 1798041370,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798041693,
-   "id": "c34945e29a9663f8",
-   "score": 0.268,
-   "words": [
-    "jump",
-    "loss",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a68445151dbe7f62": {
    "title": "Zcash Price Crashes Through $700. Are We About to Lose $600 Too?",
    "link": "https://bitcoinist.com/zcash-price-reversal-open-interest/",
@@ -75,65 +16,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3bc059b3a896a401": {
-   "title": "Lyn Alden And Nic Carter Say Bitcoin Is In ‘Wartime Mode’ - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13bTlaMmViTTFlQjBEUGNBWFdDRlZqV2t1SnRsaVliQnhOZE8xNnFjVzl1dkcyY0NPWjg2aWY3M1BHMThVM25rbEdIdzdOV2szUXVVR1JhVFBSdmwxRjJvWEFzeW0yYk16RjdHWk1vcmdCM05pcnBHaTNhNExaUQ?oc=5",
-   "summary": "Lyn Alden And Nic Carter Say Bitcoin Is In ‘Wartime Mode’ Bitcoin Magazine",
-   "published": 1798041540,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798042273,
-   "id": "3bc059b3a896a401",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f755e6540cc27d57": {
-   "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tVXBla3hLQVU0bnVkcVg3NnNDT0cyVmgzWFVNWWhsSkdYRFpmXzhQNG9fNEU1MGlYVTlHQjB6MGU3MmxRWnNvSnYxSG1rSHVMWlJfdk8wNFhVQm91bWN3YlA2QmR2SWphZGZvUE1fQk5mbHRMcXc?oc=5",
-   "summary": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs Bitcoin Magazine",
-   "published": 1798041600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798042273,
-   "id": "f755e6540cc27d57",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "857824cc3c40a33f": {
-   "title": "Ethereum price gains nearly 8% but stalls below $1,600 - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjeVJfOFg2dGQ5RDU3dUw1U2RrYmZWenpVNXJub3BJeG42WUhTbHZnMU0yU0JpVXlWN0ltWVkyeVFkbFVOa3ktd2dVMGZCOThka2hqOGNDWDhCV0FXNjFhMnExVlNIS04tTzBVeFUtMmVDQ0xk?oc=5",
-   "summary": "Ethereum price gains nearly 8% but stalls below $1,600 Crypto News",
-   "published": 1798041450,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798042273,
-   "id": "857824cc3c40a33f",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -215,46 +97,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dacf2c8b23c72fb9": {
-   "title": "Bitcoin’s $49.5K Rebound Faces $9.6B Christmas Options Test - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNlZfR2Q5dHc4NERvMmIxb1ZkT2REdnNscm93cEduVDBUVUtLSDBNbmk5VW9PTElTYUp4NlpHa2xjVDh1M0EwaGZXTTh0S1ZCVERZVzJ6cUY0TVR4ZHlBREwwSXpGMExNdGVTcVBsdi1sMDJCelF2dFRsU01BZ0RhN1QzLVF3QQ?oc=5",
-   "summary": "Bitcoin’s $49.5K Rebound Faces $9.6B Christmas Options Test DailyCoin",
-   "published": 1798041600,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798042273,
-   "id": "dacf2c8b23c72fb9",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "74edbaec4e85cf13": {
-   "title": "U.S. Core Inflation Hits Three-Year High, Fueling Fed Rate Hike Expectations - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmV5ay1MbFBtanBpQ1ZKaE80Yk1sVWIwaTEzYVFCVnJJejdob3Axd3hDbU4xU0d4dlotMjhURkRlV3NwT0tKeUtQNWtPVE11RzJoUjNmSW1zMmlPSll3Um15VHQ0V29tRGFMakV2QkxWTUJhRFlPd184Nk1FdjNYeGNocGFxQ2RLREhsTG9B?oc=5",
-   "summary": "U.S. Core Inflation Hits Three-Year High, Fueling Fed Rate Hike Expectations 조선일보",
-   "published": 1798041356,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798042273,
-   "id": "74edbaec4e85cf13",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "c0f107d7830e5f8f": {
    "title": "Before the bell: It's been a hot minute since Bitcoin was this high - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOVJ4MzU0ZHpCNm00TjNxRld6Q19hZU1XckNDSnNyZkoyalFIWl9faXB2cGJnX2R0TW5TdTQ3ZHVPTlF2X1R1eXBDQUlpUldzelpmS3kxN0lHaGVqN2E1THV3TG5pWmdTUlpvZ2xScUZ6NGJUeE9JTUVSYjVNQWRXalNIVHRzMEpiWlpWam5YWlk0VV9Tb2UxcGZB?oc=5",
@@ -273,27 +115,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2d7886d6e1c7e2d1": {
-   "title": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcGdJZFR6MG9MZ3Qtd0V5UXNqMG1RZXdka1lSRzNsYUVmZDRieWhtMUhnNjRnWEhUQzAtX1ZOSHB5aDM5M2xYWmVheUt6d2plMFVlTU5CNGRjRHpTT3NZY25RNmxUdUFuR2NFcGM5MmpTUnM3Zl85a3RnU3BuYmtDUi0wbjlDUG10ai1JNlpmb2RORmt4?oc=5",
-   "summary": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027. Yahoo Finance",
-   "published": 1798041422,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798042868,
-   "id": "2d7886d6e1c7e2d1",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "36e3793b6513cbba": {
    "title": "Bitcoin’s biggest 2027 options bets sit at $70,000 and $40,000, Maartunn says - Cryptonews.net",
@@ -685,28 +506,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "eccf78ddfe277ff8": {
-   "title": "Ethereum Is Beating Bitcoin in a Crash. Does That Help? for BITSTAMP:ETHUSD by realtrademaster - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZTNoNERCZFd4ZzFLMkdIYXo5bmFEbVNpNjVCTDRCQlM5cTJhLU1IM1pUMW9pUnZfTWVoM3BDemF4TWZ6N2pqdTdSX0dnZWRhVWoxY1hDamdyQ09PQVNmbm4zbDFjUVFOd3dFTnVPa05BQ29KUmNfcU83WUtXekZMVG5tSHFxdkR5T0I2OVRpZTRuUnVVcEtjcjF4TjFmX3cweE5CVWFRMA?oc=5",
-   "summary": "Ethereum Is Beating Bitcoin in a Crash. Does That Help? for BITSTAMP:ETHUSD by realtrademaster TradingView",
-   "published": 1798041585,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798044672,
-   "id": "eccf78ddfe277ff8",
-   "score": -0.929,
-   "words": [
-    "crash"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "e3abf5e9b930ce48": {
    "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks - CNBC",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYkVqTTZmZ0l1eTR1NXdPMXBWd196QTF3ZWlCc2hHNTYySFAxaXREcm1uVTdENjBfS0I2WFg4OUN6eTREdGl2LTBMYnBUUjlXckRaSXgxcnlpNHNwZmxacGl3R0FUeTZBaG1SZS05dTViYnZpamNNQlVFYmFyVFVONjZB0gGHAUFVX3lxTE54RXlmcDJaenhlZ1NfblpUNGtncjRpRXlCUXR5b2hWLUZuTWM3TnB6SzgxZlJNS01KQ1pqZndpcGRKdExuR0NtSkNMbUE5ajlwSmJoa0FBTlp0SmJnXzhTRlpWcGpkaDB1eWl4S0RxTnRLak1rbklmTEVYWjBFMi1ibE1JVEpYWQ?oc=5",
@@ -865,27 +664,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "9e9f22b1ae215d47": {
-   "title": "XRP Price Prediction 2027: Can XRP Recover to $1.50 After a 59% Decline? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHlCeGF5U3A1WWw1dXUwM3NETHJnVUtBLWVTOEFCdVBfeGZ4MjhxR1UwcGNDUUNDT3ROZ3FRRDNTaWY2cGhPRVduUnJ6Z0JQdE5NZlFBa3RiUElGOEd6R2FiSGw3dkN2TFJzUERYSEVDa2Jfd2t2cm0ya2pFRG9BR01kanVDVjJKX19QZy02bzdCSVVzT0VKTk53NHFDWnk4WXJiUEFHcmRjZw?oc=5",
-   "summary": "XRP Price Prediction 2027: Can XRP Recover to $1.50 After a 59% Decline? CryptoRank",
-   "published": 1798041423,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798045300,
-   "id": "9e9f22b1ae215d47",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "5db88c90bb270240": {
    "title": "XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans - CryptoPotato",
@@ -1548,26 +1326,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "66b05326ac9d045c": {
-   "title": "Cardano Founder Calls XRP Ledger and Midnight the 'Canton Killer' - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkt2WVZyb2gtcF9uSTJSNnNtSnVoV2JfNFVETEw4dXdJZmt0cVcyUUtzQ2g3OExwRHA3LWRIZlV2SE5aMlhYSTAybjZTNC1fd1g4MWZxXzVSZ1lTNGQya2ZfWFFqS181cUZxTWFzdmVmbEZSQm5COTNzdDhYM2FjRUpsM3RqajJJbVFHZEp6SVE4Rnp4TExmTTFOOEg0WG5LY1Fr?oc=5",
-   "summary": "Cardano Founder Calls XRP Ledger and Midnight the 'Canton Killer' CryptoRank",
-   "published": 1798041440,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798047672,
-   "id": "66b05326ac9d045c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "82459f5ce0e5ccab": {
    "title": "Hayes Adds Fourth Altcoin With $850K Already in Profit - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ2tvRGU4OWRONHZMRTVzWHh1TTlBQ0JaZWNXdFAwLXVxdUExUmp6Q3gwWnZUb2tPVlJDTk1UY2pUR0xhZjU0MFE1azRUUl9yYW80M3RCYjJ1VmhsbHk0UGJtaXlIRGRfUFduZ0M2U294cUlpd19xckFGakh4QXRSZ2J3?oc=5",
@@ -2043,50 +1801,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "62e4c1b7001e8708": {
-   "title": "XRP Adds 1 Million Funded Addresses Despite a Nearly 60% Price Decline - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNjMyWnZFbFE3Y0tIaUItYUJYLTRudi1vU1JUSU1CclBWRUZ5TTcyc0xRckpYRjAwREY4RUpPOTJ6WGpVamZ0SVlnQy0wNzF4NTQ3OVhwRGw4TVd0TmhTa3kySkpjVFpxdUZiWjhieHdDdU1EdkxQZ21xVXd4UGJDUTR4R0kybGNyTXdzc1hseFB3U1hGbTZMQmhBZFJ1dEpqS0Y0em81NnN4RUE?oc=5",
-   "summary": "XRP Adds 1 Million Funded Addresses Despite a Nearly 60% Price Decline CryptoRank",
-   "published": 1798041440,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798048760,
-   "id": "62e4c1b7001e8708",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "60483840fa5704cb": {
-   "title": "Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLU5MUGJjNzdMNlZneVh5VTYtYlM4LTJFR0Q4OEZDRmJMLXBuWDFuX2cydEpsUFpIWllHQjRoVEhfZUxlcEtUeVdVcjNENmt2UnNCVkh6RFlBdTh3NFVxaFpqNnVTR042V2V6TU01bDg2TFdJbEhhTVJlUVZmcjZaajFqdHE3b0hWUkFSckdqZVdUWFl4S1NPTEhoQ3pBa3dQWkJZYjdBajZ4RkZ6MkRpS2NUNXBaV3J3M200Qg?oc=5",
-   "summary": "Chainlink Price Prediction: LINK Falls Below $8 as ETF Outflows Hit Record – Is $7 Next? CryptoRank",
-   "published": 1798041422,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798048760,
-   "id": "60483840fa5704cb",
-   "score": -0.782,
-   "words": [
-    "falls",
-    "outflows",
-    "record"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "bd1fec30d93ccb42": {
    "title": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen - Forex.com",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ2dJZ3k3RFEyRU1RQl9kc2Rpa1ZUTGFLdWtCeWlqUGpqNkN0Sm1xeFhDV0JKN0xrdVVzcmpBMHRJY3hmS29CVzRYMXRDSUVxT25LbDhnSG1XT1V5cVNIZWh3b0lBbENBWW5qR2kzYXNvTFI0ZmR3M3pDaWQzbjdiblQ1RGFtWjl1YnVZVXdlYnZzclZISlhVZGlHbzB5eTRiWUE4d1Y5Ul9JalFh?oc=5",
@@ -2154,27 +1868,6 @@
    "id": "c5f9c891b7b59454",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a605a8941e2e4993": {
-   "title": "Ethereum Price Climbs 10% as Staking Exit Queue Shrinks - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVHZicHBWZ0t1SzBHbTg0S1RiOFNGQUpfb3RISFdzQmgyd1ZhWnFUMTg1bllIcHVEaGhzYVg5bGI5MjNYM04tbF9zR25xWENXSUV6bnVfd0VmaGxNQVRtX2RhSjIyNXVwdHRlQWJxY1diRjBNRzhKV3N3TXRwVXA5SjlsM0JlZHYtaUJCem5zYUctdzQ?oc=5",
-   "summary": "Ethereum Price Climbs 10% as Staking Exit Queue Shrinks CoinMarketCap",
-   "published": 1798041401,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798049469,
-   "id": "a605a8941e2e4993",
-   "score": 0.635,
-   "words": [
-    "climbs"
-   ],
    "coins": [
     "ETH"
    ],
@@ -2659,27 +2352,6 @@
    "score": 0.358,
    "words": [
     "institutional"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e0eea802eceed358": {
-   "title": "XRP Wallets Top Record 8.44 Million Even as Token Sheds 60% of Its Value - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HOXNBYXo5SlE2Mk9XQXBxOFRSbUZRdW12UlFSMDZIUzlBemoxV0dKWm5MWFFFd2NmS0drOGlkSEM1WWttc1dUMEdsLU1VbnprcXdwMFB4RnVsRUd5TnRsVkJuVERqQlhmSF82ZG9ZWXhRUkZxbXc?oc=5",
-   "summary": "XRP Wallets Top Record 8.44 Million Even as Token Sheds 60% of Its Value BigGo Finance",
-   "published": 1798041300,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798051269,
-   "id": "e0eea802eceed358",
-   "score": 0.422,
-   "words": [
-    "record"
    ],
    "coins": [
     "XRP"
@@ -16667,27 +16339,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2ec7d4da87527dba": {
-   "title": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcnhzaHhFMzRLMGc2ZjRwY1BHR244UEdaU2xHY1JlTG5sOTh4UE11RUh0V2J4UE5jZFI0NFZ4c2h3Nk1ySHZwR1dNUWFCMThYYVBNazJ4cDdhUnFHU1g5OXRNcFV3eGR5R05BU0VYbW51VEdXU2FaNzBTeFEzZExYUlI5N1ZEenplaTJLN3hGNGp1YTlDLXZUZmRBM1pITDQ?oc=5",
-   "summary": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027. Nasdaq",
-   "published": 1798041420,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798108869,
-   "id": "2ec7d4da87527dba",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "87ddb3cf38dbd095": {
    "title": "Grok AI Predicts Solana Beats Ethereum by Dec 2027 - Cryptonews",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xcGotNlpZUEhyN3ZGdU5OYW1HbENJZVVXdGpadXNaVHFaN3M5TDRyWGNXX3ItZlJjV2RvZ0Z0amQ2VVg4VFcwbDU0ZDNuVTF1Qi1BZVpHcU5mMXRacnBoQ0w3SnQ1MW1lbXAtb21oX2l5aTluOGhSdXRjUFY?oc=5",
@@ -25125,7 +24776,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4ec3de04e6711f7b": {
    "title": "NVIDIA Corporation (NVDA): Underweight Position Weighed on Relative Returns - Yahoo Finance",
@@ -25256,7 +24907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "4b0e273b49aa20a9": {
    "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks - TradingView",
@@ -26351,7 +26002,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "92ba906e8aea5d4f": {
    "title": "SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt - CryptoRank",
@@ -27126,7 +26777,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "882a57054f9e02b4": {
    "title": "1 SOLG to SOL - Solana Genesis to Solana Live Exchange Rate - Bleap",
@@ -32308,7 +31959,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7184de3ab7ad7974": {
    "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Globe and Mail",
@@ -46648,7 +46299,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "76f9b178d5e84b06": {
    "title": "ETH price range on Dec 25, 2026 at 10am EST Prediction Market - Robinhood",
@@ -47121,6 +46772,193 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "550158100ce6e6ae": {
+   "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQN2t0U1hPTXBvaHpqTTNxQzJUM2pBdEdKWFJVakR0UHJ5X083QnJiRWJyVVpVb1BpVE8wQ1VTcmxBMG42ZnhJaDBPX19ZUUxnSjFmd05OZGFFTElfdEtLUDREeWY3amhMQi01T29naTlvQkJVLWwtNmNQUUQzcllfU2RKMEVZNWpRdXh5WmQzYlV3RVVWS3hzeU1nZ3BsLVNmYmtLNWVoREUxNFQzMzlGc3FNZi1Wa3hSeHhORW5EbHNFTVJDOUV3U200S0NnOTNpOXF1MVdVUkRlY3RhNGZXNVVQWnVNN2VqMHVXaXpoMm9pVkVxZU1YWWF4THlrMFU5SGtpVUZR?oc=5",
+   "summary": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque The Globe and Mail",
+   "published": 1798212549,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798214496,
+   "id": "550158100ce6e6ae",
+   "score": -0.929,
+   "words": [
+    "collapse"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "dd53c718d7806c2d": {
+   "title": "Deribit's $9.3B Bitcoin Options Expire With Max Pain at $60K - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VUktRSloxRGlZT0NJYTU2OS1qWS0wWUllUUlJTE1FWTh2QTBQU0FXLW56UlhreG1mQ01xcUJ4LW9pTk04UHdlc1ZjTk1mVVJEa2tvdzZoaS0?oc=5",
+   "summary": "Deribit's $9.3B Bitcoin Options Expire With Max Pain at $60K Cryptonews.net",
+   "published": 1798214436,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798214496,
+   "id": "dd53c718d7806c2d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "309cefd55d53fdae": {
+   "title": "XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zTThZUUhfWkxXUE9HekdPckNmS1hlc2NWc1V4a2xjZXBUTWsxYWU4b2pjbUxQYkFqaHJYbnJtRG9IcjJPbVl6RXJtMC1nTm5uaFhUZg?oc=5",
+   "summary": "XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction bloomingbit",
+   "published": 1798213952,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798214496,
+   "id": "309cefd55d53fdae",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "d70a0da01d0d3fb2": {
+   "title": "Solana Foundation Announces New Validator Requirements - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBycnpmWGdlMkFmYjZ6S3lsLVZ2N0VDRWZvVjRGQUIxeklSWlBxLVZ3N2dLZVhpbXRIc2V4bnF5ZFlKcHFIeEhiMEx5MGVQR3ZQSDlqN2ROX0xBQQ?oc=5",
+   "summary": "Solana Foundation Announces New Validator Requirements Cryptonews.net",
+   "published": 1798214432,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798214496,
+   "id": "d70a0da01d0d3fb2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3745a75f765081d7": {
+   "title": "Ensofi Announces Closure of Cross-Chain Operations, Users - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11anpJaWl0THJnY3VPcmtkcWNpN1EzX0k5R3FUNTd6WmZQREEtclVjNXlWZ0xXeC1IRV93SXN6N2JzeHFaVDBuTHMxRlB4UTZsT29HQg?oc=5",
+   "summary": "Ensofi Announces Closure of Cross-Chain Operations, Users Cryptonews.net",
+   "published": 1798214440,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798214496,
+   "id": "3745a75f765081d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "38ece5a2942f6d0a": {
+   "title": "Meme Coins Price Prediction: Dogecoin (DOGE), Shiba Inu (SHIB), and Pepe (PEPE) - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tVjk3QnhKcl8xOFlWdVUzQ2RLaE9oSlJOSlNaNXRxTUlYSXItcldPZjRkQmRlMEtBcTVvR1Y0UjBlYkRWV0hIUUhZck5MX2xYUF9jaHRxcjUyS2M?oc=5",
+   "summary": "Meme Coins Price Prediction: Dogecoin (DOGE), Shiba Inu (SHIB), and Pepe (PEPE) Cryptonews.net",
+   "published": 1798213857,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798214496,
+   "id": "38ece5a2942f6d0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e43cfdf85fa63e85": {
+   "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWsxVUFIcTFmOURYcXB2WjJzZjhVSzRKbXk5UVBDMkNSR0tGNlJnZEgwSHhDY1oyWGJ6X0lTUEMtVEFNNHBDREJUS09oVXZXQVlxMUZUYkJlYklXdkFhNXNDTVVLZGRtakJVYTVDek4xZzlRMEdHYi1TTm90Szg1TlRyTmk5U3dhTjBUTXNMbTB2LUtPTUhvYzc3c2JtSnplazRuV0VNZw?oc=5",
+   "summary": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600 24/7 Wall St.",
+   "published": 1798214220,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798214496,
+   "id": "e43cfdf85fa63e85",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a183b3b9e33328b": {
+   "title": "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdkhYY09SaWt4MVJlVDhhS0dmNXMtZnpPM3NLT2tHSFY3bklNRE1ick5ERnpJR3dHQWlLR3FrV0hVY0RPNGI3VXZwWmNBLWtaQlBFaXdZUW44eVZCOEVQcUYybWYxZFJ0c0VzcUo0Ujd2eVcyS3VOVWxXcE5EWlFCZ29oalBPZWJiU0RrWFNWZUZpMjNCdGIxR3NhNXVCajFWQ281eVNUeW9XdktjYkNYQlAxQm43cjlaOU1ZTXY1QzVEbXh3U1lHWWFna2lla016cEhEU29YOUFYcFl5WUpRSU5oRkZrSlk3X1c4NtIB8gFBVV95cUxQWk9wQnFNMW9kWl90T3NrUU1mUVNkSDFsTGNVWGtBYzRROHJ1Nl9mNGhweTZ3LXJFOHM3RnVmVnBKU3NZVWh0OTg2eVJYWktwM0hLTEJYSHk3emtVUlloRXduanY2S0lKZHl4dTNVMG5ibnhUMFB2OFhoUW9QcjM0RXdzN29VQ0F2aGUtU3lIZS14X0ppSE51Vk80MndDRzh6WU1hOG1GcEpvdkItWi1hbDZxcnZ1MHRseWpCeXJMYnhweHp6X0l3SzZuZnBaVGxDRnU0QkxNZWdmdFh6Q3JHZm1GbGp0c25QdU1sV1FacTVhdw?oc=5",
+   "summary": "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign Livemint",
+   "published": 1798212827,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798214496,
+   "id": "9a183b3b9e33328b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f30804890854b401": {
+   "title": "Today's Mortgage Rates: December 25, 2026 - MONEY",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5",
+   "summary": "Today's Mortgage Rates: December 25, 2026 MONEY",
+   "published": 1798203360,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798214496,
+   "id": "f30804890854b401",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a82859964f103ce": {
+   "title": "Gold Retreats Nearly 39% for the Year as Rate-Hike Endpoint Remains Elusive; Rebound Still a Repair, Not a Reversal - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsQVJoQWNCNnNodEV1SktZZVJKNHBYalpUQndrVkozeUIwekRrWnRQZ01HZm9zM0ExQlBLRFlKdzJndDYzblhYTEV6NmlLYmVlSE9NYTJpNnotN3I0c3gxLWxVQ0wtTU1tdVVySHdEcWkwdUZRc1E?oc=5",
+   "summary": "Gold Retreats Nearly 39% for the Year as Rate-Hike Endpoint Remains Elusive; Rebound Still a Repair, Not a Reversal BigGo Finance",
+   "published": 1798170900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798214496,
+   "id": "4a82859964f103ce",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
