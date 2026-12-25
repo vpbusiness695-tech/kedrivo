@@ -1,87 +1,5 @@
 {
  "articles": {
-  "6407efa6f11eef63": {
-   "title": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaU4wVmpwVnRIMnJQTko0bDROZWdjUFJMYm8xQzUwOXdJVzcya1NrTzdJTHhFcXNIdV9aQ3M2U2tmVm5ON0c5VmFDYWxLLXRqZm5yVTFGWlpDSERYUlo4cHFBd1UyMVg4ZEdrM1FkSVlTRGVnTjdCUG04TUstVUV2bHB6ejRzVDl1YmVIaVQ1aUg4ODJ3ZVZvM1RvZlp3NjQ3enAzQWd5bFlNS2NuTTU4NlhBVzlfdHNqZVVLbW92TU4xOHJvNjhVLXc2UE8xZw?oc=5",
-   "summary": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear? 24/7 Wall St.",
-   "published": 1798061760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798062062,
-   "id": "6407efa6f11eef63",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "26fded8e748348dd": {
-   "title": "Ethereum vs. Solana: Could $10,000 Generate Meaningful Staking Income? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXpkLVRLaWlJWWI5RHI5V19ocmVYNEVKRy1lcVB6eWpHT3BhMHkyTXVORUR5Vm5iUDU1TWR2Sm9wNzFDWV9iN0JwMG95VktyYlAxUzNXVXJKS0hZOGVKY1d5bk8zUjU2Q0Y5UWZnTURoYTh6ZHJ2TVlVRDkxNTlUR0lYMVp3Y3NsQUtLN2tRRlRqdlRNQXZ4OUJiOVRDWUxFOVFVLVF0VC1kOFdOdzBzU25Fa3VxREdkaUREdzBfdmxjUQ?oc=5",
-   "summary": "Ethereum vs. Solana: Could $10,000 Generate Meaningful Staking Income? 24/7 Wall St.",
-   "published": 1798061820,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798062062,
-   "id": "26fded8e748348dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "aaa1d9e00f9b6162": {
-   "title": "Charles Schwab Calls XRP a \"Show-Me Story.\" What Would Change Its View? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2piMUNVcktpRTF4RTVHRlNteXRXdGxvek9jcTFZSUVyUEJNYm9JYUQzMlhMVFNXZFdNaUdOeTNfMVkyX1BQaEhvOEZtR0RvV3ZBUERnbUJ5LV9pZ1VFZ1JWLVFRUHkxSV9WMlZUVzBRXy13UVB5eG1QNGoxNHl5cTJncGJ0Y2tHSmZjMmFlcHRrclFGRHlINExiZGo3QnIxRk5RVHUzTTdESmFtSFZrczdnUldzbGZROTFCTWNBRHQ4N2tL?oc=5",
-   "summary": "Charles Schwab Calls XRP a \"Show-Me Story.\" What Would Change Its View? 24/7 Wall St.",
-   "published": 1798061520,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798062062,
-   "id": "aaa1d9e00f9b6162",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "cf0bf26aed4a4462": {
-   "title": "XRP Ledger Speeds Up Quantum Resistance Plans as US Lawmakers Urge Action - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2tVQlYzWWg5dkREMEpsd3J0a2JVSVN3aWxnc1M5WTFnbEd0Qk1mLXU0OWtUWEwydDJkUWFEbzdDUVFod3VQY1BGelFPamtYRHpEUEN4MjlncHRZTTM4UHAtc0VhVDBJTkdKc2dIQllUeUZSaUQ3QnY2NFRoa1ZCTWQ1WG9QbWZOdXYyRnpudUI2QXVEWVR3eHN3?oc=5",
-   "summary": "XRP Ledger Speeds Up Quantum Resistance Plans as US Lawmakers Urge Action Bitcoin News",
-   "published": 1798061854,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798062062,
-   "id": "cf0bf26aed4a4462",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "884dce96768c140f": {
    "title": "DBS Moves 1,900 Ethereum (ETH) to OKX in $2.89M Transfer - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lU0ljdkhpQkNKRzNsOGp1OE5GaEctYUtYNGRRanZLckxqVTdhWjNZU3M4RnJ2bVFneEpocm9OZ29SaDFKdVg1UXRQazN1dExXUXN6UUgxdl9GQQ?oc=5",
@@ -136,27 +54,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "87b25be263f172dd": {
-   "title": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZzR0RHVNNVpTMDdnaGV4NWN0M1RidmgxYWZaMFFkRTl1RHMxMnZ4T2ozUjh3RWhkMVYxTC1DOHB6aUpybEQ2aXFXUWZRRVhNcG1Hd1haQ3I2N1FqMWtIdjJkS3pLbmttcnpwU0NTVW5PUTNoZi1mc2gzdnFsVFJjYkkyMHljYU9rUF9SbFdpVUNIMGhFaUV2Q25BN2ZUZ1o3TjNV?oc=5",
-   "summary": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear? Yahoo Finance",
-   "published": 1798061811,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798063297,
-   "id": "87b25be263f172dd",
-   "score": -0.537,
-   "words": [
-    "fear"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "ef9e292c81bf11ab": {
    "title": "Bitcoin bears suffer a $405 million blow: can BTC finally reclaim $50,000? - Cryptonews.net",
@@ -290,25 +187,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8f7cc2ec01df1657": {
-   "title": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3dkUFNZazctQzkyanF6YlY0WC1YcTR2cGIwN01aMjlnb0JiMGtLeHdQTG5ZYUdicXlVeE1UeGFjY1ZldERKdWlXcXRTWHk5YnlGNzZ1cWtsQnNheVFRTENWTlM0WXJIdm53X2ZSdmxLMmc4cVRpdjZsQ2wwc0kzd3R1Rk1lTmlUd0Q2TnZfcXlwclpCa2hqVHhn?oc=5",
-   "summary": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View? Yahoo Finance",
-   "published": 1798061566,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798063870,
-   "id": "8f7cc2ec01df1657",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "684da532135bd710": {
    "title": "Prediction: How High Could XRP Realistically Go by 2030? - 24/7 Wall St.",
@@ -972,25 +850,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "e26c296a0be4723d": {
-   "title": "1 ASSTHROPIC to XRP - Assthropic to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vcmstc0VfZE0yRG5IcUI4cTRtSldOelZySjNCUzlhYTVlUmpERDZoTEJ2R0NoMm9uUkNfdmtrUDd0bWMtanAtemQ1T3R4a1VrSlJweFB0aUp3YTJBOFZVUzY3aw?oc=5",
-   "summary": "1 ASSTHROPIC to XRP - Assthropic to Ripple Live Exchange Rate Bleap",
-   "published": 1798061503,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798067469,
-   "id": "e26c296a0be4723d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "8a728e426e605ae5": {
    "title": "Perps roundup: Tech stocks climb even as inflation keeps Fed rate hikes in play - Kalshi News",
@@ -6902,25 +6761,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "216e38d373504e0c": {
-   "title": "1 SPILLY to SOL - Santa Pilly to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11ZkpOQzhadDdUWlZub253QWFGNndHZTJINmxQTkhnZWdOVXZCVnZITld4LWYxUjFZZ3BCVUZBUnJNand1ekYyWjQ4aUpvZlRGUERyVFAxR2MxVzhMR3c?oc=5",
-   "summary": "1 SPILLY to SOL - Santa Pilly to Solana Live Exchange Rate Bleap",
-   "published": 1798061501,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798101083,
-   "id": "216e38d373504e0c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "905f50e180818df8": {
    "title": "Evernorth Fixes Charter Error on Board Size as XRP Treasury Hits 501 Million - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Pbk9sOWdWY3VRQllnYVJ0amxGX3M2QXBfT3NNY01UeUJ3S0wtRVAyWXgtWFF0bWZPVjAyNHhMOFRJRFdrNG5CYjY3bDdMQVg3Q0p1ckhZcXNLNHMzN1NFWjR4WjVqTk1CQ2JJS25QbWNIdTJvalE?oc=5",
@@ -7099,25 +6939,6 @@
    "kind": "krypto",
    "first_seen": 1798102269,
    "id": "224b84619e82189f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "c245b95dae24e462": {
-   "title": "1 BNBGOAT to SOL - Binance Goat to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPSjBEaVZ0Q3ZHVFJSOXdHdVRFejYwNnM1aHJFTG5iLXhxOE9DazNQWEN6MkV4SFNXZ2xfYlRDV0x0am53QzJieTE2WEctQ1NvX1Nhak1OX1lJYWJFY2Rr?oc=5",
-   "summary": "1 BNBGOAT to SOL - Binance Goat to Solana Live Exchange Rate Bleap",
-   "published": 1798061503,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798102269,
-   "id": "c245b95dae24e462",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -8432,44 +8253,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "bd40c6f420551cc5": {
-   "title": "1 PURRLO to SOL - Don Purrlo to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nb0t6QVA5Wi0zbWFUU29WMFpmNTRLaEFrYWRkakxzdE90M3JXMlNMMk5YQ2J5Z2loaEpwUkNaUEgtc3AySlV1NXR0c1JRMTBKd0k4TGI0RktIWWh1VEE?oc=5",
-   "summary": "1 PURRLO to SOL - Don Purrlo to Solana Live Exchange Rate Bleap",
-   "published": 1798061503,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798106501,
-   "id": "bd40c6f420551cc5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "579c293663369270": {
-   "title": "1 QAVVI to SOL - Qavvi to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wVXg5Wk1LRnc1Yms4TUJwbHFWbVZvYkdZdFdTSWR2d19TMXNlZFN5WVRLLVB6MzV6TG0yeS1xSWJaTVk4VkZmRUljLWhXUnMwRXQwNzh0VEpEQWhKaTlDMHRxdUc?oc=5",
-   "summary": "1 QAVVI to SOL - Qavvi to Solana Live Exchange Rate Bleap",
-   "published": 1798061501,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798106501,
-   "id": "579c293663369270",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "60b11e6f63f1b79d": {
    "title": "1 XRP to USDC - Ripple to USD Coin Live Exchange Rate - Bleap",
@@ -17336,23 +17119,6 @@
    "kind": "krypto",
    "first_seen": 1798129885,
    "id": "a187c3c354c8c318",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "843fac16a47e36b6": {
-   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iV25tdjlPemRJLWQ2dXVIbmoyMk94eHNKZGxXbWNxOHFwd0Q5NGliRy1VQk44bDJTY21tVnhMWmRzTmVpdTVhQ3U5dS1LNGpiLXc?oc=5",
-   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798061760,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798129885,
-   "id": "843fac16a47e36b6",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -44859,6 +44625,74 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "b5613691af47b5a3": {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "published": 1798230600,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798234865,
+   "id": "b5613691af47b5a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e5f33dd6de8a88f": {
+   "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+   "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+   "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
+   "published": 1798146000,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798234865,
+   "id": "0e5f33dd6de8a88f"
+  },
+  "211bc68c48a319c9": {
+   "title": "How High Must Ethereum Rise for BitMine to Recover Its $11 Billion Loss? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2ZFeExHQTVwWTB5Z0syY0pKWUxtSi1WYzBqb1lvTjdjWmNrNm54X3NCZ3p5ekhMaEVyMzExTVRIcXFwTm9SZDJfRWxaR2VDOUhfdFBrd25icnpLXzcxLU5pVWxCMHdRTllsbzFNYXMzNzh0NEthY1UwQ21zVnBYVm14Sk1oWnpwMWJIZGtGUkViMG5DSzFSQVZSR2ZZMHRQ?oc=5",
+   "summary": "How High Must Ethereum Rise for BitMine to Recover Its $11 Billion Loss? Coinpaper",
+   "published": 1798233823,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798234865,
+   "id": "211bc68c48a319c9",
+   "score": 0.0,
+   "words": [
+    "loss",
+    "rise"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1f79fdb3bf1e26b": {
+   "title": "Fed gets another warning as inflation reaches a 3-year high - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGd2RFEtNzZ4R0hteUNNeGNtMlJ4cUViMm9COGNmU2M3bXh5YkttT214bmh3RDBMdEJfZGZwZXQ2SGxDVGV5UFpnbk53bXRMVWYtTUpScng4dmRZc3ZndThLbDMteGhnVXlaelJLSlJsdVI5dVA2aEpFVk13STQ3d2pNSXd5TExhTllja0ZSalJ4Y2ZLQ2tXLTJVcVFmSm9w?oc=5",
+   "summary": "Fed gets another warning as inflation reaches a 3-year high Yahoo Finance",
+   "published": 1798159020,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798234865,
+   "id": "d1f79fdb3bf1e26b",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

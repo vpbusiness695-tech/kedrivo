@@ -1,59 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 104,
-   "coin": "DOGE",
-   "direction": "short",
-   "entry": 0.04976644,
-   "sl": 0.05022897960310452,
-   "sl_initial": 0.05022897960310452,
-   "tp1": 0.049072630595343225,
-   "tp2": 0.04884136079379097,
-   "tp": 0.04884136079379097,
-   "qty": 70614.14059974237,
-   "qty_open": 70614.14059974237,
-   "risk_usd": 37.6,
-   "notional": 3514.21,
-   "entry_ts": 1798233065,
-   "checked": 1798234279,
-   "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment DOGE −0,02 (6 zpráv za 24 h); trend: cena 0,0498 $ pod 50h průměrem 0,0502 $; RSI 14: 40",
-   "quality": 88,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -23.9,
-   "last_price": 0.05007,
-   "sign": -1,
-   "kind": "papir_graf",
-   "signal_type": "graf",
-   "config_version": "v6.1",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
-   "fees": 1.757107,
-   "slippage": 0.702843,
-   "funding": 0.0,
-   "funding_ts": 1798233065,
-   "trailing": false,
-   "atr": 0.0003083597354030105,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.3 ATR"
-    }
-   },
-   "base_risk_usd": 37.6
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -6046,6 +5993,64 @@
    "gross_pnl": -17.42,
    "pnl": -19.59,
    "r": -1.0
+  },
+  {
+   "id": 104,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04976644,
+   "sl": 0.05022897960310452,
+   "sl_initial": 0.05022897960310452,
+   "tp1": 0.049072630595343225,
+   "tp2": 0.04884136079379097,
+   "tp": 0.04884136079379097,
+   "qty": 70614.14059974237,
+   "qty_open": 0.0,
+   "risk_usd": 37.6,
+   "notional": 3514.21,
+   "entry_ts": 1798233065,
+   "checked": 1798234279,
+   "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment DOGE −0,02 (6 zpráv za 24 h); trend: cena 0,0498 $ pod 50h průměrem 0,0502 $; RSI 14: 40",
+   "quality": 88,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.05007,
+   "sign": -1,
+   "kind": "papir_graf",
+   "signal_type": "graf",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+   "fees": 3.530545,
+   "slippage": 1.412218,
+   "funding": 0.0,
+   "funding_ts": 1798233065,
+   "trailing": false,
+   "atr": 0.0003083597354030105,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.3 ATR"
+    }
+   },
+   "base_risk_usd": 37.6,
+   "exit": 0.05022897960310452,
+   "exit_ts": 1798234740,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -32.66,
+   "pnl": -37.6,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -8259,14 +8264,14 @@
   ],
   [
    1798233065,
-   1856.33
+   1842.63
   ]
  ],
  "next_id": 105,
  "streak_reset": 1798138020,
  "pause_until": 1798224420,
  "equity_last": [
-  1798234279,
-  1856.33
+  1798234865,
+  1842.63
  ]
 }
