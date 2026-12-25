@@ -1,92 +1,5 @@
 {
  "articles": {
-  "cf499d5b1bcc1c1b": {
-   "title": "US Crypto Tax Withholding Rules: 24% Rate in 2027 - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUFvZXE4cmpnMmFTU001NERYZ1RNXzlJdjlhVzRKT2I3SDhNR0Q3RDY5UF9YMExtS0xlTlVOVERvX01BY0Q0N2JOOUg2WVBUaklVRkhXanM3bWNmR1F0dlRDYkdCZmk1MGgzeE1xaFh0WFhwRGNHQURzeXdxbGVjY2ZOeGVDeFhnQlkyR2ZjR0M1TnA1UnN1eUxIQXBVQ1g1RnNRaWFfbUFfUldLWVE?oc=5",
-   "summary": "US Crypto Tax Withholding Rules: 24% Rate in 2027 Bitcoin Foundation",
-   "published": 1798024410,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798024892,
-   "id": "cf499d5b1bcc1c1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "70ac3cf74e57e7f9": {
-   "title": "China draft widens crypto mining to cover rig production, sales and repairs - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uR2M5Q3R0dnNMS0ZMRkZ4MTZ2VUxWaEo4bEthT0ZIVTlrTHEwYkdMbWRuc0dTenZkUFZYVDdMMzltZEdxajBxTDdERExpMnhNWllBdzNGSDhiYzgwUVFDM0c2VFJvYXpPajExd1R4aC14M0Y2TUZzRktB?oc=5",
-   "summary": "China draft widens crypto mining to cover rig production, sales and repairs Cryptopolitan",
-   "published": 1798024339,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798024892,
-   "id": "70ac3cf74e57e7f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a1b6f106a4664df0": {
-   "title": "Nvidia CEO Huang Says Naming Heir Would Hurt Morale. Why That’s Flawed. - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lb1hpdnJLbUtGbDhBM0xFdkhHelB2SjFpV25hOUdxcGtmNDFFVWpRaEV1TmRoaFZaVWxWYldZaHNGQTFPelNlbDBEX1VLc2c5b2xnQW9LbE5haExFekw0MUM3YTRLTklIekVlM1ZSQjMyaUs3aGVEbw?oc=5",
-   "summary": "Nvidia CEO Huang Says Naming Heir Would Hurt Morale. Why That’s Flawed. Barron's",
-   "published": 1798024620,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798024892,
-   "id": "a1b6f106a4664df0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d0beff5da0ed1688": {
-   "title": "Ukraine Signs Law Regulating Cryptocurrency - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OUk82RmFBU2ZJVkU1cEdhWnAxeWdhNXVFR0MtS0plYnJLSUQxZ051UVY3eEhnSUFFUXdmTXVrSC1TcDVETUZIU1RJUkJYeUFuWjdONWdibTc3bVo4MG5IRDBQWmxpZUxVbmptcjQ5dXktWndyNEE?oc=5",
-   "summary": "Ukraine Signs Law Regulating Cryptocurrency ForkLog",
-   "published": 1798024320,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798025492,
-   "id": "d0beff5da0ed1688",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "42619f23fa359045": {
-   "title": "Silver (XAG) Forecast: Fed Rate Bets Keep Dollar and Yields Firm Ahead of PCE - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNm03YnJiTEdEcXBZRUktelN4UHdpMWpGb0JCVGxzSUxfMXYtR0pkdnlzb01oNWZzZks1NkpPWnE4Zk5Rd1Y1RkQ0eVAxNktzNzU2V3Z4UG44b3p5T2dqSmRMQVBFVVA5QUNBNkgxZU1CRXZCOWpZMEFJdEJNV1YzQnZ1ME9pOC1rSVBocTJyaWJkS281QnA5VTBzVFp5TWpRVGlxdUtreFNIeGl3WkFqNlpBWVlVTTRZRE9ucU1KUkp6RHc?oc=5",
-   "summary": "Silver (XAG) Forecast: Fed Rate Bets Keep Dollar and Yields Firm Ahead of PCE FXEmpire",
-   "published": 1798024307,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798025492,
-   "id": "42619f23fa359045",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "dfdc7c5c17903c07": {
    "title": "Circle’s $300 million bet on derivatives trading faces a $200 million liquidity test",
    "link": "https://cryptoslate.com/circles-300-million-bet-on-derivatives-trading-faces-a-200-million-liquidity-test/",
@@ -197,40 +110,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bba88f7492002cfc": {
-   "title": "Cathie Wood Dumps Nearly $49 Million in Nvidia Stock - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTzVTcENoUmhEWC1CM1liVzVmalkxUHpJb1Z2YXR2ZnNYYTdtOHZSUlVyVV9FQno3Z1hrMG1TQjRaam8zRmpwMGxEdkZURzkyREpnMkV5dXVlc0dJLV9jNU11Y3d5QS1VV0pYaHpvX2cxcmVhVnBPSkdKYVJKOEpXRzd3dWpBNXd2eHhtcVpDR3pOQ1k3VnhuaUlTWVpfTFdyQjJ0UDdQSnBMNnAzTVB4VA?oc=5",
-   "summary": "Cathie Wood Dumps Nearly $49 Million in Nvidia Stock TradingView",
-   "published": 1798024809,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798026666,
-   "id": "bba88f7492002cfc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "17273f7a882a5e50": {
-   "title": "Michael Burry Sends Wake-Up Call to Nvidia Stock Investors - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaVBrWXQ4R1VWRDZBUTFwbjZXcnZLWFhaSFY3MlFNcDZzbDA2QWRlSDNrczBzYURNM1NRVktIaGtGaEw5aVVzcEUyWk1lSTdGcGVpb0Q1VWk0a3Nzb2NaQXFVM0dQeHFEaGQ3alFKYnNOVGE5bUJJcGYzTndYUlliemdKQ0pwZ2xtQU9kUTkzNENlTHZWbV9ucDFqMXhkdmhNUnNaU2ZuODdxQXRRVVctNzNHWWtsNEhFZnc?oc=5",
-   "summary": "Michael Burry Sends Wake-Up Call to Nvidia Stock Investors TradingView",
-   "published": 1798024848,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798026666,
-   "id": "17273f7a882a5e50",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "5e5f4fada204ab9c": {
    "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVRvWXpnWGd4cURvSzZfYW5YT09ibkMyVG9rakpSM0psRFJoZlBRaGUxRFVfRWgtYUtMUlhTZkFoOHlNXzNPN000cHVqOUdhVTJiQ2tfR2d0c1A5MTFLRXZDaS1mS2RJVlRYQzZ5cXphTjZmZWNGWE5RQkpLbnEtel9qRmoweUFPdk1OUS1GcThZUXlDcTZoVHo5YUZVQlh4WmctN3ZRblFuRHd4U3NycW5LVnlsX25xYzBoZ0k4X0xXR2h3WjNyd1lwU3F0Z3ZrMXA3eFd4RE5vcm1hUEE?oc=5",
@@ -276,25 +155,6 @@
    "id": "67699698d16a06dd",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2d453f2371f9c62c": {
-   "title": "Bessent Signals Higher Limits on Nvidia H200 Exports to China - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOci1zNTRTNGhNVzAxekh0Z0V4ZjFmVGNUVFB5cVFrcEFxaTEtTDBFb3YwUkR4c2VMZUlOZndKSmdGMTJHSHhQeEczbkhscHJjQXJUa2pJVVRxbVBwaGFSbjExM3lFRTA2T180aWdscnNwbm5TVEFnc0otSDluUkVCNHJtelVHamljZmhfcDBHMzFKeFlKZ1E4aVNWQXhXY2JJWnc?oc=5",
-   "summary": "Bessent Signals Higher Limits on Nvidia H200 Exports to China Yahoo Finance",
-   "published": 1798024839,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798026666,
-   "id": "2d453f2371f9c62c",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -535,46 +395,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "6fd78f6db084f447": {
-   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPNTZfLW1qOGpmbFEyckpZR1Z1ck1QVm4wV0tnZ1BOYXJOeGdhajU1clZ6RWFHRFlHZFdPR296S0hoV1ZRd3RhOEkxMF90MzVpUktxMGlvcTRKNEZ3d1hiekpUTjdqRVZVVzVPa1FnUnBVT2ZoZEh3djdPejY2cWtlcGJKbWhsX1VpOGstZjVweFhjU2Zqc2gwZms2ZEhDWldpbnIwSmNfcTdQbG5IT25PUno2SjA2bTE1enVpZlFkWElzTzlDMEh1bEJhckRYMllOS3dGcmd1aVY2dUUwck05Ulhnc3J1cFdNVUMxME9mOXpfdlRSN1o0VmlVcEFLSUJsRkg4WlVaTTJ3UDJja2pRaTdaYi1rc0FzTTI2YmNyMk96M1pibHRPMy1FM1M1SFFmMkZlamREcjBXQktKal9JcTlYalVQdzExS2l5dGdQVlJhN0llVDhwanpFN2Q5VGpocVRzYzhMSC1aQ0FtQTRPc21B?oc=5",
-   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
-   "published": 1798024320,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798027872,
-   "id": "6fd78f6db084f447",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "26e089dd1921c2fa": {
-   "title": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQmRUeTVDWnV0UUc4eVgyLWRsVHF5QVhxTndLWGFaZ0wtQUtCcVRnSzNfNVdSeTY2Y0Z5NUZDbFZpU21YTWMtek5rdzBCUDV4V3pubGwxTDRLSXBxYllITU9OVWtLdF9qX0VTMkFrbVpwMmtBWElONkw2MGE4ZnN6aHk5bGZWTlFOMDNEZElQWk4xZ3Y0WGFrUkdYdV9hOUphSW54RG1JTUhMTFVWakFjc2I4UC1ua1plX0RScVUxNjhJbnBOeFMyVVVCMlZCZmlaVExua2N2SUtyb0pVeGdNVGo1c0g?oc=5",
-   "summary": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders The Globe and Mail",
-   "published": 1798024854,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798027872,
-   "id": "26e089dd1921c2fa",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "1a5a3560fb47655f": {
    "title": "Key facts: Bitcoin Anthropic proposed defenses; Strategy bought 1,500 BTC; firms sold BTC - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcEg2ZUZ6dzd2bkZUVlRUSjlhNDNjWEN2eWpzTTl6c2FNRTB1WGJLR2dXR2hZUVU0QkhidjJQazllX2d5cVBmZm45OTd5MzhGcl9Idi14VlJJY2xSYURiZ2x1Qy1jdXRaM3VTTDRSOFAyYmdQMHc0TzBWbk9KcHZwVVVJZEZQSEVGUGhUbXh1Snp4TjJjZlJvS19keFRKOXhjYUw4QW11SzBLUUxmYjVBQnZQcm9vZnlwNzhubm5iNWpuRTdvX2szbnhleWVrVXB3SU9lN3JtTWo1MkdzeWxRRFJB?oc=5",
@@ -742,25 +562,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "631f1ecfb7b0ff3e": {
-   "title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdVFnbnhXRVpBalNweXlxR0I2UG5rY0ZvdmZYU3hOYVFTSEg2SV9lc0RfSjNyTFhjUDdTNmJTNnE4ZzB2LXpxSnByUkxBOWN0RFZRUk5wRGcxRjJXMGxIOUdSeTJkMnhfd3pwcWRNQ3VOOXNjXzdBMWt0Z0FPdnhzUXJ1bGg3WUk3WEdRMFB2amhxRDZOWmxQOTZtLTB5cmVQSXREWVhoNFhMN2FLUVkxMC1MQXJGdFRlTHlFQzNrTGRBd3lLYTNQckV0YWpBNEpPa1FQbHFDak5wa3lMb1AwS2l6N1FqdmlWUmc?oc=5",
-   "summary": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. The Globe and Mail",
-   "published": 1798024292,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798027872,
-   "id": "631f1ecfb7b0ff3e",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "d5a97c2e1eb3fa67": {
    "title": "Consumer confidence tumbles 10 points in December as inflation and rate fears bite - InvestmentNews",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ0E5WERINk02em5hUV95QVRHN0hQOWI4bWhLVEdhTWs0c2dmdWpRYTE3ODljQUV1bENTdHNsRGh3NnA2OXJCRkVXRkNfNjNUemVmRnRyNi00cm5IOUx3QUdNLUl6VG1RTVZRRks1N0g3WFZKX3JTWlF2SkM0SEtFYnRKT21XcVpVRDE4aUlZdkhWTC1sR21sclU1bEZ0NFdiNTNlbHc1OXdhU3hJbTI0c3BZTmhqU0I0anVwRGNCTktEcHdTdFNGNm1DQk5CdFJ1SGNzS1NVZw?oc=5",
@@ -852,27 +653,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8a470236467f5100": {
-   "title": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbm9pbGhwVFdKLXExSnlBd1VhaDdvVWNNS1FzRkp5OEk4bEh2WHVHcGxMb3hKWnF0RmhVelJNTndQcUY5QzQ3WXA5TVh6SWpzSlViaW1CWTlwUl9FelFhTU9oM3RZZHZfd1B3VGZ4VWt1T1ZZcHdPajhqRHNLWXgzVUptVmRSYzdrSGhFLWRYRWRoNVh5Qmw2NUVhY0V4V3ZDRnA1RGtsaE9yU0lrWlZNczZVQjRfNzMxMGFiLUtLOUZ3clFIOV93LVRBdGQ2Q2hhaUw2aUI1SnJkS2xwSnRhVE03YjE?oc=5",
-   "summary": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders The Globe and Mail",
-   "published": 1798024863,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798028471,
-   "id": "8a470236467f5100",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "6bdb0dec0f0d2f0e": {
    "title": "Cryptocurrencies Price Prediction: Ethereum, Bitcoin & Crypto – European Wrap 23 December - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb0NkaXQzX2lOcmhYR3ExNWRRMy1TcGNGMG00X2xDWW5LeFpFY1Q5ZHZTdUxtZ2JNd3ZMa296YWtiY3Y5TUZEZm4xSFZzRWdST2tzZUZudFl1RXRDazI0eDNSYTVfTTJhcFhGN21jSzlGdlhad0hRYVBuckl3YVo3X3cweDZCOHVHVEY4QWdwZDBrUXhmc2pTRlFEdm1RZzdzaE1tWnNJb1VsMTVERkRCOTFNSnlXclFINW9TTFpEVEw4VnNhU01ZempVVl9JYWRoTFBkNTYtR2lkS2s?oc=5",
@@ -949,25 +729,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "d7b7e6b4d2e121f7": {
-   "title": "XRP Ledger Hits 2.88M Transactions, Not 2.1M Reported - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGVlbEVVMHJHdWhWV1ZZeWltbnBQb1ZYX1VacTNXN2JYOFNELW5mRUxRakZ4UjR5QVVvWHVsZG5iWU81cVlzLUV1RC10QUhxaW9qWTBmLVItQkU0QXpvblhVcGRpT09hdXBBNFNkUXNMeUhSZDE1TUhxOW5DWkwwREFGclJva3cyZnB5UkMyMXdJN1cySkY3dVRraUItb1lQelE?oc=5",
-   "summary": "XRP Ledger Hits 2.88M Transactions, Not 2.1M Reported shattered.io",
-   "published": 1798024620,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798028471,
-   "id": "d7b7e6b4d2e121f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9bf84436537061f4": {
    "title": "XRP price at Dec 23, 2026 at 8am EST Prediction Market - Robinhood",
@@ -1466,25 +1227,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "1d3a7a9ccfb5b773": {
-   "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaFNKTjZPdWRTRko5M0Z6b2Z6RVVBaklHbko4UzJ1U3BLWUpqZ2s5NENiQ0NsRU8zd2lmWGZqNG9SUGwzUkRTc2tMZVA0cDl2SHBPQ19mUndWWkVzaXpyMFB3aHB2dllkbHVDbml3THM1R2Z0U2RCeFBWSVVucllNaWNEbWNrNHo0YUVYalpPSmZWTWFFNnlENVJEVjhTdHRBTnQyd2F5RWtuclZfNTFWMmxhc1lCVDNoY0tRaUtNRUlMYnA0QUE5TE9tOGxBRnM?oc=5",
-   "summary": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate Forex.com",
-   "published": 1798024341,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798029674,
-   "id": "1d3a7a9ccfb5b773",
-   "score": -0.809,
-   "words": [
-    "recession"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "229df4abb91d41de": {
    "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
@@ -2072,23 +1814,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7eb60ddf02973171": {
-   "title": "Michael Burry Sends Wake-Up Call to Nvidia Stock Investors - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3pEUGVRRGhWY2dUVWU3RmhidWgyVmZyRElJR0Y2bHBYTnk2LVQ5WXl3SXJMamJJbGFhUi0xSThFLUVQYkctM0F6RGFrTmlHb0NEOFRaUVExQ28xNHJqc2c4X3A0WS1nZG5lbWRoYU5ZYmg3RV81bzh3VmJRbUFEX05ucTJPVjlBZzJ4SUJRZDlMQk5LWDhmUkJB?oc=5",
-   "summary": "Michael Burry Sends Wake-Up Call to Nvidia Stock Investors Yahoo Finance",
-   "published": 1798024848,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798030740,
-   "id": "7eb60ddf02973171",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "da3f64ec881f6656": {
    "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPT1psZ2RwVjVTRmo4QmtpVTU3cXhKbnoxUEp2VGtuREY0cUstN3Zmc3VhWUU1Z3BXRGJzT3d2bFdESFBqM0ZMS1hLVElVdTJRQVNPbmJhRU00aW1XczQ2SlAzTlVBaHNQTzhKcHlIQkc4QTlMSmFONTJoczFKcy1RV3hYN1p1Nm9IOHJNdGxmWERzaEJfUmJ4X0dBVy16bWlTQVB5SmdJNTBsbl9TaDJqYzJNZTlCUGMwSElJVTBLbzBhenpUS2Y4UWFERWtDMmZEWHZlcmswYXlUUjV1TUE5dXFEQ3BVYVRqZmZCY1p4S1pwdzZINlNWd0NveUVsdzJaSHoxUGMwNkV5NldtZE1ISE0xQzJwXzJKOElGeExiUEpaa2FXMllBX05YbTQ?oc=5",
@@ -2490,25 +2215,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a1176aa27c26cae6": {
-   "title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLXU2elF1Y2k3MVZ5aVZPWktIaTdoWmE0RFFoUTlMei0xaThOU1Z5UWYzblFfT2cya0FCVzl0WlNBQ3lkV3JuTjVsYWthakl6OEVwR1lZZ3JYQjVyb2hiMDFVODI3VWdCLVBOSUF1RlRHdjRscW1KZ2drS29fNHRMemdjSzlmaHdIMUdDU1VGMmRiZUQ0c3pCM2ZvUTlUOVhlU1ZFb29BdTVSWFBCZU1Bb2NmRlp5WDkwQkt5WktlZTY0OGtmX19nMFh0eUxYTElWTG1FbFJuVUZOVHBOOGVvVFk1bXRRNnBtZk1DUzVXQQ?oc=5",
-   "summary": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. The Globe and Mail",
-   "published": 1798024293,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798031468,
-   "id": "a1176aa27c26cae6",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "4b98120ea9ec4572": {
    "title": "Gold Rose Up To 21% After Fed Stopped Hiking In 3 Of The Last 4 Cycles. Will 2027 Repeat? - NDTV Profit",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZDRKeHZjV2VVUk16S21HMTNIaXRkSFdHa0VBb3FDVWo2NFBsZnp5VkxEQzU0dHVQem1TdEhHa3B6c0FGdFNZQVdGNlgxaUhORmk3dEdWalJzcUxvc0E2dUM4ODFfeVg0NUEzdWRWVFl1cTBhbC1lXzZZcmRQVV9fVXJLcjVVNlpMb01kVGxlMlVMUEdvY09iY0Q3enJuWFYwb2VFeGJuUHVBdkR6TTN6Ry10a25hMEk4cVJCa0dJRmo4TGNIRXVZdTV2UVFSVknSAdcBQVVfeXFMTTBGVDZvaXlWeWFzZk1HUmNGOW4tbGtjak1rc0FLcG1zUEVwOWNTWFIzaTJ4VFVCZGZ1YmtPZUxSVnM4M2k3Xy1RdE5lUGdMTGdhenhwOVFPYzU1LUtVa1hPS1cyMkNOSmNlcDVfbmdZWWVzTGNkWFBaV2VxTmV5QTFZTzVCQkdOV1VGcFRSZEoxemZCX2pTUWRHaTJsY3VhejRDR3JzbGRsdEZCQzZBX3QyTHdWdHJjdTZSbDMwanBTdjJobzRmdkdrS3NwUGxvbEN5d1lQMEE?oc=5",
@@ -2814,23 +2520,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f4c5d855cd43274b": {
-   "title": "Cathie Wood Dumps Nearly $49 Million in Nvidia Stock - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOEhKdWtHRnhndUt0Y2tSSzlyQjJ4NXFDbndibnliUzdDWEU5RW1YcTBWX05aOXV1NFFNa0g1RHlKTVBaUDIyc25HTFFjQ29XUHQwdUdOTXdlUi02YnpGSFZRWUtQZ0F0WXdKWGUxQXNkTDNkaFNHaFAzRHBPdVhaSHNWYllidzVDLW9NdnFLZHAzTHBNamEw?oc=5",
-   "summary": "Cathie Wood Dumps Nearly $49 Million in Nvidia Stock Yahoo Finance",
-   "published": 1798024809,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798032073,
-   "id": "f4c5d855cd43274b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "0c1e04a17adf80da": {
    "title": "Nvidia Premarket: NVDA Stock Edge Higher After Tuesday’s 4.6% Drop - Coinpedia",
@@ -7770,27 +7459,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0197f867af90c8a2": {
-   "title": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRTUydk5KMm9EXzduZ1REampMNVRObE1hYkdEZnJQQnExa0k0TjhiSFdacS01TlduWVZrWmdtRnpsbFZfaUV5UFRPZ20tNXRwNUR2OEFRMllORkZwY204ZVdZajVpZmtMOGJDMXZvMS1pVklUbVFMbUp6Vnl1RVV5aF9zMG1YZmxXbnRicGlQbU42UE1Ddk5UWVR1M2dIdjQ?oc=5",
-   "summary": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders Yahoo Finance",
-   "published": 1798024802,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798042273,
-   "id": "0197f867af90c8a2",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "f755e6540cc27d57": {
    "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs - Bitcoin Magazine",
@@ -17959,27 +17627,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ed4894b6596c6af0": {
-   "title": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMUV3b0hua3dkNW5Tcy1PNXpjaVVsUG5ybzlKYzJNZXJ5bW9XdjlDMEVJV1QzTTd4TWpQRVo2VFNZVXJ4aEN2cHVzeFBIQ3FOS01wNHYzZWlZbWh0elQ5WlZtdklYb0x2RUYwODZlaVMxUFh3RXBlZzE0QlNiN3I2NjE4RG51MHhqbWFKMjhQdUhtMDlNWWxxWQ?oc=5",
-   "summary": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders Nasdaq",
-   "published": 1798024800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798069272,
-   "id": "ed4894b6596c6af0",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "21f4ef084bfc8f0b": {
    "title": "Spot Bitcoin ETF Outflows Hit $2B; Ether Sees Flows - Briefs Finance",
@@ -28949,7 +28596,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "af02b8c0fb3f6c2a": {
    "title": "Dogecoin Cash Inc. Market Cap – OTC:DOGP - TradingView",
@@ -30260,7 +29907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "50a28bd7aa9bb294": {
    "title": "Coinbase 2027 Outlook Sees ETF Demand Return After a Hard Year - CoinGabbar",
@@ -33157,7 +32804,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "e978a0550f036823": {
    "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - Yahoo Finance",
@@ -46113,7 +45760,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7a2d0b35c62b5641": {
    "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -46964,7 +46611,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1271cf01a2d23c1e": {
    "title": "Convert 50 ZAR (South African Rand) to BNB (Binance Coin) - Bybit",
@@ -47136,7 +46783,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ebef078f633e84a1": {
    "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
@@ -47845,7 +47492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "de78991b844db696": {
    "title": "XRP Price Prediction: Can XRP Reclaim $1 After 40 Days Below It? - CryptoRank",
@@ -49993,7 +49640,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "da955bee69afc8d2": {
    "title": "Japan Plans Tax Exemption for Crypto Derivatives Margin Interest - TOKENPOST",
@@ -50103,7 +49750,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "72be44e062ec975a": {
    "title": "Dogecoin price Today at 3:15 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -52057,6 +51704,156 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "066e248025456ac1": {
+   "title": "What happens when you return a Christmas gift paid for in Bitcoin? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObXpnWURzamZITFpwdjEwdVZ3aTFzaXQ0S3lYekI3V09fQ0s2ZVlFZU5ZUVNMYlVnSGJ4Ulh0UUNXMDV0OVhrUy05UC1hNWpfUkJPOFZjd0xsdzQyRXJLTlk5Wmh2WGRFVDk2a2NlMmE2bXBWRGI1ZVJWZ3FQRTN3a1lpOE0zeHI3RTdVSld5SQ?oc=5",
+   "summary": "What happens when you return a Christmas gift paid for in Bitcoin? Crypto News",
+   "published": 1798197159,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798197667,
+   "id": "066e248025456ac1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d0e2918c725870da": {
+   "title": "XRP Community Reacts to Evernode Hack Shutdown, Ripple’s Schwartz Calls It ‘a Punch in the Gut’ - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TdVJsMGpQZ19jM00wckRZTU82dGY4MzdfWjVlUDBNdTVpRUtVOWlvcGtLMmQzOXFfOEoxZlFNM1JYczNua0k0T0w1Wk9ndUloN0M4U3A1R1JVdw?oc=5",
+   "summary": "XRP Community Reacts to Evernode Hack Shutdown, Ripple’s Schwartz Calls It ‘a Punch in the Gut’ Cryptonews.net",
+   "published": 1798130652,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798197667,
+   "id": "d0e2918c725870da",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "fb811fa179709164": {
+   "title": "EXTOCIUM Price Today | Live XTO Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BdHI5TjVETFdaNnBXdVFWdXJFXzZOQ1JtVTBLQlF1aU9vTlVjSlBlRVFacUZMbHZZanpBTU9ERHpmU2FSczd2eGFXWFZUNkswR3pvZFVCSQ?oc=5",
+   "summary": "EXTOCIUM Price Today | Live XTO Price, Chart & Market Data Binance",
+   "published": 1798139040,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798197667,
+   "id": "fb811fa179709164",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "64acaaa03e3a6251": {
+   "title": "Ethereum News Today: JPYSC Set for Mainnet as ETF Inflows Return - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nMF9Xc3dETy1HdlJnbHNxRDhXc0p6ZUpQcTBaR3BWTUE4OC1UdG9ackpsRGRRc1FZTTdLTXo0X0hfMHRON1ZOTFdBSUxOdVhVNGdpTEplQ05mZ3FIQ1B4MXBpMkNYMGhnaGVnSXVmMktjazFtR0E?oc=5",
+   "summary": "Ethereum News Today: JPYSC Set for Mainnet as ETF Inflows Return CoinGabbar",
+   "published": 1798195800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798197667,
+   "id": "64acaaa03e3a6251",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "59b16ae634969fd9": {
+   "title": "Fractal Bitcoin Testnet Reset: What Happens to Old Data? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR1lGYVN0N0RUa0wyZFplODVBQ090SUg4TjYyZjFDNTZHWGZuTnduWENnY1lBdFhQejBDVzhKVmRzSUNXeTlOYXliMTZ4amdmNnR2N2xfQ0pua1hPaUllU3pzTDc1MVhlX1pZN0RHLWNNdFZNZWlYVDExdFI1aExsd1dRLWZmV0Vt?oc=5",
+   "summary": "Fractal Bitcoin Testnet Reset: What Happens to Old Data? CoinGabbar",
+   "published": 1798194720,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798197667,
+   "id": "59b16ae634969fd9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7a2336690452ffa": {
+   "title": "SoftBank SB Energy IPO Pause Could Complicate Ohio AI Campus Funding - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPakY4cjVVZ0dqRVlkQ0x0bk9ZRGFXTTBrZnBfUHd4SkJOdTJ4ajFScHlXUEs1bm9pNlJWVDRFRGJJSC1hOFNaOXlVckk2UldhdWlhYjVQMzRjemlFSE9lcXpOUWJRb3VRNjE2VmdFVndBTzVLbmxraF8zM1UzUi1IMXl5eFc?oc=5",
+   "summary": "SoftBank SB Energy IPO Pause Could Complicate Ohio AI Campus Funding CoinGabbar",
+   "published": 1798196040,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798197667,
+   "id": "e7a2336690452ffa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ce5a65d4419e4c0": {
+   "title": "SuperVerse Price Prediction: 25.04% Rally Puts $0.1309 in Focus - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12Z0tTVGpHNWZJZnI1SkZtZG9oa1J0djd2VGdsb1VfN0VEdmt2OThObHJtU2kwc1V2SWJfRVVIZHdWMUpFYmhsdmRVd3dLMmlpNFl3aHk1VFlySUZ4NzFURjZGQkJqQ1R4cnJxVzJrdkM?oc=5",
+   "summary": "SuperVerse Price Prediction: 25.04% Rally Puts $0.1309 in Focus CoinGabbar",
+   "published": 1798195860,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798197667,
+   "id": "7ce5a65d4419e4c0",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75ef2e742e9b30f5": {
+   "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMFNWVWVrWmRKZjExQUlYN1A3NVNjSTJQeUtqcjVQTjNxV2dkSnhvZVNQa0YxYm1RVDVNR00xUUJGT0F1Tkllc19vbGUyU1VwRFVqR3ZoM1hSbXJOYkJPTUVnYW0xSms4MnhFT19FWW5ObERvb3hVakNfVVNkNmJ4QUFIV0tEcms0ZzFReVZqSjRGdmxWNlZQN05zNlAybFlLTG9MUGhlQXczTVYySkc1a01HUEVvMFU?oc=5",
+   "summary": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom. Nasdaq",
+   "published": 1798180260,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798197667,
+   "id": "75ef2e742e9b30f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
