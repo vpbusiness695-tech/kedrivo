@@ -1,5 +1,5 @@
 {
- "next_id": 368,
+ "next_id": 370,
  "items": {
   "181": {
    "coin": "LTC",
@@ -20796,16 +20796,16 @@
   "363": {
    "coin": "AVAX",
    "direction": "short",
-   "quality": 72,
+   "quality": 74,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 11.4,
-    "RSI": 5.2,
+    "síla sentimentu": 12.2,
+    "RSI": 7.3,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 11",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 12",
    "entry": 5.88,
    "sl": 5.927267815278396,
    "tp1": 5.809098277082406,
@@ -20820,20 +20820,20 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment AVAX −0,33 (3 zpráv za 24 h)",
-    "trend: cena 5,880 $ pod 50h průměrem 5,954 $ (−1,25 %)",
-    "RSI 14: 34",
+    "sentiment AVAX −0,35 (3 zpráv za 24 h)",
+    "trend: cena 5,890 $ pod 50h průměrem 5,955 $ (−1,09 %)",
+    "RSI 14: 36",
     "ATR 14 h: 0,0315 $ (0,54 %)",
     "riziko trhu: 🟢 Nízké (25/100)"
    ],
-   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,880 $ pod 50h průměrem 5,954 $; RSI 14: 34",
+   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,35 (3 zpráv za 24 h); trend: cena 5,890 $ pod 50h průměrem 5,955 $; RSI 14: 36",
    "news": [
     {
      "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5",
      "source": "Google News: XRP",
      "score": -0.482,
-     "count": 2
+     "count": 3
     },
     {
      "title": "BlackRock's BUIDL Fund Records $166 Million in Net Outflows on Avalanche - Kriptofoni",
@@ -20845,7 +20845,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,927 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,954 $.",
    "ts": 1798225296,
-   "valid_until": 1798237273,
+   "valid_until": 1798237889,
    "paper": true,
    "trend_ok": true,
    "sma50": 5.9544422,
@@ -20864,7 +20864,7 @@
     "winrate": 39.2,
     "winrate_low": 28.8,
     "kelly": -0.3057,
-    "why": "pásmo vráceno do fáze A (ztrátové 504× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 505× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -20893,7 +20893,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4087.41
+    "notional_after": 4093.33
    },
    "id": "363",
    "status": "novy",
@@ -20901,7 +20901,7 @@
    "messages": [
     6420
    ],
-   "checked_ts": 1798230073,
+   "checked_ts": 1798230689,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>76</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 11\n\nVstup: <b>5,900 $</b>\nStop-loss: <b>5,948 $</b> (1,5 × ATR)\nCíl 1: <b>5,828 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,805 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 51/50 obchodů)</b>\nPozice: 689,04604 AVAX ≈ 4 065,37 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5\">Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.</a> (Google News: XRP, −0,48, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE94U1NYN3Q3SXdGMUVVMk9yUV9UdE1xcDhpZ3AwaGlyaWZwRzRWa05iMkpGZ1hSekVjYklEZFBHZFV2dTBzclNLZlVUWk1sU0FieUViZXNPY3hLVGQ4X3ZqVll6X3d4MHFlVUNveXB0Sk9DbkRpTHozXw?oc=5\">BlackRock's BUIDL Fund Records $166 Million in Net Outflows on Avalanche - Kriptofoni</a> (Google News: avalanche, −0,72)\n• sentiment AVAX −0,33 (3 zpráv za 24 h)\n• trend: cena 5,900 $ pod 50h průměrem 5,962 $ (−1,05 %)\n• RSI 14: 37\n• ATR 14 h: 0,0318 $ (0,54 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,948 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,962 $.\n⏳ Platí do 22:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 72×, úspěšnost 40 %, průměr −0,05R\n🥈 Druhý nejlepší: ETH long se skóre 71\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798230073
   },
@@ -21253,16 +21253,16 @@
   "367": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 64,
+   "quality": 61,
    "components": {
-    "shoda zpráv a trendu": 18.6,
+    "shoda zpráv a trendu": 16.4,
     "síla sentimentu": 10.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 19, síla sentimentu 10",
+   "why": "shoda zpráv a trendu 16, síla sentimentu 10",
    "entry": 49295,
    "sl": 49718.14774846898,
    "tp1": 48660.27837729653,
@@ -21277,13 +21277,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC +0,06 (78 zpráv za 24 h)",
-    "trend: cena 49 295 $ pod 50h průměrem 49 478 $ (−0,37 %)",
-    "RSI 14: 42",
+    "sentiment BTC +0,07 (77 zpráv za 24 h)",
+    "trend: cena 49 344 $ pod 50h průměrem 49 479 $ (−0,27 %)",
+    "RSI 14: 43",
     "ATR 14 h: 282,10 $ (0,57 %)",
     "riziko trhu: 🟢 Nízké (25/100)"
    ],
-   "reason_short": "„Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torq“; sentiment BTC +0,06 (78 zpráv za 24 h); trend: cena 49 295 $ pod 50h průměrem 49 478 $; RSI 14: 42",
+   "reason_short": "„Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torq“; sentiment BTC +0,07 (77 zpráv za 24 h); trend: cena 49 344 $ pod 50h průměrem 49 479 $; RSI 14: 43",
    "news": [
     {
      "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - Yahoo Finance",
@@ -21302,7 +21302,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 49 718 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 478 $.",
    "ts": 1798230073,
-   "valid_until": 1798237273,
+   "valid_until": 1798237889,
    "paper": true,
    "trend_ok": true,
    "sma50": 49477.942,
@@ -21350,7 +21350,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1932.08
+    "notional_after": 1933.73
    },
    "id": "367",
    "status": "novy",
@@ -21358,8 +21358,224 @@
    "messages": [
     6438
    ],
-   "checked_ts": 1798230073,
+   "checked_ts": 1798230689,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>64</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 19, síla sentimentu 10\n\nVstup: <b>49 295 $</b>\nStop-loss: <b>49 718 $</b> (1,5 × ATR)\nCíl 1: <b>48 660 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 449 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 20/50 obchodů)</b>\nPozice: 0,03919 BTC ≈ 1 932,08 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPRl9UZ2dkLXdRcHp1ZVktcUVmWF8xMVJEc2ZvbGl4U3o5OE5sNUdxYU9lWTlDY0RSV20yWlY2YzVXTlN5RDBnOThmVVJkRW9hUm45cC1UVmtsa2lJZHNHd1J6czBEOGpfbDhic0Q2UTRZZFRnWW9EX1RZUmV5T2NmeW8td0FRclFwVmVLRmFpdWYzTFdjcWpIYXp1b25xVVBncWk1cw?oc=5\">Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - Yahoo Finance</a> (Google News: bitcoin, −0,93, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlBiRDFESExZZTRRYm11MVVDZzcwNG9KcVowUlcxdnpjWXBmLUJVUUp4WUh3cHk2VU1KRWQ1NUJBLVItS2FiX2pXVHRUODFfWE4zZnVvSkNOQ25YZHpuLTNLTUE2VEgwX3ZZRXRLdnJNdGhPMFc2Qk0xTTlhSFRpdVhhajluX0hnRTY3VTJYYW5oQWxneEJqZ3hvWTdWazd2cU5JaEZiVzBtSW94aTZBdzVZVGZMeVgwYXFiREt1VkV2U0k?oc=5\">Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView</a> (Google News: bitcoin, −0,93, 2× zdroje)\n• sentiment BTC +0,06 (78 zpráv za 24 h)\n• trend: cena 49 295 $ pod 50h průměrem 49 478 $ (−0,37 %)\n• RSI 14: 42\n• ATR 14 h: 282,10 $ (0,57 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 718 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 478 $.\n⏳ Platí do 23:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 25×, úspěšnost 48 %, průměr +0,16R\n🥈 Druhý nejlepší: AVAX short se skóre 72\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "368": {
+   "coin": "DOGE",
+   "direction": "short",
+   "quality": 73,
+   "components": {
+    "shoda zpráv a trendu": 27.2,
+    "síla sentimentu": 11.2,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 27, síla sentimentu 11",
+   "entry": 0.04976783,
+   "sl": 0.05025125781433233,
+   "tp1": 0.049042688278501494,
+   "tp2": 0.04880097437133533,
+   "tp": 0.04880097437133533,
+   "sl_dist": 0.0004834278143323352,
+   "qty": 69750.86366502159,
+   "notional": 3471.3491252339713,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment DOGE −0,02 (6 zpráv za 24 h)",
+    "trend: cena 0,0498 $ pod 50h průměrem 0,0502 $ (−0,83 %)",
+    "RSI 14: 40",
+    "ATR 14 h: 0,0003 $ (0,65 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment DOGE −0,02 (6 zpráv za 24 h); trend: cena 0,0498 $ pod 50h průměrem 0,0502 $; RSI 14: 40",
+   "news": [
+    {
+     "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5",
+     "source": "Google News: XRP",
+     "score": -0.482,
+     "count": 3
+    },
+    {
+     "title": "Dogecoin Slumps 70% This Year Despite Spot ETF Debut, Digital Commodity Classification - bloomingbit",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQYklJeGk3WDlDV1pRV2t0c0Q5Y2VSdkpENWJCcWVDbElzZDQycGwzYlFEUDF2SDcwWlg1Z2pmTmducC1MNTRJMUUyM0Z5QzhjMkc3Wg?oc=5",
+     "source": "Google News: dogecoin",
+     "score": -0.782,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0503 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0502 $.",
+   "ts": 1798230689,
+   "valid_until": 1798237889,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.050184720599999996,
+   "rsi": 40.13033520100172,
+   "signal_type": "zpravy",
+   "atr": 0.00032228520955489016,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 51,
+    "winrate": 39.2,
+    "winrate_low": 28.8,
+    "kelly": -0.3057,
+    "why": "pásmo vráceno do fáze A (ztrátové 505× po sobě)",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.1",
+   "news_source": "Google News: XRP",
+   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3471.35
+   },
+   "id": "368",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798230689
+  },
+  "369": {
+   "coin": "ETH",
+   "direction": "long",
+   "quality": 65,
+   "components": {
+    "shoda zpráv a trendu": 11.6,
+    "síla sentimentu": 22.2,
+    "RSI": 6.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 22, shoda zpráv a trendu 12",
+   "entry": 1574.42,
+   "sl": 1559.6225549857002,
+   "tp1": 1596.6161675214498,
+   "tp2": 1604.0148900286,
+   "tp": 1604.0148900286,
+   "sl_dist": 14.797445014299909,
+   "qty": 1.1359653836468333,
+   "notional": 1788.4866193212474,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ETH +0,38 (27 zpráv za 24 h)",
+    "trend: cena 1 574 $ nad 50h průměrem 1 573 $ (+0,07 %)",
+    "RSI 14: 46",
+    "ATR 14 h: 9,865 $ (0,63 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - “; sentiment ETH +0,38 (27 zpráv za 24 h); trend: cena 1 574 $ nad 50h průměrem 1 573 $; RSI 14: 46",
+   "news": [
+    {
+     "title": "Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQVJCWDZhc3Z1NlIyV1VlSEU0cDFkcXVKdUFpVFBtc3FDdlE3c3pvYkFxOGhmYXZqMFFNeF9yRVhQUzhfZGppRTlVaUZzdE5ZTEdNc1lkOTZkR0FFVVR1eDZ1ektITmFyTmhHeGQyVjNVcmw4cFVCS1lWUTI4SlhkUzF2d08xU2Q1YWJFSzJIVENrcHhTUng2SFJ6RGRnRFJqbkJN?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.947,
+     "count": 1
+    },
+    {
+     "title": "Yesterday, Bitcoin ETFs Saw a Net Inflow of $281.7 Million, While Ethereum ETFs Saw a Net Inflow of $36.4 Million. - Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUQ3YkxmcFFvYzRhck9MSEVqSzlOaThyeXF6Zms5YW01MTJuX0xPM195X0IyOFFoWmxtWlRBV0ZHeEZlNlJnMUhpMnZhSmEybG1VQlRNMlRrbG1uX00tNGY5ZEtZYnQxc2trZ2FaRjZNc1hnTGlpSXhWdC0ya254cVNZV3pXOVRpaFZSNVQzMW5EaFpNU0dONw?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.905,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 560 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 573 $.",
+   "ts": 1798230689,
+   "valid_until": 1798237889,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 1573.2678,
+   "rsi": 45.6765212140408,
+   "signal_type": "zpravy",
+   "atr": 9.864963342866606,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 20,
+    "winrate": 35.0,
+    "winrate_low": 20.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 20/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.1",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - Traders Union",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1788.49
+   },
+   "id": "369",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798230689
   }
  }
 }
