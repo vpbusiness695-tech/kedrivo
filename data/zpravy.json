@@ -1,128 +1,5 @@
 {
  "articles": {
-  "fbd20db0e8694eeb": {
-   "title": "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRWpMM2Q3RV9xeEFhZTNmdEFIM185TlphQlR6TUZNd2J5QjEwejBBU25hMk9QZ1NReWJYcGxxOEtEWTVYSFo2YkpEOEE0Z3VZRE1TQmk3QUpYSlluZ0o3S0VsT0czdWhFWGVNZE9zVjRnQkdndWZRVVMzVTZjbHg4cHp6Y0lfcFlhTjhjLTVDaDF0Q1dyR2VMNEk1M2tNMW5mVnppdEExaWRKdmF4NEhxUkttTm5hUDc3Z1h3MVhnak5HTm9Vc1HSAcYBQVVfeXFMT0VqTDNkN0VfcXhBYWUzZnRBSDNfOU5aYUJUek1GTXdieUIxMHowQVNuYTJPUGdTUXliWHBscThLRFk1WEhaNmJKRDhBNGd1WURNU0JpN0FKWEpZbmdKN0tFbE9HM3VoRVhlTWRPc1Y0Z0JHZ3VmUVVTM1U2Y2x4OHB6emNJX3BZYU44Yy01Q2gxdENXckdlTDRJNTNrTTFuZlZ6aXRBMWlkSnZheDRIcVJLbU5uYVA3N2dYdzFYZ2pOR05vVXNR?oc=5",
-   "summary": "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? Coinpedia",
-   "published": 1798006137,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798006273,
-   "id": "fbd20db0e8694eeb",
-   "score": 0.999,
-   "words": [
-    "jumps",
-    "rally",
-    "rebounds",
-    "surges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ca7192281fc19ea7": {
-   "title": "Bitcoin in 2027: 5 Major Crypto Predictions You Shouldn’t Ignore - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM25saWJqQ25yT1FISHEzakZEdE5jQ3pydVNYVGdtVVZSbjI4MDhpUTkwSjhHZF9QSHFMLXZxVWFwUzI3eGc3eUtzWkhnd29TRU1oZFZQa25tMDlBX0F3Q0xNS1BLS0k0aDQwekJwUG84Y01IRE9hcUcxck14bm9UQzA0NlVtaVdxSTFyQVliOXpzNGpScndGd1dHWnBKMlZsVVFQckFqZmjSAagBQVVfeXFMTTNubGliakNuck9RSEhxM2pGRHROY0N6cnVTWFRnbVVWUm4yODA4aVE5MEo4R2RfUEhxTC12cVVhcFMyN3hnN3lLc1pIZ3dvU0VNaGRWUGtubTA5QV9Bd0NMTUtQS0tJNGg0MHpCcFBvOGNNSERPYXFHMXJNeG5vVEMwNDZVbWlXcUkxckFZYjl6czRqUnJ3RndXR1pwSjJWbFVRUHJBamZo?oc=5",
-   "summary": "Bitcoin in 2027: 5 Major Crypto Predictions You Shouldn’t Ignore Coinpedia",
-   "published": 1798006137,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798006273,
-   "id": "ca7192281fc19ea7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "54bd7525cca45522": {
-   "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHFiaXRDOHRSOThOeG9vUGdra2gzRFFQeHdkZVltd3dKOXVzd1JIV2w0VG9PYVliYUMwNUZTN3c2QjI2TG9VRV83QzJKZWk1MmlSTk5GSU1OTmxoODdiUGlrcU00b2NSeHlLd285Q0JzWHFNS0FrUnh3dDN2dDI0OWQzZHZGQXN4YlFjaTlUY0hzMlVwb1BvVm13M2tuVGV0TWFQNUFZSkg1cy1iS09SUlMxLV9HZm8?oc=5",
-   "summary": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers CoinDesk",
-   "published": 1798005751,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798006273,
-   "id": "54bd7525cca45522",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0fdc0ad15eb27f8d": {
-   "title": "TRON Outperforms Bitcoin, Ethereum and Solana Combined in Weekly Fees - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xY0ljREw4M3F3Zm96ZEJHT2RibVNicENlZ25sU0M3QThqdHVneVlGeS1FRVViZmlKN0pQX0F4MmtWWEZmbThMSGQzMG1FWEVZb2pia19VaUhaSHlF?oc=5",
-   "summary": "TRON Outperforms Bitcoin, Ethereum and Solana Combined in Weekly Fees Cryptonews.net",
-   "published": 1798005853,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798006273,
-   "id": "0fdc0ad15eb27f8d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0f36dd2284a39700": {
-   "title": "Solana targets Asia with key deals – Can SOL turn RWA growth into gains? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJelNkamQ5Q3B4SmN6VHZHOENZTXpETjRTZmZDdGgyYmhHQl9JM0VadzE1OHpOZ3l5MlFLbzZteERnellDU1h5ZnRVdVB2ZU5kYTk5WA?oc=5",
-   "summary": "Solana targets Asia with key deals – Can SOL turn RWA growth into gains? Cryptonews.net",
-   "published": 1798005845,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798006273,
-   "id": "0f36dd2284a39700",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b83292f56473f2c": {
-   "title": "Bitcoin’s On-Chain Signals Are Flashing a Major Bottom, But There’s a Catch - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFcDBWUVN0cFEyOXRMTXRXbTI4cDF1dzRrZURRZDloWThKWE9VZmp2WGdUVlRyNzlJOVhDaTdlYzEyOE5ic1ZZRXRmUk1vTDJOUkE2ZVFuMEo?oc=5",
-   "summary": "Bitcoin’s On-Chain Signals Are Flashing a Major Bottom, But There’s a Catch Cryptonews.net",
-   "published": 1798005849,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798006869,
-   "id": "4b83292f56473f2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6a38475fa9730a7c": {
    "title": "Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU2gxWTRQRVZxWEg5RDNhbnhoUEVwd2NwZ3hBVUlxUTVQQXNacUg2a0kxYXNMZ0Z6b3BaX3Qxam9MN0V4NTJpSDlfV1RUYjlDUWNSWXplZno2OEthNjB5V3JBMkpCY2lFQnUwQmJVTkFUS2dDbU8zZFdLZTdHVFhKTEJvVE1kLTJpWlpxZXFGNk1CWHV0LW9HTFZhdUZHTXVxeXdDTTRzWUpJY2dLZW9n?oc=5",
@@ -160,44 +37,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3fba24daf07260ef": {
-   "title": "STRATO Token Launches to Power Gold-Backed DeFi Lending - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnlvSm5ybXhZTHp3dWdfYVVEX2gtY3ZoVXZNcEhPbGdpZ01jNzRjV3NlZ3dIcGdOOG16QXdzOVY4SzRoenF6TDItVmkwQ1h3UXEwb0E4a1pBVGFLRHB0aDhoV1A4RElFRGZvYm0tbzJWSkttRm9JZ0Q2cUo0OUh3OW9fUWt0WENvUHlaX013?oc=5",
-   "summary": "STRATO Token Launches to Power Gold-Backed DeFi Lending CoinGabbar",
-   "published": 1798006020,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798006869,
-   "id": "3fba24daf07260ef",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a26ecec351c4d053": {
-   "title": "Cardano price: Dijkstra Constitution reaches mainnet governance - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQjlCVnR2a21naHhvSl9WRGxLcWVIVTNqZkRHMzRFZTRzdmZUYkZyb0dENU1kOG1SWFNwRjVrZkJFQV9KalRBdXJkX1VKUXVoRVB1dXBSN2JydXZWZHhaMF9GOUk2SUFjNDc5WUs5Rk9GeDJUZnFZcVItSk1jLUI5djBPdFZQeTV3bnVrQV9yWW9tc0lJdVc2QWkzMG1xNFJKOHJRdGlXSWNTdmhxYTAxdEZPNk5yTTBYcFRTWV9OSDF1QQ?oc=5",
-   "summary": "Cardano price: Dijkstra Constitution reaches mainnet governance AD HOC NEWS",
-   "published": 1798006079,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798006869,
-   "id": "a26ecec351c4d053",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -329,25 +168,6 @@
    "words": [
     "bearish"
    ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "540ab587b0b5c4a9": {
-   "title": "Chainlink price: ApeChain opens CCIP migration application - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTER6Z3IyLXNxSWFiWXFrbGllZEE4a1Q5ZThwb0x0QkdNVVJPd0pqV2dCdXc2TFdBa3hldHQ1N19abnBtcjRMbFZ0dDFXQk9GSjdVcmhxNXhGc3VDX0E2bGlnRjRyMWtLY1FiZ185d1ZONWhzNjZpS1ZiWnBXaDlHdHIyTlRncGJ0S1BpNnctUW9yVm5jbHRaNE40VGVhWlB2U3prdy1PdmR2dE5GRTUtUlhCLTVXNTlhS0RF?oc=5",
-   "summary": "Chainlink price: ApeChain opens CCIP migration application AD HOC NEWS",
-   "published": 1798006010,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798007500,
-   "id": "540ab587b0b5c4a9",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "LINK"
    ],
@@ -668,25 +488,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "755f9b7021ca0dc8": {
-   "title": "Bitcoin Rallied 6.6%, but Short-Term Holders Are Still Below Break-Even - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZFhRQy1wWjlGTmw1ekxfMnJpbnVqNktVNmRtbmM5azVtVDhKQmJOQkVOWkxsMXB6VDRoZklHdG1aLUM5T0d1MWpDRnpFYnI0UkRxOWU0RThtM1pJUkxUM2xlWmtQa3FPZmc1NnRrYVNUUEpsTGsyQ0dXRWgwZkp3R053dTV2NlZYQkpHTk5HZ0tUN3I1Rkp6R0hJc2taeGZBZkJUMmdfXzA1cWdxVlZjYmU3NUtEZktzRERJaHlDMGhBaTFpcXc?oc=5",
-   "summary": "Bitcoin Rallied 6.6%, but Short-Term Holders Are Still Below Break-Even CryptoQuant",
-   "published": 1798005711,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798009298,
-   "id": "755f9b7021ca0dc8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a2f61ab98a1df4c3": {
    "title": "Cryptocurrencies Price Prediction: Dogecoin, Ethereum & Bitcoin – Asian Wrap 23 December - FXStreet",
@@ -2283,27 +2084,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dc95903f9509b758": {
-   "title": "Wall Street Is Betting On A Big 2027 For Stocks – Mike McGlone Says Bitcoin Is Sending A Warning - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVm9jajFWN3UwT3J1Q3ZXa1lhaWdZVkptRGNUdnFJQ00wNUxqb0pCMkV2QUFrQjlCRjFzZlR1VjNkbFctcWtYazJ3bjhHSjVpY3l2MXFmaEJKLXp0YWVjZkVEbmp0T3F4UkI5cGhuVTJ0OWJaeGs0ZjVoLXhGRzdNSGJxOG5xZngycXJvWlVvZ2VaNHFMSzZwRE9MRWN1SDVlVDJYSUh5Z3UzdzZHTmlaRGxSMzM3SG1nd3JjZkVMazV2X0VqUVJ1OHlFWjNabm8td0J3Z0dEX2stV0NrYkpqc05uXzI0M0M0a1VF?oc=5",
-   "summary": "Wall Street Is Betting On A Big 2027 For Stocks – Mike McGlone Says Bitcoin Is Sending A Warning TradingView",
-   "published": 1798006020,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798015870,
-   "id": "dc95903f9509b758",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "56413caa8b4358e2": {
    "title": "1 LACY to XRP - Lacy to Ripple Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRZGdES0JYemxFa3NYWWZYNmk3dFFkeGtCU3BwNUN4SjFjMjBhcGpYQlFHekRJVFRic2pBV0ttSHBCQTNyNWViRFM5WmEtNkk2elpGTnN3dTZqbUFZVUdRVVBn?oc=5",
@@ -2884,25 +2664,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "9ea80b66e8e691da": {
-   "title": "1 OPSEC to BNB - OPSEC Squirrel to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01SVJMREJaelhIUzRHQUd6aXA4TjBfOHhLazYwekl2UDh3MGptenh2RGJkOWtqMGRQQUFCVnFvelRRcTU5MGxkS1Zoc3g4dnRJMTlpVFZVcnlEeUdLNUdaZ2IwdWs3cEQz?oc=5",
-   "summary": "1 OPSEC to BNB - OPSEC Squirrel to Binance Coin Live Exchange Rate Bleap",
-   "published": 1798006006,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798017070,
-   "id": "9ea80b66e8e691da",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "3758b8e3d66461a4": {
    "title": "Ethereum Perpetual-to-Spot Volume Imbalance Widens on Binance - CryptoQuant",
@@ -3516,27 +3277,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "27c943f85c92eae0": {
-   "title": "Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tWmM0Y2ZFS2s4djhkM3ZnbXR5VUg1dmZRR0Z3WTBYNXNfZ2tISlFmaUFONUNYOEF3WmZRODVaZTlhSkU5VUY2ME5FYXpqQUswMjkwTkhERnBaRlo4WHloRHRIaXhXanBmVmluQ0FSYTZUbWZubkFJ?oc=5",
-   "summary": "Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally BeInCrypto",
-   "published": 1798005834,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798019470,
-   "id": "27c943f85c92eae0",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f28916663f6a3469": {
    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review - TradingView",
@@ -36949,7 +36689,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "50a28bd7aa9bb294": {
    "title": "Coinbase 2027 Outlook Sees ETF Demand Return After a Hard Year - CoinGabbar",
@@ -39846,7 +39586,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e978a0550f036823": {
    "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - Yahoo Finance",
@@ -53092,7 +52832,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c99fb8f1d53cad09": {
    "title": "XRP Ledger clears quantum-safe upgrade tests – What’s ahead? - AMBCrypto",
@@ -53451,7 +53191,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cbc6c1fed4f229d4": {
    "title": "XRP and Solana spot ETFs drew net inflows of $4... - Pluang",
@@ -53590,6 +53330,140 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4c75f5bf77fb99a": {
+   "title": "Bitcoin's $48,000 Rebound: Evaluating Recovery Durability, Crypto Equity Leverage, and Infrastructure Spillovers to AI and Cloud Markets - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUdPamJCZmRaOUZhTHFhSGRWVHI4dGJtcWd2QlVIM2FFa3ZfcWlkd0RlSVllSmJVdGxFSEU0ZV9fajlBNkkyN2tubkdjY2xTeFA5QndMTTEwVVE1U1VMNThjc2VEVkQ3MC1acnNfOE9pei1nZWgxWVB1aVl0ZnZ1RjNKT21YT0cwZ2VRd1R5alppWWQwVVA4dUYweWpwTHN2end2dlhTSzQ4bHNwcGpvYjZmbU1ucVBhOUh1Q3lfc2c?oc=5",
+   "summary": "Bitcoin's $48,000 Rebound: Evaluating Recovery Durability, Crypto Equity Leverage, and Infrastructure Spillovers to AI and Cloud Markets Moomoo",
+   "published": 1798170507,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798179065,
+   "id": "b4c75f5bf77fb99a",
+   "score": 0.874,
+   "words": [
+    "rebound",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb19925bf4ac405a": {
+   "title": "XRP price at Dec 25, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMDNHbWJuWXo3TDJIUkNzcXBlMjVKV1RaT1pjRnM4OEZGeHhCOXRMQkt2OHctZWNhZHF3MTdwalFPT1NhMXRQWkJCdXVOVHduUXpxZEpDeE9uS2RObklLRml4NUpXWWdqZWpkT0FPWHBWOWVKdHBuUktfdkpKY0s0TkdqcWY3aW1NVVhSRVlWOTQyUnoxXzE1RTk1RUdXaGRlUDlZZTVKdEdpN1FKcmc?oc=5",
+   "summary": "XRP price at Dec 25, 2026 at 2am EST Crypto Prediction Market Robinhood",
+   "published": 1798178675,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798179065,
+   "id": "fb19925bf4ac405a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dddebc59577b1064": {
+   "title": "1 FCR to BNB - Federal Crypto Reserve to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LblBtejcwWW1uZ2ZGRUdWZGhWTHpEaExoUTFlOUdESUc0TExiWUd4cTVfQUFrT2VRYWxMMVlqNVRpS2UybVJlWWZUVWdIQTRhUTNrdHZpbldPbk1KSGZvWi1iMUlfYldtN1I4amlzWl9UUjM0UC1CSw?oc=5",
+   "summary": "1 FCR to BNB - Federal Crypto Reserve to Binance Coin Live Exchange Rate Bleap",
+   "published": 1798175747,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798179065,
+   "id": "dddebc59577b1064",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1271cf01a2d23c1e": {
+   "title": "Convert 50 ZAR (South African Rand) to BNB (Binance Coin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PT3I4b2tmTm92S1Y0ZlpaaW9EbllWWTRrbEZXaUVkbnhIb1p4T1R6TjFtVmNKVmlvR1FVbS1LRllaTldSZ0dqSVRQLVVUTFcyQXl5aTc2alZnX00?oc=5",
+   "summary": "Convert 50 ZAR (South African Rand) to BNB (Binance Coin) Bybit",
+   "published": 1798154220,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798179065,
+   "id": "1271cf01a2d23c1e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a1d6019de139f654": {
+   "title": "Decentrawood and Brickken Raise Concerns Over BitMart Token Sale - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5waXp3NW9YVEhMUEwya0xrQ0FBelRubWxleDJWTlU0NUdfZ2F6bzJTdW9Idk42aHRvZ2pfQlBiUVdtWWVkTXl3UTBMdk5LYnh5c2Vwd0pRQjVQcF9ma0hYaUFFMDlvZm9sTGNzLWZzdDZrQ2M1a1ZtM2VR?oc=5",
+   "summary": "Decentrawood and Brickken Raise Concerns Over BitMart Token Sale CoinGabbar",
+   "published": 1798100040,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798179065,
+   "id": "a1d6019de139f654",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "917e2546e8c24cb3": {
+   "title": "Cardano price: IntersectMBO releases pre-release Node 12.0.0 for Dijkstra testing - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVR0ZmY2THdKaU9QVzVQS2lKZjhNbW03OUVZMGQwVUtxVWZmMVlOOTR1M2ljQ2d5RUwtdTVNYWtwaGw0VE1ZdDM4R01pZkRWWVYxdmV2YWFrT2x6cVdxS3JnVG5KenhkbzBWWVJQQU9Ucnp2Z3ZiREtOSlJoVjFZVHdFUk85MkF2YzBCdnA3MDRhNHRxdXk0dGF6MUVsRlZEejlzWjdQc3FvdHAxSTc4Q1dKYVZoZ1dJZ0ZnZjdrelBWY1g0Yk9DYjc1NVdUdzJXZDFScUZEcGlWQQ?oc=5",
+   "summary": "Cardano price: IntersectMBO releases pre-release Node 12.0.0 for Dijkstra testing AD HOC NEWS",
+   "published": 1798178524,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798179065,
+   "id": "917e2546e8c24cb3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "781d903892e573ad": {
+   "title": "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America’s Credit Charts Raise an Uncomfortable Question - The Dark Side Of The Boom",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDhaSDk4VnQxMzRQUEpPUV90eVhJSHJ0UWlQUGJ3cEFjdDFDQmxUQXdNOE1Ha2xQWDJOcW1UaF9JZEh2T0dzM1lNOEtudGN5X2EyQWVGOXJVdndKekJWcXVaN2owWEJzM1NHWlJ2Uk5ZaTBqaTBXcGhPekV5Yk9WdFVn?oc=5",
+   "summary": "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America’s Credit Charts Raise an Uncomfortable Question The Dark Side Of The Boom",
+   "published": 1798178503,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798179065,
+   "id": "781d903892e573ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
