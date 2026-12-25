@@ -1,26 +1,5 @@
 {
  "articles": {
-  "de58d60ffb2b7a63": {
-   "title": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise - Gizmodo",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGVnYzlYMkJmX1dyczNuTWNLSkk5cnBCYnRtRkdhVWw3VElsekdEaFoxN1hwSDhjVk5PS0hMR2pTcXI4Q1R3SGRBemdNbmZQaGZramZybk5ySkxES0V2eUJ5N3lwNHRkTWJQRS1IcExjSDFXejF1SmlBZUtRUkRxc0RqWHVSLTBiTTF6NjFIZTVmZzlyakgwVV9KYi12N29iQ0JoeTF5MkNaR1NNMXQ3V2xseEFIbWs?oc=5",
-   "summary": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise Gizmodo",
-   "published": 1797995835,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797996688,
-   "id": "de58d60ffb2b7a63",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5f6517bc56f0a3f9": {
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – Can BTC, ETH, and XRP break higher? - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeUJkaHBpekJsSlJrbjR3LWtHWkxuNHNpRTE2YTlIVGxfMjBENV9hZkZ6TUI4OVpwMGNRVU84ZHl6dUY5U3RMbDZvUUx4anVpakpNMTV0ZUxpazR3ZFVBendEUHBQdDVNNzVmd2RwX0tMWG9VUGxGeTJqLVRKdzExb2JYelBXX0RhcU9wOWYwM2taUEpQVmhYUjZkVm12WXp3RHhrSlFBSWFTVy1aYjYycjY0Z2w2UDZObDV0RlBrdkI3VWE0OHFxT0lEc1dVb3lNMEFyLXVMWGtBQVZUV1k0YVRRYlJLQWtodzVZT3dR?oc=5",
@@ -1890,25 +1869,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "51fa2db3fb52f869": {
-   "title": "Convert LTC to PYG | LTC/PYG Conversion Calculator - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1MzJoWkFmS1pVNElVTHNiNHREWXUwV1E1UkVVX1puVHVaZWlMYnFCUldIcWRGdzczYjBYcVYtNFFwUml6NGxqbDY0TlA2eUxJWVFNU3BnbHI4ODBGRU5yZg?oc=5",
-   "summary": "Convert LTC to PYG | LTC/PYG Conversion Calculator KuCoin",
-   "published": 1797996059,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798008074,
-   "id": "51fa2db3fb52f869",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "39ba44f9ef380ebe": {
    "title": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan - CoinDesk",
@@ -19950,23 +19910,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bd8587a0fc1c37c0": {
-   "title": "Houston vs Philadelphia: 4th Quarter Winner - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zV1hoTUpnaERjc3FreXFsYkNFRk9XazdyWDVOYTg3ZUd3T1FWbXg5Sm9EQm9uUU9NZ2U1RXp3WGgwSFRrb1VQSFliTlFtakFXR2ZHRElzYV9Ca0c4aG5OUFFxRjdLRU8tUXJNSkMwSWpMUQ?oc=5",
-   "summary": "Houston vs Philadelphia: 4th Quarter Winner Coinbase",
-   "published": 1797995600,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798049469,
-   "id": "bd8587a0fc1c37c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "99a204c166ac9546": {
    "title": "Ukraine Crypto Law Signed: 23% Tax Hits Profits in 2027 - CoinLaw",
@@ -54322,6 +54265,42 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69fe3e3999df21aa": {
+   "title": "Advanced AI-Powered Crypto Investment Research Platform - SoSoValue",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45c3l4R19JTWlqMlkxakJpQnp3OG1vbzhNRENwNzJnQk1ielhQNmxZZ3QyOHJSV3QyTTE4MlJfZWVudDdFLWN1VXE3VG03cUtZYkQ2OUJqdw?oc=5",
+   "summary": "Advanced AI-Powered Crypto Investment Research Platform SoSoValue",
+   "published": 1798128227,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798168872,
+   "id": "69fe3e3999df21aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d429a62e225f2516": {
+   "title": "BNB Standard Corporation Tokenized bStocks Price Today in Australia | BNCB to AUD Live Price & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2JGTnhXUjlMcXc3OWxEeDl3ZkUtc29XZzJnaXhPSmhUOUZJelQwVTZsaXJzZnpMUlZ3Y3NDTVZEYl9IUm94V1hmRWJLbE9tMzhYcUlxUHBPdVRwLWJuWEplQjIxeVNrY2pNc2RoX0tWZ1djQko2Z1ZRandVS08zelZjMVY?oc=5",
+   "summary": "BNB Standard Corporation Tokenized bStocks Price Today in Australia | BNCB to AUD Live Price & Chart Binance",
+   "published": 1798152300,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798168872,
+   "id": "d429a62e225f2516",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
