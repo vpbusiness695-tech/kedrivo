@@ -1,96 +1,5 @@
 {
  "articles": {
-  "0af7cb7b0db9157f": {
-   "title": "Dogecoin price prediction — 6% weekly rally, but is a bull trap ahead? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQakhHR3ZiVjJsNXpKN2o0b01MS3Qzay1jS3ZRNEJjRjhWTGlsVFZuM0ZYeEhxLVZSNXQ5SGpUV3hZR1lsUFNNQ0x6bmVuM0JLYlNCR1FRRkpKc00?oc=5",
-   "summary": "Dogecoin price prediction — 6% weekly rally, but is a bull trap ahead? Cryptonews.net",
-   "published": 1797997744,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797997869,
-   "id": "0af7cb7b0db9157f",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "efa7f887d669bdd3": {
-   "title": "Litecoin (LTC) Quantum Plan Gives MWEB an Emergency Exit Switch - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fMko4VjZMMjNGZHlUenU2V1FsZGRoOUdUMzRkdzJVbTltblFkR0xKM1c0bC1oV0pRcnJreXVNVEpKZmlzYVVVb1I3dEtfT1RrNnhSbk9hMUJCUQ?oc=5",
-   "summary": "Litecoin (LTC) Quantum Plan Gives MWEB an Emergency Exit Switch Cryptonews.net",
-   "published": 1797997716,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797997869,
-   "id": "efa7f887d669bdd3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8668938541849b98": {
-   "title": "US 10-year Treasury yield holds above 5%: What upcoming inflation data could mean for Fed rate decisions - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVmtYVXpRMWZsa3NiNzlTbGxPOVc3SEFDTG4wcFgtT0h0SThCVUhpa2p1QjJ6MlVHbnl1QjRrWmR0X1FBMklsQW5tcUxRZjRhdUlHb0p2dTNINTNSR3VoSzFodmFxOFduSTM4ajl1RjgxdUJTRkhZdGlOQWlibWwzMjVzM2pWNUVyMTRCcmNlR0hXQmVjUmxEa05VWUFXUF9xMll6TjZkck5QRUFUeW5YWTVYd0k5MzF0R2VmNXZkbG5XSVZ3a2JFVS1qT3NVeVQ1TEIxVzFVZVR4R29WMGtQQmhqN2tJN3hmTVZaTjNUanhvQdIB9wFBVV95cUxPUVpJdkdDeUZlNUQtMFczUENRcHZBOEN6aG40ZEtZOEg0Nzg5dmxJM0lMbVh3VmszSTl2QjNkMzE3bUZ4UFBBV3RUSi0zcy04cGxwTDA2LWFfd0kxUEtlTmFrNHVKLVlPa05Ua0RJQkFXdFBYa21pTGZZeFZTMkN0a0J0eFB6RkVIaW9ZS2xhUEMxY1VrNnhJUXdlNkVLMVJnWEZuV0k0WkUxdDU3cTRJRURHY01jWEo1WUVMdVBBWTB0UlRiUzJpWFdSSDJsZlF4Ukd2bGt5MGZaOVNzM19sNkFKaWhIRUNHZTFSbnVHLTdLYzJzMTAw?oc=5",
-   "summary": "US 10-year Treasury yield holds above 5%: What upcoming inflation data could mean for Fed rate decisions Livemint",
-   "published": 1797997292,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797997869,
-   "id": "8668938541849b98",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1b8950436ea7fe5b": {
-   "title": "[2026 Year in Review] The Resistance Trader’s Plan for Accessible AI - BitPinas",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95R2hjcjlkcVlzR0ltRHRWQ1FoUl9yV0R2WDVmV3ptSFYwNmZDZ1VNZk9FRjhHT0hVWkZGODNyRzZTVUFsa2ZFQzllNF8yVi1hU3BKVGRGRDFkVkNNU3JOamRwdmJ6SDMzczZ3RGtDSEI3aFFnUjhKQUV3?oc=5",
-   "summary": "[2026 Year in Review] The Resistance Trader’s Plan for Accessible AI BitPinas",
-   "published": 1797997800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797998497,
-   "id": "1b8950436ea7fe5b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a8d424ce5301a01b": {
-   "title": "Gold holds steady around $3,600 as traders look to US inflation data for Fed rate cues - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVzA0c3ZqWENTdFhmc0dTWVRYa3F5THl4X25xV3JXS1NqQ2RNaHBLbGowelhQbXJpYmtLQXBmNnE0NzRqWXZWbnM1OENCYmZ4eGFXbUtLNGxMdW4ybmVoanlfdVVZblA2LXl0eHhWREZ3bDVYTklYQUZVOFVuVEdMWGxWVXM3NDlGSzY4WElOampKNXE5NlJxYWlITU1SMkNtOGcxNk5SeEJzUXFRdC1JcEFraTA2VlFndHNDMVNkazk4d3R3RkZr?oc=5",
-   "summary": "Gold holds steady around $3,600 as traders look to US inflation data for Fed rate cues FXStreet",
-   "published": 1797997693,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797998497,
-   "id": "a8d424ce5301a01b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7fec67e33c94e315": {
    "title": "Franklin Templeton’s 2027 Investment Outlook: Fed Rate Hikes May Not End U.S. Stock Rally; AI Infrastructure Stocks Could Rebound - WEEX",
    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPN3Rnc3dBTVp1SDZXNzFpNUx2UDZIdVUzREltalhqZHFRQVg5MjFjQVNwdlRRNGZmbG94Z0M1SkZIUWU2ZWI5a3ZFNXlPY1N2RjhnQnhiNVIwenBZRmdXcVlaM3NyaUt5VXYxWkVIRE1aTWlpeF9ZSjB5M1pTRVF5aTVGQXR5bDh4TndmeTgyeHluT0hiVEc1OFVOLUhzRFJPU0JFQ2NJaWxENkZHdVNRN01YYUpJZ0ZuOGdPb3lkRl9BMjBFWjR0T0lINWRSS01RS2FSNmRpVTZuRUNpRm96VVctYlNQenNJOWhzeENLS0NFTk9qa2U3ZkZhTlpXdFI4a1h0VDI4WHZvT2pPS0R3?oc=5",
@@ -6976,28 +6885,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2909a9eeed8c8916": {
-   "title": "Binance targets Q1 2027 for quantum-safe Hooke upgrade – Can BNB outperform ETH? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95YXkzemNvYnVaZXl5NU5uTmhHd0Q3cFBEWUw4enJ2aVBPeFhnZ0ktQVROcXV1RlBtaktoWGlYTEVINXhRM1AtWWt5VExNNE93M3E5RTFrNERlQQ?oc=5",
-   "summary": "Binance targets Q1 2027 for quantum-safe Hooke upgrade – Can BNB outperform ETH? Cryptonews.net",
-   "published": 1797997744,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798026075,
-   "id": "2909a9eeed8c8916",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "859068783c874c70": {
    "title": "Binance Coin maintains fragile setup as MACD signals selling pressure: weekly analysis - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcG5idHRZeUJzaXlqYTRpRVVjYWcxb1VxbTVPVDdzQ0VYR3MxMUJGZ2JiMWxOVTRxc09NU3dMVmlZZDZsYlljdVI0MENXSERWUzZoSlpDQ2VvSmowSEVHamdNdUpsenFOWWlZSG0zWGNyQ1M0SnZKUHJONmZlTWt1N1pkYUxMcEprVDBnR0FPNHlLTkZtZkY4Sm0xVDZuYkxE?oc=5",
@@ -8152,27 +8039,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "8b34bdeb8a24bceb": {
-   "title": "BlackRock and other Solana funds receive AAA ratings, establishing institutional standards. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb2lycEhVTGZfWHNtb0dnR05pM25TR3N4U1BEVHgyOUMzMHN1SHlZOVhybGJ4a3p3dE9xVUxBcmZSYTM2Q1NNUVBicS1CTG56TERqZnB2azlXOGtGaG5vMEdWeUszNTdSYUk5bFpROGEzZlFnVUJpSHFnZ21zdmtwN2ozUlJSazJJeDljYWViZi1kN0p6MXNWanA1RS1nYzEzX09Fbnc5Ni1QTndieXdIRHRiaTJWMEhWazY4eU1ILWg?oc=5",
-   "summary": "BlackRock and other Solana funds receive AAA ratings, establishing institutional standards. Moomoo",
-   "published": 1797997575,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798028471,
-   "id": "8b34bdeb8a24bceb",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d7b7e6b4d2e121f7": {
    "title": "XRP Ledger Hits 2.88M Transactions, Not 2.1M Reported - shattered.io",
@@ -49759,7 +49625,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7aa3187c2e9dd768": {
    "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
@@ -49854,7 +49720,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f270cd3063a5c453": {
    "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - hi99.com",
@@ -50199,7 +50065,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "243aabc9898f0ebf": {
    "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - The Globe and Mail",
@@ -51659,7 +51525,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "49d1446587627a0a": {
    "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43% - The Globe and Mail",
@@ -54181,6 +54047,103 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
+  },
+  "168ccb47c3152668": {
+   "title": "How Bitcoin Is Used in E-Commerce Transactions - Battle Creek Enquirer",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQamphMXFxcGJBVGp2ZFFfUzFwUnRONWZIZm9PcTJaTjJaOXZkLTdSQWh0TENaX1dSMTVJbHowWWxNWk53VXluV0ctQlBud1FxU3ZzMTZFZkVPVnpwMFZjeEs3S3ptck5jQ2JacndYRElmUlQ5Z1dHQmVWQ1ZXbnBzeFpNRXJCZUJpeE9BeTI0QVFHTEhPc0tlLXk3UUM3QkxjLS1DcktjRV8zTlJRVERHdEdpRVRMdVRMcDlqdl9NT2VhMHVBbXRwNWdyZlp2cm1nejZhSjlKSQ?oc=5",
+   "summary": "How Bitcoin Is Used in E-Commerce Transactions Battle Creek Enquirer",
+   "published": 1798129500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798170667,
+   "id": "168ccb47c3152668",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9018343dccebf098": {
+   "title": "21Shares to Shut Down Dogecoin, Sui and Hyperliquid ETFs in January 2027 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVSG1EOE5mUHF2VVN3ek9HQ1hFZWhVcDFGT2t1M29oX2RhdXRjT0lWTnB4a0FFZEE0LWljV0pLaGNQOWhzU1JCVGdKeWdydmxETkdSQkRyVFo?oc=5",
+   "summary": "21Shares to Shut Down Dogecoin, Sui and Hyperliquid ETFs in January 2027 Cryptonews.net",
+   "published": 1798094732,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798170667,
+   "id": "9018343dccebf098",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbd67db923f4e8d6": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle for a decisive move - Mitrade",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUERsWFcycUhTbnFHc2d4MWRkaHp3c2pXRTlWMXJxd0VfaUQwc2d6UGJOTWFOQU82RXdJeS1feHpaMzZWSUpyLXRkOWpGbTRNNlJHWUJtMVhRcDNXaWp4OE5yMVBveF9qM0xKX2gycF80S3J0UmpqMWJ2aHNFaEpIV3lNSQ?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle for a decisive move Mitrade",
+   "published": 1798088041,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798170667,
+   "id": "dbd67db923f4e8d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ff67bd1436ee3496": {
+   "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdlh1eUw5bHlhVktONnNHUHdMUTNTT21FS1JHbnlldEtsUWlrMGpad0RzTXhTRjVoX0pyR0lsQk93cmRuUzQ3bTdtWmdWTzJIV0gwNmxUdGNfMW9nS2dxcDY5V1R4NXVxU2UxZm1WSDdTb2dHdm9Bbi1HOWRTZzJnQV84R21Ybi16OEc4eVJrdnliVTNnQmVRMGEyOVo?oc=5",
+   "summary": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027 Yahoo Finance",
+   "published": 1798138800,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798170667,
+   "id": "ff67bd1436ee3496",
+   "score": 0.834,
+   "words": [
+    "soar"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "b5a268edff6b12a8": {
+   "title": "‘Not Doing Much Damage’: Trump Downplays Reports of Nvidia Chips Powering Iranian Drones Used Against US Troops - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOF9ta3BCLXlpTkhxQWVLT2JSRUttSkZGUmNaeFQ5TUlnT1l0QXNobDVkUlJlcFJJV3IxVmlCZVo2SGc2U3lqZWRNaG91SEJxN29DWHMwOFU1alJJdEwxR0diWWF5TldSdUszRXJpOGtWTEVuajNyYUZGMWloSzFwdlYwdWtxYjNnNTlyYWtfVG5keXFFWkE?oc=5",
+   "summary": "‘Not Doing Much Damage’: Trump Downplays Reports of Nvidia Chips Powering Iranian Drones Used Against US Troops Yahoo Finance",
+   "published": 1798165140,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798170667,
+   "id": "b5a268edff6b12a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
