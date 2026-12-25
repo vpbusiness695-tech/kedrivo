@@ -1,60 +1,5 @@
 {
  "articles": {
-  "84676024eef57649": {
-   "title": "Gold falls below $3,600 as inflation fears, Fed rate hike expectations rise - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1g2M09UUFQ0T2paZWhERG1xTGZlUnBkUkJ2ZjJQdnA5QkFPRTk2ODRnMkpvdktOUGZLeU1Qb3FyT0dTVVBicHhrNFBIem1RblZjWUxKbTA0WkZ3SFpGRXAwazhrTUlkM1JTbE02WkpnVkluejZZLWMzV2hjTUJTN3N0Nnk5SUNPa0FKQ21FeFRUQ2didlBPNTZKMWVsODBfbGc?oc=5",
-   "summary": "Gold falls below $3,600 as inflation fears, Fed rate hike expectations rise Crypto Briefing",
-   "published": 1797984798,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797985285,
-   "id": "84676024eef57649",
-   "score": -0.874,
-   "words": [
-    "falls",
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "1289ea46e4500578": {
-   "title": "Cardinal Health (CAH) Overtook Nvidia in November. What Changed? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbG1JMnNkc3oyaGV5V2JHRU51ZUx5WnpYYUdoTDJVSy00SjZ3eFdjNHlOZDQyUEJ3NUZ5dTRNakxkTVgwbndxUkxrVE1PV1NfdmZEeFFBdFRTYU1UY1o3Y1J4cmJtWm5CeTEtVHo0dDZJSl96eUtveXJ4Z2c3X3NhR0FJYWE1X0ZUMjNBVWJVM0hIR0w3NEFzTE5hT3RjWGV5U0E?oc=5",
-   "summary": "Cardinal Health (CAH) Overtook Nvidia in November. What Changed? Yahoo Finance",
-   "published": 1797984780,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797985888,
-   "id": "1289ea46e4500578",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4cdd579a4b0a74bb": {
-   "title": "5 Non-Tech Stocks That Beat Nvidia Over the Last 5 Years - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd1pBSExJaGlCbkFGbHNfVFhldTVpZmJodThCaWJkYy1QdnBxVUlId3FSeVVoZGcxQ2IteGRDX1ozTU9zSWw2ZmdpQzREZXhaa3dyYzM1WENwTVdRY0M1YVZRMHQ4RHlYYVNDN291WmRqbVdNVl9fLUtuaGhKcXR1ZHlZeTdYNUVvV08yV1ZTTHk?oc=5",
-   "summary": "5 Non-Tech Stocks That Beat Nvidia Over the Last 5 Years Yahoo Finance",
-   "published": 1797985020,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797985888,
-   "id": "4cdd579a4b0a74bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2031527f4f63beb8": {
    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
@@ -588,25 +533,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "35fdb8689488f0e8": {
-   "title": "Interest rate hike could impact local real estate market - Ceres Courier",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVzdrV1pTLTdOSDFDcS1fVlNtUXdqRFFGMGxUNEVKczU1Zjhxai1UTlFmYXVaZ1d1WE96Y285aVBfMEhwSnN5aUhmVk9UQWRRZElHWnNvMXczQ0d4U0JIeFZDeldMQndILUxGLUt3WlF6TEFyV05uTVdPUlhmdXVPczNHbjlkNUV3LS02TS1ia0Y3RjlFV1N1b3FweGxEdw?oc=5",
-   "summary": "Interest rate hike could impact local real estate market Ceres Courier",
-   "published": 1797984900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797990065,
-   "id": "35fdb8689488f0e8",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "c66b349dbc0560f6": {
    "title": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGFIM0xQNThROHlHUklUYzJJa3U3VlhMWElXaW1fc0FucVRoVDlIeFNlMUJ4TDEtd3lmenRtbXo2Z09yMVl1OFFpaUhHUC1QY0c1TUplQk1Yck4yZlBHTEVxT1FjcUVQcWJxVVJkbW5ZdTA4RTFmUWQyWHVNMmx2RUM1bXV1VGwxVnhrSGUyWVViRGYxR2ZXbg?oc=5",
@@ -681,25 +607,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6ab701aa030f4c5": {
-   "title": "Adam Back: Could Bitcoin Attributed to Satoshi Move in 2027? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa09rUHd0T3VpeWVqRUFTVDkzTWRhbVowdWdBb2NzX2NsWVU1bGNIcURvWjZwU2dvS0ZBMF9pQlNkOElaeGtrSGlqSER4VEZMcFppRUp4OU9vYk51UW04aHcwUU5kSHBPb29ha0ZzY2tQTzRhWHIySzRNVDl3QjVhbDM5TS16Q3h3eGpNeXAwbjZZaG1iMUpqM0NWUmRZQQ?oc=5",
-   "summary": "Adam Back: Could Bitcoin Attributed to Satoshi Move in 2027? Koin Bülteni",
-   "published": 1797985026,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797990674,
-   "id": "e6ab701aa030f4c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -28562,23 +28469,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "17149c4298634279": {
-   "title": "Northeastern vs California - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOTFNbTRjSTJUZG5VWTZka21fbjJ6TzNiTVdKcmZIUXQ4LWZkQTdLWFcwNHYwVU9RSFFESTNDUXJkaU9FNG11UUNfbC13bVhHcHhyYVVOSmlvYl9Bblo5NFpUbkdLRzlVVGZ1bHZVU3VFT3kwYll3R3JMY0I4ZFI1SC1CRWZSaFMybDBpdW9RUWY2d3JhOFh2OVZ0UFU5Wi1ZNlhOQVBCRVE3aHRuVGxzdnIwUU5RZGtD?oc=5",
-   "summary": "Northeastern vs California Coinbase",
-   "published": 1797984820,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798068547,
-   "id": "17149c4298634279",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e7575ac24ee5395c": {
    "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
    "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
@@ -54450,6 +54340,23 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "437d1477ae41cd14": {
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+   "published": 1798144200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798158075,
+   "id": "437d1477ae41cd14",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
