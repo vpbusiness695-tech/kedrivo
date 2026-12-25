@@ -1,22 +1,5 @@
 {
  "articles": {
-  "c715b1912ebd460c": {
-   "title": "New York Fed president John Williams expects more rate hikes in 2027 as inflation stays high - Bushwick Daily",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFAwekgwTUFrenZkbVRCcGtNYW43TE1MakFfSUtVVmdpNXhGSHlVOGNQTWppVm9uQ3kyRzJiTERaTHM4YzZrOTBFUGV6NDFuZ19OeV9XS2xxdmNSZ2NLY2RFWklZSDMyOU02YnY3SFdfOGF6dHppcnVXaS02U2I2MUh2ZlVEeHJMdHlQVUJHVUpuUVVwbmhUbFlpQWtJUGhOMktEYnRDaVNNQ3QybjhrSGxIZDlkeGNQSU5PNWFKZE1Ydw?oc=5",
-   "summary": "New York Fed president John Williams expects more rate hikes in 2027 as inflation stays high Bushwick Daily",
-   "published": 1797993351,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797993688,
-   "id": "c715b1912ebd460c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "830886d1d4df6592": {
    "title": "Sacks Says Nvidia Drone Chips Fell Under Iran Embargo",
    "link": "https://thedefiant.io/frontier/regulation/sacks-says-nvidia-drone-chips-fell-under-iran-embargo",
@@ -29383,7 +29366,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "85b89cd9453175da": {
    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
@@ -30564,7 +30547,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8d25fd7f96e51b53": {
    "title": "Markets Decline on US Fed Rate Hike Fears, Inflation Concerns - Rediff Money",
@@ -34047,7 +34030,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b8dde1158e993ba": {
    "title": "Bithumb and Coinone to Delist INIT as Withdrawals Stay Frozen",
@@ -36212,7 +36195,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "79f3cdfa251ad2c1": {
    "title": "Trump says the Fed is a bigger problem than China in interest rates rant - The Independent",
@@ -38703,7 +38686,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cebaf64296cccf70": {
    "title": "5 Best Cash Management Accounts - NerdWallet",
@@ -39293,7 +39276,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fe68c9586166f66f": {
    "title": "Michael Burry Bets on Broadcom After Exiting Nvidia - Yahoo Finance",
@@ -48281,7 +48264,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a4706cb61ccea443": {
    "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
@@ -48548,7 +48531,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "08e108a68fadd56d": {
    "title": "Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike - Yahoo Finance",
@@ -48685,7 +48668,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "16dbfec95daec412": {
    "title": "Bitcoin, Dogecoin, JUST and Aster rose 4%–5% in 24 hours, while Bitcoin and Ethereum ETFs saw net outflows. - Pluang",
@@ -48746,7 +48729,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ad0d7ab62e4913b1": {
    "title": "Donald Trump’s company makes new Bitcoin move - Yahoo Finance Singapore",
@@ -50560,7 +50543,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "849adc41621569c9": {
    "title": "Ether Isn’t Another Bitcoin – You’re Betting on What People Pay to Use Ethereum - Money Crashers",
@@ -53856,7 +53839,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "9a420806dcf69758": {
    "title": "US CPI Falls In November As Gas Prices Tumble — Bullard Says Decision On January Fed Rate Hike A ‘Close Call’ - Stocktwits",
@@ -54486,6 +54469,82 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "4f8db15bffeea997": {
+   "title": "XRP Ledger vs Ethereum | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CaGZuTmdOdzVsa1NabHl5aTdDNmtiemRoU3JqU2ZtTkpqQk85WjVGd0hKTEtZQ0FTaVdEeEdoRWxsNjVrWENzMG04RGV6bGx2V3FnUGUwUG9zZUI4MVZSN1VmdVplRmZU?oc=5",
+   "summary": "XRP Ledger vs Ethereum | Blockworks Intel Blockworks",
+   "published": 1798158173,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798166488,
+   "id": "4f8db15bffeea997",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b83d6471673450e5": {
+   "title": "Good News For Nvidia Stock Investors - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLTNuTkw4bEdIRE5zdlNNeW8yR21rZm1JUEQ4clNIX0R3UnpTY1FsU1I3aHJyUVlNdW1jdENESnVIekVja0k5ZE1Zdlc1VWh0YkNZUnZjZmgtOENkejJnYmJKS01MNHZtSTdBbXJLN0xqSDl1V21ZYW9aWUN6RmRTaTRsaWVvOTJqVE5CN01QaXYwdUhZZzlqdFhqdjJNdw?oc=5",
+   "summary": "Good News For Nvidia Stock Investors Yahoo Finance",
+   "published": 1798112396,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798166488,
+   "id": "b83d6471673450e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8d83f789b068917f": {
+   "title": "Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00WjhFd0NJOWV4b3I5UmM5azh4S09ad0VKSFVRa1Vha3Myem8zWHJtU25meVN6NjRUNGxWSzAzcWk2T1JXV2YxVTNUVXYyWWZKaTNoWnBnRXR2aUJZcHBKYzV6S19aWnFJdU1lU216dWowNkItdGc?oc=5",
+   "summary": "Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable BigGo Finance",
+   "published": 1798166100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798166488,
+   "id": "8d83f789b068917f",
+   "score": 0.929,
+   "words": [
+    "rate cuts",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dea4a2b89a16aa69": {
+   "title": "FOREX-Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Devdiscourse",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVZydnBMWUJnaW00WVRzWlFCSGNreDdYVm5LbzBnUnNDZmNaUmxBZGV3VnZjdjJEcHQ3WjI2WThJWU9sUnZuQkM3OGVWZTE3WnUxcldJQTR0eFo2ZF9VWU1vVEIzRTREYlpKaFE2NkhIMjYyaVl1Qm5FZzhKZ3lwNFBRaG9MT3lfc20tYjNpX1p5NEJiWkdaQWNtRFQtaHNFbHYxTjNGZ0JnMFB6ZEd1cFVQNzBzYVl4QU0wS3dubi01TWFrTVhEUVprMkdhd9IB0wFBVV95cUxNVzR4QUMwWjdWTVgtcHJvNjB3U3VBV2J1RVc5QTlIVjgzZzZGQmNjbWd5TEs2MFVPejFfQ0txQnpkdkFkVGZrVUYzbFgxWDFWZVhNa042YzJDNjZDaTBTa1AtdnRidEMzYVBETExRMlpRS2h4UlZSTVRCaHBseVNZbWR6YVk5dnBTQ3F4YlhFZHJhZEU4TkFzc2pmQXJZdDVuSkI3RUNUVElsdVJwbmN4QXkyM2o0d2ZsVnVxTWlyTWtiNDZmMWlXQTNMTThNamJhYV9F?oc=5",
+   "summary": "FOREX-Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Devdiscourse",
+   "published": 1798138562,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798166488,
+   "id": "dea4a2b89a16aa69",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }
