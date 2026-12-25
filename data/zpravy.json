@@ -1,77 +1,5 @@
 {
  "articles": {
-  "0b94db75f3cb04da": {
-   "title": "Ethereum Rallies Stall Below $1,590 Three Times in Four Days - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQUtFWmN3OXpUejljZUJPRDNEOVd1VjR6eTRvZ0c2RTZSdmlmRGFwVnBvNUc1NHBZNjdBN1ZhcDc4dEJkR2R4dDFQMjNvSVJXdzUtM2pPSjRpeW5wcmVwZC1MRWtoLUc0UmdBeEJHODdMeE03aDlnZEJ2cll6LWc1OFZUb1dLWUxNZXhzMGRR?oc=5",
-   "summary": "Ethereum Rallies Stall Below $1,590 Three Times in Four Days PrimeXBT",
-   "published": 1798034543,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798035076,
-   "id": "0b94db75f3cb04da",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2e90e7f1899e67e7": {
-   "title": "China Proposes Extending Crypto Mining Restrictions to Hardware Supply Chain - Crypto Economy",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8waTNTcHBTZi1adTlHeWFQR05TeHJ1ME9PVExtRGtBc0EzOFN0N1UzSFJtbm9SWENrTUtHellRNzdiYzJMdFc1Sm5sdFFRT1NOem5ETjN5UFlWU3h2TzN4dkJIak1KM2VRTV9saE16MTRjd1N4Vlp6RmVPaEM?oc=5",
-   "summary": "China Proposes Extending Crypto Mining Restrictions to Hardware Supply Chain Crypto Economy",
-   "published": 1798034520,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798035076,
-   "id": "2e90e7f1899e67e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d426d589d0e6f33f": {
-   "title": "US Core PCE Inflation Holds at 3.4% in November as Fed Rate-Hike Bets Persist - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oTEdicGRva2NyUEFicnk3aWRzOGxrbDMwdFdGc0JqOEZBNERTdnJmMlAydzd5eWUxVUFjX3piZVg2cEhwNkFiMDcxblJmLURjenhZampJZEFGM2lJSEVpV08zVEU0Y2dna190NDNTZ3c0YWhfVkE?oc=5",
-   "summary": "US Core PCE Inflation Holds at 3.4% in November as Fed Rate-Hike Bets Persist BigGo Finance",
-   "published": 1798034700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798035076,
-   "id": "d426d589d0e6f33f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "52d5b36f5d925409": {
-   "title": "Markets Shrug Off US PCE and Canada GDP as Fed Hike and BoC Hold Bets Stand Firm - Action Forex",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUxJUFdtdmZJQzJFeVZtbTdNT1hWRFBNVlp4YWtEOWgxRFFkcExYbGZ1ZWlCOG5teXBhQnNkSERLUVFEbFFtSkdrYXlmb3k5ODBaSnpCUVJxazB3SG1Xaks5UjJUemVzclRIbHV3NFUyRTdPQkxNVUNxcDZBU2ZBalZibnFUcVREZEplR0RmVjY3clpQQnQ1Y1RNNlJQdVpZcHEzak5tVmlqb2x1Uy1xQ1ZNNTFyaUc1d2NkRjBzUWx3OFFBX29oQjJHNGJMTFJadFcxZEtzMHh1RGhqT0oySQ?oc=5",
-   "summary": "Markets Shrug Off US PCE and Canada GDP as Fed Hike and BoC Hold Bets Stand Firm Action Forex",
-   "published": 1798034941,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798035076,
-   "id": "52d5b36f5d925409",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "16a9f5edf474c54d": {
    "title": "Hyperliquid Fees Jump 51%. How Much Goes Back Into HYPE?",
    "link": "https://bitcoinist.com/hyperliquid-fees-hype-buybacks/",
@@ -193,43 +121,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "64067f88e4fd8162": {
-   "title": "Traders bet on further Fed rate hikes in 2027 - The Mighty 790 KFGO",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lRlotX21HZ3pTSm5wbENIZGtpcFZNUDVIZmo2dVJoNDZZZWZBQTl0a1JlcnBwNlVMbFF1bzYwYVlVTXloWmNJQkl4ZjlTcUE3cVRLYmZjZWNOVWtRNjJkYTJzbU16WG9zQXlXRXlpNTl2Sms4M1pHb1RYOE1UQ1k?oc=5",
-   "summary": "Traders bet on further Fed rate hikes in 2027 The Mighty 790 KFGO",
-   "published": 1798035041,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798036284,
-   "id": "64067f88e4fd8162",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "66c528cd51ea3b06": {
-   "title": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVhanZ1Sks4d3RzNWNuMmtaT216NHhmWTBYd3ZLMzY4UGFjZkd0dE5EellLX3c0UjVma1k2NW1mNXA5bThpYVkwOWRjcnlNSG1yelEtcWhlLVBxdTIxWmV0SkstQ0hlSGhiZGtiYzZvZHY5U3pYMFY2aEhKSDZiSk5SOHFodDJsRHhzS3UwcWw5bXFFUGt1Z3ZEbFhGR1JNX3RyYQ?oc=5",
-   "summary": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact FXStreet",
-   "published": 1798035055,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798036284,
-   "id": "66c528cd51ea3b06",
-   "score": -0.947,
-   "words": [
-    "rate hike",
-    "slides"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "33a0f20d2ee51c02": {
    "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus - Invezz",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORnkzYjB3VUNWNEw2QWE4eElJbmdZVnZ0WUduWmZWWWtMUmtVeGxoazlnTHlmT21rZlN5dHMzUlJERmR4Q0U4WUY2WVpKSTdhS3VJS2hIOFprd25ZZE96ZkE5V01ERzcyRXo2NFVjelpWeTRDN0RITlZ0V05Hd1pMQ2YwQ0RRa2EzWjE4VW92X3VnakZ2cVNQUW45WnlTQkdvUGVRalB3ckFsa2xXVEZieA?oc=5",
@@ -265,42 +156,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "63a0096291bd3332": {
-   "title": "November PCE Lands Before Christmas: What the Number Means for a January Fed Hike - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iUHNuQXhSUmQ0T3Y3LV9JODdaX1VSTXFUTHBNWGV1OU1heURlcENPaDdNRnlDaVpWZndCRGprUEk0V0V0UDhfdW9hWmtFQVhuY1RuYXU2b1hTRkNCZkxxMVNSR2IxUQ?oc=5",
-   "summary": "November PCE Lands Before Christmas: What the Number Means for a January Fed Hike FinanceFeeds",
-   "published": 1798034978,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798036284,
-   "id": "63a0096291bd3332",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "de0cbfa08e3f9a0b": {
-   "title": "Bitcoin Slips Below $47,000 as Sticky November PCE Inflation Keeps Fed on Rate-Hike Track - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XdkxKSkVqbEtSZlJwOExlM3lTRnl0SHZ4YzRvNFNkZ0pSaUhvZVNfTXdqVjNiMkdDMm9tWFYtNExEVUZaXy0xX2N5TjRMeFp0OHNHbW1XVFZzWFI1NkRBZ3JfcTV5R3R4cjFnM2ZNQ2pVNlhvUGc?oc=5",
-   "summary": "Bitcoin Slips Below $47,000 as Sticky November PCE Inflation Keeps Fed on Rate-Hike Track BigGo Finance",
-   "published": 1798034700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798036284,
-   "id": "de0cbfa08e3f9a0b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -429,23 +284,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0e6b2454069e14ca": {
-   "title": "Latest PCE data show inflation still 'far above target' as 2026 draws to a close - InvestmentNews",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbWNGNWROLVljeVFtLXQtRXh5MFBfcm05d2xULWRCbUxra3JqQmE3ZzNRYm9hdEdqeWliYUt3Y2NGQzc1WElVaXFQcE92Sk9wdGo4VnlqX1pJMkJMLVBTVTNHbzhOTHpkVUQ5cEh5LXZMbzNUaXZoMGtrbFVXb1g2WS1yTC1QQ2FNN21TeFYyZjVSbTRLdkdLYTY1d3ZsNEcwZkc4SXVtRk51VDlaNUpXRkx2OXZTY0t3?oc=5",
-   "summary": "Latest PCE data show inflation still 'far above target' as 2026 draws to a close InvestmentNews",
-   "published": 1798035031,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798036875,
-   "id": "0e6b2454069e14ca",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -1122,25 +960,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e1158daef523f489": {
-   "title": "Bitcoin (BTC) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOenFScTB5ZHVhQWRQdnp4bzlRUldYX1hwUG1sTU9tTFJGRTNHbGhYV19MbWJKbHVOUHJEREJCaE9lOFBWNUcxWFJSMnBwakYxYUtydXNsZC13bEF0c0EwTUhhLVMwNGJBZU80amNFelNRTldWNXpqRDlCM09GbHdDU0FHUzZ1YjlaZmhXRi1CRFRZTVlhWk1uYXVxVWkxQlhrVnk2MlAzMFE5OWpxb2Y1RTRtbmc5ZlpndEdoc2hNVnRMNDZ6ZDFLYTBlOE55dnVPUWUwbVRjU3NvT0FVenlYSlk3S3lLSENQbHZzemNiVE5sRm1ualpJaDltcE5ya2VZcDExaVYzSl9FOEVudGt1dERyTnlYRG9NU1Zyb0lB?oc=5",
-   "summary": "Bitcoin (BTC) Price Today | Quotes & News Moomoo",
-   "published": 1798034882,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798038675,
-   "id": "e1158daef523f489",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "8bea52379cced8e5": {
    "title": "Can Bitcoin price reclaim $50,000 as US core inflation hits a three-year high? - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OOU9CWFhFZGVza2xBX1BscFBJMFpmMXFVZnVFVzNGTTZZYzBmVnFHaUhvUU1IV1hObWZGVnFYYnNiNGJpNlBhSVZGbFZyZ0p1elRQazZTemU0cVpZUGFqbHl2aE84bHVPanc?oc=5",
@@ -1349,23 +1168,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a12d532546475b5d": {
-   "title": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target - WTOP News",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOajNOMF9pX3VOTUljdW9ucUo4N3F6eGl3YnZMdG4wYjF4alpfdVpJMWk4MVB1a2Y5VGRpQzRjSkNyZlBIYTluYlZlNlBYQk4zWnhTRGNrTHpiZ2FIeFMxamVKS09YVjRGUlQ3azY5b0xMd1hIQkZwUGNzZ3ExaHFmcWpwcGpEenV0YWp4QU0tekJ4Wlp2ZVZZVGN2cTUtbk5wSnNpMzJ6blpRalZmNW1tUjFrYmJjNTM5RzdkUmhvaVREbFhnTkl1ajZMYXNoWUl1dkgxdU05R2FMYV9kdHR1WS1EUm4?oc=5",
-   "summary": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target WTOP News",
-   "published": 1798034868,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798038675,
-   "id": "a12d532546475b5d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "6c98cb71e4909359": {
    "title": "Japanese Yen's 162 ceiling has turned back the US Dollar twice in a week - FXStreet",
@@ -3361,23 +3163,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "87d28fac53ddb472": {
-   "title": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target - Spectrum News",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdmRIR1Axc0FoZ1FqZFpUaWxPVHNBUHUyMVZwLTEyUXFjUmRUSk5Kd0JLSVhvVXU3ei1yam0wb3VwVkI4OWtYYUIwRHdXNnVoZzhVZEZRaTZadU5ucjItT3Bnc0w3WVRmaWRFWllQTy1lX1RlSWZzZ1FTWVZORGdWUkRxc05VY25MTHJTMXNHY28wS0NLYW1OYlZqOU1Ta2RWd0pDa1AxSmFNdzc2WUpnbEF4cjBfdDUxV3pkNzhQQ2x5RmQ5cURF?oc=5",
-   "summary": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target Spectrum News",
-   "published": 1798034700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798042868,
-   "id": "87d28fac53ddb472",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "48e981cdd5a7c424": {
    "title": "New-Home Sales Plunge to 4-Year Low as Rates Freeze Out Buyers - Realtor.com",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc2tjLVRrNkJLaTNTX21nQXFuaEVkQWQyd2pLNXoxVmFoSjB1RG5GWTlINTRkNUtDVEtJd01PYTg1X1VPWnhvQVlPRkNYdWlWMTNuR09sc21mSVN5ci03OWF2UXpXZUlPaEh3dF84MC1zVnpyN2VJVTJCOFBCU0YxQnRtS1FocDZKdlVuNA?oc=5",
@@ -3866,23 +3651,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "412bf9edb5c43a81": {
-   "title": "U.S. Core Inflation Hits 3-Year High: Did November Data Beat Expectations? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0Roc1Vra24wWXh1WVlRX2lBallKc3BxaWdidUJnYXl0bnc5c3lOQWxZWWRtVTc4UHI2SURrb255bTRZeS0wSzNLMzJfRUUwRTJTUGhDVTJxSGN0NEg3TkczRVNhZEpuTnlRam05aDliUHJyZkk5VkdCWmFPOHVjaE92ZEZXUHBmMDVqY0p3VzcwUWRoRnZyOG85cGhzSzFLTjJ1bzE0ZnpOWkFPenZB?oc=5",
-   "summary": "U.S. Core Inflation Hits 3-Year High: Did November Data Beat Expectations? Koin Bülteni",
-   "published": 1798034555,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798044061,
-   "id": "412bf9edb5c43a81",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "10ff7d3f9251b9ad": {
    "title": "Zelensky signs Ukraine crypto tax law: 18% on gains from July 2027 - Cryptonews",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1USnJTaE9Dc05CcGt1bmNiUElSUmhSdV8xakNKYmVBMWVPSVdLV19qREViX3VSZzhJQlVYVHgtZXB3dFA4YkFhWG5QVzR5WVJqblpNcmNRcVFBX3ZJazkwMTQ4WVhjam94R1FaaG9KQThuelNm?oc=5",
@@ -4367,25 +4135,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "63d515c64ea40930": {
-   "title": "XRP Ledger Becomes Fifth-Largest Blockchain by Total RWAs - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXFwUHJVbnJ4NHVMQzhkb2RkWGNNSnY0NWF0eTl1eERyNVdHT015cVdBenk5MngzZWVnekZKVTlpc2VBdEhmQWpremo4azZhSC13TEUxT1cxdVVGSVNoMUMtZWd6bVNLY0RRclFUdUdHRXYwMDJ0amtILUJYZ2VicEVxT19qT1liaGJEU1BnZ0JSR2Zacm9LSW0zZEpsay1nTE1VMFF2b0IwNU1ONk1Uem5hdGRwUQ?oc=5",
-   "summary": "XRP Ledger Becomes Fifth-Largest Blockchain by Total RWAs TradingView",
-   "published": 1798034686,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798045300,
-   "id": "63d515c64ea40930",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "06d297192fb223a1": {
    "title": "China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain - BeInCrypto",
@@ -8303,23 +8052,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b813fd3979e819ea": {
-   "title": "History Says Fed Rate Hikes End Booms. Will 2027 End the AI Boom? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2ZEU1VnblZ2RnVKV1RaUEpmajdRZEN3VWkyZlFMeWlTYV8zMVFWd3JOZFNsSDJKTEJYV0docnhuWGlvb0R0TUtaelgtdWlKX19ac3h2QjFLNmxLWnpXVXRQOERndGZGdmZZRU5telR1RURkWndYNUxKQUV1eG9nU1NWa1JxbWp2V3B0TTNEemRveC1SXzRkZTJMYVZkZWZTc2ZuMjRJN3JwMWptUXBkb3FkekMwczJMNC1sR3NPTjhITUEyWlphSG5pQkM0RV8xWk5mVWl1V2ZoQQ?oc=5",
-   "summary": "History Says Fed Rate Hikes End Booms. Will 2027 End the AI Boom? The Globe and Mail",
-   "published": 1798034765,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798056673,
-   "id": "b813fd3979e819ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -29417,7 +29149,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0a4f02cbe6d4e213": {
    "title": "Crypto News Today: Bitcoin Nears $50K, UAE Investors Exit WLFI - CoinMarketCap",
@@ -30384,7 +30116,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "bd25c532bf4f3d89": {
    "title": "Litecoin price Today at 11:15 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -34051,7 +33783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "bdbcce8b34f06a50": {
    "title": "Bitcoin Kiyosaki sold for $2.25 million is now worth about $1.24 million - PrimeXBT",
@@ -34419,7 +34151,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "82219c87734ae5a9": {
    "title": "1 ETH to USDC - Ethereum to USD Coin Live Exchange Rate - Bleap",
@@ -35936,7 +35668,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "5bd47aa8ba8ea974": {
    "title": "Prediction: What Could 10,000 Cardano (ADA) or 20 Solana (SOL) Be Worth in 2030? - 24/7 Wall St.",
@@ -36300,7 +36032,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "55a8e3e80c345167": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -38684,7 +38416,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "7f7e7ffc98a877ad": {
    "title": "Bitcoin is about to close its third consecutive red 6-month candle for the first time in 11 years... The last time this happened, $Bitcoin (BTC.CC)$ rallied over 11,500% in just 2.5 years. - Moomoo",
@@ -38818,7 +38550,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "1dfa5abe22f5a7d1": {
    "title": "ETH price range on Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -39349,7 +39081,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "22219d05fed97341": {
    "title": "Bitcoin ETFs Reverse Course With Fresh Inflows: Is BTC Finally Finding Support? - CryptoRank",
@@ -40086,7 +39818,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "c99fb8f1d53cad09": {
    "title": "XRP Ledger clears quantum-safe upgrade tests – What’s ahead? - AMBCrypto",
@@ -40445,7 +40177,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "cbc6c1fed4f229d4": {
    "title": "XRP and Solana spot ETFs drew net inflows of $4... - Pluang",
@@ -40626,7 +40358,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "dddebc59577b1064": {
    "title": "1 FCR to BNB - Federal Crypto Reserve to Binance Coin Live Exchange Rate - Bleap",
@@ -41507,7 +41239,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "1a18cd86597d31a5": {
    "title": "1 FCR to XRP - Federal Crypto Reserve to Ripple Live Exchange Rate - Bleap",
@@ -41944,7 +41676,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "aef61746b24d38f6": {
    "title": "Bitcoin nears $50k as crypto extends Christmas rebound - Investing.com",
@@ -42303,7 +42035,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "e22d5bfc432184e2": {
    "title": "Why Is Bitcoin Going Up? ETF Inflows and 3.6% Rebound - Bitcoin Foundation",
@@ -42484,7 +42216,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT to USD Price, Chart & Market Data - Binance",
@@ -42939,7 +42671,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "a5b71c25d4558670": {
    "title": "Trust Wallet Token TWT - Blockworks",
@@ -42992,7 +42724,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "ac898cab74193e2f": {
    "title": "US China Trade Truce Extension 2026: Deadline Shifts to July 10, 2027 - CoinGabbar",
@@ -43750,7 +43482,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "1a44290458bc1c1b": {
    "title": "XRP Ledger post-quantum signatures are targeted... - Pluang",
@@ -44584,7 +44316,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "df9209f20711d8bc": {
    "title": "XRP price at Dec 25, 2026 at 5am EST Crypto Prediction Market - Robinhood",
@@ -44603,7 +44335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "f6676a72191a27ce": {
    "title": "iShares MSCI Brazil ETF Tokenized bStocks Price Today | Live EWZB Price, Chart & Market Data - Binance",
@@ -44935,7 +44667,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "1c633c8f5aa850df": {
    "title": "Ethereum price on 25 Dec at 1:20 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -44992,7 +44724,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "58a8b49fbb8d6fe4": {
    "title": "Quantum computing and your bitcoin: which coins have an exposed public key - Arkham",
@@ -45242,7 +44974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e0cbda8982d06b1b": {
    "title": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -45261,7 +44993,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ed6a819476fa2514": {
    "title": "1 BURNBALL to BNB - Burnball to Binance Coin Live Exchange Rate - Bleap",
@@ -45371,7 +45103,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "9828d87c6ad7b14f": {
    "title": "ShadowsClaw Price (SAC/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -45647,7 +45379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "37d6a44870c2afd7": {
    "title": "What Would XRP Be Worth If It Had Bitcoin's Market Cap? - Coinpaper",
@@ -46468,7 +46200,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "3826f6b2eae924ea": {
    "title": "Key facts: Bitcoin Strategy bought 1,500 BTC; Sberbank trades; Gemini moved 99.87% - TradingView",
@@ -46566,7 +46298,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "b556ceee4a0844c7": {
    "title": "Bitcoin spot ETFs log $282 million in net inflows on Christmas Eve - Cryptonews.net",
@@ -46644,7 +46376,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "60a377b307e4748e": {
    "title": "XRP Spot Traders Go Quiet on Binance: Last Time, Price Moved Sideways for a Year - Cryptonews.net",
@@ -46720,7 +46452,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "a55cfeae357022fd": {
    "title": "MEXC GEN Listing Today: Trading Begins on December 25 - CoinGabbar",
@@ -48321,7 +48053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 20
   },
   "b81bff85cc37e657": {
    "title": "Two Crypto Exchanges Announce Delisting Decisions Affecting Eight Altcoins - Kriptofoni",
@@ -49033,7 +48765,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "460f261e5a91791a": {
    "title": "Dough Price, DOUGH Price, Live Charts, and Marketcap - Coinbase Argentina - Coinbase",
@@ -49333,7 +49065,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "89280eabbe8b63c7": {
    "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 - The Globe and Mail",
@@ -49397,6 +49129,319 @@
    "kind": "trhy",
    "first_seen": 1798207292,
    "id": "3271ebba9712b976"
+  },
+  "f6d267c7dd09bab6": {
+   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+   "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+   "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
+   "published": 1798207263,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "f6d267c7dd09bab6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5cfbdeb23f517536": {
+   "title": "Take a $50 Shot at a Full Bitcoin Block Reward From Your Desk - Entrepreneur",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUlNJVHFFaFJGWm44M21fOWFRMGgwMlo0c2JyVTJUUEVtbVJqZ2p5Q3NhR0pLc1VmeUdzZ3JsbElSNkRCLVBESmNPSlREanRrQzExYUNzcVRYTHBEcENPRnMtREJ4MENtZGhZMEV6TXdnTFBRRnhMWG1Vc2t5bGIweU9QS05IZjllaUkyNHJ3ckJQamNERjFRRTdpRnRnT1JVM0FpRTFPb3ZPY0ND?oc=5",
+   "summary": "Take a $50 Shot at a Full Bitcoin Block Reward From Your Desk Entrepreneur",
+   "published": 1798207200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "5cfbdeb23f517536",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "617ec64673c0e84c": {
+   "title": "If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Wou - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbEtwcFg4SjBRMUROanNZNi1XRmdqT096bWRQZGlybFhCV3RvYlBUcno0M3ZOYTFQV0tlSk56WWluZF9VdkpBb0FBTkdtbUZMWGZ5RFUxU3Jfa3RUSkRXaXUtMy1IVmp6U0tXWFhMUThYSzVyYnFzd3Qxc3BvSnVoTENUeTNwTFVUZkxkTUdtcExuMzZjVDNSbXRFWU9HTndGampQY2ZSbUYtSXNoQzFvUzZpczNvU2M2OFBPWFhId0Z6OVd6REVvQVlmdkJLdkc1c0dGUGs3TFNxMmFjODVISUx2V2hac2RYZE5pX2ZhSlNzYmlEbkhXOGtQWFJFaVVsWmc?oc=5",
+   "summary": "If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Wou Benzinga",
+   "published": 1798207205,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "617ec64673c0e84c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "873748d017b62260": {
+   "title": "Bitcoin miners face a revenue gap at the 2028 halving, long before Saylor’s 2140 scenario - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEZTVlJJUWxxQW5uQkZ2eWlhOE5GMVpuQ3RSTFhrdFVFc2VnY3dFVzNFdWxwWk9janZOb3BzQ2g2OEFCeTV4MGxJTTVWWkR3QWh4RnZIUm1RUXBJYkNzOHd1d1lydFlDN0doUl9Mb0tILTRFazNtLXZpdXkzODBMOVdFaS1PRzFxS0JSdGxPSFpyalBJUGVNTmZUdTVIVXlLUzRQNWRMb0MzZzg?oc=5",
+   "summary": "Bitcoin miners face a revenue gap at the 2028 halving, long before Saylor’s 2140 scenario PrimeXBT",
+   "published": 1798207315,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "873748d017b62260",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16e2843136cfbcff": {
+   "title": "ETH price range on Dec 25, 2026 at 8am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU2VXQ2NpTmhwRDNmaTloME9HOUVtMVhaY1dZdm1xSUhoMnY1a2txdS1UUzl1LTFnX1NsVDEyeE5WYk5Ud2lKQ0haYkdvZHBpTkJ4WVBOdUJJb3JhMTR1VkhSZGtSaXVxOVBlT01tRUYzcTh0X1BqWlZMSlZzRGswcnBwYS0zdFlCSFZLOFlma2MydWJ5WVI3REpkZWNackxpcWRJS3JyeFFnbUZVemZralE1WXlFZw?oc=5",
+   "summary": "ETH price range on Dec 25, 2026 at 8am EST Prediction Market Robinhood",
+   "published": 1798200191,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "16e2843136cfbcff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 20
+  },
+  "7e309871f4e23bbd": {
+   "title": "Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmYyeThscmR4MndLcmR6eEJFSmNfak54SExsVk9PWmN2eXg3bGdXeDJCSnV2SERkWnZLdnhIWmw4LUFSeXFiYjdNMk05VEdUN2VoMEctV3V3WmVXR2puV3dRaV9LWFdVLVg0N1FxZm5UVm85cVF3VDhoUmt1SGF2b0Rxa0E5amk3b3dHSV96X1lCUlJ5d19DbzNNc0kxSm1fa1Rzcl9KRXdjc3c?oc=5",
+   "summary": "Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan PrimeXBT",
+   "published": 1798207316,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "7e309871f4e23bbd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1e21bda8680c0099": {
+   "title": "Enish will close its Solana treasury business a... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdzJsYmM5TU40TF9xcHNmeVZTakVZc2xRVnBzLTIta1B0NHhFLTlfbzMyWHB6OW9pd1ZZODh1X3NFSlFFSmloQWpXckY2YlhlOGNIUlZIalVnLXltdDl1VEY2Sk5BUUYtS0RLNzdmVWpHN2lMUllSUTRDR1hNOEM1SkZYWXlaYjhrYmRGMHpRV3pjcHdaXy1kbnhGWFNWbmo0TEE?oc=5",
+   "summary": "Enish will close its Solana treasury business a... Pluang",
+   "published": 1798207562,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "1e21bda8680c0099",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a092478f4c13ab2": {
+   "title": "XRP price at Dec 25, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQam56eENnWUpPQXFPM00wV3dwSkFnaHRvak5FOWNqYUh0T0lJMnlvak9LOXRQUVZPNkJyX1dKR01mck1mTUpwS3pLVm1FdGtCM3c2NXd2V0h1Wi1jRnl1TlRzbTRyNEFVSTZpWEJYQzJmREw3VGlTLWxhOVZKTGVOWkt4WXlmMUpGcFhqQnpDeXg3T1hxZVFJRWVIaWp5b1RRNTBlMVFPdXpIeENSOUNF?oc=5",
+   "summary": "XRP price at Dec 25, 2026 at 10am EST Crypto Prediction Market Robinhood",
+   "published": 1798207417,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "7a092478f4c13ab2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 20
+  },
+  "27eed1a4da39ad5e": {
+   "title": "Axe Compute Tokenized bStocks Price (AGPUB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83Z0oxWGl3NEtZcUpoYXhYZm1xclpLQ3kwbzJGX1BFY3pNWHhNVjN1SmpKOThpY2taZ2pON3BNNGc1MTNNOUQ1dUF2MUlPMnVDRWhKN2MtZ2hwREdkeWlKSjNqdkM3MUdsMjNvWEVHQQ?oc=5",
+   "summary": "Axe Compute Tokenized bStocks Price (AGPUB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798196880,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "27eed1a4da39ad5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "677c5c637e983713": {
+   "title": "Naira Appreciates to N1,397/$1 in Christmas Eve Trading - Business Post Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSk5ZMDkxM1BjbXZfWEdZekhKVkd2dmYxMGlhUEIwaXVQZGMyaVNHdzMxV1ZCWjN6cmpWS3VwYTJhelctX0lXVGdxTlM2X29ucW9hVEFzXzY0WEliM29GR2ZVdEZEZzlWSzJRa3otVVB2cnpEYndkQmo4dDU5ZWVYS29lazVJRU5DZ0ROSnpQcw?oc=5",
+   "summary": "Naira Appreciates to N1,397/$1 in Christmas Eve Trading Business Post Nigeria",
+   "published": 1798207748,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "677c5c637e983713",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8cb25b8123b8c6c1": {
+   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTZCQVB5d2hacXhFdWxBRE1Nel9GUV9hamZxQThsYWNyZUluUzAyMW9WQlN3SzRpQzZzVmxueTl0V1VITW1HdUlCcEZGbnFmZ3lXWDlzajRvTkNqM1p3T2V0MURObW1PX0JYb1RSX2cxNFp2cFRDWHdYYXlNQktuZ25n?oc=5",
+   "summary": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder Decrypt",
+   "published": 1798207263,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "8cb25b8123b8c6c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0a9ec9020d0a0fb7": {
+   "title": "Convert 100 USD (United States Dollar) to LTC (Litecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MNklrWlNtVjBuSzlybHBUYnRsQ1o5amN5X2dneHpUZjU3Q3N1a2xfaE14dTQ5NGd0T3pPNkgzVkVWTkZ5TDl6cHFHaHdaWFYxakJfaGFJSWRHN1Bj?oc=5",
+   "summary": "Convert 100 USD (United States Dollar) to LTC (Litecoin) Bybit",
+   "published": 1798156800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798207872,
+   "id": "0a9ec9020d0a0fb7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b2d43a865b1bf6da": {
+   "title": "SBI and FPT Weigh 49% of Vietnam Crypto Exchange VIXEX - CoinLaw",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTLXZxSnpDRlhLeWZwZXp3SkNpajFxaklncDRxU0FRcnRfcUVUTndsWGhtbGtleDZyXzF0Z3FDbGU1ZnZfUXJnSW1KWTVkbVBQUGszblNqd2dCQTVYVUxB?oc=5",
+   "summary": "SBI and FPT Weigh 49% of Vietnam Crypto Exchange VIXEX CoinLaw",
+   "published": 1798207335,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798207872,
+   "id": "b2d43a865b1bf6da",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7982029a43c50079": {
+   "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVBhUEQzUExMWjhnR2MzcUpxVGVrcjlkVWZSZ01hUTZHS0FxMF9YeFFKWHhwOGd4Y3FLbVJmRHdRMHBUUEhMcWNQdl9mTXpkcEgtOTJSOEFFVk9WVDAxZHN4aDJ4ZWQ4bGQtR2UySmNKbjFZaVNOTkQ1SmVTTHRTcXI2d0c1RVdEU2J2cy1QVWV5MWJFal85cjFQbnlMWVE1Rl9neWtVSWRyaldYSDBDOFp6aFVabU1ZVEFKS0VrVE41YXo2MzBKZUZvNEtQeFNWUjhr?oc=5",
+   "summary": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. The Motley Fool",
+   "published": 1798207202,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798207872,
+   "id": "7982029a43c50079",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d6b9a02ba89b012": {
+   "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQnNVaTZPWFJ4SmRXbUJJOUlqVld6RF9HTkRpNmtYZHlnZlV3NFhoWkc2andLeVZrdWhuWUs2R3lPclNzSGd4aXU3LXBSc0VGRlliZEpubXRIaGVKemhBSUxvbmlDcVZtM1JNdUkydWdWMEd0N2w0Y2E4Sk5laGZqQQ?oc=5",
+   "summary": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market AOL.com",
+   "published": 1798206738,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798207872,
+   "id": "6d6b9a02ba89b012",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c64e8f871d4b2bc0": {
+   "title": "Gold trades 33% below its 2026 record as Fed rate hikes weigh - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSk1IbUJTczZua0pSdjhweV9HVTZ6SDRLcG82bXZQOWtkVHJQWFJLVWlDRmh1d0dNM3NBbzh6b0RHZXVtZFRZMlRiRGxoZmcxMEVHRnNVNHpyb3hCQUZLRlNLUWgxZFdYUUdSblc5UDFKcFItTTVEcnBUMVJNWnVCNEpxVkU2UGx2SmNrR2JlUjI?oc=5",
+   "summary": "Gold trades 33% below its 2026 record as Fed rate hikes weigh PrimeXBT",
+   "published": 1798207317,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798207872,
+   "id": "c64e8f871d4b2bc0",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d17825bdef33b0cc": {
+   "title": "Silver, gold prices dip in India as markets expect further Fed rate hikes - FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzFDNTNBcnVkWUxBRS1iZldOYmxfbFpWSTFYSlNBLTlQbXNBQWZlYTdENGxURXN3NURvQUJ6dVN5ZjRKM0t2dnE1QmYyV2ZmSkkyQzlhMVQ2bFBPczFoenNtV0ZfS3RfUlZPekZ0aDQtd1V4WUVwRjFSaTVzRmstNmVGaU5KendtbVl4LXgwNTBra1FTdU4xdTJocTBNT1c1?oc=5",
+   "summary": "Silver, gold prices dip in India as markets expect further Fed rate hikes FlipItMoney",
+   "published": 1798207400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798207872,
+   "id": "d17825bdef33b0cc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
