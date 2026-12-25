@@ -16,15 +16,15 @@
    "risk_usd": 36.12,
    "notional": 3093.33,
    "entry_ts": 1798236671,
-   "checked": 1798240267,
+   "checked": 1798240871,
    "reason": "„1 FCR to BNB - Federal Crypto Reserve to Binance Coin Live Exchange Rate - Bleap“; sentiment DOGE −0,04 (5 zpráv za 24 h); trend: cena 0,0505 $ nad 50h průměrem 0,0502 $; RSI 14: 57",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.19,
-   "last_price": 0.05042,
+   "unrealized": -7.87,
+   "last_price": 0.05036,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -8380,6 +8380,10 @@
   [
    1798236671,
    1801.59
+  ],
+  [
+   1798240871,
+   1797.91
   ]
  ],
  "next_id": 107,
