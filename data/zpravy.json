@@ -1,26 +1,5 @@
 {
  "articles": {
-  "516a4238d92c1004": {
-   "title": "'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlRka3dYbVJEVHRTbWN0cEhFRXZDdmczTTVFQndmT21sYzBuTkpOZ1kwLWlGYTVRUmQ0R0Q0Wkoxa2R0aVFxaEQzUURYYjFhOGI4NWVaekRldHFkN184SFRvLVdORE5PWDVNbERMS1diWFNGMXJUbHNiaTNZOHJMMExIaEIxeG16cVlFWnptYTNUSnI0UE9MM05seGtfOE5SRWw1azJwekk3c0E0RmpkSHhSeDlWWVBseE42MG1LdVluYVh5SVBaU0VKLXIxams?oc=5",
-   "summary": "'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack Benzinga",
-   "published": 1797997116,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797997869,
-   "id": "516a4238d92c1004",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0af7cb7b0db9157f": {
    "title": "Dogecoin price prediction — 6% weekly rally, but is a bull trap ahead? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQakhHR3ZiVjJsNXpKN2o0b01MS3Qzay1jS3ZRNEJjRjhWTGlsVFZuM0ZYeEhxLVZSNXQ5SGpUV3hZR1lsUFNNQ0x6bmVuM0JLYlNCR1FRRkpKc00?oc=5",
@@ -37,44 +16,6 @@
    "coins": [
     "DOGE"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe69c5c6fef400f1": {
-   "title": "EMURGO and Yoroi exit Cardano governance roles - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOFNzcGQyZFZHS0hBSy02TzRBT3dBVEJma0p6eVVsUzNXM3BDLXNlRkR4NFpqR25feTlic2VEZmxLVTltWFgwekpTX3dncmlOLWw5R2NSdnVrVnVlMDZCTFFyQlZHOWxSeEw4R1F3NzhFalpsNkxyNU1iNUhLcVEzUEVR?oc=5",
-   "summary": "EMURGO and Yoroi exit Cardano governance roles grafa.com",
-   "published": 1797997072,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797997869,
-   "id": "fe69c5c6fef400f1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "305e7602ccc4d826": {
-   "title": "Altcoin spot ETFs: HYPE and NEAR draw inflows as others see no flows - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YZG56bllYZF9oTVdTeXQ2bDI5U0Z4T1dncXVYZjQ1ejNXbGMxZWsxbGdaU3dRQ1kweG5yeUNEM2Y0X1dhaGhkcHFuTVJINlpqOTZjdW1Jemp2dw?oc=5",
-   "summary": "Altcoin spot ETFs: HYPE and NEAR draw inflows as others see no flows www.tokenpost.com",
-   "published": 1797997260,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1797997869,
-   "id": "305e7602ccc4d826",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -279,27 +220,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4899127868eca264": {
-   "title": "On the Chain: Bitcoin surges past US$49,000 as traders brace for US$10 billion Christmas expiry - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVXFfYmlxNEVHd0Nqd2EwWUZKd2REaHdnbFNONEdrYkVid010OG1vSVJvQ3BBSjczaDFqanVxejBGbVlZc3JpUHcyMndrNzNwdG8weTFoME9jbWJxdk5saThuSjhmZFlRVFZYUGJpQzNqb1Q2ZmtqY3FES1djRmxBN0hncw?oc=5",
-   "summary": "On the Chain: Bitcoin surges past US$49,000 as traders brace for US$10 billion Christmas expiry Yahoo Finance Australia",
-   "published": 1797997200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798000286,
-   "id": "4899127868eca264",
-   "score": 0.834,
-   "words": [
-    "surges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -5096,23 +5016,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b473fe3228e22d1d": {
-   "title": "META_TITLE_QUOTE - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wMjJkeEROdWt1RUR0bnVxWVJfanozRzZ0MndJSThhY01Qb0czR1BKZ1BqVXBTYlVyaC01MjRLcF9rVWYzeXd5dk1VUC1WcGNiZDlj?oc=5",
-   "summary": "META_TITLE_QUOTE Yahoo Finance",
-   "published": 1797997141,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798019470,
-   "id": "b473fe3228e22d1d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "655d1250f7769eb6": {
    "title": "General Gordon James Bought $3,5 Million in SOL: What Else Did Whales Accumulate? - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMnJuOVVtUWZBSlNtTjdudVYwNUNtV1hqSUNFbEFtMTFxMnZOOXI5SlFwbTlmempqQnU0RUlNOFhYSU8wVjZfSHRxa0lTSVNhaVJJVU5QMnFhUnlMQ3pMeGlPbE1lQmMteVRIMnY5SHZtU21jc19rTVczRkctWGZsdTZHVndFOEJEbVVWNVJOYm5HSVpHWlBGT2FEbE1JOUN1UkRxeEJJV1BfNXNGd0xWSTJQMi1tbjA?oc=5",
@@ -5462,26 +5365,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "668fecbff1e6a58b": {
-   "title": "Pushpendra Singh: India crypto tax rule taxes gains despite losses - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUUIyX3VmQ2VGdmNMcWp1cF9FVjZiNDZ2TktDem9DQWVGQklpR1pLZmZ6X2hKUjZEUXVWSmFOM1hDSnd0LW13VXVQYVpsdGx6S0FGZ2llQVZGSTgxSDM5LXREMkFzWDlGN0xEM19VR3dXck5icDBSNl9faHFmUUlfdWZ5bDllZw?oc=5",
-   "summary": "Pushpendra Singh: India crypto tax rule taxes gains despite losses Traders Union",
-   "published": 1797997037,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798020666,
-   "id": "668fecbff1e6a58b",
-   "score": 0.075,
-   "words": [
-    "gains",
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2fd1c6c330196cac": {
    "title": "Nvidia Stock Is Doing Something for Only the 7th Time in History, and It Signals a Big Move in 2027 - The Motley Fool",
@@ -11831,23 +11714,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "5bc9e34cf1b0027e": {
-   "title": "EMURGO and Yoroi DRep Have Officially Completed Deregistration; Delegators Must Reselect a Governance Representative to Withdraw Staking Rewards. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUk1HcHRHc3pnelYybDdod3Jqck50c3RTcUNiUlBXTm5rMFV3bTJMM2FjaFJBeXMtdDQzY19qM2dXUEp2YzJKaUM0YnVLdDdudVU0NEpYRUdDdXRXeHNmZDBZV1VVamJQZzRpczRyd3BwS1pBOENYVDAyTGdYRWtvZDJYN24tRXMySFlNZVdFLVl4M3pBbjAyUnhjY1RRb0pSMVZ6Nll0bW9Udmo0TTJKdlZDX01OVWNQQ3k5bll3YU0?oc=5",
-   "summary": "EMURGO and Yoroi DRep Have Officially Completed Deregistration; Delegators Must Reselect a Governance Representative to Withdraw Staking Rewards. Moomoo",
-   "published": 1797996699,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798035076,
-   "id": "5bc9e34cf1b0027e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "2e90e7f1899e67e7": {
    "title": "China Proposes Extending Crypto Mining Restrictions to Hardware Supply Chain - Crypto Economy",
@@ -29692,7 +29558,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4099f34a85b2ec00": {
    "title": "Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY - Blockhead",
@@ -34968,7 +34834,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c4f26c332fb11acd": {
    "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
