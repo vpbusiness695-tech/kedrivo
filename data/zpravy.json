@@ -1,26 +1,5 @@
 {
  "articles": {
-  "415b22f7cb07dd58": {
-   "title": "Bitcoin Falls Back But Holds Ground Above Key Level -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFFzQTBUZkxUaXY1Q1RhaWMtY2dqVkFNRUdjamZCTVlvbnl2NHJwLVlYRjI0ekhuYnkyRFBSRnlaRmxxWkRucXJGVTNiQ252MVJBSUdRYzdqdGV6Y0p3WVVLQ3I2SVNjdEwtTUFhWXNHTFJWd1lpLXRyRE5QOXVoQUNTWlNvS2kxSVNqbmVmdFJyS2NmLXhheEU5OXNCUFVKVDlTRg?oc=5",
-   "summary": "Bitcoin Falls Back But Holds Ground Above Key Level -- Market Talk Moomoo",
-   "published": 1797988566,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797989481,
-   "id": "415b22f7cb07dd58",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d83b88a0bfa17b51": {
    "title": "Dogecoin price Today at 9:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OOThLTWZid0tKSXJhdnd3TVljLXl3cG1CNDZKSGRhdGV2RkFZNml1UlpDdmc1NEVmeU1vYzRxSEFiQlk0LW9CSXoxZGpoVWN0a2FXS1EwMjRKdXhYMkQzZnlzSVZkM1Q5cjk3Wms1NV82M0EzNEE?oc=5",
@@ -154,23 +133,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "994969195339f126": {
-   "title": "CFTC Chair Directs Staff to Develop Crypto Perpetual Contract Rules - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55YnBoWUl4Mzh0dnRHZUhjcWJGOW5xVmR4aFY3Q09EZEdEbkI2UGdvTGZRZW1PRVJob2VsRkJ3Q2lIY3pneDc0OXg2TVEtX0Faa2hGeS1Wb0VZNnc?oc=5",
-   "summary": "CFTC Chair Directs Staff to Develop Crypto Perpetual Contract Rules TOKENPOST",
-   "published": 1797988740,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797990065,
-   "id": "994969195339f126",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c66b349dbc0560f6": {
    "title": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGFIM0xQNThROHlHUklUYzJJa3U3VlhMWElXaW1fc0FucVRoVDlIeFNlMUJ4TDEtd3lmenRtbXo2Z09yMVl1OFFpaUhHUC1QY0c1TUplQk1Yck4yZlBHTEVxT1FjcUVQcWJxVVJkbW5ZdTA4RTFmUWQyWHVNMmx2RUM1bXV1VGwxVnhrSGUyWVViRGYxR2ZXbg?oc=5",
@@ -191,27 +153,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e712248ba545b39d": {
-   "title": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHVSaVJyeFlmejlPLVExU04zRjRuX2g2WHdLMEljQUlXZXhZcTljWV82elRMd3hGMzUwT2xLUDQwWWxOXzZzcklBbUJlXzRkamZsQkpDa3N4dy1JanVsRnF0VUJqOXJ4M1dyeDQ2SDVTUTB4cjlVMFR2a3JaUVVuZGpZMG1qWFh6aElhM0ZqblJkamVzbXkzczdMREZCNDlHWDlUSms2VDdIVUpKek02QzVmUUt0OU5CYXlGbktYenltRWlvNzRN?oc=5",
-   "summary": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears Investing.com",
-   "published": 1797988415,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797990674,
-   "id": "e712248ba545b39d",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "64240fde495fb0f9": {
    "title": "Ethereum whale moves 100,000 ETH worth $154.6 million to 20 new addresses - Cryptonews.net",
@@ -30145,7 +30086,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "539b8792766b4f8f": {
    "title": "How Rare Could Owning One Whole Bitcoin Eventually Become? - 24/7 Wall St.",
@@ -31497,7 +31438,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ade5df0cf9ff8aac": {
    "title": "Nvidia Stock (NVDA) Rises 4.4% on Reports of SpaceX Order (Dec 23) - Gotrade",
@@ -35376,7 +35317,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3f7812ff0a6cd150": {
    "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
@@ -37868,7 +37809,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "66b96e7360c8c921": {
    "title": "Blockaid Reports $2.8 Million Butter Network Exploit",
@@ -38812,7 +38753,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d814326bb245fa19": {
    "title": "Global markets rally on US-China trade truce extension ahead of Christmas - Anadolu Ajansı",
@@ -39976,7 +39917,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "7e9fd0095121e825": {
    "title": "‘The Most Insanely Bullish News Ever’—Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash - Forbes",
@@ -43141,7 +43082,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "aac10ffadea0da46": {
    "title": "5 Factors Warming Wall Street's Christmas: ETFs in Focus - TradingView",
@@ -46816,7 +46757,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "22f799fce076532c": {
    "title": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgra - The Economic Times",
@@ -46967,7 +46908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "7004ef9f810f9531": {
    "title": "Cardano’s Dijkstra upgrade remains targeted for Q1 2027 as a constitutional amendment goes to a community vote. - Pluang",
@@ -47922,7 +47863,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ae5ab99a90e62979": {
    "title": "Convert 1 LTC (Litecoin) to EUR (EUR) - Bybit",
@@ -51997,7 +51938,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "7a8cde5ca0f28b3f": {
    "title": "Buy Ethereum in Canada | How to Buy ETH with Credit & Debit Card in Canada - Changelly",
@@ -54498,7 +54439,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d2aa3368ea22d3e1": {
    "title": "Crypto’s Nightmare Before Christmas: How Much Money Did Hackers Steal in 2026? - CCN.com",
@@ -54514,6 +54455,188 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4c3365b4b1888de": {
+   "title": "Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+   "summary": "",
+   "published": 1798065269,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1798161687,
+   "id": "a4c3365b4b1888de"
+  },
+  "8d84a24e5cd89c7f": {
+   "title": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVC1vMzkxTVpSeldGQzRuZF9yeXFKeWhoek5rVnJ1REVmOHNaVnJEYzhXWl9fRG1aQU00Z1QwcUl3QjFabjE1X1lZR2NhQTZIWS1yWGtjcnVqcmgxS1pGSUJSaDN0ZkcwM0xmRzVJdVcxVDEwVHUwdkJ6WEZhOW85QWUtMzhQTXdYRDhpcWt4UkRtZ0MteFhBZWx4Smg4WkZJdDM0ZmdR?oc=5",
+   "summary": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox Yahoo Finance",
+   "published": 1798158600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798161687,
+   "id": "8d84a24e5cd89c7f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c91be418ccb43a7": {
+   "title": "Ripple - United States dollar (XRP/USD) Stock Price, Quote, News & History - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tbkhHNEN1cm1jSjJ4SmctZ1pQSnBCOTBqNVRjeVpWUWhVQ0FmQTRQLVJzZ2p5MDc0QXlWN1YxZFJpSEdRTm9yOE9rd2JFejA?oc=5",
+   "summary": "Ripple - United States dollar (XRP/USD) Stock Price, Quote, News & History Benzinga",
+   "published": 1798134526,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798161687,
+   "id": "3c91be418ccb43a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b0402897ae0dced2": {
+   "title": "Cardano News: Node 12.0.0 Arrives Ahead of Dijkstra Hard Fork Testing - Blockonomi",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVndQTG9lbWFzUE1ZU2lCSkFOcWo3NjhtNUgtc0ozMDJTakpyODRmRkJDbVRlV1Vpd2VpNndZdWMxZW5uX2NvRXBXS3FVeThUMnY4MThjMjdaanhTLUlJUnN3bmFDUmxWbnpCMGN1aWEzYlB5MUEySHFkS3B2azFGYVplQnd5SjFaTHlER1RKYzVYV0FrV0JR?oc=5",
+   "summary": "Cardano News: Node 12.0.0 Arrives Ahead of Dijkstra Hard Fork Testing Blockonomi",
+   "published": 1798156367,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798161687,
+   "id": "b0402897ae0dced2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29eba506329d5090": {
+   "title": "Avalanche (AVAX) Whale Re-Locks 5.08M AVAX in Under Two Hours - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FTmNlaTQ5YURVMDJNOUQtQVNpdEJnN2dYWWN1dXdXd1JmejRUdzRURXpjR3JoTXdGNEdlWXZYYU5JNDdzRkdvM3RGaVZEVzJQanFobVZ5aks1Zw?oc=5",
+   "summary": "Avalanche (AVAX) Whale Re-Locks 5.08M AVAX in Under Two Hours Cryptonews.net",
+   "published": 1798161350,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798161687,
+   "id": "29eba506329d5090",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2cb0d52851a1ff38": {
+   "title": "Litecoin price Today at 7:15 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Vd1Z5U1R4U0U3dFZTamtiOE9rT1dHWXJoRHNGSHVzM1lnV09US3ZmUWFqR3gzLXNMc0c0LXBOSUY5OHEyQ1lhcnpnNDlUR2tuRDZ6VXhOMDgwSDZMMGNDOVJwRXBXaWVxMzY0VWxnZGxBT09IdFE?oc=5",
+   "summary": "Litecoin price Today at 7:15 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
+   "published": 1798157425,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798161687,
+   "id": "2cb0d52851a1ff38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "86064f7b2ef6708d": {
+   "title": "Token Platform Identity Checks: CAPTCHA Triggers, KYC Tiers, and Residency Rules - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5adUFrb1NITGJfa2tnS2lOdEpXamRnQmFPRTVZZHJfZ01VNnpoWmFLUVdvbm5XNjg0QUtvMkkxa0ZENjZpdUJsRnluMVRkak1sTnloY3NMYlU5Y1RtX2hXYnd6aTZJY1E?oc=5",
+   "summary": "Token Platform Identity Checks: CAPTCHA Triggers, KYC Tiers, and Residency Rules FinanceFeeds",
+   "published": 1798137599,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798161687,
+   "id": "86064f7b2ef6708d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "113187740c6c1ad0": {
+   "title": "CZ's Latest Exclusive Interview: Bitcoin Always Bottoms Out in Despair; It Can Upgrade in Just 4 Days If Facing a Real… - 深潮TechFlow",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82M0NkdWljMElZU3BsQ3dNcTJpdHRkNUh3S2xOMWMtMFlLcDUwNTlNU0Z5Ymdrdlo0N2M3YXdzak5fUUNiaUY5NHpvUzJHdUpmc1ZCckZia2VkZ2ZLM0tuVEMxbzlCeFNBZXRHZU1kZm9WaDZubGhN?oc=5",
+   "summary": "CZ's Latest Exclusive Interview: Bitcoin Always Bottoms Out in Despair; It Can Upgrade in Just 4 Days If Facing a Real… 深潮TechFlow",
+   "published": 1798099937,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798161687,
+   "id": "113187740c6c1ad0",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b23184b3e70450a": {
+   "title": "Gold rises as dollar eases; Fed rate hike concerns linger - bfsi.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVliOFNPX2txWTQ1N1ZnOERKSWNGRnBpN3NtY3JLbmNvbm92TnE4UGN1LVZDT3RfYlk1aVl6OFlDNDh6WWw2cWpFQUpaQi1VSGZRekVkdDdzOGMxVHFZN2VtdWFtWU83ZkxPcG9zSjFLRHJWWlE0S1k3YkU4MnJlSnM2SmlvWUZ4b3dvbVNpVUpZMzhZeTlKZTBiR2psSTJ6ZXEyTF92VGRjZ0dtZy00eWFvNUd0bjg20gG-AUFVX3lxTE9peExfdVNteEhhOWVOWV9iZmxyMmpjQktPb1hSdl9Ra1lya1ZkbHFBc2xnbTBHLTJiLUNZbmdiSnoyX3B2TGllNjQwX05oalNISElrYmptcHRDZG9QV3RHU1ZIaFNOVVJaZWNodHFaVzJtUUF4dDZkUDREY2ZEMUZ5c3dPa1BmMi1YODhRR1RfazRGZ21ISnhYbVdjenRkVXpjZmdBNDFuN3FZbDZDakx1UGVxenQyeWhiQnVxSkE?oc=5",
+   "summary": "Gold rises as dollar eases; Fed rate hike concerns linger bfsi.economictimes.indiatimes.com",
+   "published": 1798119000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798161687,
+   "id": "6b23184b3e70450a",
+   "score": -0.588,
+   "words": [
+    "rate hike",
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 6
+  },
+  "5ff39dba6e22317f": {
+   "title": "Won Rallies 7.8% Against Dollar Even as Euro, Yen Buckle Under Greenback Strength - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pdGZRTzRqTG5lcm9IaHFSRVRDMDN5MXRESE0zMXZWSi01N3k4dDNDdTI4Yld2NERwNndPVU1sQW5HV0hvTTFrNjllS1RIRlV1Sl9JNg?oc=5",
+   "summary": "Won Rallies 7.8% Against Dollar Even as Euro, Yen Buckle Under Greenback Strength bloomingbit",
+   "published": 1798161046,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798161687,
+   "id": "5ff39dba6e22317f",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
