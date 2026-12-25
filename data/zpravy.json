@@ -1,43 +1,5 @@
 {
  "articles": {
-  "ecc8c4fc2835f253": {
-   "title": "TRON Loses 1.9 Billion USDT and Still Collects $4.3 Million in Fees",
-   "link": "https://bitcoinist.com/tron-trx-price-usdt-network-fees/",
-   "summary": "TRON had 1.91 billion fewer USDT on December 23 than it did a week earlier. Its users still paid almost exactly the same amount to use the network. TRX even managed to climb back above 28 cents.",
-   "published": 1798050993,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798051269,
-   "id": "ecc8c4fc2835f253",
-   "score": -0.38,
-   "words": [
-    "loses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6300a8f4570226d9": {
-   "title": "Fed’s preferred inflation gauge rises more than expected, bolstering rate-hike bets - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zTU1TMmJZN0l6MXdQR1R5ZzhMMzg3NmRocGQyRWk4YTlLYWJlRmpqZEE5OENBRUFxZktHT1oyV19odmphNEM0ME5fUmp4eGthTk9CR2JQblFJUWM0aC1QM2tpd1pQSzIteWVib1Y0SQ?oc=5",
-   "summary": "Fed’s preferred inflation gauge rises more than expected, bolstering rate-hike bets International Business Times",
-   "published": 1798050994,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798051269,
-   "id": "6300a8f4570226d9",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "adb92c68860423a5": {
    "title": "Treasury Sets Rules for State-Licensed Stablecoin Issuers",
    "link": "https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers",
@@ -76,46 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d1ec32e3ef450f39": {
-   "title": "Bitcoin Santa Rally Chatter Jumps 140% Despite December's Brutal Losses - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcnk5VVZHUU1CWk1mWTRKMUJlMTNsdTR1bm9CX1VoM01Ia1Z5azdlUFlzMDhYV1E1V3k2OWtkV3BRNnZPSklmUW1sRDFvUkIwX2JtckU4WG9zLU43a29OdU9BOG43RTVfS2lGY0dzUDFUaXEzMVdwaHdYVDRzX0tyTHNjVjNlUE9zMVJzMTBQWnlGQU5taTVDMmljN1l3aER3el9sbWJnaw?oc=5",
-   "summary": "Bitcoin Santa Rally Chatter Jumps 140% Despite December's Brutal Losses Bitcoin News",
-   "published": 1798051076,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798051884,
-   "id": "d1ec32e3ef450f39",
-   "score": 0.855,
-   "words": [
-    "jumps",
-    "losses",
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7a61dcd8b749fcb6": {
-   "title": "SpaceX, IBD Stock Of The Day, Stock Pops 5% After Double Catch, Nvidia Report - Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmkzOEpJNHRTdWVGdTZDd1FYWXF2ZkdsTUpqbmp5Mjl1MDE0MGxZZjJBOS1LWWdWLXJhUDBYbngwWHNVbmhBUzV2VTlYS1ZhVE9YXzQ1Rkd5Z2dZdG4tRUpwQ1gtX0NZTFRJUEdwRXhWOERTdFd2WGRtYS0xeHFLOG5vcXhQeFM4a1hmdlQ2anFQVWJiUFBWWkJQR293ZUlZVnNHaWlLV1RmM3FPeU9jaG1sS3lWZkE0bFRXVXZsbEU?oc=5",
-   "summary": "SpaceX, IBD Stock Of The Day, Stock Pops 5% After Double Catch, Nvidia Report Investor's Business Daily",
-   "published": 1798050960,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798051884,
-   "id": "7a61dcd8b749fcb6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3dcf25e55abd256e": {
    "title": "Nvidia (NASDAQ:NVDA) Stock Rises as Trump Warns New AI Chip Curbs Could Trigger Trade War - Stocks Down Under",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55WE9KaDQzUjdrN085V25JV0tHaEpvbHRwc21NWkFzM0tZY1Y0WDgxRWJYUlhUZTM3ZGVmbUhWdk9zVTZkZUlPSmhqXzFzSFJ3VnAxUWwzcXhSRjh0NGJwb3h4Um1kNldRU3U1RXRiZzRmeV9lQWp3?oc=5",
@@ -132,23 +54,6 @@
     "war",
     "warns"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8f5d260f82d6ccf9": {
-   "title": "Nvidia Buybacks Could Be the Most Generous of All Time, Beating Apple - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MeGpfLWJNd3BKdklxbzh0U0lqZnBXMHNQa0hDM3BIN0FfUVpoay1zSmU4WFktdXZWaDVqZnhBeHR0YmE4X0VfLTZwd2VLQXhZR2c1amd3NGZnTzlubk9jVm9vSm9QWkZPNnJkdDBmSnE1MVVHUE5uSA?oc=5",
-   "summary": "Nvidia Buybacks Could Be the Most Generous of All Time, Beating Apple Barron's",
-   "published": 1798050840,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798051884,
-   "id": "8f5d260f82d6ccf9",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -1159,23 +1064,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "9a85f5d78d5048ea": {
-   "title": "Bank of Canada reached a clear consensus to cut interest rate to reduce inflation risk, deliberations show - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSFJ1VUxGWXNCTEI2MnVYemVCVmNYa2ZQMWcxNk10VlRXb2dydnlmNXZIa1hxaWgzamphNHNDSUtBOWs2SVRFWUxhU2N2a3lZTTJ6Qlh1aE1NT2FOaTZ4RldRQ25ya2Vlc1hseVB2THBHemJUUXh3eTNfWDl4T09rTlFNVVctRmx1ZXRhSFJoQllPUEJDeGFNM2F5NWhfNUZwT3c?oc=5",
-   "summary": "Bank of Canada reached a clear consensus to cut interest rate to reduce inflation risk, deliberations show Yahoo Finance",
-   "published": 1798051123,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798056110,
-   "id": "9a85f5d78d5048ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "f0e1866da24b6e3b": {
    "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
    "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
@@ -1358,23 +1246,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "50ca41d50b958a5f": {
-   "title": "31 of 39 Large Altcoins Fell in 2026: HYPE Rose 170% - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnZDZ2xJQ0hoOURzd3UzMHZWY2stVWNlaG5wVVBhbjh2UVdpSVItaEUtcDNkSHhpWVFLZHRRd0Y3X3NtU3hZbEpDcTBvOHotWFpFcTBNbHRmWlU2eXVXY25aS2E3U3hBMUowcExtQmpra1N0czBWZTdLYnVhYTM0ZnRLR25CSWpLcjFxVFY4TGpxQ0E?oc=5",
-   "summary": "31 of 39 Large Altcoins Fell in 2026: HYPE Rose 170% Koin Bülteni",
-   "published": 1798050791,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798056673,
-   "id": "50ca41d50b958a5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "d3a9c619f19acc25": {
    "title": "Treasury sets rule for state-level stablecoin regulation under the GENIUS Act - TradingView",
@@ -1656,27 +1527,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cdfb9f20aed654dc": {
-   "title": "BNB Retreats From $472.30 High as Binance Futures Interest Falls - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91THhsU0ZlV2hBMnMzbEQ0ell4MjFEbTRPTWxOV3VENDNfcU9mRk1KX0MzUjY4RmRNRTMzOHVnVTlHUnFobUU2OU5SSFRNa2N3eE1TT21yNUk1Zw?oc=5",
-   "summary": "BNB Retreats From $472.30 High as Binance Futures Interest Falls TOKENPOST",
-   "published": 1798050823,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798058468,
-   "id": "cdfb9f20aed654dc",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "eec0804b076ddff2": {
    "title": "Dogecoin Price Outlook as DOGE Forms Inverse Head and Shoulders – Is $0.055 Next? - CoinGape",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbmxxaXh1WTdaenRXNDdQc09GNU9YRzFHVjU0am1IRzFXUmdESkJSUm9zUS1JTXQzV2hpNDBjOUt0XzM4SUV5VWpUbnN2NXlWNWNZZTZGQzV1aTdBOFN2Ump3RVl1RV9CRjNCcUFrUGFPNHAxVEZSeDV6eUwtS3JOVFZFOV9COTI4RHZMSFpCUmJLZUtIMnMxVVJwMVYyZDZwUHNPNUtPX2NrcG8?oc=5",
@@ -1808,23 +1658,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "f6077fe3c16bee59": {
-   "title": "Fed’s Preferred Inflation Gauge Runs Hotter Than Expected, Lifting Rate-Hike Bets - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XZnFFX1N2bmMzdWZHTnhOSG1SZnJ4LXZxaWdWRi1wclpMS0Jnemt6S0o2R2pLaHBMdXFwdDd0enFIb29iMlQzMVp1Y19SQVFtV3dDNlhTMFBDZDFSbzRobVZzTVY2djQ?oc=5",
-   "summary": "Fed’s Preferred Inflation Gauge Runs Hotter Than Expected, Lifting Rate-Hike Bets International Business Times",
-   "published": 1798051106,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798058468,
-   "id": "f6077fe3c16bee59",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "fbb0f6a8b4bd659c": {
    "title": "Binance.US Reaches CFTC Milestone as It Expands Its Regulated US Crypto Offering",
    "link": "https://www.investing.com/news/cryptocurrency-news/binanceus-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering-5102841",
@@ -1918,23 +1751,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6364bbacd5f2382d": {
-   "title": "US Treasury reportedly issues final rule on state stablecoin regimes - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaM0JUZ3VlNkRnQkNkZldIeVBiVVZOTURDTFJKbV81QjVGZG1ETGphNk5QRVIzeFR6SWNGcUt3T0NadGNUV0F4U3kwTnpjem5JcGZONGdySE1UQjlMQ0lZbmh2TGxscEFicE4xdjhVNVJ1V2xWeWVQaEdHYTM?oc=5",
-   "summary": "US Treasury reportedly issues final rule on state stablecoin regimes Crypto Briefing",
-   "published": 1798051231,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798059068,
-   "id": "6364bbacd5f2382d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -6503,23 +6319,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
-  },
-  "a009fd3d1a29d934": {
-   "title": "Inflation eases slightly, but prices remain high as Fed signals more rate hikes - WILX",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYklGU2JKbWJaa0l0cy1ERDdhMmxKZjFHeGhwY0ZHaW83SDRTR2g0QU5rOHI1R0hUMmZOem80X3NCaVQ2YVJGU1NRQ3lmVmMzZnBYOWVGLXpUUm9MZmdocW5YS2ZhT3V1Vjd5azlCd2pFVDY1VXdZSkl6ZTVDWVlRd0lONGxWZTRHbmk3QjBsSzBQWUhiZ2I0eUZPX21Ycm1JbkpfSFc1UdIBuwFBVV95cUxQbER6d3NEdEZoR2tYSGk2WEdqNDN6eHFRUG00SWxsWldNY0ZfWnVzMVUyd2hpcHBXdzc3dDd5U2VCU0dIeDYzQ21Oa05UOFJQLUdUb1NMeDB5ZDN0Z2VWNmtXMWNOcjVTaWJrc0xvMDhZSnBOSXFIWVBPVmtmMXhBbmhFZmdMQ0RKR2htNjZleHBRYWc0LTNUdHZaM2xxNkNSQU9rNVNhXzlLZThwRkR2VVlMOV9HM1lnLWxn?oc=5",
-   "summary": "Inflation eases slightly, but prices remain high as Fed signals more rate hikes WILX",
-   "published": 1798050780,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798080065,
-   "id": "a009fd3d1a29d934",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
    "cluster_size": 2
   },
   "6e2161103979eb05": {
@@ -27304,7 +27103,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2961e5628f524424": {
    "title": "Washington vs Minnesota: Player Longest Reception - Coinbase",
@@ -31860,7 +31659,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ccaa93f27a6814de": {
    "title": "数据：ETH 突破 1600 美元 - CryptoRank",
@@ -46849,6 +46648,82 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "7cfc396abf20e14d": {
+   "title": "Ethereum Rebounds to $1,610 but $1,600s Resistance Threatens Slide Back to $1,300 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yekktMVBaVm4wdHJQU0Y3US1LLXl3QW54R3pjYm9tR2JfVTA3U3hIYWJNR3J1cVZkVUVwdERFNXctN3dabEZDRmYza0l1bGlIamtYY1hPcGw0RnF3ZXA0ZkpuUDJMRjdzT1ozSkU5XzlaNy1Kc1E?oc=5",
+   "summary": "Ethereum Rebounds to $1,610 but $1,600s Resistance Threatens Slide Back to $1,300 BigGo Finance",
+   "published": 1798223700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798224070,
+   "id": "7cfc396abf20e14d",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b36949a07e6e41a9": {
+   "title": "Coinbase confirms Christmas Day exploit: what it means for your balance - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYlRyU3ZuSXVQNmFWdmF5TGpZSnhDUzJDVTQ4LTRWaXBmZ1RGdUZFQmdfSkR0Mi1jZzNsOXMyOS01dHA2UTNZTEIzNk1iNFhrcExHUEpoS2RfOVlMODRiTWJ2aWIyeXFYalc2aENYSWxLeWM2Z3dEeGZOdDNtU2dvYV9HUlI?oc=5",
+   "summary": "Coinbase confirms Christmas Day exploit: what it means for your balance CryptoTicker.io",
+   "published": 1798223781,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798224070,
+   "id": "b36949a07e6e41a9",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0b3021d11d907229": {
+   "title": "Prediction Markets After 2026: Polymarket, Kalshi, and the Regulatory Reckoning Ahead - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONTBxMm42SmpJWGtaNHc4WWdxQ2JhVFhhZHNCVFFjMjZ4MG5tbUZ5X2VZcndQcXZtUTdjc29ZWm9vV1hEdDRWNFVVZXg3LTd6bFp1dXFCNHg0UWZSTWZqR1VuSlB2WTJCd3ZHQlFqTTBPbWJWR0QtSzBFRWdVSXd4djUxUUJCaTBQTHNqWUJzZVFTeTFYV0RvenBqZHRtaVB1UjFYR0ZROEl4OEZhUU82UzVGZ04tMnVJQkEw?oc=5",
+   "summary": "Prediction Markets After 2026: Polymarket, Kalshi, and the Regulatory Reckoning Ahead The Crypto Times",
+   "published": 1798223400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798224070,
+   "id": "0b3021d11d907229",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2eb85f5b546b8e6f": {
+   "title": "Gold flat with Fed rate hike risk and rising US yields in focus - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZnhDYkp0ODBsdHZKb3NOQVdLUTJ6R2ZkQjlpSkdoZzZrVG1CU1lpcjBGeUM0aktXdkRWQldrUkZOdHBTN1NkNGlybnhVZFRfVzNadU1FNE1NeHhnS1ZDS1k3UG0wZTBoM0YwcENDb0JBZTdMaWJMci1KX2xQUnZMclEweWdDQQ?oc=5",
+   "summary": "Gold flat with Fed rate hike risk and rising US yields in focus Traders Union",
+   "published": 1798223437,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798224070,
+   "id": "2eb85f5b546b8e6f",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
