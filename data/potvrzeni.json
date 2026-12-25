@@ -33,8 +33,10 @@
    "direction": "long",
    "since": 1798201885,
    "until": 1798209085,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ETH-long": {
    "coin": "ETH",
@@ -49,8 +51,10 @@
    "direction": "long",
    "since": 1798203068,
    "until": 1798210268,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-long": {
    "coin": "BNB",
@@ -65,8 +69,10 @@
    "direction": "long",
    "since": 1798201269,
    "until": 1798208469,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "SOL-long": {
    "coin": "SOL",
@@ -81,18 +87,10 @@
    "direction": "long",
    "since": 1798202464,
    "until": 1798209664,
-   "status": null,
-   "trades": []
-  },
-  "XRP-short": {
-   "coin": "XRP",
-   "direction": "short",
-   "since": 1797951085,
-   "until": 1797958285,
-   "status": true,
+   "status": false,
    "trades": [],
-   "confirm_ts": 1797955200,
-   "confirm_price": 0.7447
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-short": {
    "coin": "ADA",
