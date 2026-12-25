@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 769.71,
    "entry_ts": 1798134665,
-   "checked": 1798167701,
+   "checked": 1798168270,
    "reason": "„Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Unio“; sentiment AVAX +0,89 (1 zpráv za 24 h); trend: cena 5,930 $ nad 50h průměrem 5,873 $; RSI 14: 47",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "359",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.94,
-   "last_price": 5.942,
+   "unrealized": 1.33,
+   "last_price": 5.945,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 1481.41,
    "entry_ts": 1798135870,
-   "checked": 1798167701,
+   "checked": 1798168270,
    "reason": "„T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebou“; sentiment BTC +0,19 (88 zpráv za 24 h); trend: cena 48 608 $ nad 50h průměrem 47 822 $; RSI 14: 50",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": "361",
    "tp1_hit": true,
    "partial_pnl": 12.93,
-   "unrealized": 21.32,
-   "last_price": 49261.9,
+   "unrealized": 21.02,
+   "last_price": 49241.9,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -24752,14 +24752,14 @@
   ],
   [
    1798165881,
-   453.63
+   453.72
   ]
  ],
  "next_id": 355,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798167701,
-  453.63
+  1798168270,
+  453.72
  ]
 }
