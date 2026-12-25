@@ -1,43 +1,5 @@
 {
  "articles": {
-  "ae30ec6eb6da9fd8": {
-   "title": "Solana Lender Lavarage Vows Full Payouts to Outside Stakers After $260K Drain - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GY25nVFZJZDFUOW5qOTV1SThUMWFXR29iNWZITVhIX2JuZHRFRDVteXRwNGl3Z3MyTDNaWUx1WURGWWQ3WENnT2VBMHpzS3A2b3FsbFotYkdXSFZPVUJ5ZFhyRG9obXVjcTc3MktTcGtVUlRoWXc?oc=5",
-   "summary": "Solana Lender Lavarage Vows Full Payouts to Outside Stakers After $260K Drain BigGo Finance",
-   "published": 1797986100,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797987059,
-   "id": "ae30ec6eb6da9fd8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "84a1736c594f71df": {
-   "title": "Tokenized Stock Products Hit Record 423 as Demand Grows for 24-Hour Trading - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zYzNKUHM4clVPSk8tVk02TFY3emxwZnA0TTI4T1dMbnpsWEctaUhOclNHaTNIbThHZUx6cVEyMml3VHVYRDhFQjlWNXE1RS1UTEFDYQ?oc=5",
-   "summary": "Tokenized Stock Products Hit Record 423 as Demand Grows for 24-Hour Trading bloomingbit",
-   "published": 1797986069,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797987059,
-   "id": "84a1736c594f71df",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "01164735b5d8337a": {
    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -13232,25 +13194,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "58a5eb54d0ede682": {
-   "title": "1 BNB to TENEO - Binance Coin to Teneo Protocol Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51NE5wekFad0piS19PVHJDdmtHNkZ2QlV5Um9Na3NILWVUb2JZQjVUMHpKa1l2SnZUNWxuczdqbVctVk5hRTRMNUt4cUxkaFlkSU1YZXJMcjR0MDB5dXo3Rnh6bi1vaWhBNWNzU0hJX2tmdw?oc=5",
-   "summary": "1 BNB to TENEO - Binance Coin to Teneo Protocol Live Exchange Rate Bleap",
-   "published": 1797986026,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798033869,
-   "id": "58a5eb54d0ede682",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 8
   },
   "995aa505b5edbf73": {
    "title": "Zcash Rises 18.78% as Bitcoin and Ether Post 24-Hour Gains - TOKENPOST",
@@ -31888,7 +31831,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5799a9e88e1839ae": {
    "title": "TDOG: SEC Form 424B3 filed by 21Shares Dogecoin ETF - Quantisnow",
@@ -38332,7 +38275,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f2121c6fd2dffed9": {
    "title": "1 QI to BNB - Quantum Inu to Binance Coin Live Exchange Rate - Bleap",
@@ -45503,7 +45446,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "df875dcb1de585eb": {
    "title": "Gold heads for weekly dip as Fed rate-hike bets weigh - Forex Factory",
@@ -48323,7 +48266,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ecaf506c4e6af1df": {
    "title": "Will bitcoin make the Christmas push back to $50K? - Yahoo! Finance Canada",
@@ -48382,7 +48325,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "161e28c4c01b5024": {
    "title": "Does Dogecoin Still Have a Future Without Elon Musk’s Help? We Asked Grok AI - 24/7 Wall St.",
@@ -50799,7 +50742,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f202efb6c664bde9": {
    "title": "Toobit Futures Exchange live Markets and Listings - CryptoRank",
@@ -52719,7 +52662,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bbc714f7c8e3562b": {
    "title": "ETH price range on Dec 24, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
@@ -53195,7 +53138,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9c15f17ae162b5be": {
    "title": "Utexo Puts USDT on Bitcoin Mainnet, but With Zero Supply - CoinMarketCap",
@@ -54473,6 +54416,177 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "a4a8fa1aa8928d68": {
+   "title": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2g0YjFVcnJqME5lNHFjNS1ZVlhQTHFvNElfSzNKODdkY05veDVrQ3k3bDNJTklsRWlfREx4dEx6MmVpQ3FHVGFQd0VMalg5UzY4bWJTR3JZUHk4TlVjazg5MzVCVTlhWkJOWUt2N1ZwM1UxUnMwaUFTQng1Mlh2QVlOV3o?oc=5",
+   "summary": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins Yahoo Finance",
+   "published": 1798157700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798159055,
+   "id": "a4a8fa1aa8928d68",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7b8f1de61950a58": {
+   "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYUtEM2R2Y0V6M1VHT080VGJxQ01kbXdpd1hDZWQxX2UxZ0dnZTlzVmFmamQzQ29CcGpjbk5hVnZLQWdCY2NFMkUzTVpURTEyV084ZTBmNXNIeVZmZmhGVHVlZmp4c25hU1dzOUJOX1BTUXg3dDZNd2Q3eElET0pyQUlhMVR4VFk2V2cwcTJ3NnJ6U1BwTlZJdHpUajJYaTN4TFZjUE5pY05DSnF2dDJjRTNKTk5BLTAtQWhwZ1g4RFlSQ1ZJcS0tNzg5aThSLWZPME5VV3JWTG5wQ2MwNzk3WDBn?oc=5",
+   "summary": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation WEEX",
+   "published": 1798154189,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798159055,
+   "id": "f7b8f1de61950a58",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "de105378a0aac8a3": {
+   "title": "Solana’s $1,000 target in focus as analyst eyes $30-$50 accumulation - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQlB3ZkZvXzN3YUotX0NTeDNXZ3FBU054emRDWEF6TVJTNUwwLXFBZ1ZJaURiSzcxcks0dGZ4emdEUlo3RzZmY2xsNGNSVnU0UWRHb0lhRnp6ZVdFQ1BPRWxBbWpqZS15cVl4ajcxeUJXQnkzQkptSDhfMHJoUkNyeGpVcDd2MVk?oc=5",
+   "summary": "Solana’s $1,000 target in focus as analyst eyes $30-$50 accumulation CryptoRank",
+   "published": 1798154927,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798159055,
+   "id": "de105378a0aac8a3",
+   "score": 0.537,
+   "words": [
+    "accumulation"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a75457a686a10ba": {
+   "title": "Bitcoin Has Halvings, Ethereum Burns ETH, but How Does XRP Control Its Supply? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYldlU3drdkg2S1BKMjE5MWRKSmRJQ2IwdzJ6S21LSEhuX0pPT2djUzNtZmhzOW9ZV3FWWXI2cmN4NHNGVUYyUUVIRWJuVWRuRHBrVkgtT3VJd3JoT0JWQm9UdXoyQl81dXI3aTVuaXFXeV9sdklJU2IzZm5VVWJlSElQREFocGxsUktHVHFXQ1kwa1ZvMVJwZHN0Q3pNQTAwOUtCSk9HZDVBYVlCOUlXOXlTcw?oc=5",
+   "summary": "Bitcoin Has Halvings, Ethereum Burns ETH, but How Does XRP Control Its Supply? CryptoRank",
+   "published": 1798156318,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798159055,
+   "id": "2a75457a686a10ba",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c1cdffea3a1efc5e": {
+   "title": "1 LUNG to XRP - LUNGCOIN to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzd0Y4Y3llYXpFdEttWlhGallyTkxtZ1ZGZ0RpeVRxZy15d2ltVzRvVmRjVWpIeG1rQ2w5N2daN1o5Vm5WUjZOam1tZ18ycUtWZXd6aEotXzRRQWhOOHVWaw?oc=5",
+   "summary": "1 LUNG to XRP - LUNGCOIN to Ripple Live Exchange Rate Bleap",
+   "published": 1798108151,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798159055,
+   "id": "c1cdffea3a1efc5e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6b742998e1c66537": {
+   "title": "The 10 Worst-Performing Major Cryptocurrencies of 2026 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRTlR5VE9hYmdReFp4SjY1SDJjT3dHbFJIVlk0NEdhYkZyNzRUX3lNSTB6amJfRTNTNkxWRUtZZXRpWGIybXZPZjZYM2J3QlR2cy16bmljd2g0UTA?oc=5",
+   "summary": "The 10 Worst-Performing Major Cryptocurrencies of 2026 Cryptonews.net",
+   "published": 1798096670,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798159055,
+   "id": "6b742998e1c66537",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bb79d65307c8012": {
+   "title": "Cardano Node 12.0.0 Release Advances Dijkstra Testnet Plans - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZNW5XN3QtZGkzTUw0VGVTVTFWVGx6NTJrS0NJTjRWZ0VnbFEtVnFlelV0a2lublRocWJfOWRILTRIWGNXY05yVlhwTUlUU2E0Z2psNEVNaWZqTEk?oc=5",
+   "summary": "Cardano Node 12.0.0 Release Advances Dijkstra Testnet Plans TOKENPOST",
+   "published": 1798156710,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798159055,
+   "id": "3bb79d65307c8012",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6abb50f43d549e4": {
+   "title": "Axelar Sets December 31 Deadline for Asset Withdrawals from Scroll - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNjJpNWpfd2c3Nk8ycGMwR3BqdkIwS0JQelVRUVE1anVJOS1VT1JhLWl5UVZLYUlhd0NKLUg2M1ZQNXRLYjgwNmhfVloyMWFOVGRsWXVqM1NJVnBDSm5JNHVDMTJ6WlAxN1p6aC1BdzRGUWhkbU1ObF8xcXpidVg0RFFqdWZWR2VtWC1YcVZkbTBtRi1VaTBUdUlDYWt0dGhTZ2ZqbGhxdkVxRHQ3cklhNkp0a29PclRiVjBjYkJUbUlidw?oc=5",
+   "summary": "Axelar Sets December 31 Deadline for Asset Withdrawals from Scroll TradingView",
+   "published": 1798113332,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798159055,
+   "id": "d6abb50f43d549e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed28b26ab005e2d1": {
+   "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVlMUHlWc1U1Sk51dFgzdGExWWZfR1ZFMnpacUFHcTNDWVJPVDBHby1VX1dNTHgyYlFJbFlGQnoycmZ1VW9leE5EVV9BS0RVY3R6cXJrb1p4a1U1ajBLcm9YQTNzRHEzNmpiaFo2YlFwOXFGRGdQT211amF4WTRjR0VHazJ5X0xFdXNKNE1QNm1hMERY?oc=5",
+   "summary": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying Nasdaq",
+   "published": 1798125000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798159055,
+   "id": "ed28b26ab005e2d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
