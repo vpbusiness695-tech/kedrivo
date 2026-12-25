@@ -1,43 +1,5 @@
 {
  "articles": {
-  "ee92563691e27295": {
-   "title": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUJPZ0lUZ2NnMmVLT1VKWndtUllvM0EwbmEyR0d1VEpkZ1RDcUZEOE1XUGlwakltQVN4TzNxNmY0WW11ek5QeTF6OHhXVzZiYmlLTllhdzBvengtVmlxdURLX05WTDNNd2VSckdVNzlXWGdPeTBCSzExN2NDUWhuek5Kal9kZmVvUEFZbndLLXdZSkZiT1oxR2dLYTdBVkdVZ3NZdnVMUjl1ZEk3YkVrZXFHR3d2SGlGQVB5RWlTSEZYNE1LM0hGaTJSWHFaaGJXbVE?oc=5",
-   "summary": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns Investing.com",
-   "published": 1797992295,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797992488,
-   "id": "ee92563691e27295",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "3bb786c9b5d130ae": {
-   "title": "Bank of Thailand likely to hold rates as widening gap with US fuels fears of a weaker baht and capital outflows - Asia News Network",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGdJNFg0eTBPWnFOWnM3OGMzU0hrbElteElzRk5XZVdJSUtTXzVFUllZSll4TGhTNVhzQWhsTS1ndENpckJQTTluVmZGUmxHTDB4LWpxTDV3cC05UU5RVFQxMUJqU0F6RkZZM0hCS0RmWlhHcDZoaHVWYjFlODJjSzYxdjZDZU11NUlUNm9yMDh3Rlo2bHVvRVVYZjJ3RW5BOFFYSldNcDM2eDBPbWluMWhraWNITnNrUmhuLVZGZWZ6TDlaS2JONzA1b1Q5a1lHdHhJ?oc=5",
-   "summary": "Bank of Thailand likely to hold rates as widening gap with US fuels fears of a weaker baht and capital outflows Asia News Network",
-   "published": 1797992185,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797992488,
-   "id": "3bb786c9b5d130ae",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "cc2e90f3e8e996db": {
    "title": "Trump Warns Chip Export Bill Could Hurt US Chipmakers",
    "link": "https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers",
@@ -171,23 +133,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "36c725c14fd3090f": {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-23 — cnbctv:10e2aa4dc094b:0 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16Q0JtUl9Ydy1XMmdsTnVOQUw3cVdxYXViVGFvbFFtbnA2ZXNJWUJ3MzNiM29jZWR4MkdvbFFVcnFIc253WUF4dll1U1ROWmhIdTZkU1EwSnQ1ZFY3NTFqOV9GY1BJN2s?oc=5",
-   "summary": "News by CNBC TV18 on TradingView, 2026-12-23 — cnbctv:10e2aa4dc094b:0 TradingView",
-   "published": 1797991920,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797993688,
-   "id": "36c725c14fd3090f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "830886d1d4df6592": {
    "title": "Sacks Says Nvidia Drone Chips Fell Under Iran Embargo",
@@ -519,27 +464,6 @@
     "BTC",
     "ETH",
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "769d0b52427099cf": {
-   "title": "Plume Introduces New USDT Integration on Solana - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ua01pNzRPc0NmcVdSb3BxM1R2UzRJY1p6d0pyb29PZ1BPd3RyUGYyMXFTdTQ1dVZlR3ZjSEgxcVZyTXEtcTZIYlBxeWdUczVoeUdUeGo4czMzTDZiM2xNbVpYQlVUa0ZJSjNkbDhQdllKUQ?oc=5",
-   "summary": "Plume Introduces New USDT Integration on Solana Kriptofoni",
-   "published": 1797992158,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797996688,
-   "id": "769d0b52427099cf",
-   "score": 0.422,
-   "words": [
-    "integration"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -20653,28 +20577,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "4a42c45c5a1f0813": {
-   "title": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSDJKSmd0V1ZPbV9UUDIwSnlJT21iV0NSOHlZeVZBNFJia3ZORjdkc0dhb2pKN0Uwd0FsRUQ2TThhQ1czeElwM2dLdEZHU3pWQWRvdXJXLVlvMzlhSy14cFFwTWRIc2haMmFFN2p0cF9COVpyUWd0YXd0QV9keXNjeENGdzlaVjFqMFhRdHVaVHlkX0tkVVdJdE4tZlJQSU5PQzNkc0loYVB6LUh6YTBuckFWYjVYLUN2YTBYakdZRnd5eEFVNy1JTjBBU2NMMWVVMkpTMERvbEI4SWhfd0djQ0Z0aFB3eUtJRkJ6b1JR?oc=5",
-   "summary": "XRP vs. Chainlink: Which Benefits More From Wall Street’s Adoption of Crypto? The Globe and Mail",
-   "published": 1797992100,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798049469,
-   "id": "4a42c45c5a1f0813",
-   "score": 0.635,
-   "words": [
-    "adoption"
-   ],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e018faa4960a6e9a": {
    "title": "Chainlink LINK (LINK-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84X1FKNEFPNW42NnU0R0ZsV1dGd1NxSS1uamNjN1FlN2o1Qko3V3FJVzd3anZvTmZkWURqVDk4bGIzSzlNR3lTOGVVempiYUNwcVFDbjdQWQ?oc=5",
@@ -29959,7 +29861,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "87088c8886abead1": {
    "title": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. - Yahoo Finance",
@@ -49252,7 +49154,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "f2bc9c39c597cdd2": {
    "title": "XRP ETFs Attract $615 Million in 2026 as Bitcoin ETFs Post Outflows - WEEX",
@@ -50547,7 +50449,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "857d6dce9b48e966": {
    "title": "XRP price targets $0.815 – Can tokenized stock debut fuel the next rally? - AMBCrypto",
@@ -51299,7 +51201,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "f1e30c87939e038f": {
    "title": "BNB BNB (BNB-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
@@ -52077,7 +51979,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "17965b59e15c3d4c": {
    "title": "Could Trump’s Meme Coin Still Create Significant Wealth for Long-Term Holders? - 24/7 Wall St.",
@@ -52256,7 +52158,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "9162f38ad98a4d07": {
    "title": "Litecoin Price (LTC - EUR) price chart - Business Insider",
@@ -52395,7 +52297,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "096a9568f5118009": {
    "title": "Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - TradingView",
@@ -53720,7 +53622,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "d27b2e9d623bc20d": {
    "title": "XRP price at Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -54695,6 +54597,104 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0127593dba46440": {
+   "title": "Ethereum Vault Launches, Enhancing Transparency for Users - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WcU0wRVJjVzlsMWNWM0h6ZFMyUTVMbGRDQnNRdUxwR1ozOUNCeGtCdThEWFBnVHpsSjdjNzlBQmlZTHJFa2ZQNXdEUGprRTRpcGgwbkdWNkhnQQ?oc=5",
+   "summary": "Ethereum Vault Launches, Enhancing Transparency for Users Cryptonews.net",
+   "published": 1798164648,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798165270,
+   "id": "e0127593dba46440",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "91a9cb69d9ab3c06": {
+   "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRFZzR2wzZzhWOEdpV1hUTm4yWjU4VVhZNmFQMVFzemZ6MkJPbmZMYVdINUdGSHBSNFdqOHhzRHpvcXMxZzFHTVF1akFlMVRzNEJaenF4c1FLX0pPWGYtT2M3MURJT2JFVUt6QU4wQmVxdS1QMkxydnhKWUd6Y1hxcWpBY0FfMVdFSHFVQlVXR1hnTVQxVkdqVzNPTHVtdjNHSWlydXRHRGlXaUpMVXpGZ1J0THR3VkpCaWN3?oc=5",
+   "summary": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges The Sun",
+   "published": 1798160524,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798165270,
+   "id": "91a9cb69d9ab3c06",
+   "score": -0.947,
+   "words": [
+    "crash",
+    "plunge",
+    "surges"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 8
+  },
+  "65fd7c77edab8f82": {
+   "title": "Using Dogecoin to Understand Market Pairs and Labels - Battle Creek Enquirer",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcEZPV0hfeXNkTlZSVzYzcGNWNzRYQnBaekdMZVlKYXM2QXJUY3BRYl9sRmJfWjRTSVJTYmZRSmF6TXBvOXFIT255ak5COTdmRU4yeDRPeWtDOFJkcjFBMmlfWjRjVXktc042QlU1djUxejNNT191d19fZDRIWUo4MUdsRmlZWnNJV1poRUtMd0xUaXZsRWV6RUYwQTBBYmpnc3Q5cGJNN1lXeUZFWmFHcmRDUjBGWjNqOVFVeGhlNWRYM3BidEUwclNjX2w2c19oLUlTYmduWThUeHUzY1Q0?oc=5",
+   "summary": "Using Dogecoin to Understand Market Pairs and Labels Battle Creek Enquirer",
+   "published": 1798133520,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798165270,
+   "id": "65fd7c77edab8f82",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6294be6a6a718003": {
+   "title": "US Crypto Sellers Face New Broker Identification Rules on Jan. 1 - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BM3EtT05pNzhvZHR1NUx1LUpJVEZqVGtCUEZOalUzb0laYUpoaEMydENrbHVFVjFnU2tYaGNFQVlYYnpOajktU2FYbGQzRTdaYlVDUERyWWxYVjQ?oc=5",
+   "summary": "US Crypto Sellers Face New Broker Identification Rules on Jan. 1 TOKENPOST",
+   "published": 1798164660,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798165270,
+   "id": "6294be6a6a718003",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9160def2b0d04a4a": {
+   "title": "Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUE56c3JSMUY1TjRBV1Y1SDJLemFVSzJjZks1N2Jhb1ZIeGdIdjVDdGt6TnRMOGxMQ2d5ZlBJQTJ6LW5qeXpWbmtFR0c1YnlqTk5KQjBvLWJ1bHlSY25JN3JmZHBQSmJnMnBlWHdTZ1FnSzVxMHJoQ0hOdXJCa1h5VmwzY3psajJielZUQmdXa1B2clYyZWxPclJGMWN0SDBOalhnUE9NX1djX1FNVlVrYVBCRVdUZXd3dDBjdkR4ZkRFaFE4WW1Rdm0tbmdXa0JJakVpVXRKX3hzQTJXZ0lYcGViY2JRaUdVRTJTRE1ZWUJDVnZxY25rME53?oc=5",
+   "summary": "Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock. The Motley Fool",
+   "published": 1798165020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798165270,
+   "id": "9160def2b0d04a4a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
