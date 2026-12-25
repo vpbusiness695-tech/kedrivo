@@ -1,62 +1,5 @@
 {
  "articles": {
-  "6600d4aa25293992": {
-   "title": "Here’s something to talk about around the table this holiday: Your will and final wishes",
-   "link": "https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories",
-   "summary": "These topics are tough to discuss but so important — both for you and for your loved ones after you’re gone.",
-   "published": 1798034400,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798034491,
-   "id": "6600d4aa25293992",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "423916cbd520cec4": {
-   "title": "Bitcoin ETFs are on track for their first year of net outflows - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3NCT0I0SGdYa2taZ3pJX0ZvcFpuUEdOb2JSTmNpQjIxeW9HQjZNTDNuME5vT1gyd09FMzFOaXVUQzByQTF1ZkRYT2M4T0hpMFJYVHpIdlRIV1VGQUxvLW5adC1IV01tcklocHVZM2lJMWNLN2sxQzNlQjBHczl4LUtnX3BGUjRvQTNQTVZRMUZ0cHkzNGlJUGtVWXRCODhwQXdWbENxT05LYjRCMmc?oc=5",
-   "summary": "Bitcoin ETFs are on track for their first year of net outflows Yahoo Finance",
-   "published": 1798034453,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798035076,
-   "id": "423916cbd520cec4",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a35c6d59c6f89747": {
-   "title": "Bitcoin 2027 Forecast: Why Dragonfly's Haseeb Qureshi Sees $80,000 BTC - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUt5UVlaMFBVSDFRUXR1ajdJXzlmVjBxN1ZTbmJPOGZTbjRYQlJGU3dkMjBmTHNIdTFUX0gtTmNSdHMtS3lyc0ZDZmNPeThqOVdOcDlBeHJKaFNQN2dQZ3oxNzJGY2owR0hvNTdYRzE5UzR3ZGpPSmRYY2dxV0YtRzdTX25BY3dxTi1hTDdEc0hQUUh0ZWFjRlRyVHNIZ1lzUEpmZncwYjZPYktYTzRCV2tPdTY4TEcwMDdTQWROTDgzTC1rU3B3?oc=5",
-   "summary": "Bitcoin 2027 Forecast: Why Dragonfly's Haseeb Qureshi Sees $80,000 BTC Benzinga",
-   "published": 1798034405,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798035076,
-   "id": "a35c6d59c6f89747",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "0b94db75f3cb04da": {
    "title": "Ethereum Rallies Stall Below $1,590 Three Times in Four Days - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQUtFWmN3OXpUejljZUJPRDNEOVd1VjR6eTRvZ0c2RTZSdmlmRGFwVnBvNUc1NHBZNjdBN1ZhcDc4dEJkR2R4dDFQMjNvSVJXdzUtM2pPSjRpeW5wcmVwZC1MRWtoLUc0UmdBeEJHODdMeE03aDlnZEJ2cll6LWc1OFZUb1dLWUxNZXhzMGRR?oc=5",
@@ -72,66 +15,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3f4d763e511a1096": {
-   "title": "Exclusive: Solana’s SOL falls 54% in 2026, but institutional investment grows - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xeFF4QVRmX3dDX0xja2x1TkdLQkdhT0ZqUTdqbTRpNzZxSEpZbEZ6eEFmZnloM3hGdHdUM1FwbmoyZnNVZGdLejN3eF9YcXdDdEhDMUhybno0RngxMFlaNUZOdURyRWNaME1GSDRkYjlCY0lNcGlnYjNLMA?oc=5",
-   "summary": "Exclusive: Solana’s SOL falls 54% in 2026, but institutional investment grows Crypto News",
-   "published": 1798034400,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798035076,
-   "id": "3f4d763e511a1096",
-   "score": -0.221,
-   "words": [
-    "falls",
-    "institutional"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "039d436506e4b4a0": {
-   "title": "Japanese Equities Are Coming to Solana’s DeFi Ecosystem - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZkV1QTlIY1RodjI2WDRlMFZxb09KNDdNczh1MGtkYjRacjlVNjJtVlpzR3VrVmdWNVZidTdmUDFvUFhuRXVWd3doTHpGU2RvaFA4TVJlZVNiQkFSLXlpMVQzSUx3S09JYVlZMlhtelo2U2J3bGZaWV9BZnU?oc=5",
-   "summary": "Japanese Equities Are Coming to Solana’s DeFi Ecosystem Kriptofoni",
-   "published": 1798034040,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798035076,
-   "id": "039d436506e4b4a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5b8f83a07a717cb9": {
-   "title": "XRP News Today: XRP Holders Can Now Trade 47 Tokenized Stocks - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdUZ6eVBMZjQtUVpLOF9lNVdvamVDSlVSWDE5aVZsYVJTc1U4ekF5cS02TExoOVhfb3d3Y3R2TGU5NUt6emtyX1ZEZFlhXzUwTV9rS3N0RlZ4d0ZLNmJ2dVJjT0drNlNwQVBmS2QwenVqd3ZkaTlCNGdjRVhzSVFxeWpwemhDek82RnNUV2VSMDgwQQ?oc=5",
-   "summary": "XRP News Today: XRP Holders Can Now Trade 47 Tokenized Stocks Coinpaper",
-   "published": 1798033949,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798035076,
-   "id": "5b8f83a07a717cb9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -155,43 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "90a6f9ec67f87730": {
-   "title": "Sticky inflation is squeezing Americans as markets put 85% odds on a January Fed rate hike - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWkVTbDZTWUJrSThOQ0J4OEJxYzJ4TFlsaXN3dnFpemZZQl9LeGxaMUo0V2pvOWpjQmtLNkV0Y1RfXzlfbGJYcmNwT0I1UXYzR2dhZVM4WXNjZnJjWld4T2R6Vm9XMTNWSXByS1cwZVlHOVl6alFNeENDVFQyMVpfSktUeFVvc0E?oc=5",
-   "summary": "Sticky inflation is squeezing Americans as markets put 85% odds on a January Fed rate hike International Business Times",
-   "published": 1798034065,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798035076,
-   "id": "90a6f9ec67f87730",
-   "score": -0.96,
-   "words": [
-    "rate hike",
-    "sticky inflation"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "627a027e55e81bb2": {
-   "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - WRAL",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGw4dkUyTzlGd19rbjVObHA3NFVteXdaOEpCUjNhWE16UDJqY2pRblV2NjFrTThURXVxUlg1LTZGYXJFNXlWemVCczhoa1FvcXU4cGZ4aDFpVkxMMk5XNTdNT2l2NjY1c3hQRmc5Z1JpekpER2FsVUpXT205UnpwMi1OX0NIZXN2eHljekxUX3YwODktSE83SEs1SGxkRjRTX2UwblpFWmpjOXRyTkw0bVpCUXpjc3J6YlJJbFVYZ1FYbjZiM2RPUw?oc=5",
-   "summary": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target WRAL",
-   "published": 1798034105,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798035076,
-   "id": "627a027e55e81bb2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "d426d589d0e6f33f": {
    "title": "US Core PCE Inflation Holds at 3.4% in November as Fed Rate-Hike Bets Persist - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oTEdicGRva2NyUEFicnk3aWRzOGxrbDMwdFdGc0JqOEZBNERTdnJmMlAydzd5eWUxVUFjX3piZVg2cEhwNkFiMDcxblJmLURjenhZampJZEFGM2lJSEVpV08zVEU0Y2dna190NDNTZ3c0YWhfVkE?oc=5",
@@ -201,40 +47,6 @@
    "kind": "makro",
    "first_seen": 1798035076,
    "id": "d426d589d0e6f33f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9eb404f0fce8231d": {
-   "title": "Traders bet on further Fed rate hikes in 2027 By Reuters - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeDYwSElScUNFVktBOF9hMTUwaTMxNTRXaWxINVJ6eDRJU2R5TGFGUlBhMExhdHFSWDBRMndLZE9rTmFJN0Z0UUgzSUIyVmg5MlRESVJ5emdxOHA0TDB4TzR3VlVEQjdPc3N5dzV2dlQwM2hnY1YzT0Ruc09IV0V5QmpMUmdaclpvQzhFcDNPRHJlVjkwYlJSbnlhVl8wdw?oc=5",
-   "summary": "Traders bet on further Fed rate hikes in 2027 By Reuters Investing.com",
-   "published": 1798033902,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798035076,
-   "id": "9eb404f0fce8231d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "9597cd426a790056": {
-   "title": "Why US mortgage rates rose when the Fed cut rates in 2024 - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkJFTkl2anEwLXFqZDRGMDJtUjItUXk3aE1ZLXd5STlVVmtIUWFCTnlIYzY1Z2l5V29zYk1CR19rWk96TmVsNFFlQy1nYXNheDl1VmllaVVFZGtpbGw4RzFQY09aLW83NjRobTFvdENLSE14aS00V3l1ZUZ2dnRFQw?oc=5",
-   "summary": "Why US mortgage rates rose when the Fed cut rates in 2024 Around Prague",
-   "published": 1798034400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798035076,
-   "id": "9597cd426a790056",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -297,27 +109,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 18
-  },
-  "91b824a57c113b3a": {
-   "title": "Boba Network to Shut Down Ethereum-Based L2 Solution - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVUZkYndHcGtrZTRIOXk5a3BMeHVHbFBkRmFyR05QT1Z3cU1iVkY2N2xsTE9TeDNSMUhHRFljMWZyeTNfY2xpZjlNbTB3dHdnZDZJSWt0SV9vakRldHZkTzF5TVlBYUlXZkJTSmpaYkg2Q2FsamxQUFpSdEp4ZUhxTHlB?oc=5",
-   "summary": "Boba Network to Shut Down Ethereum-Based L2 Solution ForkLog",
-   "published": 1798034400,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798036284,
-   "id": "91b824a57c113b3a",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "24742e9dc4811e0a": {
    "title": "Can Ether, XRP and Solana Keep Climbing While Bitcoin Recovers From Its Lows? - Kalkine",
@@ -439,25 +230,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "aafb1572eec6b0cd": {
-   "title": "Euro slips as US economic data keeps Fed rate hike expectations intact - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2dPLXRNLTNhUjJqMEVaMXFPMVRXY0dIZ2RGZmI5S1ZZZm1iX1lmT1duZERHTWRqMG02WlVDVlZQWWtHZWprTmJQZjI2ODRzX1J1cUtjZDBZV19nelRZV2JJUlRoeDBGUVV0WDR6UG03aUQ4eGVPWmVkYTVuT21XX3FpRkhzMEUxYVZQaWpWc0lvMzlXU0d3MmV2TDJYWHJSb3NVWEg0bU9hRDFUc1pTTlpnVQ?oc=5",
-   "summary": "Euro slips as US economic data keeps Fed rate hike expectations intact FXStreet",
-   "published": 1798034385,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798036284,
-   "id": "aafb1572eec6b0cd",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "33a0f20d2ee51c02": {
    "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus - Invezz",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORnkzYjB3VUNWNEw2QWE4eElJbmdZVnZ0WUduWmZWWWtMUmtVeGxoazlnTHlmT21rZlN5dHMzUlJERmR4Q0U4WUY2WVpKSTdhS3VJS2hIOFprd25ZZE96ZkE5V01ERzcyRXo2NFVjelpWeTRDN0RITlZ0V05Hd1pMQ2YwQ0RRa2EzWjE4VW92X3VnakZ2cVNQUW45WnlTQkdvUGVRalB3ckFsa2xXVEZieA?oc=5",
@@ -578,27 +350,6 @@
    "score": 0.635,
    "words": [
     "jumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f61268da6b421cc7": {
-   "title": "Bitcoin ETFs are on track for their first year of net outflows - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjdWcThOOVRDUzJUSTlUWmhwNzdQOTQya0pIdHZuOTlrUF8yTVhDUExoSExiVUxDdmI0aXdhLWtIRDZBcXQ5QWZqS3E0Y1h5Q2Q2ZFVublpqcWVWQk8xWTE3Vm41cGVPWFN6NHNxMDZBR3RTQWpCU2tBZ3ZDVElMWUhTRm16Nl9yNDZiQUdqcFpMaTM3RG9jT2lRSl9xaHJTdjdYdk5KRWp6R0NGMGtqSWRR?oc=5",
-   "summary": "Bitcoin ETFs are on track for their first year of net outflows Yahoo! Finance Canada",
-   "published": 1798034453,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798036875,
-   "id": "f61268da6b421cc7",
-   "score": -0.716,
-   "words": [
-    "outflows"
    ],
    "coins": [
     "BTC"
@@ -1389,25 +1140,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "317a41c8cf4c5133": {
-   "title": "Bitcoin 2027 Forecast: Why Dragonfly's Haseeb Qureshi Sees $80,000 BTC - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTBDSkFyOG1EQUpDSnZNWFVZMkFzd29aN2piMGd2QVNfSjVWd3Z2N2JOT2JxUVg4N3dERVhubmlQbkZ6N2xlekNMZzRpQ3NDTTlLTGUyWkZqVGpGakRlTjBGMzZsSjNqS3BXcmgyZEY1bndKMmdNLURXaGJxQjV2WHRQOVpyS0N5VnhUandiVDZUbVFJWVZjaFZYRWM5amxjVTh1X2pjY18ta3RDV0V3VXcxVUdUWUlRem5MMG5BN0p5ZTkwNnc?oc=5",
-   "summary": "Bitcoin 2027 Forecast: Why Dragonfly's Haseeb Qureshi Sees $80,000 BTC TradingView",
-   "published": 1798034405,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798038675,
-   "id": "317a41c8cf4c5133",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8bea52379cced8e5": {
    "title": "Can Bitcoin price reclaim $50,000 as US core inflation hits a three-year high? - Crypto News",
@@ -4232,26 +3964,6 @@
    "id": "d27d16cf1e697e4d",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a5f1d22b7b0b450d": {
-   "title": "Month-to-month inflation down in November as oil prices fall - The Detroit News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQejNmWlNXZS12TG5YZWlWVUQ2X3lzT2dIaEpvZmVwTHRUYmRiVDctU1BadkVXcHVoODYxempjQXVNRnNGTGlIdFFLZ0Q4c1loOGplTFdCS0JOZUgtaDc4X24wUkRwbzVBYTBsbldscndBd3pVYXZ0VDZrYkpfSnY5U1ozS0ZnRGdMb0NaNF9ZMzVONEhUb0tVdFNfUUtFX2x5M3JweHFxX3NENTlS?oc=5",
-   "summary": "Month-to-month inflation down in November as oil prices fall The Detroit News",
-   "published": 1798034280,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798044061,
-   "id": "a5f1d22b7b0b450d",
-   "score": -0.588,
-   "words": [
-    "down",
-    "fall"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -22367,23 +22079,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "67469c35863a184a": {
-   "title": "Traders bet on further Fed rate hikes in 2027 - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRFVJaEtERG1kT3ExWlRyRmdUWW1TOWNRTjFzMnU2MWJCVXA2elU3Qzh0SHBEeGx1aEhWd1pZYkE4ME8tMzNoM09IWTNaOGRkWEM0Qk15QS1SS0xrTzBreEVkQXBSR3FHYWJuZ2dvRkdOZHlUcm5SVjZqNWEwU2VGcEZjR1NVaEEtV1B0aGVQdjZiSUNx?oc=5",
-   "summary": "Traders bet on further Fed rate hikes in 2027 Kitco",
-   "published": 1798034091,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798110632,
-   "id": "67469c35863a184a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "d0b6c695be239451": {
    "title": "Trendy na CoinGecko: Bitcoin (BTC), Venice Token (VVV), Zcash (ZEC), Official Trump (TRUMP), Starknet (STRK), Ethereum (ETH), Pump.fun (PUMP)",
    "link": "https://www.coingecko.com/en/highlights/trending-crypto",
@@ -33742,7 +33437,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "352cc3987c9cb0bd": {
    "title": "$Bitcoin (BTC.CC)$ JUST BROKE ITS 15-YEAR SUPPORT LINE. 💀 - Moomoo",
@@ -47654,7 +47349,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "22b431a40dcf37b9": {
    "title": "\"I'm Going to Sign It\": Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks - 24/7 Wall St.",
@@ -48319,7 +48014,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2c68fed52132574b": {
    "title": "Ether Reclaims $1,600 as Large Wallets Spend Millions Buying ETH - PrimeXBT",
@@ -48442,7 +48137,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0b8e8b77422f8dfc": {
    "title": "Bitcoin’s Biggest Mystery: Could Satoshi Nakamoto’s $50 Billion Fortune Wake Up in 2027? Blockstream CEO Adam Back It Might - Yahoo Finance",
@@ -49261,7 +48956,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b45465e980c4fb08": {
    "title": "Polymarket Odds Today: Bitcoin, Ether, NBA Christmas Day - RG.org",
@@ -49510,6 +49205,198 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "7a1fda556271c713": {
+   "title": "Bitcoin Is Down for 2026. Is It a Buy for 2027? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51ZW0yZTJIR0F1YmwwV0ZpbmttQmhBbG5DbUxLUl9uOTE2M2JveDl5elFBRVdNLWJmdHN1M1VRTTRmY3ZieVJ3czZKWnlOVEtuRlFnaVNGSHYtYXNpazZ1R3FXM0JoSndtRktSeW13?oc=5",
+   "summary": "Bitcoin Is Down for 2026. Is It a Buy for 2027? Nasdaq",
+   "published": 1798205280,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798207292,
+   "id": "7a1fda556271c713",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "55461503f01d7c6c": {
+   "title": "U.S. Spot Bitcoin ETFs Draw $281.7 Million on Christmas Eve, Reversing Weekly Outflows as Fidelity and BlackRock Lead: - HedgeCo.Net",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSGxrd1I5dElORUdKNVhFUmpHN1JGRmQyelVRWGZxMXppRVpFaDNXRXh6bURQT3hqeFF1dWcxU0xiZ3cwRlRjamVKQjlGUkpqcXNia1ZJbWkzcUpVRnUyUUU2Y29PRnZHM1YxcWx3OC1OT2FHdXhQSDdPTnFQSHQxZFg2X1ZRVXFHTEdkemhwTXdva0VqU1hEOWEzNTNaZ2FQREgyQ0RiNjJFN3RycmUwRUoxeWM3SnozUjZWS25TWFk4cWlGMHR2S0tXV0xGQTlLcmtpS1pLaUFSUDVSWFdHZmdhNFFpQQ?oc=5",
+   "summary": "U.S. Spot Bitcoin ETFs Draw $281.7 Million on Christmas Eve, Reversing Weekly Outflows as Fidelity and BlackRock Lead: HedgeCo.Net",
+   "published": 1798199319,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798207292,
+   "id": "55461503f01d7c6c",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f0888b83149bbc8": {
+   "title": "A SOL Strategies 102 millió kanadai dollárt veszített, eladta Solana-állományának 35%-át - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTkU2Z25pcm5WblE0REZjVTZKVG9YeThSYWNLVVpYQ1BjUG1SbUd6S0YzM1Vkcm5KNHE5cWdPaFZOdU1BQVJLMXZmYWpQN2lEM1BlLXRkZ1QtSFFEUmY5N19jTDg3aUhuenNHZTB0S183bXlTZjBqRGx4ejdlTUJsZXJRM2xXTUxfVFEzdg?oc=5",
+   "summary": "A SOL Strategies 102 millió kanadai dollárt veszített, eladta Solana-állományának 35%-át CoinMarketCap",
+   "published": 1798151400,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798207292,
+   "id": "8f0888b83149bbc8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e27d49a6dcba026a": {
+   "title": "Gate Announces Critical Decision for 13 Altcoins: Collateral Support to End - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2NmhUb1R5TGJzcVpHU1ZzaURwSWM2TVJ5ZjBCYmxTLWh0VnpLS2wxR001U29pTFpKRUlXanp2YndGZVVZanRBUGd6T1RfYzdWUFRZeXY3dHRPbmE0S0dpbThnUnI0clBpazc4STFEVXpMZU1LcmNETXdrOTFYUQ?oc=5",
+   "summary": "Gate Announces Critical Decision for 13 Altcoins: Collateral Support to End Kriptofoni",
+   "published": 1798204560,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798207292,
+   "id": "e27d49a6dcba026a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb4646472037006d": {
+   "title": "Binance VIP Loan now accepts 105 bStocks as collateral for VIP 3 users - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jQkZJTXowQU1iZGloMmVkVVpManEyYWVZRW9CME9TUVdJZ2ZWM0VsN2pWRDRua09HUk94UFVXbmg0MWFyWVM2TUhCR1NxODN4OVpOM185VGRZVjc2TGUyMnBLU1AwMWxnU1Y2dGlVNFU?oc=5",
+   "summary": "Binance VIP Loan now accepts 105 bStocks as collateral for VIP 3 users Crypto Briefing",
+   "published": 1798146456,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798207292,
+   "id": "eb4646472037006d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d027bae456d7572": {
+   "title": "Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically Cheap, but Comes With an Enormous Catch - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRjRUUWNiZUlnV21rUVpzZVQyYTl3Z0drREtxUS0wVG5WQ0dyVE13c0dEQmxFT0Z4RlZsUkh0TTZab2Q1ZFlkT2sxZWJLMVc2SVVGVnpfYWNRU0lXVFQ3UmxTVTlvdUJSZkpBVGpxem94VmVUTUlLN2xNN0YtRm5xY09EeC1wVmVDSWNjZkJkSVRfajduTEl6VUJ1S0JsV3JPTDRSY0Foanp4VzdP?oc=5",
+   "summary": "Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically Cheap, but Comes With an Enormous Catch Yahoo Finance",
+   "published": 1798206061,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798207292,
+   "id": "7d027bae456d7572",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "549bdc825caff30d": {
+   "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdU9SaWs4bEQwc2VmejNMZGtsWkxfTXE5NFB0aEhpS3FOc3R0OE5aZjRPV2ZtNDR0b0tLQ04tQlRoSXA3MWlmbjFKWlFuQXNSYTdwQUdsU01SaWVCMlRyVFF3dFQwVG5hLW5IZVg3cVlocTJDT2kyVFhyNFRiQm91Szc5a2NDcnBqQWx3ZzU2UVJZUWktRFZBSXVfTk0ya1RaV2xBc3l3?oc=5",
+   "summary": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market 24/7 Wall St.",
+   "published": 1798206720,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798207292,
+   "id": "549bdc825caff30d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89280eabbe8b63c7": {
+   "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTXFNbEZxR1dldUhLZkJrT2JGYW91cHFxR0VwVXZQMlozQ1hLR042V0tMVXpmcDlVOGZTcTBPVXNUa1ZNalpFN1pBUTRVdG5xRHNJQzRDa0NLZkdxQ3A2RHY5SERCbzVsQUFSR3FVa2ZValpNWHNrYWo1X1lUcDk0cHVUVDl2TWFDMkRuaXotUmVMdlpSRzZNUVVsaXJBYXUza2tZNDNsTkgtV0lBUFdQRENDN0twblF6NGdzQUdFdk1vNlNRMVhQSnlUTG0xZ21PRlVqTm93?oc=5",
+   "summary": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 The Globe and Mail",
+   "published": 1798202659,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798207292,
+   "id": "89280eabbe8b63c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "a9779dad336d567d": {
+   "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFqa1BSMnkyOGY4WV9yRzBGVk1pcUo5NFVleXJEU25wdTRoVzZNNFoySTZ4TkRQci1JUERCUWNOdnJFWEV4YjRlb082bW1GV21IS3lYMGNXZjYtYXpKXzhOMjZabUtCVkJtbFRscDlOTVVTNmJlNVlLd0JVZEYwQ2RYREQ1eERwMU4tc2ZQdUZuUkRnYnUwTg?oc=5",
+   "summary": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning Yahoo Finance",
+   "published": 1798150620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798207292,
+   "id": "a9779dad336d567d",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8a598e7e13f1dc36": {
+   "title": "Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically Cheap, but Comes With an Enormous Catch - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeWE1eXA1cTNxRDNydzhZTGxDMnZkLVl6RUNFY0hkUDNoUmZfYkxLRzh5azI5TXZZcTAwWUNoQnU0RDBKX3paR2VBUDY3X1NxWVVBY2NQMk1HVmRYLUF5eEdPcDgzcVVKUkNob1M3RTZoYTQ4bUVFNVlvY01pcjAwY1RwdldKeGNhWGFKMk0tc1pkcy11NU5sVDI2S0sxWXdCZnBCVW43ZzZHbkE5eVdmejR6Q1AzZlNsbmZwcEc1SVQxckt3WjgzekpPNGk3QUVkdVlmWHN5TjVvZkdsZFU0?oc=5",
+   "summary": "Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically Cheap, but Comes With an Enormous Catch The Motley Fool",
+   "published": 1798204861,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798207292,
+   "id": "8a598e7e13f1dc36",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3271ebba9712b976": {
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+   "published": 1798038966,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1798207292,
+   "id": "3271ebba9712b976"
   }
  }
 }

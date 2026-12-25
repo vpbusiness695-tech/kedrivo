@@ -41,8 +41,10 @@
    "direction": "long",
    "since": 1798198304,
    "until": 1798205504,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LINK-long": {
    "coin": "LINK",
@@ -57,8 +59,10 @@
    "direction": "long",
    "since": 1798198304,
    "until": 1798205504,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-long": {
    "coin": "BTC",
@@ -119,16 +123,20 @@
    "direction": "long",
    "since": 1798196492,
    "until": 1798203692,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-long": {
    "coin": "AVAX",
    "direction": "long",
    "since": 1798197667,
    "until": 1798204867,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-short": {
    "coin": "BNB",
