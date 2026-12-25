@@ -1,119 +1,5 @@
 {
  "articles": {
-  "1255fff3e7e039cc": {
-   "title": "North Korea-Linked Hackers Accounted for 86% of Crypto Hacking Losses This Year, Stealing $8 Billion - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZRnF4UHpDbnhiRTZfUmVUNHZIU3dTQjZuWXdmeW9uTW9CRlhjWkg0MGcxZWNxb3FGbGdlS3FaNTlCQzA3eG9IY1lZRWNjalBrV0lYNw?oc=5",
-   "summary": "North Korea-Linked Hackers Accounted for 86% of Crypto Hacking Losses This Year, Stealing $8 Billion bloomingbit",
-   "published": 1798002346,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798002671,
-   "id": "1255fff3e7e039cc",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f70ae9ca1a7db5ca": {
-   "title": "XRP price at Dec 23, 2026 at 1am EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzZoNGN0djdBUUlYNVRpOGVad05QT3JLMHA2dHpnSk5LN01WSnBrVERtRkQxVG9LS0cxTzdHUEFnRHhYT2lJQ1dzZlBnYTVlcGFkQVVTZVV1cjJuanZsdnVuWXVaZ0FjZTV2YlFFaldHR0hfMlFSbE1rTFdkSW5tRnlpWlNkNjJ0aEdPa0NlQmhfUl9fNDdHQnRTR05fWjNfN01MOUlid1YtWkhzamc?oc=5",
-   "summary": "XRP price at Dec 23, 2026 at 1am EST Prediction Market Robinhood",
-   "published": 1798002165,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798002671,
-   "id": "f70ae9ca1a7db5ca",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 22
-  },
-  "390faba6978a95d9": {
-   "title": "Dogecoin Price Forecast: Steady Korean demand struggles to lift DOGE - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUDVMWENMa0lTMWVRbTJBSUFJSFhkelhtTE8yd3ptWkR6dmJOVjNWTzdueWtlM25Kal9POGRJNk1PQVZjRUNEeWFETWFUX2hjSzhfbjF2LW1Mb1dueEk0VGtkTEppR0JyN2FVbkhpYTFiMDBCLW5CbTcxMHltVE5QY0JvRlNMV3h0bjA2Wi16NENaRzk5T2g5MTRpZjZnSy1fR2RhWlVoYjBtNGtObV90LWhNZ2lmZTYzbTlIeXpEWkhYSXR3bXdueDlUX0tZdExJZmc?oc=5",
-   "summary": "Dogecoin Price Forecast: Steady Korean demand struggles to lift DOGE www.tmgm.com",
-   "published": 1798002345,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798002671,
-   "id": "390faba6978a95d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "9c0354fa0bcbd08f": {
-   "title": "Dogecoin Price Forecast: DOGE struggles for gains despite steady Korean demand - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaElsdjhSOEJlU1BpOVpacWtBYy1PbjF1Z0tBMTRmX0o3MDBqUngxdzM3bTJOZUxpTUczN3lYbHdlcHZBallNZDVQZUtHQUQ0b1ExTVY3Y1pkU2dLcHF6Zi1iMUxmajZaU0szd0hWTm1vWnV2c0ZwRjhYMjdpMG80MXdHXzl2UVhNQUhpSW5EbVlWZ09UejdpV1ZKbk9qVTVrUjVJV0NDcjdWQU1seG1kcnJhVDBoRi1nX0RVbjdXVy04Zmp5bkxFNHBWNmFqUWc?oc=5",
-   "summary": "Dogecoin Price Forecast: DOGE struggles for gains despite steady Korean demand www.tmgm.com",
-   "published": 1798002104,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798002671,
-   "id": "9c0354fa0bcbd08f",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "8e000a3bfd64029c": {
-   "title": "Crypto News Dec 23: Is the Market Hiding Its Next Big Move? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZXhFeDZieDU5S1RYcTFvYXIwRElZNS04anpqbzJ1dzJyNkY3aDc5ZmJIREhMTzVuY0ljMXl3Zzl3Y1VqOFAyM3pxSFhLVVBnNGhoU2tvVDdMY1N6bG9pcVRJLTA4UTIzdFhJeGhqSlhkRDAtRjlnMjY0OFJNRl9Gc2VaTXBNaDdLNk1OeXVRMUUxcU5CWEtn?oc=5",
-   "summary": "Crypto News Dec 23: Is the Market Hiding Its Next Big Move? CoinGabbar",
-   "published": 1798002300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798002671,
-   "id": "8e000a3bfd64029c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "614a3ec6e4608260": {
-   "title": "Anthropic Probes Post-Quantum Security for Bitcoin and Zcash - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1Y1LVoyYW9JVzNseDZKWXlCbjdtSTdmVFV5amt1eXUySEdCUmpBUFFYRHoxYUVxbVd5aTNVOUZtdWM3NlJXZmpLZjU4cHFyN2sxUElwUDBpNEVJT0Rod2xtT2tLak5QNFFzWlVrSXhWeXVMS3NITGR6TjRlQnZHMGF0VlVka0hhczRwOFV1dEFFbzdQ?oc=5",
-   "summary": "Anthropic Probes Post-Quantum Security for Bitcoin and Zcash CoinGabbar",
-   "published": 1798002420,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798003273,
-   "id": "614a3ec6e4608260",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ca7e5c248c51200d": {
    "title": "Two Passports, One Plea: Israeli-Russian Admits Laundering Nomad Crypto - Finance Magnates",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTWJReFV1czVSNWZWTEpuV3F0dUJwdGxIYVhJaWtwQkttRkE4c2JLaEpJTGZaazZtWUlrd01NcDF3aXg4a1FSa0JDbTl6cmtVTmVGSVY0bm1QMlRxTnY1b1k3YmlVTGZDM0pzcTg3aWVrTEs2LUF1UGVEc3pUOEdEOXJmNFFXVjRhYTYzX0hWOHMzN05xQWJVVG8zQWJYUFVrbkxCWUtGcUlIWDZf?oc=5",
@@ -128,42 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2bac7bae2efa7eff": {
-   "title": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 — Says Chip Rental Pivot Could Be ‘Fantastic’ For Shareholders - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2dHNnpnTHZFRDl6bFdOMHA5elhfZGJMdDUyU0EyRGRLOWhLMVpLbEwzN0NhRW8wTUwtT19LZ2YyYjFFNndVQ3Fwcm80MzVIM1RSdkUxN2RHdldVZ0xWa3Q5V2EyRXhtN3ZHZkNCOHlHUUdJLXZOUWhrcWR1Q3ZnX1ZoQm55RWdHODdIdkRtcTNPeWlicVNyd2FURXQ1dEU?oc=5",
-   "summary": "Jensen Huang Strikes Bullish Tone On Nvidia Heading Into 2027 — Says Chip Rental Pivot Could Be ‘Fantastic’ For Shareholders Yahoo Finance",
-   "published": 1798002180,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798003273,
-   "id": "2bac7bae2efa7eff",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "645c1c50532b2f5f": {
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-   "published": 1798002459,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1798003273,
-   "id": "645c1c50532b2f5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -4702,27 +4552,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "d5c77f4afac218aa": {
-   "title": "Binance Coin Slips Below US$457 After Three Tests and a Breakout: What’s Next for BNB? - Analytics Insight",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYzQxVDVfZXBLTUhnTU1HenZPV1ZpWUpfV2JtSVBnbWo1cDBTNXVad1ZKVXF1Wjhvb1ozUWdlYUQ5TXN2X19RLTZoLVNsZTlPMl9VS0IyVDB4TjR6V2ExMDFrWFNGclFrTC1tUmVUX1AtY2dGVEJKVGZqMjBwQS13WnVMcjRvSlNnZGtPck5kVnpyeGhSdUI2LV9YbjI1eGNvcng0ZFpuT1MtOVBFUFRmaWlIUFZxdmYyWEFicUNYU0MtRHV6em54N1hkMm00WXlIc0pHRGFMRDZYbzh0c2VEdjZR0gHvAUFVX3lxTFBydHl3X3djclpEbV8tSmlVYTZXUFJocG1vMWsybGxOb0hnbHp5MmF1S3MzSzAyU2NXcXZ0UWp0WlZXV0d0VG84OGkzZE9xalc4M1l6MmlBZHAyMDJpYW1VdnliXzhNN1dwUjhtcWdaQmtuWXgtLV9QTEV0N043eWhKVS00a1JaX1F3eTFqNW9qWEJibDdMczdBLWJBeG5McE5HVmFCRFBualg3NFhxb1F4ekZMbktHUGRnYU9Jb214amdFMHJqZkQ2SUxSdUFRU19kVVhlZUlYR24wSm5qbGxYd2hzSmtHY3pJMHA3dldZ?oc=5",
-   "summary": "Binance Coin Slips Below US$457 After Three Tests and a Breakout: What’s Next for BNB? Analytics Insight",
-   "published": 1798002398,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798021268,
-   "id": "d5c77f4afac218aa",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a95243af269574ac": {
    "title": "Bitcoin Crowd Optimism Preceded 7% Corrections in 2026 — Here’s What Analysts Found - Yahoo Finance",
@@ -26090,25 +25919,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "34fb0c565fb2ee29": {
-   "title": "Dogecoin Price Forecast: DOGE struggles to gain despite steady Korean demand - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM2tEX2xDZTNsdHI5VHYxWVpOeDZDQVNLSUtTT3VFVzdfQmtnR0M4OVRsR20wODgzcG5HQTBhbjhpRENQVW10UjZtNmp3X2FyZW1nYVhQU3k3QXRyNzlHQ1lTaUc5X3dpTUtqM1A4S0dSVXNJb3MxdEtfWWNUWXBfbHUteE43MEJraFJnVERfc3N0LTFBbFFKQUxtcWt0NWNzZXZvMzRDR2p3ZUs0Q1lTQ2w3eEd6S3VaMkV5c0dEejhkV3A2cUNLWDVJdzE0ODJsQmc?oc=5",
-   "summary": "Dogecoin Price Forecast: DOGE struggles to gain despite steady Korean demand www.tmgm.com",
-   "published": 1798002460,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798072283,
-   "id": "34fb0c565fb2ee29",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "b3960edc4f2f70df": {
    "title": "US Treasury Clarifies State Pathway for Stablecoin Issuers Under GENIUS Act - BeInCrypto",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hOU1XZ1JJdFpfcGFUeUlldU5BelVWTmFOQnp2WEMzejlJeDVTcFpnZGtNMUkwLWFfYnhqUzkxWlV4bXczaU1teTdSOHBuM3p4UnZ5SXo4QTJNNGx4OXZMSzU1cmJoYUtuTk95VWE5a09HS0J4?oc=5",
@@ -28894,25 +28704,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "811ad5ed2a32ac72": {
-   "title": "Dogecoin Price Forecast: Steady Korean demand struggles to lift DOGE - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOakhFV1p2NnhoSXpMb3ZzeEVkTVRhdHhraFM3al91YVRjNzd3YkdKMWZRMDRtdklXZW9DbWhjTi12cmNxVWJCSlFBMTVfOVN3S3VWdGE5UDdkRVdHT3ZJNndZZE15X0YxY0tSTTZtRjk1am9wOHFBR0hwdFhPVkFORWJwdEFXRzEyZXZ1Z09JcDQxMEtVVE5yNlF3N1F5NlQxZ1lRN0JHdXdxTTFxbk1rOUpiSmg4dEZzbDNvYnBGUnU5bzJhMU5wTG5OczlWQQ?oc=5",
-   "summary": "Dogecoin Price Forecast: Steady Korean demand struggles to lift DOGE www.tmgm.com",
-   "published": 1798002103,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798088502,
-   "id": "811ad5ed2a32ac72",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "5be4dd429eb0f264": {
    "title": "1 SOLLC to SOL - Solana Lean Classic to Solana Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iQXZESDFUYV9aWnE5eFpySktSVEtEOVBKcHdKT0pNNmg5ZnRNOUp3dllrT3I1enAwcDdVWU9GS0I3RmJpT0F5d0JHVkl2U1VGT2tQaG9rYTV2TEVSU3pZUDRrOWQ4Z3lkTHBaSVVYWm9GdER4WXFR?oc=5",
@@ -30931,7 +30722,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "468a9c72c9dc1f9e": {
    "title": "Worldcoin Rallies, Outpaces Bitcoin — Sam Altman’s 5 Principles For A New US AI Safety Agency And Eightco’s Massive WLD Bet Draw Attention - TradingView",
@@ -32944,7 +32735,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "48333859d6f5b4d5": {
    "title": "PENGU Price Rebounds 11.6%. Can Everyone Cash Out?",
@@ -42202,7 +41993,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8efae1342be32bd3": {
    "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
@@ -49731,7 +49522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1f8919613e1d3470": {
    "title": "Phantom Referral Code \"cashback100\" – A Guide to SOL Transfers and Applicable Blockchain Fees - Steady",
@@ -50745,7 +50536,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "316ad65122484850": {
    "title": "Global Virtual Coin Price Today | Live GVC to USD Price, Chart & Market Data - Binance",
@@ -50762,7 +50553,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "655e23aed57a806b": {
    "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
@@ -53430,7 +53221,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7a2d0b35c62b5641": {
    "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -53447,7 +53238,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "642555ab0a3eb43a": {
    "title": "Convert LINK to GYD | LINK/GYD Conversion Calculator - KuCoin",
@@ -53635,6 +53426,146 @@
    "id": "064fe755412e7e88",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98320c221f10d952": {
+   "title": "Bitcoin, Ethereum, and Solana climb as easing US-China trade tensions lift risk assets - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvdVV0bWlhcGNxMi1nMHJBSlBMcHAwcWYzdWdyeFN1ZThtZS1GUmN5T3h3ZnYxUUV2bjU0SUtrdjl3SXhyWjI5V25ScEtBaUVwem9SM3pZME9vRjA?oc=5",
+   "summary": "Bitcoin, Ethereum, and Solana climb as easing US-China trade tensions lift risk assets Cryptonews.net",
+   "published": 1798158686,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798175462,
+   "id": "98320c221f10d952",
+   "score": 0.537,
+   "words": [
+    "easing"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "030f3d65ded9be96": {
+   "title": "Bitcoin and Ethereum options worth $10.83 billion set to expire today - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yV2ZLSXZ1RFZwekxTOEZTSGFaajBnWUozS1BpYWFPc21GSXVFb3V6TWFlRlpOWS1IQjlyT3hsekYyOGJYQnVDNzhpMmt1Nk1IdW9TR29XT1hVa2IxNVdJeTI0ZFM2V0k3WUlRZEJiSVVfaUVmdWd1RVB6MWliUQ?oc=5",
+   "summary": "Bitcoin and Ethereum options worth $10.83 billion set to expire today Crypto Briefing",
+   "published": 1798175103,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798175462,
+   "id": "030f3d65ded9be96",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "66f1464ddaa92328": {
+   "title": "ETH price range on Dec 25, 2026 at 12am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHI3RFBWX1plY3FGZkNESGNoTlNCMFlrS0VnM1BpNGVYRU0tR2o1SG1jNTlUUGVVaXZGTFlTUld3blhGRUVEZzNDUGd0R1pERnJWMzFIZjNoN3B0NHdVTHY3ZWlITVl6NzBxVVV4Z0tIbld2X3JGQW9ORVJrOGp1OUFXb19VZTk3Vnh2REt4clRKbUpIaUZhVFYyc3NhcERla1hPMEItakdfaUFpdGsyZlV2S3lNbzQ?oc=5",
+   "summary": "ETH price range on Dec 25, 2026 at 12am EST Prediction Market Robinhood",
+   "published": 1798171570,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798175462,
+   "id": "66f1464ddaa92328",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 32
+  },
+  "5f503584004a9a32": {
+   "title": "XRP price at Dec 25, 2026 at 1am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFlfTlZCWW91eDFCdFNzWFI5b1FlTXFlbjY2UEdqX2xDMGtXSEpiRDA3QzVkQUotNW5ybmgzeFkwLURVRk9HeDBIYTRDOHpBc3lOS0RBSDQ2cVpERjhZeEhqdlZlOWNZNnRtS3p2U2RUYWp5OERSUmRoZVprZTNOc1lKT1lRck9Db09Vc3Z5bVhXWVJDTDVQSE1aRDVXWE5sNG9pRUtjVGZxQWNDY2c?oc=5",
+   "summary": "XRP price at Dec 25, 2026 at 1am EST Prediction Market Robinhood",
+   "published": 1798175064,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798175462,
+   "id": "5f503584004a9a32",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c99fb8f1d53cad09": {
+   "title": "XRP Ledger clears quantum-safe upgrade tests – What’s ahead? - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaThrR0dNM3lOUDRDQWt6OVZnZ1pHMDNfQV9xd0hxZTQtY2hiUjhEQXhYZkFyUVBOdU9VenBxQnliM0tmdll1V09vaVNiaXNNVnVHbl83RjIwdFNLWUh6WHp1QTZDcXNuckVlUHp4ZUk0dXNFR3B2VUE4ZFFVY3pEdjFSVGdYUQ?oc=5",
+   "summary": "XRP Ledger clears quantum-safe upgrade tests – What’s ahead? AMBCrypto",
+   "published": 1798174834,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798175462,
+   "id": "c99fb8f1d53cad09",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cba2d9cff666bacb": {
+   "title": "Dogecoin Price Today | Live DOGE to USD Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WcG9wNHk5aUhUTGFCOHBhUmVWelQ0dlV3MUVmWF9FUS1lR0daU2tEaDRLWXNVLTJuX183aENfTTV3ZHk0c0ZxYWhuV0UtRGlJREtXNkRKMA?oc=5",
+   "summary": "Dogecoin Price Today | Live DOGE to USD Price, Chart & Market Data Binance",
+   "published": 1798107362,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798175462,
+   "id": "cba2d9cff666bacb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "2ad36410a6a22574": {
+   "title": "ThaiSEC Warns Against Investment Scams Targeting Licensed - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPekVlMFRqRHh4aFdlRkZXeE9DeUhsMkZnNEoyQmktRTZweFdNMjBfZTQ2bGx1VmFLYUJEY2xna2NrQ1VaS19LTTM5RFZJb1dVWmp5aFh2MjdRdHlLRVU4VklxeXVSRlVPMWYtZ1BqcHg3Y00xcTF3MWlMbDNwWnBqS3J5ckIzNkh3SEE?oc=5",
+   "summary": "ThaiSEC Warns Against Investment Scams Targeting Licensed Coinfomania",
+   "published": 1798173023,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798175462,
+   "id": "2ad36410a6a22574",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
