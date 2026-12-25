@@ -1,22 +1,5 @@
 {
  "articles": {
-  "9805718d0a2ad6cd": {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "published": 1798020900,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798021268,
-   "id": "9805718d0a2ad6cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "562ce0fedd7c26ab": {
    "title": "Bitcoin Recovery Looks Tough Without Sustained ETF Inflows -- Market Talk - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDZoTmhCb29NYVlTSUF1YjJVOTdJTER1b2dwZGM3MF9sZm1GRjZvU2tvcWNURTVHbjBYWE5SSERkaWJLQTVmdGlrbWtpZ0FuZFdHSkNPczJkUFZsZ0xPRXZMZFJ4TTJad1U5NVVWMWE5ek12MjlUeHRDV0FBZWJjdWVVQ1htMUgxZ2RBTUprbWMtTGZhTXlxZDRfWVQzbzJfam1KTVEycjVUUEdQSDdwV1V2VDM?oc=5",
@@ -33,27 +16,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5bcc293dee9a2ddd": {
-   "title": "TRON TVL Race Heats Up: Is Solana About to Lose Third Spot? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSzBQZ3QybW9WakVVZ2h2WTA0OVdXTnZwVmxoRDJvQS1fenp5YjdBUV90VFBDTmY5enJTUmpUMTU2MDVRSDlzOVVUNmdxbV9JMXhiU1BURUxWZER5LVJmZVR5d19waXRsNzFPaDF4bHhET2MyLXdpOEhoY3lsbkdzbVhQc3U4cHM?oc=5",
-   "summary": "TRON TVL Race Heats Up: Is Solana About to Lose Third Spot? CoinGabbar",
-   "published": 1798020900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798021883,
-   "id": "5bcc293dee9a2ddd",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -1037,23 +999,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0c02f40ba01e8262": {
-   "title": "23-Hour Stock Trading Was Meant to Change the Game. What’s Really Happened. - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLVNIQlUxdXp0NkNLX3pfc3BjbXdyWTRSbURueDNzUDdZWnlRaktoUzdsSzRpVzBmbFhCak94anpXZ1pKQXE2YVg0NEtiVklKT0hFYm92WXJDNDduZUlHNlZ2Zlp2ZTNoanVsRkxnTklxWkk4ZU5OVk1pUUc0eWxVMHo4RlhDeUU?oc=5",
-   "summary": "23-Hour Stock Trading Was Meant to Change the Game. What’s Really Happened. Barron's",
-   "published": 1798021095,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798026666,
-   "id": "0c02f40ba01e8262",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "67699698d16a06dd": {
    "title": "Cathie Wood Dumps Nearly $49 Million in Nvidia Stock - GuruFocus",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSFM2bk1vd1RITEhJLXhmSk1ydGNtcjJPbkxXcjYyaVRvaGJDVVpyWlNwdVhNOTlWNjZtdkFVR0FLOUk1d0xZcmlYdGJtdkR4UERmNmZBLXRmbm1uMUhwb21ZdFNmTFRNbjR5dHRiVWl3dmM4bi1yY0NFbWN2VkhlZE80QjFuS2JqN0tsUGlRMnlZVDlI?oc=5",
@@ -1981,23 +1926,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "aaf84c3cbae83f8f": {
-   "title": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen - www.stonex.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONVdMOUp6Wi1IVUNGTzhVTWJSLUd2RjFVc256T2haS0NKOURYb3dfYUZQN3NlM2c4bDdGSERjcjZYUzJob1ZYdGZDY2tSNjlWNVIzUFhVanVaNWFqMFFMYllwOXdrbm4tSGcweElHYXlmcC1kcVh1M3RCSG54Y0ZKZ0hwemhoaHM5QUswQXcxc0x5ek5UR2plWWFWekF5SUlmWmZJZlVERXF3c3E2TkQ2UGhR?oc=5",
-   "summary": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen www.stonex.com",
-   "published": 1798021218,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798028471,
-   "id": "aaf84c3cbae83f8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "b1a4bd0246388667": {
    "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
@@ -3318,23 +3246,6 @@
    "kind": "regulace",
    "first_seen": 1798031468,
    "id": "814ef7edd2549ae8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "46be1e16798ad8ba": {
-   "title": "The President Signed a Law Regulating Ukraine’s Crypto Market - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbnlOZ0RTNng0Wl9USG5zTnJpdVNhRVhxZmoyT2haMnZhVFNuN05WZW44TnQ2dXBMVFVCU2dSQVFQdE53d0paaHF6al91UmN5OXJZWWw0WVpjYXp4TTA0VXVfRUl6MlN1NzJNaC1IZlA0eDJsc1pXN1NIRXZHdUkzbEJ1VVdJNS1SbVdCQ1JOWQ?oc=5",
-   "summary": "The President Signed a Law Regulating Ukraine’s Crypto Market Incrypted",
-   "published": 1798021192,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798031468,
-   "id": "46be1e16798ad8ba",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -36084,7 +35995,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f68784072a70184f": {
    "title": "$10M Bitcoin Is 'a Function of Time,' Early Solana Investor Says - Benzinga",
@@ -36580,7 +36491,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dff0804ef0a2284d": {
    "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Yahoo Finance",
@@ -43566,7 +43477,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8f084f1ded440b12": {
    "title": "Pump.fun Referral Code \"FLAT100\" – Understanding the Process of Trading and Exchanging Tokens - Steady",
@@ -44527,7 +44438,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "316ad65122484850": {
    "title": "Global Virtual Coin Price Today | Live GVC to USD Price, Chart & Market Data - Binance",
@@ -47284,7 +47195,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0aa38ed58c18604e": {
    "title": "Crypto News: Russia’s Sberbank to Offer In-App Bitcoin and Ethereum Trading - CryptoRank",
@@ -49900,7 +49811,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT to USD Price, Chart & Market Data - Binance",
@@ -49934,7 +49845,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e72a77050e33f52b": {
    "title": "Binance Moves 506K BTC as Quantum Concerns Put Bitcoin Security Under Scrutiny - Coin Edition",
@@ -51202,7 +51113,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "72be44e062ec975a": {
    "title": "Dogecoin price Today at 3:15 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -52107,6 +52018,215 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "17c2409e9253d295": {
+   "title": "Christmas Rally Hands Bitcoin Back Its $50,000 - www.trendingtopics.eu",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QaWcxWklYLVZWLXRWWUpVbzZlZXQybE9EQ05PWUlqclNhdWVDcnlCR2FOS05qaXZMTHpYNTFQeWExRHF4aFQ4d2J6TFV1VG9ZRF9qVUNqMUZqQmc3bWt2UlRyNENleTdqYXJSVm10NW5LTFR1MFVF?oc=5",
+   "summary": "Christmas Rally Hands Bitcoin Back Its $50,000 www.trendingtopics.eu",
+   "published": 1798193404,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798194078,
+   "id": "17c2409e9253d295",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45bd082426c6fa44": {
+   "title": "Only 2.3% of Moved Dormant Bitcoin Reached Known Exchange Wallets - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFZ3RzhDNmJPZktramU0TDFUTEtxMklaVEhxVzl6aEl1d3RCV2ljYmh4OWlGelYwbGxOYTZ5ajZDS3d3WFktWjB4emFoSFRUMXNmWEt3TlJaWU12WEtCVTYzS3dTUFZldHVtSjdWaVphREtxa0RxSXVpUjFEdnduc19taGRKcHk2Qy1fR0FQSnQtSzJiVlE?oc=5",
+   "summary": "Only 2.3% of Moved Dormant Bitcoin Reached Known Exchange Wallets PrimeXBT",
+   "published": 1798192918,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798194078,
+   "id": "45bd082426c6fa44",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f19a41a899007723": {
+   "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTENoRmJYUEI1dVpzV1A2WTQzTTNENmJuT3dnNnZhakxIVnJKWkRGWnlERk9aU1dCYmg2S1R2Z2p4RGRJSjR1YS1CTUZ3OW5nWXI0NnAxMEJBY3ZsUHhva2ZjazBfVjJ6dUJ3LWhxaHVvRjNadnJMd0tfWE5LV01DNXhXdWFOMlNTbGRMVFRwVVYyekI3T2xzZlVEcnJXR05UazZfaFlGMW9SVDNLdnc?oc=5",
+   "summary": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen Nasdaq",
+   "published": 1798174200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798194078,
+   "id": "f19a41a899007723",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6842bc401cb1ca6d": {
+   "title": "REGULATION | China Moves to Extend Bitcoin Mining Ban to Hardware Supply Chain - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbE9jd292OHUzUUpYR04tcU1HMlhEWFdWc1FjM3pQMDlNOWp2dm5YSnNqYnZvZDl6V2VQQ0pZeU5YRFJCYU53LWtBa0N1Yk80QVNOa0t4a3dqOExJdnBKQ3o2SjE2ck1ZMHFEcmhhRzYwZ1pFbVFaTEpreXpfS0pjaXo2d1VQc1U0alI5bXBB?oc=5",
+   "summary": "REGULATION | China Moves to Extend Bitcoin Mining Ban to Hardware Supply Chain BitKE",
+   "published": 1798189218,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798194078,
+   "id": "6842bc401cb1ca6d",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a9532ed95a5d594c": {
+   "title": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSTZoNERkNEJPU2N3VkFqV2dYODE0ejd2b2hjU25iM0NnbWlXNFFYOTN5QXlKVTdQZWJpYnhHNnFLM3puOWUxTmE4RHB1Ti05TnNrTGNTN2JNSExJT3FrWng2UjQ2TUExOHVILXF2anVSSktKbDQ2X3hBOEFvaGt0MGN6SnE2ak81Uldac1JFZ2VXNnlFNmVRNlZ3?oc=5",
+   "summary": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge Nasdaq",
+   "published": 1798127520,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798194078,
+   "id": "a9532ed95a5d594c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b09eefd32015550d": {
+   "title": "Pumpfun App Referral Code 2027 \"Cashback100\" – How to Register on Pump.fun and Explore Its Main Features - Steady",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFJnbmNMdVpGdWtSOTF1RERQNXotNkhkcWMtcllEUjNFb2xxRy1ZVnFMTUFnM0ZzM0JCV1AzNHg1MFNYRXYzODByREpabFFQc0k4NU1oYTU3dHFObEFxYllBcDVkNEUyZTFRaDBWNi0wV2dwRG44bmlZYmw2UWYydkZHVmZCSURlSzZGQ3ZSTmZsSjZpTTlyeUFVTmN6aC1KWmZ2Rg?oc=5",
+   "summary": "Pumpfun App Referral Code 2027 \"Cashback100\" – How to Register on Pump.fun and Explore Its Main Features Steady",
+   "published": 1798188171,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798194078,
+   "id": "b09eefd32015550d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d26c51d1f488bcbe": {
+   "title": "Cardano asks ADA voters to amend its constitution before the Dijkstra upgrade - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmh0MU40azdvb1UyM3JrVEdDdnRpQ0VxSDdYb2FVZWVIRnZQVWtyUjVWLXlSVUZNVDRQYnNxTUhoXy02eGhrZGpLajhtSU9Gb2ZfOGJQN0dlU21IaUFicGZrUnNmNDlGWkJrczlPbFRCNUc5Yk1sRHpMOE9CbWpyLWdFV1kzemVJZ3VOTDVDaWZsZWU2ZXQyWFZnNjVJTmUwNG5Ja0tnYw?oc=5",
+   "summary": "Cardano asks ADA voters to amend its constitution before the Dijkstra upgrade PrimeXBT",
+   "published": 1798192919,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798194078,
+   "id": "d26c51d1f488bcbe",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "81cccaa396922e12": {
+   "title": "Cardano Proposes Constitutional Amendments Ahead of Dijkstra Hard Fork - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0cxcXRKeWlJQkdNYkNsY2g2ZDFkQm5MbUVuLUVrblhOMjIyTVp1UzRKaExXRENfSWtJMDRWeXVPX1RidTNsZWg0U2ppR285cW9GNTY5Wk5jdG4wRXZHaDlzTXg5a0JJTVU4WTMtbDhkYTBtMU5ySUNjYV9FRVgya1BjanNSQWxCTDBjbXJRa0lCTUhIR1lDRFpR?oc=5",
+   "summary": "Cardano Proposes Constitutional Amendments Ahead of Dijkstra Hard Fork ForkLog",
+   "published": 1798193329,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798194078,
+   "id": "81cccaa396922e12",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11a55f49d7552f36": {
+   "title": "Cardano submitted its first Dijkstra-era consti... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWFhOVWI2Ui1iWDZfYjZzdE5vdFNzdVI0dEc4RGtCRWVOVmNhYVloaXVmTThHX0ZheDNNVEkxNmVtMTNRcDFLRks4UGpSNUlrRXFuTlNzTHlSYjRtX182blM0WE5JdW1xUFU1emdwN0hMUHpTVXl6SVVmZ0pST1JoVGNaRWtOajNyN0VZYjRGLUJsMnU4?oc=5",
+   "summary": "Cardano submitted its first Dijkstra-era consti... Pluang",
+   "published": 1798167631,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798194078,
+   "id": "11a55f49d7552f36",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f0e79c50d3428680": {
+   "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWs3RDBiTmpCU09qSzM2UVhKcEtoeWRydWRpVlZYTkt3VzJIdHM3c3BjRGNpUXBiMFJwYWV6a3VFcDVDNXpXVVNwLV9BXzV4bV9vQVY2MGNKSXdWTmdBb1NKQkh3VjFzY0xlUVduaV9Rb0MxRW52RVpLQUJUR3dSSjJlOTF4TWc3TWhSdEtsd0pxbEFVTVE0dDF0OC02ZDNRR3VqTFNkOElwTGRZY3VSQ2hMY3RIZw?oc=5",
+   "summary": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street The Motley Fool",
+   "published": 1798193342,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798194078,
+   "id": "f0e79c50d3428680",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1cc98cb72e1d738f": {
+   "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVBFYlhUenhQeDRSQ0ViWUZpM204QWVmZFNhbUFFWFBXSW13bXFkOGZDSEp2ZXRIR3BrSTNaQXV5dUhyUjR6cFVCZGJNMVdVeVN4YXdFQ0ptbV9JQjhsdTVLSzk5SkJyVEt2bFpBU2JEVExaNkVmazNhWU1pd0JtUFdtenVCODZ1cU0wOEotMGdrQ3pBa2lVc3NQQWV6ZHJ1UURLTXFsZm9fVDVzQUVJb0NPWjlYYmpVRGtPb3RCRlN3aU1Mc2FnaTIzMkNHbnhqVklvWDBQekZRTy0tdmc?oc=5",
+   "summary": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. The Motley Fool",
+   "published": 1798193342,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798194078,
+   "id": "1cc98cb72e1d738f",
+   "score": 0.834,
+   "words": [
+    "soar"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
