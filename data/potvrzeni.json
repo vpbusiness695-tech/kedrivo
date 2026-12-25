@@ -143,12 +143,10 @@
   "AVAX-long": {
    "coin": "AVAX",
    "direction": "long",
-   "since": 1798175462,
-   "until": 1798182662,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798186273,
+   "until": 1798193473,
+   "status": null,
+   "trades": []
   },
   "BNB-short": {
    "coin": "BNB",
