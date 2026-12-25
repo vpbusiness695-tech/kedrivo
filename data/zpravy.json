@@ -1,58 +1,5 @@
 {
  "articles": {
-  "3d3f266dc9922b33": {
-   "title": "US Commerce Left Dozens Off Trade Blacklist, WSJ Says",
-   "link": "https://thedefiant.io/frontier/regulation/us-commerce-left-dozens-off-trade-blacklist-wsj-says",
-   "summary": "A federal panel recommended 20 to 30 names in 2025. A later Commerce rule added Megaspeed’s Indonesian unit and two Aolani Cloud entities.",
-   "published": 1798003791,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798003888,
-   "id": "3d3f266dc9922b33",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d9ea711e5c1501eb": {
-   "title": "Lavarage promises full withdrawals after security incident - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTNWNjV4dXJ4UU4yVUlQejZBSlozZ0ZqZktkWTVlUFl6WU1HY3NxbzVNdWhGSXpOeWE4ZUhxY2VnS0VmMXBBQjN1aFVObGlkcmtpNUk1dXFyS2hNckMxaVFMa2VIc3UteTRieXQ4M01Xd2gwcndTd19sZ3hkdWQteEQybjBwc01KOXc2Y1dvNWVrQQ?oc=5",
-   "summary": "Lavarage promises full withdrawals after security incident grafa.com",
-   "published": 1798003674,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798003888,
-   "id": "d9ea711e5c1501eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3d0762b5fdf0ac6f": {
-   "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story. - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmRIUENnaU5WOVY5RHQ3TDl5YVV2RHZYWm5fMmdnZXlwSHBmTWpqZGhBZlpCNTFCZWs3eUlURlk1X19LZUNWLUdZSUFSTWZ5ZERyOU15Qm9MSnh3Tm4xakQ2UFBNOUwxNjMteW8yYm5kVWxRaGQzSnBjUnZDNS1DajBiY0tpSjZrV2RfTUxDU3h5Z2tVMC00RHJXMVM2UlZRRF9tbG1weXhkRkFuZzFoUWlmYnRxLUpFRFlNclk1dWQ?oc=5",
-   "summary": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story. CoinDesk",
-   "published": 1798003299,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798004471,
-   "id": "3d0762b5fdf0ac6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "db4e30b9990a69d5": {
    "title": "Bitmine forms alliance to prepare Ethereum for quantum threats - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUUl0bzZ4TmVsZEwyV0Q0WXZhZXliZDJrYlhMZk9qZVQxcTM3dUNPaFk3LUhkMS1lb3phbWkwTDFoN3BJWExIVUJsNi1jVlZvd1o0X2s1V2lKdXpVT2Qyb24yUFVXMWNIT09sMW1JOEJuLU11c0pnODdVbFJyeUFPMUVXeVlqLW93c2xyRzFIUnhYMEhjbzhZ?oc=5",
@@ -67,43 +14,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f126f9afc573672": {
-   "title": "Zcash Price Prediction: ZEC Jumps 18% as Anthropic Note Sparks Rally - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVFRbXYzUU1JVGYzcHRRMmI4X1A0X3c5ZG1idjMxbjZIajFCV1g3UHlwMmRHeTFhd0JnQ1E0dWNwVl9uLUozSG9BRmdyb3p3Umd3b1NxcWJHNDlTU0w3TEpMWkdKc21iSWtybEFvdFFreWdfc1VxbjlGSnZpb1d5Zjh5Yw?oc=5",
-   "summary": "Zcash Price Prediction: ZEC Jumps 18% as Anthropic Note Sparks Rally CoinGabbar",
-   "published": 1798003800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798004471,
-   "id": "1f126f9afc573672",
-   "score": 0.947,
-   "words": [
-    "jumps",
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0df052d3700ed842": {
-   "title": "Hyperliquid Accounts for 70% of Top 10 Project Token Buybacks - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kTWdPdXItLW5scWZsdzc4SVdBcnd1Q0thN25jNGpnOXZJQm90QzNaaS1Bem80ajZFbXc3eHZ5VVhpMWRNbjlJN2NnbzZtM1VEZXFnd0xPOWw2QQ?oc=5",
-   "summary": "Hyperliquid Accounts for 70% of Top 10 Project Token Buybacks www.tokenpost.com",
-   "published": 1798003837,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798004471,
-   "id": "0df052d3700ed842",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -2450,25 +2360,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "0599a07dd2a156ba": {
-   "title": "Trump says Fed should deliver big interest rate cut - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGlweGpCVDc0TGp1b0xsXzF3bktZWHB4cUZvekZJQnowU0VrSUlFalQ1Wk10MGttTHNSS3c0aGR6Y2x1WXNuSXNXWkdyaFk3R2NOemRtZm9SbWR1RENSNW1Mc1Q0WmdPdlpxODkxUzhVQ3c3UTVhSlV2ZFVnZU84WVVMa0tkNEdSTFJRUWloYnhiZnpMOUVn?oc=5",
-   "summary": "Trump says Fed should deliver big interest rate cut Yeni Safak English",
-   "published": 1798003483,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798014685,
-   "id": "0599a07dd2a156ba",
-   "score": 0.874,
-   "words": [
-    "rate cut"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "7741d5aed9acf498": {
@@ -8198,23 +8089,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "56f1944c9d55c77d": {
-   "title": "Adams: Uniswap Ranked Second to Binance With Over $690 Billion in Spot Volume - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2FCWGkxRXpTZENWQnpwM1ZNdWZVTnA3Q09jeDhWWkdsVUtsVUR4NGdkMUVEWTh1N05yUjVSUmV5bXFLT0diSHpGNDIyVVRrU1I1c1oxRDBIN096dXlaa25pbEE0ak83bVo0cHc1b2dsNy1RSnlYdVd5Qy1mc0lMRWYtTmFsenBIeXdFZkh4NFFKVFJQQmFhbkRNeXp2dFo5aGZnMTc1emFJaWJnOXhkeDUtS1o?oc=5",
-   "summary": "Adams: Uniswap Ranked Second to Binance With Over $690 Billion in Spot Volume Koin Bülteni",
-   "published": 1798003398,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798030740,
-   "id": "56f1944c9d55c77d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7eb60ddf02973171": {
    "title": "Michael Burry Sends Wake-Up Call to Nvidia Stock Investors - Yahoo Finance",
@@ -45885,7 +45759,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ff350edf4c428ee6": {
    "title": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success? - AOL.com",
@@ -48871,7 +48745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e521ba0266b5644e": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -49028,7 +48902,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "485dc2081bc7349a": {
    "title": "Zama (ZAMA) Shielded Volume Nearly Doubles to $1 Billion - Cryptonews.net",
@@ -53181,7 +53055,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8dc211177761d6df": {
    "title": "12 Institutions’ Crypto Forecasts Reviewed: Bitcoin’s New High Never Came - Koin Bülteni",
@@ -53592,6 +53466,44 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
+  },
+  "70791ec30fa6a9d1": {
+   "title": "XRP/SGD (XRPSGD) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNWmtWZ296VDktOGh2em9Xa0FyMlNhSUJLOUk4WVFMY01Hbk1JaW14S0x1cXgtLVl2bFRNZGs2bUxaWWpFQVlMMkhza0dEejlEV1NNdUE5ZzVzT0l3TDgtdVU2dUhKdjgtR2U0aTN1ekRrU2ZFdkRCT19JQ0d4cUNQLUxjaklhcnA1UGNBbUhfaXc4c0NZOV91QXBxampSZkhzcnUzRkRqSkhDNUFrdGNoUk5EMXRmSXlYcWJJN3VTNGlUbjZZZ1dRcVVXazI1S1ZYbUZyUjQ1c1ZmQlVrZXdXaXVBUG5WMkltVEN3ZTFmai1pQkVCQW5fYkJmWXhya1RudnV6MXN6UElPbDVsQTNmbmtxNk9ZcFBLT3JmeU9nWFdlZ2VGWDYxNlF4Y1RRT1hQTHVWRQ?oc=5",
+   "summary": "XRP/SGD (XRPSGD) Price Today | Quotes & News Moomoo",
+   "published": 1798155573,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798176691,
+   "id": "70791ec30fa6a9d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7637c7d43b0862d1": {
+   "title": "Convert LINK to GYD | LINK/GYD Conversion Calculator - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fcXBZQ1pjZ25zaVhPRUtFRGNDaTV2amJnWDZQWGxuNnVWZFEzYmxwZ21Lcnp4R1hrcTNKdnQ4RzB1MnR2SjBRTUQwX1M0MldhU2UySnFYSmFpT0tpSG5SQzd3?oc=5",
+   "summary": "Convert LINK to GYD | LINK/GYD Conversion Calculator KuCoin",
+   "published": 1798169486,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798176691,
+   "id": "7637c7d43b0862d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
