@@ -1,88 +1,5 @@
 {
  "articles": {
-  "dbbeaf8e15f02a3b": {
-   "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
-   "link": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
-   "summary": "Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027 This post New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond .",
-   "published": 1798018320,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1798018874,
-   "id": "dbbeaf8e15f02a3b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "30cb7e29ff0789d3": {
-   "title": "Millionaires Load Up On Majors As XRP Rebounds - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVZGtjdmtSXzIzWllHYVFPaVFfTkhlQlE5VmYwRnYxTFN4REJJbHV5RDJjb2t0NThqNXhkZVoyV1JweGZnNklTRzZ5R0dXaW9tUy1oSGl1bndnOUlNZjJwbkNLNjEwdkJyaURVOEF2U3BxRExTakRteA?oc=5",
-   "summary": "Millionaires Load Up On Majors As XRP Rebounds DailyCoin",
-   "published": 1798018380,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798018874,
-   "id": "30cb7e29ff0789d3",
-   "score": 0.751,
-   "words": [
-    "rebounds",
-    "up"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e1b38990bff3f9c9": {
-   "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-   "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
-   "published": 1798018694,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798019470,
-   "id": "e1b38990bff3f9c9",
-   "score": 0.38,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f28916663f6a3469": {
-   "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOelNvNXlQR2Q5Tnc2WlRzTTNSV3pGRW5mRmRUeVE4Y2VhWFQ1Nmt5d1lLSkF6c0JRQzNMbDMzdy1IRXR2ZmdWUEI0dXBHT3lrb0hQNXZBUXFKQ3dwcDRqM1U5eFpzRExIWXJZdmtvenJ4bzNMUko2Y0pybVhNX0hWQ0Zia0hRaG55dmJnVG0wNVlyNnhhaWlCVy0zYjktYUNxSVRsZWx5THIzWnI5MXRacXBuTDNpVFFnSFYyU2NCVk5lYkxXcnljNW1UNEJOUQ?oc=5",
-   "summary": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review TradingView",
-   "published": 1798018694,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798019470,
-   "id": "f28916663f6a3469",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "fea60c49e169cb1e": {
    "title": "Iran Panel Sends Central Bank Crypto Broker License Plan for Review - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xUTF6Y2VVcGJKR3hzcmFkSWl1V3RxM3FYWnFKTzRVV0NnNGRpb3FELWk0ZGtCSExQdmdCNDV1cGQ5ZDlfTHU1Mk4wVlV4SlFmZ1liTnRYOXlGVlk?oc=5",
@@ -10934,23 +10851,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "e18710e6981b3807": {
-   "title": "RegTech Crypto AML: AMLA Rules, $10B Theft, FaceSign Seed - FinanceX Magazine",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkp3SHpvVElfMnJ5emFPenUxN3lyWU5Jb2dWdTRXV3luSDd5eFkxaVc1c0lkMy04T01vN2lGZmQxeTJCS19rRlpjQUZfQUxaalh6WWFCaTV5ZXozWl9GLXRkSkdHM290RVRNenFNV0VsdmU4aGh3N0RPNXFnY3FWRzdIZkNZb1IyQkxxNkt0UVZ5VUtmVlE?oc=5",
-   "summary": "RegTech Crypto AML: AMLA Rules, $10B Theft, FaceSign Seed FinanceX Magazine",
-   "published": 1798018350,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798044061,
-   "id": "e18710e6981b3807",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "10ff7d3f9251b9ad": {
    "title": "Zelensky signs Ukraine crypto tax law: 18% on gains from July 2027 - Cryptonews",
@@ -29377,7 +29277,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5c679c33928be8ae": {
    "title": "Best Platforms for Trading Gold and Crypto Around the Clock in 2026 - CaptainAltcoin",
@@ -36557,7 +36457,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9d5eccc2a99c2889": {
    "title": "ADA at $0.13: Price Movement and Turnover in Focus in CMC Data - CoinMarketCap",
@@ -38593,7 +38493,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "22f799fce076532c": {
    "title": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgra - The Economic Times",
@@ -38744,7 +38644,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "7004ef9f810f9531": {
    "title": "Cardano’s Dijkstra upgrade remains targeted for Q1 2027 as a constitutional amendment goes to a community vote. - Pluang",
@@ -39699,7 +39599,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "ae5ab99a90e62979": {
    "title": "Convert 1 LTC (Litecoin) to EUR (EUR) - Bybit",
@@ -43774,7 +43674,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "7a8cde5ca0f28b3f": {
    "title": "Buy Ethereum in Canada | How to Buy ETH with Credit & Debit Card in Canada - Changelly",
@@ -44306,7 +44206,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "23b8809d59289e62": {
    "title": "Pumpfun App Referral Code \"FLAT100\" – Beginner's Guide to Pumpfun Trading - Steady",
@@ -46237,7 +46137,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "df389b6a4f28d4e6": {
    "title": "Convert 10 AUD (AUD) to DOGE (Dogecoin) - Bybit",
@@ -46275,7 +46175,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "d2aa3368ea22d3e1": {
    "title": "Crypto’s Nightmare Before Christmas: How Much Money Did Hackers Steal in 2026? - CCN.com",
@@ -46397,7 +46297,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "86064f7b2ef6708d": {
    "title": "Token Platform Identity Checks: CAPTCHA Triggers, KYC Tiers, and Residency Rules - FinanceFeeds",
@@ -48544,7 +48444,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "77c0d7086740b46a": {
    "title": "Cardano price on 24 Dec at 7:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -48563,7 +48463,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "a7c643edab5ff7c6": {
    "title": "Cardano price Today at 12:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -48582,7 +48482,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "9cf6e8a67b67ff1d": {
    "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. - Nasdaq",
@@ -50436,7 +50336,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0f468e7c8e4a1870": {
    "title": "Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? - BeInCrypto",
@@ -51089,7 +50989,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4ca5bb5bc5f99474": {
    "title": "Bitcoin MVRV Z-Score stays negative for 21 days despite price recovery - Crypto News",
@@ -51732,7 +51632,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "46608141c2441aba": {
    "title": "Every $1,000 Bitcoin Move Now Shifts Strategy's Holdings by $855 Million - Yahoo Finance",
@@ -51902,7 +51802,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "102deefe2b8cb30c": {
    "title": "Bitcoin tops $50,000 on Christmas Day, then slips back within minutes - PrimeXBT",
@@ -51995,7 +51895,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "8c8a21aecfe83cb3": {
    "title": "ChatGPT picks 5 cryptocurrencies to buy for start of 2027 - Finbold",
@@ -52146,7 +52046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "146e1a0869d73280": {
    "title": "Bitdeer's $65.6M profit is a $179.2M loss under US GAAP - Cryptonews",
@@ -52164,6 +52064,120 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54a03307c1bfcf77": {
+   "title": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQczgxWWVqUWpGUmIwTXZqSGZHUmVHazRuWmV4REE0YkxSRDFlbVJ1UWlqNXl6UTZOdUZxdmRYdndxbHQ3OGhoM1dDM2YzRzV3bWlBYlFCSS1sUDdQRUFhNVVuUXpIWDFfRVRaWEc4NERWM3VaMllnVnRSeGJ2QWFkTmlUMkdleHBRY05NMHh3VHBXamFMQ2wzdnc4NGIxUQ?oc=5",
+   "summary": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever? Yahoo Finance",
+   "published": 1798186802,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798191672,
+   "id": "54a03307c1bfcf77",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "d084a98989e40cb5": {
+   "title": "Why Is Bitcoin Going Up? ETFs Draw $281.7M - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2FjM19tcnpGYVVEN0JwY2stUGw0Q05GMlZORkFwRXBDS2JpdnZfNGV0SzdMam5DaUt5QTFnY1VfcEgyX2RNVld5c1diQzZaaDFCUWJab0RYN05uUnFqLVNqeVAxdDRLc0h1NTFxNjBNekl5Mlp2YXlHSmNva3ptcTg3MW9qa29RcXI2MnpJakFrREhMczluakFmTnhPNVJmYVFPRW44Yl9hdw?oc=5",
+   "summary": "Why Is Bitcoin Going Up? ETFs Draw $281.7M Bitcoin Foundation",
+   "published": 1798191455,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798191672,
+   "id": "d084a98989e40cb5",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b48f56c18d5e4b4": {
+   "title": "Dogecoin Price Forecast: DOGE edges higher as traders increase long positions - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkRBU0U2WDZEYTd2V0ZkVkI2TF92dDdXd2Rhb2sxUWl4cjlWWllRRVVTTUkwNXRVZTRUc0s0N0VSQk5TVFVmdzA2UnA2SWFIam0yQUQzdm5xcHdzdjRiNlRyQVFnOVM4OVFXYlNmcWlUaE1QZVNqZi12TFVyUXBOaG1rdlh2SFZqQXhyN1dUU1ZzRklmcGI1b2ZXSjFyV2JFb0VobFlJSlYweHRFbU5qZlZsYTRQTDZKaGxDM2RDOXdhZGVqdFQ4ZUhEeG5NS0VuU2c?oc=5",
+   "summary": "Dogecoin Price Forecast: DOGE edges higher as traders increase long positions www.tmgm.com",
+   "published": 1798126331,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798191672,
+   "id": "5b48f56c18d5e4b4",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "fec23c11fb32ac98": {
+   "title": "Safe Post-Quantum Security Plan: What Changes for Users in 2027? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92THkzSzlaak1qOXkydmZCRHZPT0tFTXluYkhEWDg1WVotWGk3U3NoZ0NPR0J3Znk3eU1wUGVWNFRkbzdnVXFyZjFQak5sbTYtWmNrdk5qMU5xdXpmc1o1R2dFYk92b1FFZllzQlBhMkJialhQSjh3Tg?oc=5",
+   "summary": "Safe Post-Quantum Security Plan: What Changes for Users in 2027? CoinGabbar",
+   "published": 1798191000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798191672,
+   "id": "fec23c11fb32ac98",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec9655a4c62b64da": {
+   "title": "Cardano price on 25 Dec at 1:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaN0lpQy14Q2p1Sm1nY3JIZVJHX0tWOXZjTGZMWjJjTW1VcGx1WXRYeGh5RUpfLUZNR1JGRVc4d2oyMEg2VWtDTVZ0bGtydFhmdlgxcXVWREJySjRSYTQ2VGdYWmxLU0JfVV9uVVJPQ0VRM2tx?oc=5",
+   "summary": "Cardano price on 25 Dec at 1:30 am ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1798180200,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798191672,
+   "id": "ec9655a4c62b64da",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 12
+  },
+  "601813f2d5aa7622": {
+   "title": "Should Export Curbs Require Action From Nvidia (NVDA) Investors? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbF9pdjRxbzJMdDZaT1hGSFY0UTFWNWhlVER4ek5EVEdlVzIycmNTN0Z2S1A2c1pZWUJ0V29yMjRud0ZESUt2SzlDZThDajR5R3dPUEdjUjk5MzR6YXdPanlaMGMwRDUzRl85WHJGVHVMOTB5bW80NVdmUWd4aU9NMWZRRzBrRUJsZzBNTW9LY2pQekNUWGFNNHYxYjNXUExj?oc=5",
+   "summary": "Should Export Curbs Require Action From Nvidia (NVDA) Investors? Yahoo Finance",
+   "published": 1798189882,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798191672,
+   "id": "601813f2d5aa7622",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
