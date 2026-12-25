@@ -1,27 +1,5 @@
 {
  "articles": {
-  "37390406bc113927": {
-   "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GZGYyOHpwclZtY2ZuNkZ5emRhSkR3aDB0TzBSbE04MXFzb29CMnBwclhXcW82MzdqM2VQSERQbDBpWnJfX2FCUHRaSXNQdXpacUlvUFpaSktfQQ?oc=5",
-   "summary": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% Cryptonews.net",
-   "published": 1798004923,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798005069,
-   "id": "37390406bc113927",
-   "score": 0.874,
-   "words": [
-    "gains",
-    "jumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1df22492c6c0fd56": {
    "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
@@ -42,25 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "79d1c95af4efb6cb": {
-   "title": "Battered Bitcoin Braces for $9 Billion Christmas Options Expiry - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlJ5aVNsa0pVN0l2M2c1Rk5lQm9ScE0yaXUzWko0bDdtVFMtcjA3amRhMDFqRk5YaWprWkpEZ0gwczRHekV2U1pCQkRudDR3S2ptSVR5Q3JqYng5cjM4RTNDYVpJMkFTUDlmWlctWWVSYlktU3QzQzJHMWwyWUdKWjM2ak1BNUtOTWptUDVidFpiU3NrMjNHci1uRWt5QzV5NTRfTzVIUjhpU3ZfbmhqQ0pSdw?oc=5",
-   "summary": "Battered Bitcoin Braces for $9 Billion Christmas Options Expiry Bloomberg.com",
-   "published": 1798004520,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798006273,
-   "id": "79d1c95af4efb6cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "fbd20db0e8694eeb": {
    "title": "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? - Coinpedia",
@@ -166,23 +125,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "875d712d20f425f8": {
-   "title": "BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNazg0VUdReEZ1bG9GcTljR0Z2RjY2b0dzOTNzM1lSWWtrYmdPalo3ZmJvTG9wM2lMLWlyYzNqU1pmaGVITmxTendKWWdiMVMyaVAtUlNzVUF6Y19GXzYya08tTkJDRW94WnA3VFBnc3gtNnVOSUY0NU9zSHdiekVTVExWNXZzQ1gwdmlaUF9CVldnM3lDT2M5RUZYQ0NEOTNISEFnRGtMajh0S2lfbGFMakNRYzhrUGp1UzR0eXVISmFCanNfTmRXMjlFcWFxYnI2VEhr?oc=5",
-   "summary": "BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027 TradingView",
-   "published": 1798004640,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798006273,
-   "id": "875d712d20f425f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4b83292f56473f2c": {
    "title": "Bitcoin’s On-Chain Signals Are Flashing a Major Bottom, But There’s a Catch - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFcDBWUVN0cFEyOXRMTXRXbTI4cDF1dzRrZURRZDloWThKWE9VZmp2WGdUVlRyNzlJOVhDaTdlYzEyOE5ic1ZZRXRmUk1vTDJOUkE2ZVFuMEo?oc=5",
@@ -274,25 +216,6 @@
    "words": [],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "871b0dea61b2eb33": {
-   "title": "What a Four-Day Staking Minimum Could Mean for VanEck Avalanche ETF Redemptions - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLWRGdk13c09mdXNYU0ltbHpfT1JsZ2x3SUhHY0plQ2xWeU9KX3NLRHBFQWVtc0lMODMwNTBFMlNuLXJOR2VGSkNjeEdlSmpmQ2RsRWVjWmYxeUVnNjdDVHJWNFlMcjVoX0tDTmlrZm96cDJVWUJncmh5bzQ4OFpMNUEtTEJIeEhxUkVDWERVeWVJYkhZOWFzVHNSVS1wN0szemtKNmp2c2ZaVWlINDZkdXdzVVRLV3FQVVREYUVfTEw0RGUxbXZULW4zMFRJZWhMM0Nud20xUVk?oc=5",
-   "summary": "What a Four-Day Staking Minimum Could Mean for VanEck Avalanche ETF Redemptions WEEX",
-   "published": 1798004942,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798006869,
-   "id": "871b0dea61b2eb33",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -4178,25 +4101,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "a2d689e01d21acca": {
-   "title": "Gold on track for biggest annual decline since 2013 - Latest news from Azerbaijan",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wZm9jUHlscTB5dFdTdTFlV0h6bjNDZ3JhM3N5Zm5WdzA4T0FGazJtVUtjQkVobGlPRUZPRTJKNVlyME82S1g2MENqTzlaaVU2U0hYejNOM29xNE1XNTBpLXFmX0JDaGpaVmlmS1hNZnZvMGRrWUdURGJfalI?oc=5",
-   "summary": "Gold on track for biggest annual decline since 2013 Latest news from Azerbaijan",
-   "published": 1798004651,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798020666,
-   "id": "a2d689e01d21acca",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f4bc978282aad326": {
    "title": "SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price",
    "link": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
@@ -5840,27 +5744,6 @@
    "score": -0.221,
    "words": [
     "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b8712571beac3264": {
-   "title": "Why is Bitcoin price up today, December 23? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xZW12MXV5Z1VfQksxR3RqSnNROHNzZUU5a1JmeXlRN1dldHdTM2loZjRzZ04xd3VpMW9PcDltTXp5cENleU1VcG93R2pIdmsyVHkxMER1a2VnTlBjWXdXaEVsWk5jUENhZGRCdExYcTd6MGQ0WXdN?oc=5",
-   "summary": "Why is Bitcoin price up today, December 23? Crypto News",
-   "published": 1798004520,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798026666,
-   "id": "b8712571beac3264",
-   "score": 0.221,
-   "words": [
-    "up"
    ],
    "coins": [
     "BTC"
@@ -32385,7 +32268,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a81e7039078621dc": {
    "title": "ORBIO Price Prediction: Can a 36.8% Breakout Reach $0.01975? - CoinGabbar",
@@ -33285,7 +33168,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d3c04c951de1ce56": {
    "title": "Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious By Investing.com - Investing.com South Africa",
@@ -33846,7 +33729,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "753ca800ecd2ff76": {
    "title": "1 EDITOR to XRP - Editor Coin to Ripple Live Exchange Rate - Bleap",
@@ -34584,7 +34467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "f2121c6fd2dffed9": {
    "title": "1 QI to BNB - Quantum Inu to Binance Coin Live Exchange Rate - Bleap",
@@ -35061,7 +34944,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9289c10e49541c75": {
    "title": "XRP Price Prediction 2027: Can XRP Recover to $1.50 After a 59% Decline? - Cryptonews.net",
@@ -35416,7 +35299,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "74332a66586bd6d4": {
    "title": "1 BNB to TA - Binance Coin to Trump Accounts Live Exchange Rate - Bleap",
@@ -35798,7 +35681,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "12195e610fe0fb66": {
    "title": "1 BNB to XMAS - Binance Coin to XMAS Live Exchange Rate - Bleap",
@@ -35817,7 +35700,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e72c93a7e848fb45": {
    "title": "1 BNB to LADDER - Binance Coin to Ladder Live Exchange Rate - Bleap",
@@ -37147,7 +37030,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "50a28bd7aa9bb294": {
    "title": "Coinbase 2027 Outlook Sees ETF Demand Return After a Hard Year - CoinGabbar",
@@ -37698,7 +37581,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2af278a8f3c3f78a": {
    "title": "1,000 BNB to CAKE - Binance Coin to PancakeSwap Live Exchange Rate - Bleap",
@@ -38171,7 +38054,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e7916494ff0b7d6a": {
    "title": "1 DISASTRA to BNB - disastra to Binance Coin Live Exchange Rate - Bleap",
@@ -39574,7 +39457,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "dfef506368c9bfc6": {
    "title": "Own 1 Whole Bitcoin? 95.85% of the 21M Cap Is Mined - shattered.io",
@@ -40044,7 +39927,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "e978a0550f036823": {
    "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - Yahoo Finance",
@@ -45308,7 +45191,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "98cfb29cc6be43a0": {
    "title": "1 XRP to 67 - Ripple to 67 Live Exchange Rate - Bleap",
@@ -46426,7 +46309,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "58f9dcb2d67ac4ed": {
    "title": "XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire",
@@ -50481,7 +50364,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 5
   },
   "8f664af9460b57f7": {
    "title": "XRP price at Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -53290,7 +53173,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c99fb8f1d53cad09": {
    "title": "XRP Ledger clears quantum-safe upgrade tests – What’s ahead? - AMBCrypto",
@@ -53629,6 +53512,102 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76519dcdf7d9ffb6": {
+   "title": "ETH price range on Dec 25, 2026 at 1am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOWU3eHJzUUVDWXY4c2dHNXY4d014S2tCdTVKQlBTRUM0ZU1FbWg4WEhtZWJYNW9KYmpRQzVlWUdZZDBib3NGYi1rd0gzQmZYNnNzMWtqLW8zQ3RBZDJlM3BRLWE0bEZEdk9zbm9kTk5fNl85akl6dExTUmpvVzFHWkc2d1JNdXU4N1M2NWNETVBTQ2FrNVYyVHFXZTQtLVNyTDJkTjluNGxiV2hiNTE4VTZ4UFRLQQ?oc=5",
+   "summary": "ETH price range on Dec 25, 2026 at 1am EST Prediction Market Robinhood",
+   "published": 1798175064,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798177869,
+   "id": "76519dcdf7d9ffb6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cbc6c1fed4f229d4": {
+   "title": "XRP and Solana spot ETFs drew net inflows of $4... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM25FbUhXVnJ1WFo0Zkw3VTdiekUxRUxRZjJvVDNBZVd2QVpxYkFWTGp2RDNnaURybmZxLUN5bGpXXzhqRHBwaTB5MjlzbU1mZGlGd2h0dElPRW5nUnk0TERXZ09MUWFrbEhQdXB6WVRvdFhiMFY2Ym9lcWYxbEdsNXBKcDM?oc=5",
+   "summary": "XRP and Solana spot ETFs drew net inflows of $4... Pluang",
+   "published": 1798171868,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798177869,
+   "id": "cbc6c1fed4f229d4",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ade9362d5abe5210": {
+   "title": "Paribu Stolen Assets: 48-Hour Deadline for Return - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zVGVEdkhTMDhRSm1nb2FrYl9GWUE4YlV1YXd3N3pYanJwVUZxV0Y0MVQ5NTU5UWRaU05aMzBIa1FGNUM2R2hlQ2Rka2EzYThnZnAwVjJudkthQUVMSWEyNWVzVnZtNlpjTVoxVjJWVWNSbE1pZUhFYkFFUTVvc3M?oc=5",
+   "summary": "Paribu Stolen Assets: 48-Hour Deadline for Return CoinGabbar",
+   "published": 1798176180,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798177869,
+   "id": "ade9362d5abe5210",
+   "score": -0.929,
+   "words": [
+    "stolen"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "66e4f2e1105fde9b": {
+   "title": "SEC and CFTC Accelerate Crypto and Prediction Market Rules as Democrats Prepare to Take Control of Congress in 2027 - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQVVBdVM4Y2Q0bld6SVRsM3BOeFc0N2Z0NDRRSG5tejcxNjVDRTVCUmZmc1ZUZnRRRXBzMDNuVnVqRVBnbDJTcjZsRnE0cXc4TXlxR2tUYTBPZnlUTDZQLTF0cTNRNWZGUW1xOGdyazg1UzNQU1hGdS1jUDNQRjZvR3Z6TQ?oc=5",
+   "summary": "SEC and CFTC Accelerate Crypto and Prediction Market Rules as Democrats Prepare to Take Control of Congress in 2027 KuCoin",
+   "published": 1798174143,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798177869,
+   "id": "66e4f2e1105fde9b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c286b5c9296fdd9": {
+   "title": "Bitcoin Betting: Understanding the Technology, Benefits, and Risks - CoinLaw",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DY3lLV3ZOM3k4U2tMQXBqLW9hOGNMR1MtYkEwY2NQMnU3SUpoaTdCdVI1Q2NVWlRGRGJFTTVCZGdoU2JEaTNRYk0wX0YtdzZSZnFaSm9rbjliRklVcjI1eVoxUy02MUxfTU93SldR?oc=5",
+   "summary": "Bitcoin Betting: Understanding the Technology, Benefits, and Risks CoinLaw",
+   "published": 1798105675,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798177869,
+   "id": "5c286b5c9296fdd9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
