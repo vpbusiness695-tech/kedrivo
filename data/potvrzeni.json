@@ -160,6 +160,14 @@
    "until": 1798239070,
    "status": null,
    "trades": []
+  },
+  "XRP-short": {
+   "coin": "XRP",
+   "direction": "short",
+   "since": 1798233609,
+   "until": 1798240809,
+   "status": null,
+   "trades": []
   }
  }
 }
