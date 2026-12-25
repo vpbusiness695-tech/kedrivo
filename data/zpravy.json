@@ -1,100 +1,5 @@
 {
  "articles": {
-  "db3d1013309aa02b": {
-   "title": "US sues California to keep Kalshi’s sports prediction markets open",
-   "link": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/",
-   "summary": "The CFTC wants to block state enforcement against regulated exchanges and their partners as California seeks a statewide sports-trading halt. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798069219,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798069272,
-   "id": "db3d1013309aa02b",
-   "score": -0.74,
-   "words": [
-    "halt",
-    "partners",
-    "sues"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1018c72ec94d41c9": {
-   "title": "Tesla Delivers Its First Cybercab to a Private Buyer",
-   "link": "https://thedefiant.io/frontier/technology/tesla-delivers-its-first-cybercab-to-a-private-buyer",
-   "summary": "Tesla says the car drove itself to the Austin buyer. Owners need an active subscription to use it, and federal regulators are still reviewing how Tesla certified the vehicle.",
-   "published": 1798069769,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798069884,
-   "id": "1018c72ec94d41c9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ab83b20881e3868c": {
-   "title": "Prediction: What Would Have to Happen for Ethereum to Reach $10,000? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT3hpYlU5SDVORy1rZzJEQ2ZhdUFwOXNVcEtLU1JpZEo5T0VoOHB3azd1NWRkT2VoUEhtVEx3a3UwdjBXY29aSzVuQWx2OFBhS1A0cjlMYnVoLXFsNGFlMDNMQjVMLVZUMDByU2RVZW91MG5RSkFuX2NhcHctRGxtZDV4bzRKd1hCSE1LTktUWW1iUkI0ODRpMkI3UEczc1Jma0FyaGl3cm1XQUI4RjRPZEVUaldLUGtIZEdXZ2o4a18?oc=5",
-   "summary": "Prediction: What Would Have to Happen for Ethereum to Reach $10,000? 24/7 Wall St.",
-   "published": 1798069620,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798069884,
-   "id": "ab83b20881e3868c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b8b9bf0557dcd500": {
-   "title": "Could XRP Become Quantum-Resistant Before Bitcoin and Ethereum? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWR5Q1h3OWtlTXJkNG1VTTJ3VzBNMHFUZGhsOFBDaXZlMXZHdGFoYkhiUHI3bGdnaU5pdU5sVHpPN3dfaUt1VEViT1BwMXcydk5MNGlzcGhOYk02NzE5akRKUFM0Wks0UGJiNUNzSnZycUo4RlBFWmJCbF95eFF0U3RyUnhmcTQwT2dHb1kwa0hiOGh6?oc=5",
-   "summary": "Could XRP Become Quantum-Resistant Before Bitcoin and Ethereum? Coinpaper",
-   "published": 1798069264,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798069884,
-   "id": "b8b9bf0557dcd500",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "330b7e6ec5d997c7": {
-   "title": "The Block’s 2026 crypto interviews put regulation and market risk in focus - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDRuV3dCQ28yTHE1V0dkODZ4MUw0Q1A0WlVJSkMwdzE5WGtvekJtY2hOa3Q3cDVsUzhDU3VJM0VUdk1FWmJzcDBRTDBpMFVxc1p4R29OTkxCWHdXLVYzM3NvWUhFMkRNUHRpVzF3TU9nT2JhSkRqRXpsSXlpbWFKTVdJN09lRWtBdFAxV25ZNzFjN21GRGdBNEg4Y3VEMjRaTWV2UmF1YTNMTk5jUHc?oc=5",
-   "summary": "The Block’s 2026 crypto interviews put regulation and market risk in focus Traders Union",
-   "published": 1798069177,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798069884,
-   "id": "330b7e6ec5d997c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f731236c212736d7": {
    "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12",
    "link": "https://thedefiant.io/news/blockchains/zcash-opens-polls-on-proposed-sapling-freeze-for-jan-12",
@@ -14701,25 +14606,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "8e901cda1a5aeacd": {
-   "title": "Fed Rate Hike Expected in January 2027 as Inflation Persists - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDZVRS1zanBVOFBLWGZTamlsTHFRWWdoM3liTnVvejctekRvRlkxNGx4czg3ZjJZNXMtTEVydHcwalV3ZHBDVmNla2VpRW9pbm5RcVFDY01BbDctOFJ1VTdqbnpVRHpPNmtjZnk3ekdCMURIcmhwaktlLWx1eTl1N0d2Wm5Lc3hYWFFnRnljZ2d2SkZEOE1aRmFn?oc=5",
-   "summary": "Fed Rate Hike Expected in January 2027 as Inflation Persists Forbes",
-   "published": 1798069696,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798126871,
-   "id": "8e901cda1a5aeacd",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "e26ecaaa3ff1599a": {
    "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - Zacks Investment Research",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbThVX1FuSGZGY0R4M3pINWJ5bW1OQ2paakdnOHR2b3ZMNkdQSzZxSHJBcWFaQVFvbDlhd01tWWxaYU9TZzhlVnR3TlpENDVKMXlxQm96Nko0LWRjOG5DUW9iZVdiTUw1ZGVidkRfa3V4V1AzS2ZUdUhCMzcxbXQzQnZucHJGWUptWG15VHluLURBX2g2ZHhGb1pZOTNiWGRT?oc=5",
@@ -21657,23 +21543,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b677f3e918f4cd40": {
-   "title": "[2026 Year in Review] Jen Bilango: Amid Tighter PH Rules, Binance Bets on AI Security and Remittance Utility - BitPinas",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRkFwRFJpTVItQWI4WWVqMEEyR21lM2YtR3NPek1tU253V01fbEpIbWpFQ19iNmRkNkZmVmxsREVwbUU1V1RYcXV5eEFtY3hTSzN1Q29tcVZNNlRreHBQcmx5MlRlZDNxeGZZag?oc=5",
-   "summary": "[2026 Year in Review] Jen Bilango: Amid Tighter PH Rules, Binance Bets on AI Security and Remittance Utility BitPinas",
-   "published": 1798069800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798149068,
-   "id": "b677f3e918f4cd40",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2fbabbe28569c372": {
    "title": "Why Is XRP Price Up Today? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TX1N4UkZWRF9Ha2txNndrQWs3RlJGVmxGYzhtX1NoMVYxdnR1bFhQQ3BaTjRZWGllZ3ZFM0Zhc29xR056S2ZHZk53RlBoQU8tZ2NHaGFrbHhzWVFBMzRwQko2eUE1OTVpTWRoak4xdFXSAacBQVVfeXFMTlNaOUFaa0JielNQTU9oSTVDOFU2NzJwX2xJc2JVaHhVX1FNWURWcG5SeEJiWGdTM3JIbEFEekZMTWRhc1l0WWZSYVBqUS1icDFOWjRIQy0ybEJ5SUtJT0ZBbWh1NHNlQjRxRzJ5U1NkNzZ2YnRLX0tBUXZkckpYalhvNGtINzBGYnhzcG83VGRIeVZ6VlNiRjdHMFdIS3ZTVE5xeV9aRE0?oc=5",
@@ -27119,7 +26988,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0dae67d801fca539": {
    "title": "Scroll Network Upgrade: What DeFi Users Must Do Before January 1 - CoinGabbar",
@@ -33557,7 +33426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0002091271a7607f": {
    "title": "U.S. spot Solana ETFs saw $4.11 million in Dec. 24 inflows, all directed to Grayscale Solana Trust. - Pluang",
@@ -39653,7 +39522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d9c4de69aa4ac301": {
    "title": "1 LINK to SHIB - Chainlink to Shiba Inu Live Exchange Rate - Bleap",
@@ -40289,7 +40158,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "aca281d8288f2e82": {
    "title": "Dogecoin price: Open Core proposal targets ActivateBestChain race - AD HOC NEWS",
@@ -41110,7 +40979,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "da43e24d70990e37": {
    "title": "Enish Ends Solana Treasury Business, Cancels ¥400M Purchase Plan - KuCoin",
@@ -44239,6 +44108,202 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 1
+  },
+  "fb7b349f49a3d00f": {
+   "title": "Bitcoin nears $50,000 in holiday rebound as oil prices slip, tech fears ease - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmhKckEtQng0VWkyc2pxc2FSUUJXNldCdFRyWmJUQjYzLVgxSU9QdUYzMFN1N3h6NTRqaG82RlN4ZW84SktBYnVTYzBSMzR6TjRackh6eGFzNzE5c3g1c0VQZmV1bE9qZGs1LVVONlg0V0ZleFFZZW45RGVvMFpGcFF2czdrMEJlTzAzUkRRZWhQUEdhQ0s0OWRwTHFBSmdWVmQybER4Y2d5SGxscWtqWA?oc=5",
+   "summary": "Bitcoin nears $50,000 in holiday rebound as oil prices slip, tech fears ease Anadolu Ajansı",
+   "published": 1798180605,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798242671,
+   "id": "fb7b349f49a3d00f",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "240b2c0fb29446f5": {
+   "title": "Lido begins 20-day Ethereum validator reshuffle after hack - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UR0ZMSkprMV9qQmRNbzFLLTA2Ull5cFFydW9NRWpsVUdVRWo2R0Y1Y2pKVV9TOENSMDVZMXg5RkZ4ejNVLU9Vak5YeFQ0eVJrVUZNNHFtR1BIcFlRN28zSE93R3Z5TG03LUdUSTZpVGVMbkFC?oc=5",
+   "summary": "Lido begins 20-day Ethereum validator reshuffle after hack Cryptopolitan",
+   "published": 1798242370,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798242671,
+   "id": "240b2c0fb29446f5",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "5e246c72b226be59": {
+   "title": "Ethereum Name Service (ENS) futures: Live market data and trading guide - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lWlJwS2xqTm5LYnItWnF0cC1QeGRlZ3JaTDZyNFA4QWRvUnV1WXI0YVpDa0dCSGI4c0xaWFh1SE1hNVlmNllEdTdqb0FiWUh3OVBoRlhqMTY4ai02N1B5ejZYdmszeW9XTzR4YVB4eTJXOC1LMzgwM2h3?oc=5",
+   "summary": "Ethereum Name Service (ENS) futures: Live market data and trading guide WEEX",
+   "published": 1798232162,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798242671,
+   "id": "5e246c72b226be59",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "896e45b675468603": {
+   "title": "1 SOL to ASTER - Solana to Aster Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvMTJIRzROemZyWktlS20wZUNuS3dmM2xDWm5lNFNKYWxJSW9nOW5aZHFiYnVIdm5sb0llVk91cXlRODBsSWJ3dzZBUk1odDJ5OVhtMEdjMjVnMk5LUHZSd25iSjRSejQxNGY0MA?oc=5",
+   "summary": "1 SOL to ASTER - Solana to Aster Live Exchange Rate Bleap",
+   "published": 1798226544,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798242671,
+   "id": "896e45b675468603",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "85e3f49db284ed1b": {
+   "title": "Catecoin (cate.meme) price today, CATE to USD chart, marketcap and volume - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BYVdHVEhOeWdtSi1jS0szdEtYdlo4SnJtX3Q3YldSYnQ3eHVDWmM1QmxLOVV2Smk4UjM1cG4xVUx0STNLcUtIZmdCc0djVEEyNGE3bGhlYWhOOWZMcWc?oc=5",
+   "summary": "Catecoin (cate.meme) price today, CATE to USD chart, marketcap and volume CryptoSlate",
+   "published": 1798220268,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798242671,
+   "id": "85e3f49db284ed1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a737f0a8d983a699": {
+   "title": "Convert 1 DOGE (Dogecoin) to PHP (Philippine Peso) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RSUN1ZXItZWl6U0N5ZktOLWlrMThFSl9TakZiLVJmWGUxOEJuRjdCMW4tTDVpbWtXUzRzU2lIS1lSdnBZSDJDZ3VGTzkwci1zSi1TbGVFUi1DTkE?oc=5",
+   "summary": "Convert 1 DOGE (Dogecoin) to PHP (Philippine Peso) Bybit",
+   "published": 1798156800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798242671,
+   "id": "a737f0a8d983a699",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "67991ea14eb2a34b": {
+   "title": "Convert 0.1 LTC (Litecoin) to UAH (Ukrainian Hryvnia) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13RDUwZG5vY05DbGt5V0FXZXdrQlVaWm5oNHg4SEg1S1ZMZlQ4RzVRX0ZGZktFQTZvMUZDNXJCTTNnZ2hWaUZmekU3REtlb1huU3RqeWhrRDFvTm01?oc=5",
+   "summary": "Convert 0.1 LTC (Litecoin) to UAH (Ukrainian Hryvnia) Bybit",
+   "published": 1798156800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798242671,
+   "id": "67991ea14eb2a34b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1357add85e0031c": {
+   "title": "2027 crypto outlook: Open-weight AI regulation and modest Ethereum gains - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50OWFxbEt4SzRNWEFUM0NMaVNhdnNxV0plVVdxckxDVXVBSUU5dDNvRWV0UlZQUGRJelZmdG1ZR1NDMTg3V3hsYkw5UnB6VFVPUzdwWkZqQ2E?oc=5",
+   "summary": "2027 crypto outlook: Open-weight AI regulation and modest Ethereum gains www.tokenpost.com",
+   "published": 1798242031,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798242671,
+   "id": "e1357add85e0031c",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b33234ac3a8c611e": {
+   "title": "Fortinet is up 40.0% in December as cybersecurity stocks rally - Opening Bell Daily",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNXc3ZThJUE16R0tTMVFJYndTaTRJZ3Vvcm5LbEliVWRwQ3ZvLWxNRTRZYVo5Wkh5YXlGOTNsdTNwdEhsSTk5WC00QkpyenBoSFFiMkNZTzA2V2ZhN3BTWWhVNkhyZnpKQ09QSHNMTFFCUFozQWpZaUhYZGtka3F0YmhfUW8yYzQ?oc=5",
+   "summary": "Fortinet is up 40.0% in December as cybersecurity stocks rally Opening Bell Daily",
+   "published": 1798199116,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798242671,
+   "id": "b33234ac3a8c611e",
+   "score": 0.855,
+   "words": [
+    "rally",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "491394cdb83551ca": {
+   "title": "Gold Falls To Near Three-Week Low As US Rate Hike Bets Support Dollar - BW Businessworld",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd2wtcTRCUk9odzVsSjA3MzVfNnVMRV9nczFsNVpzY1gtRkNlTVBNNE9hVnhqOVZwc3VUazJKU3Jmam02UHo3ZFFnUkxJRGZLTmtmNlZxQnhRZ2c1T2FObTFQb0txVU5fblVYM0IxQXAxbzVvQmhqcGJWTXR0SmozaTNNaHMtTWh4V09UbDVJXy0tYi01azh1Yl9YOHc1V0I3Y3FNR1d5ckl0aF9rUzZhOGVlcw?oc=5",
+   "summary": "Gold Falls To Near Three-Week Low As US Rate Hike Bets Support Dollar BW Businessworld",
+   "published": 1798221230,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798242671,
+   "id": "491394cdb83551ca",
+   "score": -0.947,
+   "words": [
+    "falls",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }

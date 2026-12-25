@@ -1,30 +1,6 @@
 {
  "papir": [
   {
-   "key": "chainlink price rallies as nyse and aws expand adoption can the recovery continue",
-   "title": "Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue? - Coinpedia",
-   "coin": "LINK",
-   "direction": "long",
-   "ts": 1797637265,
-   "trade_id": 88
-  },
-  {
-   "key": "cardano rose 3 83 to 0 124 on dec 17 as spot markets shifted to net inflows",
-   "title": "Cardano rose 3.83% to $0.124 on Dec. 17 as spot markets shifted to net inflows. - Pluang",
-   "coin": "ADA",
-   "direction": "long",
-   "ts": 1797637265,
-   "trade_id": 89
-  },
-  {
-   "key": "ethereum eth etf inflows hit 49 3m best day since november 4",
-   "title": "Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net",
-   "coin": "ETH",
-   "direction": "long",
-   "ts": 1797637265,
-   "trade_id": 90
-  },
-  {
    "key": "litecoin weekly outlook can ltc rally run persist as overbought conditions emerge",
    "title": "Litecoin weekly outlook: Can LTC rally run persist as overbought conditions emerge? - Traders Union",
    "coin": "LTC",
