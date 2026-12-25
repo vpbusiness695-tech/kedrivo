@@ -1,26 +1,5 @@
 {
  "articles": {
-  "1df22492c6c0fd56": {
-   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-   "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
-   "published": 1798005600,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798005689,
-   "id": "1df22492c6c0fd56",
-   "score": 0.462,
-   "words": [
-    "jump"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fbd20db0e8694eeb": {
    "title": "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRWpMM2Q3RV9xeEFhZTNmdEFIM185TlphQlR6TUZNd2J5QjEwejBBU25hMk9QZ1NReWJYcGxxOEtEWTVYSFo2YkpEOEE0Z3VZRE1TQmk3QUpYSlluZ0o3S0VsT0czdWhFWGVNZE9zVjRnQkdndWZRVVMzVTZjbHg4cHp6Y0lfcFlhTjhjLTVDaDF0Q1dyR2VMNEk1M2tNMW5mVnppdEExaWRKdmF4NEhxUkttTm5hUDc3Z1h3MVhnak5HTm9Vc1HSAcYBQVVfeXFMT0VqTDNkN0VfcXhBYWUzZnRBSDNfOU5aYUJUek1GTXdieUIxMHowQVNuYTJPUGdTUXliWHBscThLRFk1WEhaNmJKRDhBNGd1WURNU0JpN0FKWEpZbmdKN0tFbE9HM3VoRVhlTWRPc1Y0Z0JHZ3VmUVVTM1U2Y2x4OHB6emNJX3BZYU44Yy01Q2gxdENXckdlTDRJNTNrTTFuZlZ6aXRBMWlkSnZheDRIcVJLbU5uYVA3N2dYdzFYZ2pOR05vVXNR?oc=5",
@@ -293,25 +272,6 @@
    "id": "cefb1b82d43bca23",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4858ca48ead0aa1d": {
-   "title": "CFTC Sues California: Prediction Markets Face a Major Federal Showdown - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcWdiSXJ1VlNoSHZMSXdVajlwRVgtcjM4TGJ3dDNfc1lHNVY0M1BfNXB1MlMxaEsyMHRLNlRRM3N3TGN6SEZtdEw3M3A0UzAwU0MxeHM0bHo4N002aEsxS3NSTE5PSkRJUDJYQS1yazFqSUNjeDh5X2FWTjlqN2FyVjd6UFlTOWtMWDVV?oc=5",
-   "summary": "CFTC Sues California: Prediction Markets Face a Major Federal Showdown CoinGabbar",
-   "published": 1798005600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798007500,
-   "id": "4858ca48ead0aa1d",
-   "score": -0.809,
-   "words": [
-    "sues"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -748,30 +708,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "adfd1d05b638e7fd": {
-   "title": "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUdxaFB0LVVfR1plMnVGMlU5Y1ZKUkFiaHRwUDM3elJ5NWZTblpyV2Y2b3RzWkVtNWVyVDRlcmhaSXlReTV2QjhBVUJFZjdmLVhOZ0I0cl9WOS1MMjVBb2tjVUd2LWJoZG1jZkowdG5kTlZhQ0Z6cDlncGZvXzVWZkowSGw0blpEZGhiMlJxNERIMzVKWEFhWERDZjFTZEM5d25YRi1nRElJcTZ6bFdOXzk3VFQ1N0h4U1NielVsYy3SAcYBQVVfeXFMT0VqTDNkN0VfcXhBYWUzZnRBSDNfOU5aYUJUek1GTXdieUIxMHowQVNuYTJPUGdTUXliWHBscThLRFk1WEhaNmJKRDhBNGd1WURNU0JpN0FKWEpZbmdKN0tFbE9HM3VoRVhlTWRPc1Y0Z0JHZ3VmUVVTM1U2Y2x4OHB6emNJX3BZYU44Yy01Q2gxdENXckdlTDRJNTNrTTFuZlZ6aXRBMWlkSnZheDRIcVJLbU5uYVA3N2dYdzFYZ2pOR05vVXNR?oc=5",
-   "summary": "Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? Coinpedia",
-   "published": 1798005205,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798009298,
-   "id": "adfd1d05b638e7fd",
-   "score": 0.999,
-   "words": [
-    "jumps",
-    "rally",
-    "rebounds",
-    "surges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "1d887f41baeb6701": {
    "title": "Upbit to Add Trading Support for DIA, GenLayer and NeoSoul - bloomingbit",
@@ -3523,23 +3459,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "71bb89b1b25bfb88": {
-   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BR21aVHV4dExpV3ppaUo0TGZPWmpCclY5Z3ZHbXJzZ0pOb215MjlvN2I1ZVR4RE9fY2xTYlRWaDBDSDZ0WWtzRWZGYWdUeEp3clhucjY2TnlQU3NkNnFkUVZjT0FVbW1NY2FaeE9tU2hlUnfSAXhBVV95cUxOZXBtY2pTZzNxeHZOTy1nVjQxUUFiZFJqeG5uaElSaFZyZmoyNVBsbnQwREcyZnc3Q292TTg2NnNHd1FBVVdhWXNWWnVhR2ZJc2s5RE9lbzNDQ05OTjdPTUppLWdwUGMwZ1oyLUlJUlVRZnZQVFhxTkQ?oc=5",
-   "summary": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker CNBC",
-   "published": 1798005601,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798018874,
-   "id": "71bb89b1b25bfb88",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -53272,7 +53191,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b825e99532a1391": {
    "title": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59% - Bitcoin News",
@@ -53603,6 +53522,69 @@
    "id": "5c286b5c9296fdd9",
    "score": 0.0,
    "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc27150c18774def": {
+   "title": "XRP Open Interest Jumps $80M Before a 12 Hour Selling Streak on Binance",
+   "link": "https://bitcoinist.com/xrp-open-interest-binance-80-million/",
+   "summary": "Sellers led spot trading on Binance for 12 straight hours. XRP still closed above 80 cents in nine of them.",
+   "published": 1798178364,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798178489,
+   "id": "bc27150c18774def",
+   "score": 0.462,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6986f2342ad2536b": {
+   "title": "Bitcoin Price Prediction: Wedge Breakout Puts $60,000 in Sight - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14MlNlZHQ1NTdoZm1LbHJCQUd1aV9FRXE3QmRIcTJxbFdyT0VfQWFZbFhJb1QyTW5YV2wtaVJrU2dzZ1lBX0hzaDlVTW51U2NQVEZZeFJSYzM?oc=5",
+   "summary": "Bitcoin Price Prediction: Wedge Breakout Puts $60,000 in Sight Cryptonews.net",
+   "published": 1798176033,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798178489,
+   "id": "6986f2342ad2536b",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "74724449b9b33e7a": {
+   "title": "Bitcoin ETFs draw $281.7m on Christmas Eve as Fidelity leads inflows - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FYWlZVnVlV2FRUERCZU9XYnp3MzJfQlAyR1p4a1NYXzZvbW9NX1Rnak4xNzZTNEluek9CYUhQR2FGOXFMNVJ2X1pWUVhKWHNlOUZGVHVNbi1kWXYwV0VXRy1jWUNJS0hnNXB5Zg?oc=5",
+   "summary": "Bitcoin ETFs draw $281.7m on Christmas Eve as Fidelity leads inflows Crypto News",
+   "published": 1798178040,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798178489,
+   "id": "74724449b9b33e7a",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
    "coins": [
     "BTC"
    ],
