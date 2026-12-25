@@ -1,67 +1,5 @@
 {
  "articles": {
-  "034de674e4116199": {
-   "title": "3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uUTZnMmFiNzB2MHhUbnlsQzExZzJUUUx3ekFVYXpCYjMxOUJwQUtHN2NMcUtQbWxGbnVqWDhfZE50Y3BWWER1V3NNYlVGMmVUa01sVDVadnlkQQ?oc=5",
-   "summary": "3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End Cryptonews.net",
-   "published": 1798058066,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798058468,
-   "id": "034de674e4116199",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8781e35b382ce093": {
-   "title": "XRP Price Prediction: Bearish Outlook Persists After Rejected Climb Above $0.80 - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVHVFT0wyd3dwZlhvTzRTOUVTdjBLUmI4a2M4eTI3a3lrZ3ZtR3gyUHBJTnBSSVNvYUpSRGZGdks1QUkxOUQ0MndFN1c1em9tbk5xMGJLeDd6Ujd3ZDBmZ213cTlycWE0QzJ5SThIX1ZJTWJjQmxtQTFPYU5lRTYxc0FESFhoT01vTDZpbm8tY3NiVVRqWnJiX3p2RkNvN0lueThPN1p2NEJiVVMyNG9lUjgwYmg0WlVNTFUydlRQeFJJY2Mtak9B?oc=5",
-   "summary": "XRP Price Prediction: Bearish Outlook Persists After Rejected Climb Above $0.80 FXEmpire",
-   "published": 1798057910,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798058468,
-   "id": "8781e35b382ce093",
-   "score": -0.947,
-   "words": [
-    "bearish",
-    "rejected"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "89302daea2ba1a5a": {
-   "title": "NVIDIA stock rebounds on Trump's export bill hesitation - StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkJoeXZSelh5RjYtcWpmVG9EQ0tHaUtINnFzSUVtUzhoZDF3M0V0ajFIaHdPMk9nRnVHNFNMMEVNbktYYTFIZDNRaWVmQmUtZ2RHTTQzcGs4ZWVTVG9JUFFiN3FtVi1Jc3lCZFY5WVVETUUtUk1pUC0tY1VST2dNY1N6bVppMnBNUDJzelpaY3dYOEFySkhFTS1ka1dEd2xnZDVWNk9QWUNsX0xX?oc=5",
-   "summary": "NVIDIA stock rebounds on Trump's export bill hesitation StreetInsider",
-   "published": 1798057903,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798058468,
-   "id": "89302daea2ba1a5a",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "fbb0f6a8b4bd659c": {
    "title": "Binance.US Reaches CFTC Milestone as It Expands Its Regulated US Crypto Offering",
    "link": "https://www.investing.com/news/cryptocurrency-news/binanceus-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering-5102841",
@@ -114,23 +52,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "e8a2909587101c0a": {
-   "title": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. - Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMFhHNVJVNWJ5WGJCaURuYTdHTzg2R3V0VjNzZ2h4NmllOUFiVjk1ZE5qazQwejRTNGR6U3FZUUJLRHBpd1JSQ1h4dkRQR01rZUo1M2xaREdDNDlXZ0FrM3ZUQi01UmxkNWNjcGo3TmZWUTV5T3hCWTZNa3V1X3pXT3Nfb2laTmNRY2c5LUNDYzVpVURpbThVUTdjMVgxcWplOF9ZcHBBZkNOZ1ZiUWpVMXlTa2lqQzRneVQ3RE9iMy1sSTFfUldULXlabDIzUQ?oc=5",
-   "summary": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. Barchart.com",
-   "published": 1798058289,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798059068,
-   "id": "e8a2909587101c0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "6fc2353dc1d17f0d": {
    "title": "Interest rate odds: traders see 88% chance of Fed rate hike in January - Kalshi News",
@@ -246,28 +167,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3ee13a6054102ec9": {
-   "title": "Bitcoin's December 2026 crash: liquidations by leverage for COINBASE:BTCUSD by SignalCheckerHQ - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSktTVkNORHBVWVgyQ2FUZjZLa0dKd1N5ZVg2QUV5RjJoUnU4M3lXc2FrSWVJbXU3bjRoRzB2TVVySDBpQlI4WGVrOVVySWMzSHRWcnF6YU9jUW1kc3hMYmp5cFRrTktmZlZ0OUJkSERWOUtncWJIR2VYeG8zdUZ5Rm1lY0dzTWVtX05RTWNSYWdfYnhjMW1TVk5lN0FmdnFqMHpsVjRPSzM?oc=5",
-   "summary": "Bitcoin's December 2026 crash: liquidations by leverage for COINBASE:BTCUSD by SignalCheckerHQ TradingView",
-   "published": 1798058311,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798060267,
-   "id": "3ee13a6054102ec9",
-   "score": -0.991,
-   "words": [
-    "crash",
-    "liquidations"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "9b1871f923c6305e": {
    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats - Decrypt",
@@ -1481,25 +1380,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "fbc4079feea2b195": {
-   "title": "Ether could outpace Hyperliquid in 2027 as liquidity comes into focus - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52VFhlSDVqWXMycEJKMV93RW91bjJ1bHRsYjlfTVNWSGhleE01azF5eXl1Q09SMk4yU2xuMXh1eDJrUW5FbjZXN0lPVS15MTJpRlRCUWJLTEk?oc=5",
-   "summary": "Ether could outpace Hyperliquid in 2027 as liquidity comes into focus TOKENPOST",
-   "published": 1798058426,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798064471,
-   "id": "fbc4079feea2b195",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7b789a600c112ab3": {
    "title": "US power grid faces a 16,300 MW capacity shortfall as data center demand grows",
@@ -4603,23 +4483,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "87088c8886abead1": {
-   "title": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS0Q4c0M1bThhSVg5RDExWFBoVDZZZWh2V2tZMXMzU3JGM09HT2g4enRpWDNtaHRpVHZMNFBHbWJYVzdNT1l6N3I2QjJKbHdRdjFpZG03ZktZbkVBWmdGazRycmU1dUJ4dG9qSlJFdXhZWVBTOGJlb3Z5eG9SUl9yMkRXMWUxQ3FBdEo4OG5ES0dHc3B0ODZNM2hIakkxZw?oc=5",
-   "summary": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. Yahoo Finance",
-   "published": 1798058289,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798081892,
-   "id": "87088c8886abead1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "5ea49505b134004d": {
    "title": "Trump calls the Fed the ‘Biggest Problem’ - The Hill",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTFkeHkzbjVCVFJXNkdRaG1wbnpETXNHYkROVy1uTTV2bEViVTVXYzhMd1pqSkpQVkM1UmtVVTJjTEpsNkxEelI4VTdWMEpwT2wxaTFmdVktQlpUOHJLd2sxM2liNHNlbV9RMkJhSld5TlZ1SGhfWEYzLWl2T09HcUFkb05pZHNEXzRGRNIBkgFBVV95cUxNTTZYQV9sa3FoRFhfLTNSWlVQOUN5LW1jeno3TmRhMkR3bUdRcEhaTTc2V1ZzenA1dXBPQmMtSWRMblZHeFhJTWROcE5QUm9lV2NwOFBZeHhKcXNqV3IwNkpJVW5RUXNtSVhGajltLW1WNjllLWNpTzYzN1A1ZktuX1hPT0EyRlRWQjA2TFcwanNaZw?oc=5",
@@ -7009,23 +6872,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a1af793377cab135": {
-   "title": "Price Increases Kept Pressure on U.S. Consumers in November - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUks2MUdwS1hjR093eUFUNDFLdnNmZmtiT0FmZ1ZfaWltS05NVWtvRm9tZk1tQlc3M0ZrcUVRSEEtTEUzZEZLLW4xeFVRRndrSmhtZEc4d1M0VmlqaE5wbndQLWJTa3lDUC02VmZ4aFJ4OV9TdGNBal9CVTZ2TjJsSzhDU3ZRR0dTVTJlY1F3?oc=5",
-   "summary": "Price Increases Kept Pressure on U.S. Consumers in November The New York Times",
-   "published": 1798058053,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798095699,
-   "id": "a1af793377cab135",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -24266,7 +24112,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "37e03e5b9a0524cb": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -25820,7 +25666,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "17965b59e15c3d4c": {
    "title": "Could Trump’s Meme Coin Still Create Significant Wealth for Long-Term Holders? - 24/7 Wall St.",
@@ -25999,7 +25845,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "9162f38ad98a4d07": {
    "title": "Litecoin Price (LTC - EUR) price chart - Business Insider",
@@ -26138,7 +25984,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "096a9568f5118009": {
    "title": "Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - TradingView",
@@ -27463,7 +27309,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "d27b2e9d623bc20d": {
    "title": "XRP price at Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -28484,7 +28330,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "65fd7c77edab8f82": {
    "title": "Using Dogecoin to Understand Market Pairs and Labels - Battle Creek Enquirer",
@@ -29235,7 +29081,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "d402d426e2922903": {
    "title": "ETH price range on Dec 24, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
@@ -36487,7 +36333,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "ac9a4ec91343e318": {
    "title": "Cardano price: Revised Mithril proposal enters Cardano voting - AD HOC NEWS",
@@ -38207,7 +38053,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "81af5abef590f088": {
    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
@@ -44148,7 +43994,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "ae340b801bef3d9a": {
    "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders? - Cryptonews.net",
@@ -45887,6 +45733,100 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
+  },
+  "8b52faf8f7afd9b7": {
+   "title": "Finland’s plan to automate crypto taxes has one big problem",
+   "link": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
+   "summary": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026. The new reporting system should make tax season much easier for people who trade only on Finnish exchanges, but it's much harder to calculate how much someone made selling Bitcoin when… Read the full story on CryptoSlate Understand the",
+   "published": 1798230624,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798231262,
+   "id": "8b52faf8f7afd9b7",
+   "score": 0.025,
+   "words": [
+    "gains",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6cec5bb6c1e1306": {
+   "title": "Polymarket's Bitcoin $52,500 Odds Jumped 9 Points in a Day: What Actually Moved the Market - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkNmYkRBSlhUS0ZRa2VXWE9uZDRZMFZPeWYwRzRDMXZSSVBCNmxROEFERzBmWmlBSklXSVRYSktiZDFTcHZGUnVDWEdTZS1BaXVLNnVTV1hrOF9yUk9FRTZFR0VLZ2pta2FsTVNjbTRhUU9HUzg2dGxCNG1nSnVoVTZ5cjNHVUFnWHhv?oc=5",
+   "summary": "Polymarket's Bitcoin $52,500 Odds Jumped 9 Points in a Day: What Actually Moved the Market shattered.io",
+   "published": 1798212815,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798231262,
+   "id": "c6cec5bb6c1e1306",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "844920707bd333ab": {
+   "title": "3x Bitcoin ETF Overview (BITH) - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGTnRNd0xrZFNCYzczeXF2QjVHNDMtUjZzbDV0T1ZjNF9GNHl5OEZFRFVxSGU3cTk3d3hqS2Nvb1NPVnVmWVY5RDNlR290dFA5YmhRSklSSUQ1UQ?oc=5",
+   "summary": "3x Bitcoin ETF Overview (BITH) Barron's",
+   "published": 1798215537,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798231262,
+   "id": "844920707bd333ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab5818d961bd4862": {
+   "title": "Zcash Has Gained 26% in a Week. How High Can ZEC Go in 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVzUzeng1VGxNU3R2UDFPeXZUYkVRa0FVR0F0WXpfM3Q0aDN2UlhrRzVjN2t6V0lQaXJZekxFejZpcmhYNUxsWW43cjBJSDRTLWdZRkJXM0NpNnhIZVRSTkxKNkNleXB2UW1aZk5nSlM4SzBBX3RkOXp3S3N1WlRGNjlHaUtOTGF5S0E3MHJWOWpkVXF6d3FCVFNsTHFjdmV0TGxwV2lpUTY4aXdhSTNQSU0yX1V1UUE?oc=5",
+   "summary": "Zcash Has Gained 26% in a Week. How High Can ZEC Go in 2027? 24/7 Wall St.",
+   "published": 1798209540,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798231262,
+   "id": "ab5818d961bd4862",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a214b14718170f5c": {
+   "title": "Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWl9CaWRuVDl6S3VnSm1fbnJONXBscGh0akJkOGl3czB4MnBJTXR1LTNiSjhPQlVyXzZ5dzhXYWV0Ql84U2FTV2VYa3pSR3QwUVU3cGZOcUZCY2s0OUhRalE4S0ZDZXRSZG9lTjNNQkJuTTBnUTA0MEg2ZWVWbWxuZi1WQkFod01kSXJleVpTLWJFcVhFY3c?oc=5",
+   "summary": "Trump vs. the Fed: How Much Could America Save on Its $40.8T Debt? Coinpaper",
+   "published": 1798230822,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798231262,
+   "id": "a214b14718170f5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
