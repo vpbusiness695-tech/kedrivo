@@ -1,41 +1,5 @@
 {
  "articles": {
-  "58a0229f0bdb5b30": {
-   "title": "AI Labs Tighten Guardrails on Cryptography Research",
-   "link": "https://thedefiant.io/frontier/ai/ai-labs-tighten-guardrails-on-cryptography-research",
-   "summary": "OpenAI bars the use of its services to advance attacks on widely used cryptography, while Anthropic’s filters reach into some areas of advanced mathematics.",
-   "published": 1798022071,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798022399,
-   "id": "58a0229f0bdb5b30",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "734470e92ca61982": {
-   "title": "Bitcoin Price Analysis and 2027 Forecast : Three Red Quarters Signal a Historic BTC and Crypto Bear Market Bottom - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVFdiUWlYZFE1S0F6UmxRSlhXQ0l1SU13b0JxbUJVeVJJWUdwakhSUi11UnZVYkhsV2EzYkh6eWtqNzhSNHhpTWN5a2g5NFZ4dFZ1S21LWjNCQWhRWjR4YldoTG8tcmVQVTJoZEtzWUZQazJnNVFSX0h0WVQtRHZpcTAwREplTGc4blJaT2NVSEFPOGgzb1BkVGNfMERNS1ZkNWZxUmJnS3RpMmhUUXNldHRQSHBKd0UwVk9va0NQR0NDbXlzQXpiYTdXSVJ6ZGFCd1l3Rjl2emRsRF8tLUhyQm5jT1RCSTFZWkZRWGI1S3M4UQ?oc=5",
-   "summary": "Bitcoin Price Analysis and 2027 Forecast : Three Red Quarters Signal a Historic BTC and Crypto Bear Market Bottom Crowdfund Insider",
-   "published": 1798021932,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798022399,
-   "id": "734470e92ca61982",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "363b895fcfa68755": {
    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
    "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
@@ -56,42 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d3ca976e47e1a43f": {
-   "title": "USDe Supply Is Back Above 5 Billion, But Where Did $157 Million Go?",
-   "link": "https://bitcoinist.com/usde-supply-5-billion-staking/",
-   "summary": "USDe added nearly 412 million tokens in two weeks while the value locked in staking fell 16%. A November lending boom helps explain how the two can move apart.",
-   "published": 1798022283,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798023071,
-   "id": "d3ca976e47e1a43f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0bc2e33d123a6149": {
-   "title": "Volatility Shares Plans 1-for-10 Reverse Split for XRP ETF - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KV04xYWdEbGEtYlFqaWFBbWZhYUZuMGNlbTlTNTR5WE9RWTBHaTktQ2YwM3h6MG1iaG43b3Y1bDl0T3dtWVAxY3phczdfN0JDZXEzRlBITllzZw?oc=5",
-   "summary": "Volatility Shares Plans 1-for-10 Reverse Split for XRP ETF TOKENPOST",
-   "published": 1798022107,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798023071,
-   "id": "0bc2e33d123a6149",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cce096d7750b3a26": {
    "title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. - The Motley Fool",
@@ -225,25 +153,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "4751d346cccfc404": {
-   "title": "What a quantum threat would ask of Bitcoin wallets and exchanges - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPREtDQW0xd2ZzOFZ3bDAyamFLcTJEdjVLV3pDSUJqWjh5QjE1VXE1QnYxWGctWlZScERKb0NRTFRVWVZiOV81QlVudnFUR3VDeUhDaG9CT3kzNFFNOXBDY2NkM1pZRzdfeU1ySm5taHJLaWhQajZzR3dyZFVoRjQxYl8tdzhRdlhNVFp1eUtR?oc=5",
-   "summary": "What a quantum threat would ask of Bitcoin wallets and exchanges Crypto News",
-   "published": 1798022177,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798023693,
-   "id": "4751d346cccfc404",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "071dd375d9941f11": {
    "title": "The Ethereum NFT is still in your wallet. Where did the artwork go? - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOE9uZ1c2YnBQblJBLWdXYm5Xd3VwWmoxTGZqdUYxdkhBT2tzTmk0ZFdIZ284UGgxRHJTRW9jT2ZaTGluYUVHV1ZBa0NMaTRoQVF4bnVUTldKVkJod0pwQ3ZOaHY0QnJIamRlUm41U25ydnBoemlROHpZcUsyQk5rc0NOZ21DWkpJSUtGdHlfMA?oc=5",
@@ -272,25 +181,6 @@
    "kind": "krypto",
    "first_seen": 1798023693,
    "id": "32541762530a3e31",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1eaad706580d6cda": {
-   "title": "Ethereum Wallet Delegation Sparks Controversy! Vitalik Backs Using EVM to Customize Authorization Rules, Rejecting Single Private Key Backdoors - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92YUxXU3V0Q1VBQlBfTnBMdTRSVE1qTWIzN2tTRzJMRnRrVzNlcEd5ZmE4RUdxV2hUaVBRaDRBTzJEY1l2el9KZ0k4NUlQSmJQT2FYaExNY1VrWXdnOHEzVlMzblY2T2ZWTkNGZDFaNHZPa1dxQlE?oc=5",
-   "summary": "Ethereum Wallet Delegation Sparks Controversy! Vitalik Backs Using EVM to Customize Authorization Rules, Rejecting Single Private Key Backdoors BigGo Finance",
-   "published": 1798022100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798023693,
-   "id": "1eaad706580d6cda",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -29368,7 +29258,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "6ecab3b46a1268ef": {
    "title": "1 MUTT to XRP - Mutt to Ripple Live Exchange Rate - Bleap",
@@ -33829,7 +33719,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "aac10ffadea0da46": {
    "title": "5 Factors Warming Wall Street's Christmas: ETFs in Focus - TradingView",
@@ -44378,7 +44268,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "8f664af9460b57f7": {
    "title": "XRP price at Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -45366,7 +45256,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5ff39dba6e22317f": {
    "title": "Won Rallies 7.8% Against Dollar Even as Euro, Yen Buckle Under Greenback Strength - bloomingbit",
@@ -47149,7 +47039,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "66f1464ddaa92328": {
    "title": "ETH price range on Dec 25, 2026 at 12am EST Prediction Market - Robinhood",
@@ -51385,7 +51275,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "08a17770cf467b18": {
    "title": "Gate Holds $1 Billion in USDT With Just $2.5 Million to Spare",
@@ -51981,7 +51871,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1cc98cb72e1d738f": {
    "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Motley Fool",
@@ -52094,6 +51984,195 @@
    "crypto": true,
    "big": false,
    "cluster_size": 12
+  },
+  "58a8b49fbb8d6fe4": {
+   "title": "Quantum computing and your bitcoin: which coins have an exposed public key - Arkham",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5waXpDcHAzQ015Zjl5R2FPSC1xN3lwQ3BxeXlWSjBaNnJ6UmYydDlTU0t2WVdIUFVvSTlaczkwY0Q4Q191YjU3X0xLTGZkWjA?oc=5",
+   "summary": "Quantum computing and your bitcoin: which coins have an exposed public key Arkham",
+   "published": 1798191124,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798195262,
+   "id": "58a8b49fbb8d6fe4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4a1d75c79231218": {
+   "title": "Bitcoin and Ethereum options worth $10.83 billion set to expire today - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qdTlVVFU5YnZWc1pnZm5EMGlqMVlMQTJWekdoWXViTkNmS1BvamdTRVpnWl9MOFZxM0dzcW1pUWhnVi0wdC01NjY2UVlhT0l4SXJqZFhhM0toUQ?oc=5",
+   "summary": "Bitcoin and Ethereum options worth $10.83 billion set to expire today Cryptonews.net",
+   "published": 1798194691,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798195262,
+   "id": "a4a1d75c79231218",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b7fc4c11aa9971ab": {
+   "title": "Solana Tops 168 Blockchain Networks With $1.28 Billion in Trading Volume - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pOUNpelcyRjlVVkhVdGNTUXhTWjFNeEJDQ1dRaGVIM0lVXzJXbWxwd0dWTkt4T2tVRWh1eEdFalZRU2I3NXJKYm5zbUxySjFpZE5GV21uRGZieVgzU0NUQTdtLUxCY290MXhWVTZn?oc=5",
+   "summary": "Solana Tops 168 Blockchain Networks With $1.28 Billion in Trading Volume Kriptofoni",
+   "published": 1798193400,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798195262,
+   "id": "b7fc4c11aa9971ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "840d8575885c01dc": {
+   "title": "Claude AI Predicts Dogecoin Hitting $0.95: Could It Happen? - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDluMGcyMEw1SnFySFRmX1V1RmJQMUsyMmNEQ05VOUhQc2lMWUUzeU8yaVdYV25zRk5pdllCb05hRl9ZLXBGNGFPYXVIVzlqbThRNDUwUElta3dBalF4a2gxazF1eUtpQUZvaTVRWkxwME94R3JmU1NYSlluZ0Z5UDYyQW0yQQ?oc=5",
+   "summary": "Claude AI Predicts Dogecoin Hitting $0.95: Could It Happen? Cryptonews",
+   "published": 1798194793,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798195262,
+   "id": "840d8575885c01dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5df73ec6b50cc0a3": {
+   "title": "XRP Price Prediction: Can a Christmas Santa Rally Lift XRP to $0.90? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNzA1YnNIU3hhLWlpRG9YSHpWNk5DTVo5LU5UMU5FSjBuelAwd3lQWV81a00zZDM5VWlnSFJncWczazBVYTNEUmFIdjNnMUVFYVY0dVU1UHNpcnpjcXFsMFBBN0tiSzVBTkhaNTJwTkhTLUJsVWJVUmx1RUpIYmRfUXR3?oc=5",
+   "summary": "XRP Price Prediction: Can a Christmas Santa Rally Lift XRP to $0.90? CoinGabbar",
+   "published": 1798194660,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798195262,
+   "id": "5df73ec6b50cc0a3",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "362083b3fa819c08": {
+   "title": "Catizen Price Prediction: Is CATI's 29% Rally Losing Steam? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc3R5djIweUdncVhqcXdkTUdxVmtISHlNSnFwVk52a2JlcnJtbW10aXhxRkRDREcyMjRVUlBXZFNOV0dXMmVvR1lQVE9faHh6ZkNwczRqNll3M0VkMnlGbUNMbzh1Q1pWWkx3Q0hDVENUT2o4Z2hvZzJLajZ1dWx6cg?oc=5",
+   "summary": "Catizen Price Prediction: Is CATI's 29% Rally Losing Steam? CoinGabbar",
+   "published": 1798194360,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798195262,
+   "id": "362083b3fa819c08",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9032f1f529a267d1": {
+   "title": "Cardano Moves to Amend Constitution Ahead of Scaling Upgrade, ADA Delegates Must Vote on 15 Governance Parameters by January 24 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44MDJPb2pkd0xzUktyT2NkbmFJLXlLS3pGUlpBUDd6Smx3V1RFWVRfVGVHRVN6VWNWdUdJX0p6VHFseFpLYm01NXNSNEI4RnJxRWRKVWtBeE0yZ2YxcXA5SW00QUNkbWxZYTg3UFFfOGpoU3RsVkE?oc=5",
+   "summary": "Cardano Moves to Amend Constitution Ahead of Scaling Upgrade, ADA Delegates Must Vote on 15 Governance Parameters by January 24 BigGo Finance",
+   "published": 1798194300,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798195262,
+   "id": "9032f1f529a267d1",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b5aeedff12810f4": {
+   "title": "Gemini Completes Major Security Migration Amid Growing Quantum Fears - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN3ZEQXhjZndocXpaSFFVSl85enYxMTFBazBUSDFCZjZyME9qME5idmhWbjdJZU5DVHVjMG5ya2h3TU1sVlcwVDZTMEFWQ3lJRzhzUHVfSzBmTThiLTZPZWZjQ2dMUVltSGdBVjB4NUlGWm4yYW5SdC0yeGhGdkhSUUszZndqdHlpNkw3UDFxcXN5MmRIU0ZtLWJiS2JQbnRWbWFRS1MyQzl3d2tEUFA1WlkyTFFROTA3ZXFBOENwNkwwdmtn?oc=5",
+   "summary": "Gemini Completes Major Security Migration Amid Growing Quantum Fears TradingView",
+   "published": 1798186059,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798195262,
+   "id": "0b5aeedff12810f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "24105364325edc78": {
+   "title": "Nvidia Stock Cut Puts AI Data Center Financing In Focus - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa09SWnYwc3h6VFN2eW5WUmswVUpTTVM2cFgybFVyQ3FTWnhNeXdjU25xUG5ub01ZZGZkdWxvdjBMcDVOanpCSENfNjNxN0l4YlBTZjlWbU1wbm91TlFmZzQ1N1VkVkFjNExuUEFhVXBuY1ZqUVBuT0ViQmFjdVNHdUZmaFg5S2J3ZjdSbkIxWnI2Zw?oc=5",
+   "summary": "Nvidia Stock Cut Puts AI Data Center Financing In Focus Yahoo Finance",
+   "published": 1798193221,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798195262,
+   "id": "24105364325edc78",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e3eca99514a0e655": {
+   "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYVpXWTBmYXNmb2RFMFkxN2xTUk93U0RXb2l1TGlrb1hBLWVIUThyM0l6RmZXc2M0Z3AyZkM3Wm1vMm9DYlJzRXN4c3A4QlI4VHhqUTRtWndHdDRma21CSk1vOTh3NWVZRDhyNkJMOWNDNzcyTjY0NmRVWnMzVnpMREMwR1ZzcjB3WW83OXNSTW84ZFpSbUdmTE1VMzFJUC14YU85VUh5S1RtWmtVRkpfa2JDcUt0VGhDS0dmM296dnBLZUpxdXhVd3JGV3ZmNExoc1NvV3NYVVNvSDA5QjlZWFhuaWJrSWpyQ29wRmp5NnVPRzlhQ2FjY3pkMA?oc=5",
+   "summary": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street The Globe and Mail",
+   "published": 1798194855,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798195262,
+   "id": "e3eca99514a0e655",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
