@@ -1,102 +1,5 @@
 {
  "articles": {
-  "5e2137294134cfa8": {
-   "title": "Chip Stocks Slide 4.6% the Day After House Passes Export Bill",
-   "link": "https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill",
-   "summary": "Cadence fell nearly 14% and several chip-equipment makers lost more than 5%. The bill would reach beyond chip sales to the tools factories use to make them.",
-   "published": 1797989824,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797990065,
-   "id": "5e2137294134cfa8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c0e629a2fa7c3795": {
-   "title": "Geth Ships Mainnet Support for Ethereum’s Glamsterdam",
-   "link": "https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam",
-   "summary": "Version 1.17.12 covers the execution side of the Jan. 26 upgrade. Node operators still need compatible consensus software, and stakers must update their validator clients too.",
-   "published": 1797989572,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797990065,
-   "id": "c0e629a2fa7c3795",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c044b4dea8febeef": {
-   "title": "Geth Ships Mainnet Support for Ethereum’s Glamsterdam - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUU9KU2daOGhxNm1GOVN1S1R1OWt3WWUwdnNxQkZYSEx3eVY4dC1JS1c4RTJDemM3WXI1Z0FoWFBXajJmVFBaRExTWGpvQVdaZHlOVG9iQ3k1YjFQaG9yMTVHR3ZmUTE5VDFqZkZjZXdlRzVuWC0xZDRTZEYzMUVVOHBudlRWRDN6LVBvalhwM0w3OXBQZFVJ?oc=5",
-   "summary": "Geth Ships Mainnet Support for Ethereum’s Glamsterdam The Defiant",
-   "published": 1797990044,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797990065,
-   "id": "c044b4dea8febeef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1d7e7fd35cc5c874": {
-   "title": "Bitmine Owns 5% of Ethereum. A Week Earlier, It Spent 10 Times as Much on Its Own Stock - Memeburn",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzIxRVNtT3VwQ2RVYlIyUFpzLXZ5N29MSXhfNjhQR1hIbWN2YXg2Ny1yaW5zWk5qQ1R4TzRTMVVGbFhsb29zNTFxUDRuMU1QbDJCRzQzUzJ6d1l5Y3dyTEd5Zm1CSWNjUldGcXhrenNYa2tmSUlzM2FjajVIMzRSd0xmR01VVEtBQ2ZmcXBxbEpSZzdBUVE?oc=5",
-   "summary": "Bitmine Owns 5% of Ethereum. A Week Earlier, It Spent 10 Times as Much on Its Own Stock Memeburn",
-   "published": 1797989789,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797990065,
-   "id": "1d7e7fd35cc5c874",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c66b349dbc0560f6": {
-   "title": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGFIM0xQNThROHlHUklUYzJJa3U3VlhMWElXaW1fc0FucVRoVDlIeFNlMUJ4TDEtd3lmenRtbXo2Z09yMVl1OFFpaUhHUC1QY0c1TUplQk1Yck4yZlBHTEVxT1FjcUVQcWJxVVJkbW5ZdTA4RTFmUWQyWHVNMmx2RUM1bXV1VGwxVnhrSGUyWVViRGYxR2ZXbg?oc=5",
-   "summary": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears Yahoo Finance",
-   "published": 1797989880,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797990674,
-   "id": "c66b349dbc0560f6",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "64240fde495fb0f9": {
    "title": "Ethereum whale moves 100,000 ETH worth $154.6 million to 20 new addresses - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JQzJxbnVfWTU5M3VlUWFtVy1FSmVia2ZBal9PbnJQeDk5V0tZM2FxR2lpZHZ3Uk5qQk1mNWM2Q25vNEhDS3o2WG9qdkhfaTNUUFpvcUJlMDQxZw?oc=5",
@@ -352,25 +255,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a21d6984b309d27f": {
-   "title": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 - LiteFinance",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGg5Tm1tMGZtbUZZV3BmVmFfRDc5M3RUZWI0SncwUDBDSlR3R3VIVkJPYmFlZFZyWTVIU2lURGU3d3R1X3NqMjFoVV9aNHdpYkVzVjFKcUhsU0VZcnYxR29BcTExSG5rUTFFdzd0eVhRLTZEb0JuelRMNmJidnJHVXoxYW4?oc=5",
-   "summary": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 LiteFinance",
-   "published": 1797989912,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1797993082,
-   "id": "a21d6984b309d27f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "3dc59dfd83c3238c": {
    "title": "PCE inflation forecast at 3.4% as Fed weighs more hikes - JournalArta",
@@ -1356,25 +1240,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "c75d643719c4f5d1": {
-   "title": "BNB Price Today | Live BNB Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHSUNGLWlKSHgtd1BtcHdNcl92ZnhGRUlFLUc5b2c0dll5V015Z0NFUUxpVURfa2FHTHpueUZpbnY4NTVtRjNCZXMzRy1Ja08y?oc=5",
-   "summary": "BNB Price Today | Live BNB Price, Chart & Market Data Binance",
-   "published": 1797989566,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798000286,
-   "id": "c75d643719c4f5d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "99f684abf116ac7d": {
    "title": "Dogecoin Price Prediction: DOGE Surges 9% as Crypto Market Rebounds - CryptoRank",
@@ -3196,27 +3061,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "4bde3673f4175aef": {
-   "title": "Bitcoin Surges After Anthropic Research on Quantum Threat - Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcVY0UVc1azY0dml6Ym40T1V4LW9peVYtN1RuU2FhM0xEYjh0WlZRZVA0ZlZkaEhNeGZ4ZlBGZG41X0FfdlE4ZlRwTFhLRlpsc0ZHSElZaUMwTkE0a0hXakJaMHdqUVN0YVZ6WU9LYWJZUm9qcDN4dWZ1T0U2Rkk4MmIwUk9JcHNuWnVqNFY2Tm9LTS1qU1pVZGxR?oc=5",
-   "summary": "Bitcoin Surges After Anthropic Research on Quantum Threat Bloomberg Law News",
-   "published": 1797989820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798009298,
-   "id": "4bde3673f4175aef",
-   "score": 0.834,
-   "words": [
-    "surges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "755f9b7021ca0dc8": {
@@ -49975,7 +49819,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "296db0d11341aa4e": {
    "title": "Yen Stuck in Upper 161 Range as Fed Rate-Hike Bets, Intervention Jitters Offset Each Other - BigGo Finance",
@@ -52961,7 +52805,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "30ef5411229aa58d": {
    "title": "Dogecoin price on Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
@@ -53071,7 +52915,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8f10836b597ea574": {
    "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
@@ -53406,7 +53250,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "655e23aed57a806b": {
    "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
@@ -53574,7 +53418,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "900480c8c6f11c4e": {
    "title": "Dogecoin price on Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -53593,7 +53437,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ee83444cb1bf13e6": {
    "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - Yahoo Finance",
@@ -54264,7 +54108,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fd27974079ba8c58": {
    "title": "XRP News: CertiK Confirms No One Can Freeze Native XRP, Not Even Ripple - CryptoRank",
@@ -54750,6 +54594,59 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd4276d77aafcfe2": {
+   "title": "ETH price range on Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDNBUnFmczlYbjR0QjVsdmdITlI2NDhkZVlzbnlEMEdLd1JFcWY1V2pmMWxuYVlUdG9RdlRJX1JxeW5YamNYakxoSC1oRG1GSGFlWUs2bFRDT2ZlMmRaejNlalJQSzVYVlYtVGVhM0VGaUp6TFJFUHlQYTRvWl9rZDFrQ3Nmbmh4STlDT0VUMWZVWEMxMjQtWVQwZHFMZ29XTEh3eW8zNTd2Z0hBR05nVzZaOFlwUQ?oc=5",
+   "summary": "ETH price range on Dec 24, 2026 at 8pm EST Crypto Prediction Market Robinhood",
+   "published": 1798157595,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798162867,
+   "id": "cd4276d77aafcfe2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "cb57c41ac912244b": {
+   "title": "Binance Cat (binance-cat.com) Price (BNBCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qWVRPRXkwR3ViYUZvSlBneGxTdFlhd0ZrU3ZobGoxWEpGY2trTkM0b2ZsSmtlZkJjZTVmdmFucTRCMkhuTXJaNlZiYXdiZGtRdGp4b3BhWQ?oc=5",
+   "summary": "Binance Cat (binance-cat.com) Price (BNBCAT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798101180,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798162867,
+   "id": "cb57c41ac912244b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d8e3fddd9dce1a84": {
+   "title": "Headline PCE inflation in December - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11a21UTElQWVhRblktNEVib19ENklCZEdMYXRpYlFtS3JSZnMzY0JFVF9pUUc0MHpQWGdaZ25LbXZwQlRWejNmcGxsZzVIZ2oyT01fd1J6V0o3YjBjNGh0SlFWVW45eVctVnhnQQ?oc=5",
+   "summary": "Headline PCE inflation in December Coinbase",
+   "published": 1798138819,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798162867,
+   "id": "d8e3fddd9dce1a84",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
