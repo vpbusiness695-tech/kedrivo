@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1727.56,
    "entry_ts": 1798225296,
-   "checked": 1798228272,
+   "checked": 1798228901,
    "reason": "„Dogecoin Slumps 70% This Year Despite Spot ETF Debut, Digital Commodity Classification - b“; sentiment DOGE +0,24 (6 zpráv za 24 h); trend: cena 0,0499 $ pod 50h průměrem 0,0502 $; RSI 14: 42",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": "366",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.42,
-   "last_price": 0.04998,
+   "unrealized": -3.46,
+   "last_price": 0.05001,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -24884,6 +24884,10 @@
   [
    1798225296,
    470.83
+  ],
+  [
+   1798228901,
+   469.79
   ]
  ],
  "next_id": 356,

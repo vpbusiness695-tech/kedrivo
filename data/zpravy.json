@@ -1,180 +1,5 @@
 {
  "articles": {
-  "770b46a5417ecfae": {
-   "title": "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
-   "link": "https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/",
-   "summary": "Deribit’s $0.80 put was quoted 15 USDC higher per contract for another week of downside protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798056056,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798056110,
-   "id": "770b46a5417ecfae",
-   "score": 0.075,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2bc824753fe5c6e3": {
-   "title": "Aave Activates Dynamic Borrow Caps on Ethereum Core - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3VqeXE4WnhjVjA5cXFhVUpjaWhrdTA0b21oa2JkclNqZG5GekNacTlzOVJPVnVwMlZNMEZwUFBvaklEMlpwRVJqV1NhcVY1Zk9TSWQ1Q3NPSmFBbE00YVpZY1cxZ0lEZGIxWkpMVGpPbEtRMlhRVTZuemJGVk91Y1pwUklRazJVb1Nn?oc=5",
-   "summary": "Aave Activates Dynamic Borrow Caps on Ethereum Core The Defiant",
-   "published": 1798055972,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798056110,
-   "id": "2bc824753fe5c6e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "87a4f45a5293ad06": {
-   "title": "Can Ethereum’s oversold bounce clear the hourly EMA50 at $1,507.52? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wSHkyaHBpaVlFaXFfS2RhdlZ3d1VyVXRBWm50Zkw5TkNCTEhVMzNLSDZhbldkN2E1RUN3MjRSaEpMNUFCSEp1RlFBVGpuOHI3cUFkNHJtams1Zw?oc=5",
-   "summary": "Can Ethereum’s oversold bounce clear the hourly EMA50 at $1,507.52? Cryptonews.net",
-   "published": 1798055546,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798056110,
-   "id": "87a4f45a5293ad06",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b1cc2c809209cdbb": {
-   "title": "Solana remains below all three daily averages as RSI improves to 45.5 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xTUM5X0QzbnNVaU8ySEIwWklqeHJKSk5RXzlKTkJmSDdDUXdLXzYzdmU3ZWlQbHVRQlZBRWtOa09BUFRjbUVya0lRcHl1VDl3aDN1WGE5R09keFE?oc=5",
-   "summary": "Solana remains below all three daily averages as RSI improves to 45.5 Cryptonews.net",
-   "published": 1798055546,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798056110,
-   "id": "b1cc2c809209cdbb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5fb24c81193e791c": {
-   "title": "XRP Ledger Foundation Targets Q1 2027 Vote on Post-Quantum Signatures - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTzQ2bXF0MFRTaVNhVmZBWXU1RHdRaW5iWlhVaWRybzVrekFSMDlMUno5U2RfLXdkZjZPUnJQQXRjZTlQSXZiWXdTellURkxGMTNwLWg5SGIyeFpRc1F2Vm1JOXJnQ2R5LTBUb3NudEEySXRscFdjMGJMV24ycXNLeEtKQzJQM05BU0t5THhMX2o0UkJpRk5RN3pyd3k?oc=5",
-   "summary": "XRP Ledger Foundation Targets Q1 2027 Vote on Post-Quantum Signatures PrimeXBT",
-   "published": 1798055482,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798056110,
-   "id": "5fb24c81193e791c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f07936c205f0e149": {
-   "title": "'We Got GPT to Run on Ada': Cardano (ADA) Founder’s ‘GPT-Ada’ Joke Backfires With Crypto Holders - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QV0thcjFPY0pqOElHbEpnTEpqN1NObDQxSGwyck51WGVQVF8wajJ4NUlMajB1UFA2M09WN2UyMXJUVHd4ckhBSkVCTTRRZG9BdFA0MUpHUjYwUQ?oc=5",
-   "summary": "'We Got GPT to Run on Ada': Cardano (ADA) Founder’s ‘GPT-Ada’ Joke Backfires With Crypto Holders Cryptonews.net",
-   "published": 1798056029,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798056110,
-   "id": "f07936c205f0e149",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bac7b1c4f11fd2b4": {
-   "title": "Better AI Stock: Nvidia vs. Anthropic - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckdERnhZVGlJTGw3eHlGalp6ZUdHTS1TRzZWa1ZudHpkQmxCZHQ2dFpLWmw3bEFHZVBqNHlmb0I5LUtuTnhjYkhOdXEyTkZmY1V3MWFfcXY5aEtScElRazV6QlNyS1J2VGZsalViN1NkNXl5NWRieXhyZlg3QkZlSERzV2RKRzJzUTk1TXlGZURrWm9Na2pCYnhJTVljRVFodGdoU3pmampwZkVaZGxpV1E5eGVxVDdDUnlNTjd3?oc=5",
-   "summary": "Better AI Stock: Nvidia vs. Anthropic The Globe and Mail",
-   "published": 1798055612,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798056110,
-   "id": "bac7b1c4f11fd2b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "f0e1866da24b6e3b": {
-   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-   "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-   "published": 1798056062,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798056673,
-   "id": "f0e1866da24b6e3b",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "af59f3d630c0e397": {
-   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUxDVzBjdkJGLVFieWRySzZvUzk2VEZ1bTJCVTJza1hnWEpIbERmeVNsOGZkNno5c3EwdU5TMDhNTHZkc1pFTkNTZ3NrU1NQRkFMSmxlc2VhdFdOS2JwWDExbnFaQzVkeDdnT3AzSWVTcVB2UUswQzRDa0NiakczZUhGajh1cVNjU3F3eDA0MFU0a0JGb00xOHNrZw?oc=5",
-   "summary": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors Decrypt",
-   "published": 1798056062,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798056673,
-   "id": "af59f3d630c0e397",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "064b27bd3e2e8003": {
    "title": "Anthropic Turns One of Bitcoin's Biggest Fears on Its Head - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSlBOM0kwcVhIbHlDZDZFclpEWHVOZXVMVXk5a19QM0hsT2U1VjNBcFNCOHgyTmVXNU5meXdaTDhIRTNIemJFRGNwNDdhdFBfLUtfYzdaQ2JTRmh5ZzdTR0l6RHFZTnZIUkFBTF9na0tacEhBS3dkVWtQVThhSHE5Y2R0VFc2cmhWV0dveXpYTUhaMzNWY2Z2bk5tS0pnOFQ1RWkteUE3M2Y4N09mSFppUkdyaTY4eGxyUmc?oc=5",
@@ -251,25 +76,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c02bba6431fe598a": {
-   "title": "Avalanche (AVAX) C-Chain: 42% of All Transactions Came in 2026 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LQTJLNDJScWQ4S2N4TERtMnREQmZvbjhKWjBFS0Z3RzRpUE5xZk1VbWtlZjB0RXpMQWQwUWRTdmlaSGVZOWdrTjRlcm5faFVMQ3VRSmhUVGdlZw?oc=5",
-   "summary": "Avalanche (AVAX) C-Chain: 42% of All Transactions Came in 2026 Cryptonews.net",
-   "published": 1798056029,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798056673,
-   "id": "c02bba6431fe598a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -380,25 +186,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "835724e99f469ca8": {
-   "title": "Chainlink (LINK) Price Prediction & Forecast for 2026, 2027, 2028–2030, 2040 and Beyond - LiteFinance",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT191OTJGMjJsd0t2cEQ3TlpYODFfN0VMSktYS24xV1M3VDhQMDdfYzUxVDAwRUVReTRCRWhjYWhSR1VnbmlodDRZSUpVZ05EYmNHeEN5clo3RVkxWmNLaTV6VWdxekp5b182TGRnVDk5Y2RGSzdGV2FKbVF4MzhwN01lREM?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction & Forecast for 2026, 2027, 2028–2030, 2040 and Beyond LiteFinance",
-   "published": 1798055663,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798057884,
-   "id": "835724e99f469ca8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -919,25 +706,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6919e8634ca30448": {
-   "title": "Ethereum Price Analysis: Will ETH Crack $1.6K or Flush Toward $1.30K? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTlPVnY4R2JHT3NWamlXWHA1SE93Sk1ldENyMThqS19JZjF0WTNxV25JQmxMTEJxZXVsUUFDeE1wTk5tSFN5ajBydGM0aWN4VE5abUd5ekVqbE5xcjB1ZEY4OHNnQXQzckpCXzVUZ3p6Q3R6Z2pVSlZVVEp0VGVqT0RGMzVtVEoxNGtDdWh3VFI3U1JjOFZ6NjZyYV9zT2hSZTc4SWp3?oc=5",
-   "summary": "Ethereum Price Analysis: Will ETH Crack $1.6K or Flush Toward $1.30K? CryptoRank",
-   "published": 1798055502,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798060267,
-   "id": "6919e8634ca30448",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "12c8c2ba18a26ebf": {
    "title": "Ireland appoints BlackRock, Ripple and Kraken parent executives to digital asset advisory group - PrimeXBT",
@@ -2517,23 +2285,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4ba296a86b448f22": {
-   "title": "Better AI Stock: Nvidia vs. Anthropic - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2czVHFVenZKV1NESHlpZ1hyQ3ZYWlMzM1BXaFlHajdfRkVmc3p5ZFh6cnRDcmZtNnF5UG93emxlcEp5ejVqUEtVYVRXNXdSRE1EUld0OV9LYXJQcjlNU1UtRG5fdnhaQU1VUlUtWUNES3RCTHlPVUNQLW84UlpPMDF2VjZqaWkzZjRFa2xuS3lKZUIzT1ZwMER5N2VocjZiMlJRZXhLdUNQeVVkbkVlVWNPX0RvNnhxOGktRA?oc=5",
-   "summary": "Better AI Stock: Nvidia vs. Anthropic The Globe and Mail",
-   "published": 1798055611,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798065678,
-   "id": "4ba296a86b448f22",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "7f580d7c4f33aac1": {
    "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer - Yahoo Finance",
@@ -5586,25 +5337,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "9c958237ed5e6120": {
-   "title": "Ethereum Price Prediction: Can ETH Reclaim $1,670 Before Christmas? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHhLQ2hqWWJpdklqR3NUdlVPb1pLX2xPNFZLNk1lUWRnaEljd1F6YnRJRFZTamdtcEczRVJ0bDlxZE82NmRUXzFrLXU4dkdXTUpZZTBNQmRyaW93Y0hGME1jZ2locUl0OF96Zm9YZ0ZMczRrcXdzWVh2dGx2cUt2amltRkNMYmRmVnN2Z3dfODVzTnlMcUlTQV9HRFpJckctdGU0Uw?oc=5",
-   "summary": "Ethereum Price Prediction: Can ETH Reclaim $1,670 Before Christmas? CryptoRank",
-   "published": 1798055546,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798083091,
-   "id": "9c958237ed5e6120",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "c8eda6ccf3e4a96c": {
@@ -29969,7 +29701,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "75b7945b6e7cefc9": {
    "title": "XRP price at Dec 25, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -31542,7 +31274,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "31d7c98057407f7f": {
    "title": "BNB Chain Post-Quantum Security: Can It Handle Quantum Threats? - CoinGabbar",
@@ -32833,7 +32565,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT to USD Price, Chart & Market Data - Binance",
@@ -32850,7 +32582,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -34779,7 +34511,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8d853c2d9643e0e1": {
    "title": "Cardano Seeks Vote on Governance Rule Changes Ahead of Dijkstra Upgrade - bloomingbit",
@@ -35646,7 +35378,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2b14c8f5ba1b2bbd": {
    "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power - Yahoo Finance",
@@ -35737,7 +35469,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "010ad16552297475": {
    "title": "STONK (stonkfun.xyz) Price Today | Live STONK Price, Chart & Market Data - Binance",
@@ -40968,7 +40700,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c84486112be70c1a": {
    "title": "Bitcoin Surges 5% on Christmas, Nears $50,000 Mark Again After Half a Month - NewsBreak: Local News & Alerts",
@@ -42404,7 +42136,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "b22399c6ef8daa3b": {
    "title": "Binance Wallet says its cross-chain vendors do not route through affected contract - Cryptonews.net",
@@ -42440,7 +42172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "e110dfaf62ac6a52": {
    "title": "Binance Red Packet Code 26 December 2026: Claim Guide - CoinGabbar",
@@ -42666,7 +42398,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6423d42b514cb097": {
    "title": "Dogecoin price on 25 Dec at 2:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -43578,7 +43310,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "6006544fff644699": {
    "title": "Cardano price on 25 Dec at 4:15 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -43920,7 +43652,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "b414ee6ba0788d8c": {
    "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
@@ -44372,7 +44104,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "d60762c91fb01ee2": {
    "title": "Quantus Price (QTC/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -44389,7 +44121,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "180a7fab5b264dcb": {
    "title": "Binance Word of the Day 26 December 2026: Answer and Clues - CoinGabbar",
@@ -44780,7 +44512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "217a81a3177c38e8": {
    "title": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - NewsBTC",
@@ -45058,7 +44790,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "14763c872b22b93c": {
    "title": "No Fed Official Has Leaned Dovish for 158 Straight Days, Bloomberg Economics Warns Rate Hikes May Overshoot - BigGo Finance",
@@ -45663,7 +45395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "df4c11c6d36eddb3": {
    "title": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? - Yahoo Finance",
@@ -45699,7 +45431,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "a74aea1acf82babd": {
    "title": "Convert 10 ADA (Cardano) to JPY (Japanese Yen) - Bybit",
@@ -45799,7 +45531,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "56930f3dac80ae8b": {
    "title": "Dogecoin Casinos for 2027: 10 Platforms Compared on Minimums and Network Options - Crypto Daily",
@@ -45895,7 +45627,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0ca91d73ee78d6a6": {
    "title": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? - AOL.com",
@@ -46179,7 +45911,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "495e04385efb46bb": {
    "title": "Binance Wallet launches $1M program to cover cross-chain bridge exploit losses - Crypto Briefing",
@@ -46258,6 +45990,42 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f916bd5253c3fe8": {
+   "title": "ETH price range on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHVBb3pKMjh3Z2V2d0tJWkJvdll5SXpEVjFmbFl5WG1xRjBCcjB3ZE1uek1ZLVN4OVNCNHA4dXZaNzRWOU5MaUZMdmk4WG1GM0RoUjlDYzFLOGcycXM0UTlMMG9VdmE3S1AxU3l2LWxUOFZTN2VFTFR4NEFWbXdfdlVicnhRUjVOeXhxWTloYkMyV2p3ZTFtZXVkbkFmUFYwVGhuTGhwcVN4SWFFTXNIZ0FQSkw3UQ?oc=5",
+   "summary": "ETH price range on Dec 25, 2026 at 2pm EST Crypto Prediction Market Robinhood",
+   "published": 1798221869,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798228901,
+   "id": "2f916bd5253c3fe8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "7a5bb2cda1668593": {
+   "title": "Mortgage Rate Predictions for the Next 6 Months: January to June 2027 - Norada Real Estate Investments",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVk1MTUZ2U2k3dWJUZlB6OXR3WlZjWjJVUDBDUVo0dUJHZlRRa1dNdkpNaFJWNWNkNWR3NmxwTTRkdjZTNkNnSmg0U0NqWS1mU3JpUWpoTDVnd0pLN0JUbUYzUXFTMWduM0dvVl9VdC1QLXBYNmhJMGFwbFNsZHktTkpmZkl2NkRSUVBZWGdOLWh0b2UwU3QyRkJTdVo?oc=5",
+   "summary": "Mortgage Rate Predictions for the Next 6 Months: January to June 2027 Norada Real Estate Investments",
+   "published": 1798225993,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798228901,
+   "id": "7a5bb2cda1668593",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
