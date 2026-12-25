@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1727.56,
    "entry_ts": 1798225296,
-   "checked": 1798229288,
+   "checked": 1798230073,
    "reason": "„Dogecoin Slumps 70% This Year Despite Spot ETF Debut, Digital Commodity Classification - b“; sentiment DOGE +0,24 (6 zpráv za 24 h); trend: cena 0,0499 $ pod 50h průměrem 0,0502 $; RSI 14: 42",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": "366",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.73,
-   "last_price": 0.04996,
+   "unrealized": 3.46,
+   "last_price": 0.04981,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,6 +58,122 @@
    "base_risk_usd": 38.6,
    "source": "neplatny",
    "reject_reason": "zprávy nepodporují short (sentiment +0,26), skóre kvality 45 < 60"
+  },
+  {
+   "id": 356,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1575.77,
+   "sl": 1560.5627074060549,
+   "sl_initial": 1560.5627074060549,
+   "tp1": 1598.5809388909177,
+   "tp2": 1606.1845851878902,
+   "tp": 1606.1845851878902,
+   "qty": 2.2182157630489225,
+   "qty_open": 2.2182157630489225,
+   "risk_usd": 38.6,
+   "notional": 3495.4,
+   "entry_ts": 1798225296,
+   "checked": 1798225296,
+   "reason": "„Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - “; sentiment ETH +0,45 (27 zpráv za 24 h); trend: cena 1 577 $ nad 50h průměrem 1 573 $; RSI 14: 48",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": "364",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.45,
+   "last_price": 1575.77,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - Traders Union",
+   "fees": 1.747699,
+   "slippage": 0.69908,
+   "funding": 0.0,
+   "funding_ts": 1798225296,
+   "trailing": false,
+   "atr": 10.1381950626301,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem, skóre kvality 53 < 60"
+  },
+  {
+   "id": 357,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.81443,
+   "sl": 0.8064373481738691,
+   "sl_initial": 0.8064373481738691,
+   "tp1": 0.8264189777391963,
+   "tp2": 0.8304153036522617,
+   "tp": 0.8304153036522617,
+   "qty": 2114.7093627728855,
+   "qty_open": 2114.7093627728855,
+   "risk_usd": 19.3,
+   "notional": 1722.28,
+   "entry_ts": 1798225296,
+   "checked": 1798225296,
+   "reason": "„XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction - bloomin“; sentiment XRP +0,23 (33 zpráv za 24 h); trend: cena 0,8149 $ nad 50h průměrem 0,8134 $; RSI 14: 50",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": "365",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.21,
+   "last_price": 0.81443,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: solana",
+   "news_title": "XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction - bloomingbit",
+   "fees": 0.861141,
+   "slippage": 0.344457,
+   "funding": 0.0,
+   "funding_ts": 1798225296,
+   "trailing": false,
+   "atr": 0.005328434550753895,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "cena je pod 50h průměrem, skóre kvality 55 < 60"
   }
  ],
  "closed": [
@@ -24887,14 +25003,14 @@
   ],
   [
    1798228901,
-   471.52
+   476.71
   ]
  ],
- "next_id": 356,
+ "next_id": 358,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798229288,
-  471.52
+  1798230073,
+  476.71
  ]
 }

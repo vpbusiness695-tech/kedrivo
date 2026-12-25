@@ -1,81 +1,5 @@
 {
  "articles": {
-  "3fc702d55b5ad700": {
-   "title": "Are Nvidia and CoreWeave Too Cheap to Ignore? Wall Street Is Divided. - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazZKLWgyelNEQ284OWF1WTNCcWtLc1pGbnU3WXFSVVF0QnJueGlnMm1TVl8wMm5BZ2p3dEtkb3lFaUNZMkliMHBlSE9ZaWlyc0Q5ZkFhdFBJdlU2aVVEUXY4SGhYNmdNUUNDYzVXbF9pYTFZMHp5Mnlfa1UzQmRWcUVwLTY?oc=5",
-   "summary": "Are Nvidia and CoreWeave Too Cheap to Ignore? Wall Street Is Divided. Barron's",
-   "published": 1798056840,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798057269,
-   "id": "3fc702d55b5ad700",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d7270712b9436f06": {
-   "title": "Ethereum Developers Pick Post-Quantum Plan for Izar Upgrade - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2ZiMG13dndoNlJXd0JMMDB5UnI4dUE4Zl9Hdk9uXy16emlES1FDZ3JpaHFZR29YWlpBbU5jOFlxeXNxQUh4YThjUGRvcTFLaXR1a3pWZ0tPU3MzalJEOEhlQmtpZXh3VEFickozSi1RRzdWZVFmZ2Y2aUpGaVNsc21NdjBCbmxKcmxOY29B?oc=5",
-   "summary": "Ethereum Developers Pick Post-Quantum Plan for Izar Upgrade CoinMarketCap",
-   "published": 1798056900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798057884,
-   "id": "d7270712b9436f06",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d543ddc0777b5775": {
-   "title": "Ireland names BlackRock, Ripple to digital asset panel - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzYkFZLWJ0aG5HaU81TUpJbHhSM2g0b0NTdFpVZUlLcU5qYmo2d1JnQWRIUEk5aDg3UXp6dWN4VTdzSEVPU2IxUFlWYjNaU0M5ZUxjOWJ3NUhOUFBpZUtVTURJMENTY05RSXc?oc=5",
-   "summary": "Ireland names BlackRock, Ripple to digital asset panel Crypto News",
-   "published": 1798056558,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798057884,
-   "id": "d543ddc0777b5775",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6000911e33d2bc46": {
-   "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm91V3VPMkF4a3d4UGFadnlyaF81dFdpbHlCNVJXMVE3LVV0al9xT2t0MGRtRG9XWnBvZmZSMzVpdGZ5cTJRaXBiLVptQTkxdHNOYWhWcG1NWmg1MnBZUEZYSjBEQWlDVjhOMEdLUnR2aTRDTU12Mm9NWHI3OGR2c25CRThYWk82Q3gyVWU1RHE4c3ZnSVZyRnd1eldGUGtSbVc1aHlrNDMzMGtXMXRPYw?oc=5",
-   "summary": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts Bloomberg.com",
-   "published": 1798057174,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798057884,
-   "id": "6000911e33d2bc46",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "034de674e4116199": {
    "title": "3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uUTZnMmFiNzB2MHhUbnlsQzExZzJUUUx3ekFVYXpCYjMxOUJwQUtHN2NMcUtQbWxGbnVqWDhfZE50Y3BWWER1V3NNYlVGMmVUa01sVDVadnlkQQ?oc=5",
@@ -118,25 +42,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "eec0804b076ddff2": {
-   "title": "Dogecoin Price Outlook as DOGE Forms Inverse Head and Shoulders – Is $0.055 Next? - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbmxxaXh1WTdaenRXNDdQc09GNU9YRzFHVjU0am1IRzFXUmdESkJSUm9zUS1JTXQzV2hpNDBjOUt0XzM4SUV5VWpUbnN2NXlWNWNZZTZGQzV1aTdBOFN2Ump3RVl1RV9CRjNCcUFrUGFPNHAxVEZSeDV6eUwtS3JOVFZFOV9COTI4RHZMSFpCUmJLZUtIMnMxVVJwMVYyZDZwUHNPNUtPX2NrcG8?oc=5",
-   "summary": "Dogecoin Price Outlook as DOGE Forms Inverse Head and Shoulders – Is $0.055 Next? CoinGape",
-   "published": 1798057240,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798058468,
-   "id": "eec0804b076ddff2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "1674ec6c6e5d2e88": {
    "title": "Why is NVIDIA stock rallying today? - Investing.com",
@@ -269,25 +174,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "bf9bbfaeab91be96": {
-   "title": "S&P Warns Nvidia Could Face Another Painful Downgrade - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmtTSDAtMzFiWW1CNVQ0RGlVWk1IRDl6NHNpVDl2UmtjdndkVGk1RXJ5dUdiZU8ycGRNa21FRl9rbmVSTGxuLWpKWVdwUVNSMTRWUjNwVjhGOVd2VWNqeFRPOWxydVIxVi1wV21OaktnM05GS2RBdlQya1YwXy1XOExMOFgwRDFxNnRXb2JXa1A0UU5J?oc=5",
-   "summary": "S&P Warns Nvidia Could Face Another Painful Downgrade Yahoo Finance",
-   "published": 1798056781,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798059068,
-   "id": "bf9bbfaeab91be96",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "e8a2909587101c0a": {
    "title": "Activist Investors Want to Change These 2 Things at Nvidia. What That Means for NVDA Stock. - Barchart.com",
@@ -1763,25 +1649,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ae9eb1df655f1f27": {
-   "title": "Bitcoin Whales Resume Accumulating: Why Santiment Is Watching $50,000 - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORXdpQjF1YmVndnRFOUVwN2lrOGNqWkJDMzk2cThET2NhVFJoS1plZHFzNjgzWi1ZeHdQM1B4LWdFNnI4UXhaNG40bENrUUtWLW1mbjBWWnA3RG1BcDVDZXY3bDFKNDFJWVRjSFZoemh1bWdmUlJvQ2VGNTRjLVNZbVpfVDdidGZaM2ZXTmw3bjUwUnN6WWFneEJudUp0UXNLMUFwbjUxZmU?oc=5",
-   "summary": "Bitcoin Whales Resume Accumulating: Why Santiment Is Watching $50,000 Koin Bülteni",
-   "published": 1798056958,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798064471,
-   "id": "ae9eb1df655f1f27",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -35347,7 +35214,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "99bbaa0cb99ca1c6": {
    "title": "Michael Saylor Predicted Bitcoin’s Future After Issuance Ends - Incrypted",
@@ -39133,7 +39000,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "89280eabbe8b63c7": {
    "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 - The Globe and Mail",
@@ -39463,7 +39330,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c64e8f871d4b2bc0": {
    "title": "Gold trades 33% below its 2026 record as Fed rate hikes weigh - PrimeXBT",
@@ -39880,7 +39747,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0f8d148545c61bf2": {
    "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
@@ -40402,7 +40269,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7b7fa66fcbd77ebc": {
    "title": "Spartan OS Price (RM/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40855,7 +40722,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0899a88fd6d22ba4": {
    "title": "Emmer Plans to Reintroduce Bill Excluding Noncustodial Crypto Providers - www.tokenpost.com",
@@ -44272,7 +44139,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4357b0bdd1bdd02b": {
    "title": "UK crypto exchanges need customers’ tax details by December 31 under HMRC rules - TradingView",
@@ -45839,6 +45706,213 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "9f560896433340f0": {
+   "title": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5",
+   "summary": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ Forbes",
+   "published": 1798229263,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798230073,
+   "id": "9f560896433340f0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a25671ecd805fdc3": {
+   "title": "Bitcoin’s 5 Best Trading Days of 2026: Short Squeezes, Treasury Buybacks and Quantum Relief - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LYzQ2OHdGSGRtNlNrNjhXcmhyQ3NfRklfVjVnYU9NeHgzX2pQSDEtTHBDVk5ra1kxRTlxWU5MSUtBUTcyRU9vUEIwSk9kbzg0QTh3WURPZE8?oc=5",
+   "summary": "Bitcoin’s 5 Best Trading Days of 2026: Short Squeezes, Treasury Buybacks and Quantum Relief Cryptonews.net",
+   "published": 1798229744,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798230073,
+   "id": "a25671ecd805fdc3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "be046716a3df85ab": {
+   "title": "Launchnodes Security Breach: Lido’s Ethereum Staking Pool - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zSWZ1WENlRFExSFNpTlZnRV8tTm1DUmdqVXJwbTJORy1YaUptcGM5VEVNR3J5MmNEQ2hvUU92VHZvdXBaUGJ4T2R1TXFoaTRfMWhSRW9oeTV2QQ?oc=5",
+   "summary": "Launchnodes Security Breach: Lido’s Ethereum Staking Pool Cryptonews.net",
+   "published": 1798229704,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798230073,
+   "id": "be046716a3df85ab",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f98bb644caa38a7": {
+   "title": "Midas Hyperithm Alpha Price, MALPHA Price, Live Charts, and Marketcap - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbTVXUzFxVUV5MXlwZkJaMmhYRjI1b3FNMWE2QlFHUUJuWWxQSWxjMW01UDNac19HaTR3dXR5a1hPVU5FaGo0UjRLbzVmcS1uMjJrWlNzWHN0bllyMjh2NVpFTHBfVkRFMFVzdXlJT0ZyWUlkeldBVlZYSGthTjdiSjktSWxZdE9pVzJfMDhOc2hHN0FQWHhCOU9qbm1CSjNYM05CdnFEcw?oc=5",
+   "summary": "Midas Hyperithm Alpha Price, MALPHA Price, Live Charts, and Marketcap Coinbase",
+   "published": 1798205794,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798230073,
+   "id": "5f98bb644caa38a7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ccdeedd0f1d046de": {
+   "title": "Solana Price Prediction: SOL Targets $68 as Bearish Momentum Begins to Fade - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50dGVVYmw5Q0xGX1g4bFZQSEtfZnN4T0V5anZiOU00bUY2b0EtRUhid3FUcTJTczBBZ3lVSFAyTlF4RjVWb0M3X3BoNTRJR0lPTXBvd2U1b0FYclk?oc=5",
+   "summary": "Solana Price Prediction: SOL Targets $68 as Bearish Momentum Begins to Fade Cryptonews.net",
+   "published": 1798229745,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798230073,
+   "id": "ccdeedd0f1d046de",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07461283ce06a871": {
+   "title": "Key facts: Solana funds draw inflows; Samani sells SOL; SOL Strategies sells SOL - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRkVoOHVMMWhUZXFSVDZNNElnNVBjMkJKTVNxaks5M0tGLXVVby1ONkRmanlFWDdLdmYzUEl5RlVDTF9jd2R6Z2ZvSlJFVk45alo2SVQ0QmxWbjdiX1FJR1N1a2lXME1OZm9JUXd5ZFZ6ak9MaFhXLVZoNVpwMzE3X0swcWI4YW5CNEhHcUN2MFdSTC1hSFRGMlR2OGw4cFZOOGRCX3RpOW9lWXpaTGhmRFJrNDFYamxuZ2NWRTFZeDdNLWlOMUZBZ2J2SVBfM19WbG96dTlR?oc=5",
+   "summary": "Key facts: Solana funds draw inflows; Samani sells SOL; SOL Strategies sells SOL TradingView",
+   "published": 1798200000,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798230073,
+   "id": "07461283ce06a871",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6f8a745041c601eb": {
+   "title": "Avalanche's Tokenization Market Grows 74%, Reaching $854 Million - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUdTk4Tm4zVmdqa2RMVV9qcFplU1E0dnBqemVPLXhqN3FqZXBpT3NOMUFPVkhpQ01NMzJMNGpWbjRBRkNBaXdUVEstNTg1MEU3dDFTQlFLVTd4aDQ1MWREbWVwdDUxX2FHVDFTbjhmLXBuTVRUWHN0MkRWQVo?oc=5",
+   "summary": "Avalanche's Tokenization Market Grows 74%, Reaching $854 Million Kriptofoni",
+   "published": 1798226520,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798230073,
+   "id": "6f8a745041c601eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c05caf7ac82e5e60": {
+   "title": "Chainlink Secures Key Partnerships with Aave, Polymarket - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NRFdWOHBsVHhVcVdvRzBxT1cwMkw1SHB1YjJhUnByY2ZsWjFNUEhfelpSTFNJRktySmRpejJWRkFjWGlQOXdKOXlEMUtTdDF3a194Wk5RMzhRSjUw?oc=5",
+   "summary": "Chainlink Secures Key Partnerships with Aave, Polymarket Cryptonews.net",
+   "published": 1798229731,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798230073,
+   "id": "c05caf7ac82e5e60",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9ef4c7a121a0c4aa": {
+   "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeC1kT0xUeUl4UVlVZEhXOHY2SE5ya0hXMWYxWmJ6VjQ0RlZmWjJLQ2JNUkMtVFZ4elBtM2kwUy1welFzb19LN01Gd2VrbnJ2WTlaN3laRzhFdkM5dlJBa2R6MHdraHJmVTd1N1FBOE1wdjVHS0hZWEVqb0J3TmtZeFBHM3F3anBhSzJ4REF5R0tVVWRyMU5HRTMtUjBoRHdZM0JEOTRiQWtVRGN6RDR4MjJEaXBEUWpaZXFoS055STBhSmI5eUxuN204ZGNsR3BwaFc0OQ?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History The Motley Fool",
+   "published": 1798229282,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798230073,
+   "id": "9ef4c7a121a0c4aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8383467e41ecf65": {
+   "title": "Is Nvidia Stock a Buy Right Now? - Eastern Progress",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQTJKdXBCYXNXTTU2VC1EV092SGtVb2tlV0kxMVJuOXpXTHZQTVBYaXNrbS1LT2ZCZDFUSWVNQnRqQTRsbjZHSTc4U0xSdzMzLW5Rc2dTTHJTb3dUNmV6QnRMM09kSGRKYUhRbWxsaTM3cW92eG81LXBDZ1M1NktCMGRJZU1RdVpLSWhVVDdnWTExbXh6cFYwSFhFeXZlckoxb0dmT3lGNDQxdHl6R1BrdGYwQQ?oc=5",
+   "summary": "Is Nvidia Stock a Buy Right Now? Eastern Progress",
+   "published": 1798197603,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798230073,
+   "id": "d8383467e41ecf65",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d27df8678526737a": {
+   "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORk90b2FkZE5rOVRzSDVPS3RRUzc5a2U0b2xZMjBLbTMwUU84eTVKQkhwbjVJdENhdFZGZXlOVHRWMC05ejlfRUpneTBacWVNMXJaMk8zY3IwR0c5WHpPRXFHRHVBT09JMElQaXIwUlBwbUw1TmF5MG1NVk51eXNPWU9fU0NYSXdxLWhjYTR0NjJrT2l1UV9YQ3czSnc?oc=5",
+   "summary": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market Yahoo Finance",
+   "published": 1798206738,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798230073,
+   "id": "d27df8678526737a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
