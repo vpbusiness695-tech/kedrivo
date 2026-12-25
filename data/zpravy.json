@@ -1,39 +1,5 @@
 {
  "articles": {
-  "4f743fc3ef83b564": {
-   "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-   "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-   "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
-   "published": 1798031786,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798032073,
-   "id": "4f743fc3ef83b564",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c50932835b3220a0": {
-   "title": "Aster Proposes Tokenomics Overhaul, Pledges 100% of Fee Revenue to Buybacks - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyVEduVWN3SHM5QV8yNXFGZTJBY1RSS1hrR084NWdzREVXcUZLNkV1WDZWQmZZZ1pSeEx0RDZqcU85ZUF4V185S0lrUmR5U3lydVI2aQ?oc=5",
-   "summary": "Aster Proposes Tokenomics Overhaul, Pledges 100% of Fee Revenue to Buybacks bloomingbit",
-   "published": 1798031609,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798032073,
-   "id": "c50932835b3220a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "50e316d6a2c6a723": {
    "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
    "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
@@ -48,44 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "085fc94c994ff63b": {
-   "title": "Bitrue Research Institute Releases Report Examining XRP’s Eight-Year Year-End Losing Streak",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-releases-report-examining-xrps-eightyear-yearend-losing-streak-5102344",
-   "summary": "",
-   "published": 1798031996,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1798032686,
-   "id": "085fc94c994ff63b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e3bc2e645649f1a1": {
-   "title": "10 Years In Crypto And I Had Never Seen Anything Like This On Bitcoin (BTC-USD) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0JPOUM0MkVjeE5hNm12ZlFiSWlfelEyaV9UV3ZZUnZhRVlxRjQ5QzM1azd4Ynp4S0tES1JtaWF6dk43ZnRIS2R1ZFRVM19UdlMzM21saVNkX1RzbXVyejBhbVZhUVo2Q3Axcml0QzZQdVRSNW5nOV9EOFJGZXEwOXJEY0QzbTVxRnozREpPbFhMN1RkYUpWdllyOWt5Q2hKcmNmOHcxTnNzUjVBVEhB?oc=5",
-   "summary": "10 Years In Crypto And I Had Never Seen Anything Like This On Bitcoin (BTC-USD) Seeking Alpha",
-   "published": 1798031700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798032686,
-   "id": "e3bc2e645649f1a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -183,23 +111,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2678c15c6a23625c": {
-   "title": "S&P Just Cut Nvidia’s Credit Rating, and It’s Not About the Money - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLW42SWdvVTdMQkpfcXBxZ2VUamtaT1dTaGJ4emlaLXh0c3hfeEtwRV9IQTVDOTYzc25naWY0YWVXdy1LWVp0aEVRYUZsc3o3S2VhckNMWUh0X1ZaLWx3VXZkVHVOSm92clE1QTRJdS12RDFaekQ2RFhhdFN3a0JGU2QwT2RET2stUEJBWXBaU1ZDeENxbjlIV2VtMVo5VmRxc1RhY1k5WmQ?oc=5",
-   "summary": "S&P Just Cut Nvidia’s Credit Rating, and It’s Not About the Money 24/7 Wall St.",
-   "published": 1798031580,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798033275,
-   "id": "2678c15c6a23625c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1692,25 +1603,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f4772accd6ed49da": {
-   "title": "False Alarm for XRP? Binance Wallet Dominance Hits 48% as Whale Deposits Sink to Six-Year Low - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLVp2WlFuWkdwLU5SelYyaVlXckptbzlrY21RdmN4RmxOM1BRWDN0empnUjA1YTZ1Zl9tWHhkNTI5RGM1SnN5UFRNMzVHN2F2OVZOcFNUWU82bTJ3V2NLSkl4aHJzamtKNTRydTdxcE9SZTJxSGdILVhNU2xnWFQxZVFGaTJwQnllQUVzVUJvRkZqeDhUcm5UZzBpQ2RsT0V5Y01USGVla0FBSXJsWkZBRkVUOUU3LTdlNHpTeVBIc1AyaFZtWm9UaVZ5QjhQeHZMbzVvSi1KdXRMNWxucmlNcjFuaw?oc=5",
-   "summary": "False Alarm for XRP? Binance Wallet Dominance Hits 48% as Whale Deposits Sink to Six-Year Low TradingView",
-   "published": 1798032030,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798037473,
-   "id": "f4772accd6ed49da",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "54cde68d21b9c55d": {
    "title": "Cardano Founder Charles Hoskinson Reveals Three Altcoins He Likes for Their Work Against the Quantum Threat! - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91aVdRQllXdnhiRERXcURhVWpFNzNDVVNLaVMzVmJqdWpjeXhkdVM3RWh2Xy1jdXU2VW5ZbGltd0Uzamh0VU9nb1NTdEktOHZrRFByeUhweXk5dw?oc=5",
@@ -2126,25 +2018,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "04955290d241a1e3": {
-   "title": "ETH price range on Dec 23, 2026 at 9am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVk11Qkg1VlFwYmNDQzVoU1dpaG1YY1Znb0Z2b2JQZE9lNUgyU2VMaWctZWdxSE5SQnA3VHV6TjRpMUhiNmZYeFpfbEswNTBhSHpyNkYxODNHZDNyeDRVckJPaVFXT0lqM0tIZVU3bS1lb25FVlY1SEpqanF6Z3VaTmdrVzNMem1pNE9WR2JWd3hZYjdHejZOdGNUTXJMZ21NR1pyOGxkZUxiai1uazlzSGZRaGNLZw?oc=5",
-   "summary": "ETH price range on Dec 23, 2026 at 9am EST Crypto Prediction Market Robinhood",
-   "published": 1798031949,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798038100,
-   "id": "04955290d241a1e3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 15
   },
   "73dc008e8111acce": {
    "title": "SimpleSwap Launches Gem Hunter to Detect Crypto Market Manipulation and Wash Trading - FF News",
@@ -3321,23 +3194,6 @@
    "kind": "krypto",
    "first_seen": 1798040475,
    "id": "2539c257f231f3ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6faff7b8cf3badb5": {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-   "published": 1798031700,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798040475,
-   "id": "6faff7b8cf3badb5",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -13298,25 +13154,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "67b9fd31347bc484": {
-   "title": "Solana Classic Price | SOLC Price Today, Live Chart, USD converter, Market Capitalization - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EU0NJU09GTDVjdkR3aGIzZEU0cnZ0QkZRVU9CSU5QUkRFaWZXd3UwNWJrZzFTSER5NHh2dnQzMElNUXJDZHllZFpVSXFjd2VhbmJkUW5GOA?oc=5",
-   "summary": "Solana Classic Price | SOLC Price Today, Live Chart, USD converter, Market Capitalization CryptoRank",
-   "published": 1798031777,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798068063,
-   "id": "67b9fd31347bc484",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "7054cc46dcb4c600": {
    "title": "1 NU8 to XRP - 量子盾牌 to Ripple Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40MldMc2Y1aDI4cTZyTTR5Q0NtUDRVN3pTWGUweEU0VDA3R196UkhCTUZLWTFadGNhVXFZM1RobTNJRmdGSDRkWVNQc0RhWEhhWkZFbTNRbTJNUQ?oc=5",
@@ -15476,25 +15313,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2e846293a0342f8d": {
-   "title": "Solana Classic Price Today: Live SOLC to USD Price Chart & Market Data - MEXC",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtQ2NlY25VcVJWUk9IR09mdUVpOFUtN2djR2xSOFpzUlhrd1Z6VXdWRVo2N1FNSEMwQ1lsd2VvVElteWt2Mmc?oc=5",
-   "summary": "Solana Classic Price Today: Live SOLC to USD Price Chart & Market Data MEXC",
-   "published": 1798031700,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798078887,
-   "id": "2e846293a0342f8d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "06b4ef4f66342d98": {
    "title": "Here's Where Nvidia Will Be by 2030 - The Motley Fool",
@@ -39772,7 +39590,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3c91be418ccb43a7": {
    "title": "Ripple - United States dollar (XRP/USD) Stock Price, Quote, News & History - Benzinga",
@@ -45559,7 +45377,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "eaec4fce2f0eea10": {
    "title": "Solana analyst identifies a $30–$50 accumulatio... - Pluang",
@@ -45597,7 +45415,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "146e1a0869d73280": {
    "title": "Bitdeer's $65.6M profit is a $179.2M loss under US GAAP - Cryptonews",
@@ -46595,7 +46413,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8c52a0ebfacddb41": {
    "title": "Ripple re-locked 8.4 billion of 12 billion XRP ... - Pluang",
@@ -49429,7 +49247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4babd575f0886ddf": {
    "title": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas - Yahoo Finance",
@@ -50016,6 +49834,78 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "37f46652a1a5d95a": {
+   "title": "Ethereum price on 25 Dec at 1:50 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KNU52RGE5MlN3Wm85ZmU4QllvcGo4TVZpbXNBVFFxd1E0QlNuX0JDNTk1TWNlc1hmMWRkdHVmd2dtSHI1X2NsaVJPR05sZVBMdXh3RzRrbGJWaERPTXhvZllxS0d0V19NaFctWmJRSmV2a256cUE?oc=5",
+   "summary": "Ethereum price on 25 Dec at 1:50 am ET Prediction & Odds - Ethereum OG Prediction Markets",
+   "published": 1798199765,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798204866,
+   "id": "37f46652a1a5d95a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "50ecb130224ad7a6": {
+   "title": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOazVxY01PWFZQRXd3RENEamVGUFhRN25HN3JILXF3dlZuTDFnNkxkbDhBa2NCZWVIeEpQM3ZNeDZZc3BQSE0za05Pb281Rmhkc3FDOEI2Mm9MZUZoanVjSHBfRU40Q3ZUcEVKcEFJTTVfS01oc01ERE1UM0lwOTZFMGk3WVVjejNGU1puMC1LRmlxNWQxc005NkZJV2cwMHg0U2VYa1dWVWVUdUxRWWpGb0JzU3BXdnRSUFUzZFNQMXpRaGZlVmJKNjNkZlg2S2Fqd3FnXw?oc=5",
+   "summary": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox NewsBreak: Local News & Alerts",
+   "published": 1798160199,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798204866,
+   "id": "50ecb130224ad7a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d06a4ef5b3d0bc36": {
+   "title": "Budget 2027: Simplifying Crypto Tax Compliance For India's Expanding Digital Asset Investor Base - BW Businessworld",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOemlQbUNlN2lGZXNyTXpYQkxhRnM5b1E5YUFQYVBlZzFpZkRWbGZBdUpfQ0NjOGRpemNwVnJyUVZyTkZhMFRSb2w3LUdBaXBZVUw0d3hzaXp6ZHNiQ0kxSnotaURnVGJaNHlZc2FPdV90MlZpQnVKVGFLbklNWlU2MmdCeXZQd3R4UVJPMDlleFhQSzBKdkNUN2ZDWGlfUUc1NlM4MDBCRE51a3FXRjBwV2MwbnpQOS0zY2NMNXNFTF95SXVpaTRVYkdnaThwX0M0OFFBQnF3?oc=5",
+   "summary": "Budget 2027: Simplifying Crypto Tax Compliance For India's Expanding Digital Asset Investor Base BW Businessworld",
+   "published": 1798202275,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798204866,
+   "id": "d06a4ef5b3d0bc36",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2a72a4276394848": {
+   "title": "UK Crypto Providers Face Dec. 31 Deadline for Tax Declarations - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9laUdnYnV4UjQ2STBqLW03RjlkYUFMcURxcGRuSnF1U1RXdGlPYktENkZkUkZydUFkd0JIbzFBUHVOXzNhMU9uYXoxNy1EY1ZWc3ZMU2dIcWhJNHc?oc=5",
+   "summary": "UK Crypto Providers Face Dec. 31 Deadline for Tax Declarations TOKENPOST",
+   "published": 1798128280,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798204866,
+   "id": "b2a72a4276394848",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
