@@ -1,45 +1,5 @@
 {
  "articles": {
-  "363b895fcfa68755": {
-   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-   "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-   "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-   "published": 1798022630,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798023071,
-   "id": "363b895fcfa68755",
-   "score": 0.664,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cce096d7750b3a26": {
-   "title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWtxWHljYmVZdm1NZmFZRlJ4WElBOHd4VWhLTi1qYWRuLWtUX0ZtSGwxREVYZkJxdGtKUHo0bjg2ay1wVUJ4Z0JBa1AzVHZucV9ycnhOYUpKb216UjloV3NFMVF1NlJTNzV6V2NPWHhqR3pBN3o3Wm1pWk0ycl8xa0NlRVdPOXZsbnRpXy1tNHRLbi00di03ZHZJQWQ0d0NfNWlsYjkxekw0RjZXMXlfVXJVbmNlYVk?oc=5",
-   "summary": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. The Motley Fool",
-   "published": 1798022702,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798023071,
-   "id": "cce096d7750b3a26",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "35151e4605915969": {
    "title": "How to survive a merry little crypto interrogation this Christmas",
    "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -58,23 +18,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d348b80a758d3adf": {
-   "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-   "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
-   "published": 1798022696,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798023693,
-   "id": "d348b80a758d3adf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -132,27 +75,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fac25d7eada8b305": {
-   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMlQyOXpLMDNRWHZQODNoWnV5R0thcmtfUUpKWm5MWnVSSTVUMm40OFdDYjg3ZEN5YmNNZzctRzFTUE1UdU85SWJhVU05LTVKMkE0VlVuN1ROSWJWbHhEWGh2R1EtZFVpYUU1anZ5TUw4OWdkc1VQMUVubzlwRTk3S2YtQU05X0pfX3FrMTktTW1QaER3WEVQVXoxNjB6dFJwaENUbFdB?oc=5",
-   "summary": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts Decrypt",
-   "published": 1798022630,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798023693,
-   "id": "fac25d7eada8b305",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "071dd375d9941f11": {
    "title": "The Ethereum NFT is still in your wallet. Where did the artwork go? - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOE9uZ1c2YnBQblJBLWdXYm5Xd3VwWmoxTGZqdUYxdkhBT2tzTmk0ZFdIZ284UGgxRHJTRW9jT2ZaTGluYUVHV1ZBa0NMaTRoQVF4bnVUTldKVkJod0pwQ3ZOaHY0QnJIamRlUm41U25ydnBoemlROHpZcUsyQk5rc0NOZ21DWkpJSUtGdHlfMA?oc=5",
@@ -206,26 +128,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0e554e13159bce51": {
-   "title": "Cardano founder admits he misunderstood XRP for years, reveals its potential - Finbold",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNm9QaWdnbi15dkY5SENFcm9TbW5VQXlWTzRqLTJsRzlhcEpRODd0Slh4bVJ0bzBoUldKMV95dWRGTUNOU1AzeDU5NE5fcUNmMlpQNjFndW12U1lnb1hlX09YZURSLUVIY21pTjFwdHNENFNSTXVfdGZ2Y3lFdXE5VHk2ejlMUnBrWkRmWkExZmd4dEE2ZHhfblVXcXo?oc=5",
-   "summary": "Cardano founder admits he misunderstood XRP for years, reveals its potential Finbold",
-   "published": 1798022842,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798023693,
-   "id": "0e554e13159bce51",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -29222,7 +29124,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "27a126fa3c2b2526": {
    "title": "1 USDT to MONKEY - Tether to MonkeyCoin Live Exchange Rate - Bleap",
@@ -29623,7 +29525,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "af02b8c0fb3f6c2a": {
    "title": "Dogecoin Cash Inc. Market Cap – OTC:DOGP - TradingView",
@@ -30715,7 +30617,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "20f9f4617cc0c82f": {
    "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -30934,7 +30836,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "50a28bd7aa9bb294": {
    "title": "Coinbase 2027 Outlook Sees ETF Demand Return After a Hard Year - CoinGabbar",
@@ -31958,7 +31860,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e7916494ff0b7d6a": {
    "title": "1 DISASTRA to BNB - disastra to Binance Coin Live Exchange Rate - Bleap",
@@ -33831,7 +33733,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e978a0550f036823": {
    "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - Yahoo Finance",
@@ -35542,7 +35444,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "df875dcb1de585eb": {
    "title": "Gold heads for weekly dip as Fed rate-hike bets weigh - Forex Factory",
@@ -38362,7 +38264,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ecaf506c4e6af1df": {
    "title": "Will bitcoin make the Christmas push back to $50K? - Yahoo! Finance Canada",
@@ -42758,7 +42660,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bbc714f7c8e3562b": {
    "title": "ETH price range on Dec 24, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
@@ -44682,7 +44584,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5f1733d17cb35a9e": {
    "title": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket - Chron",
@@ -46340,7 +46242,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "22219d05fed97341": {
    "title": "Bitcoin ETFs Reverse Course With Fresh Inflows: Is BTC Finally Finding Support? - CryptoRank",
@@ -49475,7 +49377,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT to USD Price, Chart & Market Data - Binance",
@@ -52173,6 +52075,156 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "a64ab699dcf805fd": {
+   "title": "SBI and Startale to launch yen-backed JPYSC stablecoin on Ethereum January 6 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PUS1TbVllMlctZ1ZjOHA2OW1DRWxySkJ5NjJCa2EzczNta0FDNkNrNDF3WDBHaHNZTWIzVzRKdGRNc0FHY0hsd2tJV0lBelF5SjJBLTlQblhhREFpWVRHbHNWSUFMM3ZBb05saEdScVhlX3IwazZZcEFn?oc=5",
+   "summary": "SBI and Startale to launch yen-backed JPYSC stablecoin on Ethereum January 6 Crypto Briefing",
+   "published": 1798194883,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798195669,
+   "id": "a64ab699dcf805fd",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ae9106e0a0195c79": {
+   "title": "SBI and Startale to Launch JPYSC Stablecoin on Ethereum From January 6, 2027 - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV1M0ZG5hSkNhcUhPMXoxa05ZbTdWd1pqYmp6Q0lXaWN1enI2SmxiY2p2MlQxOXNhV0VmUWU4bWtQRFlkWjFqUXY3SUpzeWkwdmVsUlJpdTFUN3VDQWNjUWhSX04xYTh3WG9mQ3g3aFJMWFVUTGYyUU85UTQ4ckU3UEZFX093X3Y5OVgxd1d0QUVWYldl?oc=5",
+   "summary": "SBI and Startale to Launch JPYSC Stablecoin on Ethereum From January 6, 2027 CoinGape",
+   "published": 1798195065,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798195669,
+   "id": "ae9106e0a0195c79",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bb4c4ef3b0fb4883": {
+   "title": "Convert 0.01 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lOGxyQWVzdWJXNHFDZXctbGNYMjdIcUxnM3NvU1NjNi1xY0JVRHZwbzd3Y1pNTFZqMTd1VHczUjRLYUp4ZGRrTmVobTItZENLV2thZ2poSzVmdGZzY1E?oc=5",
+   "summary": "Convert 0.01 BNB (Binance Coin) to USD (United States Dollar) Bybit",
+   "published": 1798156800,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798195669,
+   "id": "bb4c4ef3b0fb4883",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0cbda8982d06b1b": {
+   "title": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV3plZkV5YTRJeF9lZGdMY194ZVFGZzI1eXZkRHB2cnljSy0tMlhmZHJ0dEp3bjVXUnlqYmNVYS1walFIVjlhNVBRaEl6cXVnbUJDT3k0a056aUl4Mk00VzM3V0NOZ2UyU3RyVWxYaVNoOU9Zc2ljM2xWUFl6MFpIRA?oc=5",
+   "summary": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798141620,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798195669,
+   "id": "e0cbda8982d06b1b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ed6a819476fa2514": {
+   "title": "1 BURNBALL to BNB - Burnball to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NT0toQzVGaFlhcXRmWHYzUENSYWJrQWk4Q3RXcVZMQWI5akMwc2xJaUh4OVZkT2xyU2J1LUJSZmFzbzRweTNPUjVudDEzZnFrZVZtQmVySnRWeF90dVk5cDhVZ1EzZmtFT1lrdXpEWm5LdHlXdlExTWE1aGVEdE0?oc=5",
+   "summary": "1 BURNBALL to BNB - Burnball to Binance Coin Live Exchange Rate Bleap",
+   "published": 1798111129,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798195669,
+   "id": "ed6a819476fa2514",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "580478395f459db0": {
+   "title": "Botchain Price (METAKPK/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkTUpjanVnb1VURFZOdWpLWjh5QWZtZ3NqSjQzeUQ2bEpnM3NMQjgxYnRjZmMwaTd0WGFEdHJOOUxqVElpNThNak5WMHVvWFVDOVF5QnYwVQ?oc=5",
+   "summary": "Botchain Price (METAKPK/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798151580,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798195669,
+   "id": "580478395f459db0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2b14c8f5ba1b2bbd": {
+   "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkJFazh0elV3bmZTMk1VQk1XZUZlMm9yZ3h2X1Bma0pieHBTc1h1dnlPb2diTk9OdFdNSl9pMFg5ZHp2djBvMlRUNmlTXzlDak4zb2xTSEg5Qk8wbk50Q3p6OTIwM3lDM05WTldWUGdfRFJoY3Vfc3I1ZVZGaTVVOG5CY1VHWFVERFFiVWdfX21sSm8?oc=5",
+   "summary": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power Yahoo Finance",
+   "published": 1798193559,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798195669,
+   "id": "2b14c8f5ba1b2bbd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f97dab9ef3083a7a": {
+   "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84UzBXUkk2dC10ZG1ZOUhOc2IyWGVkSzl1d3J2ZXJMcS1YQXRNcUF1QWxMZVZReXk5c2VPQ2U2TGk3SWpWQlRaWkIxdW1uNzdqRTZBTkYxMTZLZTN2ZUNTOFBrdExmeGZPblFVekd1MFc5eGtnX2MxZnY0Z2NYYk0?oc=5",
+   "summary": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying Yahoo! Finance Canada",
+   "published": 1798125000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798195669,
+   "id": "f97dab9ef3083a7a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
