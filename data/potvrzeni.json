@@ -157,6 +157,14 @@
    "trades": [],
    "confirm_ts": 1798214400,
    "confirm_price": 0.05006
+  },
+  "AVAX-short": {
+   "coin": "AVAX",
+   "direction": "short",
+   "since": 1798220464,
+   "until": 1798227664,
+   "status": null,
+   "trades": []
   }
  }
 }
