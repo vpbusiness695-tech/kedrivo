@@ -1,43 +1,5 @@
 {
  "articles": {
-  "cbee222394149ee3": {
-   "title": "Dogecoin Price Outlook as DOGE Forms Inverse Head and Shoulders – Is $0.055 Next? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZSDlfTmZnbHkyUzZycHpmdUdEcHdNSGRyazdtWVRteEpzYmRrcFp5cFltT3d3QkxGcHBtbGZHQklIdXZKRzJiTFExMHdYV0xSUzZJLWFDSXNNTWc?oc=5",
-   "summary": "Dogecoin Price Outlook as DOGE Forms Inverse Head and Shoulders – Is $0.055 Next? Cryptonews.net",
-   "published": 1798065288,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798065678,
-   "id": "cbee222394149ee3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03da955a7cf9ab20": {
-   "title": "Did Tesla Really Sell 75% of Its Bitcoin? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdUFZRF9YVWFJQUYzVzI5R25DUWpiemoyQ0NJazBCQU1jaGEybUhDRVRPTHBDbmFzQTYyS0FvUjBoSl92RGV4UWVkRHpIdTNuU1pzeDF2dUpUclYtdFh6VGtpQWZ5bW5OWVVidXRodGktRHBLWmREYUY4UXhzbWxPSHZOclVDb0xUOTczWll5aDEzY1dYNW5XOHdza2JyNUE?oc=5",
-   "summary": "Did Tesla Really Sell 75% of Its Bitcoin? 24/7 Wall St.",
-   "published": 1798065540,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798066261,
-   "id": "03da955a7cf9ab20",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "78fc67df21224e0d": {
    "title": "Bitcoin's 2027 Bull Test: Will Cycle Hold? - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2RaUHYxVUlhT19aLTIzSXhqNnp1RThrWlNlQnZHVnB0ZmF1cGVTazBnRzN6YXZRN0ZNT0JPSnEzT2NGWHNIRUVwLXk4V1JiQXVqTUhlYjFaM19jckV0NXhmODlyZXFiVVlrRDVBZDg1Y0lqc1VxbXI1Y3dnWV9VWEFDYTZfelYw?oc=5",
@@ -51,27 +13,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2699a385c00341d5": {
-   "title": "Chainlink Launches CCIP 2.0 and Other Innovations - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16d3owUTVYNHY4NFNLMjFkMHhPVllBbFJhUmZoUk9TaWJsLVFmQjJTU25JWVRCb2RQNUp0ZE92QTVUY0o4QVY2dHhqdFN1bmxTTGhPMmxQSmxxUQ?oc=5",
-   "summary": "Chainlink Launches CCIP 2.0 and Other Innovations Cryptonews.net",
-   "published": 1798065647,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798066261,
-   "id": "2699a385c00341d5",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "LINK"
    ],
    "macro": false,
    "crypto": true,
@@ -113,25 +54,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "2af7b88fc00e7f85": {
-   "title": "Did Tesla Really Sell 75% of Its Bitcoin? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQVFuVzRFZ0JwNkJRRXJ1aWR6bGswbTcyU1p2VVBiRFF3LWstMC1qcWREb0ZTZ3hWNU9Yd3NRNlFxVUI0bGxnbGtZQ2d3TWowa3NZUE56eW9VU3RzeHdjSTZxenVEWGxQSUl3Y2dQMmFUVk9iejNTd2k2dW9hZVpTUEF1cXlMZlFSTXcxQ3d1VTdzeDg?oc=5",
-   "summary": "Did Tesla Really Sell 75% of Its Bitcoin? Yahoo Finance",
-   "published": 1798065543,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798066898,
-   "id": "2af7b88fc00e7f85",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "30b96084b5bcd85c": {
    "title": "Crypto Markets Slide on Christmas Eve Eve as Bitcoin Dips Below $47,000 - Business Upturn",
@@ -239,23 +161,6 @@
    "kind": "makro",
    "first_seen": 1798067469,
    "id": "8a728e426e605ae5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4eb7df9f83c30ffc": {
-   "title": "Fed seen hiking in January, but big banks are 125bp apart on where rates end 2027 - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcDJvYTZ0MjQzRGFnMUhoNWNlMFRfMm50SnAtcUlaODRjZnI3NVdfNDhsWWVRV0dzNnJpRVRBSXpMeTFOT3pGODAwZklqVW9BejVmczNoVDUxckJWMkRld0NrTWZrOGpEam1YY05ITFBZcno4U0hvSXhleEtLd0d6UXlTRFNPaW1uZjB2ZTRHVzc0NFFIYWh6SkdiVlJpaGRYZUUzbmlQcWF3dmRFQVZXX3MwRXpTRG1nWkY3cU13?oc=5",
-   "summary": "Fed seen hiking in January, but big banks are 125bp apart on where rates end 2027 investingLive",
-   "published": 1798065026,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798067469,
-   "id": "4eb7df9f83c30ffc",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -14116,27 +14021,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ec1945072343f934": {
-   "title": "Proto Launches Scalar Prediction Markets on Solana - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Jel9BMTYwcHJVX1NvQlFHMUxOMkF3Tm43ZjFLS1BXNVpGbFNHM0pjN0FfSDF1cFk3STVsWE9UdEdNNl80LVQ5NWhLRGs5Uk5lVVF4aXd3Zw?oc=5",
-   "summary": "Proto Launches Scalar Prediction Markets on Solana Cryptonews.net",
-   "published": 1798065647,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798123858,
-   "id": "ec1945072343f934",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fbd68ba7e78c0604": {
    "title": "Christmas Eve Boost for Dogecoin? DOGE Returns to $0.05, OI Hits $636 Million - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa1ZmQ2pwaktHbXJLYzYxUHVUanNTd3FsSlhuQ1plSUdEU0RISTh0aUpqMTYtRzY1WEIyc2RoMFBkVnNRNWhYaE5pRHdodjRpTEdBZnRFRHJPYVZHMGhLOVZfcng5N1o4c1dncnVHbDdvZWxNX1ZDN1NNZG01OTAzeUZKOVhWYVE1eC1ucmotZW5nM1lLakw1cHd2LVpfUmVHdkVNSkNoMWdaYnZzMmVuYVgteEJ5RG5MY081Tjk2MnlRenFLdWh6eUlPaw?oc=5",
@@ -23103,7 +22987,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4c8ebe560f67b493": {
    "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Globe and Mail",
@@ -23538,7 +23422,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6d89609678e04da3": {
    "title": "Solana PDA Explained: 3 Inputs, No Private Key - FinanceFeeds",
@@ -23613,7 +23497,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "fe4a1150e6ae9170": {
    "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
@@ -24286,7 +24170,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "de105378a0aac8a3": {
    "title": "Solana’s $1,000 target in focus as analyst eyes $30-$50 accumulation - CryptoRank",
@@ -24829,16 +24713,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a4c3365b4b1888de": {
-   "title": "Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
-   "summary": "",
-   "published": 1798065269,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1798161687,
-   "id": "a4c3365b4b1888de"
   },
   "8d84a24e5cd89c7f": {
    "title": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox - Yahoo Finance",
@@ -26346,7 +26220,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "75b7945b6e7cefc9": {
    "title": "XRP price at Dec 25, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -27919,7 +27793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "31d7c98057407f7f": {
    "title": "BNB Chain Post-Quantum Security: Can It Handle Quantum Threats? - CoinGabbar",
@@ -29227,7 +29101,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40749,7 +40623,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d60762c91fb01ee2": {
    "title": "Quantus Price (QTC/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42556,7 +42430,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "495e04385efb46bb": {
    "title": "Binance Wallet launches $1M program to cover cross-chain bridge exploit losses - Crypto Briefing",
@@ -43873,7 +43747,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d1f79fdb3bf1e26b": {
    "title": "Fed gets another warning as inflation reaches a 3-year high - Yahoo Finance",
@@ -44341,7 +44215,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0a66d3c84356f2b6": {
    "title": "Thin Year-End Trading in Focus as Fed FOMC Minutes and BOJ Opinions to Shape Next Year's Rate Hike Timing - BigGo Finance",
@@ -44549,6 +44423,117 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c46cd18d5f6d0e84": {
+   "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQWppU1FNMEFpbFVrZTZGcXI1LVlndnpxaHVtR1JDWU1SYXNjdXc1RGYyVVhqMGZQanh6RFd2UzZnSVc5TWo0MHc5TUQtanE5ZWJwdm9CNE5KdGtNUlgtekVLRmwwRVVEd1BLcXNEVkZDT3FCNE1kcVhwR3VRLUNrcEc0aWo?oc=5",
+   "summary": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target? CryptoRank",
+   "published": 1798238255,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798238483,
+   "id": "c46cd18d5f6d0e84",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf58dcfef0a79ca9": {
+   "title": "How High Must Ethereum Rise for BitMine to Recover Its $11 Billion Loss? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUUZOM3hGZnM0RjBUM3pIakVZaW9OaWRZU1FfZkhXY2ZsRkxJNGM5YlA3TElPZElFVG5hbjZDV2pWV1FPOWZLYkNaRmZaREU2UUdOVWZYS0d2VWpmdzdVc0c5aTdVR1U3bmMwZHdDMmNraEVYemZEWk9pX0lSYVdCY0JGeWtOV1d0UzRwMjZ0aXZpbWs2ZGdpNU11WTF0ZzY5WTMzMGRCTkNKVVg1TkE?oc=5",
+   "summary": "How High Must Ethereum Rise for BitMine to Recover Its $11 Billion Loss? CryptoRank",
+   "published": 1798238135,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798238483,
+   "id": "cf58dcfef0a79ca9",
+   "score": 0.0,
+   "words": [
+    "loss",
+    "rise"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5c4ed603493b0095": {
+   "title": "Pi Network Price Today | Live PI Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WYUgyTm1wUmZKX2NQVjVIR2U1QVR4Wk5vUDZZb21vX19zWHVGb2IzSmpSSmFZRjZGdTNEMkpmdC1IbGgzM1VZTnJuSEFHdmNrQzNkYmFWekQ?oc=5",
+   "summary": "Pi Network Price Today | Live PI Price, Chart & Market Data Binance",
+   "published": 1798204020,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798238483,
+   "id": "5c4ed603493b0095",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "06afb05c5f10aa34": {
+   "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia) - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcWRDRjU5SVRTNzdSNjVRcHdQbW9QcWVzYVFaSVlLMmV1WWNyZlVSaXdPWXVtbHMxN2Y2b2FldVNnLVJuanU2SDVVUTFFYzhhN2hlcWJpNElKVklPdWNJLXROQU9wZkZ5azBxeEFTRHZIQVpaeS1kNjYtZ21JUk5GV2doZ2hjRm1SSWNlci1xaU0?oc=5",
+   "summary": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia) AOL.com",
+   "published": 1798237501,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798238483,
+   "id": "06afb05c5f10aa34",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f051f43f60e42053": {
+   "title": "Michael Burry Picks Broadcom as Its AI Chip Revenue Surges 245% - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUo4RHB5aXlFdFViZWNGaHJUTms5Sk5qajh1aHpDLU5iS2VjN0NQWnpyS3Jtblp6U3dnN2UzbDhPTmpLOEszOE9tZFE5dEtZLWlnV1JKNnh2d1RHd3J4d0FnOTlLVGx1Ml9wNjJOaDd4M2tjZGZMMUQyQkdrMUpPZ3l1OUlnbWUzRWluekJVOTFhdmRYcjBLTGVBVnRTT0Ftbnc?oc=5",
+   "summary": "Michael Burry Picks Broadcom as Its AI Chip Revenue Surges 245% CryptoRank",
+   "published": 1798238255,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798238483,
+   "id": "f051f43f60e42053",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b42246f68ba7367": {
+   "title": "Dow Crosses 50,000 as Wall Street Shrugs Off Inflation and Fed Rate Fears - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmU1V21JNG05S2kzNVJZcFFEUnAyTFRRYzlqNm4zRkhHMTZNZHpnbUNQZWdBaU5OY3Jwdnp3QV9NVGcwc0thM3pVcENKVWgzWnk1N2NaRHhxZk1icFJDc21RNnl0aVkxT2Q0VG1ENlNiU3l4Qk1rM25IZE5hY3EwRU9CMjhMaFFXYkdDT29zRktpWC15aFpIbkFyc3k0aXVtU25Ca3hIeWctaGdvY1IySm1RWmh6WlQt?oc=5",
+   "summary": "Dow Crosses 50,000 as Wall Street Shrugs Off Inflation and Fed Rate Fears Investing.com",
+   "published": 1798207969,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798238483,
+   "id": "1b42246f68ba7367",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
