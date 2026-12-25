@@ -1,62 +1,5 @@
 {
  "articles": {
-  "d83b88a0bfa17b51": {
-   "title": "Dogecoin price Today at 9:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OOThLTWZid0tKSXJhdnd3TVljLXl3cG1CNDZKSGRhdGV2RkFZNml1UlpDdmc1NEVmeU1vYzRxSEFiQlk0LW9CSXoxZGpoVWN0a2FXS1EwMjRKdXhYMkQzZnlzSVZkM1Q5cjk3Wms1NV82M0EzNEE?oc=5",
-   "summary": "Dogecoin price Today at 9:00 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1797989383,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797989481,
-   "id": "d83b88a0bfa17b51",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "944700b83068b28d": {
-   "title": "Cardano price Today at 8:30 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrYmhvWFNJdmRIbUVGSW16VWZETmptY0tTY09fb2NESUpaSXk4QzY2bndYRDFLcWxWbWRjZTQ5bG5FSDNGWWFtVWtMZjdjNERHX3BTbUtYcnpnOWFJblpwSHgzRGU1N3FPTFdVZF91ck91TFZ5?oc=5",
-   "summary": "Cardano price Today at 8:30 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1797989384,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797989481,
-   "id": "944700b83068b28d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "a9dade227da3d1d1": {
-   "title": "Litecoin price on Wed at 12:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0bXU4RWJyMlVyLVRqcnhuWU9Ud2hYcGZraG5USkViSldqS3dJTUxiV252MlhySVlVdm81akg0cFhGdzNQTnF0XzJTSzc0czJGUFhLXzFGUkllajZjRVJ0aDVYZHZGVmNuZnhscmwxR1B0cUUzVmxZ?oc=5",
-   "summary": "Litecoin price on Wed at 12:00 am ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1797989378,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1797989481,
-   "id": "a9dade227da3d1d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "5e2137294134cfa8": {
    "title": "Chip Stocks Slide 4.6% the Day After House Passes Export Bill",
    "link": "https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill",
@@ -7965,25 +7908,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4f8db15bffeea997": {
-   "title": "XRP Ledger XRP - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CaGZuTmdOdzVsa1NabHl5aTdDNmtiemRoU3JqU2ZtTkpqQk85WjVGd0hKTEtZQ0FTaVdEeEdoRWxsNjVrWENzMG04RGV6bGx2V3FnUGUwUG9zZUI4MVZSN1VmdVplRmZU?oc=5",
-   "summary": "XRP Ledger XRP Blockworks",
-   "published": 1797989054,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798024273,
-   "id": "4f8db15bffeea997",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ceb82edbe05b9c6f": {
    "title": "U.S. Shuts Down 48 Websites Allegedly Used in Crypto Investment Scheme: How Did It Work? - Koin Bülteni",
@@ -46664,7 +46588,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "96649fafa08606bb": {
    "title": "Microsoft Warns of Unpatched Windows File-Sharing Flaw",
@@ -48627,7 +48551,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d1078308f04a0f1c": {
    "title": "Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? - The Globe and Mail",
@@ -49212,7 +49136,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a4706cb61ccea443": {
    "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
@@ -49479,7 +49403,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "08e108a68fadd56d": {
    "title": "Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike - Yahoo Finance",
@@ -49616,7 +49540,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "16dbfec95daec412": {
    "title": "Bitcoin, Dogecoin, JUST and Aster rose 4%–5% in 24 hours, while Bitcoin and Ethereum ETFs saw net outflows. - Pluang",
@@ -49677,7 +49601,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ad0d7ab62e4913b1": {
    "title": "Donald Trump’s company makes new Bitcoin move - Yahoo Finance Singapore",
@@ -51491,7 +51415,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "849adc41621569c9": {
    "title": "Ether Isn’t Another Bitcoin – You’re Betting on What People Pay to Use Ethereum - Money Crashers",
@@ -54633,6 +54557,196 @@
    "score": 0.782,
    "words": [
     "rallies"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8986b62d7c4a4aa3": {
+   "title": "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOFhkem1kLWJmd3Y4emhMRl80OXlBTERQZ2JGRHdVU3ZyQnhnbEMtTDNwdTFtREdRcDJlbkQ1Nkx0a3Jya2VDemZiai1td3F0a2hzZnA1RUMxU0E3TnAzUEh5VE5ZMFZnVzVZQ0hKb1Y4VlhnaDVyU3RFTXFjWEVNSmU4bmpiZ2pIUmY5cmczMC00VHBsVENteTk2dFl3R2cxRXB1U3ZMa0M1dHlOcXAxNGNzYXZIX2ZyV2Y3a3p0Ukh1YjA?oc=5",
+   "summary": "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire investingLive",
+   "published": 1798157629,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798162279,
+   "id": "8986b62d7c4a4aa3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2645a37538fdb97c": {
+   "title": "How the Crypto Industry Is Preparing for the Quantum Era - The Block",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVd3OUx6Mm41S2RHRkxCYkVMSG1HRW9jWHd3ZHdqYU1QSVE4R2g0UU5va0poMEVuY3V0MUduUTZLb2xlcl8za2hKOWZOT3hoTjZXdk1KUE4wUHU3dTRkTm11VXZWb1FlNEVJTFRtNVhQbEVrZTFrMXNlTXpLZEpnT0ZFN2F6MXZtdU5hYjVWd2NRcjZOajMxaGhB?oc=5",
+   "summary": "How the Crypto Industry Is Preparing for the Quantum Era The Block",
+   "published": 1798134120,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798162279,
+   "id": "2645a37538fdb97c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa51165e4e3a8f40": {
+   "title": "Citadel Securities sues SEC over scrapping stock market’s best price rule - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wQ1BEX19ZWmZWZzQ3eThwTW5oeVBYOTFZa3g4WTRtY2pLUWUySk5qZzNnUzdIVjFURUphN3ZsTmMxQk9tRWdLSHdyS2NhSG41a3BHdUhB?oc=5",
+   "summary": "Citadel Securities sues SEC over scrapping stock market’s best price rule Cryptonews.net",
+   "published": 1798126751,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798162279,
+   "id": "aa51165e4e3a8f40",
+   "score": -0.809,
+   "words": [
+    "sues"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "4537aec45c62c162": {
+   "title": "Bitcoin bear market persists despite institutional inflows: Seven themes from crypto in 2026 - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40SXo5THRfaXBXLWdpMy1lSmFrc0R4djBRM1pCTE9CNFV5U244ZXlpcnlPSGZsN25oVHdfZzNDVDREdnk2R3lKM3NJay1IUnJMWnlheXBsTUw?oc=5",
+   "summary": "Bitcoin bear market persists despite institutional inflows: Seven themes from crypto in 2026 TOKENPOST",
+   "published": 1798138834,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798162279,
+   "id": "4537aec45c62c162",
+   "score": 0.855,
+   "words": [
+    "inflows",
+    "institutional"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "348518790540d2c2": {
+   "title": "How we compare and rate crypto providers - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QX1FaVDFfazdYcVk1aVNFV2lvQVpMTzN5MkJ4YlF3cmdqSm0wMmRNeGhuaXA4TkRUTmgtRXdzd0ZsRVhpR210Rk1TRHZnWE9Q?oc=5",
+   "summary": "How we compare and rate crypto providers CryptoTicker.io",
+   "published": 1798130196,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798162279,
+   "id": "348518790540d2c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f131751bffa2c0e7": {
+   "title": "Binance flags 8 tokens but stops short of cryptocurrency exchange delisting - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nUS1ZU0NsLVBRcm9YSFRGRUhKd1Y3VnluWGVfNU5WYlR0UkJsaXMxQ0F6ZWpFanQybHdDYS1qLTAyZGk3UzNCVjliYVhzZnNSTFM3VFA5MWJoTzdkRzNrTzNvNF9BQ29IZHJSR3NWSmhMeHdLQ0lWSXVSbWQ?oc=5",
+   "summary": "Binance flags 8 tokens but stops short of cryptocurrency exchange delisting The Cryptonomist",
+   "published": 1798116769,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798162279,
+   "id": "f131751bffa2c0e7",
+   "score": -0.874,
+   "words": [
+    "delisting"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6fb5d9e63bbbacf1": {
+   "title": "How to buy Arbitrum (ARB): costs, steps and withdrawal - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzdjFFaE5RSDY4b05CWjFNUUZzTFdNRkljWlNWelVKSlhrai0wYTZ2TENJcUxleVMzei16M3ZteDQ4d3Rac3JBeWZVWmQtQ1VUTDY5emI4WTh1eXNTcHFDNQ?oc=5",
+   "summary": "How to buy Arbitrum (ARB): costs, steps and withdrawal CryptoTicker.io",
+   "published": 1798089396,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798162279,
+   "id": "6fb5d9e63bbbacf1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f59d396496a3595a": {
+   "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - 101 WIXX",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaU1HYW9RbmRSX0toUjBsQTdLZE13R28wdTcta2RmQzlZY3ZhVXJCYkkwdkF4NFhNRHVyZFJobl9aQmxjSUN1c1F1WjVJZ0daVU5VMU5IS09tSHNGN01rV3pmMkZiQ1MwcF9CdXpyUXpObjQxd3JHbUduYVRDSkE5NjFJSmxiSi1nLVV6NTVzbGk?oc=5",
+   "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains 101 WIXX",
+   "published": 1798131452,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798162279,
+   "id": "f59d396496a3595a",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "9a420806dcf69758": {
+   "title": "US CPI Falls In November As Gas Prices Tumble — Bullard Says Decision On January Fed Rate Hike A ‘Close Call’ - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQmtHQ1JBTFJPVDVtanBEQ0kwWG5JRUp5OEpDejR0X2lwLWRTOTd1WWxQdzVqdVcwVmQ4UjFaZnEyZ0RJOGRWWDAzX1BQUjJuQUxITGYyY1VBZVQ1MkdwVnd0Q0FRYW12eG9FeGVVd3F4enNyTklHX3d3NXlYbXVzYXdsZEs1dW84dGoybjc3bXF2cWZ3VWVlNHRRVjhOMThUWjhacEFYcDNhZWd4dWtlTU5ZcC1sTG13Ty1xbkJIQTRYU0dyNFdpNUN2LURkX1NDc0MzanVZbGFrSDFYd2dzbjEzNmZsVC10cHpFRER0eFZ3aGlqZTQ1aFVISjNDQQ?oc=5",
+   "summary": "US CPI Falls In November As Gas Prices Tumble — Bullard Says Decision On January Fed Rate Hike A ‘Close Call’ Stocktwits",
+   "published": 1798156936,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798162279,
+   "id": "9a420806dcf69758",
+   "score": -0.994,
+   "words": [
+    "falls",
+    "rate hike",
+    "tumble"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c4f5480843d89fe0": {
+   "title": "Gold climbs 0.5% but heads for third consecutive weekly loss - Nation Thailand",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11c1MyWFgzYy1BS1VMVHRvWF9tS25FdmVsMks4UmgtOGJMY0dUajdsYms3QUZ2RW1uY1hOdnZzcUZXYkZYVldQbTNHZkxBb1g1U2VmUEVuWUIySmNYVm5OUFRra01pZFowaE9scHY5czhoS1hleFE?oc=5",
+   "summary": "Gold climbs 0.5% but heads for third consecutive weekly loss Nation Thailand",
+   "published": 1798159500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798162279,
+   "id": "c4f5480843d89fe0",
+   "score": 0.291,
+   "words": [
+    "climbs",
+    "loss"
    ],
    "coins": [],
    "macro": false,
