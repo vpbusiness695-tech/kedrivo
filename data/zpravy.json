@@ -1,26 +1,5 @@
 {
  "articles": {
-  "45ecfc96f711ba19": {
-   "title": "Solana targets Asia with key deals – Can SOL turn RWA growth into gains? - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSkxzTXFpZDFNTjRONXAyLVZuaTNoN3M3N2NlZ3NMSTNkTHlUd3JGT2dybU9CM2thLXgya3RJMkQ5TDZaWlBMaGxkYW5aSUxaZ0Z1aXZIREkwVm5SSlJCWEJmV0NDMGczMUtVekZQMkJEMnIyTnlZNkpucGVYN2c4UU5DclRxa0ZIOWhxZFh1bDVabGFtWk9j?oc=5",
-   "summary": "Solana targets Asia with key deals – Can SOL turn RWA growth into gains? AMBCrypto",
-   "published": 1798002041,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798002671,
-   "id": "45ecfc96f711ba19",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "1255fff3e7e039cc": {
    "title": "North Korea-Linked Hackers Accounted for 86% of Crypto Hacking Losses This Year, Stealing $8 Billion - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZRnF4UHpDbnhiRTZfUmVUNHZIU3dTQjZuWXdmeW9uTW9CRlhjWkg0MGcxZWNxb3FGbGdlS3FaNTlCQzA3eG9IY1lZRWNjalBrV0lYNw?oc=5",
@@ -39,27 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "68f7ba5b145aa364": {
-   "title": "TRON Outperforms Bitcoin, Ethereum and Solana Combined in Weekly Fees - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMm5HN0ZySGh2czBMUEdnQzEtdUp3RkR0aEpfVG5XRUhFaWZsYS1mV0p1WEtycE5ZOU9vc01NLUQwX0ZOR2MzZnJCVlBEYk16ZlAzdXk5ZE1kclhGSW9LaXJ2RVVEdHVHY3NIQlFwOVBlRGtHZFNHVC1aamZUUHBveE9n?oc=5",
-   "summary": "TRON Outperforms Bitcoin, Ethereum and Solana Combined in Weekly Fees Kriptofoni",
-   "published": 1798001580,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798002671,
-   "id": "68f7ba5b145aa364",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f70ae9ca1a7db5ca": {
    "title": "XRP price at Dec 23, 2026 at 1am EST Prediction Market - Robinhood",
@@ -120,23 +78,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "da9c79b361e4bf51": {
-   "title": "PEPE Whale Buy Draws Attention After Massive Binance Withdrawal - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGxObTlEVE9qN2VpLXFQa2pvYUVXckJ1NjFYRlBuc1Y1c2tERnJ1N0xNWW9DY0Z1NjdpMTNLYU1xcXlFdjcxTzhtVkdSYVRoUjFNaFhHWmtnbDJ6ZERPRm9HN3Q2MFVCV3gxb09wQlEyZDdwNWZ4SlRaLTlscThiN1kxbw?oc=5",
-   "summary": "PEPE Whale Buy Draws Attention After Massive Binance Withdrawal CoinGabbar",
-   "published": 1798002060,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798002671,
-   "id": "da9c79b361e4bf51",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8e000a3bfd64029c": {
    "title": "Crypto News Dec 23: Is the Market Hiding Its Next Big Move? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZXhFeDZieDU5S1RYcTFvYXIwRElZNS04anpqbzJ1dzJyNkY3aDc5ZmJIREhMTzVuY0ljMXl3Zzl3Y1VqOFAyM3pxSFhLVVBnNGhoU2tvVDdMY1N6bG9pcVRJLTA4UTIzdFhJeGhqSlhkRDAtRjlnMjY0OFJNRl9Gc2VaTXBNaDdLNk1OeXVRMUUxcU5CWEtn?oc=5",
@@ -149,27 +90,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7e7aadf207aa306c": {
-   "title": "Will Dogecoin rally on persistent South Korean demand? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEtJc29kTUtPa3NVcnJOUlNtc2w2bC1VeEpBRXoxOF9jQmVrS283VzJoRXdHT2FBdTU0ZjZmNlA1NFh0T1F6cnM0akN5SThpVlNjS2tRQU0yNUZFVjBaQWMzWW5pTXRtVU8yX1Zya3lsQV9GZ3RuVzdoWTdKUVpkZWJOeU40eFlSTkZacXpOVkp0M1d4RVAzUXdvSDJ3ajQzRzFOd2w5Q1luVzVQVzB3OG1YVDNFMWRySEI5UU8xZUFhckxOT3c?oc=5",
-   "summary": "Will Dogecoin rally on persistent South Korean demand? FXStreet",
-   "published": 1798001756,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798003273,
-   "id": "7e7aadf207aa306c",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "DOGE"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -5597,25 +5517,6 @@
     "XRP",
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "85b42c6084d596f9": {
-   "title": "Arthur Hayes’ Altcoin Investments Up $850,000: Which Altcoin Did He Just Buy? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjl2VTNnTmVxOTBnM01PYVdfN0ZYbklIZXJwdHZkMEtXMmpodFNJWlZVZWVjTWFIZkRaV0JmNl9sbTVEcHg1OV84WXE0dkhpVHJ5RTZMY2hOREx4cnIzNjB6VGVoWUpERGpBdGJLalhKa0dvUGNJMm1uM3VkREc0TzdBam14RDlGWDQtQnczZmdUbkwzZ2RMa01VdTdCZHNMM25ScXhTTXFyRGRMbmNueg?oc=5",
-   "summary": "Arthur Hayes’ Altcoin Investments Up $850,000: Which Altcoin Did He Just Buy? Koin Bülteni",
-   "published": 1798001946,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798023693,
-   "id": "85b42c6084d596f9",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -39270,7 +39171,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d2e9cc68e01cae83": {
    "title": "1 TORI to SOL - Tori to Solana Live Exchange Rate - Bleap",
@@ -42324,7 +42225,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f0ebd23172cc6c0f": {
    "title": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading",
@@ -53679,6 +53580,64 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "61114053873e5327": {
+   "title": "Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYjE0aVBKOHp6VUxOS0tVNE5FaGxUZkNNYXNtaUl0U0hfdGo0allOdi1uekx0TTVzUFRjTVU5OVRXaVNLWnR3QzNqQmVJczI0eUplVUEzMEhyMUh2eU5xM2w0RFpNQmVndHJlM2x1VWlQNFZ6YW5BOXhlMEZiSUQ5dElQaHV6TGEzNzZWbENtTEwtNlNRUDRJWnI0cElXMFk?oc=5",
+   "summary": "Bitcoin tops $48,000 as oil prices fall, quantum fears ease Anadolu Ajansı",
+   "published": 1798118681,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798174901,
+   "id": "61114053873e5327",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "36c337ce0eb2dbb9": {
+   "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQU54UnNTUVpvSHF2WU9ndVFELVJBLVB1ekRhS0phcXR6dUZuRmtjdFV2a2doczVIanpSeGJES05peFBRTG5Lb1BoWG9WdzBaaE52N3pfb2F1M21HMTM3QnRDV24wM3dmMUotZ0d0YktzZFlLc3hWSGtiQnJyMk5JMEN1dl9hV21YSTNyX2FYOA?oc=5",
+   "summary": "Onyx Halts Bridge After Exploit Involving Over 6B XCN The Defiant",
+   "published": 1798141893,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798174901,
+   "id": "36c337ce0eb2dbb9",
+   "score": -0.994,
+   "words": [
+    "exploit",
+    "halts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "064fe755412e7e88": {
+   "title": "Paribu Withdrawals Resume: All Networks Back to Normal - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzd1I5UGNkc2Z2SXlkVVdHX1NIaDExSlBpNnZHaW1FUUU3R2tJM3VFcjZLQm5UejRRTXpKZUxfeERNSzZqdmhPdkt6SDBUZmJjN0ZxNncxYkp2Uy1CaGZsMFc2cGpsZw?oc=5",
+   "summary": "Paribu Withdrawals Resume: All Networks Back to Normal CoinGabbar",
+   "published": 1798095060,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798174901,
+   "id": "064fe755412e7e88",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }

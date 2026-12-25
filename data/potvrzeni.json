@@ -160,8 +160,10 @@
    "direction": "long",
    "since": 1798164101,
    "until": 1798171301,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-short": {
    "coin": "BNB",
