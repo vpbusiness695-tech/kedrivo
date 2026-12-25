@@ -1,103 +1,5 @@
 {
  "articles": {
-  "cc2e90f3e8e996db": {
-   "title": "Trump Warns Chip Export Bill Could Hurt US Chipmakers",
-   "link": "https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers",
-   "summary": "The House passed the bill 331–0. Asked whether he would sign it, Trump told reporters, “We’ll see,” The Wall Street Journal reported.",
-   "published": 1797992935,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797993082,
-   "id": "cc2e90f3e8e996db",
-   "score": -0.336,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8ca4b71393c8bdfe": {
-   "title": "OCC Weighs Changes to Stablecoin Expense Backstop",
-   "link": "https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop",
-   "summary": "Stablecoin issuers can ask for a different backstop in their license applications, but the Jan. 18 approval requirement still stands.",
-   "published": 1797992868,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1797993082,
-   "id": "8ca4b71393c8bdfe",
-   "score": 0.245,
-   "words": [
-    "approval"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "81f165f8b927cf03": {
-   "title": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
-   "link": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
-   "summary": "The Assembly approved a bill that would let eligible stablecoins help move remittances, with final settlement in U.S. dollars inside Ecuador. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1797993051,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1797993688,
-   "id": "81f165f8b927cf03",
-   "score": 0.462,
-   "words": [
-    "approved",
-    "settlement"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a835864284a2fc52": {
-   "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong]. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPX2NZUk9zLTl3YUxFSGVPdEJYRkVVU1luYXZYZ2xtSkVwcHBFLUY4UGNPR3RYdFJ6WjZySy1HR2lRcnJreHl0cEFjblc0eXNYSkRlazNsQXBsRDFTVGtCRWNOT1ZsWmxwZnVMdU1kVnVwOEpNbDFndmtCa0dJZkdNOENSVmpVRTVYcG5sdC12QmlOck1wOEEtRjBJeGRfSko3dVl4VnF1UnUwSkR3cVRBN2xfVjY3dEo3MFRLOUVyWmpUcXB6TE5xdWdqLUxRaW9YZElYRkVjdzF6TEhXSHhvUk9FUQ?oc=5",
-   "summary": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong]. The Motley Fool",
-   "published": 1797993000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797993688,
-   "id": "a835864284a2fc52",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "9c88267a036613f4": {
-   "title": "Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YYkI5bUkybUFqbk1uR2loMElPTHIyOG1VODFrQzhGSHBOSFNQZzNzQ3puR3d4WThydVpsclNZX2tpQUJXUUoyU0FjT1JHb1VsN3dSMg?oc=5",
-   "summary": "Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA bloomingbit",
-   "published": 1797992707,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797993688,
-   "id": "9c88267a036613f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c715b1912ebd460c": {
    "title": "New York Fed president John Williams expects more rate hikes in 2027 as inflation stays high - Bushwick Daily",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFAwekgwTUFrenZkbVRCcGtNYW43TE1MakFfSUtVVmdpNXhGSHlVOGNQTWppVm9uQ3kyRzJiTERaTHM4YzZrOTBFUGV6NDFuZ19OeV9XS2xxdmNSZ2NLY2RFWklZSDMyOU02YnY3SFdfOGF6dHppcnVXaS02U2I2MUh2ZlVEeHJMdHlQVUJHVUpuUVVwbmhUbFlpQWtJUGhOMktEYnRDaVNNQ3QybjhrSGxIZDlkeGNQSU5PNWFKZE1Ydw?oc=5",
@@ -114,25 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "f92aeec7a29508e8": {
-   "title": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns - Investing.com South Africa",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa0twWVhvLWxwX3dRbTdKSmZTcGNfWkxhX3ZNTmcyZHJMQkJ3RmhCZWF4UnM0SVcyOW9zcmIxSHNFeDhCTExvTHFzbVF2bG1PejdPeEF4bnRLT2lZaUR3X2ZDaVZlcDA3TzJkLXpOMlJGVThtQVRZdlVUZXJEY0lDRDhTQjNueDZEcmhxZTNZUlFzcnRjRS10MDJXeUVjYXZiS1lWeW5JejZ4OE4zR2JmU2MzUEVfLVRjUGRzaE9vb1l5anMwTTkzVWcxT0VDNXhM?oc=5",
-   "summary": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns Investing.com South Africa",
-   "published": 1797992775,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1797993688,
-   "id": "f92aeec7a29508e8",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "830886d1d4df6592": {
    "title": "Sacks Says Nvidia Drone Chips Fell Under Iran Embargo",
@@ -206,23 +89,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0dd3fb8ade2e08e8": {
-   "title": "CFTC Moves to Set Federal Standards for Crypto Perpetual Contracts Using Existing Authority, Without Waiting for Congress - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EVjVlb3ktVm5oRVlnSFdBODVmSTczZDBKX05Kd0FUeXQxbDVFeEpYaUFBWlBVenBNRURwZjhOaVJlWU4ySFFieFBqT2pqQTZRaFVvRGZSQUxGSjBZUThoR1hWOUVWSFRidzNDMEN6TkVtUUNZTUE?oc=5",
-   "summary": "CFTC Moves to Set Federal Standards for Crypto Perpetual Contracts Using Existing Authority, Without Waiting for Congress BigGo Finance",
-   "published": 1797992700,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797994905,
-   "id": "0dd3fb8ade2e08e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -366,27 +232,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c5982a15a5b6e076": {
-   "title": "Cardano Falls 5.98% in Four Hours to $0.1257 on Binance - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pVzMybklBdXltcXJOWVJtQlJDcDB3VXFtX1VkbnY2TTdqc0VzSk5YNnJfWHpiLVBhclBqbUl1dE1GZkR6SE0tZVF6M1E3MVZReXZadU1iNnNSZw?oc=5",
-   "summary": "Cardano Falls 5.98% in Four Hours to $0.1257 on Binance TOKENPOST",
-   "published": 1797992820,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1797995469,
-   "id": "c5982a15a5b6e076",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ea8ae9d0baef15e8": {
    "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong]. - The Globe and Mail",
@@ -1231,26 +1076,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "f316a92f51f850b8": {
-   "title": "Kraken Parent Payward Launches xPO Platform; Three Tokenized Private-Equity Offerings in January Could Raise Up to $1 Billion - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRbDVvSDJVWnFLM1FFS1pfOHYyM1J4ZjVtc3pSWi1GcGVMbHc5LXBuUTZTYjRYQ3drUU84Z1dFNEZYS2k2dTR0WFlfQ3NSOVM0ajB3alRxNHI0cC1leTNSdEtUMjNFOWVSZF9nd2E3MXFhemZpaWc?oc=5",
-   "summary": "Kraken Parent Payward Launches xPO Platform; Three Tokenized Private-Equity Offerings in January Could Raise Up to $1 Billion BigGo Finance",
-   "published": 1797992760,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798002671,
-   "id": "f316a92f51f850b8",
-   "score": 0.537,
-   "words": [
-    "launches",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "1255fff3e7e039cc": {
    "title": "North Korea-Linked Hackers Accounted for 86% of Crypto Hacking Losses This Year, Stealing $8 Billion - bloomingbit",
@@ -5872,25 +5697,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "86ddb878274f3611": {
-   "title": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns - Investing.com Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbVE2cktYWTBMMUg1a0ZkV05kSVlYZHRZNzFnNmJBaHVMZXFnS05xazRSb3dNdGppOVVMRDIzaDM0RURsWWY4X09Ddnk3eVFMT3lKejlkOGhMTG9mRGt1RTdVVGN5WmdJRlphejRyZ0R3MllXeEJkcTdtZ25pS0ptcjd2MmFYOTRXRDRiR3htTXFVU0VfS04zdGNWaVdEd21PaV9hbGxIS2FnOVR5SlV4WjVmRTh0bmgxN3hKMFJUaVN5N24ybjNqcFZ3UWNUcklp?oc=5",
-   "summary": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns Investing.com Nigeria",
-   "published": 1797992581,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798019470,
-   "id": "86ddb878274f3611",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "437ad485942d086f": {
    "title": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million",
    "link": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
@@ -7821,25 +7627,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "35ed92ecb904c3ef": {
-   "title": "Binance, KGI Financial and BNB Chain sign MOU to explore asset tokenization - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcVY0QnI3LWtlSS1zd3V0SFBtUHA0QXRvTm11SUhWVmtoYm0tMzhza0VhRDJISnY0MGZTV1AwYU5VZFdDdVpyYUxidmgzanpGY0w3Z0o1T0g1SlJoTnBoWGtzZlhTeVVhQTY4TWxzZXh6dzNPWjRJZjdzQ0RSMWVvZlBn?oc=5",
-   "summary": "Binance, KGI Financial and BNB Chain sign MOU to explore asset tokenization Crypto Briefing",
-   "published": 1797992494,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798026075,
-   "id": "35ed92ecb904c3ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "eb5237d0b29e8385": {
    "title": "Binance, BNB Chain and Taiwan’s Financial Giant KGI Sign RWA Agreement - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVmY5cVQ3UnlQQ2lwYkkyRmhteEpQd1pUenU2dlk5cGVIcElwNTVOeXlMVUpBOXdwZndPNTh5YzRLYkJBWUdmOHZVUDVoSFdBNkdNTDM0eGJ0cEE2eGVDeWlhdjd0V09jTHI3endwdTdfMkJwd0lYQ3AydlZabHVWVnl3?oc=5",
@@ -9034,25 +8821,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 18
-  },
-  "c42098fefd3d5bca": {
-   "title": "Binance and BNB Chain Sign Digital Asset Pact With KGI Financial Holding - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KSjRpSlVaRHJ4VnkwbjRKU0JHQUpoeFhfdGZiaVVIaTlVd1M1b3p5aWJzVUxzenFOUk9pZUtLRVFwdldFdHdhUEFrQmswR0dNMGVqY1l3cVI?oc=5",
-   "summary": "Binance and BNB Chain Sign Digital Asset Pact With KGI Financial Holding TOKENPOST",
-   "published": 1797992700,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798028471,
-   "id": "c42098fefd3d5bca",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d7413fb860e84bcb": {
    "title": "Crypto ETF News: Bitcoin and Ether ETFs Lose Near $110M as Prices Rise - CoinGabbar",
@@ -29500,7 +29268,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "a009fd3d1a29d934": {
    "title": "Inflation eases slightly, but prices remain high as Fed signals more rate hikes - WILX",
@@ -29672,7 +29440,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "dcb84c464a9ce98c": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal, Says Analytics Firm - TradingView",
@@ -29772,7 +29540,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "42f06f56a8d041de": {
    "title": "AI Cryptography Fears Send Bitcoin Tumbling - Briefs Finance",
@@ -34279,7 +34047,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "6b8dde1158e993ba": {
    "title": "Bithumb and Coinone to Delist INIT as Withdrawals Stay Frozen",
@@ -54695,6 +54463,27 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "61a2254a85bbfa4f": {
+   "title": "LINK Price Jumps 10.8% in a Week. Can It Break $8? - Bitcoinist.com",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96RUxHMC1JX1plM0o0T1RBa3BrS1pDSVVrM3Fmd0VpVWxod1VTMXFMU1NRSF92aXZMUEdWNmJHaGI4YVRtcGdUWFllUHdyTV9rSi1OcUdsTEE0eVNSV2dkM2dudDR0WEF1VnfSAW9BVV95cUxNYWpfd3U2LUxjOUdJNWc3bW1ldkNLa0JYSXhySjdtbzliUkY3VGljNEZJRGxEMVdJZzVqcWIyNENqeDVaeHpJWkNtVHcyTGlDOGY5bEtZbkFING1ITVdsaTUzZ0QwVnlRSEZvdUZPV28?oc=5",
+   "summary": "LINK Price Jumps 10.8% in a Week. Can It Break $8? Bitcoinist.com",
+   "published": 1798115777,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798165881,
+   "id": "61a2254a85bbfa4f",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
