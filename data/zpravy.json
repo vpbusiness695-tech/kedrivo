@@ -1,58 +1,5 @@
 {
  "articles": {
-  "654425bc9398bfff": {
-   "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’",
-   "link": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions",
-   "summary": "Bitcoin Magazine House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ The chairs and ranking members of the House Financial Services and Intelligence committees called the shift to post-quantum cryptography a “no-fail mission” for the economy and national security. This post House Leaders Urge Financial Institutions to Transition to Post-Quantum Crypto",
-   "published": 1798043888,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1798044061,
-   "id": "654425bc9398bfff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c75417c23860382c": {
-   "title": "Aave App Adds US Direct Deposit With Virtual Accounts",
-   "link": "https://thedefiant.io/news/defi/aave-app-adds-us-direct-deposit-with-virtual-accounts",
-   "summary": "Stripe’s Bridge provides the account and routing numbers for incoming payments. Users can pay bills from the same balance that earns yield.",
-   "published": 1798043619,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798044061,
-   "id": "c75417c23860382c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "420bc7e9aff40f4e": {
-   "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
-   "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
-   "summary": "AI skepticism has pummeled the stock market in the past month.",
-   "published": 1798043700,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798044061,
-   "id": "420bc7e9aff40f4e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7c6757878358d89c": {
    "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
@@ -1327,23 +1274,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "bd1fec30d93ccb42": {
-   "title": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ2dJZ3k3RFEyRU1RQl9kc2Rpa1ZUTGFLdWtCeWlqUGpqNkN0Sm1xeFhDV0JKN0xrdVVzcmpBMHRJY3hmS29CVzRYMXRDSUVxT25LbDhnSG1XT1V5cVNIZWh3b0lBbENBWW5qR2kzYXNvTFI0ZmR3M3pDaWQzbjdiblQ1RGFtWjl1YnVZVXdlYnZzclZISlhVZGlHbzB5eTRiWUE4d1Y5Ul9JalFh?oc=5",
-   "summary": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen Forex.com",
-   "published": 1798043990,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798048760,
-   "id": "bd1fec30d93ccb42",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9fe2155b32467be0": {
    "title": "Bitcoin’s weekly put premium eased while January protection stayed expensive",
    "link": "https://cryptoslate.com/bitcoins-weekly-put-premium-eased-while-january-protection-stayed-expensive/",
@@ -1416,25 +1346,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7c5ff8d688dbe41a": {
-   "title": "Cielo shuts down, sets January 20 deadline for withdrawals - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZVE0zeWxkYm9taVhoQmtHYnRNODN6SDZUbEVUQVNNRlZKd1JVZmhsaXl4QmdVcTlVVVAzSGpZdHphUWU5ZURUS3FCQlY5cDh6eUcxRXc0a0VzVzJMeVpVVlhCbnk0Zw?oc=5",
-   "summary": "Cielo shuts down, sets January 20 deadline for withdrawals Crypto News",
-   "published": 1798043975,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798049469,
-   "id": "7c5ff8d688dbe41a",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -2489,23 +2400,6 @@
    "words": [
     "reserve"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dcdcfe7012acd7ca": {
-   "title": "November Core Inflation Hits 3-Year High, Bolstering Fed Hike Expectations - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXpBTjlhVEtwTzFtQjMzSnV1NkQ4bW1oMkg3VjZqV3poMGRHMTFQWGJfVmdfb2pRNFhKeVlvLVVZdDhwcWthQlJLRnN0MTJwbWMwVGpFaXlldXBVbGxiaU5OVTJDQmxpV2pqTndWRXlueWgzQnpLSC1NVUhIUVRhblVFcUpwMmltaEk4NWZXdGU0NEVXbXhEVjJqbmpBUENVdXI2WkV2VQ?oc=5",
-   "summary": "November Core Inflation Hits 3-Year High, Bolstering Fed Hike Expectations Moomoo",
-   "published": 1798044012,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798053062,
-   "id": "dcdcfe7012acd7ca",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -25088,7 +24982,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "666210d8dbf8f1d5": {
    "title": "Robert Kiyosaki predicted $250,000 for Bitcoin in 2026 but sold 25 BTC. Why Did He Sell Despite His Bullish Prediction? - Yahoo Finance",
@@ -25109,7 +25003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4a2d1e8f37ef5d20": {
    "title": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - Benzinga",
@@ -28403,7 +28297,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "bdbcce8b34f06a50": {
    "title": "Bitcoin Kiyosaki sold for $2.25 million is now worth about $1.24 million - PrimeXBT",
@@ -29587,7 +29481,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fe2f4a3680c01b6c": {
    "title": "Ripple veteran calls XRP-linked firm’s collapse ‘a punch in the gut’ - Yahoo Finance",
@@ -30102,7 +29996,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "77583f75fa741837": {
    "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - Yahoo Finance Australia",
@@ -30288,7 +30182,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "5bd47aa8ba8ea974": {
    "title": "Prediction: What Could 10,000 Cardano (ADA) or 20 Solana (SOL) Be Worth in 2030? - 24/7 Wall St.",
@@ -30652,7 +30546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "55a8e3e80c345167": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -33036,7 +32930,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "7f7e7ffc98a877ad": {
    "title": "Bitcoin is about to close its third consecutive red 6-month candle for the first time in 11 years... The last time this happened, $Bitcoin (BTC.CC)$ rallied over 11,500% in just 2.5 years. - Moomoo",
@@ -33170,7 +33064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "1dfa5abe22f5a7d1": {
    "title": "ETH price range on Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -36296,7 +36190,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "aef61746b24d38f6": {
    "title": "Bitcoin nears $50k as crypto extends Christmas rebound - Investing.com",
@@ -40820,7 +40714,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "3826f6b2eae924ea": {
    "title": "Key facts: Bitcoin Strategy bought 1,500 BTC; Sberbank trades; Gemini moved 99.87% - TradingView",
@@ -43063,7 +42957,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "81af5abef590f088": {
    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
@@ -43998,7 +43892,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6d6b9a02ba89b012": {
    "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market - AOL.com",
@@ -44449,7 +44343,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "240ee21abdb5f824": {
    "title": "UAE markets subdued as US interest rate expectations weigh - Reuters",
@@ -44519,7 +44413,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 8
   },
   "7ee14015f1ecdc33": {
    "title": "Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover? - Yahoo Finance",
@@ -46106,7 +46000,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e175c1b2746b44c9": {
    "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - Yahoo Finance",
@@ -46515,7 +46409,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "47869eb982581eb8": {
    "title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending - TIKR.com",
@@ -46909,7 +46803,213 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 3
+  },
+  "88ccb33ac1ec6126": {
+   "title": "Crypto won the White House but its biggest political battle is moving to Congress",
+   "link": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
+   "summary": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot of its time discussing soybeans. The Senate Agriculture Committee, which handles everything from crop insurance to school lunches, oversees the federal agency the crypto industry… Read the full story on CryptoSlate Unders",
+   "published": 1798216237,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798216868,
+   "id": "88ccb33ac1ec6126",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 2
+  },
+  "f462b693d0099d24": {
+   "title": "Anthropic | Official Team (ANTHROPIC) - $0.00000241 - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uQlA1aEUtUnZtNU45TVNyeHlGSXpMTF9XQ0M0Z1VSNk1vTzZTeGY4YVNsM2F3ajBXS0l5enQyRDdOSzRqTS1nUWRUdmZpS2FjOVI4Q2dxTkQzcnpOU3pab0hfLVpjWjdGa3c1Q0dEM09RdDJ1RU5lLVVR?oc=5",
+   "summary": "Anthropic | Official Team (ANTHROPIC) - $0.00000241 Bleap",
+   "published": 1798203420,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798216868,
+   "id": "f462b693d0099d24",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cba9b8a49e0fb3e7": {
+   "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVdlMExiRGVaT0tYcFVidFhydW9rTVlYZ0ZYWUs5THBsSGVoRy05Q2Y4RU5DV205akpjOUwydDQ1aU16YUYxVWhGMTdJVFlReWk1RnB1LWViZm42R1o0Q29kWFQ1QXVUSUVCZUNCc293aVBoc3dHazctNzZNdmdzNW1OX3FkbkZ1RGpyc2RJeWdyOENGby0wcGU0NXFRODJBUGYzcGtBMmV2TGNiWHc?oc=5",
+   "summary": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap CryptoPotato",
+   "published": 1798215780,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798216868,
+   "id": "cba9b8a49e0fb3e7",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed8a918d60aadd5b": {
+   "title": "Dogecoin Price Prediction: How High Could DOGE Go in 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ0ZxckpLQVJZZGY1N2o3dVJSeUNCaDRRUHRrajJqWWFHYWFubDI5dXFYdFI5bG5vSDFZVjdYMzIxaVFQUE1IYVNSUWFiVFExQ3ZhX0FDTVFVdWo3eVJmd3RFOGpzQWp3MnZlaUVoVEFPeklJbHIzN0NibTd4UDdkS2lsSG10Tkp6a3BhZHlWVVBDc1p2dm1RdnVtYmlCeVd4aWhDZ1RJYWh2UFYtckxlYlU1Sm5PZw?oc=5",
+   "summary": "Dogecoin Price Prediction: How High Could DOGE Go in 2027? 24/7 Wall St.",
+   "published": 1798216620,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798216868,
+   "id": "ed8a918d60aadd5b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fbb5557781c3bf00": {
+   "title": "Dogecoin (DOGE) Approaches Critical Resistance: Can the Recovery Continue? - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3ZjSXpydGZJbEluSGg0T1V6NXVtczZlNEc4NkhXVW5ndFJnSFl2alRJV2VhRXJTaFZfc2FEWnEtSFJGS1ZFX3ZGY3lIbzNDWUM4eXIyWWl6TUxpSy01c2dlVkJsY1NJN1hiOWUzYV91U2lhaTB4NHJWdXhpMjAxRmZ3?oc=5",
+   "summary": "Dogecoin (DOGE) Approaches Critical Resistance: Can the Recovery Continue? Kriptofoni",
+   "published": 1798215241,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798216868,
+   "id": "fbb5557781c3bf00",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "54692d639633dd41": {
+   "title": "Crypto won the White House but its biggest political battle is moving to Congress - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtcUNGSkZXNkhhMkFfclp6UUFacHA2dW0taGdSYzMwZGpQbjQyR2FIdlVSeW01VjFXLTlrVHlFa0wyV1J4ajdmVlN0RjQzSVc4Q2RURkl6c3c3NXBvVmlUWmtFaDloWkFwdzJiSGxnTGxQR0hEa0ZYOTRn?oc=5",
+   "summary": "Crypto won the White House but its biggest political battle is moving to Congress CryptoSlate",
+   "published": 1798216237,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798216868,
+   "id": "54692d639633dd41",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9aa993e6c69d4cb6": {
+   "title": "Russia’s Illegal Crypto Mining Bill: Up to 5 Years Prison (Not Law Yet) - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZGtYRUI4emtqSnZKT2NuT092NGpTb1prQU5hQlpKLURvMkhlQjM3THpBYWo2aXF3cEhsWUxpZzBoWHYtay1HcXRZRWI4XzdVU3laUHgyUGZqMjg1NTc2TXdfVnE1c3dNX2pmbFY3dE1qcVNZdDhoQUpVSWtnUlc4R1hnZUJfX3Y0alVWNQ?oc=5",
+   "summary": "Russia’s Illegal Crypto Mining Bill: Up to 5 Years Prison (Not Law Yet) Phemex",
+   "published": 1798193964,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798216868,
+   "id": "9aa993e6c69d4cb6",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3db869948eae3192": {
+   "title": "Bitcoin Adoption Gets a New 401(k) Opening as US Finalizes Retirement Rule - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HS1Q2OGxJcWFQYTJOcE1MTDBGRV9LR2RFWXJXQlJqeWdpUGlUMDQ4MjdSSW1rMmNfai1oTnMtWjNzYzRQbkRfd3BPaUJnMWJ0SXdlaWNTalQ?oc=5",
+   "summary": "Bitcoin Adoption Gets a New 401(k) Opening as US Finalizes Retirement Rule Cryptonews.net",
+   "published": 1798213849,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798216868,
+   "id": "3db869948eae3192",
+   "score": 0.635,
+   "words": [
+    "adoption"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "37649d5e4967f2b4": {
+   "title": "How to Play Nvidia Stock as Jensen Huang Unveils a Major New Business Model for Its AI Chips - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUtvTnR3V0ItdnQ4TDBDUlJ1SWRlNUFmS01sSnNxNUpMb01zTlZORjRERWhBQ3Jqem5JakRFRjhGMUVXcVExMV9jOWR0aEQ1bF9IU2E5d0JVN3FpUVN1WkRfaVdJNWtiNlZlVHI5N2pScHRvQW5wRngwQm8weGNjMTNjRFRvOUF2S0xkMjNQd0E4RkNaMG0zTUU2RWtJWGpqanRvQlZmNzZ3YWdwWFVpR284RVhwNTJraUZNaXJFSktvY1lNY3JYQnFZR1paekwtZmc?oc=5",
+   "summary": "How to Play Nvidia Stock as Jensen Huang Unveils a Major New Business Model for Its AI Chips Barchart.com",
+   "published": 1798216203,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798216868,
+   "id": "37649d5e4967f2b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2822173c804071bd": {
+   "title": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNU3ZNWENUblNENnl3aFh3ZmFWYzdOVU9lVV8ydXcyWktTbjFEMFJrS2NBeERZbDlVcTctaGh6Yng5dWhRNThsTEpJQVpUcC1fT1VWczJMTWIxQjZxcnltUDBlWnhWNXhQeXVnU2g4SWlOV2h4TDFkWE9XbVBFVFNiUDlWQmhVRzh6cHNqWlUwS05ISzkwS1NXenJOXzBEcEhUbkdEdTRaVVdybzB1SExqZjJBc1hURjgzem9hRVpFX1FwSlVyZW1KVks2RVA4ekNFSjZGY1J1NHpyd1ZoU2gxMnlXSzVHRmc1UGxPNF9sbjZaTFo5SXlIMV9GU3Q0QXI2OWJhYUVpSzVsQzl1N29EUnpmVVBtN0pCTTI4Sk5xdnJjYk9oSFFUdTVKcld1SGk2QmN4TkdWRVVSaXJiZEF0d1VNdFBpek5RZXZaNjRVM0theUxOR1E?oc=5",
+   "summary": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA The Globe and Mail",
+   "published": 1798215484,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798216868,
+   "id": "2822173c804071bd",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f55adfb2ee47a483": {
+   "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOSXdacTdtbnhUd25mblNxMFAxNjRHT2tyZlNmLVB1eFhpS3N0WmhTS2lXT3lXUlJBYTNMU05zaEpxRENaVjFWdTRZaG9hZDZKYmhXdlJiUkVtM3J6WEk3TjduZGZBQmx5Wk9zUmZxdjZpR2VRQlNYRU9nMktqTjRJdGRMbjBScEZ0amxaeWZZcTI5LVlRNDE2bDlDRVNQcEFZemZSZkdMcHhoX1V6bUNaUjNxTlBNbUVXSGtnRTJWVzNPNlBxZ3hWenZnOHc3QTBNbWJPTzNnNXZRSU1vU3k4YXhoWTg4NjU0Vl96eWJ0SXRiY29MaWVGbmdrRmpBUUJqd0ZTTFFlWEttZnU3anRnb1dqcEJOLWJtRDNkckFZZUZzZG5wVy1lX2dUc2FtbnZPYkttbmlWQ2U?oc=5",
+   "summary": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. The Globe and Mail",
+   "published": 1798208445,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798216868,
+   "id": "f55adfb2ee47a483",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
