@@ -6,25 +6,25 @@
    "coin": "AVAX",
    "direction": "long",
    "entry": 5.93,
-   "sl": 5.863904729278493,
+   "sl": 5.93,
    "sl_initial": 5.863904729278493,
    "tp1": 6.029142906082259,
    "tp2": 6.062190541443012,
    "tp": 6.062190541443012,
    "qty": 129.7998611538082,
-   "qty_open": 129.7998611538082,
+   "qty_open": 64.8999305769041,
    "risk_usd": 9.65,
    "notional": 769.71,
    "entry_ts": 1798134665,
-   "checked": 1798184471,
+   "checked": 1798185070,
    "reason": "„Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Unio“; sentiment AVAX +0,89 (1 zpráv za 24 h); trend: cena 5,930 $ nad 50h průměrem 5,873 $; RSI 14: 47",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "359",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 4.97,
-   "last_price": 5.973,
+   "tp1_hit": true,
+   "partial_pnl": 6.43,
+   "unrealized": 11.51,
+   "last_price": 6.022,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: avalanche",
    "news_title": "Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Union",
-   "fees": 0.384857,
-   "slippage": 0.153943,
+   "fees": 0.580502,
+   "slippage": 0.232201,
    "funding": 0.077503,
    "funding_ts": 1798156800,
    "trailing": false,
@@ -57,7 +57,8 @@
    },
    "base_risk_usd": 19.3,
    "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1798185070
   }
  ],
  "closed": [
@@ -24774,14 +24775,14 @@
   ],
   [
    1798181475,
-   464.41
+   470.95
   ]
  ],
  "next_id": 355,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798184471,
-  464.41
+  1798185070,
+  470.95
  ]
 }

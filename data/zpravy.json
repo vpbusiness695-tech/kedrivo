@@ -1,24 +1,5 @@
 {
  "articles": {
-  "6f91af7ad163f30b": {
-   "title": "Bybit Expands Flexible Crypto Deposit Products, With Tether Yield Up to 10.22% - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OODhJTlIwWHZGWXZUYlZNNUpjR0VEWnFjRGFZZVRzeF9MdTZHMnZSalVacEFGTFJ3NmcxanBxaXBhdUxsX0FjZFJwTnhCS1ZzMDZ3OQ?oc=5",
-   "summary": "Bybit Expands Flexible Crypto Deposit Products, With Tether Yield Up to 10.22% bloomingbit",
-   "published": 1798011868,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798012272,
-   "id": "6f91af7ad163f30b",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9d6d1c83cff7e1b3": {
    "title": "Agencies Limit Online Services Over Holiday Cyber Risk",
    "link": "https://thedefiant.io/frontier/security/agencies-limit-online-services-over-holiday-cyber-risk",
@@ -54,86 +35,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e237d1cbbf97b6cf": {
-   "title": "Bitmax Bitcoin Sale: 551.5 BTC, 40% of Korea's Holdings - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeDYybGVTODhUSmdMUmhsUzlvdmJ3NUxmeFB5V3EyUGR2OUpPY2NWT2hmbUJBR3FTel9HelZJTkk2OW5sOU5UWkJXYkVqN1VvTGxtckZJOEg3SUdHQmxUSDV6TWtFbFVfSGJOZFRvXzFHbkI4VFdPd0I0TmNuY2lKckR5dWYxSVBySEk1YzBBY29HV0E?oc=5",
-   "summary": "Bitmax Bitcoin Sale: 551.5 BTC, 40% of Korea's Holdings shattered.io",
-   "published": 1798012256,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798012895,
-   "id": "e237d1cbbf97b6cf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d9f946d292452b57": {
-   "title": "Why Is Zcash Price Up Today? ZEC Rallies 19% to Outperform Bitcoin - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcDdHSjRja1NHRGZKYnBnUDdMVWV1YzNQRmdHYm4tVERHc3BDVUVzUl9PeVVzTUEyOGhGWXFiT0pvSzdKQkVQeTF2Wm1MVjlNYVh4TFAzeGxTa0ZZZWtiUnU3bHZvSlJlRlUxVHM1OUhSaUN5LS0wQnNyNmJfRWU1MFhjSlhIRHFuSDE5RzNmcDFNckFHX0xB0gGcAUFVX3lxTE1VTHRvQUJiVnRxd1VnbFF6bTlsZ1R0Mm41R3pxRzZweHgyMC1WS0pVZjVlRHdQSUliU2c0Q3NFQWlVeGdvSTI5OGgzMklpWWZ4NEJWWmRHN3QtSWtIWjFfc1djeldpVjFSNXYtTzJHV3JTc2dZTThxR0U3MUZtenRib1dCQk1hWlhKVk5GM3NmdWwwRmdmMlRVNzFWNg?oc=5",
-   "summary": "Why Is Zcash Price Up Today? ZEC Rallies 19% to Outperform Bitcoin Coinpedia",
-   "published": 1798011985,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798012895,
-   "id": "d9f946d292452b57",
-   "score": 0.855,
-   "words": [
-    "rallies",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0770a5e8c262f905": {
-   "title": "Why could Ethereum outperform Bitcoin in the next crypto bull run? - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTE1sMl81S2FlcE5UYXN1YV81YnhuVktEdzdBX3NtMFByTkxaV0tVREt5ZmcyUGNQTnlkckppdG5maXpGLUk1bWZWN25RVkFlNm4ySWx5M3dPZVY1VlRSXzBYQ1BTMnJiZ2k0NTFZS2tDcU1pbE1FYWRkLThocEJGbnRpWFFxaVVVTkhjemRaVTV3bWNjZHZkYVV4WmFXZ01UYUR3?oc=5",
-   "summary": "Why could Ethereum outperform Bitcoin in the next crypto bull run? Invezz",
-   "published": 1798011892,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798012895,
-   "id": "0770a5e8c262f905",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4411fe03252e3c4c": {
-   "title": "New Cardano Technical Proposal Targets Cross-Chain Interoperability - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSWp1UlFKaldkeGdiaDRtb042RThzLUh4MmpyeGhRZk1WU0VCbTRBaHVyYjloXzQ0ZDZvZGpxbnRRcnhPY0c1MXJicWdLN3R5b3hMWkpwMEFLMEptU3VrQnExSGlkTVBCeVJsNWJuX051empVSDEzRFpfQzhPaktsWWdzTi1wNDVQRVAtVWN2YTU0Zzg?oc=5",
-   "summary": "New Cardano Technical Proposal Targets Cross-Chain Interoperability Kriptofoni",
-   "published": 1798012200,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798012895,
-   "id": "4411fe03252e3c4c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "61aec622e7cf02d4": {
    "title": "Ethereum price prediction: Anthropic’s quantum research lifts ETH above $1,500 - Traders Union",
@@ -421,25 +322,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "6852885283242da1": {
-   "title": "ARK's Brett Winton Says AI Superintelligence Could Make Bitcoin 'More Vital' — Here’s Why - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUmFaNkhNNFlDMWFXYWJWOUxTcThJQ2FtMy12S01Ibm9Hbkw4ZzBYeHRLR3NkS3FMYnJDaUxpUW5nQkdJNFBCYk5PLW5VcVk1WlV0X013MUtNTEJsdU5XU1c4b2xQWlM0cmpzMURyamZyTmlWRGo2UlBiTzg0QWwySG1RT1JGS2NLMjl5aWZMbjdoNUljZEhXcDZGcXh1OENjbmNZME90TS1vREZLMF80MWw1UFozYzIzeDI0bUpMbkMtLWY3QmdSaA?oc=5",
-   "summary": "ARK's Brett Winton Says AI Superintelligence Could Make Bitcoin 'More Vital' — Here’s Why Stocktwits",
-   "published": 1798012080,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798015870,
-   "id": "6852885283242da1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "56413caa8b4358e2": {
    "title": "1 LACY to XRP - Lacy to Ripple Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRZGdES0JYemxFa3NYWWZYNmk3dFFkeGtCU3BwNUN4SjFjMjBhcGpYQlFHekRJVFRic2pBV0ttSHBCQTNyNWViRFM5WmEtNkk2elpGTnN3dTZqbUFZVUdRVVBn?oc=5",
@@ -477,25 +359,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "365bafcd28d92b64": {
-   "title": "XRP Price Prediction: Can XRP Break an Eight-Year December Losing Streak? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlZ4aFRFdVRRb2FKY1Z2R242eHJwbHFyaDhvTDBYSkdRd3NGYmRLQlBqTXJFTmJiYjlxY2JVb0d5VWJwRmJETG5HTk9Od3dHbVZITC1Lbk1xeXFXQXhsNHBCaFc1LVo1VUg2SkRDSDhXNDBmNHFHMERtS3NiRE1NSUE3WUNRbHhOX0ZwME9PeW5jQWgwRjcwZjBRdHZxam40OVhJcnV5RVRoV0xiR1E?oc=5",
-   "summary": "XRP Price Prediction: Can XRP Break an Eight-Year December Losing Streak? CryptoRank",
-   "published": 1798011949,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798015870,
-   "id": "365bafcd28d92b64",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5c89a3511c0b3643": {
    "title": "1 BNB to ZEREBLAST - Binance Coin to zereblast Live Exchange Rate - Bleap",
@@ -39222,7 +39085,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8efae1342be32bd3": {
    "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
@@ -52770,6 +52633,95 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e933e090aa330778": {
+   "title": "Major Investment Firms Reassess Bitcoin Outlook for 2026 - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU2JyVjd1UEZtSnRsTWdoMkkwdDMyOHJXanFvZ2VJNmE3b1lZYnd6eWt1aUlYNnF2OTFhQ2Z3RWl1ZWRneXNLdXNpN19RVEgzLTVxUV9wRklGbUc4TE1XX0hCWjN2QTlfaWhPcGpfRWFjSzdKSWsteXREaUgxMFVwWFMxX2doUzQ?oc=5",
+   "summary": "Major Investment Firms Reassess Bitcoin Outlook for 2026 ForkLog",
+   "published": 1798183652,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798185070,
+   "id": "e933e090aa330778",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00ca28a0c4578997": {
+   "title": "Did Ripple Just Patent XRP as a Bridge? The Christmas Eve Filing Tells a Different Story - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcW5rR05yVEZNakFwUWZxVWhPdFh0WEw1d0VNV1J1LUl1WHlROUVDUHA3Z0Q3QWdxZmZIMUR2ejBuX0N2QnlLSFVjMGNTMWZQaVRMOHJBVm1hdXBnMmwwSk5NRlRyMDlKNHU0eGhZOUVIdjE1ci1vbU1QQUFOdFVUZi1idVlQelpybWtNUVhrem42R1RBeW5DU3pINjA2VnhlSWhEMS1vdjFSTlJLWmJTN0Vudw?oc=5",
+   "summary": "Did Ripple Just Patent XRP as a Bridge? The Christmas Eve Filing Tells a Different Story CryptoPotato",
+   "published": 1798184460,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798185070,
+   "id": "00ca28a0c4578997",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "994be026d573eeca": {
+   "title": "Goal Chain KYC Update: Will January Bring the Second Distribution? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbENWZGo1TWZJMnppTUdzaFk4UjZFZURVMkJTb09fR3lJMF84clYyX1BpUFFULU8wWWdQR3k5Uzc4U3FPUjJtQzVEZTJ3Z3huVGF4cEl0UE1uOXZNeE5kNEszbnV5TVZSYVU5WE9xMGJHc0RVenFNd3QzaS1pekQ5ZkpUeE5UUQ?oc=5",
+   "summary": "Goal Chain KYC Update: Will January Bring the Second Distribution? CoinGabbar",
+   "published": 1798184400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798185070,
+   "id": "994be026d573eeca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c27c4115d861551c": {
+   "title": "Newly Sanctioned Entities Received an Estimated $26 Billion in Crypto - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oUmlKQWlrNXpNdExTNGVxb29uX1VDYXFJc3ZZUjhCTzRqVDlEMHF4SFROeGZJbHE1QzB6VnFUd3dJUl9na0RFbGtQeWdHSXZSdE5lTHpxd0VwSzA?oc=5",
+   "summary": "Newly Sanctioned Entities Received an Estimated $26 Billion in Crypto TOKENPOST",
+   "published": 1798120000,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798185070,
+   "id": "c27c4115d861551c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "64e25f378b2e871f": {
+   "title": "UAE Crypto Platforms to Collect User Tax Data Starting Jan. 1 - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wcktzeFVSRGMtYU9MQzg2cWtEWlE5WlBCemI4U3hOaGJhSS1XNG9Kbk83azJqM3hUbFBUR3hxd3BuS3dFVGZfd1hIcUlRTGo2MU5hbS1LN0RaYUU?oc=5",
+   "summary": "UAE Crypto Platforms to Collect User Tax Data Starting Jan. 1 TOKENPOST",
+   "published": 1798102804,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798185070,
+   "id": "64e25f378b2e871f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
