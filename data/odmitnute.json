@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 769.71,
    "entry_ts": 1798134665,
-   "checked": 1798175462,
+   "checked": 1798176066,
    "reason": "„Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Unio“; sentiment AVAX +0,89 (1 zpráv za 24 h); trend: cena 5,930 $ nad 50h průměrem 5,873 $; RSI 14: 47",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "359",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.35,
-   "last_price": 5.976,
+   "unrealized": 5.87,
+   "last_price": 5.98,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,65 +58,6 @@
    "base_risk_usd": 19.3,
    "source": "neplatny",
    "reject_reason": "papír: pauza po 3 ztrátách v řadě"
-  },
-  {
-   "id": 353,
-   "coin": "BTC",
-   "direction": "long",
-   "entry": 48608,
-   "sl": 48608,
-   "sl_initial": 48042.33423999492,
-   "tp1": 49456.49864000763,
-   "tp2": 49739.33152001017,
-   "tp": 49739.33152001017,
-   "qty": 0.030476646414188627,
-   "qty_open": 0.015238323207094314,
-   "risk_usd": 19.3,
-   "notional": 1481.41,
-   "entry_ts": 1798135870,
-   "checked": 1798175462,
-   "reason": "„T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebou“; sentiment BTC +0,19 (88 zpráv za 24 h); trend: cena 48 608 $ nad 50h průměrem 47 822 $; RSI 14: 50",
-   "quality": 81,
-   "trend_ok": true,
-   "suggestion_id": "361",
-   "tp1_hit": true,
-   "partial_pnl": 12.93,
-   "unrealized": 25.18,
-   "last_price": 49515.1,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.0",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Bitcoin Magazine",
-   "news_title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "fees": 1.117521,
-   "slippage": 0.447009,
-   "funding": 0.006129,
-   "funding_ts": 1798156800,
-   "trailing": false,
-   "atr": 377.1105066700572,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 19.3,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
-   "tp1_ts": 1798151520
   }
  ],
  "closed": [
@@ -22591,6 +22532,71 @@
    "gross_pnl": 30.1,
    "pnl": 27.97,
    "r": 1.45
+  },
+  {
+   "id": 353,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 48608,
+   "sl": 48608,
+   "sl_initial": 48042.33423999492,
+   "tp1": 49456.49864000763,
+   "tp2": 49739.33152001017,
+   "tp": 49739.33152001017,
+   "qty": 0.030476646414188627,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1481.41,
+   "entry_ts": 1798135870,
+   "checked": 1798175462,
+   "reason": "„T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebou“; sentiment BTC +0,19 (88 zpráv za 24 h); trend: cena 48 608 $ nad 50h průměrem 47 822 $; RSI 14: 50",
+   "quality": 81,
+   "trend_ok": true,
+   "suggestion_id": "361",
+   "tp1_hit": true,
+   "partial_pnl": 12.93,
+   "unrealized": 0.0,
+   "last_price": 49515.1,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.0",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Bitcoin Magazine",
+   "news_title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+   "fees": 1.496493,
+   "slippage": 0.598598,
+   "funding": 0.006129,
+   "funding_ts": 1798156800,
+   "trailing": false,
+   "atr": 377.1105066700572,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.3,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1798151520,
+   "exit": 49739.33152001017,
+   "exit_ts": 1798176000,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 30.17,
+   "pnl": 28.07,
+   "r": 1.45
   }
  ],
  "equity": [
@@ -24760,14 +24766,14 @@
   ],
   [
    1798173669,
-   461.9
+   465.31
   ]
  ],
  "next_id": 355,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798175462,
-  461.9
+  1798176066,
+  465.31
  ]
 }

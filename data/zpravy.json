@@ -1,22 +1,5 @@
 {
  "articles": {
-  "ca7e5c248c51200d": {
-   "title": "Two Passports, One Plea: Israeli-Russian Admits Laundering Nomad Crypto - Finance Magnates",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTWJReFV1czVSNWZWTEpuV3F0dUJwdGxIYVhJaWtwQkttRkE4c2JLaEpJTGZaazZtWUlrd01NcDF3aXg4a1FSa0JDbTl6cmtVTmVGSVY0bm1QMlRxTnY1b1k3YmlVTGZDM0pzcTg3aWVrTEs2LUF1UGVEc3pUOEdEOXJmNFFXVjRhYTYzX0hWOHMzN05xQWJVVG8zQWJYUFVrbkxCWUtGcUlIWDZf?oc=5",
-   "summary": "Two Passports, One Plea: Israeli-Russian Admits Laundering Nomad Crypto Finance Magnates",
-   "published": 1798002787,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798003273,
-   "id": "ca7e5c248c51200d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3d3f266dc9922b33": {
    "title": "US Commerce Left Dozens Off Trade Blacklist, WSJ Says",
    "link": "https://thedefiant.io/frontier/regulation/us-commerce-left-dozens-off-trade-blacklist-wsj-says",
@@ -43,23 +26,6 @@
    "kind": "krypto",
    "first_seen": 1798003888,
    "id": "d9ea711e5c1501eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2de19670a2ffb893": {
-   "title": "Paribu Hot Wallet Incident: Deposits and Withdrawals Halted - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcFF3V0ptaGFFb0dYVUFQenVncld5T05DMG93dEItSHN4V2U2eDBTaG1vcm5CSzduZXd0OFlsX2V4ODdnTHYtelQ4OUxGb2VoVy1KekZYR1BrNnFROU1kNzVUbXRvZjZ0bkNzZFZib282RDlWN29NdG40QTJweURwTUcyeXNUd0N1QlNLNA?oc=5",
-   "summary": "Paribu Hot Wallet Incident: Deposits and Withdrawals Halted CoinGabbar",
-   "published": 1798002780,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798003888,
-   "id": "2de19670a2ffb893",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -1105,25 +1071,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ca6ba0db75cce16c": {
-   "title": "Will the S&P 500 Rise in 2027? History and the Fed Disagree - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rRUZtbS0tQmQ4cEZUOFpBb1l4S0NTWDV2c2tINHYyV3dfUVhuVXc0M0tJYURRNjk5aXYwZm5obTQxRlZCX182Z3pqTjBlWFN3R2NCSERyNmJuNkFjNDduOHdwUGJkLWhQTmc?oc=5",
-   "summary": "Will the S&P 500 Rise in 2027? History and the Fed Disagree BeInCrypto",
-   "published": 1798003208,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798009870,
-   "id": "ca6ba0db75cce16c",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "d98f6d377d357696": {
    "title": "Fed Rotation, Less Hawkish Dots? The Bet on a March Rate Peak - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVplTHhnMVV4Y1h6SUl6bzV6VVN3MDlULWZQNnN1R3c2MF9qUzNWMFdpclVBenktREhqQXNqY08tdnpwSWU0ZGo4UXV6eVlaUXlEb3MxLWlic1lVQWxhM0lFVXVoYU9kX003RnVCUTRjelFCcER1dk1MUGdSUnF5SURsYlJlYmw4WDlHUjh3dXBTbWFIcFhoN0d2cnRxRVNXRE4wejdR?oc=5",
@@ -1363,29 +1310,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "b18a8f235b045731": {
-   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Irish Sun",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXM3Q0RXblNySVBjeWN1Q1diSkNVS1lya04zRnpib3RWdWpfb0NUMk1tb3NsYU5UWFlmUUdlUkU2bXZvN2JVQmx2b1JocTZBdjhIQU5JU0phN1VoSGc4cjdpbFBJVFdheGhaZ0RwdEprWXMxcnZBb3ZjTUpXZ3NMZ3FrTW13ZllZaUk0Wl9LMmVMdC12eDE1MEZfV1hXSlk?oc=5",
-   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Irish Sun",
-   "published": 1798003050,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798011100,
-   "id": "b18a8f235b045731",
-   "score": 0.291,
-   "words": [
-    "crash",
-    "recovers",
-    "surges"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b3230629a82ceb4d": {
    "title": "Dogecoin Bridge Hack: What Happened to DOGE.GAY and Who Is at Risk? - CoinGabbar",
@@ -29959,7 +29883,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "b3a80f81a1f8469e": {
    "title": "Bitcoin’s proposed quantum fix could cost 7% to spend a $20 holding - Crypto News",
@@ -31711,7 +31635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "9c26338facaff08b": {
    "title": "Bithumb to End Trading for an Altcoin - Koin Bülteni",
@@ -43567,7 +43491,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3d005faa4e262830": {
    "title": "Crypto: Cardano reaches a historic milestone before 2027 - Cointribune",
@@ -45830,7 +45754,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "87f234c5eeaacb80": {
    "title": "Crypto: Countdown begins to Cardano’s major 2027 upgrade - WEEX",
@@ -50553,7 +50477,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "655e23aed57a806b": {
    "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
@@ -50607,7 +50531,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b607dbd862497186": {
    "title": "Can Quantum Computing Destroy Bitcoin? Risks Explained - CoinGabbar",
@@ -51935,7 +51859,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "d8e3fddd9dce1a84": {
    "title": "Headline PCE inflation in December - Coinbase",
@@ -53221,7 +53145,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7a2d0b35c62b5641": {
    "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -53238,7 +53162,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "642555ab0a3eb43a": {
    "title": "Convert LINK to GYD | LINK/GYD Conversion Calculator - KuCoin",
@@ -53551,7 +53475,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2ad36410a6a22574": {
    "title": "ThaiSEC Warns Against Investment Scams Targeting Licensed - Coinfomania",
@@ -53571,6 +53495,103 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "ff3f8aa1ea5b00e4": {
+   "title": "What Happens to Bitcoin After a Long Dollar Index Streak Ends? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUtLWGF4LUZvd2FYdF9va3Q0VUd6NWIzYWdvYXdaaDJFSENNb20zMmZlYV9aT0V2S3hIQllBUVhxOWdsYUw4Z2Y2UFpnMXF4YVBPSF9FTkx6aGN1U0FPUUF4azVjQ1ppN0ZWVnFONk5hUmt6YTVPbUdPSW8zbDZjcm1VYXdxT0JsTWZabmgzZEpBOWcyaXJrZURUNmV5VlU?oc=5",
+   "summary": "What Happens to Bitcoin After a Long Dollar Index Streak Ends? Yahoo Finance",
+   "published": 1798172640,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798176066,
+   "id": "ff3f8aa1ea5b00e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14b559b1b1427ed7": {
+   "title": "Bitcoin Price Prediction: Wedge Breakout Puts $60,000 in Sight - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTWQ2Z1p1czlIME5CbTRYeFgweVpFVE5KZHgxS29mTWMtRHlCTERUaV9RenZOZ1FOV1R1NHMtbmc2aVB6SDV1dE1vQ1FNVkJrNzNicGRUbVpKTHEzLU5XSEliMlZ4N3EtMm1OaDIyV296RnVqMWRkOGpUWXdPT3pxUjdMUVViNVpnZFZRU29WSzjSAZYBQVVfeXFMUGc4NmVZWkdxVnI0WHNHclJ1enhOZzdZbDdFODl2YlMxaHBmdk5IcGMtZkVjZzF0Q1FMXzZBZnViR2RkTlpIZnRmdFR3Ykhvc2ozc29RSTM5ZUJ5emlzVXpUUmJLeHczQnlQVXV4Rkg5ZFpvT1N2b0xsWWZ2b3J6SjcxS1k4VGM5X011Y3NmRUd1ZkRCNURR?oc=5",
+   "summary": "Bitcoin Price Prediction: Wedge Breakout Puts $60,000 in Sight Coinpedia",
+   "published": 1798174079,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798176066,
+   "id": "14b559b1b1427ed7",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b825e99532a1391": {
+   "title": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59% - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObGtBaUJXMXJ1RmtWaUtrNFJXaUxObVY5NktTa1VuOHhrRUtRWmo0eWNrUF93Y1UyUTM4dFlsbm5EOWF3RnliMEpOOFM5c3M1X0d6bmprenAzX1JPbjlQY0pFVDNQSjM0NWlVUzhQd2UxSWNpeTJJUVlXWVIweU8tTUQ4NUE3WldOYS1ySlpqUENPUm04VFFxdkVVYw?oc=5",
+   "summary": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59% Bitcoin News",
+   "published": 1798171200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798176066,
+   "id": "6b825e99532a1391",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6631a947388e3efd": {
+   "title": "Kyle Samani Wallets Send 1.56M Solana (SOL) to Trading Desks - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BWFVRU2lGYUdnZ2lYUjVzbzRrSE1tZkRJbEFUREJERWtJQVpKUWp6RTF5Uy16N183TDNYcXMzanhrT3lNNG80ZFRZMWppNFRmR3pja0hVVWhxZw?oc=5",
+   "summary": "Kyle Samani Wallets Send 1.56M Solana (SOL) to Trading Desks Cryptonews.net",
+   "published": 1798176029,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798176066,
+   "id": "6631a947388e3efd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0923d62a8a810dea": {
+   "title": "1 ADA to AAVE - Cardano to Aave Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvTzlhMFQzN0hRLXRfV2dtSU50U2g4MDBkdWdRdnRLSW1KSkI4NW9EYmNoVkI2VlpIaEU3bksxOWQ5TFFsZkR3VzN0QkRuLWFQRUNZa3BnazJkV0U?oc=5",
+   "summary": "1 ADA to AAVE - Cardano to Aave Live Exchange Rate Bleap",
+   "published": 1798160103,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798176066,
+   "id": "0923d62a8a810dea",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
