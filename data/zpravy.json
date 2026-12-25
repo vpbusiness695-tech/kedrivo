@@ -39,96 +39,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "495d59d3a4584e43": {
-   "title": "Coinbase to Suspend Trading in BLUR, DOLO and Three Others",
-   "link": "https://thedefiant.io/news/cefi/coinbase-to-suspend-trading-in-blur-dolo-and-three-others",
-   "summary": "The five dollar markets are already in limit-only mode. Coinbase says customers will still be able to withdraw the tokens after trading stops Jan. 22.",
-   "published": 1798054188,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798054300,
-   "id": "495d59d3a4584e43",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "54fc3e5469460f38": {
-   "title": "Olympiacos vs AEK Athens: Total Goals - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94SXFpb0hocWtPTE96N1BERXhDWEEtdXFkZTY1bmR0ZmFaQU00S0lsMy1xd183Q1ZRN3o2ZmZZMU1lR2YwWjhkdlZKWDNyeHNtQ3dZZzg2cVBKUnBBMTZJQ0JOQUZ5UUVoN3doV1g4U3RhbVh0ZkJhQkpjUmU?oc=5",
-   "summary": "Olympiacos vs AEK Athens: Total Goals Coinbase",
-   "published": 1798054192,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798054300,
-   "id": "54fc3e5469460f38",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "523354cac2a53e9b": {
-   "title": "Treasury Sets State Equivalence Rules and 12-Month Safe Harbor for Sub-$10B Stablecoin Issuers - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcE9VWFp1d1lHUUFJbUN4MGEtR0FVTHh0cjZ6eXhIWWhINy13TGJYblI0cV9PS1pZS25qMHpPOGZMcExjNHlOc3FfbFk3eUtfU3VvZjI5SnYzdjExbzd3cS1xSVBRQklGQ1BQTnZUNHloVUNkTml1dks5Q1VmT1Y3VEtKOGwweUR3VmRBTXBRNDVDNXI5UnNueUp5Mzl0SjhjMENTR1F2YjlUTkZLODZQbTlUa00?oc=5",
-   "summary": "Treasury Sets State Equivalence Rules and 12-Month Safe Harbor for Sub-$10B Stablecoin Issuers MLQ.ai",
-   "published": 1798053838,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798054300,
-   "id": "523354cac2a53e9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1a642cd1a3b601ed": {
-   "title": "Better AI Stock: Nvidia vs. Anthropic - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnhSOE1TWDJ2azR6Nk1jdm9rT1B3d1dPb3ZEczFwaHMwekZuamFnUW1PRnNFdncxWEk5X1JQOG04QXlKMDJ4WHN3UHlvZTZWdnZSUGFCTVpLVDNYZzFQQkpnX0R4NzA3akNYSkIxRlNxcllhajhBbF9pZm1fekJhLW1QOWE?oc=5",
-   "summary": "Better AI Stock: Nvidia vs. Anthropic The Motley Fool",
-   "published": 1798053902,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798054300,
-   "id": "1a642cd1a3b601ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "13996d67282fd560": {
-   "title": "Ethereum Price Forecast Ahead of 2027 Quantum Upgrade: Will ETH Surge? - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdTQweGh0S3F3QVpmc1h2VXBhd2Frc3p0a0xZVXJpM1hfaFNjbnZTUjlocnRQMjdhYkRJWkhEak4tYlZKVGZFcFJ5Wmt6cmhiX3hKTFlRRWJzMm95eWE5aHVBY1FJTFA3NHZDU01oZW5XTlhSNndNWWFSOHFPSjZOZGRGdUx0OHpqZF81c1ByODF0MUplQWx3bUhkMnoxS3c?oc=5",
-   "summary": "Ethereum Price Forecast Ahead of 2027 Quantum Upgrade: Will ETH Surge? CoinGape",
-   "published": 1798054038,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798054890,
-   "id": "13996d67282fd560",
-   "score": 0.947,
-   "words": [
-    "surge",
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "280f97560183ad2f": {
    "title": "Coinbase Releases Its 2027 Report! It Lists Three Conditions for a Bitcoin Rise, and Evaluates Ethereum and Solana! - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LTGVYaEltZ01WOEMyZ0pyN1RRUWxlSllRazdiWXphb2E1OFNlT2FGZEstSVU3WWJnMTRfNkNjRzRvV2ZBS2wwT3RiWXRxU242X2pTVVM5cVA3X1k?oc=5",
@@ -11322,25 +11232,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "43d13c0d24d87fb7": {
-   "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VZWtBMnRNTDRBcmtxVm5yZVJwblowNTdJT2ZzaHgxOEc4UThFTU51YTAxWnZ5b05pS0xhVmZRcGduRTZYZ0xmVWtKTUFSTWZOcE52dG1kMA?oc=5",
-   "summary": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments Cryptonews.net",
-   "published": 1798054166,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798106501,
-   "id": "43d13c0d24d87fb7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bd40c6f420551cc5": {
    "title": "1 PURRLO to SOL - Don Purrlo to Solana Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nb0t6QVA5Wi0zbWFUU29WMFpmNTRLaEFrYWRkakxzdE90M3JXMlNMMk5YQ2J5Z2loaEpwUkNaUEgtc3AySlV1NXR0c1JRMTBKd0k4TGI0RktIWWh1VEE?oc=5",
@@ -12735,23 +12626,6 @@
    "words": [
     "rally"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dae9ec2e2ea4bff7": {
-   "title": "Gasanov vs Mashtakov | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUC13NXhLMWVnY2NUa1FXNVRsODB4ZGVPTVBYOFBTUjNaV2d3NndEVGNNM1VibHQ1UDB1NzhIVmFLaEtfaXdfQS02RU9uWjd1OS1peVBsSzg2NTBoNUlyNlVwQnlWX2ExRmkyZkExNmdXV0YyUllPV2lQakFESFFyeGo0Tk96TW5ZUnczZGJoWUNEX0JkYlg2WjBPVGgySTFocjFUQktQVVJIT0Jvb1FsVURlQnhuSzA?oc=5",
-   "summary": "Gasanov vs Mashtakov | Prediction Markets Coinbase",
-   "published": 1798054192,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798109466,
-   "id": "dae9ec2e2ea4bff7",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -26948,7 +26822,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "5bd47aa8ba8ea974": {
    "title": "Prediction: What Could 10,000 Cardano (ADA) or 20 Solana (SOL) Be Worth in 2030? - 24/7 Wall St.",
@@ -27312,7 +27186,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "55a8e3e80c345167": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -29696,7 +29570,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "7f7e7ffc98a877ad": {
    "title": "Bitcoin is about to close its third consecutive red 6-month candle for the first time in 11 years... The last time this happened, $Bitcoin (BTC.CC)$ rallied over 11,500% in just 2.5 years. - Moomoo",
@@ -29830,7 +29704,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "1dfa5abe22f5a7d1": {
    "title": "ETH price range on Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -32956,7 +32830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "aef61746b24d38f6": {
    "title": "Bitcoin nears $50k as crypto extends Christmas rebound - Investing.com",
@@ -37480,7 +37354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "3826f6b2eae924ea": {
    "title": "Key facts: Bitcoin Strategy bought 1,500 BTC; Sberbank trades; Gemini moved 99.87% - TradingView",
@@ -39648,7 +39522,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "d3b1fd464bccc15c": {
    "title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026 - Yahoo Finance",
@@ -41179,7 +41053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "7ee14015f1ecdc33": {
    "title": "Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover? - Yahoo Finance",
@@ -46631,6 +46505,112 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "4718b098506672bb": {
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "published": 1798140600,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798226995,
+   "id": "4718b098506672bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3381318ed556a8b7": {
+   "title": "Bitwise’s Dogecoin ETF lost nearly 59% of its n... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVk9pRVdXcUlyVnVuM014RDZkQ3FZMjFZRDNkNGZSV3g2azhJX3p6aWxucGZEWHZYUE9Ya1RseC1PLUtlZ25OR0ZtZG9FV20wZi05dWpOU0VBcVJOZkFLVnF3WjBXX21DQ0lsMXlJYnFZMFU4cndxMnpIckJ1RWg5dklwdVJQSlJVdTJnRHRSVkFTNGpiYXk5TQ?oc=5",
+   "summary": "Bitwise’s Dogecoin ETF lost nearly 59% of its n... Pluang",
+   "published": 1798226859,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798226995,
+   "id": "3381318ed556a8b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3191e95f8380934": {
+   "title": "Convert 5 LTC (Litecoin) to NGN (Nigerian Naira) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ONmhCMkZuaXJBZG1KcU5EOHdFc2NRVFE4dWw1OHdrRjNBaklkMGhXcHprTXNxdVVuRlYyeGhwNHVKRU90cnBfNFdoNzZsMjNxbG0zVG0xS1gzQQ?oc=5",
+   "summary": "Convert 5 LTC (Litecoin) to NGN (Nigerian Naira) Bybit",
+   "published": 1798156800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798226995,
+   "id": "c3191e95f8380934",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a44f9236f8575539": {
+   "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRG05R1JyNFppNjJHdDdvWkhObnQ5WjctWUFuMWhIZ1dVamE3b2EzaHdYaFB6Ml96SW90VG5mUWFzbDcwbTNTUmFIX2lCZG5paTYwbzExSEwtVlpEUnQycXNWZHFCdHhFejA5RXAzOU13bnJaX19CdFRoRURJZjMtcVl3Y2JmemtVREEzcHNaRmJQM0Fy?oc=5",
+   "summary": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect Yahoo Finance",
+   "published": 1798204716,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798226995,
+   "id": "a44f9236f8575539",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "418ad91fd8689d7a": {
+   "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUkZ1YVVjNy1qZTMzT1dtV1dYUWxEdlcxbnFobEhGZTI4WUp3bVlqWnpfdkNpTF94UUhYa1RGQTUxOGhuaDc0UW5wSVc2RGtGUnQtcWZSN0tqOVZjeFVybzhKSkdYYkVWdVJCeFd5QTlha0dHRWJodWNyQWNTQlFQcUVMV3JQa0gzX1BDcERnSERfQ0VBaEJ2SXlHM0pzb0theUFWNm1IS3ZpNXQzakg3VGcxREloemlTZ0pIS1Flb1VCVEFaRFpUMmJBeFNjUGhUWjdCQjFXSnRoYWZnY0tQWWdJaFFnMWVPeTdtajkyMUR4VGhHV0I4UFB0S0JSU0Vj?oc=5",
+   "summary": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect The Globe and Mail",
+   "published": 1798206228,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798226995,
+   "id": "418ad91fd8689d7a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9ddde07635d952b9": {
+   "title": "Dimon Says 10% Credit Card Cap Would Cancel Cards and Push Borrowers to Payday Lenders - International Business Times UK",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZUml1Vm9uc0Nib1dheHcyMVo4Wjc1cDUybVVvRERQc1BjaV91WXBqTHI4Vkx6WU9BWWhKS1VxM0pJZ2pWWDRDRXo1NHUySy1OYkFuc0xEMVpfMl9GZS1zNmhEUWFtQUh6VGU2Y0s3bEJpQ0lQbm9USE5PRm05UQ?oc=5",
+   "summary": "Dimon Says 10% Credit Card Cap Would Cancel Cards and Push Borrowers to Payday Lenders International Business Times UK",
+   "published": 1798204840,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798226995,
+   "id": "9ddde07635d952b9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
