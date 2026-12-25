@@ -1,24 +1,5 @@
 {
  "articles": {
-  "49d38ae8986ad9fe": {
-   "title": "Ethereum’s L2s are booming, but is ETH getting paid? - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HLWpWYS1rZ3RBU3FURmlSLUxQb205djRteEJFRkl5eVF0MjF4VTN4YU8zX1ZnaW93c01ZVUNtam1KLVVnNVZfV295OVFsdi01SEVzODF6cDNVWlJ4OFNwakFWdTA3NlJJdHF5RUozV0EwenI3Qk1ZV1VoR3o?oc=5",
-   "summary": "Ethereum’s L2s are booming, but is ETH getting paid? AMBCrypto",
-   "published": 1798009254,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798009870,
-   "id": "49d38ae8986ad9fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b115107415ddbde1": {
    "title": "How Much XRP Do You Need to Make $100K Profit? - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPREEzWFU1R052MzdBekNJYnB6RkJseTFFU2ttT1NZc3BiWWVhYy1rZUdGRVZNazUxMFNfd2ZyUWZWNXJBbjY4WHZNdVE4T3ZlelVSajJWODBIM2FkTDFQXzlhaVlQRGhKMWVZTVNXNm54TWpXM05zckM3aFBZWEgyUThn0gGCAUFVX3lxTE9EQTNYVTVHTnYzN0F6Q0licHpGQmx5MUVTa21PU1lzcGJZZWFjLWtlR0ZFVk1rNTEwU193ZnJRZlY1ckFuNjhYdk11UThPdmV6VVJqMlY4MEgzYWRMMVBfOWFpWVBEaEoxZVlNU1c2bnhNalczTnNyQzdoUFlYSDJROGc?oc=5",
@@ -52,25 +33,6 @@
    "coins": [
     "DOGE"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a3832c3a7ede1c7a": {
-   "title": "Crypto Regulations: Russia Approves Criminal Penalties for Illegal Mining - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObGd4TlVoRlRvUXQ3VDRxWVUxYjgxVDJEeW9YUEVoMnQxY1owRVJIQWNUMDVpUmY3S1BVZ1JrNVFPbldhTVlMZjZwN1BSamtycERWSm1tT2FUTkZoM3hLUlRNQlZXWnNfU0hPMHNIcHBWczA5SEx2RWFnbG5ZOTRjWUszSTN3dzJuQXBGYjVFOHp0VGlYLWlwM2JPV1RCa240YWwwei0tYjRCSlljM3hJR2JOWmdnVnc?oc=5",
-   "summary": "Crypto Regulations: Russia Approves Criminal Penalties for Illegal Mining The Market Periodical",
-   "published": 1798009218,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798009870,
-   "id": "a3832c3a7ede1c7a",
-   "score": 0.716,
-   "words": [
-    "approves"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -3700,25 +3662,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7fb7e2bcef2f3261": {
-   "title": "Will the S&P 500 Rise in 2027? History and the Fed Disagree - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckZ6aXhBWWdOX0tzcnZHVXhPT2gycFA3Z3JreEtzMFc1TnBKYUE0dmQzUVdlbUZIMlJZLUI5WGRLdkZjOVBPWE1IdWdmaGFLLWh1UEd3eG9OeF94cVByWTZQcXdQc2dvNy1SUllLYk1FX1NoaWtWQWdBMk9HNjZTUm5CTVZMd0RjNHpvVmRxa3RZZw?oc=5",
-   "summary": "Will the S&P 500 Rise in 2027? History and the Fed Disagree Yahoo Finance",
-   "published": 1798009200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798023693,
-   "id": "7fb7e2bcef2f3261",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "62e77e606bab2f4a": {
    "title": "Cohere Closes Aleph Alpha Deal in Sovereign AI Push",
    "link": "https://thedefiant.io/frontier/ai/cohere-closes-aleph-alpha-deal-in-sovereign-ai-push",
@@ -3775,25 +3718,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "ceb82edbe05b9c6f": {
-   "title": "U.S. Shuts Down 48 Websites Allegedly Used in Crypto Investment Scheme: How Did It Work? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZEt5VVF1WENtc3hNV0M1RXRoUEUwbXQxTVkwT3BqN1BzRWJsMmlVTnN6YkVmUHFKTkp1Tjh3a3Zwdlg3OExyR2hCZXczMkdCZTg0b1ZLNy1kdElvcmo0b1A3QzdlME43VG4tSV84d2c4VGgzOHF4anNyQzRoRDZQa0x1dDVGbHJiVGhRRE9TUHZRcFBocEtkdTQ3eTZpRVJWbjlCc05RV3E0Yk5XaW1pQm1CYUt0dUdJSDNnWHM0QmVTQQ?oc=5",
-   "summary": "U.S. Shuts Down 48 Websites Allegedly Used in Crypto Investment Scheme: How Did It Work? Koin Bülteni",
-   "published": 1798008766,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798024273,
-   "id": "ceb82edbe05b9c6f",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b47f54e96cf92c69": {
    "title": "Company Holding 5% of ETH Could Make Up One-Tenth of Ethereum’s Decision Group - Koin Bülteni",
@@ -15265,25 +15189,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
-  "4e634e2324fb3e29": {
-   "title": "1 PIPEDOG to BNB - pipedog to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LZHNEY3FSQUNIbGlqTXFTRlNIdEdQeHIzNnNBb3d6dmxvYWxaeVhyRWVWRU43WU9udHJfMGtkanRCLXJEVVhDZElka1Jja0FNSXBpR3hyNXVKVHoyM0pv?oc=5",
-   "summary": "1 PIPEDOG to BNB - pipedog to Binance Coin Live Exchange Rate Bleap",
-   "published": 1798009238,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798046273,
-   "id": "4e634e2324fb3e29",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -31790,7 +31695,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "a508dec6365f0fb0": {
    "title": "XRP Wallets Hit a Record High. So Why Is the Price Down 60%? - BeInCrypto",
@@ -33403,7 +33308,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "cefce84f93cf8523": {
    "title": "1 CURVEBALL to XRP - curveball to Ripple Live Exchange Rate - Bleap",
@@ -38184,7 +38089,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "657a9ade2083ebf1": {
    "title": "Convert 0.001 BNB (Binance Coin) to NGN (Nigerian Naira) - Bybit",
@@ -41837,7 +41742,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fa0cb48570f5046a": {
    "title": "One Token Is a Third of Tokenized Commodities",
@@ -42022,7 +41927,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7cd7a18f8a73815b": {
    "title": "Solana Price Eyes $98.1 Breakout While Holding $52.0 Support - Coinpedia",
@@ -42081,7 +41986,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "723f2f3306739537": {
    "title": "1 DOUGH to XRP - Dough to Ripple Live Exchange Rate - Bleap",
@@ -42682,7 +42587,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "b813468aba1cb216": {
    "title": "Convert 500 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
@@ -43358,7 +43263,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "7dd53c71889864d6": {
    "title": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT",
@@ -43549,7 +43454,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "f53c2112b630ed49": {
    "title": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success? - 24/7 Wall St.",
@@ -43587,7 +43492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "977f447f201ec587": {
    "title": "Ripple veteran calls XRP-linked firm’s collapse ‘a punch in the gut’ - www.thestreet.com",
@@ -44537,7 +44442,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "a7c56ecb03458879": {
    "title": "Convert 0.001 BNB (Binance Coin) to EUR (EUR) - Bybit",
@@ -44575,7 +44480,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "f77688d6c77023ee": {
    "title": "Chainlink’s Daily Trend Holds Neutral as Short-Term Momentum Weakens - TOKENPOST",
@@ -46263,7 +46168,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "382acd2ebc564705": {
    "title": "5 Cryptocurrencies That Could Explode in the Next Bull Run - 24/7 Wall St.",
@@ -46496,7 +46401,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "dc07acb3dc9bbc5a": {
    "title": "Convert 1000 USD (United States Dollar) to AVAX (Avalanche) - Bybit",
@@ -46840,7 +46745,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "e7e872c95fdfafb2": {
    "title": "XRP Ledger Moves Post-Quantum Target Up a Year to 2027 - CoinMarketCap",
@@ -47351,7 +47256,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "bae68ab48fe67850": {
    "title": "Solana ETFs trail XRP by $360 million despite an earlier start - Cryptopolitan",
@@ -47390,7 +47295,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "1677a7edf295b062": {
    "title": "Sberbank Opens Bitcoin, Ethereum Trading in Online Banking - CoinLaw",
@@ -48248,7 +48153,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "30ef5411229aa58d": {
    "title": "Dogecoin price on Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
@@ -48267,7 +48172,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "793ff9f042846b52": {
    "title": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026 - TradingView",
@@ -48358,7 +48263,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "8f10836b597ea574": {
    "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
@@ -48861,7 +48766,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "900480c8c6f11c4e": {
    "title": "Dogecoin price on Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -48880,7 +48785,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "ee83444cb1bf13e6": {
    "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - Yahoo Finance",
@@ -48954,7 +48859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "6c41518e9b3e423f": {
    "title": "How Often Has Holding XRP for 3 Years Beaten Holding Bitcoin? - 24/7 Wall St.",
@@ -49551,7 +49456,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "fd27974079ba8c58": {
    "title": "XRP News: CertiK Confirms No One Can Freeze Native XRP, Not Even Ripple - CryptoRank",
@@ -50058,7 +49963,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "cb57c41ac912244b": {
    "title": "Binance Cat (binance-cat.com) Price (BNBCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -50287,7 +50192,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "9512e2dac0cc032d": {
    "title": "Solana Surpasses 32 Billion Non-Vote Transactions in 2026 - Cryptonews.net",
@@ -50402,7 +50307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "886a12c71ee99cf9": {
    "title": "XRP price at Dec 24, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
@@ -50421,7 +50326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "e41d0af35d42a934": {
    "title": "Latest Crypto Video News - CoinDesk",
@@ -50825,7 +50730,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "159945320ba0e6e8": {
    "title": "UK Crypto Users Have Until Dec 31 to Hand Over Their Tax Details - Cryptonews.net",
@@ -50973,7 +50878,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "8c6bcb7a87be7c24": {
    "title": "Buying and Selling Gold from 1 Gram at a Singapore Bank: Asia’s Bonds Are Also Moving to Blockchain - Koin Bülteni",
@@ -51204,7 +51109,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "0aec44e9621c0683": {
    "title": "Dogecoin price on Dec 25, 2026 at 12am EST Prediction Market - Robinhood",
@@ -51223,7 +51128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "7f3dd99e42b88eb8": {
    "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - TradingView",
@@ -51323,7 +51228,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "2a133a472c7ef454": {
    "title": "Umbra Rolls Out Post-Quantum Nimbus Upgrade on Solana - WEEX",
@@ -51632,7 +51537,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "5f503584004a9a32": {
    "title": "XRP price at Dec 25, 2026 at 1am EST Prediction Market - Robinhood",
@@ -52367,7 +52272,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "a2ffe4f8d7393557": {
    "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom. - The Motley Fool",
@@ -52795,6 +52700,202 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "474327f14cc725a8": {
+   "title": "Bitcoin Falls 46.1% in Q4, Its Biggest Quarterly Drop Since Q2 2022 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU1VMVENhUENpeTY4X1VUZkZYN2szMlB4b3ZLb3ZFVzJNUTB4TE0zSDdQOFJ5U0phWHNKWWtHM01MbGJyQTVSa3dKZWp5T0xzYmQ1OXQ0d1VfUV85aUlqS2Zhc3Z4QzF2QnZ6dkdUUHYzdGN6UGMyLU9zTXVhelRqaGRKNDNrRGJkY25tVE9hckRvczBJUldYUDZic1dwLXp5QjYyVzlqM0ZIVkRVNlk0MnVQM3hYOFZwcUt0ejRsU3E1NUdkSnJz?oc=5",
+   "summary": "Bitcoin Falls 46.1% in Q4, Its Biggest Quarterly Drop Since Q2 2022 TradingView",
+   "published": 1798176300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798182100,
+   "id": "474327f14cc725a8",
+   "score": -0.834,
+   "words": [
+    "drop",
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78783396dbcf2eff": {
+   "title": "Remixpoint Buys 5.22 Bitcoin for 40 Million Yen; Smarter Web Holdings Reach 2,120.72 Bitcoin - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV0FzUlZSVVc3ZEh5LWI0QktDOEU0SWlnbXdOQ0szbXdfRktqTkJ2UTdZMjZkc3YwR0diallKLU53NTFBY3JhYVQ2WGlmbEZFeFZMWjczYXhxRGJSQklSWVE0NWVTOERwMjFTcWQ5T2c0VnBsMlo0NE5lZWxURF9obWdKSU56RXRKaV9DaGpDV2RyQXI3ZldnNWpKYTc0V3RLMXhtdDl2MjV5Z3Q3VHFGX0dnaXlpLXRpb0ppNVA1UEU0aGxoMWxtRm5UaE9JRE5FekhaanFFWE5MZXk5djJ4V0FsOHpqTGxSZFE?oc=5",
+   "summary": "Remixpoint Buys 5.22 Bitcoin for 40 Million Yen; Smarter Web Holdings Reach 2,120.72 Bitcoin TradingView",
+   "published": 1798166700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798182100,
+   "id": "78783396dbcf2eff",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ca5da674e5b8b52": {
+   "title": "Dutch Court Sentences Bitcoin Laundering Defendant to 36 Months; 5.48 BTC Moved Nine Days After Release - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcEpud2dsSzVaUWRSSzBwcktOMVNtQThJVnczazl5eDR4cldHTE02b2QyRExNTUVQZGFndkhJVk44WVVlRGNZVVJZUElreFJib2FPTTRFdHpocjA3cDJRM3dmdzF0emZnUmhlWnUtaHZkbE1SVlIyV3duOEZQMkhkNE1uNHJ6YlpNRFpPc1U1dzJWN1p5OExNSWdISENlMWZvTi1WZ1d1amEyYXJzTjB6Tkdsc2pibWtncFZ0R3lkOHJxdHNWSHVfVGdRRXZoVTRPMG1qREptRGNhTmdfWC1lS3dqRm5yLUloaDBZVW9KR2Y4NXdyMHBKOA?oc=5",
+   "summary": "Dutch Court Sentences Bitcoin Laundering Defendant to 36 Months; 5.48 BTC Moved Nine Days After Release TradingView",
+   "published": 1798170300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798182100,
+   "id": "8ca5da674e5b8b52",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19917cb4dada759d": {
+   "title": "Ethereum Execution Client Ethrex Releases Version 35.0.0 With 170 GiB Mainnet Full Node - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZHVIQW1VTzQ5ZmpNOFBHVEtWS2tTcnh5c1ZUczJ0NXR6cHVQS2o3bzdDNWF1NlZTOHFETm9SRC1STWwtZzZfeE1MdkNVRUhZZVhWRlpIaG9IUGF3Mjg2d1hFM0M0SHFCeEJHdk5IUy05eHBsbmlxZjBEM2hybWY5R2RydlpPVFVsZXoycERnazU5eFJYTmxVOTJ0R2tPZlZibEZTNW94eS1CSTFsZGRtckpJcFh4YS15VVFKbFZrQkNta1Q4WTJiYkpZWEJWbWtsSDdfZlR2cTU2NHNmZURzUkhSN3I?oc=5",
+   "summary": "Ethereum Execution Client Ethrex Releases Version 35.0.0 With 170 GiB Mainnet Full Node TradingView",
+   "published": 1798174620,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798182100,
+   "id": "19917cb4dada759d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "74e9e9b55d7cd016": {
+   "title": "Solana to Host Community Call on December 29 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXlUdE9paUJzMGZRTWhuMGw5NG9zNVFjbzJjZjREZ0VCQUJlVm0zTXdveE9VcGgzRGJRMlcyXzQtaDdFZ0JuTm5HWXdOZ043SGFFTHJoZmdHMldvLUNYRGJPOVNLeDNNTnVBYVQwM2pzUXhTWTdva1A5WkNNQjN5UHg3RWtUbktwR2JIekw2NVZKbWtKQU0xU1BBU1IyZXA1aW5uUw?oc=5",
+   "summary": "Solana to Host Community Call on December 29 TradingView",
+   "published": 1798181340,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798182100,
+   "id": "74e9e9b55d7cd016",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8bd76f581d8cc44": {
+   "title": "XRP and Solana Lead 2026 Altcoin ETF Flows as ZEC, HYPE Emerge - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzBfcHl3UTBvUFZMb1llZ2toeDlpcUc3WjFJemdaSjZtNzU3VWloMnlZcDNuMXN1MnBvd1VkQXJlanNXaGZ5NXhlOEFiLUpCRi1XQmY1Wi14TUhESVpOeTlaR0JSbnotY0p0UzU3WW5McmFPeFFMcXcteGYwMm5KSlhNSlZXX1lsREw0ZER3Q0NIQXI1MWZNMHZwbXctaHFFeG9tRFR4RUhOQk9VSUpWLWRGekljTE5VNmJrYzZQZXdiUQ?oc=5",
+   "summary": "XRP and Solana Lead 2026 Altcoin ETF Flows as ZEC, HYPE Emerge TradingView",
+   "published": 1798131718,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798182100,
+   "id": "d8bd76f581d8cc44",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f66282d8b6148176": {
+   "title": "LayerZero Enables Solana Users to Swap USDC for Cross-Chain CC in Raydium Pools - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV184aWZxVXU1Rzc2b1NfZTYtbmNyUmRrZGZNeHluYkFSaGlYZGlsOGhjZkJ5RzJIM2RyZHNFdHJKT3FqY3dUeU5lZjlDcXp0SWtIUXJydWNWb0JlUjNOSnNqMkFSX0FEb3VsaVBwMGZQVEQ3dGMzb25aUnFfdGplZG5ldy1xbUdIeFU5bHRWVHg3Z0tJcFQ1T3hVVXdEOGJvWXN6NTNqakIzNEc1S3IxbFFiUUVwM2pWWDZHNGFxZzhYeUlWeU5sekhSOWEzdjJhY2Jqam9oRWZ4Zw?oc=5",
+   "summary": "LayerZero Enables Solana Users to Swap USDC for Cross-Chain CC in Raydium Pools TradingView",
+   "published": 1798168800,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798182100,
+   "id": "f66282d8b6148176",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8fb2b5136c9a0409": {
+   "title": "Dogecoin price on Dec 24, 2026 at 11pm EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHhZT1BqVk1sbnR0VzdESTY1Z1ZtNmNucXAyRUs0MHBzaDdhTmd0aXdWN3dYaGNNZE1aNXBpTWZkb0V4M1E3UG4wanpON2JYRHkzUl9mTDFMT1VsdUtoekp6c05xbE5ac0o4OWdXeVpFZXJiSkVvQ0FOdlRkalVkSjNDTUxuVDU2cGVSVThrN09TbWhRX2dXbno3NzZnX1pfNU5BNGtiSkQzYzkyTXJBV2hMQkZ2UQ?oc=5",
+   "summary": "Dogecoin price on Dec 24, 2026 at 11pm EST Prediction Market Robinhood",
+   "published": 1798168082,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798182100,
+   "id": "8fb2b5136c9a0409",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 34
+  },
+  "677f71a1211b70fe": {
+   "title": "XRP News: Ripple Liquidity Filing, CertiK Facts and Price Rally - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15VmQxTl9VXzZjc0RoN3FRZTJyQmRSaXFfZkVVZkRjSHVUUjZBMllsclZKUExEU0RpcHNpVEZvX3pCZWhrNS1mcE1KUVNEOUhST2NxeXpkZDBZR2lmYkVhVTYxREM2SGNscXdRbjdWejNURjFvVzlxQjZrTkM?oc=5",
+   "summary": "XRP News: Ripple Liquidity Filing, CertiK Facts and Price Rally CoinGabbar",
+   "published": 1798181400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798182100,
+   "id": "677f71a1211b70fe",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26004a3b5eedeec6": {
+   "title": "U.S. Treasury Finalizes GENIUS Act Rule With State Oversight Standard and 12-Month Safe Harbor - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRzlUNC1xSWlXZDBFZk4zZHNudldackhaUURVR1RTNm9SUUxUM0VTSHRkRTdSdkJyNUtlMUR6ay1EVVZfWGNDeDlOcHBmUG0zRmVSc3Q1SDRxaC0wRVNua2w4ODlMRXh0TFVZNkF6OFByYkQxTnd4aE9POTc0WlFRVm1feG5qMnBGbEpKc0ZUcjV3UW5sQ3lGZ1haTHZGbEVmZ0lGQU0xTU9EOEJpV1FYS1FTUXJ4ci1TNlNtV2E1dWxCemRxZ3l1TGxHdk1ULWYxNzlRa3JIV0xqWjdVZVVlRTdBdHM5My1fVmNlYg?oc=5",
+   "summary": "U.S. Treasury Finalizes GENIUS Act Rule With State Oversight Standard and 12-Month Safe Harbor TradingView",
+   "published": 1798166700,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798182100,
+   "id": "26004a3b5eedeec6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
