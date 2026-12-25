@@ -1,65 +1,5 @@
 {
  "articles": {
-  "8f0726af620e9423": {
-   "title": "USDT Supply Drops $2.55 Billion in 7 Days. Where Did It Go?",
-   "link": "https://bitcoinist.com/tether-usdt-supply-redemption-cost/",
-   "summary": "Buy 100,000 USDT at Tuesday’s closing price and the bill comes to $99,873. Take those tokens directly to the issuer for dollars and an approved customer would get back $99,000 after the standard redemption fee.",
-   "published": 1798032922,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798033275,
-   "id": "8f0726af620e9423",
-   "score": -0.1,
-   "words": [
-    "approved",
-    "drops"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c133b880698ae516": {
-   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-   "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-   "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with the highest inflation rate in four years.",
-   "published": 1798032960,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798033275,
-   "id": "c133b880698ae516",
-   "score": -0.025,
-   "words": [
-    "reserve",
-    "sticky inflation",
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b44d50f50b5d4140": {
-   "title": "BlackRock’s BUIDL and VanEck’s VBILL Among Three Solana Fund Tokens Rated AAA - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0Z5M0lkTUU5eFM4QkN2R0dzblIzNWZUSktJUlpyMC1zODJBUHNIcHZkS3JOaXd1RWpwOU5ZUmhZUllxQ3ZfMXh5ZXhrQ294YnJ1YUo4QjYxUEdKOEJacWwtTEJEOVk3VGpoMng3QndFcjBEVk1kT2lDUjkxZy1jOE4xNXhjajBQNTFjbV80SXNITFp1T1hJX244b2tVbExINUc4?oc=5",
-   "summary": "BlackRock’s BUIDL and VanEck’s VBILL Among Three Solana Fund Tokens Rated AAA FinanceFeeds",
-   "published": 1798032781,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798033275,
-   "id": "b44d50f50b5d4140",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "839f80e01c7e51fd": {
    "title": "US Core Inflation Rises to 3.4% as Monthly Pace Slows",
    "link": "https://thedefiant.io/news/markets/us-core-inflation-rises-to-3-4-as-monthly-pace-slows",
@@ -213,25 +153,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "99b1fc56a4625b43": {
-   "title": "US November Core PCE Prices Rise 0.2% From Prior Month, Pace of Increase Slows - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RR0k4dkZVREJ6MlE5UGNuNHpORTNHSWFwYldSMTRTZDdsQzUtb0cyTkFFR2dESFdoRENHMmZ5SWtSSWs1eC10eFZoRnBYc1JqZWFkeA?oc=5",
-   "summary": "US November Core PCE Prices Rise 0.2% From Prior Month, Pace of Increase Slows bloomingbit",
-   "published": 1798033060,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798033869,
-   "id": "99b1fc56a4625b43",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "408da0684de093ac": {
    "title": "1 XRP to BUILDER - Ripple to Builder Trump Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYZmg2alF0eEFMUmlfUlVOOWVZa25OZndRRlRFVFZwTnp3eW14Q1dSMmFoR0tQdGFOWUxVYnhXZ05MMklrTlhGdzVfYkRDTTdzbWx3MXQ2TFg3Rzg5WFQzeGZyeDZnWkE?oc=5",
@@ -379,27 +300,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "05cdb4ce162c68fd": {
-   "title": "The 'Santa Claus Rally' starts Thursday, but it has a weak record when the Fed is raising rates. What inve - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOb1hjLXNaMmp3TmtUT2xGcTg2Y2VnZlB5YV9OZDh5ZTN5UVdBNTUta0ptWU9OVXZuU1dPc0RrWUx1ZHp6RkVhTHc5dmNScVlYdVZzeUptWkhIa0NiZnF1NGlmNkN3MUJDbWlsTmVFRTNiVUFIOER0TFVFaWFLc0FCMFhsUmV0UXo3Ql9WTElnSVluaFdoS0tITVhCYk1LNi1Ib3lzWDdRUE9PQ0RiTUV4bFhlcndHUWZZdFNJbUxZTnp6OWhZY1U2OVRoRnA4d2hFWHFabTVpRnFzTWtuSHR1Q0Vxc1pwN2NfNHAzOGJ5eFp2LXhUbXBCQi1peXgtQ3R2dk9IQlg5ZFg3QTBSdUFQbXRybFpSZGRpOUY3RTN3TnlLSG94cFNIY0JKUzJhUjQ0cF9n0gG4AkFVX3lxTFBQTnZXMmJoMTFjRDFqQ1RjbEt0cFo5MXpkdUFKdkY4d29helFYb3pld04yS3hEWlNEakhIT0ZCeFdWNFQxUVNONWR1cjcyb2Rac2kyNC1FaUk5V2U4RUM2NTd3c3JiNmZCWk43aGZfeldQZ1BoSjFBeWZ4UFM3UXNpOUE5bk54QjkzS1VJZTNzX29WVi1sZGpxUVhZaFdUSjlHVmtyYzIzeFY5dlJFSzBhcjRyb3FIUjlmcG10LS0xNDhVbDdWZ0VSZXNCNE5aUWxEVWdOWGlRVXJPNExqRXhvSVdMT1ZlVGdsQ2ctY3A5NXBQeThaZW8ydFVmM2tCTDhvRXdNUFRlN1E3SjZsMklsMWhQWEl3V0FXSTFEZ3RTcm5zMnZuUmtrWkM0TEtGekZiX1pMRTlpbA?oc=5",
-   "summary": "The 'Santa Claus Rally' starts Thursday, but it has a weak record when the Fed is raising rates. What inve The Economic Times",
-   "published": 1798032800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798033869,
-   "id": "05cdb4ce162c68fd",
-   "score": 0.782,
-   "words": [
-    "rally",
-    "record",
-    "weak"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3271ebba9712b976": {
    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
    "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
@@ -477,25 +377,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "25ba61709818a233": {
-   "title": "Trump Says the China Chip Bill Could Send Chip Stocks \"Down Very Substantially.\" - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNEk5YjNRNFBQVkk4d3NqZUI3ejdPdHlDVTMyU1VsQ3R1S3BoMmFKeUJ2aE5wMk05VjJVMUg3VnhYSFdsa0pWM19OZ0J0dkp0YjU1TGt0c1hJRW5YT0pNOEFieUtTcmV2VjR5Rlg4ZUlick9vc192bldzVnZRQlJycmdlM2k1eU5tYXFyTThWS29FOU55bnozRzFPWDUtdk1qUTVqSlUxdmhCVUVTcWV6cmNYTWJEOTVlbk1tV3FB?oc=5",
-   "summary": "Trump Says the China Chip Bill Could Send Chip Stocks \"Down Very Substantially.\" 24/7 Wall St.",
-   "published": 1798032780,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798034491,
-   "id": "25ba61709818a233",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "423916cbd520cec4": {
    "title": "Bitcoin ETFs are on track for their first year of net outflows - Yahoo Finance",
@@ -1458,25 +1339,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "6c1bb8eb8a16822b": {
-   "title": "Ethereum Developers Back PQ Orbit, Raising Validator Cap to 8,192 ETH for Quantum Security - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIMGNteFpVdV82RmlsTDlfT1hHbVRxZmF2OVI5d0p6XzAzamxHek43Wm1mb1htUDM3dWFzYTFmbWZlcVQyR3Fnc0dlZzkxbFNBTnVxNXlyQnBJdFJGS0habVJ0Q2o2YUlLQ1ZpUlh1UUhRc0VWRXc?oc=5",
-   "summary": "Ethereum Developers Back PQ Orbit, Raising Validator Cap to 8,192 ETH for Quantum Security BigGo Finance",
-   "published": 1798032900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798037473,
-   "id": "6c1bb8eb8a16822b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "54cde68d21b9c55d": {
    "title": "Cardano Founder Charles Hoskinson Reveals Three Altcoins He Likes for Their Work Against the Quantum Threat! - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91aVdRQllXdnhiRERXcURhVWpFNzNDVVNLaVMzVmJqdWpjeXhkdVM3RWh2Xy1jdXU2VW5ZbGltd0Uzamh0VU9nb1NTdEktOHZrRFByeUhweXk5dw?oc=5",
@@ -1555,23 +1417,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a77d08c4d73f21e8": {
-   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcnJZY29OZ3RxWlVxR0xuc0hLRDNTSHdoalQ1MDBncVpMX01xcHJ2ZzNkZXdXcmJRTDMzanN3b1R3ZXhDY1hYRVlyMXh1NzdtUE13NVNuYldVLU14OWZEZ3RsVEVwc0JiSC1j0gFwQVVfeXFMUEk2bXd4ZC1ibFplZjlXWWZBUmVrbllCR1NFSHhOVlRRMXZjYUg2bWpQbEVxbUVVZGNCNXZVZjN1blZDVmI5a256U0Zaa3RpQmtDTGlnNXpjTjBGX1ZXSm1JbEpOU3Vsc2hxd3RSdVp4YQ?oc=5",
-   "summary": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows CNBC",
-   "published": 1798032819,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798037473,
-   "id": "a77d08c4d73f21e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "af47615a76d27afe": {
    "title": "Prices climbed 3.8% last month, above Federal Reserve's inflation goal - The Standard-Speaker",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN3FUZ3VxOW10UXVUbUQ1SFptc1ByUVZCN0hXckF0ZHcyb2ExUjVPck44ZEo0WHlidXhMYWtCbWd3NjRZYV9jY0R6VXhXUXM3OVdtVVdsYzM1NzRWcGo1VFIzVDg0YkZNTnJxMGw3c2M5WlZISUUyQ09pbzVBOFViZVVZM0s4T19RRUxj?oc=5",
@@ -1640,23 +1485,6 @@
    "words": [
     "warns"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "71c7142177fddd4e": {
-   "title": "Fed's favored inflation gauge remained elevated in November - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFNF93bUNleVRYYTJIeE1uS21nXzJXUUxBNXVjUldlNWtwa2VMSUd3TzJsUU4yb2VLbHB5Smw4ZHM2a3FlNUJ1a2VsT0dKMmV1MW5fX0FmMTd2dHBuQm9CUk1BalI4Ymt2M2N1dVFSZVQzVzBvV2NZQ2dB0gF_QVVfeXFMT2dHUlB1VmxGZm5rcUlCdzVvNjI4Q1NqS25WNVJXdk9UQzZSYURIQXhvY2hIaFNLVkdNVHFVajhrdHFDVFNsWkV1ZFRBNHR1VjRPZWF2VHcwSnNIMGVxRHFrcWFmM0VCR1FDTWJUc0V1YzcyN3VxMGpJazVkS1R4Zw?oc=5",
-   "summary": "Fed's favored inflation gauge remained elevated in November Fox Business",
-   "published": 1798033260,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798037473,
-   "id": "71c7142177fddd4e",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -5551,23 +5379,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "eb0ea2ac806ae264": {
-   "title": "Fed's Favored Inflation Measure Shows Prices Climbed 3.8% Last Month, Above Central Bank's Target - U.S. News & World Report",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYlhhWXdrQ2ZfMDRNTElTMEFEWHVXSDg3a25sNXJYU2t2dWlLUTQxUUpGaE9naEFXdnZLdUZ0YmFsZ1VyTWZuTnJXRnZ5QUlhSWt4dFNsSzR1bzU0b0tJdWZBNTZmWXJTaENMUDV2Wkkxc3FjWWJJcXNQOVlBcENWTmVEMG5UOGdhU0MwdUFhdGhiRUIwdHRmd2ZEbEY1TWhrcTRVOFJ0SGF4YnI2c1MxUWRrdWhIVXFVOU83UnUxUFZ1Umg1OFJmRDM2MFljSDZ1ZU4tVjk4eFA0OHFCMlVTYUxLRmI?oc=5",
-   "summary": "Fed's Favored Inflation Measure Shows Prices Climbed 3.8% Last Month, Above Central Bank's Target U.S. News & World Report",
-   "published": 1798032720,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798045300,
-   "id": "eb0ea2ac806ae264",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 5
@@ -9490,27 +9301,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a9ca7759b1511e2c": {
-   "title": "XRP Falls 19% in a Month as Sellers Keep the Upper Hand on Binance - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXJ2cXdIOS1FR3E3Smg3NWx4d0FqcUlhV09XVlpvekE2YWNsRW91eUpHXzBmTTVsSWxfTzFMSm1vTjBFZTlHMFBvQmQxcHA2Wm1aZk4yd1lyUjd0NUU3RmwtdS1lOGVkRXMzQlpQVFpQVmYteUVpZ2xJT0JBdGlHdWFDS0h5aE1VbHZhaUU0RF8?oc=5",
-   "summary": "XRP Falls 19% in a Month as Sellers Keep the Upper Hand on Binance Moomoo",
-   "published": 1798033258,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798057269,
-   "id": "a9ca7759b1511e2c",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9e8dd21e4dc0353e": {
    "title": "Zelenskyy Signs Ukraine Crypto Law, Setting 23% Tax and New Exchange Rules for 2027 - CryptoNinjas",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd1dTUjVkQ3J5OXdqdnZoOXpFdm1DVkQ0NURnWWVjcVBKOUNkSjdRM2llVjVhQVpYYko5dFc1c0dvXy14UkI1cmJXd1pONlJLZ0t0Q2hOdHdrUURDbHE2cmNDdVFsdXI3aEZ2T3E0S2RDbjFuTElFcHZ3VnNZRnZFYkVSVHdud1ZzVW9qT1RLeVRmTzcxZHZZaG1pYk1LSjdkLTFVS0RGUTV4b1FUYk9pVGZQV1JXRTDSAbcBQVVfeXFMUHdXU1I1ZENyeTl3anZ2aDl6RXZtQ1ZENDVEZ1llY3FQSjlDZEo3UTNpZVY1YUFaWGJKOXRXNXNHb18teFJCNXJiV3daTjZSS2dLdENoTnR3a1FEQ2xxNnJjQ3VRbHVyN2hGdk9xNEtkQ24xbkxJRXB2d1ZzWUZ2RWJFUlR3bndWc1Vvak9US3lUZk83MWR2WWhtaWJNS0o3ZC0xVUtERlE1eG9RVGJPaVRmUFdSV0Uw?oc=5",
@@ -13213,25 +13003,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "7e7c4f6b7c58c160": {
-   "title": "1 MELVIN to SOL - Melvin The Internet to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMd25jcEtDVGphRXZqR2RvZG5JZUtvRFAteHNuV3Bkd0RabEEyZVRNdUppN3l4OTJWR2ZVSk5CVmgzdlFYRHg5R3pTeXNFdzgxLVMwQ2RLSHJ5dEt2NVR0QVdiU0xuZDF6VklwQ21lSQ?oc=5",
-   "summary": "1 MELVIN to SOL - Melvin The Internet to Solana Live Exchange Rate Bleap",
-   "published": 1798032996,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798069272,
-   "id": "7e7c4f6b7c58c160",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "16324e97e34ce40d": {
    "title": "Does Donald Trump Actually Support XRP? - AOL.com",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSEktSE5Hd2J3eFFiZzhsM2loMlREajNERm1feEJpMHBDbTRPRE9aMFlYNkxCc0RlZGpDT0Z4Z1hPekJsZjhBRFpXNk14cG9IQ3l3aHBRSjU0WHlHaV9UeHRMbU4wSFp0N3A4S3Jsd1E2cl9vVVNyZ1JsSjg4ZHZ2QW96V1U?oc=5",
@@ -13596,25 +13367,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "144b30fda246695e": {
-   "title": "Phantom App Referral Code 2027 \"cashback100\" – Understanding SOL Transfers, Fees and Transaction Settings - Steady",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWI1ejBFdlZXOFpqZEJLb2NwZ0xobGNlWUN2djdtTzl0X0x4QVB1cEtJajRGb0NBNkdLQ0t5MGE0QjZTTmZOelVFRUFQdWlaX0FVZGFzcUlGd1hHTjg0UWh5eEpoYUFpX3FMY2xHN0pMWDgyUVQxc2p6RTBCQTJ5MQ?oc=5",
-   "summary": "Phantom App Referral Code 2027 \"cashback100\" – Understanding SOL Transfers, Fees and Transaction Settings Steady",
-   "published": 1798033139,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798071063,
-   "id": "144b30fda246695e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "622376759888b6b1": {
    "title": "Multicoin’s Kyle Samani says Hyperliquid is closer to a centralized exchange than a DEX - Crypto Briefing",
@@ -20115,25 +19867,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "58cae7aa68d8d0b2": {
-   "title": "1 MELVIN to BNB - Melvin The Internet to Binance Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zMWdsWEoxX2RtWnlORjQweDdaRHdyZU1iaC1ENnFBR0l0Mks3TDEyM09nSVBETGx6WVlNVWVlVUVKc3gybTR5VWhZX0F4ZEtiTDJoY3lEY1U3WmJnMEx2a2VCZWxLbUREM0EzcmF3NA?oc=5",
-   "summary": "1 MELVIN to BNB - Melvin The Internet to Binance Coin Live Exchange Rate Bleap",
-   "published": 1798033017,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798103467,
-   "id": "58cae7aa68d8d0b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "e3d5fc8bcfa1ed6d": {
    "title": "Sui Price Prediction: $0.57 holds the pivot as low-volume bounce meets selling pressure - Blockchain News",
@@ -31422,7 +31155,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "3d005faa4e262830": {
    "title": "Crypto: Cardano reaches a historic milestone before 2027 - Cointribune",
@@ -31683,7 +31416,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "22f799fce076532c": {
    "title": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgra - The Economic Times",
@@ -31834,7 +31567,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "7004ef9f810f9531": {
    "title": "Cardano’s Dijkstra upgrade remains targeted for Q1 2027 as a constitutional amendment goes to a community vote. - Pluang",
@@ -32789,7 +32522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "ae5ab99a90e62979": {
    "title": "Convert 1 LTC (Litecoin) to EUR (EUR) - Bybit",
@@ -33685,7 +33418,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "87f234c5eeaacb80": {
    "title": "Crypto: Countdown begins to Cardano’s major 2027 upgrade - WEEX",
@@ -36864,7 +36597,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "7a8cde5ca0f28b3f": {
    "title": "Buy Ethereum in Canada | How to Buy ETH with Credit & Debit Card in Canada - Changelly",
@@ -39365,7 +39098,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "d2aa3368ea22d3e1": {
    "title": "Crypto’s Nightmare Before Christmas: How Much Money Did Hackers Steal in 2026? - CCN.com",
@@ -39487,7 +39220,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "86064f7b2ef6708d": {
    "title": "Token Platform Identity Checks: CAPTCHA Triggers, KYC Tiers, and Residency Rules - FinanceFeeds",
@@ -41522,7 +41255,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "70791ec30fa6a9d1": {
    "title": "XRP/SGD (XRPSGD) Price Today | Quotes & News - Moomoo",
@@ -41634,7 +41367,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "77c0d7086740b46a": {
    "title": "Cardano price on 24 Dec at 7:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -41653,7 +41386,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "a7c643edab5ff7c6": {
    "title": "Cardano price Today at 12:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -41672,7 +41405,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "9cf6e8a67b67ff1d": {
    "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. - Nasdaq",
@@ -43764,7 +43497,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT to USD Price, Chart & Market Data - Binance",
@@ -45085,7 +44818,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "8c8a21aecfe83cb3": {
    "title": "ChatGPT picks 5 cryptocurrencies to buy for start of 2027 - Finbold",
@@ -45352,7 +45085,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "601813f2d5aa7622": {
    "title": "Should Export Curbs Require Action From Nvidia (NVDA) Investors? - Yahoo Finance",
@@ -45504,7 +45237,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "8c84a4357e090d56": {
    "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade - CoinDesk",
@@ -46668,7 +46401,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "010ad16552297475": {
    "title": "STONK (stonkfun.xyz) Price Today | Live STONK Price, Chart & Market Data - Binance",
@@ -48536,7 +48269,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "749e0778658fed38": {
    "title": "1 ADA to U - Cardano to United Stables Live Exchange Rate - Bleap",
@@ -48555,7 +48288,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "f724be6c4bf4c2a0": {
    "title": "1 ADA to OKB - Cardano to OKB Live Exchange Rate - Bleap",
@@ -48574,7 +48307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "f4e498671f5e5a6b": {
    "title": "1 ADA to USDE - Cardano to Ethena USD Live Exchange Rate - Bleap",
@@ -48593,7 +48326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "6440f34423f6f4d0": {
    "title": "1 LINK to QNT - Chainlink to Quant Live Exchange Rate - Bleap",
@@ -48795,7 +48528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "0002091271a7607f": {
    "title": "U.S. spot Solana ETFs saw $4.11 million in Dec. 24 inflows, all directed to Grayscale Solana Trust. - Pluang",
@@ -49992,6 +49725,230 @@
    "crypto": false,
    "big": true,
    "cluster_size": 7
+  },
+  "81af5abef590f088": {
+   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+   "published": 1798205501,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798206065,
+   "id": "81af5abef590f088",
+   "score": -0.848,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8387d0dd38c91953": {
+   "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
+   "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
+   "summary": "At Dec. 24 fee levels, bitcoin would have to rise 98.5% to keep gross dollars per block steady after the next halving if fees stay flat in BTC. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798205413,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798206065,
+   "id": "8387d0dd38c91953",
+   "score": 0.149,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25639d0d8c7dd4b8": {
+   "title": "StonkFun Just Became Solana's Hottest Launchpad: STONK Surges 250% to Prove It - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQmdqb2ZVRkZ6bXhaZTdyTlg1WGdaRFJ2Q2NYOFN2c0d0ejU4RVg5NGlGd2cwOGxjdHo1WU9DRGo3T3RZcmRSY3prcUN3VWhxamVUYjc1Y3FoMnNqd2J5dFdiTXdCUmhYN05pN3htYTNsY0hmT0FEZ09wc0tFai13cFI3aDdfWk9kUDJSQUZqQ3pheHlmX3VCSUcyWVV3X1k2c1I1SlRXbk9fcVFyQ1dBNGJTSXVSR0puXzlIdUVWUGJqbWFzS01fV0ZBZ1U2Q3ZCSnc?oc=5",
+   "summary": "StonkFun Just Became Solana's Hottest Launchpad: STONK Surges 250% to Prove It WEEX",
+   "published": 1798159694,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798206065,
+   "id": "25639d0d8c7dd4b8",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "034bbd834d548e1e": {
+   "title": "Solana conflicting momentum signals challenge near-term trend: weekly analysis - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQkNERFQ3dWxSNkgtamk2OEc1M3psMVVQZFJaVXBtb0UxY01OQUNaVHZVMTlBUWFIR3BiRTUtelN3MkdjeU9hREFZSWFfODlZYzNDTjFiSS1SX3oxdDVtVHdUd2lmWnpGaTlzOFo4cDVJNEUtcUtIZ0pObmtTRjMxMWdFU25Fc1VnMVpOTEpHdERRRVFfelA1aTFZZ2t4SkpnWDhn?oc=5",
+   "summary": "Solana conflicting momentum signals challenge near-term trend: weekly analysis Traders Union",
+   "published": 1798205735,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798206065,
+   "id": "034bbd834d548e1e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "274492334e496fdb": {
+   "title": "Solana gained about 11% in a week, while CoinCo... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONmd0aFNVVUNpYW43QjdVbVIyenIyaUhvYjI4SzYwTFlBTzFDajUtRFhTamN4bkw4a0VOVGZFRjZFam1BczRSZXF0RGVBN3lBQWJucGxseXFrdV9MbVhXLXJvUDltSmZQckdpNUhlMmNUeXpKSV9EbXo2T2V5cHRYdDBfTEg1bjBiQWo0?oc=5",
+   "summary": "Solana gained about 11% in a week, while CoinCo... Pluang",
+   "published": 1798205835,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798206065,
+   "id": "274492334e496fdb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a737d70f8de2e01d": {
+   "title": "How Much XRP Would You Need to Earn $1,000 a Month? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRGVURTU5eW05NEllUXRLOWZwZk44Z1paMkE5Ml9tSjVLelRyRENCMVFWQVV3UEN0Mm5nUWdPWW45X25qcm1SR1NOcjlTRUV5WW44QWhaYmFUaTczZHlGVVNRbTJXT0xUOVA2SW1SUnc0WjdlN2lhQ2FVMnRmZzRxUXhKMW96WXppWDNkdXFkWWg?oc=5",
+   "summary": "How Much XRP Would You Need to Earn $1,000 a Month? CryptoRank",
+   "published": 1798156317,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798206065,
+   "id": "a737d70f8de2e01d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbcec3b05061de37": {
+   "title": "MercadoLibre Tokenized bStocks Price Today | Live MELIB to USD Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YNGlWb242RFpRU1QxU3VDSVA0Qi1PMy0tSnEwaFYySXlCc2R2MjVMdnFONGZzSFZrd1RYeXY1Um81YXFtZEFlSlU1RUY4eC01Q2NObnUtdEpHQmVEUGhtWE5pVGJRNDJsOGJ1Y19YbF80VExr?oc=5",
+   "summary": "MercadoLibre Tokenized bStocks Price Today | Live MELIB to USD Price, Chart & Market Data Binance",
+   "published": 1798161086,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798206065,
+   "id": "cbcec3b05061de37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "97bf3ee2e321db4d": {
+   "title": "Cardano price on 24 Dec at 5:15 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sQ2VQMlBSMmtDRUltTmF0R0lWVXJHcVZ0bDNCTng3a0hCdE83dlFqa04weHVROThyVmRiSWhSb0g5Ni1kVkhQZkxqdTVIcC1PUkNLWkdDQnlKVnBNZ1VlNjlCMVZ5ejUweTJnRzJkZE1sc1BM?oc=5",
+   "summary": "Cardano price on 24 Dec at 5:15 pm ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1798203704,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798206065,
+   "id": "97bf3ee2e321db4d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 13
+  },
+  "a68fd0b75d8f6bdc": {
+   "title": "Litecoin stalls below resistance amid mixed technical signals: weekly analysis - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONG5uWlRaLVBQWE4xdFBBMmFjT1pPeXdZb0xlc0tFZWllN1djX3hLZFp3UHJNRmFiTUUzbGhJei03Y01wMm1yRW0xSzNnb0ZXaWZhV2lFT0l2a3hMRDlGQ0dJeDBCeURiQnhlY3M0YXdUWXd0eFNRSjBnR29ldWd6UmlfLWhqYldfZlNCeUN5RUMwVGdmdm9TR0tMNk01OGtObWc?oc=5",
+   "summary": "Litecoin stalls below resistance amid mixed technical signals: weekly analysis Traders Union",
+   "published": 1798205371,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798206065,
+   "id": "a68fd0b75d8f6bdc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "017d321e457c8228": {
+   "title": "The state is bringing cryptocurrency out of the “shadows”: what the new rules and market conditions will look like - Українські Національні Новини (УНН)",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQzZXQUtGWlhjU3IxbkptQjRJNGMtZnRJOHJ4LUI3eTBUTVgtZldualhRRi1NZWlXUWpSY1ZuSElsNjJYZU8zVXYyZFd2VV9HN09MWTF2Y2NDUUxMODNHTl9tV21TZ001T0x1OU5jWHpISDlTZWNqUVZsRHlzMEx4bkhiUEswVHJNZ1BSU3JXZjR2aEJlUktGNURTUFpUX3JidGkybUJTTlBXeTlaV1N1QTA3amJ1WjRlWEJhTlpDRURwVmhSOHJleUlnZUZMNW_SAc4BQVVfeXFMTURBNkhaOHEtSkw1Tkg5RWhGUVRNUkZrV2stOUhBa2djVjN6dVpHNUVCRm9tRWhpVWZkMWpaeUt5Rm9SNXpTcFB4c2ozSGVIWThkNnp0NVN2eGVCSHRabkRLcEhfblB3Ri14d211bGpCaTRmSjlFcjRPWmhlQTE2NVZqS1Y0WVViVXZIZlJoVWlOMU9DSkYtaFRWakl1dGxNbEQzZnZ5anpSNzBfM1Y0X1l0YUdRczZCUDFxb004UTJxbkE2U3FKbHpjRE8xS2c?oc=5",
+   "summary": "The state is bringing cryptocurrency out of the “shadows”: what the new rules and market conditions will look like Українські Національні Новини (УНН)",
+   "published": 1798205693,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798206065,
+   "id": "017d321e457c8228",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "02006cabfe6da477": {
+   "title": "Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGxVNldraGJZUlluVFJEcDJ1T01PblNpaDk4Z1VVMngtLVZXYmc2bWF4QTMxRVloZ2VsdEhfWEU1QjhVSjBRYW0xVElQWkJyZ0VieEs1WVhqU1JGQ1dRQlB6cVVIdHhXVWV5WDZMR1RjSklDcnZReWJDY0xIYVJYXzBzM05pZw?oc=5",
+   "summary": "Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 CCN.com",
+   "published": 1798204036,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798206065,
+   "id": "02006cabfe6da477",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a1f9fd21a9b74ff0": {
+   "title": "Trump takes aim at the Fed again, calling its rate hikes \"ridiculous\" - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FWOEpaTlNtd0VuTDl5eTFHZ2QtUVRZeGNJeU02UlJQaDNSQjNRcGdhX3RPel80eUZhRDM5Z0pINmh3cDZNcmJIOWdUNFB4V3piSmhzUUQtX2dEdnlMdFVEQnIwbHNnRVlZMTdPTnM2Uk5uUUFkNm5xVUpCMjlXNjN1QXlTYjFfZ2hsNldoUnVRMW9MX2N4SkdoWTgtS1k?oc=5",
+   "summary": "Trump takes aim at the Fed again, calling its rate hikes \"ridiculous\" Cointribune",
+   "published": 1798205100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798206065,
+   "id": "a1f9fd21a9b74ff0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
