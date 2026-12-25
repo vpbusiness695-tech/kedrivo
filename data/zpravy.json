@@ -134,23 +134,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8b3b9b934c2d56a8": {
-   "title": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates ‘Compelling Opportunity’ - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEVqRXpOQ2NSeklfaGJTQ2xWVVdId2pxQjhzYVRieDBLWFRScTZqQ2RRc3llWlRRazgzRlQtRmRhMF9hN3RHU2FLNnBPQnhHbkd1WEFIMzZSLXR2UDB6OEpMd1FmUHFGaW45c3NIM3ZZT09xU0RkYlNETjAyRjNUT3RDUzAxcndyT1lIaVpQNXhTbkVCdUhXXw?oc=5",
-   "summary": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates ‘Compelling Opportunity’ Yahoo Finance",
-   "published": 1798048337,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798050066,
-   "id": "8b3b9b934c2d56a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "82970a3e822af668": {
    "title": "Bitcoin’s rally has a buyer problem - Curzio Research",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CcjFza1lGblQ1MFJyQlZ4YmM3MHlVcGRoaWY5aG1WTmVuRlNZTFZxbFJPeDlLZWp1b0c3VUVzM1BFWmxrLU9oRUlTTkk2eTl6WUVKZnQyYkNid0M2NE5sM2ZHQVRGTEJ1LXI3WjI5aUJNVkRVMkE?oc=5",
@@ -228,27 +211,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "495ce0645d6205d1": {
-   "title": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fajA3dnpHVFVfX1EyNXNJbk5xMmdRWi1URmJWaGU2SkJ3cXZhREw0bVVZRENoWUxFRzE2STJ1cEFjMk5ZQjQ2Z0MxUmY4Ty1MSm15R0Y5anM5MWR2Z0N3SW5YVWtOS2ZEUFhCRG9KdG5QODhELUhlUEtB?oc=5",
-   "summary": "Cardano Sees Fees Surge 75% Despite Declining Trading Volume Kriptofoni",
-   "published": 1798048440,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798050711,
-   "id": "495ce0645d6205d1",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -754,25 +716,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f73f6ff1e1aad3a8": {
-   "title": "From Buying to Spending to Self-Custody: Inside Block’s Bitcoin Ecosystem - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOendzeVhKUW5UNklKZWt4WE1FUnJNNGg4bWtabFhxRlpRa1p1QkVYTm5nN1NIcFo4ZTJOaWpOSTR1TzVydWh6b3VpQkhfMDRkanlwQ0h2VWQ1YzY4Tk42MmJyMHctUXlJdmJKZTZhOU4wNHZuQ0NkbDFGT3k4aW9sN1ozWHBHc3phSmllSnBIbk8zTk40R3BPWE5MbWpNMkdTVndtaExTUEZIOVlrZ04wVmd4enZrdw?oc=5",
-   "summary": "From Buying to Spending to Self-Custody: Inside Block’s Bitcoin Ecosystem Bitcoin News",
-   "published": 1798048508,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798053062,
-   "id": "f73f6ff1e1aad3a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "36304faf54cc605e": {
    "title": "Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX3RUMEtTd0RPUFhuZlBFVjQ3UzRTRDgxeHdNOFlzeUZNVlVJWWJwVVktZ0Z3X2Ffcm5WWFBtaVE0enk1ZFl1aUhtWjd2SjZGMjg4Tm5wb0lJejYtbjl6ZnZiS0lYTi1ZQkFGV3FxX2NMOE5DUVhvRjliR2ttWGx0X0lVNF8yNHVuUkZ5VkgzRWJNbEZNejVQMDc5bEcteGt0TFZlX3c5NEtlSHo5TEZHdWlvaDRrbHZQdGc?oc=5",
@@ -924,44 +867,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "d5a36c3507e5317a": {
-   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZE5ycE10Q2xzbXM1ck1PLUZ3TVpVNm9nMHJyLVRCek5CaVVJdHdXNFUyZ09lbEN3UVItUzJBUEUwZTcwNGNUMHNnbWlBSExFZTMxZnlnNFNZMkNUdHlwVXlnNm9RU0E5YkxSNjZjX2pWLUlaRDV4RVBvd01FQ1lpQnNlX25iNWZ5TmZVNzk1c19yNlU4d2VaR25R0gGfAUFVX3lxTE9MUGk3Ul9Wbi16OW9BMHluY09hVi1kS2dKSnZmaURTTjJJNDU2ZFFYV1U1NmtuRTRRYXhhcWNocUw5QXJMM0YxMXktcEV1RmVlSWZiZE9BZmJIZ1BqWFNNU0dzY2x1MVpPckt4bTJjVXgtVHJPZmN3SUU2WmdLUGlZZGFoYjMwb2FOUWhnakxhUmtWdnJqYlJKeXk5cGdacw?oc=5",
-   "summary": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure Forex Factory",
-   "published": 1798048525,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798053062,
-   "id": "d5a36c3507e5317a",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "63b3e104b037033b": {
-   "title": "How Serious Is Quantum Computing’s Threat to Bitcoin? Anthropic Weighs In - PaymentsJournal",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZVRhWHlYb3dQN0pBMjJVU05QV01wNlNKQmRZSGRZVnhqNk1PRDhvY2RDRXdGeEhETGhrVExXSDZJVW4tM05zbVB1X3JldkE2RWxCbzlJS0xWZkk1VkNyWDVFUXEwU1cxYWREWC1lVmQ0NW9WV3dpenpaclBZR0p6R2NHWGZ4NFJJWXBkWHdOQUdyNXZaQmxaTVczcGtuQ2lYR1R3OUk1UdIBrAFBVV95cUxQVk42T2NyMlhPTU1OOHdsc2N4YmtVZDI4VTNpdFZsMlVDZHlrV1NKSWh2ZU9QSmdNSHFhMWZ5YTNLY2tpblNDZzZwbkR2NWJCZTVxdU9aWmJQbDh3MDZYMXhvX2xhQm9KTzJqdGQyMEJtQW1salR0ZFBfQTZEUzExdVhNS2w3Ukt5bERTMWFRSXFmYXdvMFdLaktSUnI3Z2tiS1BzUzVtV0pzcG1R?oc=5",
-   "summary": "How Serious Is Quantum Computing’s Threat to Bitcoin? Anthropic Weighs In PaymentsJournal",
-   "published": 1798048670,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798053682,
-   "id": "63b3e104b037033b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0bf29b6a306b660c": {
    "title": "Korea's Bitmax exits Bitcoin as $34.4M placement hands Taurus control - Dealroom",
@@ -24797,7 +24702,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "83c570fb424f4977": {
    "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - Kitco",
@@ -35823,7 +35728,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a0a41ba69a1c0a9d": {
    "title": "Bitcoin jumped above $50 000 for the first time in two weeks - Українські Національні Новини (УНН)",
@@ -37032,7 +36937,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "eb08e9eeeb382900": {
    "title": "Analysis: Bitcoin Breaks Above $48,440 Resistance, With Focus on Whether Rebound Can Last - bloomingbit",
@@ -43978,7 +43883,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6272bab34f0d0c46": {
    "title": "Which Funds With Bank Exposure Best Capture Two Fed Rate Hikes? - Yahoo Finance",
@@ -44314,7 +44219,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "550158100ce6e6ae": {
    "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - The Globe and Mail",
@@ -45447,7 +45352,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d6b3c80a5c1c78ed": {
    "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - www.stonex.com",
@@ -46820,6 +46725,195 @@
    "id": "12d15ff40dea031b",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "05ba45619d8f61ff": {
+   "title": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPalpLWDF5Ukg1SVF6S1lnVW1qbUJWV0hrSmhTY2Q2Mk5YcDhtd2ZqYmQ5Z2JFNFJ6R3pHaVVudXItcHp2SU9ydlZYRmh5ekd1dldwNENDMFhJcTZxUENNZEd5MEk4M1V2SFpGWXFyNS1NY1hNbUdwZlFBVmFOTUZoRXdfay1Bd2VNM1U1d0FROFY4cnN0aEdabkRWOXRoNGdWV0s5Z0RINHpaVHF4M054MC1ZaE0zTlVLT2VuLUVfNDg0dm5LeTRGdzNlOA?oc=5",
+   "summary": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? 24/7 Wall St.",
+   "published": 1798221180,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798221578,
+   "id": "05ba45619d8f61ff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "17ea6f63a36d92bf": {
+   "title": "Satoshi’s $51B Bitcoin Fortune Hasn’t Moved in 15 Years — Is That About to Change? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWnJrQ1JCNW13YlM4YzVjcThKcnpEU3RqSS1tM2RmalI0dmMwYlQxdVFOeVBqVTI1Z2txNEJxaVBQM2NyaFBxWFBNOVFWU29Fd2x5bmJFTWNwWnRPTUhSWllCdjRNak90WFV6cmZFd0RpQ1p2M2dYVW94X2RDZGNnU2RvTDhQVmRNQ1hQWWx2aUFTWnlNU3JrQnlLU0hIZw?oc=5",
+   "summary": "Satoshi’s $51B Bitcoin Fortune Hasn’t Moved in 15 Years — Is That About to Change? Yahoo Finance",
+   "published": 1798192937,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798221578,
+   "id": "17ea6f63a36d92bf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d769d624ba43fa05": {
+   "title": "Tokenized Assets Are Moving Beyond Bonds - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUpWMkpSRDVqME9EZkpLamJ0T3VoUWFjcmNNTkhWZGVEUWtmQmxndE94ckJDa1ljUnp2REJoc3FjdVBUYS1NZGZ6WmY5UXBBTnRodVRPUTkwa0lfc3UzR2VhZjR3RWhoTzV0b3czeDluRnZtc044YS1zMUo1OWRSSFh4MFFMNkpf?oc=5",
+   "summary": "Tokenized Assets Are Moving Beyond Bonds CryptoRank",
+   "published": 1798212000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798221578,
+   "id": "d769d624ba43fa05",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "faf1694ec2ca7205": {
+   "title": "Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12MV9jMEZLcXYtZlM0eVIxeHd3aVhUemlURXYxRTdGMGptV0VTdzA3Mi1XaXcyb2lQcF9fdmZLSHZteVh5ZjE3RVNsWGtHUXJnR3doWXQ4QUpvZEcxcWFaQ1ZJcEtVY3VpYi1lVm1HRGtqVkV5OGlXY0o5ZkRhQQ?oc=5",
+   "summary": "Solana Developers Propose a 50% Increase in Transaction Size Kriptofoni",
+   "published": 1798219200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798221578,
+   "id": "faf1694ec2ca7205",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb870d3eb1bbbbf7": {
+   "title": "XRP (XRP) on Flare Tops 150 Million Again After a 22M Rush - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zMUg1SWp3Yl9vdzJKZlVLVW5tNTZHQUJZQV9WZVJfVUZla1BTU0xEN2lzdl9SYTZ5UXoyWWtwekt5NGhocUU2OWllakl6c2QtNW5CYg?oc=5",
+   "summary": "XRP (XRP) on Flare Tops 150 Million Again After a 22M Rush Cryptonews.net",
+   "published": 1798221508,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798221578,
+   "id": "fb870d3eb1bbbbf7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94b26a82f9dfe2aa": {
+   "title": "BTC/USD – Bitcoin Price Today, Live Chart & Market Cap - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jbFY4d1VUNWd3MVFRdXFxVk9jVW1qMDZUZzRWV0QteXlYa1I1LUstRXhETnIya0w0NTA3QnRkM0ZDOHJFcGkyQXRiRXBJekFuaXl3MEpoSzhsYkU?oc=5",
+   "summary": "BTC/USD – Bitcoin Price Today, Live Chart & Market Cap TipRanks",
+   "published": 1798162191,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798221578,
+   "id": "94b26a82f9dfe2aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "217a81a3177c38e8": {
+   "title": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - NewsBTC",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPck9QSy1YQzUyVFlsdTg5bWlSejhDNjNXWGtqU19YaGlQbzJNaTRhcWhIaG05RzV6UnR6a0tWU3FXVUswVEJzZ2VpUjBKNVJELWx5eXJ4bUlwc25fNEtBNjUyMzhxUDcwckNBYTNxVWFJVWlPdzNkenBaWjNOTDFrWEtGN3JDaXhz0gGOAUFVX3lxTE44UmxpLXF5cXAyUHZTdktSN1B2Rm0yQ3ZSSGZabDFmRU8zYzMwM213ZnZsSUI5YlhLTF9ETEhrUmR1SnZvLWhPeFVCZzlXNnlZS3NFU1N2MlZJZF8yb3hHU1N3c0dRZXRNYm5RQ1JMS1psTzN0MjNwMi1fYmtaTlJZeUNGRnN1NjYxUVFLWHc?oc=5",
+   "summary": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes NewsBTC",
+   "published": 1798188751,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798221578,
+   "id": "217a81a3177c38e8",
+   "score": -0.929,
+   "words": [
+    "liquidations",
+    "loses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "dcbad6f199babd09": {
+   "title": "Chainlink Secures Key Partnerships with Aave, Polymarket - Coinfomania",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOTdWcG42S3o2SDFuVGl6YWhlSFZ0b0NsWUw2Q1JXd3Nrdm9EWmVaekdaSlFORWh0ODJwTVRFZG9IMXZlLWFXM1pMLTNpSjNQeTJXSGh6RzBiLVRyODRLSTkzZFRFQ1I2MTB1SENHZkFWUXU2SzdkckMwY1hHaTBfTDlGTEhJN1E?oc=5",
+   "summary": "Chainlink Secures Key Partnerships with Aave, Polymarket Coinfomania",
+   "published": 1798219068,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798221578,
+   "id": "dcbad6f199babd09",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4357b0bdd1bdd02b": {
+   "title": "UK crypto exchanges need customers’ tax details by December 31 under HMRC rules - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaXlrdjNpdjZnU1Awa28xMG05SGVPalVnLUlxcjJ1NnlNZ1Jjdno2Rmx3R2xJSEpldUI0MjZ6NTFCQlRxRXlyNjJyNmpEVk84dk9Zajk3MmtNeDlRbk82ZjBhUHRjQWVwYUliVVJNOWpfYklFd01zQVpydDR3aDFGWGdUa2lHRURvQlY2aTFjbnR0bUpkY1NGeV93N3ZjekR0UmVFdGN2bnA0LUNBV2tJVGtDSmpfdDhGaktwQUVUTlBoWno4VVBhd1dpdnpsWnRHMnFXMlJR?oc=5",
+   "summary": "UK crypto exchanges need customers’ tax details by December 31 under HMRC rules TradingView",
+   "published": 1798215231,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798221578,
+   "id": "4357b0bdd1bdd02b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20aa439f36353b61": {
+   "title": "What awaits Kevin Warsh and the Federal Reserve in 2027 - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVl9XT3pFb05GbDVBQW0wbGRIVnZMMjlUdE92cU1mRHdFVngwWHdtLUNRVldtUUYwZzIwSEEtUUhabGU2dlJjSUs3YllWMnV0X2MyeTlCTWE4bU54M09HNHJjZEVVN09DY3g2SU5rekdUSWh1bjZOVVFxTkd3VTBuZmhhaDJILVYxVGxxQVBn?oc=5",
+   "summary": "What awaits Kevin Warsh and the Federal Reserve in 2027 Invezz",
+   "published": 1798172917,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798221578,
+   "id": "20aa439f36353b61",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
