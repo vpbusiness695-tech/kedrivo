@@ -43,8 +43,10 @@
    "direction": "long",
    "since": 1798234279,
    "until": 1798241479,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798236000,
+   "confirm_price": 1587.75
   },
   "LINK-long": {
    "coin": "LINK",
