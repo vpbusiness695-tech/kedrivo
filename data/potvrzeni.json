@@ -41,17 +41,10 @@
   "ETH-long": {
    "coin": "ETH",
    "direction": "long",
-   "since": 1798222872,
-   "until": 1798230072,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     119
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798234279,
+   "until": 1798241479,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
@@ -76,12 +69,10 @@
   "BTC-long": {
    "coin": "BTC",
    "direction": "long",
-   "since": 1798201269,
-   "until": 1798208469,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798234279,
+   "until": 1798241479,
+   "status": null,
+   "trades": []
   },
   "SOL-long": {
    "coin": "SOL",
