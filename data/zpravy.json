@@ -1,26 +1,5 @@
 {
  "articles": {
-  "82970a3e822af668": {
-   "title": "Bitcoin’s rally has a buyer problem - Curzio Research",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CcjFza1lGblQ1MFJyQlZ4YmM3MHlVcGRoaWY5aG1WTmVuRlNZTFZxbFJPeDlLZWp1b0c3VUVzM1BFWmxrLU9oRUlTTkk2eTl6WUVKZnQyYkNid0M2NE5sM2ZHQVRGTEJ1LXI3WjI5aUJNVkRVMkE?oc=5",
-   "summary": "Bitcoin’s rally has a buyer problem Curzio Research",
-   "published": 1798050314,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798050711,
-   "id": "82970a3e822af668",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ecc8c4fc2835f253": {
    "title": "TRON Loses 1.9 Billion USDT and Still Collects $4.3 Million in Fees",
    "link": "https://bitcoinist.com/tron-trx-price-usdt-network-fees/",
@@ -120,27 +99,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e7c1b7cb0408a737": {
-   "title": "Morgan Stanley flags a hurdle in Bitcoin’s race to upgrade its security - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOUlLa29vaWkyYXQxRm94cTR4ZEJ5QnFhSFlaSXNWUHRQTUlfVnBUV3UyMHNGX1A5amV5OFM0QW1WVS16TGphbGpVNzJfc09vMmVPV1ZEd0U2cDBPR1FYOTkta1RPR1ZWellF?oc=5",
-   "summary": "Morgan Stanley flags a hurdle in Bitcoin’s race to upgrade its security Crypto News",
-   "published": 1798050309,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798051884,
-   "id": "e7c1b7cb0408a737",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7a61dcd8b749fcb6": {
    "title": "SpaceX, IBD Stock Of The Day, Stock Pops 5% After Double Catch, Nvidia Report - Investor's Business Daily",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmkzOEpJNHRTdWVGdTZDd1FYWXF2ZkdsTUpqbmp5Mjl1MDE0MGxZZjJBOS1LWWdWLXJhUDBYbngwWHNVbmhBUzV2VTlYS1ZhVE9YXzQ1Rkd5Z2dZdG4tRUpwQ1gtX0NZTFRJUEdwRXhWOERTdFd2WGRtYS0xeHFLOG5vcXhQeFM4a1hmdlQ2anFQVWJiUFBWWkJQR293ZUlZVnNHaWlLV1RmM3FPeU9jaG1sS3lWZkE0bFRXVXZsbEU?oc=5",
@@ -212,23 +170,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fdaf1dc32fd4ffe8": {
-   "title": "CIO's Steven Wieting on Fed rate hikes: By first half of 2027 rates will likely be raised 100 bps - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeGM3T1hGak5FRmE0bHJiUDA4eUFSZk5DMzNpbWZIcFpXQWhTejdfV0VXcFgzWlB3SS1pTDZnTlR4TnlSaGgwaW04dU9LYThEQi01TEhUVmg1ZDRlbzA3R1RQeUpZRWFjRWJoaGt3WEFoWmFRY1ZFUzhSVEdpMWthNklTOVo1NTBlNGItSmhTcEUwVHl4LVhHTmc1a0g4RjVoSTYwdm1DeXhRUHJDM3NmT3dzNno3cVp1V3RqckFIV0ZRYVdJbXcwaWZ2dkt6bkFKNmROWg?oc=5",
-   "summary": "CIO's Steven Wieting on Fed rate hikes: By first half of 2027 rates will likely be raised 100 bps CNBC",
-   "published": 1798050288,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798051884,
-   "id": "fdaf1dc32fd4ffe8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -29119,7 +29060,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "655e23aed57a806b": {
    "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
@@ -31340,7 +31281,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "22219d05fed97341": {
    "title": "Bitcoin ETFs Reverse Course With Fresh Inflows: Is BTC Finally Finding Support? - CryptoRank",
@@ -35777,7 +35718,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "72be44e062ec975a": {
    "title": "Dogecoin price Today at 3:15 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -36421,7 +36362,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8d853c2d9643e0e1": {
    "title": "Cardano Seeks Vote on Governance Rule Changes Ahead of Dijkstra Upgrade - bloomingbit",
@@ -37252,7 +37193,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ed6a819476fa2514": {
    "title": "1 BURNBALL to BNB - Burnball to Binance Coin Live Exchange Rate - Bleap",
@@ -37288,7 +37229,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2b14c8f5ba1b2bbd": {
    "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power - Yahoo Finance",
@@ -37379,7 +37320,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "010ad16552297475": {
    "title": "STONK (stonkfun.xyz) Price Today | Live STONK Price, Chart & Market Data - Binance",
@@ -40837,7 +40778,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "97bf3ee2e321db4d": {
    "title": "Cardano price on 24 Dec at 5:15 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -41548,7 +41489,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "677c5c637e983713": {
    "title": "Naira Appreciates to N1,397/$1 in Christmas Eve Trading - Business Post Nigeria",
@@ -42610,7 +42551,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c84486112be70c1a": {
    "title": "Bitcoin Surges 5% on Christmas, Nears $50,000 Mark Again After Half a Month - NewsBreak: Local News & Alerts",
@@ -43174,7 +43115,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3067790bb4d0df73": {
    "title": "Dogecoin Price Forecast: DOGE ticks up as long traders add positions - www.tmgm.com",
@@ -46293,7 +46234,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "12d15ff40dea031b": {
    "title": "3 Stocks That Could Benefit From U.S. Interest Rate Volatility - Yahoo Finance",
@@ -46851,6 +46792,63 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "561de8e17b58a128": {
+   "title": "David Hoffman Sees $2.5–$3 Trillion Crypto Market in 2027 — If Bitcoin Avoids a Satoshi Coins Fight - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBScEpvd1o2NGc0X2dFS2xQek9MYnJyRTRhZjN4bVMxYVdNMDV4VHZ5d1R0QmdmNFR3bE4wWWZiS2d1WkRyT3d1TzV3Tm1vanZTTHZTU21WTlFtdnc?oc=5",
+   "summary": "David Hoffman Sees $2.5–$3 Trillion Crypto Market in 2027 — If Bitcoin Avoids a Satoshi Coins Fight BigGo Finance",
+   "published": 1798200480,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798223487,
+   "id": "561de8e17b58a128",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b03b6368cd2395e9": {
+   "title": "El Salvador Bitcoin reserve hits 7,875 BTC despite IMF deal - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaUXZmUGdUMVhQQzVzR2N4aTJxVGc1aC1CUWFtLVphQTNfUDI2aExLZ1JxZWJCQkxYbDJUV3MwbzVaaDlvemxXekt3WDYxYnFjV3NHQTY0UG85VnNNcHFoNzFBVnlNdng5ejVnalEwNmY1c2JY?oc=5",
+   "summary": "El Salvador Bitcoin reserve hits 7,875 BTC despite IMF deal CryptoTicker.io",
+   "published": 1798222397,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798223487,
+   "id": "b03b6368cd2395e9",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "15d06a0d327e09e5": {
+   "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tcDJCeWJqMVA4Vm1nTHpPWThraURKY2xUNWt6SVprRm51Uk1COGhBNlBHdUhRZVM1VjlpZGY2RHc5UVpHUTdZN2xPa1E5aV9ObG9YYnFabG95N0lQZUhzTVBjQ3Axb0loRDl3SWdMMjJXaWNsZUE?oc=5",
+   "summary": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia Nasdaq",
+   "published": 1798221780,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798223487,
+   "id": "15d06a0d327e09e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
