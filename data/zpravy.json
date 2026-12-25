@@ -19,46 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cf459cb1fc72caeb": {
-   "title": "Claude’s Crypto Notes Send Bitcoin Past $48,000 - www.trendingtopics.eu",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EWnBiY01KcWN1eC1Hb196VGpRd3F5UnJaaWpoNVV2VGVlVklxakF5U0dfVmJrZm0wNjlvRnBDSVFaemxyT0NBay14YnNBaVBtZW01Z2J6UGV6ZVlabG5lTVFqUUNIM2xsN0g3S3Z5SVkzOEFuUXBLWEE2dVE?oc=5",
-   "summary": "Claude’s Crypto Notes Send Bitcoin Past $48,000 www.trendingtopics.eu",
-   "published": 1797994466,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797995469,
-   "id": "cf459cb1fc72caeb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09d1ae3de3eb689b": {
-   "title": "Peter Schiff Says Strategy Should Sell Its Bitcoin And Become An ETF To 'Avoid Bankruptcy' – Saylor Is Buying Back Preferred Shares - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUWZuSUJfeDBQeWR0WjdweWEzemM1NUF0Sl81NWtMQXFEdjMzLUlmaHFEWmRVUWJGZFc4UENqWGpKdVF2bDJ6OG5lY2lDbHVweFpTdXlhQVFIRnoxRzhXcXBlcUlaSFJrQTlfT0lRLW5wNkRMSWhtaEhJeDJEcVhsa0JERUFZVkkzTXRTcWlfOWtpMjZkYnFlRm9Ua1l4YnpQOVNJR2RLdjVnRWZ6ZE1UbjU0NHFFNXlkVnptVzR6MkZCWC01bXNsVlJYWFFXcGtGeS15RUIyTXgxaXlXalpPVVptb2RqeXBQd3RkRWZuaWQzajdCT3YwbzM4ZThVZDQ5RUlHdEVfTE52cFlmaHRsbm5IX1VlNjA?oc=5",
-   "summary": "Peter Schiff Says Strategy Should Sell Its Bitcoin And Become An ETF To 'Avoid Bankruptcy' – Saylor Is Buying Back Preferred Shares TradingView",
-   "published": 1797994620,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797995469,
-   "id": "09d1ae3de3eb689b",
-   "score": -0.954,
-   "words": [
-    "bankruptcy"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "8d470607476c019a": {
    "title": "XRP price at Dec 22, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnR0cGJUa29oZUpmSUs0SU5lckIweVJwLWFJMVhTVTMwYkR4dE52d2tDZkRZbkNkbHlYNndFQ0ZXTEt5S0ljUGdramk2M1Uta0swQjlVLXlscUlhZmNadmtoQ0tYbWRMTVJFcWttTVEyYWRHTFpUUWNabDVaZ0FaVFE5Y3NOc3cwMlZ6V1dNTHU1N1BkWXJrcFJ3MmZlZFBxOGVxbWx5X0VJX1g0cHFV?oc=5",
@@ -96,65 +56,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 24
-  },
-  "941e416ba8a7f39e": {
-   "title": "Dogecoin price prediction — 6% weekly rally, but is a bull trap ahead? - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTRIQV84YkxmNlVwNlRDNEw0clZMejEzR0R6amNqZEdscjY5MGtnUVY3V0Y5TlZyRXc4V2tkZ2dxU0UtNmdQN0N0YjNsZlZmQ3NkVjdEZ3dnbHUyeGtMUVpOdlhuamZicUpkaVdFRHFodUJ6TVRUQjBYT3FHNVlmS0J2UkowS0R1cHpPNm95eG8tdw?oc=5",
-   "summary": "Dogecoin price prediction — 6% weekly rally, but is a bull trap ahead? AMBCrypto",
-   "published": 1797994819,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1797995469,
-   "id": "941e416ba8a7f39e",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ea8ae9d0baef15e8": {
-   "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong]. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOWkIzRC1LTlNybDJDd3NraWUxVDlvaUliRE5wSDJ3U21rcVhzMkRKeGJVWG1PdGlJSnFZeGJ4S2FHWkhoLXdGMXFuV21rUnFsbDlwRWtOUzhTRnZ6SHoyOTlYZHYteExFOGdKRU8wME1lN1gyc2w4eVdWSjBxU1huOE0teTcxaFA3NV9BZWVieElUemxHYlBmTW9BdGJFektQWUV2NWVfR19sXzhXUlJDSTQxaHNaTXRLR0p6VHhsYmQxQlhMRHh0alJBYUNWT25HcF8zaG1RYTJURGdjVWtnRzdpRVRhOW9FejlFUnhJLVpGeHkybGVWMXM2ZUJIdXAzZW5veWRrS1EzTDh2TkxPOF9aWjBvUQ?oc=5",
-   "summary": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong]. The Globe and Mail",
-   "published": 1797994636,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797996066,
-   "id": "ea8ae9d0baef15e8",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c5c2d13e10e6b2fa": {
-   "title": "Bringing Stablecoins to Everyday Payments, MoonPay Announces Visa Card Issuance Service for Businesses - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOE0xSlpEWTVlUEEwRjJSeW1JaTJsUVFwTUp0NFFHVWlZbHV2MUJfaUk1SWRuYnJxdEZ5Zlh0RDJIenptLWszNWpqMmRzSFJwWVNya050MVZEd2FoUVRMbzEtaUlSVmtfcGtvdFZMRnd1SDg0SzhCREdYalRkOEZfaHlDRWRYUGNDQWtKd1pMVkRtNkJDd2E4cW5JTEJGWnZiQW8wQnNCR3VfVF9QQTBxcEs2dDBXTmlieGZBUEpzUktJdjFIVFJ2Um9TUUtvNGZxdjlWOU1DbGlEaHFXNEs5RUJpUl9WS3QwSDRmOVRHUzM?oc=5",
-   "summary": "Bringing Stablecoins to Everyday Payments, MoonPay Announces Visa Card Issuance Service for Businesses WEEX",
-   "published": 1797994703,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797996066,
-   "id": "c5c2d13e10e6b2fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "de58d60ffb2b7a63": {
    "title": "Anthropic Publishes Notes on Bitcoin’s Potential Cryptography Upgrade and Zcash Praise - Gizmodo",
@@ -199,27 +100,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8a7b3b8e3ff9a9b1": {
-   "title": "Peter Schiff Says Strategy Should Sell Its Bitcoin And Become An ETF To 'Avoid Bankruptcy' – Saylor Is Buying Back Preferred Shares - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYV9ERWQzX1RoXzBpZDA0XzNZeDNuRlpXcll3NkRRaUkyanR5aE0zQl9QbkZETzdpYjBYQjhTekRtNzFVVXZNS0xqdDNYMWlXM0JoWVItbERUMWdEOFc3VEYzNlhfMjRXeU1heGp6Tlp2TDlNTUN0S2JtaFhvdl9xNXNNaDRyYkZ0TjVzWnFTSUEyX1J2c2U3SUhyNkc?oc=5",
-   "summary": "Peter Schiff Says Strategy Should Sell Its Bitcoin And Become An ETF To 'Avoid Bankruptcy' – Saylor Is Buying Back Preferred Shares Yahoo Finance",
-   "published": 1797994620,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1797997268,
-   "id": "8a7b3b8e3ff9a9b1",
-   "score": -0.954,
-   "words": [
-    "bankruptcy"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "c29ca918848e3162": {
    "title": "Gold Price Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation data - FXStreet",
@@ -519,25 +399,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b1a409dbde1e544b": {
-   "title": "Nvidia Stock (NVDA) Falls 4.6% After Chip Export Bill Vote (Dec 22) - Gotrade",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXVVM3hXVDloWk9TdjBaaXowTlVxbm9VbW51eXJnZzFDWF9BcVBuUVFlVnJQVnB3OUt4YnZMeXFFOXpnV1JrZ0hCeks3Z0I0b29yYmNfM0MycnNweGRZenpKcGZxdVVkXzZiT3FYS3g4dXN6SEppekZfT05CSTdOQg?oc=5",
-   "summary": "Nvidia Stock (NVDA) Falls 4.6% After Chip Export Bill Vote (Dec 22) Gotrade",
-   "published": 1797994800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1797999605,
-   "id": "b1a409dbde1e544b",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -36050,7 +35911,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "cc8693ebcbdc03cf": {
    "title": "1 ETH to XMAS RAVE - Ethereum to Trump's Party Live Exchange Rate - Bleap",
@@ -41844,7 +41705,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "41a4d1e47574a91f": {
    "title": "ETH price range on Dec 24, 2026 at 8am EST Crypto Prediction Market - Robinhood",
@@ -42715,7 +42576,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "09806c3bbf611185": {
    "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
@@ -49828,7 +49689,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "71712c71fbacd712": {
    "title": "Bitcoin Rallies as US-China Trade Truce Boosts Markets - Briefs Finance",
@@ -51200,7 +51061,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "86a6cad3738598d0": {
    "title": "XRP ETF Price Forecast — XRP ($9.13), XRPR, XRPI $9.98 Upside Target on 6% Jump and $0.81 Token - TradingNEWS",
@@ -54427,6 +54288,65 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "21cb4ef7da4dc431": {
+   "title": "Is 0.1 Bitcoin Enough? Here’s What a Tenth of BTC Could Be Worth in 2030 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQW1SVEtqZXQxc0J5UWpSTW9jT1hfb0o2XzJsSFI5cjFUbDVrV2t0SlhGRlIzdkh4UndXWWRxdTlXUERycVY0TXVveVA1dnlyRlZuMl84bDI1N1dhX0xiMFJ5ZHNMQXZhQmZLcWRXRDdaSFI2N2dtSkExVEhydDBURVo0dVpuVjFBeUVOREEwd2NHSTA?oc=5",
+   "summary": "Is 0.1 Bitcoin Enough? Here’s What a Tenth of BTC Could Be Worth in 2030 Yahoo Finance",
+   "published": 1798144637,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798167701,
+   "id": "21cb4ef7da4dc431",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f754b0b63d6cf7d9": {
+   "title": "Ethereum Izar Upgrade Advances With PQ Orbit Quantum Safe Consensus Plan for ETH Blockchain Network - Crowdfund Insider",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORzVJR25xOHhnM004bFVHZjBKbFZreGgweHRnTzU1X1pqVzAwaWhoUThrTFlZdXhWeWZlOWVwRE1MakpPVDZtNFIxYzl0bUJna0hFaW5tcGtVa1dIcm8xSDBhM2ZCOE5uc0tubGRldkJwTmxhRVVucmc2elU1bUhIVnhfbU55ajJRbkp3VExtMEhtNEFXdVR5TnlTUm9oVXpxb2NKcEx4ZXJqRWQ4dktFdlJfX056VTZSYTlOaHZrTDhFNVdWXzVDQ1Q4SUZRU0w5YUxzNzNOclk5YlIyeWZUQmZn?oc=5",
+   "summary": "Ethereum Izar Upgrade Advances With PQ Orbit Quantum Safe Consensus Plan for ETH Blockchain Network Crowdfund Insider",
+   "published": 1798167377,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798167701,
+   "id": "f754b0b63d6cf7d9",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "05c5320763c4f300": {
+   "title": "Vitalik Buterin Puts Failed 2018 'Ethereum Killer' EOS Back on Crypto's Radar - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ieFFwSk5uVldlNFFvVjJGWW93NlVpckNfcTk3UENKUWlUVlFHM3MwbFBWOEd3TUlrakd2WTdLRkNhZ1ljbm45MHdIV2hIWjhUenA1aXFGNmxSZw?oc=5",
+   "summary": "Vitalik Buterin Puts Failed 2018 'Ethereum Killer' EOS Back on Crypto's Radar Cryptonews.net",
+   "published": 1798132079,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798167701,
+   "id": "05c5320763c4f300",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
