@@ -33,16 +33,20 @@
    "direction": "long",
    "since": 1798177269,
    "until": 1798184469,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ETH-long": {
    "coin": "ETH",
    "direction": "long",
    "since": 1798180279,
    "until": 1798187479,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798185600,
+   "confirm_price": 1577.51
   },
   "LINK-long": {
    "coin": "LINK",
@@ -51,16 +55,6 @@
    "until": 1798188068,
    "status": null,
    "trades": []
-  },
-  "AVAX-short": {
-   "coin": "AVAX",
-   "direction": "short",
-   "since": 1797926492,
-   "until": 1797933692,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
   },
   "DOGE-short": {
    "coin": "DOGE",
@@ -75,20 +69,20 @@
   "BNB-long": {
    "coin": "BNB",
    "direction": "long",
-   "since": 1798174272,
-   "until": 1798181472,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798185703,
+   "until": 1798192903,
+   "status": null,
+   "trades": []
   },
   "BTC-long": {
    "coin": "BTC",
    "direction": "long",
    "since": 1798178489,
    "until": 1798185689,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798185600,
+   "confirm_price": 49836.1
   },
   "SOL-long": {
    "coin": "SOL",
@@ -151,8 +145,10 @@
    "direction": "long",
    "since": 1798175462,
    "until": 1798182662,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-short": {
    "coin": "BNB",
