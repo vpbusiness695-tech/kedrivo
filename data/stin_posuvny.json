@@ -1,6 +1,121 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 214,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.9,
+   "sl": 5.951401992531743,
+   "sl_initial": 5.951401992531743,
+   "tp1": 5.822897011202387,
+   "tp2": 5.797196014936516,
+   "tp": 5.797196014936516,
+   "qty": 662.226829484431,
+   "qty_open": 662.226829484431,
+   "risk_usd": 39.53,
+   "notional": 3907.14,
+   "entry_ts": 1798224666,
+   "checked": 1798224666,
+   "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,900 $ pod 50h průměrem 5,962 $; RSI 14: 37",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.73,
+   "last_price": 5.9,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+   "fees": 1.953569,
+   "slippage": 0.781428,
+   "funding": 0.0,
+   "funding_ts": 1798224666,
+   "trailing": true,
+   "atr": 0.034267995021161665,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 39.53,
+   "orig": "papir:118"
+  },
+  {
+   "id": 215,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1575.04,
+   "sl": 1558.7471464372898,
+   "sl_initial": 1558.7471464372898,
+   "tp1": 1599.4792803440653,
+   "tp2": 1607.6257071254204,
+   "tp": 1607.6257071254204,
+   "qty": 1.2843494171842342,
+   "qty_open": 1.2843494171842342,
+   "risk_usd": 23.74,
+   "notional": 2022.9,
+   "entry_ts": 1798224666,
+   "checked": 1798224666,
+   "reason": "„Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - “; sentiment ETH +0,43 (29 zpráv za 24 h); trend: cena 1 575 $ nad 50h průměrem 1 572 $; RSI 14: 46",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.42,
+   "last_price": 1575.04,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - Traders Union",
+   "fees": 1.011451,
+   "slippage": 0.40458,
+   "funding": 0.0,
+   "funding_ts": 1798224666,
+   "trailing": true,
+   "atr": 10.861902375140106,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.1 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 23.74,
+   "orig": "papir:119"
+  }
+ ],
  "closed": [
   {
    "id": 1,
@@ -15381,14 +15496,14 @@
   ],
   [
    1798221070,
-   1768.24
+   1764.09
   ]
  ],
- "next_id": 214,
+ "next_id": 216,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798224070,
-  1768.24
+  1798224666,
+  1764.09
  ]
 }

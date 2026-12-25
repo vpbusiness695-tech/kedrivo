@@ -239,6 +239,22 @@
    "direction": "long",
    "ts": 1798136440,
    "trade_id": 117
+  },
+  {
+   "key": "prediction can xrp recover its 2026 losses in 2027",
+   "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+   "coin": "AVAX",
+   "direction": "short",
+   "ts": 1798224666,
+   "trade_id": 118
+  },
+  {
+   "key": "ethereum price forecast consolidation points to possible bullish breakout above 1 663",
+   "title": "Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - Traders Union",
+   "coin": "ETH",
+   "direction": "long",
+   "ts": 1798224666,
+   "trade_id": 119
   }
  ],
  "moje": []
