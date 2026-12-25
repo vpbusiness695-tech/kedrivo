@@ -1,43 +1,5 @@
 {
  "articles": {
-  "69e8dc48cb3ad259": {
-   "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-   "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-   "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-   "published": 1798011107,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798011673,
-   "id": "69e8dc48cb3ad259",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e9727f7f9e7bcb7e": {
-   "title": "Ethereum Perpetuals Dominate Binance With 92% of Trading Volume",
-   "link": "https://bitcoinist.com/ethereum-perpetuals-binance-spot-volume/",
-   "summary": "Spot trading made up just 7.8% of the two ETH markets on Binance. Short sellers helped fuel buying across exchanges, but new positions grew too.",
-   "published": 1798011407,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798011673,
-   "id": "e9727f7f9e7bcb7e",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6f91af7ad163f30b": {
    "title": "Bybit Expands Flexible Crypto Deposit Products, With Tether Yield Up to 10.22% - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OODhJTlIwWHZGWXZUYlZNNUpjR0VEWnFjRGFZZVRzeF9MdTZHMnZSalVacEFGTFJ3NmcxanBxaXBhdUxsX0FjZFJwTnhCS1ZzMDZ3OQ?oc=5",
@@ -52,25 +14,6 @@
     "up"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5ac043866e32084a": {
-   "title": "Litecoin (LTC) Price Prediction: $41.76 holds above $40.67 support as futures flow stays cautious - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlRyY1NYbTJoeVBsQ1VPVFV3SkxicHFDRzN4aDRnelFYQllUNWpSTGpxOHhlY1l6U0NmeUFlVUx3eVJTYzFHNzlFb2ozQUZTOTdkOWx2MTJXOUd4alIzR0RBTDhyaWtwMnprOXVPY0ljNmhudjBOVWdoWXJBN0FwS0ZBZERuX1MzanhodkV2RW9WT3ZqWGc?oc=5",
-   "summary": "Litecoin (LTC) Price Prediction: $41.76 holds above $40.67 support as futures flow stays cautious Blockchain News",
-   "published": 1798011180,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798012272,
-   "id": "5ac043866e32084a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -190,28 +133,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "982c50ce224371d4": {
-   "title": "ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short Squeeze Drives Rebound - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1RSQkg4T2pqMTlUMWpsUnF4NVV6WkJ1OEE5YkpFbjUtb3NxYkhtM2FGSzRfVG1qaDBtRXgwTkpTbGJ5LVZvcXlwTWJUNDJNdmxMNU5IYTVubzNRUkRRYU84WEtwMFlMRURxdG9VM216M0RmTVJsY2NtRXdKc3lRT0pOaXVOZjlwc3VFN3lKVkc4UFN5NmZtYmpqLUhoamM?oc=5",
-   "summary": "ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitcoin Short Squeeze Drives Rebound Moomoo",
-   "published": 1798011436,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798013465,
-   "id": "982c50ce224371d4",
-   "score": 0.874,
-   "words": [
-    "gains",
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "61aec622e7cf02d4": {
@@ -630,23 +551,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ab1ad68660f136e2": {
-   "title": "Nvidia Co-Designed a 72-GPU Server for SpaceX Satellites. Here’s What That Means for the Chipmaker's Investors. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1YybnNzRDA4WVE0X2V5YlZtMm1xTTZoX1IzcGRyRTZKU05SMG5EQ1B4Z2tvU1ZyWUhHWmt3THA3aUV2aE41dkhoRmFGd3llczdsbXN0U3N6WnAxMFlOVURtN3pJcThtaUY3VmZrQnZ6VlVKMEdRcWZrTktFYVFjMjRiNk5tSzRDVTFhaUtMOGhWQmc?oc=5",
-   "summary": "Nvidia Co-Designed a 72-GPU Server for SpaceX Satellites. Here’s What That Means for the Chipmaker's Investors. Yahoo Finance",
-   "published": 1798011600,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798015870,
-   "id": "ab1ad68660f136e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -12616,25 +12520,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "dca8b0a654ff9dbe": {
-   "title": "1 XRP to GENZ - Ripple to CrineHuzzLarping Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PSHNQYlVWaWZWclBkdFBQTU9fWnFIV0g2eEo2Rko5SFZYZnRscFg5UGFBRHp1bXJpTHkxcXoyd21OakNENTRvUVZNVWhFWmw5TmtzTVg3V2xoV294aWtveEFLQ2FxbTNjQzBF?oc=5",
-   "summary": "1 XRP to GENZ - Ripple to CrineHuzzLarping Live Exchange Rate Bleap",
-   "published": 1798011352,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798042868,
-   "id": "dca8b0a654ff9dbe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "15929030aa2b844e": {
    "title": "Ripple Price Analysis: XRP Consolidation Drags On as Buyers Fail to Take Control - CryptoPotato",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnZtTDluN0NfWmhOUnBTRzRoUlpsLWpXQmJtSW5ySy1ta3EwdjFMcWM2UUNtRkZjMm1NbmhHa2xHb0g3a2JadU4yS2laNE1XOVU1MU1tRHNibGlyWXJHejFPc2VUeGJZd2h2cUMyM3BJOGowTHZBU18wTk1BbzNwZnJ2LXNQY2JTV3hFbTBoWFVGckdUWGlqVTJwSExtMTAxTVdYblZJX2s?oc=5",
@@ -20033,23 +19918,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "48447e6ddf655f58": {
-   "title": "SOLC CVD - Cumulative Volume Delta Indicator - CoinGlass",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5sMUQ3UXQ5SzhlTlh4MG85THF0VTFvcDBDOG5iZWw1aUdiQXBpa1pIbDBxa1E3SWYwOE9hUUxldjZ3cWo0OXVmSDNR?oc=5",
-   "summary": "SOLC CVD - Cumulative Volume Delta Indicator CoinGlass",
-   "published": 1798011255,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798061472,
-   "id": "48447e6ddf655f58",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "e3f0ec7697d425aa": {
    "title": "Coinbase to Delist 5 Altcoins, One Up 17%! - Koin Bülteni",
@@ -32166,7 +32034,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f2121c6fd2dffed9": {
    "title": "1 QI to BNB - Quantum Inu to Binance Coin Live Exchange Rate - Bleap",
@@ -42890,7 +42758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "98cfb29cc6be43a0": {
    "title": "1 XRP to 67 - Ripple to 67 Live Exchange Rate - Bleap",
@@ -47859,7 +47727,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1e3c6a01f62fdb04": {
    "title": "XRP Whales Scoop Up Coins Worth $76M as Price Shows Signs of Smashing an 8-Year Resistance - CryptoRank",
@@ -52688,6 +52556,219 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e24872e13828634": {
+   "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+   "summary": "",
+   "published": 1798183998,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1798184471,
+   "id": "5e24872e13828634",
+   "score": 0.462,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "80b33ecb98f05238": {
+   "title": "$Bitcoin (BTC.CC)$ incoming 👀 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTFFSaGVPbUxaa3hzQkNnQmxMVWtzLVBYbk4wYlBkajRNU2FJVnBvREZNMEVYN2x6OU1JZ0tYbGtQN1NsUjd4UUpwbERoYWlKNnM0dUVqczlRV25MTWt4ejJhZjhVMm5NNHpXcTQ4dnRCbGVLa3RtWWR2bXp1WlgzXzhFUQ?oc=5",
+   "summary": "$Bitcoin (BTC.CC)$ incoming 👀 Moomoo",
+   "published": 1798180921,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798184471,
+   "id": "80b33ecb98f05238",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aef61746b24d38f6": {
+   "title": "Bitcoin nears $50k as crypto extends Christmas rebound - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0VTQUVxYXR4VlJjZEc5NFJuNzdRVV95eTFVLUdWaWhGbEU3OVFoUEhfVWFVNXdJbjI1U0xiYjJSMWt5YV9TV2l5anFXSDJmTXVrVDNQcG53d3pvamJMZWQ2cV9Tc1BIa18wSUpEa2Q2MTV2d2ROOFFRclJEOE1mZEpZbHNEd29pTUZ0U1JkVzJnQ2V2Z3NXMk4yVmZfRU9CbkQxSFpSQUtoUmZHVjRqUEJB?oc=5",
+   "summary": "Bitcoin nears $50k as crypto extends Christmas rebound Investing.com",
+   "published": 1798184121,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798184471,
+   "id": "aef61746b24d38f6",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5903ff85d828f012": {
+   "title": "USDT market cap falls $1.96b in a week as Ethena and Ripple stablecoins grow - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDJldDc5QThYZHRha3IxRmJ6WmczM3lJYkdBbjk4U0tZZm5WRjU5Yzg3ZWRiQmJqSU5RY0h6ZzZoZXdxTWtiaTQ2aHNDbDdzX1pXXzJIeW9kVFpZVWp1S3p0VmxnTkJOWDdqbkxManZ6UEdZWFhrTFVUQm9pa0VNUUxLdTJHNVZqanI5ZUdlOTdrNDlka2tRVnhJZ28?oc=5",
+   "summary": "USDT market cap falls $1.96b in a week as Ethena and Ripple stablecoins grow Crypto News",
+   "published": 1798184160,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798184471,
+   "id": "5903ff85d828f012",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "395db0fdaf94bf36": {
+   "title": "1 BANKRUPT to XRP - bankrupt.exe to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51cmlOMEFtcVJObTM5X3NKQ04yaEpMVkhGYlpPM2REb0VlczNQaVVUbHFfeXduNlE0OTNPa0xnRGdsTWw5YVpiSlVJM2xkUEtaVThyZ1ZOM0JjMExUbUk3UQ?oc=5",
+   "summary": "1 BANKRUPT to XRP - bankrupt.exe to Ripple Live Exchange Rate Bleap",
+   "published": 1798108339,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798184471,
+   "id": "395db0fdaf94bf36",
+   "score": -0.999,
+   "words": [
+    "bankrupt"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "6e7d89da75834c3d": {
+   "title": "BNB Price Prediction: Post-Quantum Upgrade Begins on BSC Testnet - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qZ0RSUldnNXRUcDFTeWVXQ2RSTVZ0YlpSZjZ5b3FFbnJBRHJvdUlKakp3eEhkY3NkSE9nTzVYSDZITGE2Y2xfWDdUZllzV19VNkk2TlF1bmY2d1RBV1pCSFdrZTUyMjctcHZ0UkNGWnpxV2I0VG82ZVBWRQ?oc=5",
+   "summary": "BNB Price Prediction: Post-Quantum Upgrade Begins on BSC Testnet CoinGabbar",
+   "published": 1798183500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798184471,
+   "id": "6e7d89da75834c3d",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a7a690311f31f5c1": {
+   "title": "PlatON Security Incident: What LAT Holders Need to Know - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWVc3WVh6amRsMXgyWG5lLWFGT2JiZzBkaHRQM01ObVp2bUtUVHN6Y2FQaWZrRDgwSzVQM3ZUbEdQckhOWG45QXpYbUpnRnpnX1BrVGpPTDkwemY0UDNiNkc4OW01SmdrLUpGX0FXWlYyYzJTbXZmc1JHUHhDS180VmQ5WTJGWG9rX3c?oc=5",
+   "summary": "PlatON Security Incident: What LAT Holders Need to Know CoinGabbar",
+   "published": 1798183800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798184471,
+   "id": "a7a690311f31f5c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb2d3313f5be749e": {
+   "title": "Could $10,000 in These 3 Cryptos Be Worth $100,000 by 2028? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYXFsYk9SYlYwRm9SXzZQVkJSUE43dDd3TWgwdjA1N0lycEREQUk2TTJHbENtWWpIdzFsMnc0dTB3dmZsNkFLODhJcTQyY3lMclA5LXRXbS1YNUpMb1NMcEx2c3VSUjlXWm96QW5iRE9uOC10TGVQRGZqenVWZDNzUlVEQVJWUy1VMUF5MGwtc05EakNWRjVZWHRGWGpxdEFqQXBaZDAwZ25QUk53VUxXM2ZKdll2dTBvYVZoSmlKUWVWazdVZ3MydlV2T3FpX1FpZWRjeVpIZkRYOUFoMmJZTGt3?oc=5",
+   "summary": "Could $10,000 in These 3 Cryptos Be Worth $100,000 by 2028? 24/7 Wall St.",
+   "published": 1798156380,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798184471,
+   "id": "fb2d3313f5be749e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6181cf692010ea73": {
+   "title": "Conflux schedules testnet hard fork for December 29 - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONjdFYjNhYU84emU3QjdFSUotT0VzckwzYnVMcDRPUVJjWkE3S2tEQXNabzBTcmlfYmZGM3dIWlBQNWN6NGZkazI0dTZyYkZPYkIxcWpMR0RnWlA3TEFvX0hmeEM2WkxRejlOc0swSmhlc3pjakstUllRN20wWkc1Tkt0V3A0ZDBu?oc=5",
+   "summary": "Conflux schedules testnet hard fork for December 29 grafa.com",
+   "published": 1798183614,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798184471,
+   "id": "6181cf692010ea73",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "92c85e9af3c1072d": {
+   "title": "Litecoin (LTC) Price Prediction: $42 holds the line as futures longs lean bullish but spot selling stays heavy - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUW5GVi0zNTN6a1RUME1WRjU5ZkdaUFNiUDliOHBmVlA0OENRNDlQdU1LTmJFejFEaUhrdEVvNExjVVEteFhOejQtMFNIZi1leDhlakJ3NERZbllEeTRXaU5xR0R0eHpXMEJzbXQ3UWVULXFLMkdxRTNFQng2Vm04R0xxdjVCaF9MdWZjTWJMb0U?oc=5",
+   "summary": "Litecoin (LTC) Price Prediction: $42 holds the line as futures longs lean bullish but spot selling stays heavy blockchain.news",
+   "published": 1798183800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798184471,
+   "id": "92c85e9af3c1072d",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bccb561502223909": {
+   "title": "Michael Burry discloses a Broadcom stake after selling his Nvidia calls - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaFRGSk5mN2ZDWWEzU2xUcHdERFhuenN2c1M1Ty1OaU1aOEF0Njd4ZXE1a2lGMXNwOWp1Ym9QRkZoLUEzMWFmdk9MOFduUjY3WXl4d1JWOVFSTWRWX20tWno3TEdfNWdrZkprRklydTlhZzhEUXpsUDdqQ3VYOWtzajJKR0ZfUVFKcm5iQ1lvLWd0eXhpLWdpbGlxZEg0a2s?oc=5",
+   "summary": "Michael Burry discloses a Broadcom stake after selling his Nvidia calls PrimeXBT",
+   "published": 1798182153,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798184471,
+   "id": "bccb561502223909",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
