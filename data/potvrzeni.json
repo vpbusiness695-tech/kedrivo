@@ -43,12 +43,10 @@
   "ETH-long": {
    "coin": "ETH",
    "direction": "long",
-   "since": 1798209659,
-   "until": 1798216859,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798222872,
+   "until": 1798230072,
+   "status": null,
+   "trades": []
   },
   "LINK-long": {
    "coin": "LINK",
@@ -143,12 +141,10 @@
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
-   "since": 1798211473,
-   "until": 1798218673,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1798214400,
-   "confirm_price": 0.05006
+   "since": 1798222872,
+   "until": 1798230072,
+   "status": null,
+   "trades": []
   },
   "AVAX-short": {
    "coin": "AVAX",

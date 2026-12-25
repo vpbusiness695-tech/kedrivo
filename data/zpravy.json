@@ -1,43 +1,5 @@
 {
  "articles": {
-  "fa2687e806689534": {
-   "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-   "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-   "summary": "Anthropic’s fiery rally puts a $2 trillion market cap back into view.",
-   "published": 1798049760,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798050066,
-   "id": "fa2687e806689534",
-   "score": 0.848,
-   "words": [
-    "gains",
-    "jumps",
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1c01ec74aaeec02": {
-   "title": "DCLA's Sarat Sethi on holding Nvidia stock: They are still in the sweet spot - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdkY2emxsS3k5YnZ1T2ZIbDdVUzlyTTQ2SFdaYVk2SElrakJzSF81SXdFTzBFNGJqTGRDUHZTa2dVR003dG9RZVg1RWMzUkRIc0lFcFdveHRzckNnT2YwNWJFMkhYcjB0S1pWR05DOWZpOFNVckN3LXliS1hhNmlDZEQtanpRSXU3UFNYWE9BeWRoTTZmRmZBdzhJMUgwUUZxaVN2ZGgwUy05NXA0bEtBUTJJazFaQ0ho?oc=5",
-   "summary": "DCLA's Sarat Sethi on holding Nvidia stock: They are still in the sweet spot CNBC",
-   "published": 1798049702,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798050066,
-   "id": "c1c01ec74aaeec02",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "82970a3e822af668": {
    "title": "Bitcoin’s rally has a buyer problem - Curzio Research",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CcjFza1lGblQ1MFJyQlZ4YmM3MHlVcGRoaWY5aG1WTmVuRlNZTFZxbFJPeDlLZWp1b0c3VUVzM1BFWmxrLU9oRUlTTkk2eTl6WUVKZnQyYkNid0M2NE5sM2ZHQVRGTEJ1LXI3WjI5aUJNVkRVMkE?oc=5",
@@ -59,88 +21,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c00a709a4f0e7116": {
-   "title": "Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWtZaXhrRDlQalZWN194SkpkdlVoWENZaDBUUU5tZkJudjRTc1BqUkFkUFpnRHA3ampZZ1RFa1JSRGVvOUZmZ0NENUNTTHZxdjl4SUZZbEpRckh5bGZWRmo4UUNuVWdRS0tjaXVYLWlpN3I4OUw0YnNSclVTd0ZvZEM1Y0ZNcDIwWk1sYU8wMC03a1ROMmZ3c1hYdWI4RkdKenJWLXo3Zw?oc=5",
-   "summary": "Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 Seeking Alpha",
-   "published": 1798050044,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798050711,
-   "id": "c00a709a4f0e7116",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2550ab824c294083": {
-   "title": "Bitcoin gains 6.5% in a week as $50,000 rally fades - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WZERBN0tyODA5SnUyV3NfMEJZMGFLWGJuUVMzSlNQZmF1cjFyRkc2RC1VaEtMbDRyVS0tQkNvZ0FmYUs2bXRrbzk5cnVVM1psWGJjcUVIbnBzZW5xQlo1Z0JjM0pveThOWXdsS3ZaUjFKSWUyMFRGR3hn?oc=5",
-   "summary": "Bitcoin gains 6.5% in a week as $50,000 rally fades Crypto News",
-   "published": 1798049766,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798050711,
-   "id": "2550ab824c294083",
-   "score": 0.929,
-   "words": [
-    "gains",
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "82f40b02f57a5b67": {
-   "title": "Ripple Releases New Roadmap To Make XRP Ledger Quantum-Resistant By 2027 - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkdEZXZXTVR5d3ZlQU45MnpIcXBrRE1MN1N4N1ExdWFERS16blJER2hGdDVGYXZTNzFUbFRjU1hXTkV5RkpSWXNpRWNPOWt1UDh1R2lSNDFKbi0tX2NFei1OR1ZfdWoxVUgwTktHTFJEZEFPdTlYRUtNR191eHRlaVhMYS1lT3k4VDJzZHJrSlJoQmtLVVBPOUJR?oc=5",
-   "summary": "Ripple Releases New Roadmap To Make XRP Ledger Quantum-Resistant By 2027 CoinGape",
-   "published": 1798049668,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798050711,
-   "id": "82f40b02f57a5b67",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "da8bea71d8dd922e": {
-   "title": "Fed’s inflation gauge rises to three-year high, odds of rate hike grow - CFO Dive",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRklEVXFsVTY3YTlNMUltYjhNcEQyXzdsVXpiUnRrQWw0MWVrTkdiZFd0SERpWmkzbGt3cTlrZGN2MmoyelZHOHE4bjVfNjVOOXNaU0hWWFNLQTJyVkowX3RDN3EtN3NJQlV2OWFSUHJUdXNRbWVjRE5uM25uNU1SaEtzTG5CQVNQRmR4UW9pdzVrNnhOUUJfeWZSOFVfaWtVZXFaMTY5UzZidWN2dzFacDhqd0tYNzBHUVE?oc=5",
-   "summary": "Fed’s inflation gauge rises to three-year high, odds of rate hike grow CFO Dive",
-   "published": 1798050068,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798050711,
-   "id": "da8bea71d8dd922e",
-   "score": -0.588,
-   "words": [
-    "rate hike",
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "ecc8c4fc2835f253": {
    "title": "TRON Loses 1.9 Billion USDT and Still Collects $4.3 Million in Fees",
    "link": "https://bitcoinist.com/tron-trx-price-usdt-network-fees/",
@@ -158,50 +38,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "435dc7de227f9b26": {
-   "title": "Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORXQ2RGt1dVBJNmEzQ3ctdEpVcXdULWV3VGdZb0xfY2VhSWQ0cTZwcFAzTWktX2lpZEFNNHBFbGVhSFI1WE53VGZOcFFBTzFVSWZJeEtFbzZZcGRWb0hFOG5xODVMaUxhRXVVbkl5WEJ5aXAxaUQ0TXRUUmIxMFZQMGRpRXpwTWxETVlVRHdPLVB4UHVRcFdZVFc2ZUZRTVlXbE1JWTVHczFVLU9pY3NWSlhvbDZvOUxqeTZjbDNhOV9wYzV1LWwwUUJYdmpqZw?oc=5",
-   "summary": "Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 TradingView",
-   "published": 1798050044,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798051269,
-   "id": "435dc7de227f9b26",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9771255c1e678608": {
-   "title": "Bitcoin Rallies 5% Despite Hotter-Than-Expected U.S. Inflation; Odds of January Rate Hike Climb to 85% - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZMU9RZkk3emFUWDVBU19yTHhXcHUxYm56a1R1Z1BnZjhHVEdpbjdPVHdKN2VFdzkyN3RIdWd3SHRzUU1xUWY0TFBQRlY2M1A3Ukl5Mw?oc=5",
-   "summary": "Bitcoin Rallies 5% Despite Hotter-Than-Expected U.S. Inflation; Odds of January Rate Hike Climb to 85% bloomingbit",
-   "published": 1798050026,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798051269,
-   "id": "9771255c1e678608",
-   "score": -0.809,
-   "words": [
-    "hotter-than-expected",
-    "rallies",
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "6300a8f4570226d9": {
@@ -5094,27 +4930,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dd0ccfe15cb50d25": {
-   "title": "Former Bitcoin Core Dev Responds To Google’s Cryptography Warning - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTltVXBzOXJqQlBDZE05RF9CcXRoUDJLc2Zta196SzZfQ0NsX3B0YmN2RG44ZkhGcU1BdGRNVjA5akdxczdtR0ZTVGZMSnBoMDdRZHBuUlBMMGwya21NTUVMOUN0MGpZOWl0Y2lXa0lGbVJwRDB4WFdmWnVSNGtsTWxrekliTDBqS3Q1XzNNcVMxWEk2a0d0Q1JSMm5Lb2ZDdGZB?oc=5",
-   "summary": "Former Bitcoin Core Dev Responds To Google’s Cryptography Warning Bitcoin Magazine",
-   "published": 1798049815,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798070495,
-   "id": "dd0ccfe15cb50d25",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -24543,7 +24358,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "8da43d9c536e9afc": {
    "title": "Convert 0.1 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
@@ -44789,7 +44604,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ed8a918d60aadd5b": {
    "title": "Dogecoin Price Prediction: How High Could DOGE Go in 2027? - 24/7 Wall St.",
@@ -46918,6 +46733,119 @@
    "id": "889ba2ee972a00bb",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "036a52d93fa696cb": {
+   "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOTJRTzd6Rmk1YTVGSTlFX2ZuMmd4R2dtMG9SUzdsVk85ZDUyVG5lZVJEajI1VURubHVaZHNraGtzSkxfaGYtZWZ1YmVYN2ZMODZ6TFVkSFNFbDNSVllqZ19YMmFqYThIdFd5dm43SW5hQ2wzNVRINGlLaUMxNG1nS0JhTGxzRmpyLUEzb3lKVjVHMWhUd0dKM3hIQVJHZlpxQkRJVzZTeVNuMmVyeElvTXlEMzV6QUtQS0RiQ0tn?oc=5",
+   "summary": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap CryptoRank",
+   "published": 1798222198,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798222872,
+   "id": "036a52d93fa696cb",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "63f84169f1864197": {
+   "title": "Ethereum Hits Resistance in the $1,600s; Failure to Break Higher Could Send It Back to the $1,300s - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VNENINE1SQjhPR1RwbDUwZGxCMm9qRFRaTjhmSlYyM1hCY0Y2Rmd0OERwSlR4a2hYSUsweGxuZ0RvcjEyRVdUX2dhR1ctRzdTTXhlZw?oc=5",
+   "summary": "Ethereum Hits Resistance in the $1,600s; Failure to Break Higher Could Send It Back to the $1,300s bloomingbit",
+   "published": 1798222460,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798222872,
+   "id": "63f84169f1864197",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9548ef8733292de8": {
+   "title": "Tezos: Tezos X begins rolling out atomic transactions across apps - 25 Dec 2026 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVS1ndVFKdXlUMjhLV0Q3RmZEWHFjdE5DczJpak40aGs3akY5RlhOWk5TZy1lMVd1dzZ4Z1JnYXFtOFVFMXdRbzlKUVd0dXV5cGVNYzcyNWMtYTNtR1FrRUxzWlp5cDFNSlBRaWtMYXRneXVMclFFNS0xSWhlLTlhSmNvUFFNaWxLNEhXYkM1dHhHQTU3Z19rN1JabFQwcE5ibno5Vlc5cnItS09TYTJXV1E1QWdEaVNHUmFiNjV0TzUxNmFqbUQxNjVhd2g4SG5aVGdFby1taw?oc=5",
+   "summary": "Tezos: Tezos X begins rolling out atomic transactions across apps - 25 Dec 2026 TradingView",
+   "published": 1798221625,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798222872,
+   "id": "9548ef8733292de8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee3a39bfb2cf06c4": {
+   "title": "Illinois vs North Carolina: 4th Quarter Winner - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rYTN6OVpUb0RubFhqb0pXTnJuYldDdDBpSjVtSGt6c19PX0VLVHJvUHVwOW96N0JqMm1LYlpFUDFuWUlTYjhJTkQ1bUI5ZFRlUXpnT0RDNl80V3BNeDcwMC1xak9CZEw1b3VxQzM2NnoyeHJ2?oc=5",
+   "summary": "Illinois vs North Carolina: 4th Quarter Winner Coinbase",
+   "published": 1798159314,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798222872,
+   "id": "ee3a39bfb2cf06c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67c6045a88df92a1": {
+   "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVEhnNUdRcXFPTW5uMTZ5VTJBTzJXYW41S0Y2VWJuYzJraUFNbS0yVTdoZldJX3pxa1NORjVqYl9EY3J0ZW0wUEFMWDVmUGRXa0haS0RrNUJVUnBLZUYxLXQ1dE0taEx1WTR1YklLbTZjMmxEVVdDRl8yV1RQZ2pGSnVWLVpiRUlPNmdpU2hrRjRzUjFrSnU1clV6a3o4em5TbnFCQ184TXRNYURRWE9NcjJsdWxIVnFxaWphcTcyb00?oc=5",
+   "summary": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia 24/7 Wall St.",
+   "published": 1798222620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798222872,
+   "id": "67c6045a88df92a1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "38d7b634af3e94c6": {
+   "title": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclhHY2RjbE5FSmJtajlSLWt5U3JMMGRnRnRab1FHSmhhM2VWQkNBNnhDSGRzQXpkWktTbkxGaktmSGtsVzRHNVdJUm9aTEkwNGFCWm9XOE82dlpkMW14ejhpZ0JRdHFOY2pGbGhnd0FXa1RtbmRxSS1qSkRqMG54RXNyd2JRUEZkQndNNS1GR1J6M3ZqaVhxUXJ3?oc=5",
+   "summary": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders Yahoo Finance",
+   "published": 1798221356,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798222872,
+   "id": "38d7b634af3e94c6",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
