@@ -1,100 +1,5 @@
 {
  "articles": {
-  "2f73db3b9c14eacf": {
-   "title": "Missouri Declares Cyber Emergency to Protect State Systems",
-   "link": "https://thedefiant.io/frontier/ai/missouri-declares-cyber-emergency-to-protect-state-systems",
-   "summary": "Missouri says it blocked an attempt to access its unemployment portal. Kansas and Maryland issued separate emergency orders after disruptions to their benefits systems.",
-   "published": 1798066888,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798066898,
-   "id": "2f73db3b9c14eacf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "30b96084b5bcd85c": {
-   "title": "Crypto Markets Slide on Christmas Eve Eve as Bitcoin Dips Below $47,000 - Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkNHOUFseTNxNmRtdno1c3g4YzAwTUhZcVJUOWFVYW12TmFrSWZYakVEV3VadWtGWTNvX05JQVpSVHVnb0NkaEIzaFp0TUdwY1B1OGFpSnFBcl9vaUNrdV9LcXh4REZxcVJlT1FqSEtpVzNYR082WkY0TXJneDNmLWZGMzZXQWRjUEJXR2lDb2puNXdURGF4VGM4bldjMHowcXFYUjlRUkZhTlQyenMyZ2hKUG5iYktjNHpHQVNuZVg?oc=5",
-   "summary": "Crypto Markets Slide on Christmas Eve Eve as Bitcoin Dips Below $47,000 Business Upturn",
-   "published": 1798066500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798066898,
-   "id": "30b96084b5bcd85c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1bbbebf16580ad0b": {
-   "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5",
-   "summary": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order The Motley Fool",
-   "published": 1798066347,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798066898,
-   "id": "1bbbebf16580ad0b",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "8648f9a44075ea2c": {
-   "title": "Did Tesla Really Sell 75% of Its Bitcoin? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYndsTG1VV2pRc2ZQQzBzX25nT0pYQUx5NDlKczhFdkJXSHJYc0NTOXBZR253RmF3VlJJLW5pQjBFbHFLRUthSVBadkNIXzRmNzVZWkFYWlBjdXBwYm1QNmFxLTZJRlFyYVNEZmRvcnZOSnBtd05fbGlURG5jV3ZMdHFEbEFwUzFhMUw0Z0p1endxd0lyc19JMXJ1b0d2UHZiNWpjTjBpUmx6TDUyeXIzYmhNdWdoUU1yamZYUEtJbFo5Zw?oc=5",
-   "summary": "Did Tesla Really Sell 75% of Its Bitcoin? The Globe and Mail",
-   "published": 1798066626,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798067469,
-   "id": "8648f9a44075ea2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "24960de378e5a01a": {
-   "title": "Ethereum Picks PQ Orbit for Izar Upgrade to Add Post-quantum Validator Signatures - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVdDeEJZM1ZCVS04Rll5WWc5M3Y2UjFxUS1yQ2lQREhwVFhGQUY1cE9IY21waS1hY2lZd01qQmd2andTbGxuUnVZLWNoNUZxNlN0UDZkZUFzX1Z3cUVCZ3hMd0ZZNDZpbHF1bzZuS1hzMW9HeElQUGxyYkRvRjYtUTFnRm13RmRyNjFXMkNQVU5iQQ?oc=5",
-   "summary": "Ethereum Picks PQ Orbit for Izar Upgrade to Add Post-quantum Validator Signatures Briefs Finance",
-   "published": 1798066860,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798067469,
-   "id": "24960de378e5a01a",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "acbb47f505dc6600": {
    "title": "XRP price at Dec 23, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWW5id1Z6c3R5MmN4czgzVllaY19tWnpJb0haRTVmZmI5dVdKOURBLTZtWW9MaWtXSXFiZnhOZUpxbFR0V1NvVnpYSlh3ZmRZbUZwMUNJSHJ1UXMxa2I3YUEydURxZ004NWx5c2tlMDl4YTJ4bWl6bURfVGdpLUdOMjhfTHNLMGJ5Y3RaQ2hSeWFtMTBNdzJDOUpiMmJXYURBQlhWckFIUWY5T2kxVmc?oc=5",
@@ -114,23 +19,6 @@
    "big": false,
    "cluster_size": 25
   },
-  "8a728e426e605ae5": {
-   "title": "Perps roundup: Tech stocks climb even as inflation keeps Fed rate hikes in play - Kalshi News",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMGdndU5aWWtWaXluWXlETUlBUEVHRG1JQUU5MlMwZHhyWkU5anFDSlZUa1NqWWxuUVJmOC1lWW96V2RDOTVWVUcweGphNTJ0NkJhbVJyRlA3blZEX3dEZTJaNzZZeUpZT1RwSlhEcXI3ck1YclpjVldQWWxSazl6bWp3?oc=5",
-   "summary": "Perps roundup: Tech stocks climb even as inflation keeps Fed rate hikes in play Kalshi News",
-   "published": 1798066693,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798067469,
-   "id": "8a728e426e605ae5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c732e90949e15644": {
    "title": "Does Donald Trump Actually Support XRP? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdTd4dUJWdlFTTDVTWUQtOTZOYWpDcFd2U004Ulc3Ml93MFlMYURvYVROTzRzZDUxck8yWWFOUWFYV296b0o3M2c4aGVSOGY4bWlySFJxbDJmMjRjV05OQmFXV2V3am5tTEtGWTZ5MkpjTkRZSlA3QXFyeEk1b3RSUkRCX2kzU2x0bWdhX0hNSnQ2RS1YbU5TR09vMXFGZw?oc=5",
@@ -149,23 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "b7c9cb51aba485b0": {
-   "title": "Could 50,000 Stellar (XLM) Ever Be Worth $100,000? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS2NiT3R4Ty1XTzU0cnItcDhDRXFQOVpvWVpRdTF0eC00S3YyT1JSbWczblkyT2gyVGNQdUVyRjYxdFZqOW9NdEJvN0lqVGJqQWdQWjRFZ2diNHlsbnB3b0tzRHFfeF9QM2htN1NUYWM4TFk0MlVPQUgyeUFwQl83QU9JSHBPSVY0SlZxWWx1VF9aM0JjcTVucHQ0NVo0MzlqOU1OLVpn?oc=5",
-   "summary": "Could 50,000 Stellar (XLM) Ever Be Worth $100,000? 24/7 Wall St.",
-   "published": 1798066860,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798068547,
-   "id": "b7c9cb51aba485b0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "e7575ac24ee5395c": {
    "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
@@ -1285,25 +1156,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
-  },
-  "d82770006a60b91a": {
-   "title": "Standard Chartered doubles Ethereum price target - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRXdUQlpOeGhtRl8tQ3l6Nkc0TzBvMzlmWlBSdmk2RzExZ1hGek16SzhIU2w0Q0wzdG9vc2dkMHRMUm9VeGZ0SFg5OF82eWxKYWVmUUh5emtxX0U1TmNBeHZOeUsza21zM3dXREZJS0E5Zl9YNUc0LWF3VjZ2azAzd3NaUElMb2M?oc=5",
-   "summary": "Standard Chartered doubles Ethereum price target Startup Fortune",
-   "published": 1798066427,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798075906,
-   "id": "d82770006a60b91a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "912762ce7e6fd91b": {
    "title": "21Shares plans to close six U.S.-listed crypto ETFs, with final trading set for January 4, 2027. - Pluang",
@@ -43194,7 +43046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c81436a9e613e846": {
    "title": "SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43% - AMBCrypto",
