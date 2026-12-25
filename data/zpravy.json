@@ -1,60 +1,5 @@
 {
  "articles": {
-  "64240fde495fb0f9": {
-   "title": "Ethereum whale moves 100,000 ETH worth $154.6 million to 20 new addresses - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JQzJxbnVfWTU5M3VlUWFtVy1FSmVia2ZBal9PbnJQeDk5V0tZM2FxR2lpZHZ3Uk5qQk1mNWM2Q25vNEhDS3o2WG9qdkhfaTNUUFpvcUJlMDQxZw?oc=5",
-   "summary": "Ethereum whale moves 100,000 ETH worth $154.6 million to 20 new addresses Cryptonews.net",
-   "published": 1797990539,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797990674,
-   "id": "64240fde495fb0f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "86c256c88cd2292c": {
-   "title": "Eleven Solana tokenized funds received independ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmV3allZNHhQWWMwV1A4d2cyUW5UdTItU1Q4WjVyR0llbnI0VEhFeFNXcHJGZG5Pc0hWaXl5N2JySHVyd3N6WVJQdUJpNmR3TlBzNDBCZzNheHhzNlZHb09MOUpxM0NwUWsxcTFTbVBpd3VhZC00VnUyZHVfRVltUVFjVUxINzlScTNIVWRrVF94MGxz?oc=5",
-   "summary": "Eleven Solana tokenized funds received independ... Pluang",
-   "published": 1797990305,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1797990674,
-   "id": "86c256c88cd2292c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "da54a4ace88a4d26": {
-   "title": "CFTC Seeks Rules for Crypto Perpetual Contracts Under Existing Authority - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lbTVXTUQ2WldyRFYxSkJnQXlvQnhETGlzd21JX2llc2FLN3B6MlljdTBVRnYzNklhNTdWdW9xUTVvSTd0ZGJsSnBmNzVHNFBvOXJhVkQ4SWUxaDg?oc=5",
-   "summary": "CFTC Seeks Rules for Crypto Perpetual Contracts Under Existing Authority www.tokenpost.com",
-   "published": 1797990360,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797991302,
-   "id": "da54a4ace88a4d26",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "25a1ef361122cf87": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlNXLTlnM1JBbmlnTXQwb1hVZGVJaVhJamFRQ0NJUGhKa2N4Zk5hX3FLdHhxT1NCVEprTEJINDYwNjMzd3YyY1c5VU95QTVzLXppZU9raU54Um5ILUpyWUU5dnNGdmJvS0cxcmZkN3VPYmg2dnlRcXppcUFsNms3OEE0d3RSdG5MWUVoWlg0SnJlaU1Rb2tiazJHY0pyd044eE5DcHRKVmh2MHh2?oc=5",
@@ -720,25 +665,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3bf4d24132709595": {
-   "title": "ETHEREUM $Ethereum (ETH.CC)$ CO-FOUNDER VITALIK BUTERIN ON ANTHROPIC'S CLAUDE CRYPTOGRAPHY NOTE: \"DON'T GET TOO EXCITED ABOUT THE OBFUSCATION PROTOCOL HERE\" HE CALLS THE SCHEME \"GALACTIC\" AND TOO LA - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV0plLWJNSGtDSnJrY1RSQnE4UnJUZ3lRWFRxanZBcEpURzA1UlRjRUFZb2FueDh4N1BZN1ZfYkF4cTFzZDVDZzEzbDNzOGZUWW9Sa3piUlhPd0txeTlvREk0S2E4TVlFSy0wMHJ3ZjdiN2hsWFJwNGNONkdCX2trb0t6SUlqcEU2M1RneGVFcWg3VFVDNnBwOFYtWDlsUVhKQy1HVThIWS1vTjlOdWFIb3pwZ211M21xR0E?oc=5",
-   "summary": "ETHEREUM $Ethereum (ETH.CC)$ CO-FOUNDER VITALIK BUTERIN ON ANTHROPIC'S CLAUDE CRYPTOGRAPHY NOTE: \"DON'T GET TOO EXCITED ABOUT THE OBFUSCATION PROTOCOL HERE\" HE CALLS THE SCHEME \"GALACTIC\" AND TOO LA Moomoo",
-   "published": 1797990642,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797996688,
-   "id": "3bf4d24132709595",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "5f6517bc56f0a3f9": {
    "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – Can BTC, ETH, and XRP break higher? - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeUJkaHBpekJsSlJrbjR3LWtHWkxuNHNpRTE2YTlIVGxfMjBENV9hZkZ6TUI4OVpwMGNRVU84ZHl6dUY5U3RMbDZvUUx4anVpakpNMTV0ZUxpazR3ZFVBendEUHBQdDVNNzVmd2RwX0tMWG9VUGxGeTJqLVRKdzExb2JYelBXX0RhcU9wOWYwM2taUEpQVmhYUjZkVm12WXp3RHhrSlFBSWFTVy1aYjYycjY0Z2w2UDZObDV0RlBrdkI3VWE0OHFxT0lEc1dVb3lNMEFyLXVMWGtBQVZUV1k0YVRRYlJLQWtodzVZT3dR?oc=5",
@@ -827,23 +753,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "f4d439c3cf472786": {
-   "title": "Blockchain Analysis Traces $366 Million From Trump Family Crypto Firm to Their Wallets - news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMHUxMTlHNklja1VYakd2TTktekMzLTZMMzFoZktjQUtHMUlKWURKcGNTS3ZkRjJUOUQwSHkxYk5QeFhGZkcwbkxQelR4MVFvTGF3c1BNX2dtUHlGNWhsdGpGblZZekRJblRiMVpfZ0xoMjF5clNjbEJnRU80TnhnRWZnc2s0bVAyd3hnQlF3dDcyQmpncW9sWVhMblVtbDJXSzI3QnRLaDJOaUtfVG94TlZTNDE?oc=5",
-   "summary": "Blockchain Analysis Traces $366 Million From Trump Family Crypto Firm to Their Wallets news.lavx.hu",
-   "published": 1797990415,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1797997268,
-   "id": "f4d439c3cf472786",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c29ca918848e3162": {
    "title": "Gold Price Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation data - FXStreet",
@@ -1069,25 +978,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "738fa3a76a7696be": {
-   "title": "ETHEREUM $Ethereum (ETH.CC)$ CO-FOUNDER VITALIK BUTERIN ON ANTHROPIC'S CLAUDE CRYPTOGRAPHY NOTE: \"DON'T GET TOO EXCITED ABOUT THE OBFUSCATION PROTOCOL HERE\" HE CALLS THE SCHEME \"GALACTIC\" AND TOO LA - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxQM2FyVXljcm9KeDhXU1RDVXRpSjRwbDJEU19MUmlQRlBHNGhSblNmY2ppY3BTb2Rqa0lYY1JBZUhpZzlWTkNadFduRjd4STJ6dk5iTHNzeV9YcUE0UjhaVFBpbmM5bVo4eWN6ejl3TklROW9zRVlsV0lvRGVCWXJpSGFlMzdSRzU5V0VhbkZ0cmZFTVcycmttT2hJckZEdkJZZ1htTHRqdXo1VS1ZT0Rsc0tYZXJUR2hMTkNQajRubmpxVFc1RE5TOWRoOGtsbDRocFFqWHB5NERQVzVKWmt4V2FOM2M4YjA0M3FLREplelJ4MHJnSFM3R1Z4d2lBYjNXVnlKWUlOMzAzVEdpdEVWTjZ5WjU5SEhCbUdETVkxcUU3V2pZTlJ3dWpyd2w1LUR5NkZOMUdmSW02cXMzeGtrSlBQOGFsM3ppdGd6RmVISlQ3cVJvYmNsSFM4VUZsd1licGhQYmhnd2ZPeUxpUWVaSjUyWEZNa3dHSzN6UENqaXc1ZGx0bU1hOFI1bUhqX3VXRmxMRUwyelF3STdz?oc=5",
-   "summary": "ETHEREUM $Ethereum (ETH.CC)$ CO-FOUNDER VITALIK BUTERIN ON ANTHROPIC'S CLAUDE CRYPTOGRAPHY NOTE: \"DON'T GET TOO EXCITED ABOUT THE OBFUSCATION PROTOCOL HERE\" HE CALLS THE SCHEME \"GALACTIC\" AND TOO LA Moomoo",
-   "published": 1797990642,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1797999076,
-   "id": "738fa3a76a7696be",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "59ac85ecc655b581": {
    "title": "How Quantum-Ready Are 60 Leading Blockchains? - Coingecko",
@@ -5442,25 +5332,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "9a76dab7187ec498": {
-   "title": "Trader Who Made $21 Million in Profit Has $568,000 in Unrealized Gains on Zcash in 5 Hours - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTjQ4T0cySE1aNUpkZFdXOTVOYVk3ZVQ4Y09rMEtDV29Ga29lQ3k5aDU3d01Bd0h3NmFleDNvZVBSSUVBWkV3ZWVXNThuSmRzQUt3T3JIYWtaNjc3U1dKOTVKT2JXMzk5QUxUeFFNdnBPcjhVT3otSF9ZRG05NkgxcmUxaVVVaWExLTZadHNTdFVHVjhrd0FoOXhHei1UUzJ1OEdVVTFRS3V2Z3c3NWtOclRIa0MteUNWQjNTUXVfbE1TQTVk?oc=5",
-   "summary": "Trader Who Made $21 Million in Profit Has $568,000 in Unrealized Gains on Zcash in 5 Hours Koin Bülteni",
-   "published": 1797990199,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798017070,
-   "id": "9a76dab7187ec498",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3758b8e3d66461a4": {
    "title": "Ethereum Perpetual-to-Spot Volume Imbalance Widens on Binance - CryptoQuant",
@@ -52365,7 +52236,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9c15f17ae162b5be": {
    "title": "Utexo Puts USDT on Bitcoin Mainnet, but With Zero Supply - CoinMarketCap",
@@ -52843,7 +52714,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "02a70b4508a053ce": {
    "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Globe and Mail",
@@ -53682,7 +53553,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "de105378a0aac8a3": {
    "title": "Solana’s $1,000 target in focus as analyst eyes $30-$50 accumulation - CryptoRank",
@@ -54650,6 +54521,125 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "cfba41fe14650883": {
+   "title": "6 of the biggest crypto security questions this year",
+   "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+   "published": 1798163340,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798163471,
+   "id": "cfba41fe14650883",
+   "score": -0.501,
+   "words": [
+    "stolen"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a5df293ccce8a07": {
+   "title": "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFEtdjdONHRpUm16MEtXcFNVNHVNdk5zcWFqNVNwWDk0c0k0Q2lmbW83M05GNTBCQ29QXzZiMmdRd3FUMk01UU5Pa1l2dnREN1VNaUtsc1pzMG9wVEc1WmE5aFBmbldUOWFHVWl5UHp3dkdFVkNlOV9OS2tDV2dQRE55OWQwTUVVeTUyOWpLdjQtTy1CbTBBSFR4UW5WZw?oc=5",
+   "summary": "Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks Yahoo Finance",
+   "published": 1798131074,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798163471,
+   "id": "8a5df293ccce8a07",
+   "score": 0.96,
+   "words": [
+    "rebound",
+    "soars"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9956a38d351864b7": {
+   "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTFUWFlaVnJ6bVowanZxSVNBLVA1MndNY1RxWXpkSVZRbk1leU02NW5XQzM3Nkd6clhNY2RGOTRnRUdGTkJlYXBEUU9hWVZGcVh2WTJoUDJHckRBR3pjRGtYWWM0QlJOWFF2dGUydHV0ZjRQZHotZDdsR2M0ekhFXzltbXBha0taLVpmc1A3QXNTUkxGNjZjSWg1V3l0XzhwYUU1ekFUU052OU5zX3JxaTlENnJHQQ?oc=5",
+   "summary": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation CryptoSlate",
+   "published": 1798152048,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798163471,
+   "id": "9956a38d351864b7",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "952bbc9698d0f120": {
+   "title": "BNB Chain Tests Quantum-Resistant Transactions Ahead of Hooke Upgrade - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXhuOHJtaG1XU1JHQm9IV3hETExrRDQyTTBvZThlbG5qRVFrRm9DMlNaVUdYZFNiX0dBQ0dhdkE4NDZiU3h2dGhKWEJLT1VzdldOa2wtXzY1UVpHSmFGVVhyMXZ6dm9tazhsdG80RG9ZZkFwQXo2elN0VUg4WDJvVVRXeXNJVmdLQUpybUY1QWZoRzFyT1F6clc0Tlo2UQ?oc=5",
+   "summary": "BNB Chain Tests Quantum-Resistant Transactions Ahead of Hooke Upgrade Coin Edition",
+   "published": 1798142018,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798163471,
+   "id": "952bbc9698d0f120",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89ffd9b95b4997ed": {
+   "title": "21Shares to liquidate six US-listed crypto ETFs - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSjlPb0VHaDJXVlUwcS1OTGQxdEhLemN4RE5XZHRXNzhwcFU4NlFEZGdBa0laUkdIdUFjMjdfX25ESUJxOExCLWFrckJ1Zi0yajdMZ2lWaHpsSGVWdjFxVDNxSDRvdlpoWWRDQ3l4ZUszaFdIcTQwQmc5a0M4aWZ2a1lSZw?oc=5",
+   "summary": "21Shares to liquidate six US-listed crypto ETFs grafa.com",
+   "published": 1798161724,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798163471,
+   "id": "89ffd9b95b4997ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfa853490e3c98fa": {
+   "title": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGJZZERKVzZYN0ZBYmxoVXZtZlMwdXF1YkFmS3RjVFltU0lkTElWMHhOZDNsV1lxd2JjVXhtZ0x5Y0VTczdvWGtCYVJTZThHZjNHbDJmZHV1S3VHeDd2OHpXdy1GcVR3ZFBJbktDLUpqNjJqVTRUeXdsWWNNSW4tNDFMMUNUcVBHWE9HUkFXQzdxZDJGNU1La1NlWmJSb29SaHJscE9pM0MtVzdWcjdFYjF2UUM3NTF3M0VJZmdsSjdUWXVUSEkzdUZLSkFZWHZlWm9OOVRVcWpvVTdT?oc=5",
+   "summary": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026 TradingView",
+   "published": 1798136520,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798163471,
+   "id": "dfa853490e3c98fa",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
