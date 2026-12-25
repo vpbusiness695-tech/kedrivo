@@ -16,15 +16,15 @@
    "risk_usd": 9.65,
    "notional": 769.71,
    "entry_ts": 1798134665,
-   "checked": 1798176691,
+   "checked": 1798177269,
    "reason": "„Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Unio“; sentiment AVAX +0,89 (1 zpráv za 24 h); trend: cena 5,930 $ nad 50h průměrem 5,873 $; RSI 14: 47",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": "359",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.0,
-   "last_price": 5.981,
+   "unrealized": 6.52,
+   "last_price": 5.985,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -24767,6 +24767,10 @@
   [
    1798173669,
    465.44
+  ],
+  [
+   1798177269,
+   465.96
   ]
  ],
  "next_id": 355,

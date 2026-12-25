@@ -1,24 +1,5 @@
 {
  "articles": {
-  "db4e30b9990a69d5": {
-   "title": "Bitmine forms alliance to prepare Ethereum for quantum threats - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUUl0bzZ4TmVsZEwyV0Q0WXZhZXliZDJrYlhMZk9qZVQxcTM3dUNPaFk3LUhkMS1lb3phbWkwTDFoN3BJWExIVUJsNi1jVlZvd1o0X2s1V2lKdXpVT2Qyb24yUFVXMWNIT09sMW1JOEJuLU11c0pnODdVbFJyeUFPMUVXeVlqLW93c2xyRzFIUnhYMEhjbzhZ?oc=5",
-   "summary": "Bitmine forms alliance to prepare Ethereum for quantum threats grafa.com",
-   "published": 1798003991,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798004471,
-   "id": "db4e30b9990a69d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "37390406bc113927": {
    "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5% - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GZGYyOHpwclZtY2ZuNkZ5emRhSkR3aDB0TzBSbE04MXFzb29CMnBwclhXcW82MzdqM2VQSERQbDBpWnJfX2FCUHRaSXNQdXpacUlvUFpaSktfQQ?oc=5",
@@ -37257,7 +37238,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "21bb1b5fa5d92d27": {
    "title": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears - CryptoSlate",
@@ -39027,7 +39008,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "64cb92d03be66582": {
    "title": "Bitcoin Rises Above $48,000 in Thin Holiday Trading --- Update - Moomoo",
@@ -42922,7 +42903,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "398614102e4fddce": {
    "title": "Bitcoin Futures Activity Moderates Amid Potential Holiday Thin Liquidity - CryptoQuant",
@@ -43626,7 +43607,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 9
   },
   "22f799fce076532c": {
    "title": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgra - The Economic Times",
@@ -43777,7 +43758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 9
   },
   "7004ef9f810f9531": {
    "title": "Cardano’s Dijkstra upgrade remains targeted for Q1 2027 as a constitutional amendment goes to a community vote. - Pluang",
@@ -44732,7 +44713,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 9
   },
   "ae5ab99a90e62979": {
    "title": "Convert 1 LTC (Litecoin) to EUR (EUR) - Bybit",
@@ -48807,7 +48788,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 9
   },
   "7a8cde5ca0f28b3f": {
    "title": "Buy Ethereum in Canada | How to Buy ETH with Credit & Debit Card in Canada - Changelly",
@@ -49104,7 +49085,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8ea11787ebd9c6ad": {
    "title": "Economists say Fed on track to raise rates in January and March - Yahoo Finance",
@@ -51308,7 +51289,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 9
   },
   "d2aa3368ea22d3e1": {
    "title": "Crypto’s Nightmare Before Christmas: How Much Money Did Hackers Steal in 2026? - CCN.com",
@@ -51430,7 +51411,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 9
   },
   "86064f7b2ef6708d": {
    "title": "Token Platform Identity Checks: CAPTCHA Triggers, KYC Tiers, and Residency Rules - FinanceFeeds",
@@ -53504,6 +53485,152 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "60b181f81009c20f": {
+   "title": "Bitmine Completes 76-Week Ethereum Buying Streak, Secures 5% of Total Supply - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sY2RHODdYbWZIQi1WRzB5RmIzbDRzMzFodzB1aHR2REdBSkpFYzlmRFdyckJ5MmJMV1VpLTZwZ0FjeUVrZnJlbkFtLVpqYjIzbjVmeVhBYWFFX05UMTk4VnJsOU5kcGgzbmVRTUVleWlSX2U5Q1E?oc=5",
+   "summary": "Bitmine Completes 76-Week Ethereum Buying Streak, Secures 5% of Total Supply BigGo Finance",
+   "published": 1798116416,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798177269,
+   "id": "60b181f81009c20f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fed8848328ef0470": {
+   "title": "数据：美国比特币ETF今日净流入1419枚BTC - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43cWttV3hpeGN5bXlfQjUwNlJOWjJPRFotOTlqeFlnWkxRRmFKa2pwU0xhenlLYzJLNmJJLV9hVWkzbnVUQk9TbkZrTnpwNmJuUV9rWnhveTVzQm40NmNsX1pCZ1dOVUwxRDlBOVVjX1UtNk92RUZUMVVwVG1fOXc?oc=5",
+   "summary": "数据：美国比特币ETF今日净流入1419枚BTC CryptoRank",
+   "published": 1798168233,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798177269,
+   "id": "fed8848328ef0470",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e935a7d50af6d01": {
+   "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94bTh6dTc1QXJvZWpfUEhqVnpIR0hkVW9DU3hkS1laVVhXMEwwaERreTJ2RUZBYTg0VDlrLV9pTTI3eE1ObGVYel9CUjg2NE95RlZkMWU0TEM?oc=5",
+   "summary": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid Cryptonews.net",
+   "published": 1798113480,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798177269,
+   "id": "5e935a7d50af6d01",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "65331f97feb897cb": {
+   "title": "Dogecoin price on 25 Dec at 12:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xSDU2U3JuOUh5QnlZcXRmR05KajhHbnJGN0FCaWh3VHBZWmxWMHZqeVVhaHFHU0dMOEczdFRITm9VSlBLaWQwd0VWeC1KNWk5QlFpdHotNUlnMURCNTZyM25oaWY2Vy1hZ2RjcGpSbFI2dDhOZFNJ?oc=5",
+   "summary": "Dogecoin price on 25 Dec at 12:30 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1798176600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798177269,
+   "id": "65331f97feb897cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "77c0d7086740b46a": {
+   "title": "Cardano price on 24 Dec at 7:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BakJuUEtYWlVzZW1rckc5c0M4U3pJRDJXZzhuQXE3eFo1elFHTGgwdTQ4MGgyVmppaUpfMEN1d0dmUTNoUUdjNlh5MXF6el9wNy1QUGFfN2Q4LWstQUFwazRmM3BuY1JRcDRWdTB5dXFLTklZ?oc=5",
+   "summary": "Cardano price on 24 Dec at 7:45 pm ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1798171825,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798177269,
+   "id": "77c0d7086740b46a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "a7c643edab5ff7c6": {
+   "title": "Cardano price Today at 12:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BQVVsajZrbFByY1VoTWxabkNKSHVkS1N6X0dNcmJXT1hsR25uMWd4cFhzTDR0dktJZ1Q0Q3NKVmc2dDN6YTg2MUZMLXFHQnRTUmNsRzhtQUh0MHB0bUQ3RldoYTYxdmZjNzkybXBVQm53Q2lvQ3c?oc=5",
+   "summary": "Cardano price Today at 12:30 am ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1798176523,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798177269,
+   "id": "a7c643edab5ff7c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "9cf6e8a67b67ff1d": {
+   "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFp4aWdUam1JT3V1TWFZMV9LTVdVaVJKWkphRFNlOUZhMDhKQ2ZKYk5CNWMtWUc0NXRaRXY0Vndydm9UWVk4RGlqanNpZDJoNHNFMVV1YlZpWGRjbWZTV29kanVPQXRVdUtRM193ZHFjVkFLSUhHMDVfclJXY2otbXdpRnNCREN3SWIxUkZ2X1c5WUl2bjQwYnZvU3BhWGNXX3ZzcXpR?oc=5",
+   "summary": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027. Nasdaq",
+   "published": 1798150800,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798177269,
+   "id": "9cf6e8a67b67ff1d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0b25f84116ec9716": {
+   "title": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1lvV2Q2SXpxbTRIOURGR1lVUUxCVFJjSUl5bG9VTV9nWm1uQTVsMDg5a2dfMGc2ckVyTmE5SVFGeHRVbXd2UGlrbFA2QXdoemcySUo1RVNHWnk4MjlYTlo0NGpQMENILUZySURvMkoxN0Q5enl5ZVpsVlppS0FRdkZWU05RM0Fwa19pNGRjYkQ5Y3pFOGc?oc=5",
+   "summary": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds Yahoo Finance",
+   "published": 1798175640,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798177269,
+   "id": "0b25f84116ec9716",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
