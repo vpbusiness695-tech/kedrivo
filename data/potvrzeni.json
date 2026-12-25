@@ -23,8 +23,8 @@
   "ADA-long": {
    "coin": "ADA",
    "direction": "long",
-   "since": 1798192890,
-   "until": 1798200090,
+   "since": 1798203695,
+   "until": 1798210895,
    "status": null,
    "trades": []
   },
@@ -71,8 +71,8 @@
   "SOL-long": {
    "coin": "SOL",
    "direction": "long",
-   "since": 1798192890,
-   "until": 1798200090,
+   "since": 1798203695,
+   "until": 1798210895,
    "status": null,
    "trades": []
   },
