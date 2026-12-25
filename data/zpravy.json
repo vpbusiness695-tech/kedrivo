@@ -1,139 +1,5 @@
 {
  "articles": {
-  "39ba44f9ef380ebe": {
-   "title": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelZ0VmdDR2EzNUFDTGw4N1RuUzVqb2U1a2QzWDdLZnRCTzVkVzlpZXFRU3YzOWtwSmxMVE1aeEtPN3Y3cGYteU5qMDJDdWM4YlROV1VQdUp2emgyUi1YLVdSRjZtTFo5bjBsRmpLTUtOdW81d3czczN2V0VnWTBibmpObjJsV2R1NTh5NDhqZVFRN2pnbGtDR3B4dDBaTTlMVGt0a091cmNlOF9zbU1hT19veDRyaDMyVUh0emdYOGw?oc=5",
-   "summary": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan CoinDesk",
-   "published": 1798008182,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798008677,
-   "id": "39ba44f9ef380ebe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cc9388f5ef83a287": {
-   "title": "Ethereum Backs EIP-8558 ‘PQ Orbit,’ Giving Top 1% of Validators Finality Power to Counter Quantum Threat - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oWnRhUE9obHpFT0RrR25PeEJNd3ljMzdfSHEtd2I0SDBEQ0UweVc5a1NZeUNHU1B3QmtUNVA1TGxaeklDQ0ZKbFcxZlRFMFFIeFZrMQ?oc=5",
-   "summary": "Ethereum Backs EIP-8558 ‘PQ Orbit,’ Giving Top 1% of Validators Finality Power to Counter Quantum Threat bloomingbit",
-   "published": 1798008253,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798008677,
-   "id": "cc9388f5ef83a287",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b70439749397a251": {
-   "title": "Solana rallies amid mixed momentum signals and resistance at $59.49 - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRW9RbXhiNTV1RGlsd0h3cHRvVTBQMHNkemRDVnZvLWNDZlh0bmhBelQ5cmltdHlBM1ROcDVja1FkWVFOcDRhUW9rYS1LNDItR3M5TUFpejZEOTZiZXdUUDdpR2NzdU5iTmc5d1A3OGZ0SjAtVHUtbmt3YWo5M0JDVGxEV3ROcGIxaDhrNmFRaTBZQTVtQ1F4ZExyWTFESXpsRVE?oc=5",
-   "summary": "Solana rallies amid mixed momentum signals and resistance at $59.49 Traders Union",
-   "published": 1798008098,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798008677,
-   "id": "b70439749397a251",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3a2adbd396e31d62": {
-   "title": "HyperScale agrees to acquire 1,000 crypto mining rigs - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWVkyMGdOLVdwdEtOTGUxSHMxSUNhYVBROTVLSUtHMl9ZZE82cjJ0allYVFhkYS1zaTBHSGpuaDBIdmk4M3V1YnJtSFJDRmY4NWk5UFB1dHNaUGRHOFFmblBCOTJENDc1aUpMX2ZjQUh0aWZqcDJodFVVOTVDSXIxRVRES2E5SlRJbGNr?oc=5",
-   "summary": "HyperScale agrees to acquire 1,000 crypto mining rigs grafa.com",
-   "published": 1798008502,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798008677,
-   "id": "3a2adbd396e31d62",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ebbde6ba1d3932b8": {
-   "title": "Dogecoin warns users after $4.9 million third-party bridge hack - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHJueTJKRlBNWkstWDNTWEJrY2VSX3NXYlR4cGVhYXdHeEItbnZTSEFDdGJyVkowSWE0LWg1bGZPWThOT0pDZlBoaGEyVmk2cEpuclFlTy12OHoxZDNoaFZ2NDB2TXZCMEd3OEEwQUVJYk1EbDNqMWw4bzBuUXdrN0dqZjFJalRYaW9z?oc=5",
-   "summary": "Dogecoin warns users after $4.9 million third-party bridge hack Crypto News",
-   "published": 1798008240,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798008677,
-   "id": "ebbde6ba1d3932b8",
-   "score": -0.984,
-   "words": [
-    "hack",
-    "warns"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "127e66cc89623efe": {
-   "title": "Why Is the Crypto Market Up Today? Latest Crypto News and Updates - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ya0JtS2dPLXlXaFkwcC01T0luTHQ1VHZYVEMyUExoS0xVM1kwOWQtYmZpLUJnRktNaWRmeGprODFhaUpqUWdqZ1BiVTFENlFBd1dEbmFPTWgxVWFhOEJRZHI3OFBXODVaVF9R?oc=5",
-   "summary": "Why Is the Crypto Market Up Today? Latest Crypto News and Updates CoinGabbar",
-   "published": 1798008240,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798008677,
-   "id": "127e66cc89623efe",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1d887f41baeb6701": {
-   "title": "Upbit to Add Trading Support for DIA, GenLayer and NeoSoul - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XYWw4V01famZWSDlMaWU4RFl3Tkw2dmFBbktEZDZCQThVSDVNb1FxX2Yyb2xsZGNZOThGdFBnLW5NamRtelFHZzJOYkZvN2JCYTc1Yw?oc=5",
-   "summary": "Upbit to Add Trading Support for DIA, GenLayer and NeoSoul bloomingbit",
-   "published": 1798008632,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798009298,
-   "id": "1d887f41baeb6701",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "49d38ae8986ad9fe": {
    "title": "Ethereum’s L2s are booming, but is ETH getting paid? - AMBCrypto",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HLWpWYS1rZ3RBU3FURmlSLUxQb205djRteEJFRkl5eVF0MjF4VTN4YU8zX1ZnaW93c01ZVUNtam1KLVVnNVZfV295OVFsdi01SEVzODF6cDNVWlJ4OFNwakFWdTA3NlJJdHF5RUozV0EwenI3Qk1ZV1VoR3o?oc=5",
@@ -207,44 +73,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2acd331c03c20b7": {
-   "title": "Why Is Nvidia Stock Down Today? Chip Bill Waits on Trump - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1Qi04X21NemZSYmJoYVlEQXRQRFlGTjJKcllPWlZENi1tal9aR3M2MWs2YUNUMHE0QjJSOExJdUtGLTBWdHVmT2FiYzFRWmFaTzMweUlFX1JDb25ROGViSDFUbXlmc3ZBRnBBMnFMZHdSYjNRUnNNckJ3?oc=5",
-   "summary": "Why Is Nvidia Stock Down Today? Chip Bill Waits on Trump FinanceFeeds",
-   "published": 1798008596,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798009870,
-   "id": "e2acd331c03c20b7",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d98f6d377d357696": {
-   "title": "Fed Rotation, Less Hawkish Dots? The Bet on a March Rate Peak - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVplTHhnMVV4Y1h6SUl6bzV6VVN3MDlULWZQNnN1R3c2MF9qUzNWMFdpclVBenktREhqQXNqY08tdnpwSWU0ZGo4UXV6eVlaUXlEb3MxLWlic1lVQWxhM0lFVXVoYU9kX003RnVCUTRjelFCcER1dk1MUGdSUnF5SURsYlJlYmw4WDlHUjh3dXBTbWFIcFhoN0d2cnRxRVNXRE4wejdR?oc=5",
-   "summary": "Fed Rotation, Less Hawkish Dots? The Bet on a March Rate Peak Moomoo",
-   "published": 1798008130,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798009870,
-   "id": "d98f6d377d357696",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -786,25 +614,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "65d483710aea3b4d": {
-   "title": "Ethereum's Plan to Survive Quantum Computers Favors Its Biggest ETH Stakers - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUhBcmRVNXZ1elhIQVF3ajdVLTc1RC1pdkZCckpZazBvRENnU3p5OWVzOTJNcUhuek5WNEJMd2VSOUVPcTEwNUtoS0N3Z0k5NHg5QXBJZVhCbzF3bjZSa012UTIxdTZZMGp0aXhlOFRzMTFUV2pHRTZ2d3hoQ3RHVEdWZlNRdnJBeDdkQ2JsSmhFQzRhLU1rUG5CTnFRT0FENjNzcGxQYnVwRzQ?oc=5",
-   "summary": "Ethereum's Plan to Survive Quantum Computers Favors Its Biggest ETH Stakers Moomoo",
-   "published": 1798008258,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798012895,
-   "id": "65d483710aea3b4d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0770a5e8c262f905": {
    "title": "Why could Ethereum outperform Bitcoin in the next crypto bull run? - Invezz",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTE1sMl81S2FlcE5UYXN1YV81YnhuVktEdzdBX3NtMFByTkxaV0tVREt5ZmcyUGNQTnlkckppdG5maXpGLUk1bWZWN25RVkFlNm4ySWx5M3dPZVY1VlRSXzBYQ1BTMnJiZ2k0NTFZS2tDcU1pbE1FYWRkLThocEJGbnRpWFFxaVVVTkhjemRaVTV3bWNjZHZkYVV4WmFXZ01UYUR3?oc=5",
@@ -864,27 +673,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "1a81bc1112bf12f7": {
-   "title": "Why Is Ethereum Price Up Today? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mRE5sLWlwMkRMQ0VYczlBbWFSLVI3ZklhbVpPcTVLanI2SzhRMXp1a0NwMjQtbmRLcFBRS2FaRlpkaUV2NzJIRmhURkZGMjAtczVCRkJmNElRZVBrQ2NMTTIyeUdfb0dlbkHSAW9BVV95cUxOUjNmMVRnY1otYjAweGRqblpVR0tJTGVBN2dfV3JEQVJxeElKMEQ3SzFWUWJ6TThiR01IZXR6d3JtMUc5eUZZNkRlWE1idzNNUDZXenNmd0M0bFZ4dkJDVU0xbnpaRFdtLS1HeXJ1cUk?oc=5",
-   "summary": "Why Is Ethereum Price Up Today? Coinpedia",
-   "published": 1798008085,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798013465,
-   "id": "1a81bc1112bf12f7",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "7496139724d233ec": {
@@ -959,25 +747,6 @@
     "BTC",
     "ETH",
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "871b9db6df400e5e": {
-   "title": "Avalanche (AVAX) Price: Why It Halved Despite NYSE Link - Admirals",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZTI1REd6VGJCWVVPR1o3V0NSWENNcE01ZElsZHJJSzQ1Nkt4YlYtbEZkVjZYY2JmUjlvRThjVzFDWk1WNFFEMGpjdVZpQ3AzVS05ZkVhZjRxVnpUS3YtVWFKUTJRZGpkX2MwWU1MQVlvb1NLaS03SGxTNUZmNlZXQ1Fpb3ZjNDdUeTRr?oc=5",
-   "summary": "Avalanche (AVAX) Price: Why It Halved Despite NYSE Link Admirals",
-   "published": 1798008260,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798013465,
-   "id": "871b9db6df400e5e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -1280,27 +1049,6 @@
    "id": "6852885283242da1",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "769453be703fed30": {
-   "title": "Bitcoin Buyers Led for 7 Straight Days on Binance. Why Did BTC Fall? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLW5WVXZzSkgwMFYtaElMSFJibUxMQl9rWTdpNktZX3FXeVBWXzk3WUhCQklod3VVYVQ4dFU0WkJ2Ri05RldYR3ppdG5oMTkyeWtvekp3QjBtZWhoUi1tVVFrVWFoZVdtRDI0SXV6dGo3b0V3ejMxbW1Fc1E5OGJwLWo2M2RTXzhsTlpjbktySzVLVlNhUm5uT0NLeEFYNFozTEFJLWdFTUZPMmEwZDN4RnJSM0RpTU5Ocmx0eEMtNFRtdw?oc=5",
-   "summary": "Bitcoin Buyers Led for 7 Straight Days on Binance. Why Did BTC Fall? TradingView",
-   "published": 1798008300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798015870,
-   "id": "769453be703fed30",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
    "coins": [
     "BTC"
    ],
@@ -4475,25 +4223,6 @@
    "kind": "krypto",
    "first_seen": 1798026075,
    "id": "859068783c874c70",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb5237d0b29e8385": {
-   "title": "Binance, BNB Chain and Taiwan’s Financial Giant KGI Sign RWA Agreement - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVmY5cVQ3UnlQQ2lwYkkyRmhteEpQd1pUenU2dlk5cGVIcElwNTVOeXlMVUpBOXdwZndPNTh5YzRLYkJBWUdmOHZVUDVoSFdBNkdNTDM0eGJ0cEE2eGVDeWlhdjd0V09jTHI3endwdTdfMkJwd0lYQ3AydlZabHVWVnl3?oc=5",
-   "summary": "Binance, BNB Chain and Taiwan’s Financial Giant KGI Sign RWA Agreement Kriptofoni",
-   "published": 1798008600,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798026075,
-   "id": "eb5237d0b29e8385",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -30122,7 +29851,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9c26338facaff08b": {
    "title": "Bithumb to End Trading for an Altcoin - Koin Bülteni",
@@ -30346,7 +30075,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7baeb8376acd165f": {
    "title": "New Zealand Dollar rebounds as US Dollar weakens despite rising Fed rate hike bets - FXStreet",
@@ -37661,7 +37390,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2d778bbad6206ae2": {
    "title": "Key facts: Bitcoin China draft widens ban; Strategy buys 1,500; ETFs see inflows and outflows - TradingView",
@@ -48964,7 +48693,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "655e23aed57a806b": {
    "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
@@ -50877,7 +50606,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "61a2254a85bbfa4f": {
    "title": "LINK Price Jumps 10.8% in a Week. Can It Break $8? - Bitcoinist.com",
@@ -52950,6 +52679,122 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "276300a91bb3e376": {
+   "title": "China’s bitcoin mining ban could reach factories supplying BTC miners worldwide - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTV9vY3FuRXJzTjlMSXFvYVpSQWp3SXg3QkJ5cTZLTXlZd0hWTEpab0ljSHlqeUNHMWpHSGxxeDBYczNOVWJUeURSRGNxNFNoWDJrbGpOVVJqMXRUc1RMZzJBSlJiOW1MUnZ5ckhVcUYyQjkzdjdiNXBFUGZhenMzNHdITzQwZkVqTG1ncDV4VDVpRDhqNFhpdkJfUi1tVUtDeUg1WDdMeV9PZ2h0SUtfR1FncnhCcHRO?oc=5",
+   "summary": "China’s bitcoin mining ban could reach factories supplying BTC miners worldwide CoinDesk",
+   "published": 1798181119,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798181475,
+   "id": "276300a91bb3e376",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9be8a394628d237b": {
+   "title": "Will Solana extend its gains amid persistent buyer support? - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUmxMMU5PbTVLdG5xLUZWX0hMREhQeXVJUXdWalhMSm8wNmVWQ0xlamVvVDRTVVE2M1EtTjZHOERPZjUzX2d5RUlfTVdRdG9fNzdTUzFPQzBNcHByY3RMaDRXQWpITmdXLVFEVUdLN0J6ZzBXOU13VmhQbWV6SlhfdDgyRF94RG16WE5ZYmdPcXpKNWVUdGtHYVNVVklFd0hP?oc=5",
+   "summary": "Will Solana extend its gains amid persistent buyer support? Traders Union",
+   "published": 1798181070,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798181475,
+   "id": "9be8a394628d237b",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c61cb277749dee4d": {
+   "title": "Bitcoin Nears $50,000 for First Time in Two Weeks as Oil Slide Revives Risk Appetite - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80V0NVcnBzMzhMVzVtYWg5MWVyMWVhZXdjVHMtdUtEekdxMXplUmZNbl9KTEdPb0RKVTQtdDRmWHg2bmo3c0xGS3IzeW1jc0hJd2huQQ?oc=5",
+   "summary": "Bitcoin Nears $50,000 for First Time in Two Weeks as Oil Slide Revives Risk Appetite bloomingbit",
+   "published": 1798180832,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798181475,
+   "id": "c61cb277749dee4d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e86d53d23ee4dd4": {
+   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UMVJUSk1fWEF3NGFZLUUyT0NETWtvNlktaGtrSGdCSlktOUJ3NFVrN3dDVURyTG9BeHhlVWZIZEY3SDJCVDUwU2ZlOGczVHY0YlFGWkJB?oc=5",
+   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
+   "published": 1798167198,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798181475,
+   "id": "9e86d53d23ee4dd4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "31d7c98057407f7f": {
+   "title": "BNB Chain Post-Quantum Security: Can It Handle Quantum Threats? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZEFqZmlMYzVnTkRzRGxkZ3h0NDVzUnlyN2wtSUpjSVkxVFJIQVEwWVYwd0FWSkRvTXhOeHduU1g5Q2lWajM4X1JXUjRTY1l6cDZuMk1ZYVhsSm5jMTdib0pnT05ZX1B1bUl0V0xsc241UG5kSG1rUE5YckttQkQzcW5pS1RPUQ?oc=5",
+   "summary": "BNB Chain Post-Quantum Security: Can It Handle Quantum Threats? CoinGabbar",
+   "published": 1798176000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798181475,
+   "id": "31d7c98057407f7f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c8d1c57b42cbd38": {
+   "title": "Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPQW1mQmJOMThuZWNBazduQjByaHJZSnMxU1BaenJmcFBpWlYyRkdVaUNqNGtjUHU3b3lMS09xNnFmNldqd2NpVXFpcXVZb2xYX1ZMSG1rS09xMHl1a0x1cW5aR2JoRHpPQzZiTW1NSXk2VE5KZ2trbklNWnYtWDR1Y1hFV0ZuU1RwVzlnUGx6bGc5TXR0VjB0OTBCODh6a3RHVTB6anhjamFYZWxodDFxcWdCNlNCYnVTN3ZZQkxIQkdXQU10RUFwV1BscVcxTTU3OXp2NGFzb0VYYVNrQzliY3VhNFpIRlk5ME9DNlVCd2U2MnpCTUQ2WjUta1ZaQVl1NjNMRUw1SWJOWkFaREE2cTNPYkdOOHRDMHhDVldLYkx0RGdPZnRReVJR?oc=5",
+   "summary": "Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock. The Globe and Mail",
+   "published": 1798166418,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798181475,
+   "id": "5c8d1c57b42cbd38",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
