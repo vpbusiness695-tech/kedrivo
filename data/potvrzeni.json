@@ -31,12 +31,10 @@
   "LTC-long": {
    "coin": "LTC",
    "direction": "long",
-   "since": 1798188074,
-   "until": 1798195274,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798201885,
+   "until": 1798209085,
+   "status": null,
+   "trades": []
   },
   "ETH-long": {
    "coin": "ETH",
