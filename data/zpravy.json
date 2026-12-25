@@ -1,140 +1,5 @@
 {
  "articles": {
-  "2530888ac5319e20": {
-   "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
-   "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
-   "summary": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
-   "published": 1798054262,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798054300,
-   "id": "2530888ac5319e20",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "264c966ed250c224": {
-   "title": "Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data",
-   "link": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
-   "summary": "Bitcoin fell toward $46,000 on Dec. 23 despite underlying US inflation largely matching expectations, exposing lingering concerns about further monetary tightening. The cryptocurrency traded at $47,311 when the Bureau of Economic Analysis released its November inflation report. As of press time, Bitcoin traded at $46,922.10, while Ethereum whipsawed below $1,500. Clometrix estimates that Bitcoin t",
-   "published": 1798054201,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798054300,
-   "id": "264c966ed250c224",
-   "score": -0.635,
-   "words": [
-    "selloff"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "280f97560183ad2f": {
-   "title": "Coinbase Releases Its 2027 Report! It Lists Three Conditions for a Bitcoin Rise, and Evaluates Ethereum and Solana! - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LTGVYaEltZ01WOEMyZ0pyN1RRUWxlSllRazdiWXphb2E1OFNlT2FGZEstSVU3WWJnMTRfNkNjRzRvV2ZBS2wwT3RiWXRxU242X2pTVVM5cVA3X1k?oc=5",
-   "summary": "Coinbase Releases Its 2027 Report! It Lists Three Conditions for a Bitcoin Rise, and Evaluates Ethereum and Solana! Cryptonews.net",
-   "published": 1798054704,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798054890,
-   "id": "280f97560183ad2f",
-   "score": 0.716,
-   "words": [
-    "lists",
-    "rise"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1a319520359e2ca8": {
-   "title": "1 EUR to SOLLC - Euro to Solana Lean Classic Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GNmpucTBUbGgwUVFzLVZXTS1lak9nMkRhYzBtTEdlYnhFa2FLb1Njc096Z1dlN1g4NmVybmRJRU14cjJXYnlYbm5HQ3Z4SlFjS1hHOHlkbXkzSTBZRGNhaHFhUEM0bEhrZ1dkZkxNTmVxdzdBU2lDUw?oc=5",
-   "summary": "1 EUR to SOLLC - Euro to Solana Lean Classic Live Exchange Rate Bleap",
-   "published": 1798054687,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798054890,
-   "id": "1a319520359e2ca8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
-  "086605e80295bf31": {
-   "title": "Cardano founder Charles Hoskinson joked that Op... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdVA4OHdGNkp3T1RQX3RGWGtGSDJxeHV1WGJDV3BVV08zWTRkNlBZX0UwdzhqYnRkZm5XQTR2X2VDdXNuYzQ0aklKTWVDNmJfNWhjRFFGUWJaZlRwZGlrdHJnMF9rZUthX01yNXg2TlhoaFRVUDRmdGViSE5hVEVodkJJVkdIdlBfLWtFNEtFSlUxeVVYdjJPQQ?oc=5",
-   "summary": "Cardano founder Charles Hoskinson joked that Op... Pluang",
-   "published": 1798054586,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798054890,
-   "id": "086605e80295bf31",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "21a76e77fc7d262e": {
-   "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNGFlV01DSU5ZRk1YbmE1SDZFRk5LVEVzZkxvTmc1dnlHZ09OWFdvdndwX2JHRnEzaWJsSGt0bUdsVmdueXNaYlVjeG9VZVFmbmFvbjdibjhBUHFXTXV3aVZSUVplQW0xNzFVUnBfSkw5cXJ6ZmFtbXc4bWdLSTJDb2F5OGlWd3ppODRnZEs5T0M3eE9VLTZId2VjYzBiY3M1X2xjTXZNSHdQaHgwNTRtUWY4VTI4V0NrQnh2dnlEeko1aVhyRnNoY1VIZUNIY1g0Nm4xa0gxdmJSMFJIekc2TWNaeTBCam1I?oc=5",
-   "summary": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation The Block",
-   "published": 1798054260,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798054890,
-   "id": "21a76e77fc7d262e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2e7aeaa5f9261fa7": {
-   "title": "Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORVI2dzlQSzFJTmstRzlFQjJOWjJDdm1oRFVEM0VMNXFIVHNXdnc3YUd3eVhNajh4a3BHclphci05OFRiU0pBUkh1R2V0TEhheU5JVjlpXzVqangtajlORlY0Yl9rVXpFYnFnWDc3aWhTYTB0UVhLSXA2UEduMDI5MTFfdkwzNVkydXY1RFc4RWNmOUlNa2hPUFdPNjh3Zkl2aHFCdHFBd2lMWS01aUdxdERoZ1Q2dVBqOGNtcjdmVjJKVENkQWp5eU03SUttSnJiZVhRdEhsV3RjdGs3Q1k1blpHcHdIRldsdjBj?oc=5",
-   "summary": "Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins. The Motley Fool",
-   "published": 1798054202,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798054890,
-   "id": "2e7aeaa5f9261fa7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "3cfc670149505f70": {
    "title": "Aave Activates Dynamic Borrow Caps on Ethereum Core",
    "link": "https://thedefiant.io/news/defi/aave-activates-dynamic-borrow-caps-on-ethereum-core",
@@ -655,25 +520,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "a2aa74cb6929d320": {
-   "title": "Cryptocurrencies: Bitcoin Holds Under $50K - ETF Database",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenhHUFlqRnFyU1ZWWW9vWWt3WER4dWlaNnFzZEt4RUI5UzV3eWFNbmFFeE9mbjA2dDFKVF9mRDhyZm5fejhoTG9ZTVpLRXkyUmdQcFV1NkpzWTVLSDdOY0N5VUlBTERDVUhwSVlmeU91RDBDWjFhZkxBT3o1a3ltb29QblY?oc=5",
-   "summary": "Cryptocurrencies: Bitcoin Holds Under $50K ETF Database",
-   "published": 1798054261,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798057884,
-   "id": "a2aa74cb6929d320",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d7270712b9436f06": {
    "title": "Ethereum Developers Pick Post-Quantum Plan for Izar Upgrade - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2ZiMG13dndoNlJXd0JMMDB5UnI4dUE4Zl9Hdk9uXy16emlES1FDZ3JpaHFZR29YWlpBbU5jOFlxeXNxQUh4YThjUGRvcTFLaXR1a3pWZ0tPU3MzalJEOEhlQmtpZXh3VEFickozSi1RRzdWZVFmZ2Y2aUpGaVNsc21NdjBCbmxKcmxOY29B?oc=5",
@@ -830,27 +676,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7ef5cf2f2fe17b97": {
-   "title": "Dogecoin bridge: $5 million loss after issuing fake DOGE - CoinSpot.io",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYVFtSmw2aUxmVWdzb0t2VFZWWWlRTWtlQXVOamNYamx5MGRaRUU4VFZBWWp5c2dOa0RQSElqY2RJQ1NBdnY2S0VyTFU3ZUw2cEhJN3hIZXNqRGM4a0x1c0VwMHVsWEJTVVNKbzJ3UTNHZDBFeTctTHR0VmtCZVptSS1LdnA2VXFGZWdZU0Z5WkpwSHRKNFcwUTRMZmdMWHdBU3dDaVZzLVo5MXI5bUE?oc=5",
-   "summary": "Dogecoin bridge: $5 million loss after issuing fake DOGE CoinSpot.io",
-   "published": 1798054817,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798058468,
-   "id": "7ef5cf2f2fe17b97",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e67ce3e8d88e956e": {
    "title": "Better AI Stock: Nvidia vs. Anthropic - Nasdaq",
@@ -6059,25 +5884,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e96b8c4126193938": {
-   "title": "Solana Lean Classic (SOLLC) - $0.000001098 - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fanEtb3lyYVVZVW1UZlN2LWJGMGZzVTRwN00xaEFQbHBjZGpBQXdnMk1VdjVvWjdjcmZIVXlpV0F1TDVLV1FiYVZtTVZzcVpIc0VKNWJERzF6RVJrbkpBeERlZDBscF9jNTE0Y2ZXbThucUFGQktzRE1n?oc=5",
-   "summary": "Solana Lean Classic (SOLLC) - $0.000001098 Bleap",
-   "published": 1798054200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798083091,
-   "id": "e96b8c4126193938",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "c8eda6ccf3e4a96c": {
    "title": "Sui Is Down 89% and XRP 79%. Which Is More Likely to Recover Its All-Time High? - 24/7 Wall St.",
@@ -27809,7 +27615,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "49d1446587627a0a": {
    "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43% - The Globe and Mail",
@@ -28014,7 +27820,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "655e23aed57a806b": {
    "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
@@ -30235,7 +30041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "22219d05fed97341": {
    "title": "Bitcoin ETFs Reverse Course With Fresh Inflows: Is BTC Finally Finding Support? - CryptoRank",
@@ -30506,7 +30312,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "75b7945b6e7cefc9": {
    "title": "XRP price at Dec 25, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -32079,7 +31885,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "31d7c98057407f7f": {
    "title": "BNB Chain Post-Quantum Security: Can It Handle Quantum Threats? - CoinGabbar",
@@ -33370,7 +33176,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0be8b2ece23f995e": {
    "title": "Quant Price Today | Live QNT to USD Price, Chart & Market Data - Binance",
@@ -33387,7 +33193,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -36147,7 +35953,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ed6a819476fa2514": {
    "title": "1 BURNBALL to BNB - Burnball to Binance Coin Live Exchange Rate - Bleap",
@@ -42069,7 +41875,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3067790bb4d0df73": {
    "title": "Dogecoin Price Forecast: DOGE ticks up as long traders add positions - www.tmgm.com",
@@ -42623,7 +42429,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "be71b2aad9549289": {
    "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - Yahoo Finance",
@@ -43203,7 +43009,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6423d42b514cb097": {
    "title": "Dogecoin price on 25 Dec at 2:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -44909,7 +44715,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d60762c91fb01ee2": {
    "title": "Quantus Price (QTC/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -44926,7 +44732,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "180a7fab5b264dcb": {
    "title": "Binance Word of the Day 26 December 2026: Answer and Clues - CoinGabbar",
@@ -45317,7 +45123,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "217a81a3177c38e8": {
    "title": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - NewsBTC",
@@ -46236,7 +46042,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a74aea1acf82babd": {
    "title": "Convert 10 ADA (Cardano) to JPY (Japanese Yen) - Bybit",
@@ -46608,6 +46414,76 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a448fbc91487d535": {
+   "title": "10 Top Solana Wallet Options in 2026 - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LSXN5TEwzYXBEMkRhNzhBcFIwQ0VuVmZLbTcwazR2QmFEZ2JrYmVISTg5Q21wNXFPcEs2ZEVwRk5pcng5LU9SUzJlUU5RVnJ4THRVWHhpWXZueFFQSU1RcDJzMk9HMDhDNzJ4dFhrMA?oc=5",
+   "summary": "10 Top Solana Wallet Options in 2026 FinanceFeeds",
+   "published": 1798227424,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798227661,
+   "id": "a448fbc91487d535",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d1121bad965d4ff0": {
+   "title": "TRUMP vs. PEPE: Which Meme Coin Faces the Bigger Obstacle From Its Token Supply? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQXlnOGlsclBlemZ3Ry1KWk5mVWx3eXJKUUl0TDBnTkpxbFhPWE1LNnpCYmJISmJTY1BlN1ItV3F3dGpjQm12dWUwdnQ4TG9pckdqVVlGNGprZVpxZ3pGRmhiUGlPTVJNUWFkNHR6ZVlFeF93cEVOQXR6YV8tcmFFR0hFaFM1ZGtCdTBQa1Vvb0t1eWt1MUd1WV95dnZrRnMya3ZxUm5lSXdydTJCRV9xcVduVnlfZTROMUFMeXNyV3lsaFFEeFpEOEVkYmx5eFZrYkE?oc=5",
+   "summary": "TRUMP vs. PEPE: Which Meme Coin Faces the Bigger Obstacle From Its Token Supply? 24/7 Wall St.",
+   "published": 1798227180,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798227661,
+   "id": "d1121bad965d4ff0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5220cf106ced5525": {
+   "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQmxzR19wa1VZcFlMX1lCcXl3M2VzZ3FjRTNPOHQ4am9GekFOZkJDQ0Fna1BmU1pwb0xZeENLYnhtMW51bE9Nd2lOOVN5R2N1UkJvTzJVMk45M0I1RUE5MXJfUW9kYmxmZE5nM3RFUGF1SWZma2pFV2ViRzFpNmpxaFg5Z1owd0Nja0ZvdWFn?oc=5",
+   "summary": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once AOL.com",
+   "published": 1798213122,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798227661,
+   "id": "5220cf106ced5525",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d8a9fdfcf0657060": {
+   "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation - Washington Times",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTVSLV9WYXU4UHRqYTh2c1lwTFpJeFZLWUMtemR1QlN0UVp1RmpGRmJyanFkZHFjT1lHY2tMUnFSeUwxVE56em5BUXYxNUNnUFNkSXRRQ2RycWpnLVh4SnFzeGtSNVhfb2ppbGg2dVcyNFZEd0lDQndQd3FmdWhVMmt2YWxxSE8ycHF5QW9qWnhpRVRnVXMxNHhxcHV4VlBNNFlEVHRZOEgxZzIwcURxaklBa3g3UTlZ?oc=5",
+   "summary": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation Washington Times",
+   "published": 1798222886,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798227661,
+   "id": "d8a9fdfcf0657060",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1

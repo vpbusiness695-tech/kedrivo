@@ -16,7 +16,7 @@
    "risk_usd": 39.53,
    "notional": 3907.14,
    "entry_ts": 1798224666,
-   "checked": 1798226995,
+   "checked": 1798227661,
    "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,900 $ pod 50h průměrem 5,962 $; RSI 14: 37",
    "quality": 76,
    "trend_ok": true,
@@ -73,15 +73,15 @@
    "risk_usd": 23.74,
    "notional": 2022.9,
    "entry_ts": 1798224666,
-   "checked": 1798226995,
+   "checked": 1798227661,
    "reason": "„Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - “; sentiment ETH +0,43 (29 zpráv za 24 h); trend: cena 1 575 $ nad 50h průměrem 1 572 $; RSI 14: 46",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.98,
-   "last_price": 1575.38,
+   "unrealized": 1.22,
+   "last_price": 1577.09,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -15500,14 +15500,14 @@
   ],
   [
    1798225296,
-   1763.2
+   1765.4
   ]
  ],
  "next_id": 216,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798226995,
-  1763.2
+  1798227661,
+  1765.4
  ]
 }
