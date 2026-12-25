@@ -1,43 +1,5 @@
 {
  "articles": {
-  "78fc67df21224e0d": {
-   "title": "Bitcoin's 2027 Bull Test: Will Cycle Hold? - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2RaUHYxVUlhT19aLTIzSXhqNnp1RThrWlNlQnZHVnB0ZmF1cGVTazBnRzN6YXZRN0ZNT0JPSnEzT2NGWHNIRUVwLXk4V1JiQXVqTUhlYjFaM19jckV0NXhmODlyZXFiVVlrRDVBZDg1Y0lqc1VxbXI1Y3dnWV9VWEFDYTZfelYw?oc=5",
-   "summary": "Bitcoin's 2027 Bull Test: Will Cycle Hold? Briefs Finance",
-   "published": 1798065960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798066261,
-   "id": "78fc67df21224e0d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8ed189c809435a46": {
-   "title": "Stripe’s Bridge trust bank opened with a scaled-back launch, OCC letter shows - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb3M5MHZIa0NZaE80VjhzamZLOUJwUW5pRmgyQzFUZHVhTjJVRTZxNmxYVGZxc3JZd05qMl8zYnhkNGw1TGJrMEdCdk1Fck04UGdiQzlLNzFabTVEeE9VOGFyQWFsejgyVi1mU25OR3RlLXZWTi12MWVVb2t2bGNXM3VIeVBNQkpYTnI0?oc=5",
-   "summary": "Stripe’s Bridge trust bank opened with a scaled-back launch, OCC letter shows Cryptonews",
-   "published": 1798066048,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798066261,
-   "id": "8ed189c809435a46",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2f73db3b9c14eacf": {
    "title": "Missouri Declares Cyber Emergency to Protect State Systems",
    "link": "https://thedefiant.io/frontier/ai/missouri-declares-cyber-emergency-to-protect-state-systems",
@@ -744,23 +706,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "93bb3b1d6140ec46": {
-   "title": "Buffalo vs Denver: 1st Quarter Both Teams to Score - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FVGpJWFlpb3pJYmxCcmNUSkpmaDlEVkdqdy1PXzA2anVzQTlpazM5TG5nUnJGVGRlUlo2RlVIV0JnWnJ5LXNRUWRzWkNmMjgxdlBVSWVZUmoybzU3ZDNacEZ5cFBlOHZiVnhNSU1lczNzUzV6aGx3?oc=5",
-   "summary": "Buffalo vs Denver: 1st Quarter Both Teams to Score Coinbase",
-   "published": 1798065705,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798071670,
-   "id": "93bb3b1d6140ec46",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "3d15cfe0f9960391": {
@@ -3200,27 +3145,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bfb0bf3eb4ac3a49": {
-   "title": "Binance, Taiwan’s KGI Financial, BNB Chain Explore Stablecoin and RWA Partnership - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRY2N2a3JQc2RrTUdvY3NtUFpyNlU5QkpFX1pEZ1VPanU2Rm9qLWlDTjZtWjVRN0dFZ3djZkNJTnhteE5IMWNYUUthV2k1Ul9yX05qTQ?oc=5",
-   "summary": "Binance, Taiwan’s KGI Financial, BNB Chain Explore Stablecoin and RWA Partnership bloomingbit",
-   "published": 1798065916,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798088502,
-   "id": "bfb0bf3eb4ac3a49",
-   "score": 0.537,
-   "words": [
-    "partnership"
-   ],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -23422,7 +23346,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6d89609678e04da3": {
    "title": "Solana PDA Explained: 3 Inputs, No Private Key - FinanceFeeds",
@@ -23497,7 +23421,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fe4a1150e6ae9170": {
    "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Globe and Mail",
@@ -35535,7 +35459,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "466d20c94593cc4d": {
    "title": "Bitcoin Is Down for 2026. Is It a Buy for 2027? - Yahoo Finance",
@@ -36157,7 +36081,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "677c5c637e983713": {
    "title": "Naira Appreciates to N1,397/$1 in Christmas Eve Trading - Business Post Nigeria",
@@ -38917,7 +38841,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6423d42b514cb097": {
    "title": "Dogecoin price on 25 Dec at 2:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -41723,7 +41647,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "df52017608b28938": {
    "title": "Can Chainlink reclaim $7.84 as short-term momentum fades? - Cryptonews.net",
@@ -43228,7 +43152,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "85febc83fb83c475": {
    "title": "Prediction: What Would It Take for Chainlink to Reach $100 or Solana $1,000? - 24/7 Wall St.",
@@ -44215,7 +44139,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0a66d3c84356f2b6": {
    "title": "Thin Year-End Trading in Focus as Fed FOMC Minutes and BOJ Opinions to Shape Next Year's Rate Hike Timing - BigGo Finance",
@@ -44500,7 +44424,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f051f43f60e42053": {
    "title": "Michael Burry Picks Broadcom as Its AI Chip Revenue Surges 245% - CryptoRank",
@@ -44537,6 +44461,115 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "c6b5f8bf34b7782d": {
+   "title": "Ethereum trades higher as traders assess ETF inflow streak and its impact on capital flow risk context - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeldUbTQ4VDVUbVNXZkhvTFZsZWpuVTFybGxha05FZDZwMEE0Rjh5R01yRGRSdWg2Nlk0ZlcwZUtFQ29jdGRkU3BSVFROTjFVQi1jYU5LVExkTi05a2N0T2pMa2xSRG56MDNGM2tXQ1RzQVNsMk9EX0VwazFmMzF6WUFhSFUydU95NndhbG9jdjRBd0k?oc=5",
+   "summary": "Ethereum trades higher as traders assess ETF inflow streak and its impact on capital flow risk context Traders Union",
+   "published": 1798238494,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798239063,
+   "id": "c6b5f8bf34b7782d",
+   "score": 0.751,
+   "words": [
+    "higher",
+    "inflow"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6b9794bb7fc76fb3": {
+   "title": "Binance and Tether founders top crypto rich list, leaving public investors out - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JUzZxM3dwVUQxZy1XWk54N1F4YllUYUtoUDJUeGhYMnRNWjVOLTFkR05aTnZYeDlJU2s2Sm5ha1JhWFJVeVNlc3IxSEtPSlB2VTJ0dUZYZG8?oc=5",
+   "summary": "Binance and Tether founders top crypto rich list, leaving public investors out Cryptonews.net",
+   "published": 1798216803,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798239063,
+   "id": "6b9794bb7fc76fb3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c5d789a22d8bc9a": {
+   "title": "MEET48 Price Today | Live IDOL Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zUkZEc1FRTFVhZFFqS2c0NFMyclowd3E0emxXS1dzNzZJOE1NdWgyT1lDRDJ0RUNaamcwY1NxRVk1N05Ld0RjVkEzc2RESnFoUUsxYw?oc=5",
+   "summary": "MEET48 Price Today | Live IDOL Price, Chart & Market Data Binance",
+   "published": 1798208940,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798239063,
+   "id": "2c5d789a22d8bc9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b1739cbd0ed06d4": {
+   "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia) - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmUwaHIzdDF4UXZTUFdnS05nUWdxcUFLUUpmTHJzTzlWNS1SR3RvM3hRVlJuOEVpRS1IV0tpdUxPV1d5V1h3bHlBX3lOXzg3T2hzNURhUkVDZ0VPTlZYMU95anBUMldMaGtVMzUxRnFBdUVVOHNwMFNPVVV0cWM5UDBZNmIyOE96UVV6Yk40ZHlqZmNNWC1iVWVXV2gzb0NmcGFTUGt6Z2JqUmFI?oc=5",
+   "summary": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia) Yahoo Finance",
+   "published": 1798237501,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798239063,
+   "id": "0b1739cbd0ed06d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9332210dcc6ec156": {
+   "title": "US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027 - Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5",
+   "summary": "US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027 Stocks Down Under",
+   "published": 1798238640,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798239063,
+   "id": "9332210dcc6ec156",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f91117e123064e9": {
+   "title": "Trump again takes aim at the Fed, calling its rate hikes “ridiculous” - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVXptbjJHX3B6WmtCa3RWanZoVHZRYmNDb0RWN25FQnZmc3pxOVl6dDYwOHZIVnJ2ZFNKQ05aaFIySTUwSXpRWEtVLUU1X1QtYUNZLUxCTzhRWHlHQ1Rtcjc2Q1U3dloyVlEwbHF4MTBQVXFCZjB3VElGQ2t1M1ZQaEdGVXoydVA3dmhDYXJENTJNZ2gwRjFmZUtVemdydlZJNkVtTEtwblV3anpIbzJLdTlzeHAwaUcyaUJ2aENjQXotQQ?oc=5",
+   "summary": "Trump again takes aim at the Fed, calling its rate hikes “ridiculous” WEEX",
+   "published": 1798213065,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798239063,
+   "id": "9f91117e123064e9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
