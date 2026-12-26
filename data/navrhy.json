@@ -24221,37 +24221,37 @@
   "393": {
    "coin": "AVAX",
    "direction": "short",
-   "quality": 71,
+   "quality": 68,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 5.6,
-    "RSI": 10.0,
+    "RSI": 7.7,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, RSI 10",
+   "why": "shoda zpráv a trendu 30, riziko trhu 10",
    "entry": 5.73,
    "sl": 5.7736808416695045,
    "tp1": 5.6644787374957435,
    "tp2": 5.6426383166609915,
    "tp": 5.6426383166609915,
    "sl_dist": 0.04368084166950445,
-   "qty": 746.1907853639369,
-   "notional": 4275.6732001353585,
-   "risk_usd": 38.603,
-   "profit_tp1": 28.95225,
-   "profit_full": 67.55525,
+   "qty": 373.09539268196846,
+   "notional": 2137.8366000676792,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
     "sentiment AVAX −0,48 (1 zpráv za 24 h)",
-    "trend: cena 5,730 $ pod 50h průměrem 5,827 $ (−1,67 %)",
-    "RSI 14: 38",
-    "ATR 14 h: 0,0291 $ (0,51 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "trend: cena 5,720 $ pod 50h průměrem 5,823 $ (−1,76 %)",
+    "RSI 14: 36",
+    "ATR 14 h: 0,0299 $ (0,52 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,48 (1 zpráv za 24 h); trend: cena 5,730 $ pod 50h průměrem 5,827 $; RSI 14: 38",
+   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,48 (1 zpráv za 24 h); trend: cena 5,720 $ pod 50h průměrem 5,823 $; RSI 14: 36",
    "news": [
     {
      "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
@@ -24263,7 +24263,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,774 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,827 $.",
    "ts": 1798296667,
-   "valid_until": 1798306871,
+   "valid_until": 1798307407,
    "paper": true,
    "trend_ok": true,
    "sma50": 5.827451600000001,
@@ -24273,16 +24273,16 @@
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
-   "quality_factor": 1.0,
+   "quality_factor": 0.5,
    "sizing": {
-    "factor": 1.0,
+    "factor": 0.5,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 55,
-    "winrate": 41.8,
-    "winrate_low": 31.5,
-    "kelly": -0.2805,
-    "why": "pásmo vráceno do fáze A (ztrátové 620× po sobě)",
+    "bucket": "60–69",
+    "n": 21,
+    "winrate": 33.3,
+    "winrate_low": 19.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 21/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -24307,11 +24307,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 1.0,
+    "factor": 0.5,
     "notes": [],
-    "risk_after_pct": 2.0,
+    "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4275.67
+    "notional_after": 2087.99
    },
    "id": "393",
    "status": "novy",
@@ -24319,7 +24319,7 @@
    "messages": [
     6630
    ],
-   "checked_ts": 1798299671,
+   "checked_ts": 1798300207,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, RSI 10\n\nVstup: <b>5,730 $</b>\nStop-loss: <b>5,775 $</b> (1,5 × ATR)\nCíl 1: <b>5,663 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,641 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 55/50 obchodů)</b>\nPozice: 731,30403 AVAX ≈ 4 190,37 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5\">Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.</a> (Google News: XRP, −0,48, 3× zdroje)\n• sentiment AVAX −0,48 (1 zpráv za 24 h)\n• trend: cena 5,730 $ pod 50h průměrem 5,832 $ (−1,75 %)\n• RSI 14: 38\n• ATR 14 h: 0,0298 $ (0,52 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,775 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,832 $.\n⏳ Platí do 17:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 74×, úspěšnost 42 %, průměr −0,02R\n🥈 Druhý nejlepší: SOL short se skóre 91\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798299671
   },
@@ -24430,16 +24430,16 @@
   "395": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 62,
+   "quality": 60,
    "components": {
     "shoda zpráv a trendu": 12.8,
-    "síla sentimentu": 17.8,
+    "síla sentimentu": 16.2,
     "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 18, shoda zpráv a trendu 13",
+   "why": "síla sentimentu 16, shoda zpráv a trendu 13",
    "entry": 49339,
    "sl": 49687.568150337494,
    "tp1": 48816.14777449376,
@@ -24454,13 +24454,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC −0,13 (65 zpráv za 24 h)",
+    "sentiment BTC −0,11 (67 zpráv za 24 h)",
     "trend: cena 49 339 $ pod 50h průměrem 49 387 $ (−0,10 %)",
     "RSI 14: 52",
     "ATR 14 h: 232,38 $ (0,47 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming? - CCN.com“; sentiment BTC −0,13 (65 zpráv za 24 h); trend: cena 49 339 $ pod 50h průměrem 49 387 $; RSI 14: 52",
+   "reason_short": "„Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming? - CCN.com“; sentiment BTC −0,11 (67 zpráv za 24 h); trend: cena 49 339 $ pod 50h průměrem 49 387 $; RSI 14: 52",
    "news": [
     {
      "title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming? - CCN.com",
@@ -24479,7 +24479,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 49 688 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 387 $.",
    "ts": 1798299671,
-   "valid_until": 1798306871,
+   "valid_until": 1798307407,
    "paper": true,
    "trend_ok": true,
    "sma50": 49386.992,
@@ -24533,7 +24533,7 @@
    "status": "novy",
    "auto": false,
    "messages": [],
-   "checked_ts": 1798299671
+   "checked_ts": 1798300207
   }
  }
 }
