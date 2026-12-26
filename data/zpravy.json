@@ -1,108 +1,5 @@
 {
  "articles": {
-  "95d0729c623359d4": {
-   "title": "Bitcoin Rises as AI Stocks, Softer Oil Lift Risk - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVJFZ0o3RXcxY29ETUNTM205RkpwdTI5WmNPNGpCSWVpRTMzT0M3eDVvaGN2dGRaWjJiNWFoclUwSzdlTnkxdHprZllKUW5vejFYYTJuVXZoNzViaDdjUXVHcUhuMlZETy1KLXgtY29fcFlCMF94MDZvNmdWM3U3VTNYUzB0N3Y2VFNhM19YaUxoUQ?oc=5",
-   "summary": "Bitcoin Rises as AI Stocks, Softer Oil Lift Risk Briefs Finance",
-   "published": 1798125180,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798125669,
-   "id": "95d0729c623359d4",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a2f0f6070c24604c": {
-   "title": "Coinbase shares climb as Bitcoin recovers on Christmas Eve - StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGo3eWlMZFFqbFVsOHgyeFk3cEgtSUt6eV9RSU9JYi1yd2ZTZUNzTmRFZ2tueVJTX3Q5U2pRVURjUE0tTDhyNHhJS3duU01CVzhaNnFFUTZRY1JCc2N0VVV6UkpHcDEtYkoyZmJtYmtkQjlhdGhxUlN2MThrTjBUemJYOTdSVUlDaUFaSWkwNmRpbExIYXRKX2ZoX1VFTlRFWU45MXo3Q3JULU9NNUVISW9n?oc=5",
-   "summary": "Coinbase shares climb as Bitcoin recovers on Christmas Eve StreetInsider",
-   "published": 1798125103,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798125669,
-   "id": "a2f0f6070c24604c",
-   "score": 0.635,
-   "words": [
-    "recovers"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "be47b81c83b8f1a0": {
-   "title": "Sam Altman calls for US AI agency: what it means for WLD - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rOXRQQXFydDdvaTkyY2FHamJrRWxVSFVKc3Y0WmRYM04yVWg1WVhiMWZwMkdEdklwZ2VOU083X0M4aGpHdGpGbmFocWNfY2JDbWZ6eEpfNnBMd1lNeEhGT3RvSERMT2N3N2c?oc=5",
-   "summary": "Sam Altman calls for US AI agency: what it means for WLD CryptoTicker.io",
-   "published": 1798125302,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798125669,
-   "id": "be47b81c83b8f1a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "76c1cd6730b22120": {
-   "title": "Bitcoin Tries to Reclaim $50,000 as Whales Accumulate 80,000 BTC, ETF Demand Remains Weak - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52ZjEtZnNuT0tndDlPV2J6aENrbHUzdkVKeWRVOXN3WFJMOENVV1JCRy1jQU5nM05sUnZ4SlphZmx4enVSdm5KNDZzYTFzZ1Z3QzhVLQ?oc=5",
-   "summary": "Bitcoin Tries to Reclaim $50,000 as Whales Accumulate 80,000 BTC, ETF Demand Remains Weak bloomingbit",
-   "published": 1798125629,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798126286,
-   "id": "76c1cd6730b22120",
-   "score": 0.149,
-   "words": [
-    "accumulate",
-    "weak"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a92e17acb10505fd": {
-   "title": "ADA climbs higher as buyer support drives intraday upside - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbk01SHcydUlQaUpxZDIyeVFwVWFTaURmNExqSkZSc2lybHNHeXlqZ21lbXJ4NmJPd0FRRF9FYm9yZkJnbzEzdGx5OXV2QndueXNIOWVRU2Q3UWswMHJ1cUhiUkpWMmRsNHhBaHJWa0FDcTNtaTN4dklicHhHUWMwUGJMSGZoaEpScjZxT2RMV2VFanF2c2lpMjNwd195Zw?oc=5",
-   "summary": "ADA climbs higher as buyer support drives intraday upside Traders Union",
-   "published": 1798125457,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798126286,
-   "id": "a92e17acb10505fd",
-   "score": 0.751,
-   "words": [
-    "climbs",
-    "higher"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e964da66cb605c13": {
    "title": "Ethereum Attester Slashing Pause - App Developer Magazine",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tcHQ2bDFpTmlzMzQtaFVud0dtcjBabEVxdW9aekU3bWFONnpxRlZ1ZHQwM0hRTDRGMkpzbmhNZWVkQlhkRmx2d3lYYUVRQjdtME1kSWZSSTZGWkxWbHV0Uy1RaUFad0lrd2JiUS1PNWVJaXZ3?oc=5",
@@ -2054,23 +1951,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f153fb32624027be": {
-   "title": "Now, right after the downgrade, is not the time to buy Nvidia - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOclNvdGNFUFVJcVRZc0kzSmsxdTFmTFlQREY0b3hZblFta2JDZEJfVTBLWWlrWXVTcEgxYlR5aUJyb0R3SmJBeldLWC16UVFteW1Da19Fb3lxWlpvbm5CVTBzV0dZSWhPbUVyVExDM2o4UDR4VjRhNGNnS2xBYzZNaQ?oc=5",
-   "summary": "Now, right after the downgrade, is not the time to buy Nvidia Yahoo Finance Singapore",
-   "published": 1798125420,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798132870,
-   "id": "f153fb32624027be",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "89c3a63a2219a553": {
    "title": "Mortgage Rates Climb on Christmas Eve as Markets Brace for More Fed Hikes - Realtor.com",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzRuY2VYcE5WQTJFX2hmZ09kZmpaR0JhdllSRXZ0N0xaUHlCSTVLSTJ4VjBHZkJxSEZaOFpiWEFaQU81SXJKUGZROENCYkRHX1cxRWFuVWcxQ29UVjJGd2JVVlVaUVN6aG93NjVRUjFMSkdLY2hQTjk2X1ppQlVfN041ZVQ?oc=5",
@@ -2415,25 +2295,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "cfee3dce1eacd291": {
-   "title": "'You Could Buy a Whole Bitcoin?': Michael Saylor's Prediction for 2140 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ0FMaVpERTNIZTF5NTlNOTBxSnU1Z04xOFdhTnBBaEZxNUJ1RW9pSV9LM0JfYXlSTm1iZGdzQjQwQmM0RGQ5ZGxaWlJMenJ2M240cDhDb2xJSGV5QmREYXVwanp3WndhcTc0aXktVVoyemI3d3dDbTZGQm9QYVJJT1NVWWZVRURHTkJKWmdWdjliTmJHdVg4QVlkU2wxWTJiLWp4dDRmZ3lNeUZXdDFSQXp1UExrNVp5ZjZ6Mld0WFhwUQ?oc=5",
-   "summary": "'You Could Buy a Whole Bitcoin?': Michael Saylor's Prediction for 2140 TradingView",
-   "published": 1798125575,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798134665,
-   "id": "cfee3dce1eacd291",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9bc6851b1a3aeefe": {
    "title": "Bitcoin Has Halvings, Ethereum Burns ETH, but How Does XRP Control Its Supply? - Coinpaper",
@@ -4637,26 +4498,6 @@
    "score": 0.482,
    "words": [
     "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e60151c132b84b94": {
-   "title": "Yen Rebounds in New York to Upper 161 Range; Position-Adjustment Buying Dominates, Fed Rate-Hike Bets Cap Gains - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HNEwwQ294OWRxQmdBdjV3WjRQZEctYjBBTy0yN1FWWWkxdFlaUjgzVHNDa29VV2FwZDdqMkQ2VDE2b0xRM3VGVE9qdThvdnlKNUNyNzJpRDhWMUhpdGwyTjRGZm0zRzVieExSVU1LZlh6V2RPbVE?oc=5",
-   "summary": "Yen Rebounds in New York to Upper 161 Range; Position-Adjustment Buying Dominates, Fed Rate-Hike Bets Cap Gains BigGo Finance",
-   "published": 1798125115,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798143669,
-   "id": "e60151c132b84b94",
-   "score": 0.874,
-   "words": [
-    "gains",
-    "rebounds"
    ],
    "coins": [],
    "macro": true,
@@ -7408,27 +7249,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "90c8ddcae3759f08": {
-   "title": "Bitcoin $50K Odds Jump to 88% on Polymarket After Quantum Scare Fades - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyLWtENjJzQ2ZUS3l6NFNpYnRyTnh5b1RKWU51bkxpT3NSSi1IUTNOSGNBQno5OXVoYWN2MFVteWh6eHE0OFFKSEhZNERFaW9jN3luQnUwZzdzbEVJQlBueHAtLXFqT2ZwdzhhZU05STNuYksxcVdiNA?oc=5",
-   "summary": "Bitcoin $50K Odds Jump to 88% on Polymarket After Quantum Scare Fades shattered.io",
-   "published": 1798125510,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798160509,
-   "id": "90c8ddcae3759f08",
-   "score": 0.635,
-   "words": [
-    "jump"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -12847,25 +12667,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "77e649b1712c632c": {
-   "title": "SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcndYZFBGWEVQQmZNTTdMVmhIYlEzT09JMk5EeVY1V3Q2bEFXZ085d3M0OWltNVUzM0hrdjRhMnpoNHVpREhhd1hEZWFRS3hSUzJPNThkY1FsVkNMV2pwWVVJeXh2M3FNalA4VkVYckI2LW9yR0ZtRWJ4SHBxZmROUzVWSWFzc3VzTzF1a1VZc3NZUdIBtwFBVV95cUxOYlhCTG11V0o0N2Y3YUtHU2NNQjFJU290d2ZybHQ4R3VTY2JiSE5ScFZaNkU1NEFNNlZTc1ZsdnZTdWFkbmptZktHQjVNR0ZsVlQwaEpLaUdhbV9vVElKMFh3LTBJM3N5ZWRaTzR6UzZDcHVKbHl6THQwbF9WVW5PVzBmT295X3BuZFZkTG9BOHh2bU9GUGR5WkxEbkdUV3RGbkQzcVNXWmlhaXdpZDY0U19JVjhTbVk?oc=5",
-   "summary": "SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt Coinpedia",
-   "published": 1798125299,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798192268,
-   "id": "77e649b1712c632c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "9069585fe3191f07": {
    "title": "[Analysis] XRP Open Interest Surges $80.4 Million, Raising Risk of Short-Term Volatility - bloomingbit",
@@ -20344,7 +20145,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "dd53c718d7806c2d": {
    "title": "Deribit's $9.3B Bitcoin Options Expire With Max Pain at $60K - Cryptonews.net",
@@ -20775,7 +20576,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "f45c2af2e5f1a907": {
    "title": "Zcash Is Beating XRP and Solana in One Key ETF Metric - Coinpaper",
@@ -24132,7 +23933,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "4718b098506672bb": {
    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -25961,7 +25762,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f144d2efb7bab3b6": {
    "title": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders - TIKR.com",
@@ -31204,16 +31005,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8b15b3ae8affbc04": {
-   "title": "Bitcoin jumps to $49.5k as quantum-security optimism supports crypto",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
-   "summary": "",
-   "published": 1798125431,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1798266683,
-   "id": "8b15b3ae8affbc04"
-  },
   "28aa9bb1601e88c5": {
    "title": "ETH price range on Dec 26, 2026 at 1am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM3JqWlRFOS1mNUFJaERoRGUyQlhhSVVLR3RQTFBtYWFVeHR6cm9tbnZIdUI1OWF2QVJyMUFndFd4R1hzeVdabDNsWDhKUVI5VDJ4TUtqV3d2TmhjN09ZNkZzM2tiaXFFUzJ0elRaSW1ZdVF6clhDdXZRODk2MWxhLVVaNXVDb1pCX3pZV2JVLTE4aDRDV3RiTW1MRC1GWVdlYXNTZ3pMSmtSd2prUGVLZGYzblQyQQ?oc=5",
@@ -33697,7 +33488,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "20dd0a66178cfa77": {
    "title": "XRP Legend Bearableguy123 Hides Garlinghouse's Childhood PC in Art - Cryptonews.net",
@@ -36782,7 +36573,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "70e426913821baaf": {
    "title": "Polymarket Odds Today: Cuba Strike, Bitcoin, NFL Saturday - RG.org",
@@ -38336,7 +38127,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4f6f6ca5ff20afb4": {
    "title": "Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect - TIKR.com",
@@ -38748,7 +38539,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "257b4ccb219094b3": {
    "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
@@ -39205,7 +38996,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b0b01c8316969a0a": {
    "title": "Robinhood Markets Introduces 2027 Roadmap to Shield Bitcoin and Crypto Holdings Against Quantum Computing Threats - Crowdfund Insider",
@@ -39992,7 +39783,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0bca2d5df23aba61": {
    "title": "Every AI Tool You Need in 2027",
@@ -40218,6 +40009,210 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "3a0a8f3f7a49f21c": {
+   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+   "published": 1798297800,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798298462,
+   "id": "3a0a8f3f7a49f21c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "22a76452d09956df": {
+   "title": "CME Bitcoin futures clearing firms must fund weekend trades by Dec. 31 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGQtNDFnNWVEQjA4cG9jTVkzcTkxczFBOWs5cFMxcVFkOU9LLXZwcVlwem5jS0ZMbEx2ZVRZbWJBWWl3d1pRSUdlMlpjMTZqMnhScVVRWjRqbUhiNGxoVW5YOThQQ1ltWks2eUNPUEplRFp6dXVwdkR6aTdaZmktZ1NXWk1rZlcwc0JZcFp1Q3huOWk0Z3AzR1k2bS0?oc=5",
+   "summary": "CME Bitcoin futures clearing firms must fund weekend trades by Dec. 31 PrimeXBT",
+   "published": 1798297306,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798298462,
+   "id": "22a76452d09956df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "705eeeedff4772eb": {
+   "title": "China plans another drastic Bitcoin move after 5 years - www.thestreet.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcWNNOGJuemxTX0h1VnJ0LXlXNTI2ZnRobkcyM21fOHJlQmc0Ujd5TVVNb1JMZHY4VXJvT1lVR1pQclR5SWJtX25uWC1HSHFaN1hwNVYteVdVVEwtRHhHU3JSSkNxcnVNa0hUajR3WTdoNXdZT2hlNVo3VXRjSDQ4R05aZkRSNjVDSXdnQ2xDZllBR1d6djFOMFBybw?oc=5",
+   "summary": "China plans another drastic Bitcoin move after 5 years www.thestreet.com",
+   "published": 1798298100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798298462,
+   "id": "705eeeedff4772eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c81c8522b1b1292": {
+   "title": "Ethereum Drops its Crypto Fees to $0.002 But Solana Remains 4x Cheaper - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaThpY0hiOUxDajRXbFFKd3NyU1dfLUlmMTJVaDEwZjVMd0gwNTJRbkpNbWVsbUFuaTM2ZHVXV084WWdERGFlVlNQM01BMXN1b1JBcWdJQzRJQVdyWDViQl9ZdFpSRWV4UDJSY3o4U3pjRTMxdmJjdzRhbFZad0JSd2poTjZvblVPOS1JdVA3dWNwUG5fakw0b3B5amNDbWplS2xJ?oc=5",
+   "summary": "Ethereum Drops its Crypto Fees to $0.002 But Solana Remains 4x Cheaper Cointribune",
+   "published": 1798297500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798298462,
+   "id": "8c81c8522b1b1292",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41463fe5b171bc97": {
+   "title": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Jd2xuYUVUXzRIdmRaZkZuSzNCMXBGaWxlN0FiSTIyVmxiZ25BaXZFYWoxN1h3U01uaFNiSmh1d0d5MHJaTWd3SmJoaG5TNFdYLVl6LU5OVWJqUG94allucTdiRnVWQWlFRVllTzRacw?oc=5",
+   "summary": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak BeInCrypto",
+   "published": 1798291976,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798298462,
+   "id": "41463fe5b171bc97",
+   "score": -0.874,
+   "words": [
+    "plunges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ac9c52f73960b74": {
+   "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTHlJcWdtUGE0ck5tMndoMVlxeFdqRzdteVNhYWdBM09QX19kb002ZUlTdEh6U1lYa0ZIQ2p5Zlp3UUI3S1JtQ3ZzOUIweTY4TE1GbHItckhVbjBSc1oyZzQwMndmVDRSVXJ4U3NpUVZ5RFNrZVVveVlfN2d1VWNmTHkweWJlYmxIOHJjdEc4TTBBZW9sVGtFNnY4Nm1STmZaUXIzQWl2RXlTSl9jNUFVUnI2THR4Nmd6d09fdWNWRmxuMTFiV3hUbE84V2cyVGpvUlpRSTVNNThyZw?oc=5",
+   "summary": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning 24/7 Wall St.",
+   "published": 1798291080,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798298462,
+   "id": "3ac9c52f73960b74",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dfe114681350c09c": {
+   "title": "FILE PHOTO: Illustration shows NVIDIA logo, computer motherboard and decreasing stock graph - The Daily News | Texas' Oldest Newspaper",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQX1lKYlRPcE85R3VGSGt2QVVMRzVoTjlzQlZlZWhtYl9ySm85SmJQLXI5YUlHaE1DVk5KNmtxOWtvYVdpYkVIaXZhMm50NWQ5djRaRjBGZ1pIVDViSlJ6blZPOUxfV0dSY2p0LVVEYUtjaWNkcEZaTlA0QUwwbC1nT1VwdWZJU1RjQVpQSUNHS1JuVjFod0N0NnlxNHhVMUNUUTFyVDcwSjdULXB1NGJmYjc2anlucHo5YkpTQlFTaDk5a1ZlSUkteGZkRzE2Y3BhNEdXRmRNc3B2a2FqSDNlbW16ejVvTlZkOG5OREI3a2tJODZPZEl6MDdiNWJQZTYzMzhlbTMxQXNza2NnM1BOWjZ3?oc=5",
+   "summary": "FILE PHOTO: Illustration shows NVIDIA logo, computer motherboard and decreasing stock graph The Daily News | Texas' Oldest Newspaper",
+   "published": 1798264801,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798298462,
+   "id": "dfe114681350c09c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b298e8ec2eaa8c05": {
+   "title": "Gene Munster Admits Focusing On AI Fundamentals Was A Mistake, But Believes Investors Buying NVDA Stock Now Could Be Rewarded - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQajNCblNMUUFvZENPdGNTRVlQWHR1RHJyaEJiTkN2dWFuUC0wRFVXNUE5T3U4VkYzVldlajh6YWVISlhiNTBObVo1NExienEzTUswdFNSMGh4NDAxbGlSNzRDbHVXek94YUVNLUcxc2hRYXdOS0xxemRWempUT2huenQ4eEhxbW5LTmFkTWFBa3VrbVdXeEk0NG5RWXpyYnlLbUFDTVBnV0pyV3RYWi1uQ0Z1cDVEa3hkWGQ1NQ?oc=5",
+   "summary": "Gene Munster Admits Focusing On AI Fundamentals Was A Mistake, But Believes Investors Buying NVDA Stock Now Could Be Rewarded Stocktwits",
+   "published": 1798213909,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798298462,
+   "id": "b298e8ec2eaa8c05",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a11b94bf2fafa26c": {
+   "title": "Forget Nvidia: Super Micro Has More to Lose From Singapore’s Megaspeed Charges - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU0todlVJUGxmYmxldUZRR1M4YWxmWVJ2SlR4SEpkaS1sakJ6akdfWVN3Qkg0cC05bkI5bUF5OFM4UDdTTHpUODZqb3BLZ01SMzVUbDBhTUttbUplNGg5RlRVUlVYR01UUW9ncmQ4aWFxN2pJbGFMSUZ4MkFiQUx4OEREMzVIZ1E4VFh2T25VU0RqSXAtekk2R0pwMWdmc2ZoaFM3R0F1N05XeVBqeE5idnJ5MVFXU3NUWnQwRmdTa0xCYWg5SUJWTnJZWWg3TnhOMno0bTNXUlhfb2c?oc=5",
+   "summary": "Forget Nvidia: Super Micro Has More to Lose From Singapore’s Megaspeed Charges TIKR.com",
+   "published": 1798283022,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798298462,
+   "id": "a11b94bf2fafa26c",
+   "score": -0.716,
+   "words": [
+    "charges"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab9e2b6b324e3344": {
+   "title": "Fed’s 2027 voter rotation may tilt policy toward the doves - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVS01aSDJUbllwcWJBREhTOGhFdXUyV181dVhNWXNmdUl6bFRqdEJ3SUNCWmU5aUYxSXFWbkZDSDlXeENUdkxibHJmVzZIeEJfT0tEbXNuUmpSQjh0YXhaaU9RNk1MMTlMUGppVTZ5dHhic0E?oc=5",
+   "summary": "Fed’s 2027 voter rotation may tilt policy toward the doves Cryptopolitan",
+   "published": 1798298433,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798298462,
+   "id": "ab9e2b6b324e3344",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "698d8b05aa46fb15": {
+   "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmh4S2ZRcHRCdEE4TTFUNlI3d19hUlZGdDQ1TjhlUXhWd1FiRmtKVWdkdGVRdUhjeFN6WVd2TzZaV2ZDRFJCNkl4eFY3bEd6NWxFS0hzOGhVM1FxNl9yRFQ1b2I3c19pYUJtLTQ3TDg4dldNRTR6Z3JnR195VmtUckNGR1JkekVleVUzcEVzZw?oc=5",
+   "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight AOL.com",
+   "published": 1798275608,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798298462,
+   "id": "698d8b05aa46fb15",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }

@@ -61,12 +61,15 @@
   "BNB-long": {
    "coin": "BNB",
    "direction": "long",
-   "since": 1798234865,
-   "until": 1798242065,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798298462,
+   "until": 1798305662,
+   "status": null,
+   "trades": [
+    [
+     "papir",
+     125
+    ]
+   ]
   },
   "BTC-long": {
    "coin": "BTC",
