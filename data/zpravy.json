@@ -1,99 +1,5 @@
 {
  "articles": {
-  "5a827b8264fe8a31": {
-   "title": "Bank of Japan Weighs Two Paths to Blockchain Settlement",
-   "link": "https://thedefiant.io/converge/infrastructure/bank-of-japan-weighs-two-paths-to-blockchain-settlement",
-   "summary": "The central bank used simulated money to test payments tied to cross-border stock transfers and domestic asset transfers.",
-   "published": 1798112093,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798112464,
-   "id": "5a827b8264fe8a31",
-   "score": 0.38,
-   "words": [
-    "settlement"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9c1e639dd93c8dbd": {
-   "title": "ChatGPT Predicts Bitcoin’s Price Every Christmas Until 2030 — Its Bull Case May Surprise You - CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYkFGQjFFeG9KMGZLNmp5SXU3UUF3dXc2Qy1LYTlBbld0SGdoZ0k4cFZLekxsa1VDenkyTHE1SHYwTEJJaHZVMi1iaHZlN3ZyWUF5aUloTDhRZDVJUHJKWUhUTVFmSEFqeE92OWpOVXVUSFdsUGNPUy1pdTRCRUgyanZ4NGJjSTg?oc=5",
-   "summary": "ChatGPT Predicts Bitcoin’s Price Every Christmas Until 2030 — Its Bull Case May Surprise You CCN.com",
-   "published": 1798111936,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798112464,
-   "id": "9c1e639dd93c8dbd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2878a5a9c8d3b398": {
-   "title": "8 Cryptocurrency ETFs Are Being Shut Down in the US! Bitcoin, Ethereum, and These Altcoins Are On The List! - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oQjJRbTU5b3l4VUFqY2JUaGFGMDNfem15cm1wRi11V3d6dGg4UmNiVmNiOXdPaGQtaGkxdVpvUzZsXy1qQTFOYnFlM0puT1hadlhQUEk0N1g?oc=5",
-   "summary": "8 Cryptocurrency ETFs Are Being Shut Down in the US! Bitcoin, Ethereum, and These Altcoins Are On The List! Cryptonews.net",
-   "published": 1798112070,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798112464,
-   "id": "2878a5a9c8d3b398",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a802dda396eac22c": {
-   "title": "4 Reasons Why Nvidia’s Biggest Fan on Wall Street Cut His Stock Target - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
-   "summary": "4 Reasons Why Nvidia’s Biggest Fan on Wall Street Cut His Stock Target Barron's",
-   "published": 1798111980,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798112464,
-   "id": "a802dda396eac22c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "32494647d51da568": {
-   "title": "Trump Credits Commerce Secretary for the 'Lutnick Bounce' in Stocks - NVIDIA (NASDAQ:NVDA), State Street - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR0dtUTRRTi1EbjhxQTN1aVZ0UEN2VU1ROU4tbEpBUXUxMFdkSHd3RXVldEM5RkVhMGRsYkpzQ0ZBOF9KTk5oMzA0bklkQ0FGRTNuVDdsTFJUZFBab1VOZEFPT0tiMC1BSGh0VWFTQ2xHNkZvLUtlSlN3MVY1WXV3RkJaWkl5UDdZVThwVm52S1pfVG02aGlOQU5BTmY5a0pKUldSRFgwYWxfUHgtT05lNU9RZC1oVmFkY1BjNTZ1amhwZXNLUWpFQjZwY0FNWG1l?oc=5",
-   "summary": "Trump Credits Commerce Secretary for the 'Lutnick Bounce' in Stocks - NVIDIA (NASDAQ:NVDA), State Street Benzinga",
-   "published": 1798112046,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798112464,
-   "id": "32494647d51da568",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "505d5db52a9a8b3e": {
    "title": "21Shares and ProShares to Close Eight US Crypto ETFs",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-and-proshares-to-close-eight-us-crypto-etfs",
@@ -162,27 +68,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "26109870ba45f169": {
-   "title": "Ethereum News: ETH Jumps While AI Hits a Surprising Wall - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQME91UDE3XzZrUU45VUJfY2pnSGlEZFFxUzhQb1RHSHNwZXdSNWRnLVVONURmbDZsQzhFVDl1eVpvTUxKaVlnN09NM2lNWndwTUt1X19ZdXpybmJfdFpxZGQ3QUhVTlFaUTZmR2NBU0pRaWNVc3hhV3hkXzNsc1c3bDFGLVFFM01lazNJ?oc=5",
-   "summary": "Ethereum News: ETH Jumps While AI Hits a Surprising Wall CoinGabbar",
-   "published": 1798112400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798113060,
-   "id": "26109870ba45f169",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -570,23 +455,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "daf8d6cbc36c0eac": {
-   "title": "Tron Inc. Stock Token Goes Live on Poloniex; Withdrawals Dec 25 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sdXVKbDBKV3NKTm9hTUtkNnRoVjRldW1McDljMUFoZWZlM3J6Szc4cHgxMVp1T2c2dEpTODd5eTN6VmFRajhUUWhxSl9EaDBnNE52SHZTaDliV0hsNlNFd0FaSDlhb2pWeVl2cXFvMmlmZURGQlE?oc=5",
-   "summary": "Tron Inc. Stock Token Goes Live on Poloniex; Withdrawals Dec 25 CoinGabbar",
-   "published": 1798112280,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798114868,
-   "id": "daf8d6cbc36c0eac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d96f1bb5e04ac138": {
    "title": "Could Pepeto Listing on Christmas Day Be Santa's Biggest Surprise? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc3A5QTJXbk1IbFNZUWZYTGc2emJDeGlPSGs4UHF3YU9NMXVHeXZ3ZFB6b2lpVVlRWndBQjVQckRra0xtWlZ4RnFHLTc0ci1TdUZCTUJ0ZENfTW1fRy03NTI3SFcxWWppazVGVG84UlFfSkQ2Wi1yeEFLQ2ZwNXMxSkR6QU1GUQ?oc=5",
@@ -599,25 +467,6 @@
    "score": 0.537,
    "words": [
     "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a810b5b729032b8c": {
-   "title": "Is Coinstore Shutting Down? What the Evidence Shows - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3U2US03WGdmRlBJaS1aZUFFSFRfS3JpU0Ewek5QNXRBSldjX2g4NmZtYUp3b29LMHZPazc3cC1ac28waUM2cFh5aWNNM2oxNWNZdmJ6M0JlX25SazI1OTk5Sk0wU1pJai1QWHNSNnJnUW5UQ3lYanNzNlhpQzFCbF9oYzQ2V2xwMG1kdw?oc=5",
-   "summary": "Is Coinstore Shutting Down? What the Evidence Shows CoinGabbar",
-   "published": 1798112220,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798114868,
-   "id": "a810b5b729032b8c",
-   "score": -0.221,
-   "words": [
-    "down"
    ],
    "coins": [],
    "macro": false,
@@ -660,40 +509,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e22a97d3dd75be5b": {
-   "title": "Good News For Nvidia Stock Investors - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVNMdEFmQlZrcUFPbV96M2xvRG1wNFFZSUN3V0N1WVNTeUdrdzF2MEVwWUt6ZDhFaTdFdnBXS0dVeTFSRTB1NWgxY0ZzMHYzdkRzRjlYVmI3aGVwZV92RVZiY3d1dFdQQkVTT0szbG5QUXdsNXBqcWxqV1VuSkJIRURMelpnTmhMU0VNM09mLU9EV1djR1Rib0tsSlY?oc=5",
-   "summary": "Good News For Nvidia Stock Investors TradingView",
-   "published": 1798112396,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798114868,
-   "id": "e22a97d3dd75be5b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "fe68c9586166f66f": {
-   "title": "Michael Burry Bets on Broadcom After Exiting Nvidia - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUpzZGt6ZWVEbkxWdUt2ME40cEUxTnlxaS1oc3Q1WDFPMzZ6UmJhaXluaXNPd1lwcmczbm1lMjlCUEk5Y2xfV1ZCMURUNFhGLUN1UUQ5MWFnZkFRc0J3ai01OHNUYWtBaUJaOU1IbmM2UDZSQVE4XzNpWWZuaUVtYUh0SjJmVEpiLTJVdk5XSnJvcWpEamthUWVfdDg0RzVtVGc?oc=5",
-   "summary": "Michael Burry Bets on Broadcom After Exiting Nvidia Yahoo Finance",
-   "published": 1798112459,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798114868,
-   "id": "fe68c9586166f66f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1505,25 +1320,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9def1d9017d73dcd": {
-   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-   "summary": "Federal Reserve raises interest rates, citing persistent inflation Mahomet Daily",
-   "published": 1798112184,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798117869,
-   "id": "9def1d9017d73dcd",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1f5ae0c315f1a918": {
    "title": "United States Dollar Index remains range-bound near 21-month highs - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS2tVVWFWYktTSHdUaFdneUE1WHNLOWpRalZkRkJKN3llZVM2V1dNNU5nRjVORTNsaDhTNDAxNy1HY183RXJwbVMyS1ozV2RlNUNqR3l1dTJUdkx6N0hRUk0wQUw3MlVLanZmMXdybGdaRmtLcTdJcWVWaDRpMXVQUkdvek5SbzVuOGxxcUE1dllSdkVsSHprOHhXWjRyTGhUY0hfbXZHV09mcThESmc?oc=5",
@@ -1600,25 +1396,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fab548944abc2b28": {
-   "title": "ChatGPT Predicts Bitcoin’s Price Every Christmas Until 2030 — Its Bull Case May Surprise You - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXBRTXdoRjJJSzVJbFN5Q1o5NV82OVBNc2lmS3JjRERnNmFlREs1X3ZMV0ZpUXlUVDdTQjdCM1prSFJKSG9ZTEhyOE5sODNyNHViY01CeU04STh4MlpDRUdBak9PeVhJMmlPc3IyYk00RENjcjhFQU0xTnd2WlVlT0hQQzUtejNIN0Vqb1VNU0Z4ZGkzZ19CbUhoMmlBekIyOGQ0?oc=5",
-   "summary": "ChatGPT Predicts Bitcoin’s Price Every Christmas Until 2030 — Its Bull Case May Surprise You Yahoo Finance",
-   "published": 1798111936,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798118471,
-   "id": "fab548944abc2b28",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "cfec757b67427dd4": {
    "title": "Bitcoin price to $85K in 2027? Blockworks Co-Founder Unveils 17 Bold Crypto Predictions - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QeUxuVE5GOWtURVBxZERkbXFXUzZqM1pjNWZxUmRSSFJ3M3FwLWNCZ2hNQ1RaQ29JS1AyYlRGQUx3VEhqSTZmZGx6ZzQ1Wjk4S1RPV0VCd3FYZFRNa1NjeGRsSHd4NG9PR0J3X1B4eUpiMEhIRjlaTQ?oc=5",
@@ -1632,27 +1409,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "08a45ec4ec2f196a": {
-   "title": "Bitmine Launches Ethereum Quantum Security Alliance: What It Means for ETH - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcFpkX0N2T25oajVoT3cxcmlGMURLWGlQYVJkZGZMZU0xV0tCNHBwWERzci1vMjZXNFJSYlh6eHRrVG8tTmFtSllNSk55azdScTJiU3dzZFUzZC1lczRWbWpIT0k2aGl2RGhWa1JYWTZOWHBrQ2c2MjJvelpEdkF6ZGcxUXdMSGpQc2FwNTZrZkJkcWRFemxRcG5lUVJqajNKdDJNVmtB?oc=5",
-   "summary": "Bitmine Launches Ethereum Quantum Security Alliance: What It Means for ETH WEEX",
-   "published": 1798112143,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798118471,
-   "id": "08a45ec4ec2f196a",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -13132,23 +12888,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b83d6471673450e5": {
-   "title": "Good News For Nvidia Stock Investors - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLTNuTkw4bEdIRE5zdlNNeW8yR21rZm1JUEQ4clNIX0R3UnpTY1FsU1I3aHJyUVlNdW1jdENESnVIekVja0k5ZE1Zdlc1VWh0YkNZUnZjZmgtOENkejJnYmJKS01MNHZtSTdBbXJLN0xqSDl1V21ZYW9aWUN6RmRTaTRsaWVvOTJqVE5CN01QaXYwdUhZZzlqdFhqdjJNdw?oc=5",
-   "summary": "Good News For Nvidia Stock Investors Yahoo Finance",
-   "published": 1798112396,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798166488,
-   "id": "b83d6471673450e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "8d83f789b068917f": {
    "title": "Citibank Expects Federal Reserve to Pivot to Rate Cuts in H2 2027, With AI Investment Slowdown as Key Variable - BigGo Finance",
@@ -28377,7 +28116,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ae340b801bef3d9a": {
    "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders? - Cryptonews.net",
@@ -30736,7 +30475,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4d642810b8d6a81c": {
    "title": "Vote to Decide the Fate of Binance-Listed Altcoin Coming Soon - Bitcoin Sistemi",
@@ -38889,7 +38628,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "972e881028419e58": {
    "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Jacksonville Journal-Courier",
@@ -39167,7 +38906,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ba541359bb1c29a1": {
    "title": "Fed may raise rates further in 2027 amid persistent inflation - UA.NEWS",
@@ -40336,7 +40075,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "506c7df327dd5337": {
    "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
@@ -40489,7 +40228,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a344df694ec742f2": {
    "title": "Bitcoin Hashrate Falls Below 1 ZH/s, Down 14% From Peak - BigGo Finance",
@@ -41239,6 +40978,135 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "a2ec5b1cdcf84eb4": {
+   "title": "XRP ETF price today, XRPETF to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EblFLcjBBRWZ3VElrMFljSV9ieHVWdTZlUnREd1NGMXJpLUE4XzgzRWdBcFRUUjlheko2U1NtU1cxZGhfU2tDSFczMUVlNFlsd0hrVGVROVg?oc=5",
+   "summary": "XRP ETF price today, XRPETF to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1798278598,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798285262,
+   "id": "a2ec5b1cdcf84eb4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8ebc5f1134c62688": {
+   "title": "XRP Burn Plan Could Backfire on Holders – Here’s How - Coindoo",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QM2JQWWJjR0xwSG8yeHBDOVZKblp6TDFlWmlIYmt6YlV2Ukw0ejVrOERIVDFKeThIbU1zam9BV2lpdFQzWEcyVkdQTC1YM213NXNPbjMzNE8wRVZDa0NrUmo5SEl5ajQyanFxWnZkMmd3MFB3bjBVcmJn?oc=5",
+   "summary": "XRP Burn Plan Could Backfire on Holders – Here’s How Coindoo",
+   "published": 1798273632,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798285262,
+   "id": "8ebc5f1134c62688",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a65ab0e973a41a4": {
+   "title": "XRP Price: 2 Hourly Levels Shape Neutral Outlook - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ1E5M0FULWRTN19lTGo0aGU0TGRoejVPUjRzTlVxUUN6cXJTaTdITGJBbG0zX0g4elRZVkNQRG9rVkFQbEEzemhCalhqQUMydVp1YTBubXBmWVVnSzB6cm9tUENfZnRheVlQRlJWWG9RSl8zTmQ1VURFYmtyX2xRblhFU3ZuMXhiMUNPMGFuc0NUUWIxYkx5REF2R19NWVFL?oc=5",
+   "summary": "XRP Price: 2 Hourly Levels Shape Neutral Outlook The Cryptonomist",
+   "published": 1798265713,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798285262,
+   "id": "1a65ab0e973a41a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67c1b2fe0f81b742": {
+   "title": "Top 10 Countries Where Cryptocurrency Is Restricted or Banned in 2026 - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPempCSUxOck94NXNfS2F1MVJPeXVQUjZsaXFZa3dEMmNnaVFyUGk5ME44WTFtSTc2NjhUek5vUzJGS0s4SXVKTmVuTFctTG54S1l6QmEwSWdnSERFckVNZHJyRnN5bWRBSVl6STlHTW55UnJsVXZjUGc0bTh3eS1ja2xWekFGUkw5S0tJcDJLbnZYMmhYQVRLZ1J3MXFHWnREWFQzQ0tnNkt0ZGF6?oc=5",
+   "summary": "Top 10 Countries Where Cryptocurrency Is Restricted or Banned in 2026 The Crypto Times",
+   "published": 1798284600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798285262,
+   "id": "67c1b2fe0f81b742",
+   "score": -0.905,
+   "words": [
+    "banned"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "7ab34f0c60e0b3f1": {
+   "title": "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia? - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZlRBM0pzZ0tQNUpnTlB3a3o1ZjJVMDdFVGN4cUttU1RwUEVvaS12T09XX1d2WW4yX3RaS1k4NHJpSkxSWmlpcXdBaUlVd2FBb2NqTHUyMzdQOUU3bHpLQzAtSzdrUXE1S3ZnX1Azbm9WcjZEOE9KQm4wT1R4QktoSFM1WkItcUVDdjc0TzJlS1RXWW0xaWJLbVJvZzlObWJjZXVmR3pDdV9ZcEpHbWl4RnZQRnpnZEhzVGNZeQ?oc=5",
+   "summary": "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia? TIKR.com",
+   "published": 1798281675,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798285262,
+   "id": "7ab34f0c60e0b3f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c85db3cfe2879f98": {
+   "title": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNalFFNGJHSFVUVmZzYXlSTm5hZnhnYXRLcmZkbnYxd3NTUHI1aF9RWUIyeEtUR1EzdURoUDNxVlQ0dVFST0oxSVJCNXcyR2NPZ0tVX1RsZnNPVUptMHFtZ2Q5SVAxVWdJSUtQbFB6X3ZCREROaEFnV2hES1dQZE5OQ0V4ODJ0SmFkdHcwdDNkcTRKYWFuOEczc1BidVhGMWxkTHRGN2U0TW11d0xSVXpNMXFtZllnNy1BUTNtS1h1SUZVVHdQMFlYd0Rod2RBYWlZUHlORzc2dmJCa1JOV1Vkb0VHbzlKVjh3a29taFhWWnpYTThTYzJjSjdLMTNrNEkxM1hwMld6ZVE0U2VvWTN0TWZrMVY?oc=5",
+   "summary": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders TIKR.com",
+   "published": 1798285076,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798285262,
+   "id": "c85db3cfe2879f98",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68b2872b99db48a3": {
+   "title": "Fed Could Hike Rates Twice Early In 2027 As AI Boom Changes Its Outlook — Strategist Warns Investors May Not Like What It Signaled - Asianet Newsable",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRERuTEVpd01mWE01aEdEYzhzZzlMOVZQVzFFbHJ4QUFIRUFpM2JIbzdnOU8xQkwtOUV5aDYyTndZdVlSaUpxNkhBTVExbEdTSEZEUmR2TXR1eExQSmFMYmlfYUpyTnZyUk5EZ3AyY1BaSVJFVXcwREVXUnFhamozX0ZESWZBMnVNSUZ5V2dzY3lGYWZiRk91V1JoajI5Tkh3aVpUODlTQ1liRjByTXN2NDBnSWFXcUZ6QUc4VHFvN2gyMjNTd3VDZFRHdzM1N0VKY2djdEpLaS1xZU81MHB3dUNNZHJrYWI1UUlETGk0TGV6QXEwRkRaMzI2MWNpWDFEaDd5UktuSlNhVHZ1T050VzZJX2RPc28w0gGeAkFVX3lxTE53MFZGR2dvZ0RJcjEtRDRXOF9mQ3JRWUJNalBlUUlnZGhZdjNlcnZHRGE2OEFYQWg2NmFWOXZuLWR3ZnhFSWdVOEZVWGc2MHVKcHdzaDRpTHRENlMyWFdLemlKc29UdVBwbWtXdUFwOVkxbkhWTU12R2dRRHVMb2NsM2Njb2dwY2V0NE52MjFPd3pROXp6YXQtLW1QazdUS0RuaEF3Nk1WbVU1S0V3RENLWEFRaXo5TzRySHVHLV9xVm1vcUJIRjhHc3FRazA0b0hNeTZHUndPdmtTYjFET1JGWmR2WHhxNnhPNTdscHE4ZXR2dURBc1lBZjJ2bEk5clFzd3l3aUtBQUo2RWtHUGlwbGlYZ2VaVHJsT0c1aVE?oc=5",
+   "summary": "Fed Could Hike Rates Twice Early In 2027 As AI Boom Changes Its Outlook — Strategist Warns Investors May Not Like What It Signaled Asianet Newsable",
+   "published": 1798284608,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798285262,
+   "id": "68b2872b99db48a3",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
