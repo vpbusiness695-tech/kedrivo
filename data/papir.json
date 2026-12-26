@@ -16,15 +16,15 @@
    "risk_usd": 9.89,
    "notional": 891.35,
    "entry_ts": 1798254000,
-   "checked": 1798307469,
+   "checked": 1798308094,
    "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,18 (28 zpráv za 24 h); trend: cena 1 572 $ pod 50h průměrem 1 582 $; RSI 14: 40",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.93,
-   "last_price": 1577.61,
+   "unrealized": -5.42,
+   "last_price": 1580.24,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 20.28,
    "notional": 2028.95,
    "entry_ts": 1798282902,
-   "checked": 1798307469,
+   "checked": 1798308094,
    "reason": "„Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite“; sentiment BTC −0,19 (65 zpráv za 24 h); trend: cena 49 340 $ pod 50h průměrem 49 559 $; RSI 14: 52",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.49,
-   "last_price": 49366.5,
+   "unrealized": -5.15,
+   "last_price": 49431.1,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +128,15 @@
    "risk_usd": 20.28,
    "notional": 2905.14,
    "entry_ts": 1798298462,
-   "checked": 1798307469,
+   "checked": 1798308094,
    "reason": "„BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar“; sentiment BNB +0,54 (1 zpráv za 24 h); trend: cena 466,60 $ nad 50h průměrem 465,39 $; RSI 14: 62",
    "quality": 60,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.02,
-   "last_price": 466.43,
+   "unrealized": 0.9,
+   "last_price": 467.06,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -163,8 +163,8 @@
      "why": "BTC za 4 h +0.1 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 40.56
@@ -9993,14 +9993,14 @@
   ],
   [
    1798304503,
-   2018.47
+   2018.24
   ]
  ],
  "next_id": 126,
  "streak_reset": 1798138020,
  "pause_until": 1798224420,
  "equity_last": [
-  1798307469,
-  2018.47
+  1798308094,
+  2018.24
  ]
 }

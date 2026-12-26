@@ -63,13 +63,15 @@
    "direction": "long",
    "since": 1798298462,
    "until": 1798305662,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      125
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-long": {
    "coin": "BTC",
@@ -96,16 +98,6 @@
    "direction": "long",
    "since": 1798202464,
    "until": 1798209664,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
-  },
-  "LINK-short": {
-   "coin": "LINK",
-   "direction": "short",
-   "since": 1798048760,
-   "until": 1798055960,
    "status": false,
    "trades": [],
    "confirm_ts": null,
