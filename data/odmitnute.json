@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3724.66,
    "entry_ts": 1798254000,
-   "checked": 1798260074,
+   "checked": 1798260665,
    "reason": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,01 (72 zpráv za 24 h); trend: cena 49 382 $ pod 50h průměrem 49 727 $; RSI 14: 40",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": "384",
    "tp1_hit": true,
    "partial_pnl": 25.02,
-   "unrealized": 42.65,
-   "last_price": 48951.7,
+   "unrealized": 42.12,
+   "last_price": 48965.7,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -75,15 +75,15 @@
    "risk_usd": 19.3,
    "notional": 1646.34,
    "entry_ts": 1798254000,
-   "checked": 1798260074,
+   "checked": 1798260665,
    "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,19 (29 zpráv za 24 h); trend: cena 1 557 $ pod 50h průměrem 1 582 $; RSI 14: 31",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "383",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.24,
-   "last_price": 1557.8,
+   "unrealized": 2.33,
+   "last_price": 1557.72,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -117,6 +117,64 @@
    "base_risk_usd": 38.6,
    "source": "neplatny",
    "reject_reason": "RSI 29 je přeprodané"
+  },
+  {
+   "id": 377,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1557.39,
+   "sl": 1574.173776524978,
+   "sl_initial": 1574.173776524978,
+   "tp1": 1532.2143352125331,
+   "tp2": 1523.8224469500442,
+   "tp": 1523.8224469500442,
+   "qty": 1.0171601518877533,
+   "qty_open": 1.0171601518877533,
+   "risk_usd": 19.3,
+   "notional": 1584.12,
+   "entry_ts": 1798260074,
+   "checked": 1798260074,
+   "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,10 (30 zpráv za 24 h); trend: cena 1 557 $ pod 50h průměrem 1 582 $; RSI 14: 31",
+   "quality": 67,
+   "trend_ok": true,
+   "suggestion_id": "385",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.11,
+   "last_price": 1557.39,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Cointelegraph",
+   "news_title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "fees": 0.792058,
+   "slippage": 0.316823,
+   "funding": 0.0,
+   "funding_ts": 1798260074,
+   "trailing": false,
+   "atr": 11.189184349985299,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.8 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 30 je přeprodané"
   }
  ],
  "closed": [
@@ -26261,14 +26319,14 @@
   ],
   [
    1798260074,
-   186.15
+   185.71
   ]
  ],
- "next_id": 377,
+ "next_id": 378,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798259353,
-  186.9
+  1798260665,
+  185.71
  ]
 }
