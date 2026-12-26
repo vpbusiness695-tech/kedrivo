@@ -1,67 +1,5 @@
 {
  "articles": {
-  "042deecc6a333ab0": {
-   "title": "What Could 10,000 Cardano Be Worth in the Next Bull Market? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2RsTlliOU5QemNNNTFldUVZX3Q4ZmxIV2t3V1BXcklKcEVMaHAxTmpLWXZ0bzl0UUpaNkZMeE9iaEh0ZFZXRHU0aG5saHdScWd2YlN4R0NzVlBoMVkwZ1doUWg4THZPZU1rdTF4bGhEUnJwaGJ6ODVkMEJ5TmVMWm1IMEw4alhEbGt2c1dMUUVDa1dKMXFiYkRXVENha3VxalFQakxMMjNTZnZoS1VPSnNWVzdUaVE?oc=5",
-   "summary": "What Could 10,000 Cardano Be Worth in the Next Bull Market? 24/7 Wall St.",
-   "published": 1798073580,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798074059,
-   "id": "042deecc6a333ab0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "aa9aa74ab806d481": {
-   "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
-   "link": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
-   "summary": "A federal judge kept Drift users’ suit alive and asked Massachusetts’ highest court when crypto firms may owe a duty to third parties. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798074050,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798074669,
-   "id": "aa9aa74ab806d481",
-   "score": -0.999,
-   "words": [
-    "freeze",
-    "hack",
-    "lawsuit",
-    "stolen"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "28b9bd87b0691df3": {
-   "title": "Bitcoin Rebounds After Anthropic Quantum Security Study but Faces $9 Billion Options Expiry - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pbERWQml1WlJCbU1LVkd4Y3lmYzV6TGlHWmgyZ2xHdkNqUGtMZHRSSHhTOC0tRkNKQUpSdktQM0ttcjJ0T0JXZjg1M2pwSTBWRXlVNFdKZ0I0NXFFS09YMnZlTm8wS1pMRW1FS21Sa2prelNN?oc=5",
-   "summary": "Bitcoin Rebounds After Anthropic Quantum Security Study but Faces $9 Billion Options Expiry Businesskorea",
-   "published": 1798073703,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798074669,
-   "id": "28b9bd87b0691df3",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9429261f5ae5cc24": {
    "title": "Dogecoin price on Dec 23, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYXhSZl9EbkF0UGZIUkRvclVlWnNOZGkxVGFLT1gzb1NVVmNMb2ktd24yYktBQVZCNmlQVDJZcGdVRG44WUpwdzdnNHVacDltbWJocm5yamp0MU41bXl1OUJoOUpHRk9FMDhZeUdaLUQ3OW9QdmxCMlBqMzQ2VndJTC05SUlXZG9kMDRJTFhYc3VjZVdYckw0YWw4NlNkbDVsdlpNclB6cDdSSDBheW53el9JZ1E?oc=5",
@@ -80,23 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "42b1e1390dcbd94b": {
-   "title": "Zelenskyy signs law to tax and license crypto in Ukraine from July 2027 - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02b3BveGM1M1d0Y295S2ctN0ZSQjh0NTQwaFQyUldhdVlEczlXUE54SGtCRmdjWmM4bW1ZLVpYNUFKdGxta2ZNQ0poN1lvQkU5N2ZGSDFiTVdtR0NQaXNiUXRsbFUybHpJM21jQl9NSU5xT3NJUjU4c2s2Yw?oc=5",
-   "summary": "Zelenskyy signs law to tax and license crypto in Ukraine from July 2027 Cryptopolitan",
-   "published": 1798074022,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798074669,
-   "id": "42b1e1390dcbd94b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "093e24c0b206ec54": {
    "title": "Drift Hack Suit Tests Circle’s Duty to Freeze USDC",
@@ -9366,25 +9287,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6479ce67ce51ec8c": {
-   "title": "The Brewing Turf War In Crypto Regulation (CoinDesk TV) (Video) - Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3BsUDJ6TjlhVk1ZbFgxMmlpRUdLdFpCYlE0TkVzTWxhYlZ6cFdUN0RzYTFvTnAta0hzbjR5WG1rRVZvOHZ5NUcybjM1NTJ0VEdqdGxEc0ZQNWtDZnU2SW43LTlDR3FxSWxodFNIMlhZWll1Z2taVTRJNHhwY3UzY2s4MHRxV2RmWE9VQU05MUc4VUhCbXlwS3Z3T2owNjI1LUVYcFZDSWhNYlk1UGxCeGdlbjJjcExYWWV1aUxUdTh3cGZMSldFa3N6dw?oc=5",
-   "summary": "The Brewing Turf War In Crypto Regulation (CoinDesk TV) (Video) Legal 500",
-   "published": 1798073820,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798115489,
-   "id": "6479ce67ce51ec8c",
-   "score": -0.716,
-   "words": [
-    "war"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d7caf1502ddcb139": {
    "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQczJFX2dSZGs3a3dmWHp4d0NtVmMzcld0TU1sdkluMEhSOTYwblRVV1dhX2pBTXA3VHNobExzck15NlV0WEE1TVFudzU4THVnQXpWU3NWV0dxa0tMSW1oN00wYzVDY29SbXNDdnJIQmVkTXFzVnlfMzRfUFFBRFk5cF96cUNxNm8tRmlVWGFaRDZRRWM?oc=5",
@@ -12782,23 +12684,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e084e16db46ecdf3": {
-   "title": "Ondo Finance ONDO - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wTHpmU3AxNHA3MEoyQVlMQkQ1WHNiSFlQSjNBNkVzTHVERkhtNnNJaHdYVkdlMDFTU281S0xlaG40WkgtZ0k2MF9RZF9UZExVTndkems3NkhVaXlDdnlGRHAyNVQ2WVNpN0M1VzlB?oc=5",
-   "summary": "Ondo Finance ONDO Blockworks",
-   "published": 1798074028,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798125064,
-   "id": "e084e16db46ecdf3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -31794,7 +31679,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f4e498671f5e5a6b": {
    "title": "1 ADA to USDE - Cardano to Ethena USD Live Exchange Rate - Bleap",
@@ -31813,7 +31698,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6440f34423f6f4d0": {
    "title": "1 LINK to QNT - Chainlink to Quant Live Exchange Rate - Bleap",
@@ -31832,7 +31717,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "07ebf03949429265": {
    "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 - The Motley Fool",
@@ -32015,7 +31900,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0002091271a7607f": {
    "title": "U.S. spot Solana ETFs saw $4.11 million in Dec. 24 inflows, all directed to Grayscale Solana Trust. - Pluang",
@@ -32288,7 +32173,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4babd575f0886ddf": {
    "title": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas - Yahoo Finance",
@@ -33627,7 +33512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c96832c513bf5bc8": {
    "title": "Convert 1 VND (Vietnamese Dong) to ADA (Cardano) - Bybit",
@@ -34952,7 +34837,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "201c4fd72bb068db": {
    "title": "Major Whale Is Converting Bitcoin Into Ethereum in $337 Million Portfolio Rotation - Kriptofoni",
@@ -35332,7 +35217,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "76d11e5f7d07d2f3": {
    "title": "Pyth Network PYTH - Blockworks",
@@ -35368,7 +35253,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "fa378c00e319285c": {
    "title": "Crypto DATs in 2026: A year of reckoning and changing business models - The Block",
@@ -35724,7 +35609,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "f018edab5ab184f0": {
    "title": "1 ADA to HYPE - Cardano to Hyperliquid Live Exchange Rate - Bleap",
@@ -35743,7 +35628,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "036345ea8cb397da": {
    "title": "1 ADA to MORPHO - Cardano to Morpho Live Exchange Rate - Bleap",
@@ -35762,7 +35647,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d0ebf004360570f0": {
    "title": "Gold fluctuates as traders weigh Fed rate outlook - KLSE Screener",
@@ -37824,7 +37709,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "181c63301a4bae26": {
    "title": "Emmer Plans to Reintroduce Blockchain Bill in Next Congress - TOKENPOST",
@@ -38130,7 +38015,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "c845b10202c20fe6": {
    "title": "EU Digital ID Wallet Deadline Passes With Zero Certified Wallets - Cryptonews.net",
@@ -39568,7 +39453,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "da43e24d70990e37": {
    "title": "Enish Ends Solana Treasury Business, Cancels ¥400M Purchase Plan - KuCoin",
@@ -42777,7 +42662,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "85e3f49db284ed1b": {
    "title": "Catecoin (cate.meme) price today, CATE to USD chart, marketcap and volume - CryptoSlate",
@@ -43514,6 +43399,42 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c80e544c4537bea5": {
+   "title": "Solana's official Twitter account teasingly mentioned Starknet having \"only 8 daily active users,\" with both sets of founders easily interacting to defuse the situation - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSEVoM3o0eFlkMmpYbml0UFcwUXZiQXI5aVZSSndMX3lyN3gwT0xYX1lGYkxIRTdXaGpOOTR0aE11VUlKRVV3bE1sRVREREVYdUF5cmV3M3ppRVRjM0dya0IwamdMRDFCbmp4Zl93MnFXMlh6WVdqNUltbTdfa0xPY3FpaUIxVGw2aHBWZWVsV0ljNDlaNENBcm9IeG5YRXBSRWJJMEh6bld1dEUyU1NBNE83VFVIM1NRRHJ3bVpXbmRpZzFQSjdIS2ktV1hEVXFXSzdzLUZ1bU1MTGNBdnZjcURtXzNTMUFnT0NRaVBYV012REVBSl9kWE85QTk4a0pnTmdvbnVTNm1MZEtMUGotTFBGSWlrelYwZmpIY09IX05DcEJUOXQ1LWx2U0E?oc=5",
+   "summary": "Solana's official Twitter account teasingly mentioned Starknet having \"only 8 daily active users,\" with both sets of founders easily interacting to defuse the situation WEEX",
+   "published": 1798230988,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798246893,
+   "id": "c80e544c4537bea5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3cf1ee5904ef6911": {
+   "title": "📊The Anomaly Report: December 17th – December 24th - Sanbase",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGpmSjBOd1ZnMFdRYl9qY3NnVmNHcmMzWG96c1o4RGw5bUhKaE10UGtvT01fd19tOG94cGNjRkZhTlBHenJmUWN3bktXM0tnSmVwNTg0T1R3OFFtcFhCenZ6SzN3a2w3bldCbXFYOXZEZTlGU0g3eFpyQjA0TC0xbENlcjU0U1VkRDV4QkMtVFZld0RGeHI4?oc=5",
+   "summary": "📊The Anomaly Report: December 17th – December 24th Sanbase",
+   "published": 1798233406,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798246893,
+   "id": "3cf1ee5904ef6911",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
