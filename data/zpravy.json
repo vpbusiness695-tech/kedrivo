@@ -1,63 +1,5 @@
 {
  "articles": {
-  "66b96e7360c8c921": {
-   "title": "Blockaid Reports $2.8 Million Butter Network Exploit",
-   "link": "https://thedefiant.io/news/hacks/blockaid-reports-2-8-million-butter-network-exploit",
-   "summary": "The security firm urged users to revoke Router V3’s permission to spend their tokens on every chain where they granted it.",
-   "published": 1798109363,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798109466,
-   "id": "66b96e7360c8c921",
-   "score": -0.848,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "83f8157c9d0d6f25": {
-   "title": "Bitcoin Rebounds on Extended U.S.-China Trade Truce; Can Year-End Santa Rally Continue? [Kang Min-seung's Trade Now] - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sdXdUVmNJMkhPd3dGMUhEb19tWlVsNDhsTkRiTjIwU1phZldXenVJc2E5cUhoYXZabnVhVzk4Y0ZoM3gtQnhDZ2lqVjNUTzRhRk1Idw?oc=5",
-   "summary": "Bitcoin Rebounds on Extended U.S.-China Trade Truce; Can Year-End Santa Rally Continue? [Kang Min-seung's Trade Now] bloomingbit",
-   "published": 1798109156,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798109466,
-   "id": "83f8157c9d0d6f25",
-   "score": 0.947,
-   "words": [
-    "rally",
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5d165ef4d3db04a8": {
-   "title": "Investors eye Fed minutes to close out volatile US stocks year - WTAQ",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSzQ0bVFjdC1jMnFGWE1UX3hBV2g4SEM2SFNWcjRnQVNzVnVGNWRJNWlLckJHZ2hvMnY3eWtONlpRbTA5OHNXclFUa0hCVmhUREw2cGdvdndORWpjNWg0b01IWVdZNi1oSzRVaHJxOXdEVmx0UmJXUERUeFZldHJER3duZ2FITWFoZzBCM0dQSjFZX2p4MHc?oc=5",
-   "summary": "Investors eye Fed minutes to close out volatile US stocks year WTAQ",
-   "published": 1798108900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798109466,
-   "id": "5d165ef4d3db04a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "34de17680e58b8c0": {
    "title": "US Treasury finalizes rules for state oversight of stablecoins",
    "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -185,26 +127,6 @@
    "id": "4bb00f81080c03fa",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fa30c55328a8152c": {
-   "title": "Notcoin Price Prediction: Will Bithumb Listing Spark a Rally? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUGpVQmFVNkxaSm0xalNvY0FsNTc0WnM4cWtJNTZ5MGVnRFZMTmZqajExWUdYLXhfMzJFbUJ4QmhFR1FGOVdyMDJkSnp0RV9BQ0cyUmRzakNBRHdidmF3ZXdDdjBHUVJEUWFlSTlrVUVXS3Z0R1NCT2hYUXdraUxWM2l3?oc=5",
-   "summary": "Notcoin Price Prediction: Will Bithumb Listing Spark a Rally? CoinGabbar",
-   "published": 1798109280,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798110632,
-   "id": "fa30c55328a8152c",
-   "score": 0.929,
-   "words": [
-    "listing",
-    "rally"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -414,23 +336,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "564937fc502fb303": {
-   "title": "Can Ondo ETF Tokenization Open Japan’s Funds to Global Buyers? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeDFLX1VnWThtSDd2QzVaLWpkMkczd3BmZjBFallUQ0NrZ0pWN0tNZzFhb1M2ek8zZkJ5VW1KOFA1VmZMeUg5N00wUEdGdC0tc0xhUlFXWUlLcWowRnhzVjR4QUVPbVhhZEQ5bzdNVWU2ZEVibXhPa2o2VURhME5Eb05xV1k?oc=5",
-   "summary": "Can Ondo ETF Tokenization Open Japan’s Funds to Global Buyers? CoinGabbar",
-   "published": 1798109400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798111271,
-   "id": "564937fc502fb303",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "be90c336215b0e19": {
    "title": "US inflation data raises prospect of January interest rate hike - Scottish Financial News",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMV93SlBhVFBETDREU0FLbDJCcUp6UTNGaHBldEpsWG94akFLNllxNTM3R2NobFZYZUZFOEJVZWxRdVhqblN3eFl2S2w4cWRuaHlMZ2VRZWZSWmNDLWxrV1VleGJWanJBOGhBWEFiVW1NazA5Z3otNjcyejh5OS1KNDlNM1gzcm1HeWtiQWczb09BcWhURkNFVnlZLUJJT1VoaW9FSHNLQ2pRNy15SF9N?oc=5",
@@ -472,26 +377,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2c9c709f50677139": {
-   "title": "Ethereum vs. Solana: Could $10,000 Generate Meaningful Staking Income? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTV9MQjBtemNBalFrdm12R3hVTjNRMk9RUmtMMi01X0wyTG1xQUVGYnBDR3JSRmFjMHNyaU12TC1UQjJHMk8za0pPNmF2QlN6aWNPRVEtRlVSZ1RFOWxWaUdTbFRPdV9sMDQ5Q3htWHFReVJPdnd6OG8xLUR5cGZ1VHpmU0lsWVhxUUZjZS1RX1JZd0VZMThSb1BnODRMRGpWWEMxVzAwTV9TR2hDZ0oxU0g3M1A5NzAxS19WdEpIVEMxSnRpcFMxZk53MjZ4TUN6RHZUcWhZWTJXM0NnTjhVVTBpQQ?oc=5",
-   "summary": "Ethereum vs. Solana: Could $10,000 Generate Meaningful Staking Income? The Globe and Mail",
-   "published": 1798108911,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798111887,
-   "id": "2c9c709f50677139",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "def366805eb8b7fa": {
    "title": "Hylo files FBI complaint and seeks user compensation after Solana exploit - Crypto Briefing",
@@ -3716,26 +3601,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8a12be90c7f2ab25": {
-   "title": "Gold rises as dollar eases; Fed rate hike concerns linger - bfsi.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaXhMX3VTbXhIYTllTllfYmZscjJqY0JLT29YUnZfUWtZcmtWZGxxQXNsZ20wRy0yYi1DWW5nYkp6Ml9wdkxpZTY0MF9OaGpTSEhJa2JqbXB0Q2RvUFd0R1NWSGhTTlVSWmVjaHRxWlcybVFBeHQ2ZFA0RGNmRDFGeXN3T2tQZjItWDg4UUdUX2s0RmdtSEp4WG1XY3p0ZFV6Y2ZnQTQxbjdxWWw2Q2pMdVBlcXp0MnloYkJ1cUpB0gG-AUFVX3lxTE9peExfdVNteEhhOWVOWV9iZmxyMmpjQktPb1hSdl9Ra1lya1ZkbHFBc2xnbTBHLTJiLUNZbmdiSnoyX3B2TGllNjQwX05oalNISElrYmptcHRDZG9QV3RHU1ZIaFNOVVJaZWNodHFaVzJtUUF4dDZkUDREY2ZEMUZ5c3dPa1BmMi1YODhRR1RfazRGZ21ISnhYbVdjenRkVXpjZmdBNDFuN3FZbDZDakx1UGVxenQyeWhiQnVxSkE?oc=5",
-   "summary": "Gold rises as dollar eases; Fed rate hike concerns linger bfsi.economictimes.indiatimes.com",
-   "published": 1798109337,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798122077,
-   "id": "8a12be90c7f2ab25",
-   "score": -0.588,
-   "words": [
-    "rate hike",
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "aac10ffadea0da46": {
    "title": "5 Factors Warming Wall Street's Christmas: ETFs in Focus - TradingView",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTjk5UmxGNDhmNlpqdThRdUJuX0M4WGU2OVdTUzktRkRVc3hxSG1qRzJUWDlrdXl4VVlqZzFkYXhPOFk2d3VqSXU1U0VHUGRtVTVhalNzUlpsZGEwQjVsdXdVdzV0eUhDUGxPLU9fNXNUOVRhRG4zUXpGdXVDVk1ac0ttenJXZnRRU1Q0bDNFRklBMzVLaWZRVVVpakdlMEcyOFB1MzNmUFdFTzNyYTB4dQ?oc=5",
@@ -6541,23 +6406,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0d050dad857f3ba8": {
-   "title": "Treasury Limits GENIUS Act Safe Harbor to State Stablecoin Issuers Active Before Dec. 1 - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlRPTzcwT3pteTZ1TWhWeEJDNVprZTRqSGFFY2dvaTZ0ZFg3SUpzQXhSby05VkZObXN4Y0hGQmRrSWVkdk5BZnVldHBST0JkY2lsSTRsc1ZPZThUVm1KdEphTlQ2RjYyaVNsNWM1b0o1WVRaS1dtY1pwa1dfRDNtT183eUpUU3RhUmVWU3NPX0lzenlidXZWem9qZGlWTnNWR3VvcDdHQ0tNOUFvU0h2bUpjRWVDQQ?oc=5",
-   "summary": "Treasury Limits GENIUS Act Safe Harbor to State Stablecoin Issuers Active Before Dec. 1 unchainedcrypto.com",
-   "published": 1798109100,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798131065,
-   "id": "0d050dad857f3ba8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -22352,7 +22200,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "07ebf03949429265": {
    "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 - The Motley Fool",
@@ -22698,7 +22546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "25fac611b995c2f8": {
    "title": "Yearender 2026 | After a bruising 2026, crypto firms bet on regulation, trust and utility in 2027 - Deccan Herald",
@@ -23567,7 +23415,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 3
   },
   "90961eeb5a538d1b": {
    "title": "Pumpfun Referral Code \"get5\" – Discovering Helpful Pumpfun Tools for First-Time Users - Steady",
@@ -24147,7 +23995,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 5
   },
   "c96832c513bf5bc8": {
    "title": "Convert 1 VND (Vietnamese Dong) to ADA (Cardano) - Bybit",
@@ -25852,7 +25700,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "76d11e5f7d07d2f3": {
    "title": "Pyth Network PYTH - Blockworks",
@@ -26282,7 +26130,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d0ebf004360570f0": {
    "title": "Gold fluctuates as traders weigh Fed rate outlook - KLSE Screener",
@@ -28287,7 +28135,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "d892c0e5efe769d8": {
    "title": "Chainlink price on 25 Dec at 4:15 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -28344,7 +28192,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "181c63301a4bae26": {
    "title": "Emmer Plans to Reintroduce Blockchain Bill in Next Congress - TOKENPOST",
@@ -28650,7 +28498,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "c845b10202c20fe6": {
    "title": "EU Digital ID Wallet Deadline Passes With Zero Certified Wallets - Cryptonews.net",
@@ -29132,7 +28980,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "4ed3238d85f6ebc2": {
    "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool",
@@ -29172,7 +29020,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 3
   },
   "30f547f0c40da555": {
    "title": "$Ripple (XRP.CC)$ - Moomoo",
@@ -29248,7 +29096,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "ac86815a292dbec5": {
    "title": "Convert 1000 AUD (AUD) to DOGE (Dogecoin) - Bybit",
@@ -30181,7 +30029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "36336c4ad5e36208": {
    "title": "Convert 0.001 LTC (Litecoin) to IDR (Indonesian Rupiah) - Bybit",
@@ -30890,7 +30738,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "86e2152c1a51a796": {
    "title": "News Story of the Year 2026: Quantum 'War Mode' and Record $6.3B Heist - Bitcoin News",
@@ -32794,7 +32642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 6
   },
   "4cd545aa055f6de8": {
    "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail",
@@ -33679,7 +33527,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "28dc4c26c94f7de7": {
    "title": "TrustlessState sees AI regulation drawing open-... - Pluang",
@@ -37962,7 +37810,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 3
   },
   "271c3bc423f6ecef": {
    "title": "Dogecoin price on 25 Dec at 11:45 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -40407,7 +40255,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "798fdc15e6d8fe40": {
    "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade - Cryptonews.net",
@@ -41204,7 +41052,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bcaa026200e08496": {
    "title": "3 reasons why Nvidia stock could rise 63.7% and beat the S&P 500 in 2027 - Yahoo Finance UK",
@@ -41631,7 +41479,160 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "506c7df327dd5337": {
+   "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
+   "link": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
+   "summary": "Although Bitcoin trades 24 hours a day on crypto exchanges, US stock-market funds that hold Bitcoin used to close at the end of the day. Spot Bitcoin exchange-traded funds, or ETFs, hold actual Bitcoin in custody so investors can buy and sell price exposure through ordinary stock accounts. Earlier in December, major US stock exchanges… Read the full story on CryptoSlate Understand the crypto stori",
+   "published": 1798281938,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798282263,
+   "id": "506c7df327dd5337",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5b2ad68ab0b498e4": {
+   "title": "Bitcoin market value surpasses $1 trillion amid holiday rally - Qazinform",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1FNM21lOHFWM2psSno3eXgzWHBMOGlyTDVidlljbDJNeGJWS1p1Y3pZY2cyc0NDUlBFYnEtQ0haNGpMVlJFejl5NldwTzdSTFNhYkE1RnBfdldsRlhVdjAyd0lsX24yMVFYcHp5MTREMjc5V3VRcmp5TWZfTXdrbHBTV1V4bGhpa1ljTENYbHNDal9GVi16aVZB0gGaAUFVX3lxTE5xZFVPRzlXc1R4V2JaQnVycGVlbGpYRXZQM01oblR5dFF3WFIyX3pVMUVXVEJza01KSWczSUF1QUpnYmlGMWlpclhKWlhXcUFwUUpmemx0MEpWMGc3aGJJYU9NT1UxWkQ2NHdRQk5wdkkxUFp3QWdZcF8zZ3FOaUxBVE9helVYU09VQTN3XzlWRjM4M3NNSlZKcEE?oc=5",
+   "summary": "Bitcoin market value surpasses $1 trillion amid holiday rally Qazinform",
+   "published": 1798281873,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798282263,
+   "id": "5b2ad68ab0b498e4",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
+  },
+  "459e62fdd02a7825": {
+   "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGVKMFZ5bVZvLTkxakRkR1haR0NLUEZwQWhCWG9Wc0Y0cEhYcG1acDlLM1FtbnJaZTZlRXlmN2x5LWwwRHh3c0JSR3RqRnUyX25iSmRvaFl3VkRzQWVlWVdiNEpXS0FKb2syNmdyTHNqZVlkMVFYaGpUazREWVlnOGtadEoxc1RVWEQ2X0JBNTBWd0dXZWNLUHYySGRjNS1OVnFZbFlvMjVOVU83OFNORTltcw?oc=5",
+   "summary": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight CryptoSlate",
+   "published": 1798281938,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798282263,
+   "id": "459e62fdd02a7825",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "59b02ed70caad5f7": {
+   "title": "ETH Vs. BTC: Ethereum Volume Growth Runs 7x Bitcoin's In A Day - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSWJQcDVUdHRmSjFBakVpbHo0Tm9wU3VoODVHUWZoc2VPcU5KSnRaY3ZldVgwNHRLVFlXeTBZTEtHeHMtelppd1pOVGVidHJ4MXVFUi1iUDFVVDV6ZXNFQ3Y0YUNaVWdZSlVGS2F1OWZzbVBjZXhLNWRLODJ0ZVVhNmNyYl9La0FQTGxIR0F6SnMwZDFYVlJxODRQT0Jnb2gwemFOS3N2Q0dzRjRtaEktbXhlQ3J3eDd4X1RtbXJwZw?oc=5",
+   "summary": "ETH Vs. BTC: Ethereum Volume Growth Runs 7x Bitcoin's In A Day Stocktwits",
+   "published": 1798217548,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798282263,
+   "id": "59b02ed70caad5f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "759f62f5f17160fb": {
+   "title": "Lido to seek repayment from Launchnodes after breach takes 1,164 validators offline - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUjNmVU9FOE9uWTFlMFhnWlgzbXpWNkZkdHFfbG80TDZVS2RsSVFCNXprU0xUdmJuNzE5aklCRDZnTmUwbnZBVDhOcHZKLVlPN0piVGQwWko1TlNPdUZKbDloZGpRQkoxWW1SWDhiVUdCYno2bTl1bmhyTHRDc242Sm9QVUhqS0tidnI4NjNBLWF0cVBacjFmY2RpY0I0X3VsZ3FueGFHZWliNWQxcUgtZ3pLUHpKaFNScU92VjVQampwMnZfQ19hREhzaG9WNUVrOWJBb3dWZTVDZTNB?oc=5",
+   "summary": "Lido to seek repayment from Launchnodes after breach takes 1,164 validators offline TradingView",
+   "published": 1798272721,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798282263,
+   "id": "759f62f5f17160fb",
+   "score": -0.874,
+   "words": [
+    "breach"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1673204f2043b1e": {
+   "title": "XRP price at $0.81 as Ripple escrow frees one billion tokens on January 1 - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrVUtpd1hvV1RzbEZ3dGJ6Q2t2VjJOZFR0Z1l4R0pzbndxcGE4WGhGVEpkTnM2c2RCdGdNeklXSE1VQm1KUUR2R2VVZUIwcjVqZk5Qbk9uRU9lSmZobW1DeDRreUpMZmJBSDRpT2s0UDNRZXlv?oc=5",
+   "summary": "XRP price at $0.81 as Ripple escrow frees one billion tokens on January 1 CryptoTicker.io",
+   "published": 1798218970,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798282263,
+   "id": "f1673204f2043b1e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ce4b0952e022688": {
+   "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXdHOWI3NUJFTUhTN2FicENSRlFzY0JSS2owdXNjb19NQ2lwWGx5ZUVMSm9yYS1LNTV0aGZhTWYtcWZBZXBUVTVHZk5ueWJHYTFLSU5QUWtaN1JuZ09TYXpMNmlOeDFWd3NQR2t3UDk5dk9iSHo5N2liTUJqZUswMWd5T2gtTHdMZUVwRnZqT29meDRhT3QtZGQ5ckdwYms?oc=5",
+   "summary": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell? Yahoo Finance",
+   "published": 1798281121,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798282263,
+   "id": "3ce4b0952e022688",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "18b25af37584ebbf": {
+   "title": "Fed Could Hike Rates Twice Early In 2027 As AI Boom Changes Its Outlook — Strategist Warns Investors May Not Like What It Signaled - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQY1VlRl9PVERHWnpOX2xZMWRwWjJOVlFsQTgwZWdHdlM2djl1dkJlM2tLQW5ZVGxCMVJwLUEzY3FiYTNjTUdNTHlhMFh4dlVTSkJkWHotX0U1c2Y0NC1KLU9XNk04N2ZZUE9ZMWtXeEdzcWZGWkZkTFlGcFpYWUwwZXcycnEyTWRfaEtCTVk3LWxGQ1VYZGgyUVA0WmlYaUxQc2xhUlptejFlT3h0ZVdoT21mMEI5ajY4OVUzTlc0U2NBSnh5VG1vZndSRkJjYjJMTmdQd2ZWYWdtb08yN2prUkJuSWZKeWFYUEZHUnZKTmpLeGJQX1FzZE1sVVljSURRa056NVRoYkNnVzRFWjBiZ21nN0o0cTdX?oc=5",
+   "summary": "Fed Could Hike Rates Twice Early In 2027 As AI Boom Changes Its Outlook — Strategist Warns Investors May Not Like What It Signaled TradingView",
+   "published": 1798281100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798282263,
+   "id": "18b25af37584ebbf",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }

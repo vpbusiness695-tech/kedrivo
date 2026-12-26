@@ -16,15 +16,15 @@
    "risk_usd": 9.89,
    "notional": 891.35,
    "entry_ts": 1798254000,
-   "checked": 1798281677,
+   "checked": 1798282263,
    "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,18 (28 zpráv za 24 h); trend: cena 1 572 $ pod 50h průměrem 1 582 $; RSI 14: 40",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.26,
-   "last_price": 1566.71,
+   "unrealized": -0.97,
+   "last_price": 1572.42,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,65 +57,6 @@
    },
    "base_risk_usd": 19.78,
    "orig": "papir:122"
-  },
-  {
-   "id": 223,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 49382,
-   "sl": 49140.061016251915,
-   "sl_initial": 49855.36101625192,
-   "tp1": 48671.95847562213,
-   "tp2": 48435.27796749617,
-   "tp": 48435.27796749617,
-   "qty": 0.01812915889747118,
-   "qty_open": 0.00906457944873559,
-   "risk_usd": 9.84,
-   "notional": 895.25,
-   "entry_ts": 1798257065,
-   "checked": 1798281677,
-   "reason": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,01 (72 zpráv za 24 h); trend: cena 49 382 $ pod 50h průměrem 49 727 $; RSI 14: 40",
-   "quality": 70,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.44,
-   "unrealized": 8.62,
-   "last_price": 49037.1,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.1",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: Fed rate",
-   "news_title": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News",
-   "fees": 0.668222,
-   "slippage": 0.267289,
-   "funding": 0.009111,
-   "funding_ts": 1798272000,
-   "trailing": true,
-   "atr": 315.5740108346104,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 9.84,
-   "orig": "papir:123",
-   "tp1_ts": 1798279620,
-   "trail_best": 48666.7
   }
  ],
  "closed": [
@@ -13797,6 +13738,71 @@
    "gross_pnl": 62.48,
    "pnl": 57.45,
    "r": 1.45
+  },
+  {
+   "id": 223,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 49382,
+   "sl": 49140.061016251915,
+   "sl_initial": 49855.36101625192,
+   "tp1": 48671.95847562213,
+   "tp2": 48435.27796749617,
+   "tp": 48435.27796749617,
+   "qty": 0.01812915889747118,
+   "qty_open": 0.0,
+   "risk_usd": 9.84,
+   "notional": 895.25,
+   "entry_ts": 1798257065,
+   "checked": 1798281677,
+   "reason": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,01 (72 zpráv za 24 h); trend: cena 49 382 $ pod 50h průměrem 49 727 $; RSI 14: 40",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.44,
+   "unrealized": 0.0,
+   "last_price": 49037.1,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: Fed rate",
+   "news_title": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News",
+   "fees": 0.890939,
+   "slippage": 0.356376,
+   "funding": 0.009111,
+   "funding_ts": 1798272000,
+   "trailing": true,
+   "atr": 315.5740108346104,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.84,
+   "orig": "papir:123",
+   "tp1_ts": 1798279620,
+   "trail_best": 48666.7,
+   "exit": 49140.061016251915,
+   "exit_ts": 1798282263,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 8.63,
+   "pnl": 7.37,
+   "r": 0.75
   }
  ],
  "equity": [
@@ -16050,14 +16056,14 @@
   ],
   [
    1798280281,
-   1707.85
+   1703.37
   ]
  ],
  "next_id": 224,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798281677,
-  1707.85
+  1798282263,
+  1703.37
  ]
 }
