@@ -1,5 +1,5 @@
 {
- "next_id": 395,
+ "next_id": 396,
  "items": {
   "181": {
    "coin": "LTC",
@@ -24231,14 +24231,14 @@
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, RSI 10",
-   "entry": 5.75,
-   "sl": 5.793680841669504,
-   "tp1": 5.684478737495743,
-   "tp2": 5.662638316660991,
-   "tp": 5.662638316660991,
+   "entry": 5.73,
+   "sl": 5.7736808416695045,
+   "tp1": 5.6644787374957435,
+   "tp2": 5.6426383166609915,
+   "tp": 5.6426383166609915,
    "sl_dist": 0.04368084166950445,
-   "qty": 745.7871383485908,
-   "notional": 4288.276045504397,
+   "qty": 746.1907853639369,
+   "notional": 4275.6732001353585,
    "risk_usd": 38.603,
    "profit_tp1": 28.95225,
    "profit_full": 67.55525,
@@ -24246,12 +24246,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment AVAX −0,48 (1 zpráv za 24 h)",
-    "trend: cena 5,740 $ pod 50h průměrem 5,828 $ (−1,50 %)",
-    "RSI 14: 42",
+    "trend: cena 5,730 $ pod 50h průměrem 5,827 $ (−1,67 %)",
+    "RSI 14: 38",
     "ATR 14 h: 0,0291 $ (0,51 %)",
-    "riziko trhu: 🟢 Nízké (26/100)"
+    "riziko trhu: 🟢 Nízké (25/100)"
    ],
-   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,48 (1 zpráv za 24 h); trend: cena 5,740 $ pod 50h průměrem 5,828 $; RSI 14: 42",
+   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,48 (1 zpráv za 24 h); trend: cena 5,730 $ pod 50h průměrem 5,827 $; RSI 14: 38",
    "news": [
     {
      "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
@@ -24261,13 +24261,13 @@
      "count": 3
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,794 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,828 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,774 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,827 $.",
    "ts": 1798296667,
-   "valid_until": 1798306289,
+   "valid_until": 1798306871,
    "paper": true,
    "trend_ok": true,
-   "sma50": 5.8278516,
-   "rsi": 45.40730409141084,
+   "sma50": 5.827451600000001,
+   "rsi": 38.30148325727612,
    "signal_type": "zpravy",
    "atr": 0.029120561113002964,
    "base_risk_usd": 38.603,
@@ -24282,7 +24282,7 @@
     "winrate": 41.8,
     "winrate_low": 31.5,
     "kelly": -0.2805,
-    "why": "pásmo vráceno do fáze A (ztrátové 619× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 620× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -24311,7 +24311,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4281.98
+    "notional_after": 4275.67
    },
    "id": "393",
    "status": "novy",
@@ -24319,9 +24319,9 @@
    "messages": [
     6630
    ],
-   "checked_ts": 1798299089,
+   "checked_ts": 1798299671,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, RSI 10\n\nVstup: <b>5,730 $</b>\nStop-loss: <b>5,775 $</b> (1,5 × ATR)\nCíl 1: <b>5,663 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,641 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 55/50 obchodů)</b>\nPozice: 731,30403 AVAX ≈ 4 190,37 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5\">Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.</a> (Google News: XRP, −0,48, 3× zdroje)\n• sentiment AVAX −0,48 (1 zpráv za 24 h)\n• trend: cena 5,730 $ pod 50h průměrem 5,832 $ (−1,75 %)\n• RSI 14: 38\n• ATR 14 h: 0,0298 $ (0,52 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,775 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,832 $.\n⏳ Platí do 17:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 74×, úspěšnost 42 %, průměr −0,02R\n🥈 Druhý nejlepší: SOL short se skóre 91\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1798298462
+   "updated_ts": 1798299671
   },
   "394": {
    "coin": "BNB",
@@ -24426,6 +24426,114 @@
    ],
    "checked_ts": 1798299089,
    "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>60</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 19, riziko trhu 10\n\nVstup: <b>466,60 $</b>\nStop-loss: <b>463,99 $</b> (1,5 × ATR)\nCíl 1: <b>470,51 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>471,81 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 5,92604 BNB ≈ 2 765,09 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUluc1lkeGtrTE5hWlJUcmZDMmlScmtuWXB1SzZMM0M0aWRvSlZkdmRUcUY0djEzUzdYNXdIWjQtNmV4MW1mSzNjZW5XRTZ1eUtBVUI0bXo0SXd1ZUstRVdHQXhpRlhWVmNSZENfVmp5dUFVcF9lYUF3WUswcUFzU25IcHdPWWM?oc=5\">BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar</a> (Google News: dogecoin, +0,54)\n• sentiment BNB +0,54 (1 zpráv za 24 h)\n• trend: cena 466,60 $ nad 50h průměrem 465,39 $ (+0,26 %)\n• RSI 14: 62\n• ATR 14 h: 1,737 $ (0,37 %)\n• riziko trhu: 🟢 Nízké (27/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 463,99 $ nebo se hodinová svíčka uzavře pod 50h průměrem 465,39 $.\n⏳ Platí do 18:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 48×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: LTC long se skóre 78\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "395": {
+   "coin": "BTC",
+   "direction": "short",
+   "quality": 62,
+   "components": {
+    "shoda zpráv a trendu": 12.8,
+    "síla sentimentu": 17.8,
+    "RSI": 6.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 18, shoda zpráv a trendu 13",
+   "entry": 49339,
+   "sl": 49687.568150337494,
+   "tp1": 48816.14777449376,
+   "tp2": 48641.86369932501,
+   "tp": 48641.86369932501,
+   "sl_dist": 348.5681503374933,
+   "qty": 0.04618835148614557,
+   "notional": 2278.8870739749364,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BTC −0,13 (65 zpráv za 24 h)",
+    "trend: cena 49 339 $ pod 50h průměrem 49 387 $ (−0,10 %)",
+    "RSI 14: 52",
+    "ATR 14 h: 232,38 $ (0,47 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming? - CCN.com“; sentiment BTC −0,13 (65 zpráv za 24 h); trend: cena 49 339 $ pod 50h průměrem 49 387 $; RSI 14: 52",
+   "news": [
+    {
+     "title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming? - CCN.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ1NwbUI0UGs4VVI0SzQ0TWZsVnZabTRFeWVCVl8zTW9xRFFTeENSUWJYM1hIUTFJRmx4bHQ4LUpqd0pWNFhEQ3lWcFZSVVhIR1p2TGh3cllCdnJIeC1fVWVuZDlSMzRnZTNEYlNadDdYam5DcGI1NU9obDRYNzZQT2NTQjJHeFE?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.929,
+     "count": 2
+    },
+    {
+     "title": "Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVVNhMXRVaWVuWDhSNDNtbmhIempBeC03MHlSOFdpeHZsZVQteG1SN0dxSVIyLWZ1UDNRRllMVklQRlZNYkdNUDJjV01zbFhyRk1sejVLUDRQMnJyY09CWWpNbHdiNHVKYWVCczBSeWp0clBqN0x0QmZWUmFnLThKMjl5dzFMQ0hINTkzdW04OE41X2JSR3FxOGptMXZMeVlmQUhvT0QtR29MRTBWcWk2akFrdzVpZ0xwOFNXeGxCQVdkUF9QWXI2d3NLMmY2bmM5V2toQS1hRDI2QjVrRGJTbDYyZFMwT3VsNFZHRE90Ny01XzJ6WWdsX3NubjByQVhrejF6U1FNUjUzVDjSAZACQVVfeXFMTVNVZE5HR2JaUWREVVJ3aFo0NzN6S1hmckg5TkFoQk9Hby02U3hjSWoyLXFhMGNYOHdOVUg2OWM3SW52Z2tWM2QtYUxha0ZBZ3hhMTB1Q25ZeklNaU5GVkY3bGNWUklyb2dRSHdYR3FQdU9nMEtuOXhPM0J5UVg0SVNENXRSOVFwRk05YnN1R1lXcjZPME95R0xqam9qeVNxN3gzQjNXUnJOVUZLZUZjcXYxM2hsVVpiYl9TQUhpQWVMbUszNE0wNzl5ZEw0aFV2OHJNUWJKVUN6MGdRc0dYalV4OWRKSzlOR0lGYkc0S2dlZEl2UzdiSWk4aFBJOWxpbEtBRzdFWm4zTzhtWDlRdG4?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.966,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 49 688 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 387 $.",
+   "ts": 1798299671,
+   "valid_until": 1798306871,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 49386.992,
+   "rsi": 52.239908579382124,
+   "signal_type": "zpravy",
+   "atr": 232.37876689166222,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 21,
+    "winrate": 33.3,
+    "winrate_low": 19.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 21/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.1",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming? - CCN.com",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2278.89
+   },
+   "id": "395",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798299671
   }
  }
 }
