@@ -1,165 +1,5 @@
 {
  "articles": {
-  "8efae1342be32bd3": {
-   "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
-   "link": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
-   "summary": "Onyx says it kept about 99.85% of the affected XCN from leaving and will reimburse confirmed losses tied to the assets that reached Ethereum.",
-   "published": 1798127409,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798127465,
-   "id": "8efae1342be32bd3",
-   "score": -0.972,
-   "words": [
-    "exploit",
-    "halts",
-    "losses"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "0f5bc1ccbc819a02": {
-   "title": "Pound Sterling Price News and Forecast: GBP/USD climbs above 1.2800 but Fed rate hike bets limit upside - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVpOcldCYWZ6YUpxZGVaa0ktX2pLVVlFVTNvRURubmJhMW5RNk9GR0FlVzJSWnB1eEdDUmxobzhjeDNhZ1JyUTdXRDVvMDd0MnpRczh4d3JFVVRBT1VZTE1mR2VONjFqQUtfaVJ1SGNZRml5SXVvV3hHT1plRDVjeW9GQl9rd0tCZXUzR25ZRXE5VzItcnJhVWFjVEZKQlZIZWdBOUJzMVFBa0Iyek9XYTRSVzFLQ2dZYzhRb243NWhDTkZHd3lpYjdSYlJJTlh4Yk5wWnh6OFlTTXI3?oc=5",
-   "summary": "Pound Sterling Price News and Forecast: GBP/USD climbs above 1.2800 but Fed rate hike bets limit upside FXStreet",
-   "published": 1798127629,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798128097,
-   "id": "0f5bc1ccbc819a02",
-   "score": -0.422,
-   "words": [
-    "climbs",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "81c3651b0fc64f6c": {
-   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-   "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-   "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
-   "published": 1798128062,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798128666,
-   "id": "81c3651b0fc64f6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d6397c3f442ff7fb": {
-   "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
-   "link": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
-   "summary": "A missing declaration could delay a sale or withdrawal, but some longtime customers may already have supplied everything their exchange needs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798128043,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798128666,
-   "id": "d6397c3f442ff7fb",
-   "score": -0.422,
-   "words": [
-    "delay",
-    "delays"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "575fd9578d9ef30d": {
-   "title": "Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQTVpX0xrZTVjeE41OFc5a21JaXBiVU11LTcwbWZWZW54Ny03RUY0bzdDam4zOWg3Z2pqZmlzcTFmRkdRSlhOTXh4UzlYVkFiTEpnOGU5TFZzM2NLakhuWmwxdFNVWHo2TlhYQmdWU29iM25fbThhMTl4bEFuZksxVE5hMUNNSmRMN010SWpXdVBUTXoxZjZ0d0hzcGVzMWtwZW95SjN1dVlSNFcwR2k2UkVLZmVxY1VNNXc1RjdmalZCTWM?oc=5",
-   "summary": "Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In 24/7 Wall St.",
-   "published": 1798127820,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798128666,
-   "id": "575fd9578d9ef30d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "9a26bfbfea5a612e": {
-   "title": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTlJsVkFybnJUMWZTbEx0MGZCY0s1VW4xSldNbUxfbnJZWUFXdjJJMmp5QzN1d2k5R2U2MzJBTDNKMGlFdncxbFpSVGh2RWIzbHZYN3V6aktoMjBaTVdOc19YWVhLTjE5cTNmRHphWHpJYndqdDZrbGxDMTNtOEU4Q29jUkV5c0c3ellUb1VydTBvV2hzdmZMRDJIdWg3MDZwUmc?oc=5",
-   "summary": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge Yahoo Finance",
-   "published": 1798127522,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798128666,
-   "id": "9a26bfbfea5a612e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cc4f2ac6a17d9313": {
-   "title": "Does Bitcoin Break Out After a Big Options Expiry? for BITSTAMP:BTCUSD by realtrademaster - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmhWYmtsOHF0MkZFWjRlTW1qTHFXTXIzUWpvdW9sRnFwYkRoSzdaMkJQWDhQM25nYk1IQld5aGxxaTc3bHJpU1VOdmp6VjNXb2JyNU8zRjB2WXJoc0pSZEZuNTVZVGIwVm05TmdTZUdDY0NpUUJPU3FhSFVZUGR0UjZTdjR1QVBqWGdSZDdCMEdaUTdacURicWdKZU9rS3ZHemc?oc=5",
-   "summary": "Does Bitcoin Break Out After a Big Options Expiry? for BITSTAMP:BTCUSD by realtrademaster TradingView",
-   "published": 1798128026,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798128666,
-   "id": "cc4f2ac6a17d9313",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "492da16357de4345": {
-   "title": "Was there even a bitcoin supercycle after crypto hit 2026 bear market? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEpVZXBENERNcWNBaTdqN1JfeXFXLVNnREZQYktHcmU2eU1zODRTN2xQR1h5eWQ5bllwOVh1MkdvaE9xc3B5anhQRHA1MW9DQ2xETlh4ckNjN090czhOdmhCVC1Gek5uTm9ScWZnSWZmUkZ1UHVBYW9NSXl5YnNfVkIwRVNGTWZW?oc=5",
-   "summary": "Was there even a bitcoin supercycle after crypto hit 2026 bear market? Yahoo Finance",
-   "published": 1798128000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798128666,
-   "id": "492da16357de4345",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "347979835a5e25f1": {
    "title": "Bitcoin rallies toward $50,000 on Christmas Eve as shorts are liquidated - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcThzazl2cmR1YjVrQXJDbThaTTJ5VWUwVGNrSlg4T3p0ckhhVXc0UTFqNk1ibkYzNE4yTUF0Z0U2SHlNa0UwbEV5ZklwLTQ2N1BNam1rd0xOZzJVYWZoMTU1bnRyTHJZbHpNWFFrUzRySVU0cE5RN2d5aC1XYVllNmhiakRTaVZ1WGI0dlUxWV9SQWZHekZfbExNTzhQUQ?oc=5",
@@ -180,61 +20,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "bafe5e31bd1f1179": {
-   "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQkFwdkQyQmtubWVXbzFaczlmbHRPQjlHejRqazJYNm1ocXViX0NweHBFd0ZGWmJEMzdOSzF3YlpYYnE1RDJwcUF6bGZMa1VVRVhJMHNmZ1ZNTkNCNDU3VjVEV054Wm5UdzVLZVE0MnVCRTI3WFpPc1hYSmhYZ1Bpbk9DTk9IMFNmeHJfZ3dNbUJ3QTVfdmd6ZFdndHplYmxxU2tzQ2VJcUo0Tk1hRllObXZiVkRHdw?oc=5",
-   "summary": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 The Motley Fool",
-   "published": 1798128002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798128666,
-   "id": "bafe5e31bd1f1179",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cc657e010109ecc1": {
-   "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTm5XYXVKTHF5T2FLM1RmczBqUHJhMlZQWnVTbHlvSEJSbkIyZGZXZzZzazAtaDNfQXdFUzJQNUc0aVh2WGQ2MldqRlJubU84UXByVE9jYks4SDJNWXdGT2YweDA5cFE2LUJRUktBTjl5Ui04djRZZXk3cEtJdXJSaVVVTWY5YjdleVRRai1ma1ZrN1o0bjNXSGg2SjlHRkdTSThVWkZfS042bmN4b0NYNlg3RlQyRHpXaWxLWS1sc1k?oc=5",
-   "summary": "Nvidia's 2026: A roller coaster of record highs and damaging lows Yahoo Finance",
-   "published": 1798128000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798128666,
-   "id": "cc657e010109ecc1",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f11e4191a24df618": {
-   "title": "A trader just placed a $13K bet on a Fed rate hike after the March 2027 meeting - Quiver Quantitative",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUzRic3JmOWh4dGl6Mk15S3kwc1JRMExlS1JOa2ZhRE42TmFaN2VVczVYdVVZZjhWOWNJYzJ3d2hXdFgtd1ZKVW1wQmJvN1BHcWU1N0I5NVRMa2szV0xna0xZdS02SVROX2JaOS1jdnJJcUFrRm1xM3hjVjEtbmQ4SnQxemJEal9jZVdNNDVUdHJuUGJsUDE4Tll6TFlxazVIbHZyblRKSFBkX1haNFFObTFHNEo?oc=5",
-   "summary": "A trader just placed a $13K bet on a Fed rate hike after the March 2027 meeting Quiver Quantitative",
-   "published": 1798128000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798128666,
-   "id": "f11e4191a24df618",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "eec545d8b845ed22": {
@@ -369,23 +154,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e72aa780c726ef1b": {
-   "title": "I’m 71 And I’m Buying A Lot Of Nvidia - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXZmOFBBWEFONEVubGJYQVhsbUlDYU82ZFEzYVFuQ0NBclBjbWNMZ3pDZDlweU92cnB6MHdJZkdUUjJIcFZNaFBWQ2tPRXRyMW9ha2FzTEVpXzBDemdRcExHTkZ6MXZBXzZyWXdGWm5Tb3BSUWVJZE9fRDZwMWpuSC1EaFlpZTZ4SDBsWkpFdHI4U1pnNTV3ZmlweWttb0VscV83VXdhc1ZtQ0FJOVhVaU5SczNqY0JvR0RnWQ?oc=5",
-   "summary": "I’m 71 And I’m Buying A Lot Of Nvidia The Globe and Mail",
-   "published": 1798128079,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798129885,
-   "id": "e72aa780c726ef1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "4b422ef083ef9f9f": {
    "title": "Michael Burry is betting on this top chip stock as he sees Nvidia’s reign fading - Business Insider",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdzcyLU5hc05BTVVucGVkOW5tZlBhTTMtUkpXSjdldWtfNzhwS0JqVm94X2liaXBnVG5Vb0lKOEpBS3h0STU5YURDVXFvN3VaUlJwZW5TNWtiQTE5V0lndG9KN2tTQXVNYjNnV0JuUGRWVnBOenJ6UXppeHNCYXNubE9TQ0hYLTV2aTUwMU9hdldvUlU?oc=5",
@@ -427,25 +195,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "2c4c44d62249545e": {
-   "title": "Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeW5tbC1VU25ydHYxbFJYaGJOWmU1SFV2a0lFdWo1M1hKYndTY0lGZFNLR0N6ZHBSTzlKbks3ajRvdV95SDJSTW5YQWNTQ0owaVJUZmo0VmJkVlBsMExNbV8zX01xQndaX3JQb2FzVU1NMGNEWENWaWxrTTI4My1PdGhabURyNzQ0QmVrejUyNENHc0hJcVBPVjRqdWs3eU5hWWRz?oc=5",
-   "summary": "Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In Yahoo Finance",
-   "published": 1798127828,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798130460,
-   "id": "2c4c44d62249545e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "7e19b8891d6c5995": {
    "title": "A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQUZfOWdaVzAwbTFlM0lmcWI2b0t5aU1oR3dzX1UtS2tKXzNkcDZSQWNLTFNhRUhsS0JaZFRrX0VYZkVkaEhHX2hwMTN4ZG5IV1lNZ0RVV3hFRkMtZEtqckhEa2tLSUU0S3RlcmhfY19NS1FrZFN3Vld5MmljcmhTOTlOdW9QWHo4b256eExHdVlyQnhPTnZiTGRvYjRZc0lJSk9UckVEa0RxRHlFbXY5YlpxOThkTzF1QmpURjJnNmhfNWlqNW45dGFtZ3pIcnZNREtZa1JPWV8zWTJBSEtMcHdZQ0Y2aFZGTFlRMnl0M1lrWlN4V2RLeURUOTJlSHM?oc=5",
@@ -464,85 +213,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "0d5f0bcc8881b1ae": {
-   "title": "Was there even a bitcoin supercycle after crypto hit 2026 bear market? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb3FJZGY5VFhfMUJSMGpHNHJERThxSFQxUDN2M05qZGJHVktPSE1vNW1Sd2RXeDBtTXZNMF9vTmxwbnllbUpfUnEyY1psdHFKUnNtT1pBdy1KZWREZWpJbkJKYmNrWGk3d2pIaUVuWG5fUWV5c041NWxjU0g5dmNVQXhOOVdoNkNLMWlncjRndHhtOXpha3lOOVRjdWdaWkxBWl9zQ3gxVk1pbUtTUWo1bVl5bV9iV0U?oc=5",
-   "summary": "Was there even a bitcoin supercycle after crypto hit 2026 bear market? Yahoo Finance",
-   "published": 1798128000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798130460,
-   "id": "0d5f0bcc8881b1ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "716e0815ee7647c5": {
-   "title": "Cryptocurrencies price prediction: XRP, Bitcoin & Dogecoin – American Wrap 24 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWVfRzBCYnFmT3R1dWZfU1JBYU44blpUV19YX3czTWtwdVB0RHJ0b1p3NXBoZXdhUFRydDh0Zk9rdjlpR0hCY0tyemd0c2lkUFVudVJ2QUdkVG1QR2l3RGt1NnBDT1V6c3JkdDZpQWFqVTRJbEplLUEzOFR6d1dpeGlYaWZQUWhqNl93SkVnUmV5SWlUSGtWMjh6SGFYdnBKOFBCQ2J6WXdEZ2hMQUdmcEJKTS1RTW5kcVUyTXU5NEwwcDF1eXYyZHVfTVF3MldpN3oteWl4VQ?oc=5",
-   "summary": "Cryptocurrencies price prediction: XRP, Bitcoin & Dogecoin – American Wrap 24 December FXStreet",
-   "published": 1798127823,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798130460,
-   "id": "716e0815ee7647c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "398614102e4fddce": {
-   "title": "Bitcoin Futures Activity Moderates Amid Potential Holiday Thin Liquidity - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVzBBY2NDQWk2aFRSeWlSZDhtWGFONlM1NnpiVGVRbUREeWtxY241Si0xNmNyenRSa0FmdnFSY3hrbWo1eDVJeEUzOEdLR2Z6MF9KOUFGOVpyejJuX3MtTXpBRTBmT3VXZnEtMzVNOVJSMzNwNWU2QXEwNHJEcFJ3V19wX2NSLTNTWEw0VHdJS0lFdnhKR1ZMdjBVcXozLXo1eFFJVEFic2RYZ2kza0xwMVBGVW52LTFEVFpxUVdsektlMGMtTlVPNEFxZXZQeHc5YU5ia3F5VQ?oc=5",
-   "summary": "Bitcoin Futures Activity Moderates Amid Potential Holiday Thin Liquidity CryptoQuant",
-   "published": 1798127811,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798130460,
-   "id": "398614102e4fddce",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c066c9e1aae4675e": {
-   "title": "Ethereum Price Prediction 2027: Can Ethereum Outperform Bitcoin Next Year? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNalhyellpV0RFRVgzOHlxdFZXbFBidEJHVVpsWG85QlV3QWdfc0RvY0twem1lX1NEVTEwdWxUdUdOTFpFN3lmemktb2w4RWlGRXNodFdTelFuLVJxREdMb3dRNnVJRWUtNVJScUV4WElTY0oxWC1DNVJlZE5FSENSTVR1eFRVeGt0dkZHUEFWeDJ5WEI2TE1oOHBIUXkwajlBOEFZYzBmS01TZTc2U09J?oc=5",
-   "summary": "Ethereum Price Prediction 2027: Can Ethereum Outperform Bitcoin Next Year? CryptoRank",
-   "published": 1798127566,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798130460,
-   "id": "c066c9e1aae4675e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "298e215c9f2b6372": {
    "title": "Can Solana sustain gains with U.S. ETF outflows signaling reduced institutional support? - Traders Union",
@@ -647,27 +317,6 @@
    "score": 0.716,
    "words": [
     "bullish"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7fa5b26280d667b9": {
-   "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31 - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONjk4M0ZEMEZ4ZjJWdk5VdVRSTjlYQ1ExZEkydWlDV2c3LWFfeDBITTlkTTN5RmN5Mlh5Y1ZWVnlLV0NnbUJsM2FDQzYxamVMXzBFVi0yTEtmdktSOW5RUHRmY1ppaGFEdDhjNDFRNG9ULVI1VnA3YU5GNWpoWmFOQXRfTnpuOExPbmJFN3lqaUUzX2RPU0YtNlh5UDRHQQ?oc=5",
-   "summary": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31 CryptoSlate",
-   "published": 1798128043,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798131065,
-   "id": "7fa5b26280d667b9",
-   "score": -0.422,
-   "words": [
-    "delays"
    ],
    "coins": [
     "BTC"
@@ -927,25 +576,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f5bad1e336b286a1": {
-   "title": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSnVKUEhsbGZHZl9RVDRRRU16WTZrYlNUdDhEb0Q4S1dfQ2c5LU52b0pULXVsVk5pckRZaWVobWo1LUlidHpjeTVkWjd1Yjd2QWVZcGhRSkNYWm0zY005NWxDbWVVTDN3NXl2ZDRnS211eUdGa0I1eHRJemNOZ21RMnRrVkc4YzhtTmVBeUVZeHRHcDBPOVNaaTBwWmg5bXRQWkg4aVNPTV9ERm5uVEpWdXJfWnd2NUZy?oc=5",
-   "summary": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List CryptoRank",
-   "published": 1798127566,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798131694,
-   "id": "f5bad1e336b286a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1c37083c13fac5f4": {
    "title": "LINK: a +6.93% Week Contrasts With a -8.45% Month in CMC Data - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IUlpabTlPZmlJTU1jQy1ZQ3E2ckk3SzAtcTZON21oWHYyaGVoU3pFVjJpbkJNd3hnOHdxaFVkRWpON1RlbXZOVTBkdTlrRVpMbmVMSnY4R3ZEeXVTUEJsb0cwWlpPVS1MQzZmYThESjI?oc=5",
@@ -1148,23 +778,6 @@
    "kind": "trhy",
    "first_seen": 1798132268,
    "id": "5ec28379583e3805",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0163b40d4880b2a1": {
-   "title": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmlKUFc3NklmcFJaVlF4cXBXVnBjX0c2ZlR1REMtSEE2bVl2VjRkOENUOExDUm9jZGExdWcybnpsNjhZbE5aS0hlUDlBT3JVV0xPSk5qUlFJSjZISEs0d2hrbG01YXBDME5uUHVGdzJkQW5aUVRXTU5KWGw3MkNIQTFJdkZHUy1aMkFXMzVNSDN4SDhUUkFnODBvZzV1R09NWGppZQ?oc=5",
-   "summary": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom 24/7 Wall St.",
-   "published": 1798127580,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798132268,
-   "id": "0163b40d4880b2a1",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -1473,25 +1086,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "92ba906e8aea5d4f": {
-   "title": "SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMWYzR0hvMmk5cHBxREkxM1c1ZEN2STVSSWVWOUpQUXNNdnRqLUZlSFFjckstRGJ0ZmtITjRiZU5Qc0hCZGtnNE1JMERfXzhsUVdvQkU1NW04XzE4cWFkdDc4c2dfck8yR1Rrd1hJY0dXamtUUDQtM0VaamNjZGx0RlBuOFd6TE1PXzZDT2xPT2NGR0JCSXAxMldnZDgxdXc?oc=5",
-   "summary": "SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt CryptoRank",
-   "published": 1798127567,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798133481,
-   "id": "92ba906e8aea5d4f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2da7b727e1b49275": {
    "title": "XRP and Solana lead 2026 altcoin ETF flows - Traders Union",
@@ -3556,23 +3150,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "296db0d11341aa4e": {
-   "title": "Yen Stuck in Upper 161 Range as Fed Rate-Hike Bets, Intervention Jitters Offset Each Other - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aTi12TE1vcXN6bTRKcEtrSlQtNFlRRHdzVWFxMURsMVZHLVB5RFZjT3liX1hHNjdNRklaeXdjVzJYUEdCT1Nrc1NUVDQ1eFhPY3ZEQzhweWJjRFIzU2NtTUtTOWZxZEk4ODcwSndyaWJfUkxIREE?oc=5",
-   "summary": "Yen Stuck in Upper 161 Range as Fed Rate-Hike Bets, Intervention Jitters Offset Each Other BigGo Finance",
-   "published": 1798127594,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798142304,
-   "id": "296db0d11341aa4e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -6392,23 +5969,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b972083acb65e6b6": {
-   "title": "Why Has OpenAI “Substantially Slowed” AI Progress? Sam Altman Explains - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbXdueGpwVDJYT2JBMU1neXBjZG9tUnhwSXRkQVhZRFFKVWVrRnZRbFlfTGp1Z2Qxb0wzSWgzWldka3dPclVCa3JheFNXWkpZc0h0TnZZOEpIWVprN0trRjJkYkdkWERCTEpRRi1CbzVUVEw2NW9fNXdIUUJCYUs2Sm15NW1QcUdMRGNBVF8wWUZhWmFxckdVWW9NUEVZM2tDODdHbFl5U1NkSmppYkd3Ug?oc=5",
-   "summary": "Why Has OpenAI “Substantially Slowed” AI Progress? Sam Altman Explains The Market Periodical",
-   "published": 1798128001,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798158686,
-   "id": "b972083acb65e6b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -12552,25 +12112,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "a9532ed95a5d594c": {
-   "title": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSTZoNERkNEJPU2N3VkFqV2dYODE0ejd2b2hjU25iM0NnbWlXNFFYOTN5QXlKVTdQZWJpYnhHNnFLM3puOWUxTmE4RHB1Ti05TnNrTGNTN2JNSExJT3FrWng2UjQ2TUExOHVILXF2anVSSktKbDQ2X3hBOEFvaGt0MGN6SnE2ak81Uldac1JFZ2VXNnlFNmVRNlZ3?oc=5",
-   "summary": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge Nasdaq",
-   "published": 1798127520,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798194078,
-   "id": "a9532ed95a5d594c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b09eefd32015550d": {
    "title": "Pumpfun App Referral Code 2027 \"Cashback100\" – How to Register on Pump.fun and Explore Its Main Features - Steady",
@@ -18985,27 +18526,6 @@
    "score": 0.834,
    "words": [
     "surge"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a6579cc948a900ca": {
-   "title": "Dogecoin Price Forecast: DOGE ticks up as long traders add positions - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckNfMUxhakJqVFdjVS0ya2NOZGFhQ2pkbDEyMGpDUVlpNTdGUEtRcEhZZjJWU2QxSk14eVhxTlpLSlJ2ZVlpNmxBc0tTOWx0RWx3cUVnU0s4alN1VXI2d0pwOVdKTlp2M1FZYjQ4VHNSczlvREc3R0JudjFNeTM1RE9RQQ?oc=5",
-   "summary": "Dogecoin Price Forecast: DOGE ticks up as long traders add positions Mitrade",
-   "published": 1798127524,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798213268,
-   "id": "a6579cc948a900ca",
-   "score": 0.221,
-   "words": [
-    "up"
    ],
    "coins": [
     "DOGE"
@@ -30028,7 +29548,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a882918658bc7e3e": {
    "title": "SEC Repeals Two Stock-Trading Rules: How Will Investors Move Shares to the Blockchain? - Koin Bülteni",
@@ -38354,7 +37874,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e08ad8379096c379": {
    "title": "North Korean Hackers Infiltrated the Computers of At Least 5 Binance Employees - Bitcoin Sistemi",
@@ -38929,7 +38449,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "78a6a47a4c694b7b": {
    "title": "Why Did AI Seem Better at Detecting Bitcoin Addresses Linked to Crime? - Koin Bülteni",
@@ -39705,7 +39225,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d29b21d1b98e0041": {
    "title": "Buy Solana in Malaysia | How to Buy SOL with Credit & Debit Card - Changelly",
@@ -40136,7 +39656,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3830ccf46df1f45e": {
    "title": "Dogecoin’s Golden Cross Appears Under $0.05, Santa Rally or Bull Trap? - TradingView",
@@ -40268,6 +39788,64 @@
    "id": "405883ac55d35a45",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d43c489a2be2892": {
+   "title": "XRP and Solana ETFs Are Defying the 2026 Crypto Bear Market - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMlJfay1IVVItSFg2N0I0OVZ4S2J5SS1vTTBWc1JxX1otajh4a3pOdlRacWZJSkp3NEZtLUF1QldMQ1pETnpmeVBjeFRVUTA2MWQ5VmhnUFlJTkZZbFBla2lGMEJWUnozODMxWjIzdmZ4YTZzQjdGT0NmZWc3aFdldWJFWlBmS1loZjVkMUREOGR1QQ?oc=5",
+   "summary": "XRP and Solana ETFs Are Defying the 2026 Crypto Bear Market Coinpaper",
+   "published": 1798300442,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798300898,
+   "id": "6d43c489a2be2892",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e8247c7044c84e15": {
+   "title": "XRP Price Prediction for January 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa2VRVDItOGg0ZTQ1SmNrQ3FLdGRfNjIwbEtXUnFzMHVjSWdtVEpvNjBMNzNTXy1FQW8xTUFISGJoNDF5RUJOeEROU1VKNUMtT1BFWU9lMEh2N1piV0hTaTZiZm5yR09Iekw0WE83bThyZ0V1RUg0NzNzZDVTcTl2UDhwRy1aQTd2ampHWjRvTmYwTWFMVG5yX2VFZnFfQms?oc=5",
+   "summary": "XRP Price Prediction for January 2027 Yahoo Finance",
+   "published": 1798299583,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798300898,
+   "id": "e8247c7044c84e15",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "35544366b5b52667": {
+   "title": "UBS sees gold reaching $6,000 in 2027 under bullish scenario: Silver could hit $120 - Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdnRtWGI4QzJ4TWVCNnY1RG9ka0JpWTB1em1JM282eFBNUHhtQlREdnV5LVJZWElUazVxa2lyeWR6SGFXV1JaS0JEQ1pvSDFXQzUwazdhMm5TTVZSX21WdWtMX0JjOWpiY0xUbndtWWNKVzZmUWNZY3l0c0M1dDFpcm5manJ1NVljWVBERFctcXotR2dKSmJsYXJlWTd1dXg3ZDM0cDNuT0loSFc5UVhrRE54NzNWYWhheFJFeVJKWmFBSjBvRmFuQQ?oc=5",
+   "summary": "UBS sees gold reaching $6,000 in 2027 under bullish scenario: Silver could hit $120 Business Upturn",
+   "published": 1798299840,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798300898,
+   "id": "35544366b5b52667",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
