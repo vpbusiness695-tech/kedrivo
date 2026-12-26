@@ -23758,16 +23758,16 @@
   "389": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 78,
+   "quality": 80,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 12.6,
+    "síla sentimentu": 15.3,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 13",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 15",
    "entry": 49167,
    "sl": 49589.046223404526,
    "tp1": 48533.9306648932,
@@ -23782,19 +23782,19 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC −0,04 (63 zpráv za 24 h)",
-    "trend: cena 49 088 $ pod 50h průměrem 49 614 $ (−1,06 %)",
+    "sentiment BTC −0,09 (64 zpráv za 24 h)",
+    "trend: cena 49 100 $ pod 50h průměrem 49 615 $ (−1,04 %)",
     "RSI 14: 41",
     "ATR 14 h: 262,55 $ (0,53 %)",
-    "riziko trhu: 🟢 Nízké (22/100)"
+    "riziko trhu: 🟢 Nízké (23/100)"
    ],
-   "reason_short": "„Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia“; sentiment BTC −0,04 (63 zpráv za 24 h); trend: cena 49 088 $ pod 50h průměrem 49 614 $; RSI 14: 41",
+   "reason_short": "„Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite“; sentiment BTC −0,09 (64 zpráv za 24 h); trend: cena 49 100 $ pod 50h průměrem 49 615 $; RSI 14: 41",
    "news": [
     {
-     "title": "Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEd6SU9pdWdlaWoxRzBrckhYb0RPQm9zRGNlSW5hUUdtUWxBVEwxcGhYQThCSkRxTVpnTVM2bDZxV1ZZRXhtLUg2VzJyMlpVZ0V0LVE2OXBiZHdCT1F5TWMtT1FlRmctckRKLXhNRTdmMy10czdmd0pjY003WjRJUG1vcFJyVzRGbjdGS2RtVEU5OFlqaG1wcVN6clgwQdIBowFBVV95cUxQaVBPUkhzSE1DaVBiTUg1aXA3clZqRFVWbEV6V1hNaWNXaFRBb0Q0ejllNWRfNGVrYm91MFB4LW1ZanZIMWJCd050bUp5cTV0d3RQUFl5V1Z5eU1Idm04VkRIY014c0JqbEdtV0VQMGYtWmpGWDk3a2I2N3FrbXRlV3lleEFPd2ZjVy1neDNxZEJGUVpjZmJXN3Jod3J0TjJNYlpF?oc=5",
-     "source": "Google News: ethereum",
-     "score": -0.929,
+     "title": "Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVVNhMXRVaWVuWDhSNDNtbmhIempBeC03MHlSOFdpeHZsZVQteG1SN0dxSVIyLWZ1UDNRRllMVklQRlZNYkdNUDJjV01zbFhyRk1sejVLUDRQMnJyY09CWWpNbHdiNHVKYWVCczBSeWp0clBqN0x0QmZWUmFnLThKMjl5dzFMQ0hINTkzdW04OE41X2JSR3FxOGptMXZMeVlmQUhvT0QtR29MRTBWcWk2akFrdzVpZ0xwOFNXeGxCQVdkUF9QWXI2d3NLMmY2bmM5V2toQS1hRDI2QjVrRGJTbDYyZFMwT3VsNFZHRE90Ny01XzJ6WWdsX3NubjByQVhrejF6U1FNUjUzVDjSAZACQVVfeXFMTVNVZE5HR2JaUWREVVJ3aFo0NzN6S1hmckg5TkFoQk9Hby02U3hjSWoyLXFhMGNYOHdOVUg2OWM3SW52Z2tWM2QtYUxha0ZBZ3hhMTB1Q25ZeklNaU5GVkY3bGNWUklyb2dRSHdYR3FQdU9nMEtuOXhPM0J5UVg0SVNENXRSOVFwRk05YnN1R1lXcjZPME95R0xqam9qeVNxN3gzQjNXUnJOVUZLZUZjcXYxM2hsVVpiYl9TQUhpQWVMbUszNE0wNzl5ZEw0aFV2OHJNUWJKVUN6MGdRc0dYalV4OWRKSzlOR0lGYkc0S2dlZEl2UzdiSWk4aFBJOWxpbEtBRzdFWm4zTzhtWDlRdG4?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.966,
      "count": 1
     },
     {
@@ -23807,7 +23807,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 49 589 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 639 $.",
    "ts": 1798273217,
-   "valid_until": 1798283469,
+   "valid_until": 1798284072,
    "paper": true,
    "trend_ok": true,
    "sma50": 49639.128,
@@ -23821,12 +23821,12 @@
    "sizing": {
     "factor": 1.0,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 54,
-    "winrate": 40.7,
-    "winrate_low": 30.4,
-    "kelly": -0.2861,
-    "why": "pásmo vráceno do fáze A (ztrátové 581× po sobě)",
+    "bucket": "80+",
+    "n": 46,
+    "winrate": 43.5,
+    "winrate_low": 32.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 46/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -23855,7 +23855,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4094.32
+    "notional_after": 4095.17
    },
    "id": "389",
    "status": "novy",
@@ -23863,22 +23863,22 @@
    "messages": [
     6560
    ],
-   "checked_ts": 1798276269,
+   "checked_ts": 1798276872,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>80</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 15\n\nVstup: <b>49 167 $</b>\nStop-loss: <b>49 589 $</b> (1,5 × ATR)\nCíl 1: <b>48 534 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 323 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 46/50 obchodů)</b>\nPozice: 0,07859 BTC ≈ 3 864,19 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9UVlZFamNOSkV5WGxBanhNSFo3M1NYUU1tMlpyNUVUU2J2b2Z6UExtTUZ4c2hRelMwREx0WThkbF9uVmFXU2JSWGFScVNwTFRVQjFLTnFRaFNUN3lEXzhiQUFVT25VMU1lRXdGTnp4eG5MbG8?oc=5\">China Plans to Ban Storing and Repairing Bitcoin Miners - Altcoin Buzz</a> (Google News: crypto regulation, −0,91)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlBiRDFESExZZTRRYm11MVVDZzcwNG9KcVowUlcxdnpjWXBmLUJVUUp4WUh3cHk2VU1KRWQ1NUJBLVItS2FiX2pXVHRUODFfWE4zZnVvSkNOQ25YZHpuLTNLTUE2VEgwX3ZZRXRLdnJNdGhPMFc2Qk0xTTlhSFRpdVhhajluX0hnRTY3VTJYYW5oQWxneEJqZ3hvWTdWazd2cU5JaEZiVzBtSW94aTZBdzVZVGZMeVgwYXFiREt1VkV2U0k?oc=5\">Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView</a> (Google News: bitcoin, −0,93, 2× zdroje)\n• sentiment BTC −0,08 (62 zpráv za 24 h)\n• trend: cena 49 167 $ pod 50h průměrem 49 639 $ (−0,95 %)\n• RSI 14: 43\n• ATR 14 h: 281,36 $ (0,57 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 589 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 639 $.\n⏳ Platí do 11:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 25×, úspěšnost 48 %, průměr +0,16R\n🥈 Druhý nejlepší: DOGE short se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "390": {
    "coin": "ETH",
    "direction": "short",
-   "quality": 86,
+   "quality": 90,
    "components": {
-    "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 21.0,
+    "shoda zpráv a trendu": 28.5,
+    "síla sentimentu": 26.2,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 21",
+   "why": "shoda zpráv a trendu 28, síla sentimentu 26",
    "entry": 1565.72,
    "sl": 1580.488564576755,
    "tp1": 1543.5671531348678,
@@ -23893,19 +23893,19 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment ETH −0,19 (28 zpráv za 24 h)",
-    "trend: cena 1 566 $ pod 50h průměrem 1 581 $ (−0,91 %)",
-    "RSI 14: 45",
-    "ATR 14 h: 9,113 $ (0,58 %)",
-    "riziko trhu: 🟢 Nízké (22/100)"
+    "sentiment ETH −0,28 (29 zpráv za 24 h)",
+    "trend: cena 1 568 $ pod 50h průměrem 1 581 $ (−0,80 %)",
+    "RSI 14: 47",
+    "ATR 14 h: 9,157 $ (0,58 %)",
+    "riziko trhu: 🟢 Nízké (23/100)"
    ],
-   "reason_short": "„Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia“; sentiment ETH −0,19 (28 zpráv za 24 h); trend: cena 1 566 $ pod 50h průměrem 1 581 $; RSI 14: 45",
+   "reason_short": "„Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite“; sentiment ETH −0,28 (29 zpráv za 24 h); trend: cena 1 568 $ pod 50h průměrem 1 581 $; RSI 14: 47",
    "news": [
     {
-     "title": "Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEd6SU9pdWdlaWoxRzBrckhYb0RPQm9zRGNlSW5hUUdtUWxBVEwxcGhYQThCSkRxTVpnTVM2bDZxV1ZZRXhtLUg2VzJyMlpVZ0V0LVE2OXBiZHdCT1F5TWMtT1FlRmctckRKLXhNRTdmMy10czdmd0pjY003WjRJUG1vcFJyVzRGbjdGS2RtVEU5OFlqaG1wcVN6clgwQdIBowFBVV95cUxQaVBPUkhzSE1DaVBiTUg1aXA3clZqRFVWbEV6V1hNaWNXaFRBb0Q0ejllNWRfNGVrYm91MFB4LW1ZanZIMWJCd050bUp5cTV0d3RQUFl5V1Z5eU1Idm04VkRIY014c0JqbEdtV0VQMGYtWmpGWDk3a2I2N3FrbXRlV3lleEFPd2ZjVy1neDNxZEJGUVpjZmJXN3Jod3J0TjJNYlpF?oc=5",
-     "source": "Google News: ethereum",
-     "score": -0.929,
+     "title": "Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVVNhMXRVaWVuWDhSNDNtbmhIempBeC03MHlSOFdpeHZsZVQteG1SN0dxSVIyLWZ1UDNRRllMVklQRlZNYkdNUDJjV01zbFhyRk1sejVLUDRQMnJyY09CWWpNbHdiNHVKYWVCczBSeWp0clBqN0x0QmZWUmFnLThKMjl5dzFMQ0hINTkzdW04OE41X2JSR3FxOGptMXZMeVlmQUhvT0QtR29MRTBWcWk2akFrdzVpZ0xwOFNXeGxCQVdkUF9QWXI2d3NLMmY2bmM5V2toQS1hRDI2QjVrRGJTbDYyZFMwT3VsNFZHRE90Ny01XzJ6WWdsX3NubjByQVhrejF6U1FNUjUzVDjSAZACQVVfeXFMTVNVZE5HR2JaUWREVVJ3aFo0NzN6S1hmckg5TkFoQk9Hby02U3hjSWoyLXFhMGNYOHdOVUg2OWM3SW52Z2tWM2QtYUxha0ZBZ3hhMTB1Q25ZeklNaU5GVkY3bGNWUklyb2dRSHdYR3FQdU9nMEtuOXhPM0J5UVg0SVNENXRSOVFwRk05YnN1R1lXcjZPME95R0xqam9qeVNxN3gzQjNXUnJOVUZLZUZjcXYxM2hsVVpiYl9TQUhpQWVMbUszNE0wNzl5ZEw0aFV2OHJNUWJKVUN6MGdRc0dYalV4OWRKSzlOR0lGYkc0S2dlZEl2UzdiSWk4aFBJOWxpbEtBRzdFWm4zTzhtWDlRdG4?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.966,
      "count": 1
     },
     {
@@ -23918,7 +23918,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 580 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 581 $.",
    "ts": 1798274474,
-   "valid_until": 1798283469,
+   "valid_until": 1798284072,
    "paper": true,
    "trend_ok": true,
    "sma50": 1581.0062,
@@ -23966,7 +23966,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3809.78
+    "notional_after": 3797.13
    },
    "id": "390",
    "status": "novy",
@@ -23974,7 +23974,7 @@
    "messages": [
     6566
    ],
-   "checked_ts": 1798276269,
+   "checked_ts": 1798276872,
    "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>86</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 21\n\nVstup: <b>1 566 $</b>\nStop-loss: <b>1 580 $</b> (1,5 × ATR)\nCíl 1: <b>1 544 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 536 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 46/50 obchodů)</b>\nPozice: 2,27466 ETH ≈ 3 561,48 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQcEd6SU9pdWdlaWoxRzBrckhYb0RPQm9zRGNlSW5hUUdtUWxBVEwxcGhYQThCSkRxTVpnTVM2bDZxV1ZZRXhtLUg2VzJyMlpVZ0V0LVE2OXBiZHdCT1F5TWMtT1FlRmctckRKLXhNRTdmMy10czdmd0pjY003WjRJUG1vcFJyVzRGbjdGS2RtVEU5OFlqaG1wcVN6clgwQdIBowFBVV95cUxQaVBPUkhzSE1DaVBiTUg1aXA3clZqRFVWbEV6V1hNaWNXaFRBb0Q0ejllNWRfNGVrYm91MFB4LW1ZanZIMWJCd050bUp5cTV0d3RQUFl5V1Z5eU1Idm04VkRIY014c0JqbEdtV0VQMGYtWmpGWDk3a2I2N3FrbXRlV3lleEFPd2ZjVy1neDNxZEJGUVpjZmJXN3Jod3J0TjJNYlpF?oc=5\">Are Bitcoin &amp; Ethereum Preparing For Another Crash? - Coinpedia</a> (Google News: ethereum, −0,93)\n📰 <a href=\"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\">Lido operator Launchnodes to exit Ethereum validators following security breach</a> (Cointelegraph, −0,87, 4× zdroje)\n• sentiment ETH −0,18 (29 zpráv za 24 h)\n• trend: cena 1 566 $ pod 50h průměrem 1 581 $ (−0,97 %)\n• RSI 14: 44\n• ATR 14 h: 9,846 $ (0,63 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 580 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 581 $.\n⏳ Platí do 11:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ETH short): 5×, úspěšnost 60 %, průměr +0,27R\n🥈 Druhý nejlepší: DOGE short se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
