@@ -16,15 +16,15 @@
    "risk_usd": 39.53,
    "notional": 3907.14,
    "entry_ts": 1798224666,
-   "checked": 1798242671,
+   "checked": 1798243310,
    "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,900 $ pod 50h průměrem 5,962 $; RSI 14: 37",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -25.91,
-   "last_price": 5.935,
+   "unrealized": -24.86,
+   "last_price": 5.934,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
    "fees": 1.953569,
    "slippage": 0.781428,
-   "funding": 0.0,
-   "funding_ts": 1798224666,
+   "funding": -0.392965,
+   "funding_ts": 1798243200,
    "trailing": false,
    "atr": 0.034267995021161665,
    "shadow_rules": {
@@ -72,15 +72,15 @@
    "risk_usd": 23.74,
    "notional": 2022.9,
    "entry_ts": 1798224666,
-   "checked": 1798242671,
+   "checked": 1798243310,
    "reason": "„Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - “; sentiment ETH +0,43 (29 zpráv za 24 h); trend: cena 1 575 $ nad 50h průměrem 1 572 $; RSI 14: 46",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 15.69,
-   "unrealized": 23.98,
-   "last_price": 1591.28,
+   "unrealized": 22.54,
+   "last_price": 1589.02,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -93,8 +93,8 @@
    "news_title": "Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - Traders Union",
    "fees": 1.525024,
    "slippage": 0.610009,
-   "funding": 0.0,
-   "funding_ts": 1798224666,
+   "funding": -0.0112,
+   "funding_ts": 1798243200,
    "trailing": false,
    "atr": 10.861902375140106,
    "shadow_rules": {
@@ -129,15 +129,15 @@
    "risk_usd": 11.47,
    "notional": 1011.45,
    "entry_ts": 1798236671,
-   "checked": 1798242671,
+   "checked": 1798243310,
    "reason": "„Key facts: XRP funds saw inflows; ETFs drew inflows Dec. 24; quantum roadmap moved to 2027“; sentiment XRP +0,25 (30 zpráv za 24 h); trend: cena 0,8219 $ nad 50h průměrem 0,8148 $; RSI 14: 60",
    "quality": 77,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.58,
-   "last_price": 0.8204,
+   "unrealized": -4.47,
+   "last_price": 0.8189,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -150,8 +150,8 @@
    "news_title": "Key facts: XRP funds saw inflows; ETFs drew inflows Dec. 24; quantum roadmap moved to 2027 - TradingView",
    "fees": 0.505725,
    "slippage": 0.20229,
-   "funding": 0.0,
-   "funding_ts": 1798236671,
+   "funding": 0.044062,
+   "funding_ts": 1798243200,
    "trailing": false,
    "atr": 0.005448115618397102,
    "shadow_rules": {
@@ -164,8 +164,8 @@
      "why": "BTC za 4 h +2.4 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 11.47
@@ -9617,14 +9617,14 @@
   ],
   [
    1798240871,
-   1972.17
+   1969.89
   ]
  ],
  "next_id": 121,
  "streak_reset": 1798138020,
  "pause_until": 1798224420,
  "equity_last": [
-  1798242671,
-  1972.17
+  1798243310,
+  1969.89
  ]
 }

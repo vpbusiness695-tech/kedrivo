@@ -63,8 +63,10 @@
    "direction": "long",
    "since": 1798234865,
    "until": 1798242065,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-long": {
    "coin": "BTC",
@@ -111,13 +113,15 @@
    "direction": "long",
    "since": 1798234865,
    "until": 1798242065,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      120
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-long": {
    "coin": "AVAX",
@@ -162,8 +166,10 @@
    "direction": "short",
    "since": 1798233609,
    "until": 1798240809,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
