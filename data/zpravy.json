@@ -1,47 +1,5 @@
 {
  "articles": {
-  "d59253bd8b8abd4f": {
-   "title": "Bitcoin Rises Above $47,000 Ahead of Holiday Trading - www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc1V2a2tlY1F3VXdVTjRFNG9UUWNGU1lhQlVhZ2FYTWtiUzBGdEloNWxxbVVTS3RvcUxOblg3OWpyV3RtZkFyWDlLY3dRMHdsaGVRSUhWSlhpQW1ZQkU2NXcxYVZXcVlOYmxSal9rRGlhai00SVNScHp6Y25SaWZfbWtjXzdUa2hlb2p6TEt3YjNlNDNCZ0VQbHBib2xwMlpiWG84N3ZVRQ?oc=5",
-   "summary": "Bitcoin Rises Above $47,000 Ahead of Holiday Trading www.marketscreener.com",
-   "published": 1798094114,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798094470,
-   "id": "d59253bd8b8abd4f",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "27675a2227b981c3": {
-   "title": "Gold rises but heads for weekly loss as Fed rate hike odds grow - سانا",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zQ050ZWpIQTRyYWtfLW1idklhcTYtWlI5TDhfdlBIRjRQYjRMS2lVVnRqQjh3c3dRaXFqZWNFZVNQN2kzaUdnU0hISHo?oc=5",
-   "summary": "Gold rises but heads for weekly loss as Fed rate hike odds grow سانا",
-   "published": 1798093904,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798094470,
-   "id": "27675a2227b981c3",
-   "score": -0.809,
-   "words": [
-    "loss",
-    "rate hike",
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 6
-  },
   "eac73cfbc98e96b3": {
    "title": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO",
    "link": "https://thedefiant.io/frontier/regulation/sec-staff-suggested-super-intelligence-for-anthropic-ipo",
@@ -79,27 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "12ab295b5ceab131": {
-   "title": "Bitcoin ETFs snap two-day outflow streak as BlackRock draws $58.7m - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWxiazhlRm95c016cEhxV1haNWtPYXlfOVRib2RBajRRTnNWNm55Q3VrMlhwUWxFYnlwZUFtWGtxdDFWVU1zU09SNTdXaFB2TGdBTmJIeHdRbmFkSnVCRkM5R1ZsaFV0RDhlNGloMHd0UlRLbERLd3c1aUJmUFFwRjI4SlRCRzYxMUdMZnowZw?oc=5",
-   "summary": "Bitcoin ETFs snap two-day outflow streak as BlackRock draws $58.7m Crypto News",
-   "published": 1798094280,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798095065,
-   "id": "12ab295b5ceab131",
-   "score": -0.635,
-   "words": [
-    "outflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "510d2dd66f888b4f": {
    "title": "Bitcoin Trapped Between $45K and $48K: Which Direction Comes Next? - Cryptonews.net",
@@ -204,28 +141,6 @@
    "score": -0.422,
    "words": [
     "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "20addbcb0e11f9da": {
-   "title": "Bitcoin Christmas Rebound 2026: Venice Token, Zcash Lead Weekly Gains - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNjRrUUJGNUw1bmFzZ1BVRWtvWk9idEpzWVNHY1lrY3J1aHJhS3ZYUEUtRy1aTW9fODNkNmEtY0FETzNHRzRMMVU0TTFzclNvbnFmQzhCUlFJOGJ2R1VEZTUyZkI0LWY1b0d2eUkxYTFXTm9FLUt1dG1fcTZULWJvekJMQmJDaW9IQkJkdQ?oc=5",
-   "summary": "Bitcoin Christmas Rebound 2026: Venice Token, Zcash Lead Weekly Gains CoinGabbar",
-   "published": 1798094340,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798095699,
-   "id": "20addbcb0e11f9da",
-   "score": 0.874,
-   "words": [
-    "gains",
-    "rebound"
    ],
    "coins": [
     "BTC"
@@ -517,23 +432,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "87ce0d740943b175": {
-   "title": "Gold heads for weekly dip as Fed rate-hike bets weigh - The Star",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcjRNTk5JMVQ5elVEa3N6Mkc0QXFxeEdubFI3ektGVlRkOHZGVVIxWlJNRkFkdzQ2NnY4TjNDNDlGbWZaUW9SUHlRcW4yYW9Vd1hDaXVlWUxFeTYyVU9EZ00zaEhjaGFQSWJYTFJEMlZhNWRWUmJaZmVteW9WSldtTGQta0NoeWNVR0pUdzB2NWhfb1diUUY0Z3pTSHEwOXp2cllGU0pldGpLdWh1RGpKZzA4ZnM?oc=5",
-   "summary": "Gold heads for weekly dip as Fed rate-hike bets weigh The Star",
-   "published": 1798094400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798097480,
-   "id": "87ce0d740943b175",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "468a9c72c9dc1f9e": {
    "title": "Worldcoin Rallies, Outpaces Bitcoin — Sam Altman’s 5 Principles For A New US AI Safety Agency And Eightco’s Massive WLD Bet Draw Attention - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPR2ZZZ2NCVElETmhEZ1ptVDgzSTNqVDdORWJlaFp5Nl9tWXY1X0JLZnpuVXotOXlzVWt3VGxzNHJXZ0FfbW4wLWJsaWxQQXVJRllTRVZwZEwtRDV3YmR1RWtKRW9BdGFjcjdIV3I4cjdxUnBKWE41b3JvMXlRSklkYjktX05qdVpRRUNVVWV0QklaOS1lZF9ubEx0OU8wVXJxLWRyRHNhMmRId29ndFllSnlxeW9maFVDeUhXM3BvOEgyQ3ZUMms5WFFRbWR6UXRWMjBUQ2txdEJrMkRDckJldTJqSHQ4d0pJcWtRVnVEY3ZTa0lQMHF5N1VPT0g1UjBINzJ2eU5NV2RIdTR0Q0pydHFkLU9kVTdDYkhDLUZ2dHA3QQ?oc=5",
@@ -587,25 +485,6 @@
    "words": [],
    "coins": [
     "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "44dd8abeada10000": {
-   "title": "Bitcoin Quantum Protection Could Hit Small Balances: $1.40 Fee to Spend $20 - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2dEVm16d3FlUHJKM0k1Y29tVVZYa0J4bkFpZ2JZM1dqaDBoTHRoMUQ4TDhfcjltWGh2TFQ0aWFER3BLZWtTSTRoLThsSUtkQVA4ZmRqaXpUX2lSeDUtamtleTROWlJQblMzSkh6S1dKcG9QRktjZzJ6M0pGM3VqcUZhd1A3ZU1qVHhiSnJiTlh0X1E5azRTR0UycXR1ZDMweVpGYWdCSTdXYWVjRkpnbA?oc=5",
-   "summary": "Bitcoin Quantum Protection Could Hit Small Balances: $1.40 Fee to Spend $20 Koin Bülteni",
-   "published": 1798094149,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798098072,
-   "id": "44dd8abeada10000",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -10422,23 +10301,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0ba2655aafc60ea6": {
-   "title": "South Korean Court Sentences QueenBee Coin Operator to Six Years - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xdjJwZk1TNlpHbTIzN3lDWWpYeXJDamJ1cVhKSEZoS2RTWC1DdEdHOXBwelhaME9kTkJNdV9PMjZjUEhrN3NYQ2pWOElySW5fNmtuU1pwYmFLem8?oc=5",
-   "summary": "South Korean Court Sentences QueenBee Coin Operator to Six Years TOKENPOST",
-   "published": 1798094012,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798128666,
-   "id": "0ba2655aafc60ea6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -38717,7 +38579,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "896e45b675468603": {
    "title": "1 SOL to ASTER - Solana to Aster Live Exchange Rate - Bleap",
@@ -42396,7 +42258,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1cdbe7c1beb45b5c": {
    "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - SRN News",
@@ -42681,7 +42543,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9aa50a72df48faae": {
    "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth. - Yahoo Finance",
@@ -42698,7 +42560,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8f082ad86c6b32aa": {
    "title": "What does Nvidia's profit margin actually mean for NASDAQ:NVDA by chanceuponatrade - TradingView",
@@ -42989,7 +42851,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "01e3a7fb10cb3afa": {
    "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Motley Fool",
@@ -43202,6 +43064,176 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc2f554e83f43a63": {
+   "title": "Bitcoin buying opportunity could be historic, says Strive CEO - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91OVFocHpWR3oyVzhiT1ZSdzdDSnZiM0dEVXl0OTZIYWJGNC1pNThTeVZwOVF6M1VqdThQbjBWXzA5NXVOVVotNlY2dmc4MlNCTnBfWG50cFNEMHUwb0R6anBHRTV3cXpUalE?oc=5",
+   "summary": "Bitcoin buying opportunity could be historic, says Strive CEO Crypto News",
+   "published": 1798266900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798267263,
+   "id": "dc2f554e83f43a63",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bd52db78dfdd9ec": {
+   "title": "Bitcoin tops $50K, BitMine stops buying ETH, Coinbase reports theft | Weekly recap - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTFdGZVF4QjliN1lmV2V1VDFieUlvaWJEanNrNmpyVXl6WW9EOHBiS2dYTWsybUZRRHZtbjJJYjJ6YWJaODFtbURXYjc1S2x5el9YN0lYQzJWZlFBNWNvTlRYYWo2UE5ROTdHLTRxWXhIa29JcWJaZTdTa2tFbmlUamdaaw?oc=5",
+   "summary": "Bitcoin tops $50K, BitMine stops buying ETH, Coinbase reports theft | Weekly recap Crypto News",
+   "published": 1798266240,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798267263,
+   "id": "3bd52db78dfdd9ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e1ebceb6f935d83": {
+   "title": "Solana extends losses while downward price move signals ongoing weakness - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEI3YlJDOGhQdU5hYmtwbkJ3T1dVUTRRaXlqbmZtS1lmV3dYMmlKWXhXVXZMcXBaSXRMTnY1b0g5R19Ralo3bmVaS0ZVaWg5UzQ3N3lSWW1MWThLZW9hRHhZS2d4SXFYVHBtNWpPX0x6Y29rUjNzTV9DQUVXQUd4Ml9tbUNxTnpwdW9kbTI2Y1MxTlFYNVdrUUk5V0JvbDIxR0E?oc=5",
+   "summary": "Solana extends losses while downward price move signals ongoing weakness Traders Union",
+   "published": 1798266984,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798267263,
+   "id": "9e1ebceb6f935d83",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ad3f15335a45bf82": {
+   "title": "XRP Rules Tracker Issue 4 - Buttondown",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fR1RpRHpIdG4tOFVxS0FsbHVQVnRSWXYtRTFVWk96OG9INnc5Ym5UbU9ZdFRaVkNLaHNNczctREtwa09JLVBmbFhVU0FWV2dRTzdTbWcxX1RaWjRwOXp4MGdxUmM3R0lITHRPYTRGeHF5V3RyYThBWFQ5bw?oc=5",
+   "summary": "XRP Rules Tracker Issue 4 Buttondown",
+   "published": 1798267091,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798267263,
+   "id": "ad3f15335a45bf82",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d37d6abc9d7ea522": {
+   "title": "Will XRP Price Go Up Today? $0.8312 Is the Key Level to Break Next - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wQU5fRkFUaFNSNEdOUk5PenM1MHpOcDJPQWVyM2NJTzNNbzZmSzdmZzdpdG1kTDBXemsyakx3cFlZZ2Q0SkF3anI1MEQ5cGlDTlk4SGJZZ3puSmhnOTZ6amQtenJ2LWdNbHoyRA?oc=5",
+   "summary": "Will XRP Price Go Up Today? $0.8312 Is the Key Level to Break Next CoinGabbar",
+   "published": 1798266480,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798267263,
+   "id": "d37d6abc9d7ea522",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf165014492be3c0": {
+   "title": "Litecoin (LTC) futures: Live market data and trading guide - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xV0VRUmhXVGJIWWdtMnA4ZU9LeGh6dlZzT2pmbmg4ZTB1NU9XWDFwZEFUUUdxQXdXZUpfQW5za3BzdWNkWWVXNGp3LVdESVJCWkxFSWZ1d2xBdFJDb3VGeUI5Vi1ieW5Y?oc=5",
+   "summary": "Litecoin (LTC) futures: Live market data and trading guide WEEX",
+   "published": 1798237749,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798267263,
+   "id": "cf165014492be3c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "52ad32e6c6cfd69b": {
+   "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMzdmOFhfNVpFQlBwNEZ2RXM1N1pvWW5fS2xaUlY0X1pmVGFwWThQcWJrQUlHeW8xNmVOV1JQVE1qa3I0NjVwSW94ZVBZdFdrWDNoYzdhR0JPa3NucGVGXzN0dW0zRTZWd3hTN1k1Vl9wNTZGZ1BudXhZcGRWUGw3TWRhbDVBLW1zNzFHOVVXbTVhWEstZXVjWk1MSk1oYWlDVlNXQ1ZZTXN0TVg5Y0tDVTBaZi1tbW1McUNJU2F3?oc=5",
+   "summary": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth. Nasdaq",
+   "published": 1798262640,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798267263,
+   "id": "52ad32e6c6cfd69b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "efc9528020f95368": {
+   "title": "A licence to thrill as investors face a world of uncertainty - The Herald",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORElpU0k3VDNjZUVPZ0dzU0YzZzhQN2g0UEdidk45ZWxSY1JLZlNSMDMwQnM3NE1YaUdFUlhHMEg2dm1jQy04c2RQZzhURWwzMUVxTUxwSFNwVWRqUTZLRExkX2daYWlsV3VuVTFhY3A3amJfOG9zT2NoWEF1Yjg5SnpXa0FGSXdWeUgxUENUVTlkYzhkT3RZZFpyTTkwRThmMFNYSkZfNFpkMlI1?oc=5",
+   "summary": "A licence to thrill as investors face a world of uncertainty The Herald",
+   "published": 1798260220,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798267263,
+   "id": "efc9528020f95368",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67881bf2430a9676": {
+   "title": "Review 2026: what comes next for AI stocks after the capex reckoning - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41TlpLNlFhN2V2cG4tR3ppN2FRUWxFYXhvcV9FOUJ0YTNLRkl5eVdrUHhHck14ZGFXallBcUl6Q3BGbGRNczhkN0RQV3FLX21VNEN1Q0EwYk80MFVYRXgwY3ByQVk4UWF4U3MwRFg0Q2xfQQ?oc=5",
+   "summary": "Review 2026: what comes next for AI stocks after the capex reckoning Invezz",
+   "published": 1798266006,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798267263,
+   "id": "67881bf2430a9676",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
