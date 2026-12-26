@@ -2,63 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 118,
-   "coin": "AVAX",
-   "direction": "short",
-   "entry": 5.9,
-   "sl": 5.9,
-   "sl_initial": 5.951401992531743,
-   "tp1": 5.822897011202387,
-   "tp2": 5.797196014936516,
-   "tp": 5.797196014936516,
-   "qty": 662.226829484431,
-   "qty_open": 331.1134147422155,
-   "risk_usd": 39.53,
-   "notional": 3907.14,
-   "entry_ts": 1798224666,
-   "checked": 1798257065,
-   "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,900 $ pod 50h průměrem 5,962 $; RSI 14: 37",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 25.53,
-   "unrealized": 45.02,
-   "last_price": 5.83,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.1",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
-   "fees": 2.917589,
-   "slippage": 1.167036,
-   "funding": -0.392965,
-   "funding_ts": 1798243200,
-   "trailing": false,
-   "atr": 0.034267995021161665,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.1 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 39.53,
-   "tp1_ts": 1798254180
-  },
-  {
    "id": 122,
    "coin": "ETH",
    "direction": "short",
@@ -73,15 +16,15 @@
    "risk_usd": 9.89,
    "notional": 891.35,
    "entry_ts": 1798254000,
-   "checked": 1798257065,
+   "checked": 1798257698,
    "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,18 (28 zpráv za 24 h); trend: cena 1 572 $ pod 50h průměrem 1 582 $; RSI 14: 40",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.07,
-   "last_price": 1570.8,
+   "unrealized": 6.9,
+   "last_price": 1558.5,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -129,15 +72,15 @@
    "risk_usd": 9.84,
    "notional": 895.25,
    "entry_ts": 1798257065,
-   "checked": 1798257065,
+   "checked": 1798257698,
    "reason": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,01 (72 zpráv za 24 h); trend: cena 49 382 $ pod 50h průměrem 49 727 $; RSI 14: 40",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.63,
-   "last_price": 49382,
+   "unrealized": 7.13,
+   "last_price": 48954.1,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -7559,6 +7502,69 @@
    "gross_pnl": -8.47,
    "pnl": -9.83,
    "r": -1.0
+  },
+  {
+   "id": 118,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.9,
+   "sl": 5.9,
+   "sl_initial": 5.951401992531743,
+   "tp1": 5.822897011202387,
+   "tp2": 5.797196014936516,
+   "tp": 5.797196014936516,
+   "qty": 662.226829484431,
+   "qty_open": 0.0,
+   "risk_usd": 39.53,
+   "notional": 3907.14,
+   "entry_ts": 1798224666,
+   "checked": 1798257065,
+   "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,900 $ pod 50h průměrem 5,962 $; RSI 14: 37",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 25.53,
+   "unrealized": 0.0,
+   "last_price": 5.83,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+   "fees": 3.877354,
+   "slippage": 1.550942,
+   "funding": -0.392965,
+   "funding_ts": 1798243200,
+   "trailing": false,
+   "atr": 0.034267995021161665,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.1 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 39.53,
+   "tp1_ts": 1798254180,
+   "exit": 5.797196014936516,
+   "exit_ts": 1798257360,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 59.57,
+   "pnl": 54.53,
+   "r": 1.38
   }
  ],
  "equity": [
@@ -9820,14 +9826,14 @@
   ],
   [
    1798256461,
-   2012.52
+   2036.76
   ]
  ],
  "next_id": 124,
  "streak_reset": 1798138020,
  "pause_until": 1798224420,
  "equity_last": [
-  1798257065,
-  2012.52
+  1798257698,
+  2036.76
  ]
 }

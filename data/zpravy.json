@@ -1,27 +1,5 @@
 {
  "articles": {
-  "03b48a3dcf82bd4a": {
-   "title": "What $1,000 in Bitcoin, Ethereum, XRP or Dogecoin 5 Years Ago Is Worth Now - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLVlWU191bnRiU2VYV2QtVEppTkhfblVtSWJpQ3dSOVRudk9qWWFXd2tpUlhDMHlzN3hPclFOOXl1akNfRmpibjA4NEp0MEtmWFdLLTh1QXY5azhOSUFfTGlUWGtBM0xWcEg3Yi1xS0llWW1mRnctbGNYTzZHVm8yXzM5YW01TVVaTUxVLWlBWVk4N1pSTkVRZHVhRWlaT1JPZzNwN0UtVmJ3Z0hDakVMNVB6WTJFQVUxTmZISFozUFMxLURMN1VTSA?oc=5",
-   "summary": "What $1,000 in Bitcoin, Ethereum, XRP or Dogecoin 5 Years Ago Is Worth Now 24/7 Wall St.",
-   "published": 1798084620,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798084892,
-   "id": "03b48a3dcf82bd4a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e136b34891bea622": {
    "title": "US Treasury sets state rules for GENIUS Act stablecoins - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2NhWDA1enU4OTh5RnNESFFNWWhUcGRTSkwzeEYxQkxlUm85SnVRV0t5OEVLU3Rsc3gzNW1qZ0dJRW9IXy05QWdzYTRCbUEwRk9uWkQwRmMwT2JJNzFnVEM2clpoTlEtWEpFUHJPSGljMmlUSGFhRkZfcjVaaDBLY00yc0lpYnZTM0locDZB?oc=5",
@@ -38,23 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "64668997cb74b9df": {
-   "title": "Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious By Investing.com - Investing.com Australia",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc0szSXVpSnA5NjBQTzljZlhJQWZQLUotbng5eVBJNGZEcjFhME1lZF9ISTlQYXhqVWhCNGdtVXRUcVZITFU3Mm5UQ3lDR2RMekgzX1ZiUk82alZNbXM4YXFCY3NYaUZpdE84YVZwSkNPbVdBTlM3ejRLcFNGWURWZEJrWHVKenZuel9aUExRcGF4U2hmWGoxNW02Ym5sbUhVamlsYmFnRzRKUHhjbWNZN2tlYlowbVgzMzY1R2lUazJhYXFOblFpY1R4UmFqZw?oc=5",
-   "summary": "Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious By Investing.com Investing.com Australia",
-   "published": 1798084484,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798085474,
-   "id": "64668997cb74b9df",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "4099f34a85b2ec00": {
    "title": "Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY - Blockhead",
@@ -299,23 +260,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "0ee3873e92c9f9cc": {
-   "title": "Folio Price, FOLIO Price, Live Charts, and Marketcap - Coinbase Mexico - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwbG8xdEdubEVrOTVmTW5DSlYtZEttWHFwTmpCNG9CVG1LRHlJamw3MktnMkk5UVVwbEk0MmRvWDI4ZnNFSDl1N0JJckxvLUdiSzdSajMxMVN4ZVh5Q1ptMFFwdmx0M2ZVblE?oc=5",
-   "summary": "Folio Price, FOLIO Price, Live Charts, and Marketcap - Coinbase Mexico Coinbase",
-   "published": 1798084602,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798089070,
-   "id": "0ee3873e92c9f9cc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "c0cda46c1fc14786": {
    "title": "XRP price at Dec 24, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -1250,25 +1194,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7e3946770e2e9fbe": {
-   "title": "Dogecoin price on Dec 23, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2JlT0w0YlQwSXh2VS1oN0pRdGtEZkEzSEd3OGZHV3NDOHZKRUpRbFVEb3lad1JnMHhXVU9vZV93c1Z1eS1oSFRVaUhaeDRWZEJkTE91dG04LURrRWdwSnNKSVlvWkMwRVVwNWxDQ2k5SUFOQkZHalQza1o3d2FTb3VlTEdwOXFuS1RQZFVUN1VqQUdIaXVHQVlmZEpDaGlfa0pvdnhOeFZwWXVncEEzOFQ5RFhqZw?oc=5",
-   "summary": "Dogecoin price on Dec 23, 2026 at 11pm EST Crypto Prediction Market Robinhood",
-   "published": 1798084800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798095065,
-   "id": "7e3946770e2e9fbe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 31
-  },
   "088b19edce5fe1b4": {
    "title": "Fed Rate Hikes: Trump’s Fed Clash Puts 2027 Borrowing Costs in Focus - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU3RSVnNQeTh5ckpDWXUtNldTaGl6ZVp3bUNtOFBIZl9IbWV2eEt5eU9UZWpRWWY5a0hPVEY0ZkRfYjNCLUNUWklIa3hzMFlGdUg0UDVLZDJXSV9OLWF2V2YzQVpqVE5aRDYzWDJ4WDNodWxWbmdtMUlraEUtdVE2MEE4YXc?oc=5",
@@ -1509,27 +1434,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dd84d37c50d5d2a8": {
-   "title": "Top Altcoins Price Forecast: A decisive move eludes Ripple, Cardano and Solana - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWlFoNmlpejlBanRvb2Z4ZjRvalZQdnMxZHlYd2l2NHNYaWRmdnQtMmZRWmhqQnZnYzR2RXRXNWR5dmM2bUd3TnJsWUlQNnBHMUp5bTl2YzhMV2VNUWJqVnU4ODdlSWxwZ1Yta2JxSG9lbTdXMk5sOFVzWDFGcE5EZlJzQ1FwVWRzemU3UDVic19OOFFvMXY2VkFrekdXdGo2Ni1XNlJCMV94NHRoZlhIeDg0YXdxMHE3MEhkREllRHlMUEI3XzBUR3BQQVV0WWYyZmxWdEtCV3BXclhEUEk0RDlUbDJfZw?oc=5",
-   "summary": "Top Altcoins Price Forecast: A decisive move eludes Ripple, Cardano and Solana www.tmgm.com",
-   "published": 1798084292,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798095699,
-   "id": "dd84d37c50d5d2a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "17381f2f8e8e0111": {
    "title": "Litecoin (LTC) ETF Among Two-Thirds of Crypto ETFs Under $300K - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05czRWeFNsOE5YVDZUaWEtVW8zQTYwYXNUQlpCQmZFem1LVFUweVdkLXdSeVlEY0ZzWjM5aXJNOFVRRkgyX0RQaTNGOXhCQXNLQkQ1U1psYXVhQQ?oc=5",
@@ -1639,27 +1543,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "9866c7402713e2dd": {
-   "title": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNjdIYmxvZmJEX2hpR3lqamQyY04zQWFmVThGS2Q3N1l0T3BBMDBaLXZJeFFIMHZGSHpOa2x3eTRyM0JOUWZyc2hhU2lPR0xVNFhtQ3RwOE1WMmxEX2prZ2YtMFg5MXJnZzZwV1l3Rm5LTnRwd1FuSzBsWHJJSTJPS0FjMnRyUUo0MmV2bnhXZHFiMzlqUmZfa2JJcXFfVFJ2RF9kMzlsUjNHY1E?oc=5",
-   "summary": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns Bitcoin News",
-   "published": 1798084800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798096870,
-   "id": "9866c7402713e2dd",
-   "score": -0.809,
-   "words": [
-    "panic"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "45beab145255aeee": {
    "title": "SOL Strategies posts C$102 million annual loss - grafa.com",
@@ -3836,27 +3719,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ae720ea2f368bced": {
-   "title": "Top Altcoins Price Forecast: Can Ripple, Cardano, and Solana make a decisive move? - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVTVzVWpxbFVabFNLdnUyQUNocHlaRHNNdC16d3c0WEtaY2diLVNDUnNvSmJicHV3THd2UkxNX250RVFUbVhPcEx0al9iRnlJTnAxcGd2NUtCRm5URENtYmNLZTlMR05OQWlTclV0dnU4cTRjV0xKMTF5OXRFWUdpUV9PSXd2NnFaakg0d0NfeWtGSkY4WHhJRllUVlhGYjZvRndDbEhoMm5wV0dKbC1mc0JxVzdXRTVBQ3BuVEtCNUE2NGdxQXNZV1BoeGlvS2NzbEZqa3pCUHhBdXE4TzJuUm5VYktyQQ?oc=5",
-   "summary": "Top Altcoins Price Forecast: Can Ripple, Cardano, and Solana make a decisive move? www.tmgm.com",
-   "published": 1798084296,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798105271,
-   "id": "ae720ea2f368bced",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "d159a76fe4b31eee": {
    "title": "Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now - Yahoo Finance",
@@ -43344,6 +43206,78 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "492e2b8aa644d0e5": {
+   "title": "SBI Holdings schedules JPYSC issuance for January 6 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNejgtRVUxbTNHZFBJOUpmemdoeGpUVkVTdXdnclM1VjRQelpSdUlaT2JOeHdkRGRHOVEzVjdjZjVhOUc1eDVjaUhzOFNTU2ZpV0JKUUJoSldPQkl4Z2Y3UzhvcnBTdlluQjl1TWVMMnNCM2ZUTGtVRF9NYW5YUkdBUEUyQjQ3aEFkOGN1clN0TDlzR3doMWZtVFBkVQ?oc=5",
+   "summary": "SBI Holdings schedules JPYSC issuance for January 6 Moomoo",
+   "published": 1798254739,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798257698,
+   "id": "492e2b8aa644d0e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a68e251a4b491963": {
+   "title": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hVXNOM1hnZ0JPelk1Vk90OVdrb285N18zYjFla1p3WU1Ma0xCZmNKakdiQm4yRmUwSlBUZGFWODVwTzJGUGhTVmVkNUJ6dllVSWkzTUxOTDNJSFB0VlJXS1hyenVSRlFpMm9ab1BBUzd4N0pBZFhj?oc=5",
+   "summary": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798249201,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798257698,
+   "id": "a68e251a4b491963",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73db7ec2b54778e6": {
+   "title": "Cardano Seeks Constitutional Amendment for Dijkstra Upgrade as ADA Delegates Vote on 15 Settings by Jan. 24 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZGFyV0hocjZ2WVBITGtqamM1bGJ4WVFLZkt1UnlXYzVlaWlwUkgtRFltaTZoeVVySVo4TzZISGxUbWhBS0dva0pySWpiUS1nZk0wT2RjRHBERXlWYjF2Sm9DVU5aWkVNN3lIM2lSUzM5VEo0eW9WLTJvakhXU2k2SGZ0bjZFYVU0MzRRS0plOWM4Rm1veDd0SnVFMERLOURwV3ZSX2pIclFnMVVpLTVMd2lyV0N6aWNxcjM1emk5VFJoYm8zNGpxWktRdmREbERHZnhESWwyWHg1b0diSVFwMG9mZGlFd0FxTGhXcVBUOUVfdi1RNmdrU3hBd21iUQ?oc=5",
+   "summary": "Cardano Seeks Constitutional Amendment for Dijkstra Upgrade as ADA Delegates Vote on 15 Settings by Jan. 24 TradingView",
+   "published": 1798191701,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798257698,
+   "id": "73db7ec2b54778e6",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f50b9b23284b784": {
+   "title": "Zcash (ZEC) Whale Who Made $2.56 Million in Four Hours Opens Another Major Position - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YMHZoOERUY0FselFZcmRNUWJuVEFkRnRkb3l3NXBRZHMxSmFPS24yeFMzLXJKZUZKRGtKTFh6dzBZWkNSalJhZGFjLUFUdERSa1hpckNCMGRjTEtOYmV0TGV6d1VtN2lYN1NjU21uMHNwcDFSQV80blVFRQ?oc=5",
+   "summary": "Zcash (ZEC) Whale Who Made $2.56 Million in Four Hours Opens Another Major Position Kriptofoni",
+   "published": 1798217460,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798257698,
+   "id": "9f50b9b23284b784",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
