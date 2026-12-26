@@ -1,5 +1,5 @@
 {
- "next_id": 398,
+ "next_id": 399,
  "items": {
   "185": {
    "coin": "LTC",
@@ -23858,14 +23858,18 @@
     "notional_after": 4178.06
    },
    "id": "393",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     6630
    ],
    "checked_ts": 1798306303,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, RSI 10\n\nVstup: <b>5,730 $</b>\nStop-loss: <b>5,775 $</b> (1,5 × ATR)\nCíl 1: <b>5,663 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,641 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 55/50 obchodů)</b>\nPozice: 731,30403 AVAX ≈ 4 190,37 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5\">Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.</a> (Google News: XRP, −0,48, 3× zdroje)\n• sentiment AVAX −0,48 (1 zpráv za 24 h)\n• trend: cena 5,730 $ pod 50h průměrem 5,832 $ (−1,75 %)\n• RSI 14: 38\n• ATR 14 h: 0,0298 $ (0,52 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,775 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,832 $.\n⏳ Platí do 17:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 74×, úspěšnost 42 %, průměr −0,02R\n🥈 Druhý nejlepší: SOL short se skóre 91\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1798305064
+   "updated_ts": 1798305064,
+   "invalid_reason": "cena 5.77 prošla stop-lossem ještě před vstupem",
+   "closed_ts": 1798310470,
+   "tracked": true,
+   "trade_id": 387
   },
   "394": {
    "coin": "BNB",
@@ -24090,16 +24094,16 @@
   "396": {
    "coin": "BNB",
    "direction": "long",
-   "quality": 65,
+   "quality": 63,
    "components": {
-    "shoda zpráv a trendu": 29.1,
+    "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 6.3,
-    "RSI": 5.0,
+    "RSI": 1.5,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 29, riziko trhu 10",
+   "why": "shoda zpráv a trendu 30, riziko trhu 10",
    "entry": 467.36,
    "sl": 464.88131432802135,
    "tp1": 471.078028507968,
@@ -24115,12 +24119,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BNB +0,54 (1 zpráv za 24 h)",
-    "trend: cena 467,34 $ nad 50h průměrem 464,97 $ (+0,51 %)",
-    "RSI 14: 67",
-    "ATR 14 h: 1,652 $ (0,35 %)",
+    "trend: cena 467,88 $ nad 50h průměrem 464,99 $ (+0,62 %)",
+    "RSI 14: 70",
+    "ATR 14 h: 1,690 $ (0,36 %)",
     "riziko trhu: 🟢 Nízké (25/100)"
    ],
-   "reason_short": "„BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar“; sentiment BNB +0,54 (1 zpráv za 24 h); trend: cena 467,34 $ nad 50h průměrem 464,97 $; RSI 14: 67",
+   "reason_short": "„BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar“; sentiment BNB +0,54 (1 zpráv za 24 h); trend: cena 467,88 $ nad 50h průměrem 464,99 $; RSI 14: 70",
    "news": [
     {
      "title": "BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar",
@@ -24132,7 +24136,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 464,88 $ nebo se hodinová svíčka uzavře pod 50h průměrem 464,97 $.",
    "ts": 1798305064,
-   "valid_until": 1798316939,
+   "valid_until": 1798317670,
    "paper": true,
    "trend_ok": true,
    "sma50": 464.97048,
@@ -24180,7 +24184,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2880.78
+    "notional_after": 2833.05
    },
    "id": "396",
    "status": "novy",
@@ -24188,63 +24192,63 @@
    "messages": [
     6655
    ],
-   "checked_ts": 1798309739,
+   "checked_ts": 1798310470,
    "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>61</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 20, RSI 10\n\nVstup: <b>466,24 $</b>\nStop-loss: <b>463,79 $</b> (1,5 × ATR)\nCíl 1: <b>469,92 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>471,14 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 6,22215 BNB ≈ 2 901,02 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUluc1lkeGtrTE5hWlJUcmZDMmlScmtuWXB1SzZMM0M0aWRvSlZkdmRUcUY0djEzUzdYNXdIWjQtNmV4MW1mSzNjZW5XRTZ1eUtBVUI0bXo0SXd1ZUstRVdHQXhpRlhWVmNSZENfVmp5dUFVcF9lYUF3WUswcUFzU25IcHdPWWM?oc=5\">BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar</a> (Google News: dogecoin, +0,54)\n• sentiment BNB +0,54 (1 zpráv za 24 h)\n• trend: cena 466,24 $ nad 50h průměrem 465,00 $ (+0,27 %)\n• RSI 14: 60\n• ATR 14 h: 1,634 $ (0,35 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 463,79 $ nebo se hodinová svíčka uzavře pod 50h průměrem 465,00 $.\n⏳ Platí do 20:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 48×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: SOL short se skóre 86\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798308666
   },
   "397": {
    "coin": "ETH",
    "direction": "long",
-   "quality": 69,
+   "quality": 70,
    "components": {
-    "shoda zpráv a trendu": 27.7,
+    "shoda zpráv a trendu": 28.7,
     "síla sentimentu": 10.0,
-    "RSI": 6.5,
+    "RSI": 5.9,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 28, síla sentimentu 10",
+   "why": "shoda zpráv a trendu 29, síla sentimentu 10",
    "entry": 1584.25,
    "sl": 1573.5195260972748,
    "tp1": 1600.3457108540879,
    "tp2": 1605.7109478054504,
    "tp": 1605.7109478054504,
    "sl_dist": 10.730473902725237,
-   "qty": 1.4915099606857574,
-   "notional": 2362.924655216411,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
+   "qty": 2.9830199213715147,
+   "notional": 4725.849310432822,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment ETH −0,11 (31 zpráv za 24 h)",
-    "trend: cena 1 583 $ nad 50h průměrem 1 574 $ (+0,60 %)",
-    "RSI 14: 65",
+    "sentiment ETH −0,04 (31 zpráv za 24 h)",
+    "trend: cena 1 584 $ nad 50h průměrem 1 574 $ (+0,64 %)",
+    "RSI 14: 66",
     "ATR 14 h: 7,154 $ (0,45 %)",
     "riziko trhu: 🟢 Nízké (25/100)"
    ],
-   "reason_short": "„RLUSD supply exceeds $3.15 billion at a new all-time high as Ethereum holds $2.44 billion,“; sentiment ETH −0,11 (31 zpráv za 24 h); trend: cena 1 583 $ nad 50h průměrem 1 574 $; RSI 14: 65",
+   "reason_short": "„Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High - CryptoPot“; sentiment ETH −0,04 (31 zpráv za 24 h); trend: cena 1 584 $ nad 50h průměrem 1 574 $; RSI 14: 66",
    "news": [
+    {
+     "title": "Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High - CryptoPotato",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUkk4S0UtdUszMzFZd19URzVwY003RTVKa0JFTTBFZFFYcDFERzFwb3d0ZDFidHpuVFo5d1ZGUEdVRlR3NnNVd3p5cnlQM1RZZWt1em45MXJKWVVqbWUxMGMzZWh3R08tOTJqa3B6a2pDd0JMTkpXTmpoeHBlTE5Ob3d1WFV2N3NqdXpidDJtM2ZpTjhKWVE1V19NOFkzMkNadzdn?oc=5",
+     "source": "Google News: ethereum",
+     "score": 0.874,
+     "count": 1
+    },
     {
      "title": "RLUSD supply exceeds $3.15 billion at a new all-time high as Ethereum holds $2.44 billion, up 20% in 30 days, and XRP Ledger supply falls 7.4% to $692.8 million, Scott Melker notes - Traders Union",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEhzeEZheUpuZE5KRUVySm9LcWRtNE9BdnRmMFpBWk9NZnBDNDRNN3g0S0RrY1drOEY1X2lPdmpob0pKU2x0cDZzRVVlRm9hY2M5Nk1SZDh4VEYtdFRWV0NDVGY4MFdXb3lscnVGMU1NaEpUMlU5TU1uTkM0Wi1wUjRSUQ?oc=5",
      "source": "Google News: XRP",
      "score": 0.809,
      "count": 1
-    },
-    {
-     "title": "Ethereum Price Prediction: ETH Could Rally 73% by May 2027 - Coinpaper",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDBPZllicEhHbmdXRGQxSHk4a1lNV3RndmRQUTQ3XzJ0TEZBZGZVVHFHenVPUWJoY0pHdEllRUZhSDAxZUZYc3FZMEVabHhlUEpLY2RKcHNKTHp3WWFXbjFTNGk3Ui1iRjd2aFBNSGNjdm9peFc2X2RnNUxROVV5dm5wRzdITG9QZTdjRA?oc=5",
-     "source": "Google News: ethereum",
-     "score": 0.782,
-     "count": 1
     }
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 574 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 574 $.",
    "ts": 1798307469,
-   "valid_until": 1798316939,
+   "valid_until": 1798317670,
    "paper": true,
    "trend_ok": true,
    "sma50": 1573.8108,
@@ -24254,16 +24258,16 @@
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
-   "quality_factor": 0.5,
+   "quality_factor": 1.0,
    "sizing": {
-    "factor": 0.5,
+    "factor": 1.0,
     "phase": "A",
-    "bucket": "60–69",
-    "n": 22,
-    "winrate": 31.8,
-    "winrate_low": 18.3,
-    "kelly": null,
-    "why": "zatím neověřeno – 22/50 obchodů",
+    "bucket": "70–79",
+    "n": 55,
+    "winrate": 41.8,
+    "winrate_low": 31.5,
+    "kelly": -0.2805,
+    "why": "pásmo vráceno do fáze A (ztrátové 638× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -24288,11 +24292,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.5,
+    "factor": 1.0,
     "notes": [],
-    "risk_after_pct": 1.0,
+    "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2361.73
+    "notional_after": 4724.89
    },
    "id": "397",
    "status": "novy",
@@ -24300,9 +24304,120 @@
    "messages": [
     6662
    ],
-   "checked_ts": 1798309739,
+   "checked_ts": 1798310470,
    "text": "🎯 <b>Nový návrh: ETH LONG 📈</b> · skóre <b>62</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 17, síla sentimentu 10\n\nVstup: <b>1 577 $</b>\nStop-loss: <b>1 567 $</b> (1,5 × ATR)\nCíl 1: <b>1 593 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 599 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 1,49459 ETH ≈ 2 357,34 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEhzeEZheUpuZE5KRUVySm9LcWRtNE9BdnRmMFpBWk9NZnBDNDRNN3g0S0RrY1drOEY1X2lPdmpob0pKU2x0cDZzRVVlRm9hY2M5Nk1SZDh4VEYtdFRWV0NDVGY4MFdXb3lscnVGMU1NaEpUMlU5TU1uTkM0Wi1wUjRSUQ?oc=5\">RLUSD supply exceeds $3.15 billion at a new all-time high as Ethereum holds $2.44 billion, up 20% in 30 days, and XRP Le</a> (Google News: XRP, +0,81)\n📰 <a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDBPZllicEhHbmdXRGQxSHk4a1lNV3RndmRQUTQ3XzJ0TEZBZGZVVHFHenVPUWJoY0pHdEllRUZhSDAxZUZYc3FZMEVabHhlUEpLY2RKcHNKTHp3WWFXbjFTNGk3Ui1iRjd2aFBNSGNjdm9peFc2X2RnNUxROVV5dm5wRzdITG9QZTdjRA?oc=5\">Ethereum Price Prediction: ETH Could Rally 73% by May 2027 - Coinpaper</a> (Google News: ethereum, +0,78)\n• sentiment ETH −0,11 (32 zpráv za 24 h)\n• trend: cena 1 577 $ nad 50h průměrem 1 574 $ (+0,23 %)\n• RSI 14: 58\n• ATR 14 h: 7,142 $ (0,45 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 1 567 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 574 $.\n⏳ Platí do 20:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ETH long): 6×, úspěšnost 50 %, průměr +0,07R\n🥈 Druhý nejlepší: AVAX short se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798308666
+  },
+  "398": {
+   "coin": "XRP",
+   "direction": "long",
+   "quality": 77,
+   "components": {
+    "shoda zpráv a trendu": 11.1,
+    "síla sentimentu": 31.2,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "síla sentimentu 31, shoda zpráv a trendu 11",
+   "entry": 0.808715,
+   "sl": 0.8029499032269217,
+   "tp1": 0.8173626451596173,
+   "tp2": 0.8202451935461564,
+   "tp": 0.8202451935461564,
+   "sl_dist": 0.005765096773078253,
+   "qty": 5600.106139892919,
+   "notional": 4528.889836923501,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment XRP +0,36 (17 zpráv za 24 h)",
+    "trend: cena 0,8087 $ nad 50h průměrem 0,8084 $ (+0,04 %)",
+    "RSI 14: 56",
+    "ATR 14 h: 0,0038 $ (0,48 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
+   ],
+   "reason_short": "„RLUSD supply exceeds $3.15 billion at a new all-time high as Ethereum holds $2.44 billion,“; sentiment XRP +0,36 (17 zpráv za 24 h); trend: cena 0,8087 $ nad 50h průměrem 0,8084 $; RSI 14: 56",
+   "news": [
+    {
+     "title": "RLUSD supply exceeds $3.15 billion at a new all-time high as Ethereum holds $2.44 billion, up 20% in 30 days, and XRP Ledger supply falls 7.4% to $692.8 million, Scott Melker notes - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEhzeEZheUpuZE5KRUVySm9LcWRtNE9BdnRmMFpBWk9NZnBDNDRNN3g0S0RrY1drOEY1X2lPdmpob0pKU2x0cDZzRVVlRm9hY2M5Nk1SZDh4VEYtdFRWV0NDVGY4MFdXb3lscnVGMU1NaEpUMlU5TU1uTkM0Wi1wUjRSUQ?oc=5",
+     "source": "Google News: XRP",
+     "score": 0.809,
+     "count": 1
+    },
+    {
+     "title": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMldoNWVRT0JLU3p4REh0eTEwNTFtYTlEajF2MHpXekRGd3Z5YTZHZG9BYkZtVTVLOG0xcDlQT1FsVk9JeFprWGVfZXM2dmtTbUZZaDIxUi1qSC1jS1JtZTVTT05tQm5jODFkdkFybHBucmRhZkVBTWttdGpvVzlxRGRUYTJfUlpLVHI3Y0R5ZEpGeEVWQllj?oc=5",
+     "source": "Google News: XRP",
+     "score": 0.978,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,8029 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,8084 $.",
+   "ts": 1798310470,
+   "valid_until": 1798317670,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.80839766,
+   "rsi": 56.09882475817768,
+   "signal_type": "zpravy",
+   "atr": 0.0038433978487188354,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 55,
+    "winrate": 41.8,
+    "winrate_low": 31.5,
+    "kelly": -0.2805,
+    "why": "pásmo vráceno do fáze A (ztrátové 638× po sobě)",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.1",
+   "news_source": "Google News: XRP",
+   "news_title": "RLUSD supply exceeds $3.15 billion at a new all-time high as Ethereum holds $2.44 billion, up 20% in 30 days, and XRP Ledger supply falls 7.4% to $692.8 million, Scott Melker notes - Traders Union",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 4528.89
+   },
+   "id": "398",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    6670
+   ],
+   "checked_ts": 1798310470,
+   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>77</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 31, shoda zpráv a trendu 11\n\nVstup: <b>0,8087 $</b>\nStop-loss: <b>0,8029 $</b> (1,5 × ATR)\nCíl 1: <b>0,8174 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8202 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 55/50 obchodů)</b>\nPozice: 5 600,10614 XRP ≈ 4 528,89 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEhzeEZheUpuZE5KRUVySm9LcWRtNE9BdnRmMFpBWk9NZnBDNDRNN3g0S0RrY1drOEY1X2lPdmpob0pKU2x0cDZzRVVlRm9hY2M5Nk1SZDh4VEYtdFRWV0NDVGY4MFdXb3lscnVGMU1NaEpUMlU5TU1uTkM0Wi1wUjRSUQ?oc=5\">RLUSD supply exceeds $3.15 billion at a new all-time high as Ethereum holds $2.44 billion, up 20% in 30 days, and XRP Le</a> (Google News: XRP, +0,81)\n📰 <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPMldoNWVRT0JLU3p4REh0eTEwNTFtYTlEajF2MHpXekRGd3Z5YTZHZG9BYkZtVTVLOG0xcDlQT1FsVk9JeFprWGVfZXM2dmtTbUZZaDIxUi1qSC1jS1JtZTVTT05tQm5jODFkdkFybHBucmRhZkVBTWttdGpvVzlxRGRUYTJfUlpLVHI3Y0R5ZEpGeEVWQllj?oc=5\">XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - Yahoo Finance</a> (Google News: XRP, +0,98)\n• sentiment XRP +0,36 (17 zpráv za 24 h)\n• trend: cena 0,8087 $ nad 50h průměrem 0,8084 $ (+0,04 %)\n• RSI 14: 56\n• ATR 14 h: 0,0038 $ (0,48 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,8029 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,8084 $.\n⏳ Platí do 21:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP long): 7×, úspěšnost 43 %, průměr −0,01R\n🥈 Druhý nejlepší: BTC long se skóre 80\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
