@@ -1,60 +1,5 @@
 {
  "articles": {
-  "4099f34a85b2ec00": {
-   "title": "Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY - Blockhead",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRHlJc21TOWdtSjg5SExYVllNQTVDOTgyekNpbVo4U3dNS25DQktCU1NBTURSNFNUam9VVFcwOWstc2gzXzRTcEtoYTFYc0ZBUlF6WHFpMmNpaFNWNDlnX2NRUnVubzVwbWkxeDRwekl3eE1vQmZTZE9DdV9VNDVDNUM3V3pzRG5rNVRUQW15M1pobm9yYWlocTJmM0IzdUd5cW5yNzNpczE?oc=5",
-   "summary": "Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY Blockhead",
-   "published": 1798085900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798086073,
-   "id": "4099f34a85b2ec00",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9ee9a57af755f43d": {
-   "title": "XRP News Today: Ripple Joins Ireland Panel as T. Rowe Price Names XRP - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRUVvNFB2X0xSRk1adExaVF9QOFVsODVLa2pndF84MkR0R3BpWW5pOEhzQ3N0ZUxGLTMzdTBNRENkenFuQkR3MlhaQnRQQTA0WWRPT1dpWDR2Wjcza0EzVUJ2ZkYzMEJDQTJ2WlJhNEsxN2g4My0wa1B1S2V6dGJ1XzVyR0psQ3Q0QlhCX0Vzclg?oc=5",
-   "summary": "XRP News Today: Ripple Joins Ireland Panel as T. Rowe Price Names XRP CoinGabbar",
-   "published": 1798085700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798086700,
-   "id": "9ee9a57af755f43d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0156cffb23a5abea": {
-   "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75% - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYURNSmdBT2NJU2UzUW9pdEFfc2tTWkpLanJYQlZ1WTdmdXNNejJfc1RjRWRjX0ktOFpiUjYxODdHbWg1S18ydmg4c0w0cFlRenlOQnZPbG9YeG56c0JlRldieWk0WVRZRGZCZURaVTRjdUVTczB0Y0sxbnE4cDNubkRoVEtzNk1tVEFuOWpGYVJjMDA?oc=5",
-   "summary": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75% Yahoo Finance",
-   "published": 1798085640,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798086700,
-   "id": "0156cffb23a5abea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "913e89f396251e8e": {
    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
    "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -110,25 +55,6 @@
    "big": false,
    "cluster_size": 7
   },
-  "585baa5e63684a01": {
-   "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets - The Business Times",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1Nvei00ZWRuOUNxRFM2enMxWWdKRHh4WkRzSXN3Uy1mQnotQXYtS1pUUlRDVDJPMzFkUFBfX1JXak02ekxQaW1hLVhvdThpQUZ6Nk5wWnNlNHJmOUdDTnF5ZklPS1gzX0dmQWVYc0xOcEd5NklSRy1IQkNWTmdRYzdPUlNvcElhdG81dTNpYmZSNWJKV1dVYnN0ejUxQzJmdkI3ODhQLWU5UF9uVkRnMDhmamlBc1hVb2JuU3JodkQ3ek91X3RIamlWdG0?oc=5",
-   "summary": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets The Business Times",
-   "published": 1798085580,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798087268,
-   "id": "585baa5e63684a01",
-   "score": -0.635,
-   "words": [
-    "sticky inflation"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "8d25fd7f96e51b53": {
    "title": "Markets Decline on US Fed Rate Hike Fears, Inflation Concerns - Rediff Money",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWURIWVhpc3NIcjVOTW9IQzBDbEhFR0JFT0JkT0ZDQ3l2NEh6YjN6VXcyOXZQTEhSa2ZPR3JkVVVIdHh4c3ljaE4zdjZBaUozV3NZcWtmMFo0NU5MdmI2OTcwOFhKM0JlZGFXVFEwSzFzOXFqT05TbmNjQTNlSFg4RkEwX3pBbG9HZ2VmdTgxam5vSkI5VHFuQi1KOFgtbnlnLW96QTVNLWFidV93cUtSczBB0gG3AUFVX3lxTE9hZGdGOWsxOC1CcHVXNDhnRllENXNsX0RnOXVXeWNaRjgwN29PSTVydzR1aHlpb2Z2bW50NU1nc2NXbzg0TTRNOUE5X1BObUt3S2VmVURnT3o5N1hGeVcwUEVPRzNCS3pJQ19nbUN5WHhmVEp0c3g0VGVjOC1lNXN4c2RubjhOcXEzc3ZPSUZ3SkVLYU05cVR0TzB2WEFPMmZIdkQtZUxiNURLaTlCYTJTNFhXMHg0Yw?oc=5",
@@ -148,25 +74,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "1fcc3ca40e266dcc": {
-   "title": "Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY - Newswav",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSWlSU0FCelVWblZiT19QV3hSNjhuemRVeDk5SUNtdnI4a0RKdThKWGpaMVRMR3luRmY2U0lJQXQtdzF1RkRvVm44eUNjWjhlNFc4MnZwakctZTlMMFpCNzlacGNqU24taktMcy1mUURBckpLNDJRZ0YzU0RwNDdwZzRsSkxTZU42bWV0UFVQV2FRS2J2S25TbmF0SmtYb3ltRjNmR2ZhVGswekI5enc?oc=5",
-   "summary": "Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY Newswav",
-   "published": 1798085778,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798087870,
-   "id": "1fcc3ca40e266dcc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "847bea9965e22208": {
    "title": "Ethereum Foundation Shrinks Amid Security Fears - Briefs Finance",
@@ -1435,23 +1342,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "29951e561c17b3cc": {
-   "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75% - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWUhPN28yZ0lxdk03SUE2UHR6NkpMRUNXaHNiME9LNFExelcwYXhJWWZIcmhJemM3SzctMXl4T2dLY3dOVXVFMkJ5ODRXc2tFa01VZkNrc0ZzU2tyRXVybldBLTdzRHpRY2FtVUFNeHV0b29lSnpzZXJNeTM2VzdTU3NHeU5XWk93RWR2alJuY00tdy1GSm9GdFNmZmFxaFJfdEU1X0I0SnQta3FXTVFkTW9YdmhwakpCUGFUaU9PQm8xYko2X1J3akhEanYyYk1jQWVDT09weWFUZmNPMUtIcmVaYkZjWHdOTTdFUUJfRVduY0NHWHcyUg?oc=5",
-   "summary": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75% TradingView",
-   "published": 1798085640,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798096267,
-   "id": "29951e561c17b3cc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "40d4b6eb22362f3d": {
    "title": "[2026 Stock Market Year in Review] August: International Edition | NVIDIA Doubles Revenue, Reviving the AI Rally—but the Rate Wall Remains High - www.theconnectmoney.com",
@@ -29577,7 +29467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "83989fbb0a765907": {
    "title": "U.S. spot Solana ETFs recorded $4.1 million in net inflows on Dec. 24, all from Grayscale Solana Trust. - Pluang",
@@ -43266,6 +43156,78 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "4bce6ed53807c8e5": {
+   "title": "EL SALVADOR ACCUMULATES $1.53M IN BITCOIN IN 30 DAYS 🇸🇻 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVTRtT3ZHcF9rUVpSWGNJYmEtMHVxZE9KUzBjbnNNd2lsX0hQT25IbThiUFhsbGlJWGJGZnFncVBoQTkwUUNSaEpiajNjeHJUY3ZWaHhKOWpXbHo4Uk42eXFUcHF3eFdDbTNtNTJvTU9WT24ycDJkX3Y4d3ptdl9hWXYxTGJ3X1JqS0Z0dWhqZTVEUTQtaExaUVdTbnNId1ZqV09rdjlqazg?oc=5",
+   "summary": "EL SALVADOR ACCUMULATES $1.53M IN BITCOIN IN 30 DAYS 🇸🇻 Moomoo",
+   "published": 1798257112,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798258861,
+   "id": "4bce6ed53807c8e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77b440dda662d784": {
+   "title": "78% of Bitcoin's Weekend Moves Get Erased. Fade Them? for BITSTAMP:BTCUSD by realtrademaster - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVdCQjBfZk1LVDdOZ1BBSk0tYUYxRFZTOUVkV1ZuSXA5aHhZWXJYdHJtSVlrTzlrM3Z1YjJQNXhzbFpXMk9kN0xOS1ZHemtSREU4UUVhc1hGT19QZ294YW1XODNGa2ppYVlqVmhyQjNRQ0tkaXNvbmQ1MHNfQVllSFVhMXVjeXZlajhESEE4c09QZXVDNXJvQm9oaGgweG1TN1Vr?oc=5",
+   "summary": "78% of Bitcoin's Weekend Moves Get Erased. Fade Them? for BITSTAMP:BTCUSD by realtrademaster TradingView",
+   "published": 1798257655,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798258861,
+   "id": "77b440dda662d784",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3d4ff4220dc4b8a": {
+   "title": "EXPLAINER: Is Cryptocurrency Legal In Nigeria? What The Latest Regulations Say - LEADERSHIP Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ0dmazJpVVlGNGNfSkxGVnc1a0dUYUFqRE14bGgwX3czZklaNWMxWjdxaTM4bVQ0TUlDa1NzMjBpMWVPeHZnbEpNZFJ5WGc4dlBXbzFWOEtGWmdtUWE2bFFoV3ZraU5Nb1QwdEFBb3NvRjFteDl1eDhNc1JXR3lpaWpXN2Q5QWs3OFoxUXlWT0lzLUlyYnY0ak1Lcm95V251?oc=5",
+   "summary": "EXPLAINER: Is Cryptocurrency Legal In Nigeria? What The Latest Regulations Say LEADERSHIP Newspapers",
+   "published": 1798254374,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798258861,
+   "id": "a3d4ff4220dc4b8a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9720371e7d20cf9": {
+   "title": "Convert RNVDA to USD — NVIDIA Tokenized Stock - Reality to US dollar Converter - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55N0NsdlVubk5sTjhOVDJibW9vdjl0cmJHbVg4bG5uNUE1cEdkMXRTZ1lPc2Z0a3hhZ0RyTTUtampZWG5DN3E0QTVBV2ExaURkcEtIX0VfNkgtdVZmckhlc2dYanFaMDU4SmJzQmJvVnZ2Zw?oc=5",
+   "summary": "Convert RNVDA to USD — NVIDIA Tokenized Stock - Reality to US dollar Converter CoinCodex",
+   "published": 1798211820,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798258861,
+   "id": "d9720371e7d20cf9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }

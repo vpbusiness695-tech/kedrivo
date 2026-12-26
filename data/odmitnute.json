@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 375,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 49524,
+   "sl": 49967.63122877331,
+   "sl_initial": 49967.63122877331,
+   "tp1": 48858.55315684004,
+   "tp2": 48636.73754245338,
+   "tp": 48636.73754245338,
+   "qty": 0.07520914154201233,
+   "qty_open": 0.07520914154201233,
+   "risk_usd": 38.6,
+   "notional": 3724.66,
+   "entry_ts": 1798254000,
+   "checked": 1798254000,
+   "reason": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,01 (72 zpráv za 24 h); trend: cena 49 382 $ pod 50h průměrem 49 727 $; RSI 14: 40",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": "384",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.61,
+   "last_price": 49524,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: Fed rate",
+   "news_title": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News",
+   "fees": 1.862329,
+   "slippage": 0.744932,
+   "funding": 0.0,
+   "funding_ts": 1798254000,
+   "trailing": false,
+   "atr": 295.7541525155383,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 29 je přeprodané"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -26142,11 +26201,11 @@
    141.26
   ]
  ],
- "next_id": 375,
+ "next_id": 376,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798258267,
+  1798258861,
   141.26
  ]
 }
