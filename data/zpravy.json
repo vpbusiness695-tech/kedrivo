@@ -1,63 +1,5 @@
 {
  "articles": {
-  "7e9fd0095121e825": {
-   "title": "‘The Most Insanely Bullish News Ever’—Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3RGcEZTWi1LZ085MEtMY01tdF9kVEZ4ZWZfYjhMQ0s2TVlvUHFuNUVpQmVVVXZXejRiV2kwTl9FYUtRN1FKVmJZSGdxUGJwUnZMOUR1ZjVmYUFIdmRlNTk0NDJud2E2c01HMEVaVDNkeFNfaUgxTmdiUFdTUmRrbnpWUmtjbS10SmxrLUtjTGYweVp4MmxPRGt6OGtBX2cybE9FVVM0ejVXdUpNMzdvbWYwZkNYRFFkbWh5Yjk2TEVfanBQeHVNeHJzRzMwb2tTMTZKX0FZUkhnTnVwVEdN?oc=5",
-   "summary": "‘The Most Insanely Bullish News Ever’—Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash Forbes",
-   "published": 1798114469,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798114868,
-   "id": "7e9fd0095121e825",
-   "score": 0.97,
-   "words": [
-    "bullish",
-    "soars"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d96f1bb5e04ac138": {
-   "title": "Could Pepeto Listing on Christmas Day Be Santa's Biggest Surprise? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc3A5QTJXbk1IbFNZUWZYTGc2emJDeGlPSGs4UHF3YU9NMXVHeXZ3ZFB6b2lpVVlRWndBQjVQckRra0xtWlZ4RnFHLTc0ci1TdUZCTUJ0ZENfTW1fRy03NTI3SFcxWWppazVGVG84UlFfSkQ2Wi1yeEFLQ2ZwNXMxSkR6QU1GUQ?oc=5",
-   "summary": "Could Pepeto Listing on Christmas Day Be Santa's Biggest Surprise? CoinGabbar",
-   "published": 1798114500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798114868,
-   "id": "d96f1bb5e04ac138",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b1abba10e154600c": {
-   "title": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHVRS3BYR0tweUtoMTZIa2I2MmNBS002ZnRMU2xYWEU3VTVkRFRxTWZaeFBBUXRESnliNGZoMjhTWmdWc0lmd0ZWdWd3WVdVbi14MDVKUEZMak5XUjIwZTFmRDBaLWQ1QXhWTlRmaHBmdmxTUWZXSnBnUUVvQnNQVXRVcE1abURmUTFuS1Qxc1R6ck5kLWFIdUxxOGdRWGtQemwweXB2UnZrdw?oc=5",
-   "summary": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China 24/7 Wall St.",
-   "published": 1798114380,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798114868,
-   "id": "b1abba10e154600c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "eeba9a43a67c95f2": {
    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
    "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -78,40 +20,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "50a28bd7aa9bb294": {
-   "title": "Coinbase 2027 Outlook Sees ETF Demand Return After a Hard Year - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZGhSb1NYY0dBWlAxc1dBVW16NWI5YmJsLXlySGVqd043OWNsT2FhYldjczVDNWo5X3lPaHRIZExqNUhoVTA3UFNVR3V0b2dzczRXNVJIdHVMTkdTbXcwZnFsU0xFdjFDaDB4SnlSVjJVa3pxV2tIRmk0VU9PVk8xUWVsZW9JTjZ0SEpJ?oc=5",
-   "summary": "Coinbase 2027 Outlook Sees ETF Demand Return After a Hard Year CoinGabbar",
-   "published": 1798114680,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798115489,
-   "id": "50a28bd7aa9bb294",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d7caf1502ddcb139": {
-   "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQczJFX2dSZGs3a3dmWHp4d0NtVmMzcld0TU1sdkluMEhSOTYwblRVV1dhX2pBTXA3VHNobExzck15NlV0WEE1TVFudzU4THVnQXpWU3NWV0dxa0tMSW1oN00wYzVDY29SbXNDdnJIQmVkTXFzVnlfMzRfUFFBRFk5cF96cUNxNm8tRmlVWGFaRDZRRWM?oc=5",
-   "summary": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 Nasdaq",
-   "published": 1798114800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798115489,
-   "id": "d7caf1502ddcb139",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "c83a0e6b266120d2": {
    "title": "Losing Hyperliquid traders add $28.8 million in Bitcoin longs, analyst says - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56WS1FLXpPVVQ0dVdyRHhvVkZQbE9BRG93Z0J2a0N1YkVLc2dyOFhwZ2tjVmNuYlZfSHp1WlBDVVpKSEMtSjJvbUFaZE56QjFJQXFiYTRReDQ?oc=5",
@@ -130,44 +38,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "236efe060c021513": {
-   "title": "Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUhRckJiY3ZUMDlPVkRnTHJ2eThZakhJaTZyNzRqM3VNeXliLVlrVXVZVlg0SXFRRkNtOWc0RTBjSHBaMFlMOWRtaUY2UEJ3NHdzYTdPVndwQXdEYTFBYXN3YWs2RmxSNVRHWjRsYU5tTWt5a0pNUHpKT08tQ1lNa3dBUGF0ejVGWXN6bUd5UlB0eW00YUM2SUpudms0bmlDTXc?oc=5",
-   "summary": "Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You. The Motley Fool",
-   "published": 1798114502,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798116061,
-   "id": "236efe060c021513",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "a6e26cb9530d0e40": {
-   "title": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeDlOOWtselVIeF91LVR4WE51OGEyYnd4VjVRTjBpeWhKY19wR2RSdHgtRzZwZDRlRnEtejFTYjU2eXNXZFZwbzk5ZmxGckFqaWJtVlNmcm4wRTFQRXhCUTgwX2lZb2lPUDcxRkVFVmJtWDBJV3dzb1FEcVJfeDJVczNOV1FxN1VQZFRDNFhvTTR5NmJM?oc=5",
-   "summary": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China Yahoo Finance",
-   "published": 1798114427,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798116061,
-   "id": "a6e26cb9530d0e40",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "251e5c3a76f8562d": {
    "title": "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone - 24/7 Wall St.",
@@ -272,23 +142,6 @@
    "kind": "regulace",
    "first_seen": 1798116551,
    "id": "66e1bbe8704aaf7b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a867cb78bea9176f": {
-   "title": "Genius Act Stablecoin Regulation: Key State Oversight Rules - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15eU1vMC1NVHVadHNsdV9FMlIwYnpTQnpyVE9iNmlTRU9OeUM3d2VvemdaQWMybmgxNjYwX043VFdFaEZkZktyS1ZiWlE1am5OM2FpYzR6c2lNMjhZOHlQMkNqX0NjME9URFYzRVRydGRYWE1LOWlfU2pDbw?oc=5",
-   "summary": "Genius Act Stablecoin Regulation: Key State Oversight Rules The Cryptonomist",
-   "published": 1798114559,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798116551,
-   "id": "a867cb78bea9176f",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -1383,23 +1236,6 @@
    "big": true,
    "cluster_size": 7
   },
-  "7e636c8546f2fd41": {
-   "title": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QSldueTRBeTI4XzBfbjdiSGZTZXV0cDdZNmtZREJvU1dfV0hUSkVCeWRoMDZCQ2sySDd5eno0Y0lGUk9qRGJUUWk5TVduOHU5Zjh0Mjk4OXE1VGtfSTRtYlc3emFsWDl1VG13NHFWaEo1U3hhQzNIdw?oc=5",
-   "summary": "Trump Says the Fed’s Rate Hikes Are a Bigger Problem Than China AOL.com",
-   "published": 1798114427,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798120897,
-   "id": "7e636c8546f2fd41",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "1418c3fbc7123dba": {
    "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
    "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
@@ -1796,23 +1632,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e978a0550f036823": {
-   "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVgzTFhCVmc3dmxRVkhJT3ZmMFRRMThsRHBVTUhPT05ldlZFMjJaSm96YXM3SHlOZzk1NGdOdWZRb1dueEUtU0xiYlZmZnJ5QzJuSVpXLXh4WEdadC1qX0F2YjJVdnRqNUNZbXEwa3BhQU1KMlpoV3FEZHQtY1NGU3E3TlAxOWVQcVNXa3RjaGdpTXhQdlNyZGxYZ3NPZw?oc=5",
-   "summary": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 Yahoo Finance",
-   "published": 1798114802,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798122682,
-   "id": "e978a0550f036823",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "d98bbb6a5a129bf7": {
    "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron - Yahoo Finance",
@@ -3096,23 +2915,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "df875dcb1de585eb": {
-   "title": "Gold heads for weekly dip as Fed rate-hike bets weigh - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ080Smc0SnBTd3FETTdGb014RzBhVm0teFhCQWJwbWFfSlVkSV9IaWtXTmxUeVhsWXlSaFdrQjRCbmtnRmFFUDFkY2dCLTJzNll6ZXNPbDB2Qk1QLTVhalF1cUFjb1BLVmt3aWJNSUlhaWR0akQzV1pLdEVzR2p2a0NBSDJ1YU1lSG1jMNIBkgFBVV95cUxNN1pVMmpoVDJQQVZQd1VMLUhQRHpmcDR5WG5LejlKYkhkaGVWZm5LQlFnOVpIRXVnYmpyTV9sak5RcDhtX2FFWnNhWTFVbzJjV296QVJJX0JrS2FTNU90NFMtaUZkdmNWWEF4R0xxY04zZDk5MTJsVTNsYzAtemRoTEVyU0c1Z3hVbFRHM3pfMUZLZw?oc=5",
-   "summary": "Gold heads for weekly dip as Fed rate-hike bets weigh Forex Factory",
-   "published": 1798114380,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798126871,
-   "id": "df875dcb1de585eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8efae1342be32bd3": {
    "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
    "link": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
@@ -3232,27 +3034,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a876e3a347646d97": {
-   "title": "Bitcoin’s Quantum Relief Rally Is a Bigger Deal for CleanSpark Than for Coinbase - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWdWdnBlS0lNUldDQ2FYX3lsRjBtSnVKOEhKSDZWbEk0RWcxWkNBUzJUSEo0Z3M0WFlNVFE4SDRUY0Z4TGtOdHJsWFhLcWdHcTVkWV9iY3RleEZFbEVaRnpyNXl4NHM0b1BXbVo5dnd1TlR5OU5RRUpHTmhfTlJPRnUtb3VsLUVqNjROLXNsYzU2Wmh3TVdnWi10ZWRod2pKTnc?oc=5",
-   "summary": "Bitcoin’s Quantum Relief Rally Is a Bigger Deal for CleanSpark Than for Coinbase Yahoo Finance",
-   "published": 1798114758,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798127465,
-   "id": "a876e3a347646d97",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5b740c3944a8375f": {
    "title": "Forget $100,000: Top 2027 Bitcoin Bull Bet Sits at $70,000 - TradingView",
@@ -15283,26 +15064,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "987c8f6afbbd04a4": {
-   "title": "Sberbank cryptocurrency exchange opens Bitcoin and Ether trading to clients - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JdUV4QmlWbjl5Q3VrTDhzLWFhNFprcldhSTZTblV0eUlJY0c0MjlXZjBSdmJmTWZEZXo1ZEk0eEhjdEZIc1p3LXFFQ0QzaXZxRUo1b3RaVVlPdXRKdXNOQ0Q2cVc5YUhFWmlHXzZWNVVWNTZXamRnbkJJUQ?oc=5",
-   "summary": "Sberbank cryptocurrency exchange opens Bitcoin and Ether trading to clients The Cryptonomist",
-   "published": 1798114392,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798186870,
-   "id": "987c8f6afbbd04a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "283f18becb1598d9": {
    "title": "[2026 Stock Market Yearbook] September, International Edition | Fed Raises Rates for the First Time in 3 Years… Nasdaq Hits Record High - www.theconnectmoney.com",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ONzk3WEU3eFVWakdudnNGZERWdEhlMUQ2MVZnX0pSX2dtYjExWWw2aHV5a2J5dU5Pc2lkYUpjWF9qLV80UWptU2xyOWM3NTg5SUhfNnFuTXNsMmNjNU9EQw?oc=5",
@@ -20646,7 +20407,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2c68fed52132574b": {
    "title": "Ether Reclaims $1,600 as Large Wallets Spend Millions Buying ETH - PrimeXBT",
@@ -20769,7 +20530,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0b8e8b77422f8dfc": {
    "title": "Bitcoin’s Biggest Mystery: Could Satoshi Nakamoto’s $50 Billion Fortune Wake Up in 2027? Blockstream CEO Adam Back It Might - Yahoo Finance",
@@ -21982,7 +21743,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a9779dad336d567d": {
    "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning - Yahoo Finance",
@@ -24335,7 +24096,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a211d3089c908529": {
    "title": "META_TITLE_QUOTE - Yahoo Finance",
@@ -29586,7 +29347,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5bde7d3e4d1ff95e": {
    "title": "Solana’s non-vote transactions rose 43% to over 32 billion as SOL fell nearly 50% this year. - Pluang",
@@ -33693,7 +33454,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "45300e14aa8aeee9": {
    "title": "SanDisk Tokenized bStocks Price (SNDKB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -35243,7 +35004,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fd52acbda5b57da7": {
    "title": "Binance Coin (BNB) - $463.70 - Bleap",
@@ -37053,7 +36814,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0d1e3541522656b7": {
    "title": "Binance to move notified users to Bhutan-registered Binance Asia on January 1, 2027 - Crypto Briefing",
@@ -37945,7 +37706,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5f0f575f45086306": {
    "title": "Arrow Finance Price (ARROW/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40488,7 +40249,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "632d3317f3639b2f": {
    "title": "Data: Retail investors accounted for 36% of net purchases of NVIDIA in the fourth quarter, while Robinhood's investment team shifted its focus to Micron. - 富途牛牛",
@@ -40563,7 +40324,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8395afe2f3fa0f1e": {
    "title": "Convert 100 SOL (Solana) to RON (Romanian Leu) - Bybit",
@@ -40883,7 +40644,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0e757a2e5b7627c2": {
    "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - KSLM Radio",
@@ -40901,6 +40662,273 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "70e426913821baaf": {
+   "title": "Polymarket Odds Today: Cuba Strike, Bitcoin, NFL Saturday - RG.org",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDlKNDhxbUwwclBRdmF6TXhTZ3dmTHVJRUE1czVOeVVmVEs0UHFMXzlKSjg1OTRDamRvbC1fOW5IbzRHQmZkOUxjNGlTUmN5NDl1bjE0UUlvMUlaUDlKMk53Ml9GTGcwXzVHRlJyejNqUmtOTXB0cUo5bTFST1NvY0dZVmVGOUFRNExpSmp1ckhoMnZwelF1ckZMUldWWl9kOUY3MUt0NEM?oc=5",
+   "summary": "Polymarket Odds Today: Cuba Strike, Bitcoin, NFL Saturday RG.org",
+   "published": 1798287199,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798287671,
+   "id": "70e426913821baaf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51f4aa4a79ce2b46": {
+   "title": "Key facts: Bitcoin China proposes mining curb expansion; ETFs draw $281.7M; Strategy adds 1,500 BTC - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX0tJbmlTUUpKUm1VbWt2MlZ2blFjRFYyNUNwZV9OWkVaWGxSaFl1SFlqTlVBVUU1NDhqRFBSbGFkd2R6Y1VJdk5oa0RMMGxobDB0ZzVSdDhrTlFrQk4wMHI0aGlIVGt0R2dybzVlV0NvZDFMM1lIOUZPSkgydW1XRmVva1hDdDdYWWh5c3liWm0wa08xZ2pER081a204WmlvYk1YbmdrN0lqTEFKM0VKZVFnWDRjZ04tS09SYkJvMDIzTWg0Tk5qRlNDaGdPRkpKWEhYdVZybTFPUlpJUXhUWTE4VGlsTVptVzlZckd3?oc=5",
+   "summary": "Key facts: Bitcoin China proposes mining curb expansion; ETFs draw $281.7M; Strategy adds 1,500 BTC TradingView",
+   "published": 1798286400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798287671,
+   "id": "51f4aa4a79ce2b46",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd3b98ecc80708b6": {
+   "title": "Key facts: Ethereum BitMine stakes about 85%; SBI selects it; Sberbank launches Ether trading - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS3ZvZ3RJQnh5eHhwVWF0aUYwa21XUWR6aXpObWhUZVBlT0lVRkdNYXhhQjhaXzZCTmVGd3BhVTdYTzRSa0ZSbEZXbEY2Rk5KRFIyVUhvMXFaTjhsLXB2TjdFRXQwWUFpMER5SXZxY3RvVC10UDFHQlk0YmtNOTNKNktYeThrMlRDR014eXhyLXF4WEYybXI0QTh6dUJfVlZzWHpLejVNRkxTZlJHVjZOYm1DZkdjN3JFRjB5TXRaNVc4QzMyYWZOMFRXYlRjTG9XRVlwN3JnTm1ydFd5TWVnQ2J1T3BQdw?oc=5",
+   "summary": "Key facts: Ethereum BitMine stakes about 85%; SBI selects it; Sberbank launches Ether trading TradingView",
+   "published": 1798286400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798287671,
+   "id": "dd3b98ecc80708b6",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6536f05ca618947a": {
+   "title": "Key facts: Solana Samani sells SOL; sends it to FalconX; post-quantum mainnet due 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOFotSkFVZG4xYVhPeVpBY1pEZmIxZ0VsZmlKNTBQME1SdGEzMkdReGY5UTE1Nk1TdFMzRFFXbkhNbS1ERy1UZkU5bW9uckJyZEJJRUQ5Wjhwb0tqMjNpdlZud2VmQnZuS3hpU3I0UzBXMFJ3bW5CRlJHbjhXemJzRnRWSGx3dkNWWHVPMU5lTFJEMU5qTzFkOFJfUHY4bkN2Zlhmem5OLVprWThQaUJUb2hkYzNQR0xXNHIzWVU3bG4tMFV4V3ZITk5YOElHOG9nSUlTZFVTcVJSd1E0aEE?oc=5",
+   "summary": "Key facts: Solana Samani sells SOL; sends it to FalconX; post-quantum mainnet due 2027 TradingView",
+   "published": 1798286400,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798287671,
+   "id": "6536f05ca618947a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1f44fe3cae6553bf": {
+   "title": "Ripple And XRP Ledger Foundation Speed Up Post-quantum Security Plans - Quantum Zeitgeist",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3UjBqSWpIZmM0MDdFWnpqTmY5RFZOY2Z1bW1RaGlHYjVLVWdNTWpYcHFqcnM2R3VKcXlZTWJDRm9GRDZRLVoxbGFqd1JrWGdNUlVUM2ZTVmtIc2N0NkdRRHVxbGZUS29FbVEyLTZTdDNOVkpUam93d3M3ZXV0dw?oc=5",
+   "summary": "Ripple And XRP Ledger Foundation Speed Up Post-quantum Security Plans Quantum Zeitgeist",
+   "published": 1798286490,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798287671,
+   "id": "1f44fe3cae6553bf",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4698651d275f97a": {
+   "title": "Key facts: XRP escrow burn proposed; migration shifts to 2027; 365-millisecond closes shown - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZGZPUG04WC1VcG9Hd1d5b2xLOUNCcnRWamJEZW9tYjJRUUJJOVJGYVlCUVB0NWNkaE9zOV82Q0tqRERFQVFWY2M2dVBRdzRqNFBkem1aSm9VMmdzQV90WlZRWFh3OEhkQl9DX0VuX2tGWUhqMmhzMUxXejRnWGtORTN5a0lBQ2pWcndvdUhrbGtZbUZXUW1VMmJmR1cyMmhuRk9ZbEN1Z1pYSW41NW1BWGJVUzdLR2d6dGJUWU1NTnAzV1ZwTGRMSnl0MHh4QzBBamlDVjNWWTJwVTFhOGxrclo2UUU?oc=5",
+   "summary": "Key facts: XRP escrow burn proposed; migration shifts to 2027; 365-millisecond closes shown TradingView",
+   "published": 1798286400,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798287671,
+   "id": "f4698651d275f97a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5d284e07b416d04": {
+   "title": "Coin Edition’s 2026 Crypto Review: Ripple Grew, but Did XRP Holders Benefit? - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVWlkMHJyS2RxVmdhbHZBVFliTnFfTGd2OC0wNDE2MExwWmJ5blpUY2hhX2tNWDJIMFV6THRZTjVsU1lMa1NwZzBYOHktWGMxMkhabG9wdzlhNFc4R0htR1BMdDA1TllqQ19kNmpsUVF1YmR4UHl4cG9hYkxNV1l1eDY4emQwdFcxTENKR1pLRVVIckd6X2NBYVJxVlRqUQ?oc=5",
+   "summary": "Coin Edition’s 2026 Crypto Review: Ripple Grew, but Did XRP Holders Benefit? Coin Edition",
+   "published": 1798287313,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798287671,
+   "id": "e5d284e07b416d04",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a522e6bacb5ca88": {
+   "title": "Cluster Protocol Price (CP/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53Y1k2dElPMFNzTy1vSlliTHhaZXVneDdjOU1VRGtkaXVjUTJpRkdGekpvZ0NBbHozaE10UElEdUhMSU45Y3pyZE9PRHdjUERESVRvR0p0eU1laWkwZ3c?oc=5",
+   "summary": "Cluster Protocol Price (CP/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798231920,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798287671,
+   "id": "1a522e6bacb5ca88",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a8a611fca2461624": {
+   "title": "Key facts: Cardano releases node 12 pre-release for Preview; Protocol 12 live on two networks - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQT1IyZUZuZ0xlckNtekVKOTh2VEFBVmFfZ2wwNmZNaUhwaGN5bUpvQTZTRDNhWGVkNWprSkItcE1CV0p3SXB4UmVzRGJ2RDI2MkJPNGVHUWU2c0pwbmdqRERUdEhxNEVzamNKMzRvQjJIWHM1TkFIVElzTmpIcklBbWxXYVpQeWVzdHF1ZnVuRVAtRV91T3FXSmY0VkdOejNSX19ZbUczWi1OakV5NEFMYk1WZ1lJcGxweXFXYlhZcGxrSXVETkx0R1daVG5ob3BWNkNxYWZlZF9wMVZwSEFnNGRHY3JuUDZp?oc=5",
+   "summary": "Key facts: Cardano releases node 12 pre-release for Preview; Protocol 12 live on two networks TradingView",
+   "published": 1798286400,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798287671,
+   "id": "a8a611fca2461624",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "447a827f636b93ab": {
+   "title": "Cardano Opens Vote on 15 New Governance Parameters Ahead of Dijkstra Upgrade - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejhSYnRtOGJzSm1YRTJYTWFabjZuN21WSlB6dU44N3N2Y1pQMWFuNm1FTzFPUFA5UlNFdDVIT2NDN2trcDBVdWhYWUZ4SHYtOWFEOWNBQnRaV2RlWXJPb0VMUzh1U3hfWVlSX2ktNWJkOThxNEEtSXRNYWlGTUtPUWVZSWEteHNEc20zNXVTbVVkWTBvMGltRlNyb09nYUk?oc=5",
+   "summary": "Cardano Opens Vote on 15 New Governance Parameters Ahead of Dijkstra Upgrade CoinGape",
+   "published": 1798287349,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798287671,
+   "id": "447a827f636b93ab",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "462f18ce9a57b7b1": {
+   "title": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSnhVZ3pKdW8wWXF6a1Vkd1FQanhKWUk0S1ZQRFlVdmxEZVZvT3o0bjIwNEwzTDJ6ZjR2dWVJZFFfOTNPUU9yUk85OC1rYVp5QmFsbW5QM0k1cGRFd1I4bHpJcFlFc01jeE8yckZZNHZqazBSM2IxcHRsUmJKTjB5RF8tU0ZIZElxN3llZHlleVYxa2t5MGVfdEx0NA?oc=5",
+   "summary": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. Yahoo Finance",
+   "published": 1798286701,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798287671,
+   "id": "462f18ce9a57b7b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "49a26d1e721b4f49": {
+   "title": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjExUDY5c2tIVlJkNEt4aE1UTnhmeUhNdUc4Z2M2MU5SdlctZFdURGJIU0ZyMnVFNHVYSXpCUzhMZzZLUVQyWWJyQ0w5VWFULUJPSUlsOVdIall0Vm94NGI3bTNla2tDWmxKTjNQV25zMTdGMmZ4ZS0tQ3hmM3dKWHI4Zkc?oc=5",
+   "summary": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. AOL.com",
+   "published": 1798286701,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798287671,
+   "id": "49a26d1e721b4f49",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f47d51603294295c": {
+   "title": "Precious Metals Could Extend Recovery as Dollar and Real Yields Lose Momentum, BTIG Says - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZlhITlp4R2x6T2YxWGNXTFNGZHA0cUUxOGtUTjJFUlNKUXc0d090OGZ6Q1JRd1dVVkpYMTFOZ2FRcS01eEdLT29lM0lqSUszY2pLN3B3ZUs0d1dnR1Rrcm5icTFsMU9ybHM0eEIxMU5pMzBVaGhQR0JjRXdSMm5TV3hkemZjbmsyV0tjWkR5aw?oc=5",
+   "summary": "Precious Metals Could Extend Recovery as Dollar and Real Yields Lose Momentum, BTIG Says Yahoo Finance UK",
+   "published": 1798284000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798287671,
+   "id": "f47d51603294295c",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0474884bebfbbf3b": {
+   "title": "Gold, silver prices down on weekly basis amid Fed rate hike fears - tennews.in",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORnNsbTg5R05MVjRneGRqUTRGWTE0d3hXeS12VzlFdTY5Mi13N0dyTExqVUVzWXdHOGVKRzRKTE1pamRKU25BSzJkYlJQQTIyekJvOHVTcmF2TzFmc3hDMW5PN291OVNsUEpGZ1U0OW1pS3hhUkluZUVzVC1leVVySmUwdi1QYXR1WlFTaQ?oc=5",
+   "summary": "Gold, silver prices down on weekly basis amid Fed rate hike fears tennews.in",
+   "published": 1798287071,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798287671,
+   "id": "0474884bebfbbf3b",
+   "score": -0.891,
+   "words": [
+    "down",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
   }
  }
 }
