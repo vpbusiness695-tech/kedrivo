@@ -1,121 +1,5 @@
 {
  "articles": {
-  "dc0f1274b6aaa2fa": {
-   "title": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXZxTHktNXBYemRtaWY5V0xiXy1aUmpjZ3FyR1BzaGFVRFBlUFJuSFV1dTFpRlY0SUpYemtQMXc2Nk9Bb1ZYOTlGM2pEY1puYU5OUWtzN2NGTC04TktOT19rZU1XTDVzX0NOUGR5RThRd1owOWlWczh2cDhtSnJscDEyWEowVElmeEVaQmhDUThJME5JRy1seWxQVGVZTlVwM0U3QktZdGU?oc=5",
-   "summary": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List CryptoPotato",
-   "published": 1798118940,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798119089,
-   "id": "dc0f1274b6aaa2fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "57e69735bebc7189": {
-   "title": "Historical Data for Solana Classic in USD - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tMW5XNlRSbWF6NGk0U1N1bUxMRFppZzRpMG9lbXVJVHoxVmdsRDBnM05KNFFrNFJieFEyQ0dHX0hvdVl0czZVVWpIRXVOTE5McDZrTEdwY2xHOFluLWZCeGFtX3lubXYtNjFfbw?oc=5",
-   "summary": "Historical Data for Solana Classic in USD CryptoRank",
-   "published": 1798119325,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798119668,
-   "id": "57e69735bebc7189",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "63ab8ebe17552f44": {
-   "title": "Solana Classic Arbitrage Opportunities - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52bEVFM01KWXN6NkhmZUxjU1BPeVhPS0VPUVA1bk05cmhDS1NSek5yVjVMZ3pTN01CZmYyRElRNnJOd0xaeEdWTmdhREhid1J4RGx0T3UxanFIVlFtSDFodlBKb20?oc=5",
-   "summary": "Solana Classic Arbitrage Opportunities CryptoRank",
-   "published": 1798119324,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798119668,
-   "id": "63ab8ebe17552f44",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "722c8dde45088ca8": {
-   "title": "Ripple's $3 Billion Stablecoin Could Get a 1-Year GENIUS Act Exemption - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRzliX2J1Vl8ycllhTnI5bnBJRjFqU2x5SlNuVkJtMlFhcjJhTGlPRXJETlZUVkUtWl9Qc2xwc1c3bVYySjk0V0E2aHk1TWFFOFBjUmxrT3VjV1p5Und2MnlGWEdSVTZoWHdwYzA4ZFVUODdITW5aaVRoUnh3UTFRbXhfVG16eUpva0tpMkpTMkU0Ty00VWp3VEYxNHBIOWx0NzhKcGp4cjJXX0xYaFQyYjZuV2V5Ykw2V0Q2SU50NmZWSmgtalZmdl9n?oc=5",
-   "summary": "Ripple's $3 Billion Stablecoin Could Get a 1-Year GENIUS Act Exemption Benzinga",
-   "published": 1798119177,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798119668,
-   "id": "722c8dde45088ca8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9cd02b9408805ada": {
-   "title": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
-   "link": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
-   "summary": "CryptoSlate’s estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798119616,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798120269,
-   "id": "9cd02b9408805ada",
-   "score": -0.38,
-   "words": [
-    "sanctions"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fee2d82a25500a4b": {
-   "title": "Bitcoin Miners’ Rebound Faces Earnings Reality Check as MARA, Riot and American Bitcoin Report - ChartMill",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMlZ5TTRUeVdvOV9ETng5a2ZkVjNNaGNBODM0cVRmY29qdU5xRG52Ym1VYnhLQlNwdVRXTE44U1JiazhOeWJaOVBDQXAwcVZRM1Y0SWgwbWhTb2F0OE5aWmh3Y25ObTJjZThkelJsWkFSamMyVTRLTGdXbEx0Ni15V1BLdk0wNUlXbFNFalZvdkREVXJYY1BtUXc0a3BxQ0c3aHpoT2VRUXNkQlZmZEpDaEYtVHhoWkZIbDZpRk9EUzFiRjQyTm8xMjR0XzhITlFKMEFZa1h2cENncGFi?oc=5",
-   "summary": "Bitcoin Miners’ Rebound Faces Earnings Reality Check as MARA, Riot and American Bitcoin Report ChartMill",
-   "published": 1798119341,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798120269,
-   "id": "fee2d82a25500a4b",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "f54503d6b85e46bb": {
    "title": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDQtUHVmUDlkN2ZiR0QxdW1Gck1hMzREQjdrUWc1ZGRZYjJBSWgta1lqRWpzdkxTZ1RaRkR4amRNX3pLeXQwMW5mLU5nQlV4c0twSlp2Ujlxc2xUX2R6TFNGcjgtMmg3X1ljUXdpR0FIQjhyTEgyaHc2UWQzRGtLWGxTX1RROS1Zam1aSERwWWNjSzNGbEZJVHlYQmRDV01tdGs0R3cwSzN3TUQ3WksxUVZ5MUNqQQ?oc=5",
@@ -136,40 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "6b6d7a3382e3073d": {
-   "title": "Binance Word of the Day 25 December 2026: Answer and Clues - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPazV5QWVmMFJRMlBKUDk2N1k2b1JMRnhOOHJqQy1hcWt3blRPck1KanA2Yl9YbEhiOUpCSm9xck96UlRJaUFtZVRocGNsRXZSVmJ3UTdPemJiU1RmME9pTE1qdFJRQV9WcDFpUlI2SzRvV2V5bVRQUnZiUjZPWWIyOHllMUdDQ3pTNW4wTVZqMHBXQnRpUHkw?oc=5",
-   "summary": "Binance Word of the Day 25 December 2026: Answer and Clues CoinGabbar",
-   "published": 1798119000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798120269,
-   "id": "6b6d7a3382e3073d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2dd05f04c9388ca5": {
-   "title": "US Treasury Finalizes GENIUS Act Rules for State-Level Stablecoin Regulation - FF News",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4blNkcjR1VGNacG5nU2dxZVZweVRQa3A0a3drdEVUNnhsazVEUGdyck9CTXFyOEJSZjAxSWNrUUZzRHhmem1LQmJUQTFMLTJZdnpNazJ3SEVjNjhlTkY0OEJOT3h4MXBJMkFVSjdaeUJ0T1ZGa2c?oc=5",
-   "summary": "US Treasury Finalizes GENIUS Act Rules for State-Level Stablecoin Regulation FF News",
-   "published": 1798119224,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798120269,
-   "id": "2dd05f04c9388ca5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "eb7cda06d10e243b": {
    "title": "7 Reasons Why Nvidia (NVDA) Is a Strong Buy - Cabot Wealth Network",
@@ -449,25 +299,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "88d88ed428dcb4fa": {
-   "title": "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaU1kWnBHNlo2TVdxMXNmWjB4c3NPMW5tazl5a3ZWYWFtbjgteS1HWjYxZG9OV0JTOXhkeUZCbVFjZTJvVTNNd2E0c0lDbGxVUTlZSVJ4SDYxeVdHOEZlVTA3Y2lzdmJ4RzhwdF9qeW1qVVVvN3FuMzFqVnhWNG1wX2JZMHpublFha25NZ0xWMmNBUm1ELThMVTBwaGJPMkk4bnJnQ2R3bzZGdTVsQjFQNEFMQm1ialBzOVA4bnd1Z2Y?oc=5",
-   "summary": "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 The Motley Fool",
-   "published": 1798118942,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798121472,
-   "id": "88d88ed428dcb4fa",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "fffbe29e7bf92792": {
    "title": "Nvidia: Here's Why You Should By The Dip (Rating Downgrade) (NASDAQ:NVDA) - Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQlE1aFNnZkwxdTcxYmd1RkVQdzcwZXhuQ0lDWDZNUW5tam9WQ090eEZXV3I5QXpoclVhNEVSWFVQUV9HdU9RZWcxS0VJaVpLUXlDMmo3YTlHSkp5Qm9iVU0zaURjV0NNYWlRUllic1lnaEFuYWYtMWJmTUlvbnZEaHNPMHl3QQ?oc=5",
@@ -593,25 +424,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "6728e7126f2eb2e9": {
-   "title": "SOL Strategies Sells 162K SOL, Cuts Treasury 35% for Debt - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5NXR1MFFFcUtuLURHMFBRUWZlaHBWMkE0ajhkR3NNLVM2Sl9WOFljSVlhS21SNVVDSHJibzRkNldDTEY5X1B3cEtYYzZyNzIyc1BNSmN4QXV2TWlaSFVwYVZxcE95T2tkTHc?oc=5",
-   "summary": "SOL Strategies Sells 162K SOL, Cuts Treasury 35% for Debt FinanceFeeds",
-   "published": 1798119643,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798122682,
-   "id": "6728e7126f2eb2e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d98bbb6a5a129bf7": {
    "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ3poQy05NWtvT0lwcUN0YUlNa05kQkFTengzaXN1cDJFNHluZTFCM2Y0dkh2QTkzVUNXcmVhVTBtVV94NFpNSTMwQWdidWgyWXkycjloWGVSUXlVNkhKSXFRbVFZbHlBQjJaRDJMaFl5R0IxdkluYmlnZDc0bjlQLUZXTU5ZWk9neXJfY0xfTUF4MC1PVWNFMDZkN2FtLV84WUdqTDRrZ0FaUXpaYWlzM0F0TEZFODY4QUdTTC1OcEZ2QQ?oc=5",
@@ -662,27 +474,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "fffc6517bccfe77d": {
-   "title": "Bitcoin Miners’ Rebound Faces Earnings Reality Check as MARA, Riot and American Bitcoin Report - ChartMill",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT01Oam0wcVBfVmlkekNnRE5IRnFkejlEM0ZVRVdLRkJxcVhyZzIxX2RJeENyOTY4RURKWTl3ZjRjRDduSktCYTRYNmNFRl9fMDVPYlRvNXhLX1FwY3JqRk1LcmRqZWZkSUJTXzhraVJ2LU55d1J3VFcxNVJFRUhwVUtKMkNfc2Qxd3NwanNNdWhwMU1rbWhEOFBXWldWdXNmMTh6N3FVZEozNjVOR19TemVUb0xkVy1sRW05NG5hSXk2SUlWbm9Ma0YwSlVUbmVhd0RoUV82dVpDUlhj?oc=5",
-   "summary": "Bitcoin Miners’ Rebound Faces Earnings Reality Check as MARA, Riot and American Bitcoin Report ChartMill",
-   "published": 1798119341,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798123290,
-   "id": "fffc6517bccfe77d",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7eb192e8218e07f9": {
    "title": "Bitcoin lost half its value over the year but has started to recover: what changed - Українські Національні Новини (УНН)",
@@ -897,25 +688,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fbd68ba7e78c0604": {
-   "title": "Christmas Eve Boost for Dogecoin? DOGE Returns to $0.05, OI Hits $636 Million - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa1ZmQ2pwaktHbXJLYzYxUHVUanNTd3FsSlhuQ1plSUdEU0RISTh0aUpqMTYtRzY1WEIyc2RoMFBkVnNRNWhYaE5pRHdodjRpTEdBZnRFRHJPYVZHMGhLOVZfcng5N1o4c1dncnVHbDdvZWxNX1ZDN1NNZG01OTAzeUZKOVhWYVE1eC1ucmotZW5nM1lLakw1cHd2LVpfUmVHdkVNSkNoMWdaYnZzMmVuYVgteEJ5RG5MY081Tjk2MnlRenFLdWh6eUlPaw?oc=5",
-   "summary": "Christmas Eve Boost for Dogecoin? DOGE Returns to $0.05, OI Hits $636 Million TradingView",
-   "published": 1798119045,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798123858,
-   "id": "fbd68ba7e78c0604",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "33a4daf18a677972": {
    "title": "Dropee Question of the Day 25 December 2026: Quiz Answer - CoinGabbar",
@@ -2715,23 +2487,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7a329b6dc75cb40b": {
-   "title": "DOL 401(k) Crypto Rule Effective Feb. 16, 2027, Leaves Fund Choices To Plan Fiduciaries - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLVpkZ1VzVzFKMC03b0o2OW9hZEQ5M2QyLW9OUEktTjQ5SmM5ZVJkN0VSeEdoWVJMNWdBS2FvZ2VvRWc0bXB1N3ZJMVpCMGFUSk9jb3dZdFZYYThpQmJucEVNVzdOOWlxa0hodW9UODhZRWNDa2V0S3JWSDlpbC1DVzVZQU1FSGh6bkg4QklvSHFPZmRGSjQ1clRRX3h1Ti02b3p4UmVWY1FBaGw1Z2NmN05CZnB0NExoWk56bFkxNi0?oc=5",
-   "summary": "DOL 401(k) Crypto Rule Effective Feb. 16, 2027, Leaves Fund Choices To Plan Fiduciaries OneBullEx",
-   "published": 1798119232,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798130460,
-   "id": "7a329b6dc75cb40b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -6682,25 +6437,6 @@
    "big": false,
    "cluster_size": 9
   },
-  "82219c87734ae5a9": {
-   "title": "1 ETH to USDC - Ethereum to USD Coin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RUUQxX0h6S25fUDV4VjZJYVJRbkUzY0ZrSlR4R2toQmNzUmRmbDNQdzN1YzR0cUF3d3gta2xOa1hVSlRTZmtxdzV1aEFFbDAtRDV3TllTUlZTVWs?oc=5",
-   "summary": "1 ETH to USDC - Ethereum to USD Coin Live Exchange Rate Bleap",
-   "published": 1798119530,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798144865,
-   "id": "82219c87734ae5a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "a2872842663f7a50": {
    "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVdwTzBEdmZkeGlLX3M4eXVGblZBM0FwZDhzdHRjMy05RXhIQkxtMzRhd0o1SmlfeWNWRkdNV19xam5BUUttWGhheTVyUGlsdDlhQ09rbjRoTEJZM1kzWGswcUxQdDNteEtyczdHNkJKbVVhLXZfWW9oNk5tOHhkZno5QWx3dFVfbldzM255QWR6dkFBWEtmcllEWE8tUDZDU1pj?oc=5",
@@ -9727,26 +9463,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "6b23184b3e70450a": {
-   "title": "Gold rises as dollar eases; Fed rate hike concerns linger - bfsi.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVliOFNPX2txWTQ1N1ZnOERKSWNGRnBpN3NtY3JLbmNvbm92TnE4UGN1LVZDT3RfYlk1aVl6OFlDNDh6WWw2cWpFQUpaQi1VSGZRekVkdDdzOGMxVHFZN2VtdWFtWU83ZkxPcG9zSjFLRHJWWlE0S1k3YkU4MnJlSnM2SmlvWUZ4b3dvbVNpVUpZMzhZeTlKZTBiR2psSTJ6ZXEyTF92VGRjZ0dtZy00eWFvNUd0bjg20gG-AUFVX3lxTE9peExfdVNteEhhOWVOWV9iZmxyMmpjQktPb1hSdl9Ra1lya1ZkbHFBc2xnbTBHLTJiLUNZbmdiSnoyX3B2TGllNjQwX05oalNISElrYmptcHRDZG9QV3RHU1ZIaFNOVVJaZWNodHFaVzJtUUF4dDZkUDREY2ZEMUZ5c3dPa1BmMi1YODhRR1RfazRGZ21ISnhYbVdjenRkVXpjZmdBNDFuN3FZbDZDakx1UGVxenQyeWhiQnVxSkE?oc=5",
-   "summary": "Gold rises as dollar eases; Fed rate hike concerns linger bfsi.economictimes.indiatimes.com",
-   "published": 1798119000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798161687,
-   "id": "6b23184b3e70450a",
-   "score": -0.588,
-   "words": [
-    "rate hike",
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "5ff39dba6e22317f": {
@@ -14206,25 +13922,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "9ee1f6daf0a65597": {
-   "title": "Sen. Mark Kelly Calls for Ban on Crypto Trading by Senior Officials - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsRzItU1lXblNIaFRvemd4cUpQTzhDRW5RYjlvemNQczBmQlBzdTg4V2pyVmFfRWw1MlFRSmNudTA0c2RtOUlMMDdoQlk2ejFLVGs4bUdoRTNldWs?oc=5",
-   "summary": "Sen. Mark Kelly Calls for Ban on Crypto Trading by Senior Officials TOKENPOST",
-   "published": 1798119200,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798188674,
-   "id": "9ee1f6daf0a65597",
-   "score": -0.905,
-   "words": [
-    "ban"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "c13173cbfb2037c5": {
@@ -20317,7 +20014,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1e21bda8680c0099": {
    "title": "Enish will close its Solana treasury business a... - Pluang",
@@ -21417,7 +21114,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7b7fa66fcbd77ebc": {
    "title": "Spartan OS Price (RM/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -21870,7 +21567,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0899a88fd6d22ba4": {
    "title": "Emmer Plans to Reintroduce Bill Excluding Noncustodial Crypto Providers - www.tokenpost.com",
@@ -31944,7 +31641,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "73db7ec2b54778e6": {
    "title": "Cardano Seeks Constitutional Amendment for Dijkstra Upgrade as ADA Delegates Vote on 15 Settings by Jan. 24 - TradingView",
@@ -35471,7 +35168,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4fa09cacf150dd8a": {
    "title": "A Contrarian View On Interest Rates - Selectively Add EDV (NYSEARCA:EDV) - Seeking Alpha",
@@ -37052,7 +36749,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "45bcb1ac6ffcfc07": {
    "title": "Bitcoin Options Fear Cools As 1,199 BTC Moves To Binance - Coinpedia",
@@ -37823,7 +37520,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b631bbcf6a6e7961": {
    "title": "Trump and Federal Reserve set for confrontation in 2027 - The Hill",
@@ -38311,7 +38008,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "30ab416b7a1cad44": {
    "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth. - AOL.co.uk",
@@ -38438,7 +38135,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "68b2872b99db48a3": {
    "title": "Fed Could Hike Rates Twice Early In 2027 As AI Boom Changes Its Outlook — Strategist Warns Investors May Not Like What It Signaled - Asianet Newsable",
@@ -39978,7 +39675,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a7c56ecb03458879": {
    "title": "Convert 0.001 BNB (Binance Coin) to EUR (EUR) - Bybit",
@@ -40172,7 +39869,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "170c31b990877042": {
    "title": "Solana price on 26 Dec at 6:15 am ET Prediction & Odds - Solana - OG Prediction Markets",
@@ -40265,7 +39962,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2b9ed2de2b200a09": {
    "title": "Bitmine stops buying Ethereum after 76 weeks, holding 5% of supply - Crypto Briefing",
@@ -40672,6 +40369,175 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "c5939351bb7497ce": {
+   "title": "Bitcoin to Lag Gold Again Next Year, With Fair Value at $32,000: McGlone - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YSExVM0gxMUl1MWJyNUFEcU1fSFA0UktNdkdGU0cwQ0dJVTY3OHFuRkpkdG9Xa2xjd2Z6Z2JsWmQ2MDJORWRRdlFMbFlramlvY195ZQ?oc=5",
+   "summary": "Bitcoin to Lag Gold Again Next Year, With Fair Value at $32,000: McGlone bloomingbit",
+   "published": 1798291790,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798292468,
+   "id": "c5939351bb7497ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27cb942dba7caa93": {
+   "title": "Analysis: Bitcoin Reclaims $50,000, but Weak Spot Buying Leaves Risk of Sharp Drop - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94YmZwN2Z1OXl5bUp6eDFKN3o3TXVDRUkyX0J2M25wQ3Y4UUV1MnFwSTFPbkhpOG1rX1pHdzExQUhQQWV5b0R4MktqY2NRWnNqaVRzaA?oc=5",
+   "summary": "Analysis: Bitcoin Reclaims $50,000, but Weak Spot Buying Leaves Risk of Sharp Drop bloomingbit",
+   "published": 1798277365,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798292468,
+   "id": "27cb942dba7caa93",
+   "score": -0.782,
+   "words": [
+    "drop",
+    "weak"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f1b2b3272074492": {
+   "title": "Bitcoin Is on Track to Break a Historical Pattern in 2026 - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVk5YRWs1THJvTXM5clBHRDlzU3dQSkp4bmxGMDN0VDAxTFgza3Z2cy04WkQ4UUpmZUtzSlp6YXlWQnBXXzktWEt3a1ZvZnhNZnhVVjNBeFo1V2dTdjNlOGxjNUdyRE44QVd4YU1zWXJkNkpLX0txMDRCdWNBSEtUZnNUMUFfVVBRY1RFdG13?oc=5",
+   "summary": "Bitcoin Is on Track to Break a Historical Pattern in 2026 Coinpaper",
+   "published": 1798292039,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798292468,
+   "id": "4f1b2b3272074492",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ce45d84c25c375c": {
+   "title": "Premium Spread in Bitcoin Options, Which Reached $55 Million, Narrowed by 70 Percent - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvWU5EQ29qM2pwcGdKQ3VjT1dqMWxwdFRlam1EQnVrR2NJZ0FJOGhsTDNZVDdrSzlSbk9QUW1fR1cwRFJGX3Y3STB0Ml96bWRlMXA1Ym1GNms?oc=5",
+   "summary": "Premium Spread in Bitcoin Options, Which Reached $55 Million, Narrowed by 70 Percent Cryptonews.net",
+   "published": 1798292138,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798292468,
+   "id": "7ce45d84c25c375c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc635e1f3bf997a2": {
+   "title": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3BDdWVQcGt0Wk03THRRbWNWWFhwV3kwaU9iNDVaOURqQS1oaDN4OGdPc1VyRGNSWXBLVmE1STBmZGhRcGxTQktBcVctdDhnNmwxX0lPZTN5V0hONnJ0TDMxaklnMXhXRjhJQVI3VjVsT28zQ05OS0xUUFlZOXI5Vms2WGoySXRnNjM0cnR4Vmw4WnBIUXdoNlhmWEdSellv?oc=5",
+   "summary": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine. Yahoo Finance",
+   "published": 1798291682,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798292468,
+   "id": "cc635e1f3bf997a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0df7bace62132d12": {
+   "title": "Convert 1 ETH (Ethereum) to SOL (Solana) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0bkxrckxVMEdMMXFydWVrOUI5WXF4SE05QlVCWjdqODduSndHbUNyc3RENDgzWjJZMFJIamlPWi1tUlVZVmRuY2x2QjZFR0hET2p4WHZjbw?oc=5",
+   "summary": "Convert 1 ETH (Ethereum) to SOL (Solana) Bybit",
+   "published": 1798243200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798292468,
+   "id": "0df7bace62132d12",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6c9b9ce94236748b": {
+   "title": "Yale economist argues open-weight AI needs protection from regulatory capture - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFhVbkFTbC1uRXJNcHRGQ0I4QkZuSEdoSUFLN2pZQ2lMT0NvcXp5WTVBSlRCNi1BNW5RSWp2YzJ1QVJrLV9SMHZybXNQZ0ZNWEFlSkVEREtBdG5uVFM5QXBrVkdEdW1LaXZSbUQ0M2lNUmhGRGhlY3NkSVdnUXhoc0FR?oc=5",
+   "summary": "Yale economist argues open-weight AI needs protection from regulatory capture Crypto Briefing",
+   "published": 1798291871,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798292468,
+   "id": "6c9b9ce94236748b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "24507381cf8f805f": {
+   "title": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYU1ucEFBRDFZaGxURVdPS184MnpmUlFoUTJhNmNRSWk3MzlHa2VsY1NUNkVXOWFiN2pBcmF3M0VsMEM2TVB5R2cxeVZmNzZrZjBjY3QxVVZOaDVmWHFERW5jWURZUktkMTJVd1BOWWV0aGZzMDFUc0VnVzh3ZTFqU2h1QUJvdFhYX0Z0NlNwWDhJa3dCRFFjdzdmZVdkU283dUE?oc=5",
+   "summary": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders Yahoo Finance",
+   "published": 1798281622,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798292468,
+   "id": "24507381cf8f805f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d3d88ab1b2bff45b": {
+   "title": "5 things you probably didn’t know about Nvidia CEO Jensen Huang - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUVxTkFSZmREZDlzQ2lqc0lvUVVucTVRb2pqVjlhaUhNYkZGQ3YtWTQwLWNUeTJuZzZja2UtM2dVbE52MGNsMHl3YWhlbVFVWEFreVNpaW43SkZuM0lpdGxMbnc5WGxKdFp6ZDhDeHliVlBBNkQzcnpDUk4yYnhOMUdoaWhSck0?oc=5",
+   "summary": "5 things you probably didn’t know about Nvidia CEO Jensen Huang TheStreet",
+   "published": 1798291740,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798292468,
+   "id": "d3d88ab1b2bff45b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
