@@ -99,6 +99,23 @@ NEWS_SIMILARITY = 0.8          # podobnost titulků, od které jde o tutéž zpr
 
 # --- Korelace a celkové riziko (verze 3) -----------------------------------
 CORRELATED_SIZE_FACTOR = 0.5   # každý další obchod stejným směrem má poloviční velikost (lze změnit)
+# 26. 12. 2026: ruční pozastavení mincí (moje rozhodnutí) – žádné nové návrhy ani papírové obchody do daného času
+# (Praha); otevřené obchody běží dál. Po uplynutí se mince sama zase zapne.
+COIN_PAUSE = {"LINK": "2027-01-02 22:00", "SOL": "2027-01-02 22:00"}
+
+
+def paused_coins(now_s):
+    """Mince ručně pozastavené v čase now_s → {mince: čas konce (unix s)}."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    out = {}
+    for sym, until in COIN_PAUSE.items():
+        ts = datetime.strptime(until, "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo(TIMEZONE)).timestamp()
+        if now_s < ts:
+            out[sym] = int(ts)
+    return out
+
+
 DAILY_CORRELATED_SIZE_FACTOR = 0.7  # v6.1: jen „Papír – denní graf“ (obchody drží až 10 dní, 0,5 je skoro nepouštělo)
 MAX_TOTAL_RISK = 0.04          # součet rizika otevřených obchodů max 4 % kapitálu (lze změnit; dřív 2 %)
 MAX_NOTIONAL_MULT = 3.0        # součet hodnoty pozic max 3 × kapitál (lze změnit; dřív 1,5×)

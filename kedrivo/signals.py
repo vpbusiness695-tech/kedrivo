@@ -195,7 +195,8 @@ def build(c, i, sent, mrisk, capital, now_s, paper_book, table=None, guard=None)
     }
 
 
-def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=(), table=None, guard=None, rctx=None):
+def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=(), table=None, guard=None, rctx=None,
+             paused=None):
     """Vyhodnotí všechny kandidáty.
 
     valid       = návrhy splňující pravidla a skóre (bez ohledu na blokace),
@@ -219,6 +220,15 @@ def evaluate(ind, sent, mrisk, now_s, capital, paper_book, limit_blocks=(), tabl
     valid = []
     for c in cands:
         if not (c["rules_ok"] and c["quality"] >= c.get("min_quality", MIN_QUALITY)):
+            continue
+        if paused and c["coin"] in paused:
+            # ruční pozastavení mince (config.COIN_PAUSE) – jen živý běh, zpětný test ho nepoužívá
+            from datetime import datetime
+            from zoneinfo import ZoneInfo
+            from .config import TIMEZONE
+            do = datetime.fromtimestamp(paused[c["coin"]], ZoneInfo(TIMEZONE)).strftime("%-d. %-m. %H:%M")
+            c["failed"].append(f"mince ručně pozastavena do {do}")
+            c["rules_ok"] = False
             continue
         s = build(c, ind[c["coin"]], sent, mrisk, capital, now_s, paper_book, table, guard)
         if rctx is not None:
