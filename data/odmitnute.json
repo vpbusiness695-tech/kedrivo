@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1722.28,
    "entry_ts": 1798225296,
-   "checked": 1798254671,
+   "checked": 1798255269,
    "reason": "„XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction - bloomin“; sentiment XRP +0,23 (33 zpráv za 24 h); trend: cena 0,8149 $ nad 50h průměrem 0,8134 $; RSI 14: 50",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": "365",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -14.46,
-   "last_price": 0.8082,
+   "unrealized": -10.44,
+   "last_price": 0.8101,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,64 +58,6 @@
    "base_risk_usd": 38.6,
    "source": "neplatny",
    "reject_reason": "cena je pod 50h průměrem, skóre kvality 55 < 60"
-  },
-  {
-   "id": 374,
-   "coin": "AVAX",
-   "direction": "short",
-   "entry": 5.86,
-   "sl": 5.909364445107427,
-   "sl_initial": 5.909364445107427,
-   "tp1": 5.78595333233886,
-   "tp2": 5.761271109785145,
-   "tp": 5.761271109785145,
-   "qty": 670.1560657124504,
-   "qty_open": 670.1560657124504,
-   "risk_usd": 38.6,
-   "notional": 3927.11,
-   "entry_ts": 1798225296,
-   "checked": 1798225296,
-   "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,35 (3 zpráv za 24 h); trend: cena 5,860 $ pod 50h průměrem 5,947 $; RSI 14: 35",
-   "quality": 73,
-   "trend_ok": true,
-   "suggestion_id": "363",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -2.75,
-   "last_price": 5.86,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.1",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
-   "fees": 1.963557,
-   "slippage": 0.785423,
-   "funding": 0.0,
-   "funding_ts": 1798225296,
-   "trailing": false,
-   "atr": 0.03290963007161823,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.0 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "RSI 29 je přeprodané"
   }
  ],
  "closed": [
@@ -23875,6 +23817,70 @@
    "gross_pnl": -16.85,
    "pnl": -19.31,
    "r": -1.0
+  },
+  {
+   "id": 374,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.86,
+   "sl": 5.909364445107427,
+   "sl_initial": 5.909364445107427,
+   "tp1": 5.78595333233886,
+   "tp2": 5.761271109785145,
+   "tp": 5.761271109785145,
+   "qty": 670.1560657124504,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 3927.11,
+   "entry_ts": 1798225296,
+   "checked": 1798225296,
+   "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,35 (3 zpráv za 24 h); trend: cena 5,860 $ pod 50h průměrem 5,947 $; RSI 14: 35",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": "363",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 5.86,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+   "fees": 3.943655,
+   "slippage": 1.577462,
+   "funding": 0.0,
+   "funding_ts": 1798225296,
+   "trailing": false,
+   "atr": 0.03290963007161823,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 29 je přeprodané",
+   "exit": 5.909364445107427,
+   "exit_ts": 1798234200,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -33.08,
+   "pnl": -38.6,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -26124,14 +26130,14 @@
   ],
   [
    1798252858,
-   184.78
+   150.2
   ]
  ],
  "next_id": 375,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798254671,
-  184.78
+  1798255269,
+  150.2
  ]
 }
