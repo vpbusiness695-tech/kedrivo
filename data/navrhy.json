@@ -23174,14 +23174,18 @@
     "notional_after": 1609.36
    },
    "id": "383",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     6512
    ],
    "checked_ts": 1798258861,
    "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>68</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 23, síla sentimentu 10\n\nVstup: <b>1 572 $</b>\nStop-loss: <b>1 587 $</b> (1,5 × ATR)\nCíl 1: <b>1 549 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 541 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 20/50 obchodů)</b>\nPozice: 1,10675 ETH ≈ 1 739,56 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\">Lido operator Launchnodes to exit Ethereum validators following security breach</a> (Cointelegraph, −0,87, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9UR0ZMSkprMV9qQmRNbzFLLTA2Ull5cFFydW9NRWpsVUdVRWo2R0Y1Y2pKVV9TOENSMDVZMXg5RkZ4ejNVLU9Vak5YeFQ0eVJrVUZNNHFtR1BIcFlRN28zSE93R3Z5TG03LUdUSTZpVGVMbkFC?oc=5\">Lido begins 20-day Ethereum validator reshuffle after hack - Cryptopolitan</a> (Google News: ethereum, −0,95)\n• sentiment ETH +0,18 (28 zpráv za 24 h)\n• trend: cena 1 572 $ pod 50h průměrem 1 582 $ (−0,65 %)\n• RSI 14: 40\n• ATR 14 h: 10,15 $ (0,65 %)\n• riziko trhu: 🟢 Nízké (26/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 587 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 582 $.\n⏳ Platí do 06:00 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ETH short): 5×, úspěšnost 60 %, průměr +0,27R\n🥈 Druhý nejlepší: DOGE short se skóre 94\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1798257698
+   "updated_ts": 1798257698,
+   "invalid_reason": "RSI 29 je přeprodané",
+   "closed_ts": 1798259353,
+   "tracked": true,
+   "trade_id": 376
   },
   "384": {
    "coin": "BTC",
