@@ -23758,16 +23758,16 @@
   "389": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 83,
+   "quality": 82,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 17.8,
+    "síla sentimentu": 16.5,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 18",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 16",
    "entry": 49167,
    "sl": 49589.046223404526,
    "tp1": 48533.9306648932,
@@ -23782,13 +23782,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC −0,13 (63 zpráv za 24 h)",
-    "trend: cena 49 095 $ pod 50h průměrem 49 630 $ (−1,08 %)",
+    "sentiment BTC −0,11 (64 zpráv za 24 h)",
+    "trend: cena 49 094 $ pod 50h průměrem 49 630 $ (−1,08 %)",
     "RSI 14: 41",
-    "ATR 14 h: 281,21 $ (0,57 %)",
-    "riziko trhu: 🟢 Nízké (23/100)"
+    "ATR 14 h: 281,28 $ (0,57 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia“; sentiment BTC −0,13 (63 zpráv za 24 h); trend: cena 49 095 $ pod 50h průměrem 49 630 $; RSI 14: 41",
+   "reason_short": "„Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia“; sentiment BTC −0,11 (64 zpráv za 24 h); trend: cena 49 094 $ pod 50h průměrem 49 630 $; RSI 14: 41",
    "news": [
     {
      "title": "Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia",
@@ -23807,7 +23807,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 49 589 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 639 $.",
    "ts": 1798273217,
-   "valid_until": 1798281674,
+   "valid_until": 1798282264,
    "paper": true,
    "trend_ok": true,
    "sma50": 49639.128,
@@ -23855,7 +23855,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3861.11
+    "notional_after": 3860.2
    },
    "id": "389",
    "status": "novy",
@@ -23863,7 +23863,7 @@
    "messages": [
     6560
    ],
-   "checked_ts": 1798274474,
+   "checked_ts": 1798275064,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>80</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 15\n\nVstup: <b>49 167 $</b>\nStop-loss: <b>49 589 $</b> (1,5 × ATR)\nCíl 1: <b>48 534 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 323 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 46/50 obchodů)</b>\nPozice: 0,07859 BTC ≈ 3 864,19 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9UVlZFamNOSkV5WGxBanhNSFo3M1NYUU1tMlpyNUVUU2J2b2Z6UExtTUZ4c2hRelMwREx0WThkbF9uVmFXU2JSWGFScVNwTFRVQjFLTnFRaFNUN3lEXzhiQUFVT25VMU1lRXdGTnp4eG5MbG8?oc=5\">China Plans to Ban Storing and Repairing Bitcoin Miners - Altcoin Buzz</a> (Google News: crypto regulation, −0,91)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlBiRDFESExZZTRRYm11MVVDZzcwNG9KcVowUlcxdnpjWXBmLUJVUUp4WUh3cHk2VU1KRWQ1NUJBLVItS2FiX2pXVHRUODFfWE4zZnVvSkNOQ25YZHpuLTNLTUE2VEgwX3ZZRXRLdnJNdGhPMFc2Qk0xTTlhSFRpdVhhajluX0hnRTY3VTJYYW5oQWxneEJqZ3hvWTdWazd2cU5JaEZiVzBtSW94aTZBdzVZVGZMeVgwYXFiREt1VkV2U0k?oc=5\">Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView</a> (Google News: bitcoin, −0,93, 2× zdroje)\n• sentiment BTC −0,08 (62 zpráv za 24 h)\n• trend: cena 49 167 $ pod 50h průměrem 49 639 $ (−0,95 %)\n• RSI 14: 43\n• ATR 14 h: 281,36 $ (0,57 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 589 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 639 $.\n⏳ Platí do 11:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 25×, úspěšnost 48 %, průměr +0,16R\n🥈 Druhý nejlepší: DOGE short se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "390": {
@@ -23871,7 +23871,7 @@
    "direction": "short",
    "quality": 86,
    "components": {
-    "shoda zpráv a trendu": 30.0,
+    "shoda zpráv a trendu": 29.9,
     "síla sentimentu": 20.6,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
@@ -23894,12 +23894,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment ETH −0,18 (29 zpráv za 24 h)",
-    "trend: cena 1 566 $ pod 50h průměrem 1 581 $ (−0,97 %)",
-    "RSI 14: 44",
-    "ATR 14 h: 9,846 $ (0,63 %)",
-    "riziko trhu: 🟢 Nízké (23/100)"
+    "trend: cena 1 566 $ pod 50h průměrem 1 581 $ (−0,92 %)",
+    "RSI 14: 45",
+    "ATR 14 h: 9,734 $ (0,62 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia“; sentiment ETH −0,18 (29 zpráv za 24 h); trend: cena 1 566 $ pod 50h průměrem 1 581 $; RSI 14: 44",
+   "reason_short": "„Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia“; sentiment ETH −0,18 (29 zpráv za 24 h); trend: cena 1 566 $ pod 50h průměrem 1 581 $; RSI 14: 45",
    "news": [
     {
      "title": "Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia",
@@ -23918,7 +23918,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 580 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 581 $.",
    "ts": 1798274474,
-   "valid_until": 1798281674,
+   "valid_until": 1798282264,
    "paper": true,
    "trend_ok": true,
    "sma50": 1581.0062,
@@ -23966,7 +23966,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3561.48
+    "notional_after": 3598.22
    },
    "id": "390",
    "status": "novy",
@@ -23974,7 +23974,7 @@
    "messages": [
     6566
    ],
-   "checked_ts": 1798274474,
+   "checked_ts": 1798275064,
    "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>86</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 21\n\nVstup: <b>1 566 $</b>\nStop-loss: <b>1 580 $</b> (1,5 × ATR)\nCíl 1: <b>1 544 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 536 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 46/50 obchodů)</b>\nPozice: 2,27466 ETH ≈ 3 561,48 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQcEd6SU9pdWdlaWoxRzBrckhYb0RPQm9zRGNlSW5hUUdtUWxBVEwxcGhYQThCSkRxTVpnTVM2bDZxV1ZZRXhtLUg2VzJyMlpVZ0V0LVE2OXBiZHdCT1F5TWMtT1FlRmctckRKLXhNRTdmMy10czdmd0pjY003WjRJUG1vcFJyVzRGbjdGS2RtVEU5OFlqaG1wcVN6clgwQdIBowFBVV95cUxQaVBPUkhzSE1DaVBiTUg1aXA3clZqRFVWbEV6V1hNaWNXaFRBb0Q0ejllNWRfNGVrYm91MFB4LW1ZanZIMWJCd050bUp5cTV0d3RQUFl5V1Z5eU1Idm04VkRIY014c0JqbEdtV0VQMGYtWmpGWDk3a2I2N3FrbXRlV3lleEFPd2ZjVy1neDNxZEJGUVpjZmJXN3Jod3J0TjJNYlpF?oc=5\">Are Bitcoin &amp; Ethereum Preparing For Another Crash? - Coinpedia</a> (Google News: ethereum, −0,93)\n📰 <a href=\"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\">Lido operator Launchnodes to exit Ethereum validators following security breach</a> (Cointelegraph, −0,87, 4× zdroje)\n• sentiment ETH −0,18 (29 zpráv za 24 h)\n• trend: cena 1 566 $ pod 50h průměrem 1 581 $ (−0,97 %)\n• RSI 14: 44\n• ATR 14 h: 9,846 $ (0,63 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 580 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 581 $.\n⏳ Platí do 11:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ETH short): 5×, úspěšnost 60 %, průměr +0,27R\n🥈 Druhý nejlepší: DOGE short se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
