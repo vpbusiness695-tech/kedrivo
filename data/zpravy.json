@@ -1,47 +1,5 @@
 {
  "articles": {
-  "22ccb3f8237db103": {
-   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-   "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
-   "published": 1798133514,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798134066,
-   "id": "22ccb3f8237db103",
-   "score": -0.992,
-   "words": [
-    "drained",
-    "exploit",
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "e6abd38972ac0ac1": {
-   "title": "Ethereum Price Forecast — ETH-USD ($1,593) $1,698 Upside Target on $1,602 Breakout Test and 36.4% Staked - TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSVZjMXV1Y1haU20yZ0xCNFp2ZzZQLWdodHYzaENEZ01CZDlvejZIX3ptUnc1czJJZmM2cjFxb0JraTVGNXRjVS00ZzRBTk5tTXhFZzk0T3cwaGtqR1U5NkxQVFlxblhaZ01zaUdpdXFMbnZPUGROb1pGclVwM3NOejAtdE4tQV8yZFJzOXUza0U2UjlKaU85eV83dmllX2ppX1paSGNpY0R5dFBVRFZoazdSWjJ5REdYQXpqY0dWVElmOUxtc2ZQVmdzY3RtdEg0SG91bw?oc=5",
-   "summary": "Ethereum Price Forecast — ETH-USD ($1,593) $1,698 Upside Target on $1,602 Breakout Test and 36.4% Staked TradingNEWS",
-   "published": 1798133947,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798134066,
-   "id": "e6abd38972ac0ac1",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9bc6851b1a3aeefe": {
    "title": "Bitcoin Has Halvings, Ethereum Burns ETH, but How Does XRP Control Its Supply? - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbTBUTEdxV09iY0FfQ2Z4SjI2Z3R2LWlwTGZVZkE0bDJDc192akVsSF9zbHBNcEZqcldoUDFFRzIwVHptZUZSRjhyX1dDZXRGSkFQU2hjSFFLbmN3WWpIbmZMN3gxZFN2Xzg4UTJFczBvdWhaVjNManFweTNjVXduQlVhZFJhMDVXZzBsVDRzS0lyVnh5RzZvTndhYjVoYVNxNl9FWmV3?oc=5",
@@ -314,25 +272,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "a01c8e94d8b82f35": {
-   "title": "Cardano price: Blink Labs releases Dingo v0.102.0 with Leios node changes - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWU1mRkt3V3dldzZMSGt0X2lUZE0tdFlIdVEzWXhnazZNTnBfTVlnREY4NEVPNkdsMmo0cUNuNG5uOFAxWGZFWEVqd2hwV3lhSlh2T1NJb0dLaGVFSHVYUkVqX2dVU0ZKVTVzSmpJbDh5aDBsV25ERVczVDBGOE1UNXY3TlFZN04xRUJ6bXFDek1XN2FMdkRLWk1HTUVvQV9qYVVsV2VRcjNBNEdFUmc1N0luMDkwaEJvTGRfNWpTTTRnY0xrZUNIOU1KMjFJT1k?oc=5",
-   "summary": "Cardano price: Blink Labs releases Dingo v0.102.0 with Leios node changes AD HOC NEWS",
-   "published": 1798133894,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798135870,
-   "id": "a01c8e94d8b82f35",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5eeab4663c0dd036": {
    "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaEpabmsyVWVDUERlcjI1RjEtMC1nX1JQMEozTHNjcW9LcjdSX2wxd0I0MjNOX2x5U2ZudWNrMHhTbWxtaF9RZUtkMm9nWWFQTUxONi1CXzZ3X0pUd1dQZEZpUDlqVHJfWWxhY2JDUjBEM3RFMURKakxtNmtPNU5LRV9sQWVwQkZsM1pucnEwR2xKdVgyUWV4aERzeVFkdTdkdEJTbU9taElSazBwNnpTSm1tSnJqME1IdmQyd0ltMWxIWHNmV3c3UHE5NEdYSUhmYkhKeFFmSlpHM1ItZTBwMXh5eHAzWFlxcE5Mdl9pcHk?oc=5",
@@ -467,26 +406,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "44f2d7b090bcba8b": {
-   "title": "Nvidia Stock Climbs as Chipmaker Scores Crucial Court Victory - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdzJuVVBxX1R6ZE1hRFhIOXRHanJ4VlU3WUhJRl9vQ3pxTjR1SzVTVlZwaEh0RThPQWRSd3pwZldUY05TRzJHSnJ5cXd1ZHRJaEF3Q0hPSkktYnE5ckN3dENMUmN2NXhLcWVqV2NnUWVGUFdvWHdhcjM3SElCSV9Ta19FTHhrNmRZSXptNnpEX1dkdklBZ3FXZGdwZlVtR2o5WUh4QkZPaGZrSmZubk1BQXFzYk0xbHdwdVk3RHlR?oc=5",
-   "summary": "Nvidia Stock Climbs as Chipmaker Scores Crucial Court Victory TradingView",
-   "published": 1798133871,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798136440,
-   "id": "44f2d7b090bcba8b",
-   "score": 0.905,
-   "words": [
-    "climbs",
-    "victory"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "7da6e9b51266a5c7": {
    "title": "Nvidia Stock Climbs as Chipmaker Scores Crucial Court Victory - GuruFocus",
@@ -5223,25 +5142,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 4
-  },
-  "65fd7c77edab8f82": {
-   "title": "Using Dogecoin to Understand Market Pairs and Labels - Battle Creek Enquirer",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcEZPV0hfeXNkTlZSVzYzcGNWNzRYQnBaekdMZVlKYXM2QXJUY3BRYl9sRmJfWjRTSVJTYmZRSmF6TXBvOXFIT255ak5COTdmRU4yeDRPeWtDOFJkcjFBMmlfWjRjVXktc042QlU1djUxejNNT191d19fZDRIWUo4MUdsRmlZWnNJV1poRUtMd0xUaXZsRWV6RUYwQTBBYmpnc3Q5cGJNN1lXeUZFWmFHcmRDUjBGWjNqOVFVeGhlNWRYM3BidEUwclNjX2w2c19oLUlTYmduWThUeHUzY1Q0?oc=5",
-   "summary": "Using Dogecoin to Understand Market Pairs and Labels Battle Creek Enquirer",
-   "published": 1798133520,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798165270,
-   "id": "65fd7c77edab8f82",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6294be6a6a718003": {
    "title": "US Crypto Sellers Face New Broker Identification Rules on Jan. 1 - TOKENPOST",
@@ -34099,7 +33999,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a7c56ecb03458879": {
    "title": "Convert 0.001 BNB (Binance Coin) to EUR (EUR) - Bybit",
@@ -34758,7 +34658,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4f6f6ca5ff20afb4": {
    "title": "Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect - TIKR.com",
@@ -35915,7 +35815,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0db0d524b5fd474b": {
    "title": "Ryukyu Golden Kings Okinawa vs Kyoto Hannaryz: Total Points - Coinbase",
@@ -36754,7 +36654,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dfe114681350c09c": {
    "title": "FILE PHOTO: Illustration shows NVIDIA logo, computer motherboard and decreasing stock graph - The Daily News | Texas' Oldest Newspaper",
@@ -36924,7 +36824,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "42055d6f180f1d9b": {
    "title": "Kaspa Quantum Hard Fork Explained: PQAI Roadmap for KAS Holders - CoinGabbar",
@@ -38057,7 +37957,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c84723bf23a19b86": {
    "title": "Cardano price on 26 Dec at 7:15 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -38114,7 +38014,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3c88e317c2c109e8": {
    "title": "US Federal Reserve Expected to Raise Rates in January and March - www.jordannews.jo",
@@ -38706,7 +38606,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "18640b5adeeef59d": {
    "title": "Meet President Donald Trump's 3 Largest Stock Holdings - The Globe and Mail",
@@ -38723,7 +38623,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "aac72c15e87bc635": {
    "title": "Nvidia Could Generate $250 Billion From SpaceX Alone in 2027 - Coinpaper",
@@ -39028,7 +38928,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "da24e7ed78e2882c": {
    "title": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins - AOL.co.uk",
@@ -39146,7 +39046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a2e7bf718a8f58f9": {
    "title": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch? - 24/7 Wall St.",
@@ -39805,7 +39705,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c1a8b42178c83320": {
    "title": "Gold Could Stage A Comeback In 2027 Despite Two Fed Rate Hikes, Says Standard Chartered’s Suki Cooper - Stocktwits",
@@ -39965,7 +39865,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "57ba5cc1874452e4": {
    "title": "Ethereum's Focus Shifts to Quantum Security - Bybit",
@@ -40190,6 +40090,218 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "64040dce1acc9db7": {
+   "title": "Solana Price Tests $60. What Are 2.2 Million VPN Users Worth to SOL?",
+   "link": "https://bitcoinist.com/solana-price-sentinel-vpn/",
+   "summary": "A network with 2.26 million recorded users plans to move to Solana in January. The cost of a first token claim works out to about 13 cents.",
+   "published": 1798306179,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798306872,
+   "id": "64040dce1acc9db7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35c0555f9b8b4bee": {
+   "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29SVllsUXhPYlVoMmY2MnZuMXF3SXBlXzdfb08wcVUxMWF1cVRlX2pkUHkzempuOWplUEZfaFpXM3pDaXR1QXRSVkJBT2lnWG1FQTQtc05zY3dCVFdZc1hyY0pyazY5OW1qV3V0ckFFSVR0cVlxQ1BuSUVlQUYyQXIwSWZ3WVRWWTl6a2ZDZ2ZKRU91THFxRFdQWXp2N2V2ZURmTVAxcHBhMGpMQlpzcHhneVVRdU5h?oc=5",
+   "summary": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds CoinDesk",
+   "published": 1798306200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798306872,
+   "id": "35c0555f9b8b4bee",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b095757932b118fb": {
+   "title": "Ethereum's network is getting stronger, but ETH holders are - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TSXE3Zy1RRldidGlSS2QyeENyR1dqc0NrNEh6cV85cm9ZNEtsWVVmdzNqV0ozMlBzQzBiQUpOZmFWQklrSElQb09heXNnWmRyb2ZqcF8tNWxidlNXTXpFUEM3NFJ3TE90aXc?oc=5",
+   "summary": "Ethereum's network is getting stronger, but ETH holders are Bybit",
+   "published": 1798299119,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798306872,
+   "id": "b095757932b118fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c22975daca41d7e0": {
+   "title": "Solana declines amid substantial rise in network transactions and ongoing market volatility - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFhZVUYyYXRsNk5oQ2hiSXdzVzFNY3lfcVlLLV9GTkp6eWVkWkRpR2NER3h1bWgydHN4bFR1RTgwRnZGR3pxUzlIVm1HRUkwN1N4SnIzWUV3azVXNlBBdHdsc05zdmtNeUwta1d2a2d2SmxucDJ1M3lDcEh1bHd5QWJYTkhaVWo3MGgxUDB0YWZ1eldYSjZheTdlQkI?oc=5",
+   "summary": "Solana declines amid substantial rise in network transactions and ongoing market volatility Traders Union",
+   "published": 1798306530,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798306872,
+   "id": "c22975daca41d7e0",
+   "score": -0.075,
+   "words": [
+    "declines",
+    "rise"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b3b194240de9bdb": {
+   "title": "What Would Cardano Be Worth If It Had Solana's Market Cap? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTk2cVQ4R2kxSEJOQkFUNjJXMXl0eFVfNTBDbGdvR2NQNGlEZTFVVTByRzJjVHBvbjg0RnZXU2RQaEs4Sm56VWVENkdjTnQ0ZVBIMlJPUjFrcTVHeTNlclFkSkZNOGtxQk5QS3VFVmtMMlJrZHE2WElTUWNQWWRFT3RTQTFpTjI0R0c1U2Vn?oc=5",
+   "summary": "What Would Cardano Be Worth If It Had Solana's Market Cap? Coinpaper",
+   "published": 1798306745,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798306872,
+   "id": "6b3b194240de9bdb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf17b13678e40328": {
+   "title": "XRP and Solana ETFs drew $1.22 billion in 2026,... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdmxhNnlJUzlORzBxUDlDUnQ1SWR2LUtlYnZwaW9NRjZVMGVESWx5WHpDbTFKMVU5UGxBV0FHUnNFaVpMVVg3akxRS3E5dHpvQzIxTS1yZEdqczFrckNJYmdvamk3ZmVoZURXQ2JXY1lXcWVsaTFTeUhLN2VfWjRLMDRJaDdqaV9zVzlpUlVUWTN1QQ?oc=5",
+   "summary": "XRP and Solana ETFs drew $1.22 billion in 2026,... Pluang",
+   "published": 1798301047,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798306872,
+   "id": "cf17b13678e40328",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2f7d410a7417c17": {
+   "title": "Convert 1 EUR (EUR) to SOL (Solana) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NOF9pek5sYmlscWRvWVVvRDduVThGUnozWmZmd1BoejJYbExzSjl5a1hHY1NlVE16MDZNVkdQZkFRUEZCVFo3ci1TbVBaZXMzRGw0TzQ3SlBRZw?oc=5",
+   "summary": "Convert 1 EUR (EUR) to SOL (Solana) Bybit",
+   "published": 1798243200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798306872,
+   "id": "d2f7d410a7417c17",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8849793e279aabd4": {
+   "title": "Convert 5 QAR (Qatari Rial) to AVAX (Avalanche) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkMnhPY1RpdW5aQjZZbVFPRGo1UnBxN2hmSnR4SlU5NVEzV1o4U0ExWVBvaWUweXhCa1hoYTZFT1hpYmNiamY2NTlMVUVGVC1aQXN2Z1B5b2o2Nmc?oc=5",
+   "summary": "Convert 5 QAR (Qatari Rial) to AVAX (Avalanche) Bybit",
+   "published": 1798243200,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798306872,
+   "id": "8849793e279aabd4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "53322b2c6ce16f42": {
+   "title": "Animal Welfare Laws in Pakistan: Why Reform Is Needed - Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5FX21aV2ExTkl2ODVWZkdJYm10TmRmRkVHMzhYUTNxbGdXVGpHWjJBNTg2VHZOWlktbm9V?oc=5",
+   "summary": "Animal Welfare Laws in Pakistan: Why Reform Is Needed Howl.link",
+   "published": 1798306015,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798306872,
+   "id": "53322b2c6ce16f42",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fee411d8d7c08969": {
+   "title": "Meet President Donald Trump's 3 Largest Stock Holdings - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU0VwRHNnTnNDNHRwOG5iMDRTTFJKZmFDSVZhV0dHV1c0N1NxTjJ2elFvX3FFSWxpenE4cGtsYUNXSXpPVkgwaVBHdGhQSGNxdG1hbjdVVlZtV2NMQWhjZXJ0aWVUalVoYWI0U3VpYlNfMzFmbDNmWmg0T0NhbS1HcFQ0ZENqYU1IMnlOU09tWktvU0NMNnA1ZFNTOE5TS3lGbG90U1d3UHZtTlpWa2dHRGM2UW9jTms2VldEOWZFV2s3REs5UE0tdEpyWlQ0dG84RzZOMg?oc=5",
+   "summary": "Meet President Donald Trump's 3 Largest Stock Holdings The Globe and Mail",
+   "published": 1798302984,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798306872,
+   "id": "fee411d8d7c08969",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "d8d244a5ae5ba95b": {
+   "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNGhEWWxOMDhzS0FlWkdHS3VqWlI0UHFzNU12ODk2V3VzZTFmWGF2ZGdtcjc1cEhQeUtCWnh3YnNma3ZaY1BqRlNXLXVfZ1NTY05Ic01mbHp4dS1JMUN6OG0zRTVDUjE1d1U2YmREQ1VRTkxPT0o4cHBRLUZMSVB2MHYwelB0UXpVVFR0Tk5TWGFVcFlzbVhacUZnNlZuR2FqR1RsWU1COUhKNWoteDV3SzFVdlpCV2VPRE1TNGtrNlBnMV94ZmhwckdaUWRBdkU5NjN1eVhHc3dTbV8zY3RkX0Nn?oc=5",
+   "summary": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning The Globe and Mail",
+   "published": 1798296677,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798306872,
+   "id": "d8d244a5ae5ba95b",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
