@@ -23417,11 +23417,11 @@
   "386": {
    "coin": "ETH",
    "direction": "short",
-   "quality": 68,
+   "quality": 67,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 10.0,
-    "RSI": 3.5,
+    "RSI": 1.9,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -23441,13 +23441,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment ETH +0,10 (30 zpráv za 24 h)",
-    "trend: cena 1 561 $ pod 50h průměrem 1 582 $ (−1,38 %)",
-    "RSI 14: 32",
+    "sentiment ETH +0,10 (29 zpráv za 24 h)",
+    "trend: cena 1 558 $ pod 50h průměrem 1 582 $ (−1,55 %)",
+    "RSI 14: 31",
     "ATR 14 h: 10,83 $ (0,69 %)",
-    "riziko trhu: 🟢 Nízké (23/100)"
+    "riziko trhu: 🟢 Nízké (22/100)"
    ],
-   "reason_short": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,10 (30 zpráv za 24 h); trend: cena 1 561 $ pod 50h průměrem 1 582 $; RSI 14: 32",
+   "reason_short": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,10 (29 zpráv za 24 h); trend: cena 1 558 $ pod 50h průměrem 1 582 $; RSI 14: 31",
    "news": [
     {
      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -23466,7 +23466,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 577 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 582 $.",
    "ts": 1798261304,
-   "valid_until": 1798268504,
+   "valid_until": 1798269070,
    "paper": true,
    "trend_ok": true,
    "sma50": 1582.3285999999998,
@@ -23514,7 +23514,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1633.89
+    "notional_after": 1631.39
    },
    "id": "386",
    "status": "novy",
@@ -23522,7 +23522,7 @@
    "messages": [
     6531
    ],
-   "checked_ts": 1798261304,
+   "checked_ts": 1798261870,
    "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>68</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>1 561 $</b>\nStop-loss: <b>1 577 $</b> (1,5 × ATR)\nCíl 1: <b>1 536 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 528 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 1,04702 ETH ≈ 1 633,89 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\">Lido operator Launchnodes to exit Ethereum validators following security breach</a> (Cointelegraph, −0,87, 4× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9UR0ZMSkprMV9qQmRNbzFLLTA2Ull5cFFydW9NRWpsVUdVRWo2R0Y1Y2pKVV9TOENSMDVZMXg5RkZ4ejNVLU9Vak5YeFQ0eVJrVUZNNHFtR1BIcFlRN28zSE93R3Z5TG03LUdUSTZpVGVMbkFC?oc=5\">Lido begins 20-day Ethereum validator reshuffle after hack - Cryptopolitan</a> (Google News: ethereum, −0,95)\n• sentiment ETH +0,10 (30 zpráv za 24 h)\n• trend: cena 1 561 $ pod 50h průměrem 1 582 $ (−1,38 %)\n• RSI 14: 32\n• ATR 14 h: 10,83 $ (0,69 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 577 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 582 $.\n⏳ Platí do 08:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ETH short): 5×, úspěšnost 60 %, průměr +0,27R\n🥈 Druhý nejlepší: DOGE short se skóre 95\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
