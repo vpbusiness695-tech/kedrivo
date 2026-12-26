@@ -19,23 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "251e5c3a76f8562d": {
-   "title": "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOLVB3a09va3FXdXJjekRqelQzY2pON3ZoejFpQXpqaEFYdlMyRXJfQVIzQmxoMHAyRWFfVTJBdGpySUR1MWJwMGJKdFNZNHZjMTlkTER0ZVNZc2x0NVJTSUxta3ZweXc0UVVwYW9Ua2Y5SFN5cVNaa2x0cTd5UmowbTVvRnpFdmttVFdsaFM1d1NiZ0FKYU0yQVY3SXBFRGxLaEVnSlZLT1hydzVXTjA0aUNkQWctelAwdHZKQUNsRXJibXN1b21VYnJBU0lVQlFfU0JnbmRsdXlNUlVkZVpNTGl0ZEdLV19DMENDdHlfMmZwWXRaNTFzcHd0ako2Rl8xZmp0UV9valYzOFFEWmc?oc=5",
-   "summary": "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone 24/7 Wall St.",
-   "published": 1798115580,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798116061,
-   "id": "251e5c3a76f8562d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "cfbfcd39c72ece18": {
    "title": "Figure wants robots to learn around the clock but humans may remain the limiting factor",
    "link": "https://cryptoslate.com/figure-wants-robots-to-learn-around-the-clock-but-humans-may-remain-the-limiting-factor/",
@@ -48,27 +31,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a354db93feedb82e": {
-   "title": "Chainlink Jumps 10.8% in a Week. Why Are Futures Traders Pulling Back?",
-   "link": "https://bitcoinist.com/chainlink-link-price-open-interest/",
-   "summary": "The LINK price rose 10.8% in a week. A million Chainlink workflow runs tell us less about demand than the four hours that took LINK above $8.",
-   "published": 1798115777,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798116551,
-   "id": "a354db93feedb82e",
-   "score": 0.462,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "LINK"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -93,57 +55,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "66e1bbe8704aaf7b": {
-   "title": "Labor Department Rule Sets Framework for 401(k) Crypto Funds - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndzdQVmlZU3BYTnY0cDNIV1l4QmQxNmlZMXlpUGpaS3lfbmVYRVVrellGQ0pmbEgzUmg0SXlHbTlfZ1V1eUg1NEtFWGtPcWQ2SzZSLWxydmZ3TWM?oc=5",
-   "summary": "Labor Department Rule Sets Framework for 401(k) Crypto Funds TOKENPOST",
-   "published": 1798115798,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798116551,
-   "id": "66e1bbe8704aaf7b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c8ee4a6bf3abc5e8": {
-   "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeF9Qc0ctWjVLOERkOUIzY05iSk5oWnZ4ZXp2UmlPb192VllrVFJPWDNDQWVpcFBZNW8tVXB2Q05NMnBxdzFfNk1tUkxqWExxNnhsbUVBYkJnZUN1YW1WTUIyQ1NseDF3UkNLX0w5X1ZEU0l2eHY2UFJINFYwbEVOenQ2OUJJelJvRThlUkZLSjJyYnJ3eWh1dHBkMFB5UmRVRDYwV0ZaR0FSWE4tMUhlamgzdEEzbFR4SnVCX1lXelR0aFVIYzQyYjVPQjBhY0J1RDk5YlI5V0xVRnN6NUF2OEl0NTg?oc=5",
-   "summary": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 The Globe and Mail",
-   "published": 1798115627,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798116551,
-   "id": "c8ee4a6bf3abc5e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d6539b0a74974cc7": {
-   "title": "Trump Says ‘The Biggest Problem We Have Isn’t China, It’s the Fed’ As Interest on the National Debt Costs $245 Billion in Last Two Months Alone - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdHhxdXhDM0RuS2tKUXFia3Qybm4wUGFFZkhNeFVnemFzMVJsa3BQd0ZJbDZBaG9LSlNHcU1vZjJ2ZGJMcFpQSTVLMlNqdWtJU01DVnNPMHZWWFVrUEVYQUR4Zlh1NnIyeTNKZ3Nyb1NmSXpobmJMT09aYmZIMk9oa2Fjc3hoQ01KUTVnQzBQeTBYUFoydjFtSFp3aw?oc=5",
-   "summary": "Trump Says ‘The Biggest Problem We Have Isn’t China, It’s the Fed’ As Interest on the National Debt Costs $245 Billion in Last Two Months Alone Yahoo Finance",
-   "published": 1798115603,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798116551,
-   "id": "d6539b0a74974cc7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "154e42258c3215e2": {
    "title": "How Nvidia tumbled from its perch as America’s most valuable company — in one chart",
@@ -257,27 +168,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "d80285d68258d415": {
-   "title": "Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcklMcTg5bXZSVWNnWnlvTElsTU5aSDFybkZHVlFSU2NVd2JMS21lRjRZN3U4dDVQUW9oNGdycUwycUNaeG84bUJWcmt2SEZ5RUY1TkM5eFdlYWUtbW1qa2lycHdydTM5VVB2dnhsOUYwSXZYSWJLUkZyRUstRWNyNzZqNk8tbjZ1NlpxN3o4RTBaajA3YlJiOXpZMDFqSWUxTlNFQng2UmI?oc=5",
-   "summary": "Should You Buy Ether (Ethereum) While It's Down 70%? The Answer Might Surprise You. Nasdaq",
-   "published": 1798115700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798117869,
-   "id": "d80285d68258d415",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "cc8294d6969ec2ae": {
    "title": "Can Ethereum close above $1,551.76 with its daily trend still bearish? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EZVJGeVB1Tm5Pek9lNTh2U0NFYXJSVTdVU2dGRTlvTWtRVVoxbFppcjg3QXhkSjRha0M3eFZXN2hTWkIxZTktaDQyd0N3cUFnUjZFcWU3SXplZw?oc=5",
@@ -378,25 +268,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4a864bf73b5219d1": {
-   "title": "Pump.fun Price Prediction: PUMP Up 15.58% After $4.18M Short Wipeout - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDVpX1gwQlNDNmhtakpxY1AweTkyVVE5MmhLWEtBRFRWVHNqSUk2eW56bnk0MjFEeEdXMVpCWEVrTXUtTjU0Yy1Bd1dlN2JRdjQ3VlJfSUdQR0ZjY1RBVjFEbUpDZG03YTJfWl9PNTNHZ2pIdEpmcGh0amhZUnMyVlVoYjhCcE0?oc=5",
-   "summary": "Pump.fun Price Prediction: PUMP Up 15.58% After $4.18M Short Wipeout CoinGabbar",
-   "published": 1798115760,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798117869,
-   "id": "4a864bf73b5219d1",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1624,27 +1495,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "f32f412fb1a522f1": {
-   "title": "The Smarter Web Company buys 11.41 Bitcoin, lifting holdings to 2,120.72 BTC - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGNG5iY2VMZVU3Vmp6aFNVYnJ3eVJfUUNSbnAyTy11QldkRlFCdHV3NDhPUm9LR2R2YTNpQldxalVZdi1nb0lUV2RKV0tNRUdCNlU5MHRtNFM?oc=5",
-   "summary": "The Smarter Web Company buys 11.41 Bitcoin, lifting holdings to 2,120.72 BTC Cryptonews.net",
-   "published": 1798115715,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798123290,
-   "id": "f32f412fb1a522f1",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5bce8f0457085d96": {
    "title": "Sberbank Opens Bitcoin And Ether Trading In Banking App: how 16 outlets split - NewsCord",
@@ -10124,25 +9974,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "59e9cc7abbd02b6f": {
-   "title": "1 SOL to USDS - Solana to USDS Stablecoin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jUWJ0N3B5WUUzWngzUTU0ZWt0TkU2aXdtcURqcHl3THEtUG0zUHhqTGNQcXZ5SVJMSFRxZnJpRkpxVG9yXzVHYmRLUkc4TGZZblZLM29ZWklleFk?oc=5",
-   "summary": "1 SOL to USDS - Solana to USDS Stablecoin Live Exchange Rate Bleap",
-   "published": 1798115902,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798157467,
-   "id": "59e9cc7abbd02b6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "8f664af9460b57f7": {
    "title": "XRP price at Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVFvYW12SGxjQU5TdDN3WlpJUjdieVFTNnZBOWZ2cktBOGJhZk85WjlHV2F3LVUtMFllMjFpTEFwcExZNkZlYk81UXlXTkRVZW8zZHBmMGxvMjY0OW1lckVVLTdDbkY5N01wUzYxNkZ5S1Zmb09MRFpMbUxSRDNJUFhLRXY4ZmdJZ0pSWEtnMF9HWFI5ZEx6ZVZEVGdUWVowaDhJbS1SQzRZdkNMWHc?oc=5",
@@ -11616,27 +11447,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "61a2254a85bbfa4f": {
-   "title": "LINK Price Jumps 10.8% in a Week. Can It Break $8? - Bitcoinist.com",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96RUxHMC1JX1plM0o0T1RBa3BrS1pDSVVrM3Fmd0VpVWxod1VTMXFMU1NRSF92aXZMUEdWNmJHaGI4YVRtcGdUWFllUHdyTV9rSi1OcUdsTEE0eVNSV2dkM2dudDR0WEF1VnfSAW9BVV95cUxNYWpfd3U2LUxjOUdJNWc3bW1ldkNLa0JYSXhySjdtbzliUkY3VGljNEZJRGxEMVdJZzVqcWIyNENqeDVaeHpJWkNtVHcyTGlDOGY5bEtZbkFING1ITVdsaTUzZ0QwVnlRSEZvdUZPV28?oc=5",
-   "summary": "LINK Price Jumps 10.8% in a Week. Can It Break $8? Bitcoinist.com",
-   "published": 1798115777,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798165881,
-   "id": "61a2254a85bbfa4f",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "4f8db15bffeea997": {
    "title": "XRP Ledger vs Ethereum | Blockworks Intel - Blockworks",
@@ -21268,7 +21078,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c96832c513bf5bc8": {
    "title": "Convert 1 VND (Vietnamese Dong) to ADA (Cardano) - Bybit",
@@ -21491,7 +21301,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "a9779dad336d567d": {
    "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning - Yahoo Finance",
@@ -21980,7 +21790,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "c526a846e3e90b2d": {
    "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder - Yahoo Finance",
@@ -22593,7 +22403,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "201c4fd72bb068db": {
    "title": "Major Whale Is Converting Bitcoin Into Ethereum in $337 Million Portfolio Rotation - Kriptofoni",
@@ -22973,7 +22783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "76d11e5f7d07d2f3": {
    "title": "Pyth Network PYTH - Blockworks",
@@ -23365,7 +23175,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "f018edab5ab184f0": {
    "title": "1 ADA to HYPE - Cardano to Hyperliquid Live Exchange Rate - Bleap",
@@ -23403,7 +23213,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "d0ebf004360570f0": {
    "title": "Gold fluctuates as traders weigh Fed rate outlook - KLSE Screener",
@@ -25028,7 +24838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3d67796b00a1d97e": {
    "title": "Ripple’s New US Patent Application Details XRP’s Role in Cross-Border Payments - Cryptonews.net",
@@ -25408,7 +25218,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d892c0e5efe769d8": {
    "title": "Chainlink price on 25 Dec at 4:15 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -25465,7 +25275,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "181c63301a4bae26": {
    "title": "Emmer Plans to Reintroduce Blockchain Bill in Next Congress - TOKENPOST",
@@ -25771,7 +25581,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "c845b10202c20fe6": {
    "title": "EU Digital ID Wallet Deadline Passes With Zero Certified Wallets - Cryptonews.net",
@@ -26253,7 +26063,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4ed3238d85f6ebc2": {
    "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool",
@@ -28011,7 +27821,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "86e2152c1a51a796": {
    "title": "News Story of the Year 2026: Quantum 'War Mode' and Record $6.3B Heist - Bitcoin News",
@@ -30800,7 +30610,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "28dc4c26c94f7de7": {
    "title": "TrustlessState sees AI regulation drawing open-... - Pluang",
@@ -32490,7 +32300,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a45ca20a80a1c77c": {
    "title": "Argentina Expands Crypto Tax Reporting Scope Starting in 2027 - TradingView",
@@ -33185,7 +32995,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c59d27914fc265b1": {
    "title": "Gram (prev. Toncoin) Price Today | Live GRAM to USD Price, Chart & Market Data - Binance",
@@ -38175,7 +37985,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "0399b22bf2ab6adf": {
    "title": "$604K in Coinbase Attacker-Linked USDC Sent to Bybit; Teams Work to Freeze Funds - Koin Bülteni",
@@ -39961,7 +39771,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "50dab956ee888471": {
    "title": "How Much Dogecoin Would You Need to Retire in 2030? - CryptoRank",
@@ -40752,7 +40562,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e57b81ce2afd806e": {
    "title": "Crypto summary for December 25: a day in the green, Pump.fun +3% - Bit2Me News",
@@ -40783,6 +40593,138 @@
    "score": 0.0,
    "words": [],
    "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09854c2506eeb3a4": {
+   "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+   "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+   "summary": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
+   "published": 1798288500,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798288738,
+   "id": "09854c2506eeb3a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a5bece38dcd9302": {
+   "title": "Lido Operator Shuts Down 1,164 Ethereum Validators Following Security Breach - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNm5ONWdNcmI3WUlyY01xaENzb3NYN3g2UDJLbXFXMkJvRnVIVk94Q3dMRlNzbDJsNVdUTm1TeGhHZzZRc1ZfNnZBWFQyZ1hxdTV4MWY0XzQ0anlCYXBHZDZSN2Ezd2N1NV9nQkJKNUg2ZEJLNmF3Wm15dlk1cXgxU2F1el94eFJtTl9qMER0Tk01VXg0NGpZcmFPT2RtOXlT?oc=5",
+   "summary": "Lido Operator Shuts Down 1,164 Ethereum Validators Following Security Breach ForkLog",
+   "published": 1798286663,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798288738,
+   "id": "7a5bece38dcd9302",
+   "score": -0.918,
+   "words": [
+    "breach",
+    "down"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25b933f9a361412f": {
+   "title": "Solana’s tokenized Treasury market reached $1.5... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGZidk9hVE8zcmlxREUyNnljMWdSTndRaU9CQUJfSm9DMS1lWkJLUE9fTE40V0tmSm1VMVM0S3ZiT1hBTnVEODMwQzNSMEo4XzRYUW8zVkhzRl9MVjRkOUJXS1BENnMwcExLNjBfMUU4MWp4emg4Y0ZDQnZWYjlSeDJlOGtoTExXaVE?oc=5",
+   "summary": "Solana’s tokenized Treasury market reached $1.5... Pluang",
+   "published": 1798288210,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798288738,
+   "id": "25b933f9a361412f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b93dd7c00ba0d6d": {
+   "title": "XRP price: EscrowBurn Proposal Targets Ripple Holdings - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOF9XakZLUFBOUFVZaUhXS2JNMVFONDhzOVhSYnV0ZEJMdEc5cTdRNXJfZDVUaXhMSWVHVDhhUk1XVXdfeHh6SGE0ZG5FbjZlQjZsbzRGYVNkTE5yZmtCcmRRbk55dTRLR3lJSVZ3bUpyeUpOSnEwVUNsZjlWWVdYMWktUGhQWWVMdTVBZVZ4VWxzbUpQOTRTM3lERHRSWk9fR1JFcXN2Yy1OTGoxZXM5U0oyMlpyQQ?oc=5",
+   "summary": "XRP price: EscrowBurn Proposal Targets Ripple Holdings AD HOC NEWS",
+   "published": 1798286562,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798288738,
+   "id": "7b93dd7c00ba0d6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2051bb8f73f2bc0a": {
+   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ekJ6UlFKU2poaFhIS1oyakluWndNWG5jRS1WTGJQakJONXR0eUIwMmlzTFNmWFVjdW5JSzZiMFpMLVVtSzBHQ0VQUnR1WXRIcmtGdWtn?oc=5",
+   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798208280,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798288738,
+   "id": "2051bb8f73f2bc0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "e48051ff861a5ed8": {
+   "title": "Convert 1 GBP (GBP) to BNB (Binance Coin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRaFdObjdkODVhV1JEcUsweVBVaTQ5bjhnWElIWWdjd1VjUVliNnJWV0ZqRUJrM3hBY1JTRVdmc1dvaXktZFRad2ZaSndaRU9tZGJ4MEZRdDNYQQ?oc=5",
+   "summary": "Convert 1 GBP (GBP) to BNB (Binance Coin) Bybit",
+   "published": 1798243200,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798288738,
+   "id": "e48051ff861a5ed8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2ceb7dbea67a83a4": {
+   "title": "Chainlink (LINK) Price Prediction 2027,2028 – 2030: Will LINK Price Reach $100? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sUHhJNVRNT20tQnFZZXE1TGZpd2lybVBqQm5xZHpaWHIzdHB1THlaOHhzOHJkT2piQTFLNmRDcFRKdGZ5YndVNnhFM0hNMHpFcVhacnpXX2gteWlaRmJtZUZ4WlMzbXE4ZDl5azFXU2haWDlw0gF6QVVfeXFMTllBUVRYSklBOUtPZmo3blVyTUdMQXJnMjd0Y1k5cUhKMWdoeGVRTldIOGJwRk9LWldGVlhPMFFKZU9RT2ZWNmVXRk9RWTdWNVV6RFNmOUpFNW5CT0NHV2RWMGl6M3MtOV8zOXV6TXNoUmplT3JwVnJlR3c?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction 2027,2028 – 2030: Will LINK Price Reach $100? Coinpedia",
+   "published": 1798263488,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798288738,
+   "id": "2ceb7dbea67a83a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
    "macro": false,
    "crypto": true,
    "big": false,
