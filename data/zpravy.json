@@ -1,45 +1,5 @@
 {
  "articles": {
-  "54c802ec0ab79538": {
-   "title": "US Says China Trade Truce Extended to July 10, 2027",
-   "link": "https://thedefiant.io/frontier/regulation/us-says-china-trade-truce-extended-to-july-10-2027",
-   "summary": "The six-month extension puts off a January tariff deadline. A US official told Reuters the administration expects Chinese critical minerals to keep flowing.",
-   "published": 1798083672,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798084279,
-   "id": "54c802ec0ab79538",
-   "score": -0.197,
-   "words": [
-    "tariff"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f3b3c42067d99aa3": {
-   "title": "21Shares to Shut Down Dogecoin, Sui and Hyperliquid ETFs in January 2027 - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlo5ODkzenRRNmtYUl9RTWNxRjBWVEduV2FZVU5jN29PNTRnMWJZd1NKTVVMbGsxUHktdG93Y2NWZ19XVkJWTk12eXk1d3dHeHlwU0RUXzI4QlA4eUd4ZW1wZmw5MlNRNmczbUI3UjRsUlZtZWo3YTBMUVRWb3NYa3lfTXRjU25mWTZ0N2dGUU8zMTdNRW12Ql9EOWI3cGJ0TXpCWXUybkVIREpodGt5Tw?oc=5",
-   "summary": "21Shares to Shut Down Dogecoin, Sui and Hyperliquid ETFs in January 2027 CryptoRank",
-   "published": 1798084100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798084892,
-   "id": "f3b3c42067d99aa3",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "03b48a3dcf82bd4a": {
    "title": "What $1,000 in Bitcoin, Ethereum, XRP or Dogecoin 5 Years Ago Is Worth Now - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLVlWU191bnRiU2VYV2QtVEppTkhfblVtSWJpQ3dSOVRudk9qWWFXd2tpUlhDMHlzN3hPclFOOXl1akNfRmpibjA4NEp0MEtmWFdLLTh1QXY5azhOSUFfTGlUWGtBM0xWcEg3Yi1xS0llWW1mRnctbGNYTzZHVm8yXzM5YW01TVVaTUxVLWlBWVk4N1pSTkVRZHVhRWlaT1JPZzNwN0UtVmJ3Z0hDakVMNVB6WTJFQVUxTmZISFozUFMxLURMN1VTSA?oc=5",
@@ -56,48 +16,6 @@
     "ETH",
     "XRP",
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c7035e50ec419095": {
-   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle for a decisive move - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVE94em1ZWVNkcHJ2QmpWZVdvTGJoZVJGRkJlb2htVXZVR3RlV0p4OXdXYTNfYjVTSTFtLW51SDNzM0tsVUNQTGhON3VKcGsxV2hyUE14aDU0TURWS0FXM2tiQzkwTUtTMzZqSktWSU95Zk16SVBhaERZZFFPeEJyWnFRdjRUbHFUNklkYi15SVpVTFV3cW14YnVubWl1VElSeXJZZDRJOEpRZjc2Nl9rVkl3VjhQZVBjZ0w3ZnNlNXZaN0NIc1p2NXFvaUdydHlRZUY0RWVEUGJBQQ?oc=5",
-   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle for a decisive move FXStreet",
-   "published": 1798083774,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798084892,
-   "id": "c7035e50ec419095",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "3ffeff255a40d41c": {
-   "title": "Top Altcoins Price Outlook: Ripple, Cardano, and Solana struggle to establish a clear direction - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMVh2OEdxWnRBSVRrTnZiUnl2T2VtdXRsZmtQY0hUdlFPbmFtNm9OZkdPTEFZWFZ4SWhzSTlLY1ZyRllqbDF6ME1UM3M3aGtpTnVFczZDWTZuYm9heFA5ZlRncmo0T2VGQm1TbTJtTVRnMVhCd1NaR2JOTVZuN3M5cjBJYV9GUFIxM004dkp2a2NWMlAxbzVqRHhjMzg3a0p2aXQ3M1ZOT2haal81NVZZcTYtc3hJNEx2OEg2dVdDc3NNeVFQNENnTmJsZUNHZk8wQTdMSUplUDU3cjhoaXBhUGpfdw?oc=5",
-   "summary": "Top Altcoins Price Outlook: Ripple, Cardano, and Solana struggle to establish a clear direction www.tmgm.com",
-   "published": 1798084052,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798084892,
-   "id": "3ffeff255a40d41c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -29324,7 +29242,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ac9a4ec91343e318": {
    "title": "Cardano price: Revised Mithril proposal enters Cardano voting - AD HOC NEWS",
@@ -31890,7 +31808,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "677c5c637e983713": {
    "title": "Naira Appreciates to N1,397/$1 in Christmas Eve Trading - Business Post Nigeria",
@@ -35275,7 +35193,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d6b3c80a5c1c78ed": {
    "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - www.stonex.com",
@@ -36985,7 +36903,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ae340b801bef3d9a": {
    "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders? - Cryptonews.net",
@@ -37456,7 +37374,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "df52017608b28938": {
    "title": "Can Chainlink reclaim $7.84 as short-term momentum fades? - Cryptonews.net",
@@ -38961,7 +38879,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "85febc83fb83c475": {
    "title": "Prediction: What Would It Take for Chainlink to Reach $100 or Solana $1,000? - 24/7 Wall St.",
@@ -42682,7 +42600,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a45ca20a80a1c77c": {
    "title": "Argentina Expands Crypto Tax Reporting Scope Starting in 2027 - TradingView",
@@ -42760,7 +42678,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c5ca4d4e59d34a7a": {
    "title": "Chainlink price on 25 Dec at 10:45 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -43301,6 +43219,132 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e783a28d6206efa": {
+   "title": "Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV18xaG1YNUhnOEU0dUJQWlVWR3lqOUJDUGpUbl83dVFhZ2JFT1czOHVSYlZPQ0ZDalpIeUdrSmpsdVd3TjQ0bElvRjRreG9ndXZyWm54NV93M1B2VWJUU0ozNll2UWQtQ3d6U2E0UHVzRTlUS0ZzOGRrLW90cnJ3VnRNLVk4MUc2WGd5QUlhcVpRbTV2YzdrczhBR1VFclpCMFJfNFZB?oc=5",
+   "summary": "Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ TradingView",
+   "published": 1798255277,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798257065,
+   "id": "4e783a28d6206efa",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "434b9ec4cc98f109": {
+   "title": "Why Ethereum Could be Gaining Relative Ground on Bitcoin - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQXdDRHoxY09CV1FCMm4weGd5OHFZelM2UHUwcDVSY0JoaDF3YWxjUW4wQTZBTW1ZNWlTdlJPeGJOeTNyNEgxeFBzdFp0STFrZDhoajc0TFVRdHJMZEhPX1NSbU5kWTE0QWZ6YlU5VTg2bUJWbkFFZHVpLVhLVzd3TnJR?oc=5",
+   "summary": "Why Ethereum Could be Gaining Relative Ground on Bitcoin BeInCrypto",
+   "published": 1798197591,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798257065,
+   "id": "434b9ec4cc98f109",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13474eec1030d57b": {
+   "title": "Hyperliquid HYPE - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZWU8tQjd5X1lFR0d4N1pwYTk5MUVMUFFNYmdxbTlyZVN6UWZ6NTgxNTN3U20zRUh2VkhoYVNtdzJUc0JKU0lfQXJPM3FvcDJWdGYzbWNNNko1Rll3THJBcXJtTFlmekE?oc=5",
+   "summary": "Hyperliquid HYPE Blockworks",
+   "published": 1798247637,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798257065,
+   "id": "13474eec1030d57b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3cb67f06f3137861": {
+   "title": "GraniteShares 2X Long INTC ETF Tokenized bStocks Price (INTWB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlhmckk5Q3hmY3FfekFVbDQ1aXA2MjRhZWZDWXFrWWgtbm5ObVlpdWg0ODJRSmxKVS02OV9obDQ3eGo2cTRLSk9GZm9scldiNVpWempwTzZLemwzZDJMVWotQjFyLUxXdzlFWEV6OEJNcHd2ODRlZE5FTW1iTHJpdThfYzBMU2lG?oc=5",
+   "summary": "GraniteShares 2X Long INTC ETF Tokenized bStocks Price (INTWB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798218848,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798257065,
+   "id": "3cb67f06f3137861",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c59d27914fc265b1": {
+   "title": "Gram (prev. Toncoin) Price Today | Live GRAM to USD Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96ZVRUdEVLUEV0RFNVYXJ6T2lXSV9NMGVrYW5INEg1My1KdHRwRUF3ZDRNZEo0VXBDVWRjc0paM3dwWW95QnlOWHduMkRQS3ptRVE?oc=5",
+   "summary": "Gram (prev. Toncoin) Price Today | Live GRAM to USD Price, Chart & Market Data Binance",
+   "published": 1798218459,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798257065,
+   "id": "c59d27914fc265b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "45300e14aa8aeee9": {
+   "title": "SanDisk Tokenized bStocks Price (SNDKB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01cXMtV3ZybU4xVUtwR29DY19HNFRocHVYUVFfUGJJNE80YjhWUnJmWGRqeVk1aTk4M2lMS05aWDNkVjNhV0dDYlJtUnFiM1I1UkxnWmVyV1VvQjM5a0RjalVUSjNjb0c5MFE?oc=5",
+   "summary": "SanDisk Tokenized bStocks Price (SNDKB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798199386,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798257065,
+   "id": "45300e14aa8aeee9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "81e45b66e476e81a": {
+   "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TalkMarkets - Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uLUdNMlVSMmlKZzNDN0E0bUJmd3k4RXNlU0p4eFcyVEYtdDZIZzNuRk56aHVlUzVJY05B?oc=5",
+   "summary": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TalkMarkets Howl.link",
+   "published": 1798246800,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798257065,
+   "id": "81e45b66e476e81a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
