@@ -16,15 +16,15 @@
    "risk_usd": 9.89,
    "notional": 891.35,
    "entry_ts": 1798254000,
-   "checked": 1798279296,
+   "checked": 1798279864,
    "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,18 (28 zpráv za 24 h); trend: cena 1 572 $ pod 50h průměrem 1 582 $; RSI 14: 40",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.94,
-   "last_price": 1560.23,
+   "unrealized": 5.38,
+   "last_price": 1561.22,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -62,25 +62,25 @@
    "coin": "BTC",
    "direction": "short",
    "entry": 49382,
-   "sl": 49855.36101625192,
+   "sl": 49382,
    "sl_initial": 49855.36101625192,
    "tp1": 48671.95847562213,
    "tp2": 48435.27796749617,
    "tp": 48435.27796749617,
    "qty": 0.01812915889747118,
-   "qty_open": 0.01812915889747118,
+   "qty_open": 0.00906457944873559,
    "risk_usd": 9.84,
    "notional": 895.25,
    "entry_ts": 1798257065,
-   "checked": 1798279296,
+   "checked": 1798279864,
    "reason": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,01 (72 zpráv za 24 h); trend: cena 49 382 $ pod 50h průměrem 49 727 $; RSI 14: 40",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 8.64,
-   "last_price": 48870.5,
+   "tp1_hit": true,
+   "partial_pnl": 6.44,
+   "unrealized": 10.51,
+   "last_price": 48829.0,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -91,8 +91,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: Fed rate",
    "news_title": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News",
-   "fees": 0.447627,
-   "slippage": 0.179051,
+   "fees": 0.668222,
+   "slippage": 0.267289,
    "funding": 0.009111,
    "funding_ts": 1798272000,
    "trailing": false,
@@ -111,7 +111,8 @@
      "why": "trh na zprávu nereagoval"
     }
    },
-   "base_risk_usd": 9.84
+   "base_risk_usd": 9.84,
+   "tp1_ts": 1798279620
   }
  ],
  "closed": [
@@ -9846,14 +9847,14 @@
   ],
   [
    1798276269,
-   2037.31
+   2038.62
   ]
  ],
  "next_id": 124,
  "streak_reset": 1798138020,
  "pause_until": 1798224420,
  "equity_last": [
-  1798279296,
-  2037.31
+  1798279864,
+  2038.62
  ]
 }
