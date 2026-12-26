@@ -23746,10 +23746,14 @@
     "notional_after": 3816.51
    },
    "id": "388",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1798272092
+   "checked_ts": 1798272092,
+   "invalid_reason": "RSI 28 je přeprodané",
+   "closed_ts": 1798272668,
+   "tracked": true,
+   "trade_id": 380
   }
  }
 }
