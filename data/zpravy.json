@@ -1,62 +1,5 @@
 {
  "articles": {
-  "34de17680e58b8c0": {
-   "title": "US Treasury finalizes rules for state oversight of stablecoins",
-   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
-   "published": 1798109782,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798110099,
-   "id": "34de17680e58b8c0",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a1d109da06b4755f": {
-   "title": "2 tax moves that millions of retirees still need to make before the Dec. 31 deadline",
-   "link": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-   "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitable donations",
-   "published": 1798110000,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798110632,
-   "id": "a1d109da06b4755f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c80323c848c7f7ef": {
-   "title": "Is Bitcoin gearing up for a comeback above $50,000? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQajRaWDlFTjJ2Q00yQ3ZUV1N1bFlwODdKNVJTVTJpMUdUcXVuM2Y2VlRMS2NYTWtKUGdGbUdvSmdCLWlsNHluZUpvM0owVDRqQVlZN0RwSi1mcWgxY3Z0WTgzZTVvTWJuc29FTGxBb0pqZDFDejhaYlV5c1BBNWtUUlN2SDBwQU1MaktDanZnR200TnF2N2xtd3FUNWd4UXdWbG15Mk1DZGhiUTBtVnZmeEREQ1ZUeFl0QTZWN3YzLXU0R1hGZEJkQXA2MmtRQl9XckZUaTJ3?oc=5",
-   "summary": "Is Bitcoin gearing up for a comeback above $50,000? FXStreet",
-   "published": 1798109631,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798110632,
-   "id": "c80323c848c7f7ef",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a7fc172b908f319c": {
    "title": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZElPOHpaRUlXYjFxVjdQYk9UWE1Rc09taFZDd1Uta0VuLURKdHlmaktFb0JmV2p6dUktTjFjVzUwd0N4SG56c296RnNTNGFYZkxlRTk5dTMxRFRueTR4Q0tEaVNoQ1VvdjVxMktvWS1VcktVckduQjdLaTQwQzBhbVYwMUJZUFdnLUJmQUNwYWQ2bXJjT2tBcm5DZmd6TV9WSGI2YVE1OVVOZ0d3SkNJdl9kR2xmRUo5bXk0?oc=5",
@@ -68,27 +11,6 @@
    "id": "a7fc172b908f319c",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d77a4e418f8b9c7c": {
-   "title": "Jake Paul Sold Bitcoin at $82,000 During the Crypto Selloff. Here’s What to Know. - Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDZrWExFN2E1ci1LaXJnQzZtS2RQWGdqU0hmNVNDQVdTQ1ZnRlNPUk9OTlkzdDFRSUZ3TGFWYlhOUk02R05GMDNnV1BMdERzWW9vdmw1a1F1SWR0bHAzM3J1Q3psZkMzR1FFSWhlTkZtVGhHWFpQb2ljRWNQZV9EM1k1N3EtOHdrcmZmQnBJTXZ1S1VmWlE5dEJOaGR2aWhKNVBMbS1nMnFpNFRMUm0xTHFVR2J0RmpkT1BDX1ln?oc=5",
-   "summary": "Jake Paul Sold Bitcoin at $82,000 During the Crypto Selloff. Here’s What to Know. Barchart.com",
-   "published": 1798109555,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798110632,
-   "id": "d77a4e418f8b9c7c",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
    "coins": [
     "BTC"
    ],
@@ -116,91 +38,6 @@
    "big": false,
    "cluster_size": 34
   },
-  "4bb00f81080c03fa": {
-   "title": "Can You Buy Remittix on Coinbase or Binance Right Now? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaWczQ2pqbXBwdjVULXMtbGU2UFplM0U0bzdvTmc4ZUgzLWxRcDdUVndJZjVrcHVQZWhGSHFZZFQ2YUJ2VlpFa1ppaXVMZW5BcXpWMF93LXBjbmpBd0IwV1dYTjkxNUpDVGlkb1dyT2o5ZmduN1NXLTZxYjZHUHFTVWc2dw?oc=5",
-   "summary": "Can You Buy Remittix on Coinbase or Binance Right Now? CoinGabbar",
-   "published": 1798110000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798110632,
-   "id": "4bb00f81080c03fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "630046f77c5f6216": {
-   "title": "Chip Stocks and TradFi Perps Just Passed Altcoins on Exchanges - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJanl2d0ZycDFjX1NOWVdXeVU3bnBoRV9IVXNFc08yT3gwUjdmRWpCLXRNd3d2M1A2ZFlFeGR3UTBDTFVFd0d1TC1BUEtZZENid2ZNM0lwWHlvQmFSZ2NvNnNLdTA5XzQ0Zk8zNEhadw?oc=5",
-   "summary": "Chip Stocks and TradFi Perps Just Passed Altcoins on Exchanges DailyCoin",
-   "published": 1798110000,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798110632,
-   "id": "630046f77c5f6216",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ef3da3f4a6da7382": {
-   "title": "Interview With Chainalysis: On-Chain Crime Is Becoming More Professional, and Attackers Are Adopting AI Faster - Substack",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5naVZsdVRhdW9BVy1nRHJLTlRueFpDckdDRzg2ajVYamk1MFJfUEx3NHgzdHp2VENxZUpxaE9EZXgzZDNOc0ZQMnlyTTg5cVAteWRrNlNCQ0RLeVdoVGRzZFkwMzJxcEE3WVh3czloZ2dYN3J0?oc=5",
-   "summary": "Interview With Chainalysis: On-Chain Crime Is Becoming More Professional, and Attackers Are Adopting AI Faster Substack",
-   "published": 1798109833,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798110632,
-   "id": "ef3da3f4a6da7382",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b45a209ef25491fa": {
-   "title": "Top CD rates today, Dec. 24, 2026: Lock in up to up to 5.15% - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JX3JqeG4tYUU4cGUxNFRVd1NYelBDSEkwbkxETG43MmJFYmRtTXZpVUhzX09fVjR3RkNDbDlGZ2ZfV29ZeUlnTjR4QWpFcVFieVhReG1KRDdwdw?oc=5",
-   "summary": "Top CD rates today, Dec. 24, 2026: Lock in up to up to 5.15% Fortune",
-   "published": 1798110060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798110632,
-   "id": "b45a209ef25491fa",
-   "score": 0.422,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d0b6c695be239451": {
-   "title": "Trendy na CoinGecko: Bitcoin (BTC), Venice Token (VVV), Zcash (ZEC), Official Trump (TRUMP), Starknet (STRK), Ethereum (ETH), Pump.fun (PUMP)",
-   "link": "https://www.coingecko.com/en/highlights/trending-crypto",
-   "summary": "Nejhledanější mince za posledních 24 h (bez sentimentu).",
-   "published": 1798110000,
-   "source": "CoinGecko trending",
-   "kind": "trend",
-   "first_seen": 1798110632,
-   "id": "d0b6c695be239451",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "big": false
-  },
   "2395f1777a1d1bdf": {
    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
@@ -217,28 +54,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "227fb20f2c49df68": {
-   "title": "Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWmhGWHVueXd2SDlBVTFLbDhnak1zeDVERXdRUHpfYUk2d0liWWpQTjRUU3gtbHBYVVJibzFHNVZkbTRBQkkweFU0OUtHNW1SMGdsVnpfYmt6cFFJQVUyenRCSXVSTFJicUxIOWNFNGJVX01VWlNfb0VhTmtxWXZFZ0o1YkVBT3BENXgxTGNpNWUycXNJRWcxTTZwUW4zcUY0VmRn0gGoAUFVX3lxTE9HTVJGbVdkbG5BLXpfMF9SMWRNQ3Z0dnFDdldwNnV4d3N2LWdjSU9SUzFaUTdlbEVxT2tJRW5OS00xa05FQ3BwUnZFWlhZZENlcC1PWHppUmJLUGFnSFd3MnFvN3NZVi1aZU0zZVcxYV9TYlVGcnpmN1lsTzlFdHFfMnRnWWdkNFo0X1g5cDRmN2Nad2I0S2R0LUdTc2c2Ym1CQm01U2l2Wg?oc=5",
-   "summary": "Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App Coinpedia",
-   "published": 1798109942,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798111271,
-   "id": "227fb20f2c49df68",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "eba6dd070419bacb": {
    "title": "Fed’s rate pivot and quantum upgrade could drive Bitcoin rebound by 2027, says T. Rowe Price - Cryptonews.net",
@@ -559,46 +374,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3ff87f49250fe29e": {
-   "title": "Ethereum: BitMine brings together Coinbase, Kraken and BNY to address quantum risk - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbnFRNkhWc3B0Q2FfSFZYVzE5TktMOEZtTjRCcDktdjZuY0JHNW10T1AyOGNBcTRRZDdyOG92eDgtQ2RsN0ZRQjJ2N2FZVUxuOUJ3dGQ3MF9ubWNZa05QZjh6ajNXTEJQcW00NVNUWWhJU191a1VqZUp4TlN4Tm93dUFUeVhsT3hNajM3SjB1cVltT0xaZ0RPakdVMzdBOGxTdmJEQ1JtRkt3ZDNiUFJNLWp0bnc3NV92bHZCaE9ta01LYllLRTI0cFdfV1ZVY2V0clAydg?oc=5",
-   "summary": "Ethereum: BitMine brings together Coinbase, Kraken and BNY to address quantum risk WEEX",
-   "published": 1798109595,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798112464,
-   "id": "3ff87f49250fe29e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5b04d0e3d4fe77ab": {
-   "title": "What Is Zilliqa Institutional Layer? The Future of ZIL on Ethereum - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS3JPc0xCejVzSV9jbnVlNzNJU2pNa214eWxKRmhuSHNHNzVOVGF1X1U3Nkw2Tms0ZGhPajhmQVRadlhMelVCRm0yZGJYejJKSFByRWdHSzRaZUR6U0kyTGZTMUZrUVNueE80X1JwOC1KLUI0bW5KTTBRSzNWQldVZHFHOW96em90UktiSVJpU0Z1V3RPTUkySFl3YnZpWW5lUHBoUUVhNTJMY2dwb0RtSnVJMExnakRoZGl0VzNUVms?oc=5",
-   "summary": "What Is Zilliqa Institutional Layer? The Future of ZIL on Ethereum WEEX",
-   "published": 1798109595,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798112464,
-   "id": "5b04d0e3d4fe77ab",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b09ea43ba67e548f": {
    "title": "US Treasury Finalizes State Stablecoin Oversight Standards, Grants Existing Issuers Up to 12 Months of Relief - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0S09hUmV3aTVmUVdhc0t6bm1GOEFiUTB3LVAtYl9uRC16MWEwbDRjTDByUGpLZXRGa29KSTZPNmhyV3FLSDMweTkwWE43UWZjVTlUeA?oc=5",
@@ -760,25 +535,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "62972d47910718b4": {
-   "title": "Does Donald Trump Actually Support XRP? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeVY5NDlTcXNZbklMaWVjM05DLXFXTGRFZEZHa0ZfQWQzbFptLUNqNGN4X29CVVkyRy1NMjJTcmxLXzV1aU9UNmZhVFh0NWdxMEtYT0E4VkZWS0JxSDZoSml3WUJCeDlrblV1WWlGLV90UXBLX1ZCdVZlZWk0ZVhrd3FDbExKRlhmOXlseUFwamZQQlRPR2FDcV9jeXJ3bzFMbnQzakZYblpLdlh1b3VQc3o4WmRBXzFiczdIeEJoRQ?oc=5",
-   "summary": "Does Donald Trump Actually Support XRP? The Globe and Mail",
-   "published": 1798109950,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798113060,
-   "id": "62972d47910718b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -12051,28 +11807,6 @@
    "big": true,
    "cluster_size": 6
   },
-  "096a9568f5118009": {
-   "title": "Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT2dLYmtMdEphYmpCWFpGWG5nWndwa3o0V3h3TnR1Z3ZURWF0RTdVNEY0Mk9ORnE3b2o5bmxVcXBYWkl2anBiUmRmUi01SUlwWDN6NE1ZNkxqOVMzal9qWFZBdlN5Y1hGcVlwSmdCUXhHU0dhZ20xWlVPNWVtLWQ1NnlQLVd5MDZzT3llMlkzNzBpWGhLekhURTBCVVdGV2d5N3g3MEN2enAwa3FvSU9EUlVIVXdlUGpXa2FFSXRCRjQtWWdNbWxCS2JCdER0RXM?oc=5",
-   "summary": "Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App TradingView",
-   "published": 1798109863,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798153870,
-   "id": "096a9568f5118009",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "26ecf23d0792ba46": {
    "title": "XRP price at Dec 24, 2026 at 7pm EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFZtOG52TjNIdmxhQUdaN3c2TW5QOGlTV2JrLTVSRkxsNTM3Smp1ZVVPc3M2cF9EcEU5OElWdUNPR2ZYZlpUUFpqaTBQVW04eENkQmh5dURVZHNVUkpKMWw0QWFHUFpQVmJCQzZIZHBqWVd5UXBHU0h4Vm14UzFLbWVfa29TWWtpdzVJdFE4QzhfWHlnNWZodXp3a0ZCdDZjQ2NjbFNaWjB2TEpwN3c?oc=5",
@@ -12574,26 +12308,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "c856e6e7b3197dca": {
-   "title": "Solana or Avalanche: Which Has the More Realistic Road Back to $100? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcnRmaHkwWlE3ZUl3bDNMd3BNWTU0MUtwSG9kWE5xT1hwM1BpZndSN3I1emNlNjN2Y1A0Ty1LZDBfTHhmNWV5clBuaDl6YWQ2TFVFQmc1MUF0aEk1OE5JZzVhWUNWX0dWM3B3ejVOVHFSanlpWHFDVXc2V1h0NWowSmNVR1RKamVrQmxoVXRNbl82ZE9ody1jM0s1UVIwVnF1emxoTnRqeElZTWlMeDQtU1lLMk1EYlZlbWpEY1U3X3dydmJEMjM4QmduRFVmbTcyWUd2MmNISkJPTTBWLUYtdW9tOA?oc=5",
-   "summary": "Solana or Avalanche: Which Has the More Realistic Road Back to $100? The Globe and Mail",
-   "published": 1798109816,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798156918,
-   "id": "c856e6e7b3197dca",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9600a3622dd0366f": {
    "title": "Gunzilla Games Halts All Services After Hack, Pauses GUNZ Blockchain - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51YWJ1dWh4bTZ0YjV4QWROUGMwMUVIU1BxZTIyMm9TanlRV2QtMnZ4bW1NbVdJWkUzRlZhWGw0QnFFTFJnMTV4bHMtRUxDeVFpeVJxVA?oc=5",
@@ -12776,25 +12490,6 @@
    "coins": [
     "BTC",
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ec06762dfb3e261f": {
-   "title": "Ethereum Attester Slashing: How Will Prysm v7.5.0 Change Things? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYkVvLWFyQjg4c3VDX1EzVlo0UnROeUNtVnZCQWxOTEozbTFKX29YMUR4a0x6dTR4azFKZDRrMm83d0NPcF9lckRUNDJuQlcwZ2pMbFJpcmh5NVRpTXpGZ1IzUi13S2J3czNuNUVnVnV4YXNhWF9sbWlRdWU1U012dkVR?oc=5",
-   "summary": "Ethereum Attester Slashing: How Will Prysm v7.5.0 Change Things? CoinGabbar",
-   "published": 1798110000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798158686,
-   "id": "ec06762dfb3e261f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -21125,7 +20820,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "08049a2d95624f0b": {
    "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Globe and Mail",
@@ -29496,7 +29191,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7b9fa9a450c08fdb": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -41633,6 +41328,69 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "a344df694ec742f2": {
+   "title": "Bitcoin Hashrate Falls Below 1 ZH/s, Down 14% From Peak - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjMC00NTQ2U3BiSGJQVEtNbHAzMUlqd2w3UGozOXJvRlJpem82aXczQk5rWFZaVWtWcHBQMG5vY0VNUTZVdzlOcTBESDlTa2VzaEt1RVhVUm8zNG9ZR09Ucng4TkVQTVkzTC1JZzk3SVVjMzJzWnc?oc=5",
+   "summary": "Bitcoin Hashrate Falls Below 1 ZH/s, Down 14% From Peak BigGo Finance",
+   "published": 1798279500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798282902,
+   "id": "a344df694ec742f2",
+   "score": -0.678,
+   "words": [
+    "down",
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "543db7e591411493": {
+   "title": "Tangem Completes Ethereum Transaction Under Post-Quantum Security Setup - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3UF9Pa2lRMFFlRVlRa1Y4QzNTRDZOaEktenJtN3JrQ2JEYTNlTThYZkxrUWRleDV2UndmRHQzNU1fX0xTM1Vpbkw4RFQ0VWN1Z1RLVw?oc=5",
+   "summary": "Tangem Completes Ethereum Transaction Under Post-Quantum Security Setup bloomingbit",
+   "published": 1798282567,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798282902,
+   "id": "543db7e591411493",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "28f411448c1b658f": {
+   "title": "Crypto: Zcash Crushes XRP and Solana in ETF Inflows - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVNEVGp1QVdDWFVzZlJjaDJ1ek8xZ0FGQU5JZjFPbFRYVkY5M2lRZV8tWW1MbnpTdGZmV21uZVZ5a3Q4X2NpRllHVkw2R3ktUno5ZmNCSElQOXRfYmdwZndlMFNfVEU3N0I3R2dLN2UzNDd6S0lLdVJWbDJXSTdCZmN6enl2V1RIaWc?oc=5",
+   "summary": "Crypto: Zcash Crushes XRP and Solana in ETF Inflows Cointribune",
+   "published": 1798281293,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798282902,
+   "id": "28f411448c1b658f",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }

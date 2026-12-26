@@ -5,16 +5,25 @@
    "direction": "short",
    "since": 1798274474,
    "until": 1798281674,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
    "since": 1798273217,
    "until": 1798280417,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [
+    [
+     "papir",
+     124
+    ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-long": {
    "coin": "ADA",
@@ -156,8 +165,10 @@
    "direction": "short",
    "since": 1798282263,
    "until": 1798289463,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798282800,
+   "confirm_price": 5.745
   },
   "XRP-short": {
    "coin": "XRP",

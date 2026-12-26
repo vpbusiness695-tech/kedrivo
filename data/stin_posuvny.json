@@ -16,15 +16,15 @@
    "risk_usd": 9.89,
    "notional": 891.35,
    "entry_ts": 1798254000,
-   "checked": 1798282263,
+   "checked": 1798282902,
    "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,18 (28 zpráv za 24 h); trend: cena 1 572 $ pod 50h průměrem 1 582 $; RSI 14: 40",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.97,
-   "last_price": 1572.42,
+   "unrealized": -2.4,
+   "last_price": 1574.94,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,6 +57,63 @@
    },
    "base_risk_usd": 19.78,
    "orig": "papir:122"
+  },
+  {
+   "id": 224,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 49340,
+   "sl": 49763.77454205023,
+   "sl_initial": 49763.77454205023,
+   "tp1": 48704.338186924644,
+   "tp2": 48492.45091589953,
+   "tp": 48492.45091589953,
+   "qty": 0.041121800242411306,
+   "qty_open": 0.041121800242411306,
+   "risk_usd": 20.28,
+   "notional": 2028.95,
+   "entry_ts": 1798282902,
+   "checked": 1798282902,
+   "reason": "„Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite“; sentiment BTC −0,19 (65 zpráv za 24 h); trend: cena 49 340 $ pod 50h průměrem 49 559 $; RSI 14: 52",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.42,
+   "last_price": 49340,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic Times",
+   "fees": 1.014475,
+   "slippage": 0.40579,
+   "funding": 0.0,
+   "funding_ts": 1798282902,
+   "trailing": true,
+   "atr": 282.51636136682384,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 20.28,
+   "orig": "papir:124"
   }
  ],
  "closed": [
@@ -16056,14 +16113,14 @@
   ],
   [
    1798280281,
-   1703.37
+   1700.52
   ]
  ],
- "next_id": 224,
+ "next_id": 225,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798282263,
-  1703.37
+  1798282902,
+  1700.52
  ]
 }

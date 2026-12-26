@@ -16,15 +16,15 @@
    "risk_usd": 9.89,
    "notional": 891.35,
    "entry_ts": 1798254000,
-   "checked": 1798282263,
+   "checked": 1798282902,
    "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,18 (28 zpráv za 24 h); trend: cena 1 572 $ pod 50h průměrem 1 582 $; RSI 14: 40",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.97,
-   "last_price": 1572.42,
+   "unrealized": -2.4,
+   "last_price": 1574.94,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -58,29 +58,29 @@
    "base_risk_usd": 19.78
   },
   {
-   "id": 123,
+   "id": 124,
    "coin": "BTC",
    "direction": "short",
-   "entry": 49382,
-   "sl": 49382,
-   "sl_initial": 49855.36101625192,
-   "tp1": 48671.95847562213,
-   "tp2": 48435.27796749617,
-   "tp": 48435.27796749617,
-   "qty": 0.01812915889747118,
-   "qty_open": 0.00906457944873559,
-   "risk_usd": 9.84,
-   "notional": 895.25,
-   "entry_ts": 1798257065,
-   "checked": 1798282263,
-   "reason": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,01 (72 zpráv za 24 h); trend: cena 49 382 $ pod 50h průměrem 49 727 $; RSI 14: 40",
-   "quality": 70,
+   "entry": 49340,
+   "sl": 49763.77454205023,
+   "sl_initial": 49763.77454205023,
+   "tp1": 48704.338186924644,
+   "tp2": 48492.45091589953,
+   "tp": 48492.45091589953,
+   "qty": 0.041121800242411306,
+   "qty_open": 0.041121800242411306,
+   "risk_usd": 20.28,
+   "notional": 2028.95,
+   "entry_ts": 1798282902,
+   "checked": 1798282902,
+   "reason": "„Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite“; sentiment BTC −0,19 (65 zpráv za 24 h); trend: cena 49 340 $ pod 50h průměrem 49 559 $; RSI 14: 52",
+   "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 6.44,
-   "unrealized": 7.6,
-   "last_price": 49149.9,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.42,
+   "last_price": 49340,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -89,14 +89,14 @@
    "max_hold_h": 24,
    "quality_factor": 1.0,
    "sizing_phase": "A",
-   "news_source": "Google News: Fed rate",
-   "news_title": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News",
-   "fees": 0.668222,
-   "slippage": 0.267289,
-   "funding": 0.009111,
-   "funding_ts": 1798272000,
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic Times",
+   "fees": 1.014475,
+   "slippage": 0.40579,
+   "funding": 0.0,
+   "funding_ts": 1798282902,
    "trailing": false,
-   "atr": 315.5740108346104,
+   "atr": 282.51636136682384,
    "shadow_rules": {
     "A2": {
      "ok": false,
@@ -111,8 +111,7 @@
      "why": "trh na zprávu nereagoval"
     }
    },
-   "base_risk_usd": 9.84,
-   "tp1_ts": 1798279620
+   "base_risk_usd": 20.28
   }
  ],
  "closed": [
@@ -7566,6 +7565,69 @@
    "gross_pnl": 59.57,
    "pnl": 54.53,
    "r": 1.38
+  },
+  {
+   "id": 123,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 49382,
+   "sl": 49382,
+   "sl_initial": 49855.36101625192,
+   "tp1": 48671.95847562213,
+   "tp2": 48435.27796749617,
+   "tp": 48435.27796749617,
+   "qty": 0.01812915889747118,
+   "qty_open": 0.0,
+   "risk_usd": 9.84,
+   "notional": 895.25,
+   "entry_ts": 1798257065,
+   "checked": 1798282263,
+   "reason": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,01 (72 zpráv za 24 h); trend: cena 49 382 $ pod 50h průměrem 49 727 $; RSI 14: 40",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 6.44,
+   "unrealized": 0.0,
+   "last_price": 49149.9,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: Fed rate",
+   "news_title": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News",
+   "fees": 0.892036,
+   "slippage": 0.356814,
+   "funding": 0.009111,
+   "funding_ts": 1798272000,
+   "trailing": false,
+   "atr": 315.5740108346104,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 9.84,
+   "tp1_ts": 1798279620,
+   "exit": 49382,
+   "exit_ts": 1798282440,
+   "exit_reason": "break-even",
+   "gross_pnl": 6.44,
+   "pnl": 5.18,
+   "r": 0.53
   }
  ],
  "equity": [
@@ -9851,14 +9913,14 @@
   ],
   [
    1798280281,
-   2029.36
+   2024.09
   ]
  ],
- "next_id": 124,
+ "next_id": 125,
  "streak_reset": 1798138020,
  "pause_until": 1798224420,
  "equity_last": [
-  1798282263,
-  2029.36
+  1798282902,
+  2024.09
  ]
 }
