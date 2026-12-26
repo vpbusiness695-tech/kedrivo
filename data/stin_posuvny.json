@@ -6,7 +6,7 @@
    "coin": "AVAX",
    "direction": "short",
    "entry": 5.9,
-   "sl": 5.819401992531742,
+   "sl": 5.817401992531742,
    "sl_initial": 5.951401992531743,
    "tp1": 5.822897011202387,
    "tp2": 5.797196014936516,
@@ -16,15 +16,15 @@
    "risk_usd": 39.53,
    "notional": 3907.14,
    "entry_ts": 1798224666,
-   "checked": 1798257698,
+   "checked": 1798258267,
    "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,900 $ pod 50h průměrem 5,962 $; RSI 14: 37",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 25.53,
-   "unrealized": 65.55,
-   "last_price": 5.768,
+   "unrealized": 59.92,
+   "last_price": 5.785,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -58,7 +58,7 @@
    "base_risk_usd": 39.53,
    "orig": "papir:118",
    "tp1_ts": 1798254180,
-   "trail_best": 5.768
+   "trail_best": 5.766
   },
   {
    "id": 222,
@@ -75,15 +75,15 @@
    "risk_usd": 9.89,
    "notional": 891.35,
    "entry_ts": 1798254000,
-   "checked": 1798257698,
+   "checked": 1798258267,
    "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,18 (28 zpráv za 24 h); trend: cena 1 572 $ pod 50h průměrem 1 582 $; RSI 14: 40",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.9,
-   "last_price": 1558.5,
+   "unrealized": 6.03,
+   "last_price": 1560.03,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -132,15 +132,15 @@
    "risk_usd": 9.84,
    "notional": 895.25,
    "entry_ts": 1798257065,
-   "checked": 1798257698,
+   "checked": 1798258267,
    "reason": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,01 (72 zpráv za 24 h); trend: cena 49 382 $ pod 50h průměrem 49 727 $; RSI 14: 40",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 7.13,
-   "last_price": 48954.1,
+   "unrealized": 7.59,
+   "last_price": 48928.7,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -16018,14 +16018,14 @@
   ],
   [
    1798256461,
-   1719.1
+   1713.06
   ]
  ],
  "next_id": 224,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798257698,
-  1719.1
+  1798258267,
+  1713.06
  ]
 }
