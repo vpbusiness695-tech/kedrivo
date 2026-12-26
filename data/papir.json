@@ -6,25 +6,25 @@
    "coin": "AVAX",
    "direction": "short",
    "entry": 5.9,
-   "sl": 5.951401992531743,
+   "sl": 5.9,
    "sl_initial": 5.951401992531743,
    "tp1": 5.822897011202387,
    "tp2": 5.797196014936516,
    "tp": 5.797196014936516,
    "qty": 662.226829484431,
-   "qty_open": 662.226829484431,
+   "qty_open": 331.1134147422155,
    "risk_usd": 39.53,
    "notional": 3907.14,
    "entry_ts": 1798224666,
-   "checked": 1798254000,
+   "checked": 1798254671,
    "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,900 $ pod 50h průměrem 5,962 $; RSI 14: 37",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 23.48,
-   "last_price": 5.861,
+   "tp1_hit": true,
+   "partial_pnl": 25.53,
+   "unrealized": 53.29,
+   "last_price": 5.805,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: XRP",
    "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
-   "fees": 1.953569,
-   "slippage": 0.781428,
+   "fees": 2.917589,
+   "slippage": 1.167036,
    "funding": -0.392965,
    "funding_ts": 1798243200,
    "trailing": false,
@@ -55,63 +55,8 @@
      "why": "trh na zprávu nereagoval"
     }
    },
-   "base_risk_usd": 39.53
-  },
-  {
-   "id": 121,
-   "coin": "BTC",
-   "direction": "long",
-   "entry": 49770,
-   "sl": 49336.866530479114,
-   "sl_initial": 49336.866530479114,
-   "tp1": 50419.70020428133,
-   "tp2": 50636.26693904178,
-   "tp": 50636.26693904178,
-   "qty": 0.019553608303551077,
-   "qty_open": 0.019553608303551077,
-   "risk_usd": 9.83,
-   "notional": 973.18,
-   "entry_ts": 1798245079,
-   "checked": 1798254000,
-   "reason": "„Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 m“; sentiment BTC +0,04 (73 zpráv za 24 h); trend: cena 49 770 $ nad 50h průměrem 49 660 $; RSI 14: 54",
-   "quality": 63,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -4.77,
-   "last_price": 49560.8,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.1",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 million and short - The Economic Times",
-   "fees": 0.486592,
-   "slippage": 0.194637,
-   "funding": 0.0,
-   "funding_ts": 1798245079,
-   "trailing": false,
-   "atr": 288.7556463472592,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 19.66
+   "base_risk_usd": 39.53,
+   "tp1_ts": 1798254180
   },
   {
    "id": 122,
@@ -128,15 +73,15 @@
    "risk_usd": 9.89,
    "notional": 891.35,
    "entry_ts": 1798254000,
-   "checked": 1798254000,
+   "checked": 1798254671,
    "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,18 (28 zpráv za 24 h); trend: cena 1 572 $ pod 50h průměrem 1 582 $; RSI 14: 40",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.62,
-   "last_price": 1571.77,
+   "unrealized": 1.47,
+   "last_price": 1568.08,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -7496,6 +7441,68 @@
    "gross_pnl": 15.69,
    "pnl": 12.86,
    "r": 0.54
+  },
+  {
+   "id": 121,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 49770,
+   "sl": 49336.866530479114,
+   "sl_initial": 49336.866530479114,
+   "tp1": 50419.70020428133,
+   "tp2": 50636.26693904178,
+   "tp": 50636.26693904178,
+   "qty": 0.019553608303551077,
+   "qty_open": 0.0,
+   "risk_usd": 9.83,
+   "notional": 973.18,
+   "entry_ts": 1798245079,
+   "checked": 1798254000,
+   "reason": "„Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 m“; sentiment BTC +0,04 (73 zpráv za 24 h); trend: cena 49 770 $ nad 50h průměrem 49 660 $; RSI 14: 54",
+   "quality": 63,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 49560.8,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 million and short - The Economic Times",
+   "fees": 0.968949,
+   "slippage": 0.38758,
+   "funding": 0.0,
+   "funding_ts": 1798245079,
+   "trailing": false,
+   "atr": 288.7556463472592,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 19.66,
+   "exit": 49336.866530479114,
+   "exit_ts": 1798254671,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.47,
+   "pnl": -9.83,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -9753,14 +9760,14 @@
   ],
   [
    1798252858,
-   1996.12
+   2022.96
   ]
  ],
  "next_id": 123,
  "streak_reset": 1798138020,
  "pause_until": 1798224420,
  "equity_last": [
-  1798254000,
-  1996.12
+  1798254671,
+  2022.96
  ]
 }

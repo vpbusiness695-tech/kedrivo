@@ -1,6 +1,6 @@
 {
  "navrh-SOL-short": 1797310900,
- "navrh-BTC-short": 1798230073,
+ "navrh-BTC-short": 1798254671,
  "navrh-XRP-short": 1798233609,
  "navrh-ETH-short": 1798254000,
  "navrh-LTC-short": 1796747474,
@@ -13,8 +13,6 @@
  "navrh-DOGE-short": 1798226472,
  "navrh-BNB-short": 1797447061,
  "navrh-AVAX-short": 1798225296,
- "zpravy-f7414cd69bf634e5": 1796440252,
- "zprava-f7414cd69bf634e5": 1796440252,
  "riziko-red-1796443856": 1796443856,
  "zpravy-35aa4b2eae240406": 1796443856,
  "zprava-35aa4b2eae240406": 1796443856,
@@ -4584,5 +4582,6 @@
  "pauza-papir_graf-1798331220": 1798245079,
  "zpravy-ef5d04a680a7e79c": 1798252278,
  "zprava-ef5d04a680a7e79c": 1798252278,
- "zprava-2821f00b19317db2": 1798252278
+ "zprava-2821f00b19317db2": 1798252278,
+ "limit-tyden-papir_graf-2026-52": 1798254671
 }
