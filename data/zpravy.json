@@ -1,60 +1,5 @@
 {
  "articles": {
-  "7a180da6b5973ec7": {
-   "title": "Ripple brings forward XRP’s quantum security plans by a year",
-   "link": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
-   "summary": "Ripple and the XRP Ledger Foundation target a 2027 transition, while Bitwise, Franklin and Grayscale all name Coinbase Custody in fund disclosures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798106458,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798106501,
-   "id": "7a180da6b5973ec7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c4f26c332fb11acd": {
-   "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
-   "link": "https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
-   "summary": "NHL star Artemi Panarin has scored 13 goals this season, but he’s also making impressive moves off the ice, selling his Greenwich, Conn. home for $6.8 million.",
-   "published": 1798106460,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798107065,
-   "id": "c4f26c332fb11acd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c639eabbbffcd05e": {
-   "title": "Kourtney Kardashian and Travis Barker’s $43 million property portfolio",
-   "link": "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories",
-   "summary": "Kourtney Kardashian is gearing up to sell her vitamin and supplement brand, Lemme, in a deal reportedly worth $1 billion.",
-   "published": 1798106340,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798107065,
-   "id": "c639eabbbffcd05e",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2923ef456b276bbf": {
    "title": "Ethereum: BitMine Joins Forces with Coinbase, Kraken and BNY to Tackle Quantum Threats - Cointribune",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkhMbmo1N3pEbTB1cXNFUGx6M0J2WklLeWJUa3Rham01MnZ5Y2FfengwN0ItTFFnckVMcTZ0TUZBSUVnZWcwSkFNdGF2WjRfdGNNWDNhOGU0d0hTNXZlbXgxWGNpVnprWFFQZTNBVXljaEl2NFRFdGYyNnJRSnN2X25iYnJwNWlHRGlPaTV3WENnZDNZV2VIcnY3T0VjMUlTX2ZtUzNSbC1sMGVHMFBPRFN4N211WDg?oc=5",
@@ -74,42 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "59ae2f4dfd6c8ca0": {
-   "title": "Aave Caps Borrowing Bursts at $15 Million per Asset After Binance Hackers’ Rapid Draw - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFFrSUJYMzVpanZaOTAyaDFiQ1hMVy1TaFNJY1hWZ3dzN0xobWdjUlpVRWdrZU9Yck83dmhMWFVqVzZnSTBKYk5NVXVyTGlYMkxMb0FLSEtQb05jSUM1MDJJSV9ONERLeDFDQWkyM0tWZWdRbzc3T3BRXzBoRU9TNHE3Z3JZbmFqSDdPR3hsUWRuVjZmM2dPV2NUTldXTzFnQ3pQcno2UEFZa2lSSjl4YXZ3?oc=5",
-   "summary": "Aave Caps Borrowing Bursts at $15 Million per Asset After Binance Hackers’ Rapid Draw unchainedcrypto.com",
-   "published": 1798106400,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798107065,
-   "id": "59ae2f4dfd6c8ca0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "083c29560bb3a708": {
-   "title": "Ripple brings forward XRP’s quantum security plans by a year - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3FUMG1rNWV2QW1OYkJMeUUzX2tXRjhVem01WmROX2lCOWlWTkVhX29mZUR1UXE5OGdEMTBJTW96T19uNVAtRGhleGotNGd6YnhBLWgyWWgyVTRRU1hhSkhsOEU4ZkJ4TVp1TnVYaFFSeTU2eXdaM3RnR1NhSlo5ZjFLSER6NjFxaExJSQ?oc=5",
-   "summary": "Ripple brings forward XRP’s quantum security plans by a year CryptoSlate",
-   "published": 1798106458,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798107065,
-   "id": "083c29560bb3a708",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ff53e622636390bd": {
    "title": "XRP price at Dec 24, 2026 at 6am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVUVkV0lLc3NXUG9CTFY5TVNZX2xIWHB6YW5SMmk4OERrUFRSRG1WXzRNLUNlSXBldU5OVWlDdklJY2o4Q1kwZHBDN2JWQTBlLTRuV0VKWkNRVFY5WEJsdTdmZld5b2RubVhUVHN4SlgteFVJUk5OZ05BS1kzOHMxNkh3ejdYSVZVMnZna3BrNDMyV3hyTEJNR0hOamFEVS01T0pDcDN5VV9YWmtJaEE?oc=5",
@@ -128,25 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 35
-  },
-  "cbeb5d004ba69d0c": {
-   "title": "Trump Crypto Losses Reach $8.5B as Token Values Slide - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1Jna1NOOE40aXJZc2xVYTc3eTN1LThpXzVvaGd0eV9CaGVUclpRa2ozMUN4OUhKM0RoNUxpSXYxQXZ4ZGVVRjdMaTlrdVd5MW1LZUdtRmRMZ3FRVHhoSFRSTEV0T1otb0VXQzBpVkNSTThfQ0QxMzh2d1A1RTlBZFhzU0xzY1l0T3Z0dzRn?oc=5",
-   "summary": "Trump Crypto Losses Reach $8.5B as Token Values Slide CoinGabbar",
-   "published": 1798106100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798107065,
-   "id": "cbeb5d004ba69d0c",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ce27062957c5522b": {
    "title": "Global markets rally on US-China trade truce extension ahead of Christmas - Anadolu Ajansı",
@@ -205,25 +95,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "ad5ef8f231147c3c": {
-   "title": "Can Bitcoin Go Quantum-Safe Without a Soft Fork? Ben Fisch Says ‘It Works Today’ - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVmlhNVFydGdSV1R4NFNjQXpIWjQyWHB0VVNiNlNkNmhPRlAwWnNWdGRJZzJQbDR4NW41UGRfWHJDcTZ2a0ZpLWRLZ2hHeTVHeWtGcFdGQkNXRjR2aWUxX0NabkROdEs2S2ctcTh1V3VYVkdPdzgwOUJiR3M3Szc5bklFRWV1MjJydllWVWNOUDRJa1dPdmRNMldlZlJyb2ozYVY0TzA4cVJjZw?oc=5",
-   "summary": "Can Bitcoin Go Quantum-Safe Without a Soft Fork? Ben Fisch Says ‘It Works Today’ unchainedcrypto.com",
-   "published": 1798106400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798107664,
-   "id": "ad5ef8f231147c3c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ed38a0760153d271": {
    "title": "VanEck’s Matt Sigel Doubts Many Institutions Are Buying Bitcoin’s Bottom - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYTB5Wm40bGptai0xUkFsdnE4U0FaUzZiNTVPVzJBR2JCejdQUDVXWXl0UTloTWF6bkQ5TDQ4VFR4M3ZLMjc0MDBrZTBwVEl1RVNCOF8tRzNtcHVOcUd0R09xajRtYkxxUVdoLVlhT3NnSVp0b0JyaWpWZG5LZ3dMS2xvMGEtVEJ4U01BbDdlYjdQUUQ0ZG5rdkxaUHNjQQ?oc=5",
@@ -261,57 +132,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c2798ab0344828de": {
-   "title": "PNUT Migration to Robinhood Chain: OKX Is Done, What About Gate? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQzQyLUI2TGN3bE5EMkJjR2tWSmxUSU1teW1Zd2ZTblM0OHpaLWZFeG9XYmkwNXRRZHV5TWw0cklkc3pTODFjUjVHalJNMjBiWWNJeGZHSTlQSmRTSkVYZUxmUUxBZGxYMTFnVFZaREwwTzBNUV9GcnZaTzAtd3F5WThnZGwzQQ?oc=5",
-   "summary": "PNUT Migration to Robinhood Chain: OKX Is Done, What About Gate? CoinGabbar",
-   "published": 1798105980,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798107664,
-   "id": "c2798ab0344828de",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "409b1346196c14bb": {
-   "title": "MEXC Futures Earn Surpasses 132,000 Users, Expands Yield Options - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWElQSEg0OGFoamN1Z0NHZDZucnY5SXAyNG5Vc1lYOGRBVWU1M0gyd2tLNEYwSGc2cGhrNk1GYkVQSXZIR1J5R0VVSlo5YURrVkxVTWxmN09NQUdSTk5xR1ZEUzBhYUFQRVJWS2VLV1lqSF9KMU5ROGtzdkE4Vk1KY3Q3a1hIS1BPbTVNR2JCWkRxX3o2RTdB?oc=5",
-   "summary": "MEXC Futures Earn Surpasses 132,000 Users, Expands Yield Options CoinGabbar",
-   "published": 1798106400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798107664,
-   "id": "409b1346196c14bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "79f3cdfa251ad2c1": {
-   "title": "Trump says the Fed is a bigger problem than China in interest rates rant - The Independent",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVU9OWkxtV0NFZGFmOTJFWnFwcVlCWTEzMUY5YUpCc2RKRThoYUJpS3RIM0F6MkpCQzBNZzd6WVR2S1poQldCR3NWT1NPSlhsb3N5SFJoYWc1Tm5MVDl5ekI1NEtKT2kxeHI1aXltdFJzZEpoVXNOX1BwVmZ3ZDhpdmR0bnlrNjJnb1BpamVwbXBvenhRdmxGZWY5emNuN04yd3Z5ZmNZR2FRLWxjT2V5MjgwVTVGZkU?oc=5",
-   "summary": "Trump says the Fed is a bigger problem than China in interest rates rant The Independent",
-   "published": 1798105920,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798107664,
-   "id": "79f3cdfa251ad2c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "cc8693ebcbdc03cf": {
    "title": "1 ETH to XMAS RAVE - Ethereum to Trump's Party Live Exchange Rate - Bleap",
@@ -1354,25 +1174,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "d814326bb245fa19": {
-   "title": "Global markets rally on US-China trade truce extension ahead of Christmas - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMGFzeEdsY0hDZlBhX3lLdlcwQWlLU1VmTzdLckZ0NXBFUjZBcXhnSjRBb3BmY0ZzeHZ3V3JJMGRkaUdYWnVkZXNRbHNZTm44aHVYSTJBZ3NDWFF2YzZsQ2lnY3c2ckxock5vOTNWbTZMcVkyQl9NT0xrdDR6MGZfS0lkSmpIV1gtNjRlYTNuQU4zd2pQbkRTS29xTms1Y1B6QnZuY0JXOFRCS2VSS09v?oc=5",
-   "summary": "Global markets rally on US-China trade truce extension ahead of Christmas Anadolu Ajansı",
-   "published": 1798106487,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798111271,
-   "id": "d814326bb245fa19",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "fc4eca1a837621c2": {
    "title": "Best High-Yield Savings Accounts of December 2026: Up to 5% - NerdWallet",
@@ -5480,23 +5281,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "40b585b300a684cf": {
-   "title": "Trump says the Fed is a bigger problem than China in interest rates rant - Yahoo News Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2WHF6Qk9rTkl5TlF5b1RvTGZkVEJUVWxnR2tQMm41Y3NvZjFxOTQ3aWsyTWhNQk1PdDZWeDdYUURfWWVrQnhUaF9OY092TXFOZ0Rxd0RPbDh1NjUzTFVrbTl0NWg3NFpMU3JmQ3dqQ2RLSjkwdE9lVmZR?oc=5",
-   "summary": "Trump says the Fed is a bigger problem than China in interest rates rant Yahoo News Singapore",
-   "published": 1798105928,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798124494,
-   "id": "40b585b300a684cf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "09806c3bbf611185": {
    "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
    "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
@@ -5513,25 +5297,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1664a0be0a025041": {
-   "title": "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PTUJia1BUaG5kWFhGMEtHUnNSSXdHMHNyeG5VMFM5ZkQtWS1wd2lTRjVVSXpBXzNZMFRSTm5HWDlNek84VW5ySWtyUzhEMm81OXhGWDR3ekxnWDlxMWFmZzJCZl9JYXNYR2VOSklKQQ?oc=5",
-   "summary": "Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? BeInCrypto",
-   "published": 1798106400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798125064,
-   "id": "1664a0be0a025041",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -9819,25 +9584,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "893a22f301952669": {
-   "title": "Global markets rally on US-China trade truce extension ahead of Christmas - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDBTVkhRSVhWUFdfdUx6eTJ0ZXh2Q3Y0VlJ0VEtBQ2RBWnpwcmpKWGh3OVRrM2Y1SHlrbVdFd1Y4MDcwNks5bDNFMEk4NjBNaEMxRm5ZZkpfTzVSeWJRbTEwRm1zcUoxRkUyLURERHpYelpnanNFRGV0bm1TczZVSGRRUjNuWlFYN2hvc05zem50elpkQjhYODVFWEtCeGZScGpPMFl1el9PVWQ1X1BnSWx6Vzc?oc=5",
-   "summary": "Global markets rally on US-China trade truce extension ahead of Christmas Anadolu Ajansı",
-   "published": 1798106485,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798137661,
-   "id": "893a22f301952669",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "080cbf161c629be1": {
    "title": "Which AI Understands Ethereum Better? The EthBench Platform Has the Answer! - WEEX",
@@ -14698,25 +14444,6 @@
    "words": [
     "up"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f0e5de0c7aa7d4fd": {
-   "title": "Bitcoin Mining Laws: GoMining Study Covers 201 Countries - Blockchainreporter",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBicnUxWWotemo2eGE1WC1Ba2VCakRJNW1adWVhcEd5aVVhajhjcVVGTWJxdWE0Rkp5TXZwTHEwMG9fTmwtcXZjclRDYzl5cGM3TGJ6ZTBlcl9yaF9LX0M5Z0ZsZ2VMXzFsdnN1bEpDSTdXYTZBcmRKMWpPcnhRbms?oc=5",
-   "summary": "Bitcoin Mining Laws: GoMining Study Covers 201 Countries Blockchainreporter",
-   "published": 1798106355,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798160509,
-   "id": "f0e5de0c7aa7d4fd",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -19711,23 +19438,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d53e3a0c252387d1": {
-   "title": "Salesforce Tokenized bStocks Price (CRMB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkUlVDWFg5cXlkc3R1aTBZNEw5VU5IVllxWXBzMGxOYWJwMTlPNkFRZHg3bHdaVEpyY0tGX2htTVU2YVZnSEJhamU2bllFWlRHMFFiV0hYZnZWXzNZQjdFU2VzTzVVSzVjSGttSWtB?oc=5",
-   "summary": "Salesforce Tokenized bStocks Price (CRMB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798106095,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798188674,
-   "id": "d53e3a0c252387d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "bcd400cc75aad984": {
    "title": "Bitcoin Recovers to $47,000 Range, Surges Over 6% After Anthropic Research Release - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90a2tiQ0NhMVgyazBwVEtZc2N5bFJ2M2lYU1gwS1RjM3d4c1k2ZUxuZGdac3ZwOFBoQUlZMHRhSUVFSlNoOFBOUldiODZhaWlJLWl0LU1CS29XekZFY2lfbEN0TVJST1ByQjVOc2N1WEV4UlVLOXc?oc=5",
@@ -23964,7 +23674,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dd6a9b8c6bee1ded": {
    "title": "Russia’s largest bank opens bitcoin and ether trading to all clients - CoinDesk",
@@ -26708,7 +26418,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7ee14015f1ecdc33": {
    "title": "Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover? - Yahoo Finance",
@@ -28067,7 +27777,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ed2452c35bd4c488": {
    "title": "Bitcoin ETFs Post First Losing Year As Fees And Brokerages Bite - Forbes",
@@ -33347,7 +33057,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "835a7a9b4d232358": {
    "title": "South Korea sets a 2027 target for stablecoin payments as hospitals test them - Crypto News",
@@ -33552,7 +33262,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "4d642810b8d6a81c": {
    "title": "Vote to Decide the Fate of Binance-Listed Altcoin Coming Soon - Bitcoin Sistemi",
@@ -40793,7 +40503,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f88cbc819176766a": {
    "title": "Ethereum price on 25 Dec at 11:15 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -42232,6 +41942,159 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "641753995dd7a575": {
+   "title": "Bitcoin Miners Face Profitability Crisis as Hashrate Drops Below 1 ZH/s - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdDJWajB1bHU0MU8yZmNUcC1rSldITTBuTmNtdUxLblBEMWcydzNaM2JlbVUyTnJVQXUzdE0yeVlvTVRTb1hRR2NQamZfeFhGVjRUZXFJaWlfNkpTbXJEZXRYeWpRQy1HYjZ0R09VenBwTFNNZDBZRFdhenVVdDVvcW5lSXlXZXJ3aW1LTXQwdUNaUU0tdDBRd1RfYmZIaDd60gGmAUFVX3lxTFA3WXhXbG5JQVpRLVNIMlFpX0VRZFFOQV9wTThRR20wYTB3VFE1V05sUnBROXM3S3NFNjZjRVM4NUxUSU1NaXVHVjcwVkQtMG1TaTQ5aEtCTkJoX2FSQVZxUGVzZjlPQWgyQVd5SE1mRWxsNFVLZEFfNnBLTGtVQ0xRRmdUTmpMYWVPeW1DTFFsLVJLblZUS1pRajRMY05sOEUtRHNWbFE?oc=5",
+   "summary": "Bitcoin Miners Face Profitability Crisis as Hashrate Drops Below 1 ZH/s Coinpedia",
+   "published": 1798277506,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798279296,
+   "id": "641753995dd7a575",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "78752e7f9f698c47": {
+   "title": "Polish parish websites hit by Christmas ransom demand - Hacked.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zdnctU05YcEFRLW9fRjdPSXRqYm10OTcyLU4wdHI0SFU2TGZReW10UndQcGJmUWhnSzVvdVlpWG1vNXA0cjNyRHQyZlVndlhhVkEybDlVSnJfMVY4VTMtbGhfNFVmdW5Mc2Y0ZHY4WDNrMkpDS01KckNOZ1c?oc=5",
+   "summary": "Polish parish websites hit by Christmas ransom demand Hacked.com",
+   "published": 1798271129,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798279296,
+   "id": "78752e7f9f698c47",
+   "score": -0.954,
+   "words": [
+    "hacked"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3eb9bf9046ee67d7": {
+   "title": "Are Bitcoin & Ethereum Preparing For Another Crash? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHdKTmUwZVUzR1RoUVg5QXluQU55UmlEaWVDRVBqZ0k0aFVLekctbVRuQnhyWHVJYTR5MW1qTi13LWJQTFZoaUl0WmFDeU9OcnlCVU1EQndfQnk0SlhVY2dsc1dNQ3JPVFlCRFQ5cXhfN2w5WlhjZXN1Q3Nna29ZajRxSEpzY1ZTQ3RGS2M3RVlOaXNIQXpyWGNQZFcza3I2WE83SXFjLXpBTktw?oc=5",
+   "summary": "Are Bitcoin & Ethereum Preparing For Another Crash? TradingView",
+   "published": 1798270260,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798279296,
+   "id": "3eb9bf9046ee67d7",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "ee65dc5895dde22a": {
+   "title": "Bitcoin and Altcoins: Market Overview (December 26, 2026) - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZWxlcVdtQkE1QS1hcmVUQ1VjSHVoOGtUdFF0V2hfRzVHakE1SUZFMGY2eGx1eDU0R205Um1FVld5RWhxYkhXemxxSTEya21iYUtJX1pudlQ3UXp6WjVyem52aFAzV055UTlTQmRSend6WnhXbXFlY0ttaUxqcGhlU2xqWmlvSXRDbFBMd0x2eW9vSXlEbU5n?oc=5",
+   "summary": "Bitcoin and Altcoins: Market Overview (December 26, 2026) Koin Bülteni",
+   "published": 1798265700,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798279296,
+   "id": "ee65dc5895dde22a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7714fb46a6425175": {
+   "title": "Convert 10 LTC (Litecoin) to NGN (Nigerian Naira) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XVnRDazRhNWxmMkpaSzRqamlTSlhPU09hMWtyOHFBak1hS29kYTlJLVFtazNiOC1rWGUzN1lDR0RiS2pFWTkxRFV4X19lRGZfNWlCMGVnZm1mRGs?oc=5",
+   "summary": "Convert 10 LTC (Litecoin) to NGN (Nigerian Naira) Bybit",
+   "published": 1798243200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798279296,
+   "id": "7714fb46a6425175",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f6b0aa7bdf225dc5": {
+   "title": "SEC Rule 611 to end June 21, 2027: tokenized stocks - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPajB1M0JuTktQdW14TE9TaS1Sa1R3MjM2TlpsZHo4dTR2Rmt0VTltb0xYbGlPb3d2N2dCOU1zR3RFc0VjOEhhcW5KNi1qd2ozc3F3Z1d0eWhET0phX3NrMmtWdmxGRTh3MzhlUmcyX1JvQnhPSUp0MnJVaVBqRnZQTjJ3?oc=5",
+   "summary": "SEC Rule 611 to end June 21, 2027: tokenized stocks Cryptonews",
+   "published": 1798278421,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798279296,
+   "id": "f6b0aa7bdf225dc5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b869d7abf63e058f": {
+   "title": "SEC Proposes Regulatory Changes to Bridge Traditional and Crypto Markets - KuCoin",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeW9uUTlIaVlTVkNfbmhST05zNDMybVJFX0pfVWtlLUNWT3dDV0l5cWRDdTJXZGxQbWJuRDYtXzRMdXdueFJXWjdPWlZuNV80UUdCSEF4MkVWaWl0MlFpSU1tTlM0WUVUTF9jZE56T3c5a0xBdEFJTGlqMXJSREgwQWduQlhDNHBJVmdraVFfUXFvTF9yQl9OZWVJQnhUYzdQWmxpNXpQdUFlQQ?oc=5",
+   "summary": "SEC Proposes Regulatory Changes to Bridge Traditional and Crypto Markets KuCoin",
+   "published": 1798205055,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798279296,
+   "id": "b869d7abf63e058f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09bdfc098ce7da38": {
+   "title": "Markets eye January 2027 Fed rate hike amid persistent inflation - News24",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQTFvOHZPN2trSk1JSldfbTdfVldzZUpkMnQ0ZTFyYmtMX3NJckNycVNJeU9YUEVHNnNiYkFwSUM1X1lzOHR1QkxVdDJvVXBSQlpUTXFiZnBtNWVKNXpuaXFfYnFsaEF3QmNEVW1yWFBPRWJtb2hTYXJJUEk3b3Q1RDJCYlB1alRpa24zdkItMFhvbmM0XzhDYnZQWXFfUS0xY0pNcTZPMUhZS1VMUTJHQWRTYU04SEJEZ0ZDYXZLeEhJZnVjcE9YMk5nMVd0b29LQ0hxb1hBR3J0ckFvWkc5azBlZ2HSAeoBQVVfeXFMUG1VQllGM2ktenJrYm1GM1NHQkNiLUhtRlc5dmJteUZ6a3FNeFNpNmFHS0R1NUVqdEtONVBsbmRKZGpibGdrNEdsVzdCMXhQZTlpWHVWQ2dLU21LRHp2Q2hZNEZId1ZITnRYZ3Bhd2p3QUdtSld2U3lub1B5Zm9FRzJQb2tJeGlTVktXY01ocU9zZ3N6MGJGa0tza1kwa2V6b2g0ZnVwbThsNmFMLVhVLU15c2FXYVBCYmJjM2dLRWJ6VzBMWk9LMC1fY3NWVWFncXU4MnU2Q0ZGdWpsTF92QVBzUjdIUmg3SFVn?oc=5",
+   "summary": "Markets eye January 2027 Fed rate hike amid persistent inflation News24",
+   "published": 1798196967,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798279296,
+   "id": "09bdfc098ce7da38",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
   }
  }
 }
