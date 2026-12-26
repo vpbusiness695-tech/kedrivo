@@ -23076,14 +23076,14 @@
    "direction": "short",
    "quality": 70,
    "components": {
-    "shoda zpráv a trendu": 25.5,
+    "shoda zpráv a trendu": 24.8,
     "síla sentimentu": 10.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 26, síla sentimentu 10",
+   "why": "shoda zpráv a trendu 25, síla sentimentu 10",
    "entry": 1571.77,
    "sl": 1586.9986648316335,
    "tp1": 1548.9270027525497,
@@ -23099,12 +23099,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment ETH +0,20 (29 zpráv za 24 h)",
-    "trend: cena 1 570 $ pod 50h průměrem 1 582 $ (−0,75 %)",
-    "RSI 14: 38",
+    "trend: cena 1 571 $ pod 50h průměrem 1 582 $ (−0,72 %)",
+    "RSI 14: 39",
     "ATR 14 h: 10,25 $ (0,65 %)",
-    "riziko trhu: 🟢 Nízké (28/100)"
+    "riziko trhu: 🟢 Nízké (27/100)"
    ],
-   "reason_short": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,20 (29 zpráv za 24 h); trend: cena 1 570 $ pod 50h průměrem 1 582 $; RSI 14: 38",
+   "reason_short": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,20 (29 zpráv za 24 h); trend: cena 1 571 $ pod 50h průměrem 1 582 $; RSI 14: 39",
    "news": [
     {
      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -23123,7 +23123,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 587 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 582 $.",
    "ts": 1798254000,
-   "valid_until": 1798262469,
+   "valid_until": 1798263087,
    "paper": true,
    "trend_ok": true,
    "sma50": 1581.984,
@@ -23142,7 +23142,7 @@
     "winrate": 39.6,
     "winrate_low": 29.3,
     "kelly": -0.3115,
-    "why": "pásmo vráceno do fáze A (ztrátové 546× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 547× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -23171,7 +23171,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3446.28
+    "notional_after": 3447.27
    },
    "id": "383",
    "status": "novy",
@@ -23179,7 +23179,7 @@
    "messages": [
     6512
    ],
-   "checked_ts": 1798255269,
+   "checked_ts": 1798255887,
    "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>68</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 23, síla sentimentu 10\n\nVstup: <b>1 572 $</b>\nStop-loss: <b>1 587 $</b> (1,5 × ATR)\nCíl 1: <b>1 549 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 541 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 20/50 obchodů)</b>\nPozice: 1,10675 ETH ≈ 1 739,56 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\">Lido operator Launchnodes to exit Ethereum validators following security breach</a> (Cointelegraph, −0,87, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9UR0ZMSkprMV9qQmRNbzFLLTA2Ull5cFFydW9NRWpsVUdVRWo2R0Y1Y2pKVV9TOENSMDVZMXg5RkZ4ejNVLU9Vak5YeFQ0eVJrVUZNNHFtR1BIcFlRN28zSE93R3Z5TG03LUdUSTZpVGVMbkFC?oc=5\">Lido begins 20-day Ethereum validator reshuffle after hack - Cryptopolitan</a> (Google News: ethereum, −0,95)\n• sentiment ETH +0,18 (28 zpráv za 24 h)\n• trend: cena 1 572 $ pod 50h průměrem 1 582 $ (−0,65 %)\n• RSI 14: 40\n• ATR 14 h: 10,15 $ (0,65 %)\n• riziko trhu: 🟢 Nízké (26/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 587 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 582 $.\n⏳ Platí do 06:00 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ETH short): 5×, úspěšnost 60 %, průměr +0,27R\n🥈 Druhý nejlepší: DOGE short se skóre 94\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "384": {
@@ -23187,7 +23187,7 @@
    "direction": "short",
    "quality": 69,
    "components": {
-    "shoda zpráv a trendu": 23.6,
+    "shoda zpráv a trendu": 24.2,
     "síla sentimentu": 10.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
@@ -23210,12 +23210,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BTC +0,05 (72 zpráv za 24 h)",
-    "trend: cena 49 419 $ pod 50h průměrem 49 728 $ (−0,62 %)",
-    "RSI 14: 41",
-    "ATR 14 h: 303,25 $ (0,61 %)",
-    "riziko trhu: 🟢 Nízké (28/100)"
+    "trend: cena 49 403 $ pod 50h průměrem 49 728 $ (−0,65 %)",
+    "RSI 14: 40",
+    "ATR 14 h: 304,40 $ (0,62 %)",
+    "riziko trhu: 🟢 Nízké (27/100)"
    ],
-   "reason_short": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,05 (72 zpráv za 24 h); trend: cena 49 419 $ pod 50h průměrem 49 728 $; RSI 14: 41",
+   "reason_short": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,05 (72 zpráv za 24 h); trend: cena 49 403 $ pod 50h průměrem 49 728 $; RSI 14: 40",
    "news": [
     {
      "title": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News",
@@ -23234,7 +23234,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 49 968 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 721 $.",
    "ts": 1798254000,
-   "valid_until": 1798262469,
+   "valid_until": 1798263087,
    "paper": true,
    "trend_ok": true,
    "sma50": 49720.672,
@@ -23282,7 +23282,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1819.0
+    "notional_after": 1812.56
    },
    "id": "384",
    "status": "novy",
@@ -23290,7 +23290,7 @@
    "messages": [
     6515
    ],
-   "checked_ts": 1798255269,
+   "checked_ts": 1798255887,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>67</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 22, síla sentimentu 10\n\nVstup: <b>49 456 $</b>\nStop-loss: <b>49 907 $</b> (1,5 × ATR)\nCíl 1: <b>48 780 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 554 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 0,03708 BTC ≈ 1 834,06 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPQk9WMWlCWi1yWDNfdndaQmdXem82R1JYZFY0eGQ0VWdtY1lLOF80Wks1MHMyN2JTbEN0TmV6M09kZVpHT1hWTE56TUs5RlUxY2pEV1RERXRxYnYtV0kxMmxiT2hiZHNUM0NBcG1yODd3V0lqTkFPTWtuWi1wTzlkWGF5b1hJR3RocDBmS3JCQVBPYXM?oc=5\">Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News</a> (Google News: Fed rate, −0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlBiRDFESExZZTRRYm11MVVDZzcwNG9KcVowUlcxdnpjWXBmLUJVUUp4WUh3cHk2VU1KRWQ1NUJBLVItS2FiX2pXVHRUODFfWE4zZnVvSkNOQ25YZHpuLTNLTUE2VEgwX3ZZRXRLdnJNdGhPMFc2Qk0xTTlhSFRpdVhhajluX0hnRTY3VTJYYW5oQWxneEJqZ3hvWTdWazd2cU5JaEZiVzBtSW94aTZBdzVZVGZMeVgwYXFiREt1VkV2U0k?oc=5\">Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView</a> (Google News: bitcoin, −0,93, 2× zdroje)\n• sentiment BTC +0,05 (72 zpráv za 24 h)\n• trend: cena 49 456 $ pod 50h průměrem 49 729 $ (−0,55 %)\n• RSI 14: 42\n• ATR 14 h: 300,61 $ (0,61 %)\n• riziko trhu: 🟢 Nízké (27/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 907 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 729 $.\n⏳ Platí do 06:11 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 25×, úspěšnost 48 %, průměr +0,16R\n🥈 Druhý nejlepší: DOGE short se skóre 97\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
