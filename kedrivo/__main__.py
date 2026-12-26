@@ -94,7 +94,7 @@ def run(now=None):
             "btc": {"price": ind.get("BTC", {}).get("price"), "atr": ind.get("BTC", {}).get("atr_h")}}
     ev = signals.evaluate(ind, sent, mrisk, now, limits["moje"]["capital"], books["papir"],
                           limit_blocks=limits["papir"]["blocks"] + limits["moje"]["blocks"], table=calib, guard=guard,
-                          rctx=rctx)
+                          rctx=rctx, paused=cfg.paused_coins(now))
     used = news_reuse.load()
     # verze 5: návrhy „jen z grafu“ obchoduje jen papírový účet „Papír – jen graf“, mně se nenavrhují
     graf_valid, news_valid = signals.split_chart_only(ev, cfg.CHART_ONLY_FOR_ME)

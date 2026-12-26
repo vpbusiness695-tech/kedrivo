@@ -68,3 +68,9 @@ def test_daily_correlation_factor_only_for_daily():
     b, _ = signals.apply_portfolio(dict(s), open_t, 2000.0, corr_factor=cfg.DAILY_CORRELATED_SIZE_FACTOR)
     assert b["risk_usd"] > a["risk_usd"]
     assert b["risk_usd"] == pytest.approx(a["risk_usd"] / cfg.CORRELATED_SIZE_FACTOR * cfg.DAILY_CORRELATED_SIZE_FACTOR, rel=0.02)
+
+
+def test_coin_pause_expires():
+    p = cfg.paused_coins(1798300000)  # 26. 12. 2026
+    assert set(p) == {"LINK", "SOL"}
+    assert cfg.paused_coins(p["SOL"] + 1) == {}
