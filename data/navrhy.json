@@ -23986,11 +23986,11 @@
   "391": {
    "coin": "AVAX",
    "direction": "short",
-   "quality": 70,
+   "quality": 74,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 12.8,
-    "RSI": 1.9,
+    "RSI": 5.8,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -24011,12 +24011,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment AVAX −0,55 (2 zpráv za 24 h)",
-    "trend: cena 5,710 $ pod 50h průměrem 5,842 $ (−2,26 %)",
-    "RSI 14: 31",
-    "ATR 14 h: 0,0311 $ (0,54 %)",
+    "trend: cena 5,720 $ pod 50h průměrem 5,842 $ (−2,09 %)",
+    "RSI 14: 34",
+    "ATR 14 h: 0,0296 $ (0,52 %)",
     "riziko trhu: 🟢 Nízké (31/100)"
    ],
-   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,55 (2 zpráv za 24 h); trend: cena 5,710 $ pod 50h průměrem 5,842 $; RSI 14: 31",
+   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,55 (2 zpráv za 24 h); trend: cena 5,720 $ pod 50h průměrem 5,842 $; RSI 14: 34",
    "news": [
     {
      "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
@@ -24035,7 +24035,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,771 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,867 $.",
    "ts": 1798282263,
-   "valid_until": 1798300280,
+   "valid_until": 1798300918,
    "paper": true,
    "trend_ok": true,
    "sma50": 5.8665414,
@@ -24054,7 +24054,7 @@
     "winrate": 41.8,
     "winrate_low": 31.5,
     "kelly": -0.2805,
-    "why": "pásmo vráceno do fáze A (ztrátové 609× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 610× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -24083,7 +24083,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4033.26
+    "notional_after": 4213.53
    },
    "id": "391",
    "status": "novy",
@@ -24091,7 +24091,7 @@
    "messages": [
     6588
    ],
-   "checked_ts": 1798293080,
+   "checked_ts": 1798293718,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>68</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 12\n\nVstup: <b>5,720 $</b>\nStop-loss: <b>5,771 $</b> (1,5 × ATR)\nCíl 1: <b>5,643 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,618 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 326,81023 AVAX ≈ 1 869,35 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5\">Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.</a> (Google News: XRP, −0,48, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE94U1NYN3Q3SXdGMUVVMk9yUV9UdE1xcDhpZ3AwaGlyaWZwRzRWa05iMkpGZ1hSekVjYklEZFBHZFV2dTBzclNLZlVUWk1sU0FieUViZXNPY3hLVGQ4X3ZqVll6X3d4MHFlVUNveXB0Sk9DbkRpTHozXw?oc=5\">BlackRock's BUIDL Fund Records $166 Million in Net Outflows on Avalanche - Kriptofoni</a> (Google News: avalanche, −0,72)\n• sentiment AVAX −0,35 (3 zpráv za 24 h)\n• trend: cena 5,720 $ pod 50h průměrem 5,879 $ (−2,71 %)\n• RSI 14: 30\n• ATR 14 h: 0,0340 $ (0,59 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,771 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,879 $.\n⏳ Platí do 13:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 73×, úspěšnost 41 %, průměr −0,03R\n🥈 Druhý nejlepší: DOGE short se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798286270
   }
