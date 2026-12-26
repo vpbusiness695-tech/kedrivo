@@ -16,15 +16,15 @@
    "risk_usd": 18.06,
    "notional": 1743.55,
    "entry_ts": 1798243861,
-   "checked": 1798253470,
+   "checked": 1798254000,
    "reason": "sentiment; sentiment LINK +0,03 (0 zpráv za 24 h); trend: cena 7,940 $ nad 50h průměrem 7,916 $; RSI 14: 58",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.76,
-   "last_price": 7.933,
+   "unrealized": -10.88,
+   "last_price": 7.896,
    "sign": 1,
    "kind": "papir_graf",
    "signal_type": "graf",
@@ -8453,14 +8453,14 @@
   ],
   [
    1798252858,
-   1766.62
+   1758.5
   ]
  ],
  "next_id": 108,
  "streak_reset": 1798244820,
  "pause_until": 1798331220,
  "equity_last": [
-  1798253470,
-  1766.62
+  1798254000,
+  1758.5
  ]
 }

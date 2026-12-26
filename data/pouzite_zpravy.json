@@ -231,6 +231,14 @@
    "direction": "long",
    "ts": 1798245079,
    "trade_id": 121
+  },
+  {
+   "key": "lido operator launchnodes to exit ethereum validators following security breach",
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "coin": "ETH",
+   "direction": "short",
+   "ts": 1798254000,
+   "trade_id": 122
   }
  ],
  "moje": []

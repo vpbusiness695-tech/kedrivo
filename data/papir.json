@@ -16,15 +16,15 @@
    "risk_usd": 39.53,
    "notional": 3907.14,
    "entry_ts": 1798224666,
-   "checked": 1798253470,
+   "checked": 1798254000,
    "reason": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,900 $ pod 50h průměrem 5,962 $; RSI 14: 37",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.92,
-   "last_price": 5.883,
+   "unrealized": 23.48,
+   "last_price": 5.861,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -58,63 +58,6 @@
    "base_risk_usd": 39.53
   },
   {
-   "id": 119,
-   "coin": "ETH",
-   "direction": "long",
-   "entry": 1575.04,
-   "sl": 1575.04,
-   "sl_initial": 1558.7471464372898,
-   "tp1": 1599.4792803440653,
-   "tp2": 1607.6257071254204,
-   "tp": 1607.6257071254204,
-   "qty": 1.2843494171842342,
-   "qty_open": 0.6421747085921171,
-   "risk_usd": 23.74,
-   "notional": 2022.9,
-   "entry_ts": 1798224666,
-   "checked": 1798253470,
-   "reason": "„Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - “; sentiment ETH +0,43 (29 zpráv za 24 h); trend: cena 1 575 $ nad 50h průměrem 1 572 $; RSI 14: 46",
-   "quality": 70,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 15.69,
-   "unrealized": 17.8,
-   "last_price": 1581.64,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.1",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - Traders Union",
-   "fees": 1.525024,
-   "slippage": 0.610009,
-   "funding": -0.0112,
-   "funding_ts": 1798243200,
-   "trailing": false,
-   "atr": 10.861902375140106,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.1 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 23.74,
-   "tp1_ts": 1798236240
-  },
-  {
    "id": 121,
    "coin": "BTC",
    "direction": "long",
@@ -129,15 +72,15 @@
    "risk_usd": 9.83,
    "notional": 973.18,
    "entry_ts": 1798245079,
-   "checked": 1798253470,
+   "checked": 1798254000,
    "reason": "„Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 m“; sentiment BTC +0,04 (73 zpráv za 24 h); trend: cena 49 770 $ nad 50h průměrem 49 660 $; RSI 14: 54",
    "quality": 63,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.71,
-   "last_price": 49666.1,
+   "unrealized": -4.77,
+   "last_price": 49560.8,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -169,6 +112,62 @@
     }
    },
    "base_risk_usd": 19.66
+  },
+  {
+   "id": 122,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1571.77,
+   "sl": 1586.9986648316335,
+   "sl_initial": 1586.9986648316335,
+   "tp1": 1548.9270027525497,
+   "tp2": 1541.312670336733,
+   "tp": 1541.312670336733,
+   "qty": 0.567102166142739,
+   "qty_open": 0.567102166142739,
+   "risk_usd": 9.89,
+   "notional": 891.35,
+   "entry_ts": 1798254000,
+   "checked": 1798254000,
+   "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,18 (28 zpráv za 24 h); trend: cena 1 572 $ pod 50h průměrem 1 582 $; RSI 14: 40",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.62,
+   "last_price": 1571.77,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Cointelegraph",
+   "news_title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "fees": 0.445677,
+   "slippage": 0.178271,
+   "funding": 0.0,
+   "funding_ts": 1798254000,
+   "trailing": false,
+   "atr": 10.152443221089005,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 19.78
   }
  ],
  "closed": [
@@ -7434,6 +7433,69 @@
    "gross_pnl": -10.06,
    "pnl": -11.51,
    "r": -1.0
+  },
+  {
+   "id": 119,
+   "coin": "ETH",
+   "direction": "long",
+   "entry": 1575.04,
+   "sl": 1575.04,
+   "sl_initial": 1558.7471464372898,
+   "tp1": 1599.4792803440653,
+   "tp2": 1607.6257071254204,
+   "tp": 1607.6257071254204,
+   "qty": 1.2843494171842342,
+   "qty_open": 0.0,
+   "risk_usd": 23.74,
+   "notional": 2022.9,
+   "entry_ts": 1798224666,
+   "checked": 1798253470,
+   "reason": "„Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - “; sentiment ETH +0,43 (29 zpráv za 24 h); trend: cena 1 575 $ nad 50h průměrem 1 572 $; RSI 14: 46",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 15.69,
+   "unrealized": 0.0,
+   "last_price": 1581.64,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - Traders Union",
+   "fees": 2.030749,
+   "slippage": 0.812299,
+   "funding": -0.0112,
+   "funding_ts": 1798243200,
+   "trailing": false,
+   "atr": 10.861902375140106,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.1 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 23.74,
+   "tp1_ts": 1798236240,
+   "exit": 1575.04,
+   "exit_ts": 1798253640,
+   "exit_reason": "break-even",
+   "gross_pnl": 15.69,
+   "pnl": 12.86,
+   "r": 0.54
   }
  ],
  "equity": [
@@ -9691,14 +9753,14 @@
   ],
   [
    1798252858,
-   1989.18
+   1996.12
   ]
  ],
- "next_id": 122,
+ "next_id": 123,
  "streak_reset": 1798138020,
  "pause_until": 1798224420,
  "equity_last": [
-  1798253470,
-  1989.18
+  1798254000,
+  1996.12
  ]
 }
