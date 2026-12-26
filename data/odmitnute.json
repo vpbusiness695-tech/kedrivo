@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1722.28,
    "entry_ts": 1798225296,
-   "checked": 1798255887,
+   "checked": 1798256461,
    "reason": "„XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction - bloomin“; sentiment XRP +0,23 (33 zpráv za 24 h); trend: cena 0,8149 $ nad 50h průměrem 0,8134 $; RSI 14: 50",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": "365",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.71,
-   "last_price": 0.8095,
+   "unrealized": -8.75,
+   "last_price": 0.8109,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -26131,6 +26131,10 @@
   [
    1798252858,
    148.93
+  ],
+  [
+   1798256461,
+   151.89
   ]
  ],
  "next_id": 375,
