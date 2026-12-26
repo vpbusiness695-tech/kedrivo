@@ -23807,7 +23807,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,764 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,815 $.",
    "ts": 1798296667,
-   "valid_until": 1798312264,
+   "valid_until": 1798312873,
    "paper": true,
    "trend_ok": true,
    "sma50": 5.8151176,
@@ -23863,7 +23863,7 @@
    "messages": [
     6630
    ],
-   "checked_ts": 1798305064,
+   "checked_ts": 1798305673,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, RSI 10\n\nVstup: <b>5,730 $</b>\nStop-loss: <b>5,775 $</b> (1,5 × ATR)\nCíl 1: <b>5,663 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,641 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 55/50 obchodů)</b>\nPozice: 731,30403 AVAX ≈ 4 190,37 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5\">Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.</a> (Google News: XRP, −0,48, 3× zdroje)\n• sentiment AVAX −0,48 (1 zpráv za 24 h)\n• trend: cena 5,730 $ pod 50h průměrem 5,832 $ (−1,75 %)\n• RSI 14: 38\n• ATR 14 h: 0,0298 $ (0,52 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,775 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,832 $.\n⏳ Platí do 17:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 74×, úspěšnost 42 %, průměr −0,02R\n🥈 Druhý nejlepší: SOL short se skóre 91\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798305064
   },
@@ -24092,14 +24092,14 @@
    "direction": "long",
    "quality": 61,
    "components": {
-    "shoda zpráv a trendu": 19.4,
+    "shoda zpráv a trendu": 20.1,
     "síla sentimentu": 6.3,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 19, RSI 10",
+   "why": "shoda zpráv a trendu 20, RSI 10",
    "entry": 466.15,
    "sl": 463.7086009386005,
    "tp1": 469.8120985920992,
@@ -24115,12 +24115,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BNB +0,54 (1 zpráv za 24 h)",
-    "trend: cena 466,15 $ nad 50h průměrem 465,00 $ (+0,25 %)",
-    "RSI 14: 59",
-    "ATR 14 h: 1,628 $ (0,35 %)",
+    "trend: cena 466,24 $ nad 50h průměrem 465,00 $ (+0,27 %)",
+    "RSI 14: 60",
+    "ATR 14 h: 1,634 $ (0,35 %)",
     "riziko trhu: 🟢 Nízké (23/100)"
    ],
-   "reason_short": "„BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar“; sentiment BNB +0,54 (1 zpráv za 24 h); trend: cena 466,15 $ nad 50h průměrem 465,00 $; RSI 14: 59",
+   "reason_short": "„BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar“; sentiment BNB +0,54 (1 zpráv za 24 h); trend: cena 466,24 $ nad 50h průměrem 465,00 $; RSI 14: 60",
    "news": [
     {
      "title": "BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar",
@@ -24132,7 +24132,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 463,71 $ nebo se hodinová svíčka uzavře pod 50h průměrem 465,00 $.",
    "ts": 1798305064,
-   "valid_until": 1798312264,
+   "valid_until": 1798312873,
    "paper": true,
    "trend_ok": true,
    "sma50": 465.00023999999996,
@@ -24180,13 +24180,16 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2909.61
+    "notional_after": 2901.02
    },
    "id": "396",
    "status": "novy",
    "auto": false,
-   "messages": [],
-   "checked_ts": 1798305064
+   "messages": [
+    6655
+   ],
+   "checked_ts": 1798305673,
+   "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>61</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 20, RSI 10\n\nVstup: <b>466,24 $</b>\nStop-loss: <b>463,79 $</b> (1,5 × ATR)\nCíl 1: <b>469,92 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>471,14 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 6,22215 BNB ≈ 2 901,02 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUluc1lkeGtrTE5hWlJUcmZDMmlScmtuWXB1SzZMM0M0aWRvSlZkdmRUcUY0djEzUzdYNXdIWjQtNmV4MW1mSzNjZW5XRTZ1eUtBVUI0bXo0SXd1ZUstRVdHQXhpRlhWVmNSZENfVmp5dUFVcF9lYUF3WUswcUFzU25IcHdPWWM?oc=5\">BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar</a> (Google News: dogecoin, +0,54)\n• sentiment BNB +0,54 (1 zpráv za 24 h)\n• trend: cena 466,24 $ nad 50h průměrem 465,00 $ (+0,27 %)\n• RSI 14: 60\n• ATR 14 h: 1,634 $ (0,35 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 463,79 $ nebo se hodinová svíčka uzavře pod 50h průměrem 465,00 $.\n⏳ Platí do 20:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 48×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: SOL short se skóre 86\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }

@@ -1,24 +1,5 @@
 {
  "articles": {
-  "7962dcf1359a91fa": {
-   "title": "Bitcoin vs Gold vs the S&P 500: Which Investment Won in 2026? - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2JUM3B4QjRPZWZKdm1NMDRPTDMzWHgycmtQMkN5RnJfLVk5TjVJZXZxX3lwUWYyXzBTMXdHWjJ0cE56Z0RGQ1dQRXdyN2JSazgxQmJrNlBzNUttLTVMa3J3QkNTSGx6dDJfTnhoVlp5RGR2b21RcnVBVlRhWXdUQnF3WUtBNi1lNEtzRnRnNA?oc=5",
-   "summary": "Bitcoin vs Gold vs the S&P 500: Which Investment Won in 2026? Bitcoin News",
-   "published": 1798132768,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798133481,
-   "id": "7962dcf1359a91fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "147012953b7700ed": {
    "title": "XRP price at Dec 24, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWUxnaU9iaTRjRnZPc3dMUzYybVBqbS1tdnlVcnBJeEIyREUtZmlrMEZKaFFoU0FvVFNEdlJFcmNPZVVVV1FlOEtfLVVfcHVBUG44YUxYNm5Ka3MzVlREU1NPNWZzeWlBUmtkQ040ekpYd2lhUFdBZW9pSkJEdnVTUVdxUUp4YjFUSWhoSnNhVEx2Vk9TcjhxOXdHclZSOFFpMDFWM0V4RUJlaXZBTlE?oc=5",
@@ -786,23 +767,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "29f0f0ad3d9f0eb2": {
-   "title": "Nvidia Can “Do 20 Bucks a Share in Earnings in 2028” Without China, per Brad Gerstner. Time to Buy? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbWdyTUhDMnVWcFZHbktwN0NhMkVoX0RxS3d3T3VTd0lTc2tsemctZF8xekh3Q25SbXRvS2tQd2pBMzlNNGpiQjZkMl9yTkVjMjJvLTc4amtiUTVNaW5rX0p5NnJMM2RqQVlEV21JOVFaM0dfZlNqTEJwVVRPb2prdnkxckQ2R2hUd2lPX3c1ZkREZEltbi1RbTM2OA?oc=5",
-   "summary": "Nvidia Can “Do 20 Bucks a Share in Earnings in 2028” Without China, per Brad Gerstner. Time to Buy? Yahoo Finance",
-   "published": 1798132590,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798137661,
-   "id": "29f0f0ad3d9f0eb2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "5527fd3f29520fa8": {
    "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
@@ -1890,25 +1854,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "75c0ee6357a364d6": {
-   "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQmhYZjFPejVrZlNoV3Q0SzdYS2NmcGk4XzhWbXdyX3g1Wm1hNmFIV3RRcjJ0Q25LbXNBVTZWcHlzQTBqOUVqbnVBYWFEVTdmVzF5Y3c2WHJsYXFUcnNOSTY2d29FcEtRT2ZvaU1FbTNhQU5FOV9CVlZ1QXA2UnJIM2l5SjllWVUycGlyamFDRQ?oc=5",
-   "summary": "Anthropic Posts Quantum Notes on Bitcoin and Zcash The Defiant",
-   "published": 1798132333,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798143669,
-   "id": "75c0ee6357a364d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ba75e4e8001767c4": {
    "title": "Bitcoin (BTC) - Moomoo",
@@ -14358,23 +14303,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "01ac956da6d89438": {
-   "title": "Trump’s Affiliated Companies Were Allocated 80% of His Meme Coin. Why? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVoxdEhXQnNOWlBBbHdKS21MNmQyNE95NDlMd1JvSlFEb2t2VUhMeV9mRDY1ZXQzdDY1WGp2SUJDZU9fN1BUUmRDcU9CTmNUT0RIc1VWWUxMekFEMUtjRk9BeS1oamhxalNnQlF1SDYwc2lUTktIWGpPTWZrQmdvN1lDVEtpdWxnWkpVZUJOZVhhMmdnTVpwdjlIY3dWSU96YjAtUl9URy1oVjUzbkFjX2VRV19WUHZjZ1JXek9YanpUeFU?oc=5",
-   "summary": "Trump’s Affiliated Companies Were Allocated 80% of His Meme Coin. Why? 24/7 Wall St.",
-   "published": 1798132860,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798206669,
-   "id": "01ac956da6d89438",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f85a6b8ee4c4da1a": {
    "title": "60% Spike: XRP Ledger Records Bullish Recovery - TradingView",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONGFmdFZBQm1WTnM2QUxsOTlFOVdnTW5Xakt1Rjl3cFF1RkZabHNoSWdWdVA5bEVQUDJCX0t3SlZxRmlNQkxHWk1rVjYyMjM3ZFlFMlN2cUtFUU1TR1M5SGRFc2N0Y19Ya2dVY3RsRkhtc2VzenBqT0haNGFTQTdXXzlFVDB6eFkzNGZ5VVdtZ1FiYmtvYWw3RE9QOFpUTTdab0JBeA?oc=5",
@@ -21388,7 +21316,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9ef4c7a121a0c4aa": {
    "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Motley Fool",
@@ -26323,7 +26251,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "73db7ec2b54778e6": {
    "title": "Cardano Seeks Constitutional Amendment for Dijkstra Upgrade as ADA Delegates Vote on 15 Settings by Jan. 24 - TradingView",
@@ -27627,7 +27555,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a882918658bc7e3e": {
    "title": "SEC Repeals Two Stock-Trading Rules: How Will Investors Move Shares to the Blockchain? - Koin Bülteni",
@@ -27805,7 +27733,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fd52acbda5b57da7": {
    "title": "Binance Coin (BNB) - $463.70 - Bleap",
@@ -29605,7 +29533,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "0d1e3541522656b7": {
    "title": "Binance to move notified users to Bhutan-registered Binance Asia on January 1, 2027 - Crypto Briefing",
@@ -30497,7 +30425,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "5f0f575f45086306": {
    "title": "Arrow Finance Price (ARROW/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -31404,7 +31332,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0f4d0856e7771d3b": {
    "title": "Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically Cheap, but Comes With an Enormous Catch - The Globe and Mail",
@@ -31742,7 +31670,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5fe0ec8c12db21e7": {
    "title": "Michael Burry Pivots From Nvidia to Short an AI 'Bubble Stock' Lurking in Most Retirement Portfolios - FinanceBuzz",
@@ -33606,7 +33534,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a8a611fca2461624": {
    "title": "Key facts: Cardano releases node 12 pre-release for Preview; Protocol 12 live on two networks - TradingView",
@@ -34347,7 +34275,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a7c56ecb03458879": {
    "title": "Convert 0.001 BNB (Binance Coin) to EUR (EUR) - Bybit",
@@ -35040,7 +34968,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c5939351bb7497ce": {
    "title": "Bitcoin to Lag Gold Again Next Year, With Fair Value at $32,000: McGlone - bloomingbit",
@@ -36163,7 +36091,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0db0d524b5fd474b": {
    "title": "Ryukyu Golden Kings Okinawa vs Kyoto Hannaryz: Total Points - Coinbase",
@@ -38043,7 +37971,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dca6bbb443ce9734": {
    "title": "Convert 1 DOGE (Dogecoin) to NGN (Nigerian Naira) - Bybit",
@@ -38362,7 +38290,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3c88e317c2c109e8": {
    "title": "US Federal Reserve Expected to Raise Rates in January and March - www.jordannews.jo",
@@ -38807,7 +38735,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0c142aabd8462b68": {
    "title": "An XRP community proposal would burn 30.8 billi... - Pluang",
@@ -38845,7 +38773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "63e8f7c62b2477ee": {
    "title": "ShopinX (shopinx.io) Price Today | Live SHOPINX to USD Price, Chart & Market Data - Binance",
@@ -38862,7 +38790,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "f2a1389e399152d9": {
    "title": "Bitcoin ETFs head for first year of outflows: $7.45B - Cryptonews",
@@ -38954,7 +38882,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "18640b5adeeef59d": {
    "title": "Meet President Donald Trump's 3 Largest Stock Holdings - The Globe and Mail",
@@ -38971,7 +38899,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aac72c15e87bc635": {
    "title": "Nvidia Could Generate $250 Billion From SpaceX Alone in 2027 - Coinpaper",
@@ -39221,7 +39149,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "206f9ce47cc4cf5b": {
    "title": "Convert 0.1 KWD (Kuwaiti Dinar) to ADA (Cardano) - Bybit",
@@ -39276,7 +39204,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "da24e7ed78e2882c": {
    "title": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins - AOL.co.uk",
@@ -39632,7 +39560,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cf5a177aecdf54c6": {
    "title": "🚀 ETHEREUM (ETH) – BULLISH MOMENTUM IS BUILDING! 📊 Market - Bybit",
@@ -39788,6 +39716,308 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "4c3a6dec5441b0ee": {
+   "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+   "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+   "summary": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
+   "published": 1798305000,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798305673,
+   "id": "4c3a6dec5441b0ee",
+   "score": 0.291,
+   "words": [
+    "bullish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a20bc4ad3de6a15": {
+   "title": "Bitcoin : Michael Saylor Predicts a Future Where Owning 1 BTC Is Out of Reach - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQk1TcGpyb0NNVC1sRE9oM2Qxd3d3VFRtdFp3ZDNiOXZxTUE4QTJsVXR2RWt0OXFwekZfaUNHZXdzMmdIWkxCN3FNZW1TQXQ1Mm4yTHlYR091NXIweHBYMWZONG5ZNHIyM3NtbkQwV0NwaW51YThoeXFZbnBURkpKYVh0YlJkTW9hWVNSSEFtWGdFTmZUNjRQSGFFWWtUQS01bDd3aGItZW84TEU?oc=5",
+   "summary": "Bitcoin : Michael Saylor Predicts a Future Where Owning 1 BTC Is Out of Reach Cointribune",
+   "published": 1798304700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798305673,
+   "id": "8a20bc4ad3de6a15",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67a844668db96c2e": {
+   "title": "MSTR Stock Before Monday's 8-K: Strategy's 855,000 Bitcoin Cost $64.4 Billion and Are Worth About $42 Billion - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNW5aNG5rTE05ZXVYZU4zZFVwdEtZZUtSQ1VPNklkTnFvSGRvWmswT3BnZmhJVU1pdjZGSjV4NHVLWXoxVnZTejdXM3VRdm1zbmdMbXQ1SzVZaGVXbXA1VnEyTnJaMXZ4aXpObVhYams3eFpTN3pxaEEzdGM3cFBvWWFIRUlXbmc3bTk1UkQzT2VSVm1wZ2VqNTY0c0ZPRGpSZkJJVUo5YjBVTFNxekJFMlRqUHZobE5IelNpVWkwYUlqa2Z1azlidA?oc=5",
+   "summary": "MSTR Stock Before Monday's 8-K: Strategy's 855,000 Bitcoin Cost $64.4 Billion and Are Worth About $42 Billion FinanceFeeds",
+   "published": 1798304952,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798305673,
+   "id": "67a844668db96c2e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14f1338c40c7e213": {
+   "title": "Circle’s USDC falls below half of Solana’s stablecoin market - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMG9PbHdfRnZZZ3l0eno5c1AxR3UyQUozYTJqSHU4X2xSdFQ3NDJIZzJaYTM5N0w1QjBPMWE0WjRMQmowX0xGaS1RbDBXTndLc1NmekdZejdSaTZLM3k3UFNfQjZ1SmsySF9sdkVqSG1EODdrZUZsSDdycW1vVGRVMTVqM2RScG8tMWpYVldB?oc=5",
+   "summary": "Circle’s USDC falls below half of Solana’s stablecoin market PrimeXBT",
+   "published": 1798304508,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798305673,
+   "id": "14f1338c40c7e213",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5735cd0a1e9c1332": {
+   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWx6ZEtSLTV1YlhYcVd1QWlzQmhfeHJ4a000Y3VaNjMzUENkb0xVU21EMTl3dS1IVGUyVE5QRW5ERU9FRUNIWUxHOGc2aXBkNXI1ZHVtdlZNOGR1VlgzeWZRdkR5dlZKRWVfMUxsZUJnd1QtZ0VqcmlISmJMUUNNTUR3?oc=5",
+   "summary": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 Decrypt",
+   "published": 1798304463,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798305673,
+   "id": "5735cd0a1e9c1332",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c638771fffcf8d6e": {
+   "title": "Ripple wins federal trust bank charter in a year XRP slid below $1 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41eU9PeFhYT1pHdTFwMlhFMHRnd3VzbjZZUmFiVFZwVmliVFdTOWN4ZVFsd0VtRHpYN0w4TmctOHlLdFgyMTFmVzgzMmJYV0FJSEVFWFdwRmM4OWo0bEVLUzJXOHR5Y2oyaXBITGgyUzhtZEdJTkZjeC1meG9rZw?oc=5",
+   "summary": "Ripple wins federal trust bank charter in a year XRP slid below $1 Crypto Briefing",
+   "published": 1798305172,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798305673,
+   "id": "c638771fffcf8d6e",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c8467ef5d4169b4": {
+   "title": "XRP Community Debates Proposal to Burn Ripple Escrow - Peradaban.id",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zQm4zYWRDd2duY1piUnVzZ1RsbEpmQUw4M0VGdHRUV1MzY1djQWhVcWp3RkllZjJJLUpHSlFhNFBpMGtFcElxdWg3TDhaRDFXWW5NN2otOWZjSFZ0U1c1aGVycFY3dw?oc=5",
+   "summary": "XRP Community Debates Proposal to Burn Ripple Escrow Peradaban.id",
+   "published": 1798304940,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798305673,
+   "id": "9c8467ef5d4169b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62ebb082673a4553": {
+   "title": "XRP Ledger Proposal Targets Ripple Escrow Holdings for Burning - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aU3M2T1BtMlRQeVFZeW14Qy12MnNMT3c5eGtKekpKa245S0gtcEw0NDVPTmlheEM4Z1hHaWNMVUlDLUJTTUNEdUh0a0loZUQwRXNIWU9LX0VmdzhyVWxhd0wzd2w?oc=5",
+   "summary": "XRP Ledger Proposal Targets Ripple Escrow Holdings for Burning cwibc.co.id",
+   "published": 1798305300,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798305673,
+   "id": "62ebb082673a4553",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d276f238815e899b": {
+   "title": "🚨 VIP CRYPTO NEWS | XRP (RIPPLE) $XRP/USDT ⚡ MAJOR DEVELOP - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LM0VJNTFxOU5oWmlOWkUwanBRclJfMGtubVNMUTVQT3FWYXIyQ0h0WkZfbldGOFZKZWdKTFIyR1UwM1lFbmhoV2RyVm9tVDlkamkzUWFyM1RudFJaMk96NmJLcTJaNW92OGk4?oc=5",
+   "summary": "🚨 VIP CRYPTO NEWS | XRP (RIPPLE) $XRP/USDT ⚡ MAJOR DEVELOP Bybit",
+   "published": 1798230198,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798305673,
+   "id": "d276f238815e899b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1275a3b5f8c092ce": {
+   "title": "🔥 BNB NEWS: The Binance Ecosystem Remains in Focus $BNB/USDT - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jWFF6NGtMdUt4M2NBWmdfVmhLYkVqYzJqZ2ZWaTZiRUtySUo2d1RWOUFrajAyZ2hLWlBXdVE2QUJOVkdaOGhNWmY0MS1hSkhKUEo0allwM0pPdXVpQndiZldfUC13OWwzQkFz?oc=5",
+   "summary": "🔥 BNB NEWS: The Binance Ecosystem Remains in Focus $BNB/USDT Bybit",
+   "published": 1798299000,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798305673,
+   "id": "1275a3b5f8c092ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "69d017fc5f2424ca": {
+   "title": "Dogecoin Is Trading Well Below Its 200-Day Average. What History Shows the Last Time This Happened - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZVVtR0V5bzRGSzNXaEZXaHpYOGN4NEVveXU1TnpZX19FQ0xQWTJhUnZyNVdDcnpmZFZ0d2RabnlyM28telAzM01TMFdLX0VjeWphUXhpN3ZDR1pNTVZwbk5IY3V3cFBzaW55Ul94c0VGS0VnZVpUQnBtaVhfVlk2SFJpX1dJOWlFRmh2ZGUzaFlIbTU3d2pOUnBwZnlvRVJSOTBUNzl5NkpjTzIwU09uMzdBZGxORHBFeXAxSDNTWXNWUUdJOXplLU5HaXUydUhmTUNHaTBGVXBhUGphUVdxYlI5ZVdLV2szdUJ5Nw?oc=5",
+   "summary": "Dogecoin Is Trading Well Below Its 200-Day Average. What History Shows the Last Time This Happened 24/7 Wall St.",
+   "published": 1798305420,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798305673,
+   "id": "69d017fc5f2424ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4164152bb341d695": {
+   "title": "Tesla and SpaceX bitcoin: 30,221 BTC still 41% in profit - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlpTWFZtVXB3QlowajB6TjJaTXpIQmpVVGs4VFd1VVYzZUZuOWNTZldQeTB4dGJYVUhVVHZCRVM3MzJEMEJRbTR6aTk0WkpzbE1BdEVlZWwwd3ZWUHAwcUFacDJVU09SMFpKdFJEWXRDaGJJR096VGVGdFkzT185UDFBb0g?oc=5",
+   "summary": "Tesla and SpaceX bitcoin: 30,221 BTC still 41% in profit CryptoTicker.io",
+   "published": 1798280098,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798305673,
+   "id": "4164152bb341d695",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e0b3313f1266bd7": {
+   "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVBwWUZ6aWUzZ1F0OWRwWVhKOXZCVG8yenJkbk5DdXdoOFJHMF8wQXI3VXJhYWx6M09zSEVFLW9TRUdETkhoZE5RUURnOEFpTF9VaXV2YVRkbTJPOFMwU1MwRHZYeDh3NkF3MVp2ZXM2eWdwSzJTQURHdFEtSGxVRWlTU0dKUFpKNG1ZZzNoVlFYSGVqbTFBUVRNLUZISEk4ZU0w?oc=5",
+   "summary": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? Nasdaq",
+   "published": 1798280520,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798305673,
+   "id": "1e0b3313f1266bd7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "9e20c21bbc8149a1": {
+   "title": "Meet President Donald Trump's 3 Largest Stock Holdings - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMzJSZFo1cmw4N3pSQlZqLXBITldOTmhid0wyaUI0azl6a0V0UE1uTl9OdHNXc2ExWHNOU1VwRThzY183b1lLczBWcU5qejhXZGhiRU52aU5fd1Bxb2M0V1I4c3Fzd1dJRDAyNGZDUHpOeHRWWndka0tTX0p2SU9qSmFmTHRVZ0ZTZGljV1cxd2RFN3FIVUMtY1FWUXdHRVhMRk4tR2xmeEE1SXF6a2VETnhjYzBGU2l3TGxTSHlsVlNOMXB1WHhfVERGSl9vdjZDWjNPcQ?oc=5",
+   "summary": "Meet President Donald Trump's 3 Largest Stock Holdings The Globe and Mail",
+   "published": 1798302746,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798305673,
+   "id": "9e20c21bbc8149a1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "c1a8b42178c83320": {
+   "title": "Gold Could Stage A Comeback In 2027 Despite Two Fed Rate Hikes, Says Standard Chartered’s Suki Cooper - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQWl1MGZGSXpPNGxpVkZ4dVVFZ2tDd2ZVeGZBSDlMMjRTeFUzVGtHb1FUSzNYSkp5dHdOY1BTRjUySElaSFRTYk44NEN3aUtSa2VxYzk5X0tzNVRrd0tGX05QUEVLTVBPcDh0ck52dGNPR2lLR2dvc3dYRVNqelVqWmRjNkJNTEg3cWRaZ0F0RTJDNngzSHdURXVldWhxTGRWTW43bGhsNDFxenZoUWVlYlJwbmJabjlqNmoxcmx3Nk4wTjUzRzFWeWlmUDh2Z2hWSkQybTNKTU95NEVIRlIyZzJRWm9MclRwUHlLbEhLUHBHYTE3WTBr?oc=5",
+   "summary": "Gold Could Stage A Comeback In 2027 Despite Two Fed Rate Hikes, Says Standard Chartered’s Suki Cooper Stocktwits",
+   "published": 1798294397,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798305673,
+   "id": "c1a8b42178c83320",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e065cb5ce60a91b5": {
+   "title": "What Would Another Fed Rate Hike Mean for Crypto & Stocks? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVZLZW5uUFE3Qk90V3AyalJXbU4yRGZHVzlTYzBuZnBvbHVaMWN1YXhVT0phVkloT0NRdThwcEI1T2V3VXZPVWVlNnJta2QxU05ZTlA2R1IxTC1IVUFCTHNYWFd0RVdVeHZiQXg3SnJaYmczaVZYYU5NNlY3cUJSR0E1UHFjdmRaSm5qYlpwTEc?oc=5",
+   "summary": "What Would Another Fed Rate Hike Mean for Crypto & Stocks? Coinpaper",
+   "published": 1798305568,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798305673,
+   "id": "e065cb5ce60a91b5",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
