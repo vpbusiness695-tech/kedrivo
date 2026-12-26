@@ -1,5 +1,5 @@
 {
- "next_id": 389,
+ "next_id": 390,
  "items": {
   "181": {
    "coin": "LTC",
@@ -23754,6 +23754,117 @@
    "closed_ts": 1798272668,
    "tracked": true,
    "trade_id": 380
+  },
+  "389": {
+   "coin": "BTC",
+   "direction": "short",
+   "quality": 80,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 14.7,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 15",
+   "entry": 49167,
+   "sl": 49589.046223404526,
+   "tp1": 48533.9306648932,
+   "tp2": 48322.90755319094,
+   "tp": 48322.90755319094,
+   "sl_dist": 422.0462234045298,
+   "qty": 0.07859309651415251,
+   "notional": 3864.1867763113364,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BTC −0,08 (62 zpráv za 24 h)",
+    "trend: cena 49 167 $ pod 50h průměrem 49 639 $ (−0,95 %)",
+    "RSI 14: 43",
+    "ATR 14 h: 281,36 $ (0,57 %)",
+    "riziko trhu: 🟢 Nízké (23/100)"
+   ],
+   "reason_short": "„China Plans to Ban Storing and Repairing Bitcoin Miners - Altcoin Buzz“; sentiment BTC −0,08 (62 zpráv za 24 h); trend: cena 49 167 $ pod 50h průměrem 49 639 $; RSI 14: 43",
+   "news": [
+    {
+     "title": "China Plans to Ban Storing and Repairing Bitcoin Miners - Altcoin Buzz",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UVlZFamNOSkV5WGxBanhNSFo3M1NYUU1tMlpyNUVUU2J2b2Z6UExtTUZ4c2hRelMwREx0WThkbF9uVmFXU2JSWGFScVNwTFRVQjFLTnFRaFNUN3lEXzhiQUFVT25VMU1lRXdGTnp4eG5MbG8?oc=5",
+     "source": "Google News: crypto regulation",
+     "score": -0.905,
+     "count": 1
+    },
+    {
+     "title": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlBiRDFESExZZTRRYm11MVVDZzcwNG9KcVowUlcxdnpjWXBmLUJVUUp4WUh3cHk2VU1KRWQ1NUJBLVItS2FiX2pXVHRUODFfWE4zZnVvSkNOQ25YZHpuLTNLTUE2VEgwX3ZZRXRLdnJNdGhPMFc2Qk0xTTlhSFRpdVhhajluX0hnRTY3VTJYYW5oQWxneEJqZ3hvWTdWazd2cU5JaEZiVzBtSW94aTZBdzVZVGZMeVgwYXFiREt1VkV2U0k?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.929,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 49 589 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 639 $.",
+   "ts": 1798273217,
+   "valid_until": 1798280417,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 49639.128,
+   "rsi": 42.72503481171833,
+   "signal_type": "zpravy",
+   "atr": 281.3641489363532,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "80+",
+    "n": 46,
+    "winrate": 43.5,
+    "winrate_low": 32.2,
+    "kelly": null,
+    "why": "zatím neověřeno – 46/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.1",
+   "news_source": "Google News: crypto regulation",
+   "news_title": "China Plans to Ban Storing and Repairing Bitcoin Miners - Altcoin Buzz",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3864.19
+   },
+   "id": "389",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    6560
+   ],
+   "checked_ts": 1798273217,
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>80</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 15\n\nVstup: <b>49 167 $</b>\nStop-loss: <b>49 589 $</b> (1,5 × ATR)\nCíl 1: <b>48 534 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 323 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 46/50 obchodů)</b>\nPozice: 0,07859 BTC ≈ 3 864,19 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9UVlZFamNOSkV5WGxBanhNSFo3M1NYUU1tMlpyNUVUU2J2b2Z6UExtTUZ4c2hRelMwREx0WThkbF9uVmFXU2JSWGFScVNwTFRVQjFLTnFRaFNUN3lEXzhiQUFVT25VMU1lRXdGTnp4eG5MbG8?oc=5\">China Plans to Ban Storing and Repairing Bitcoin Miners - Altcoin Buzz</a> (Google News: crypto regulation, −0,91)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZlBiRDFESExZZTRRYm11MVVDZzcwNG9KcVowUlcxdnpjWXBmLUJVUUp4WUh3cHk2VU1KRWQ1NUJBLVItS2FiX2pXVHRUODFfWE4zZnVvSkNOQ25YZHpuLTNLTUE2VEgwX3ZZRXRLdnJNdGhPMFc2Qk0xTTlhSFRpdVhhajluX0hnRTY3VTJYYW5oQWxneEJqZ3hvWTdWazd2cU5JaEZiVzBtSW94aTZBdzVZVGZMeVgwYXFiREt1VkV2U0k?oc=5\">Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView</a> (Google News: bitcoin, −0,93, 2× zdroje)\n• sentiment BTC −0,08 (62 zpráv za 24 h)\n• trend: cena 49 167 $ pod 50h průměrem 49 639 $ (−0,95 %)\n• RSI 14: 43\n• ATR 14 h: 281,36 $ (0,57 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 589 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 639 $.\n⏳ Platí do 11:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 25×, úspěšnost 48 %, průměr +0,16R\n🥈 Druhý nejlepší: DOGE short se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
