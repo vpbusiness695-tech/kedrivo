@@ -1,45 +1,5 @@
 {
  "articles": {
-  "043a2bf5f6f78168": {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": 1798092000,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798092667,
-   "id": "043a2bf5f6f78168",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5f61116db16ad5ec": {
-   "title": "Cardano price: Foundation survey maps stake-pool costs and upgrade pressure - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUlQ5UFFKOU5BamxHS2x3ZlpwUUc4T01JVTdQTE1jYUh1QjBLY0l1bU9YZHVySTd4aENmMkVDakJYV0gzNnBaUEFGckN1aTYyaUFpMEVVM0NERGxkQ0p4c2pCeXVWZnU0NzQ4SkRnUDdndkpkQldPaVAxMzhFck1RNk9ZQ1hUWlR5NkhBUHJjUlQ4R2ZKSDZsUVJvTXdRYnZ4bHpMZXV2ZjVvWWlPVjlRN2FfUjBVX21EYUhmaUNETkdGUFNQaDhESmVnVTlTWnlaSGc?oc=5",
-   "summary": "Cardano price: Foundation survey maps stake-pool costs and upgrade pressure AD HOC NEWS",
-   "published": 1798092098,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798092667,
-   "id": "5f61116db16ad5ec",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e93e1d47e40d3d22": {
    "title": "BTC news: Bitcoin’s quantum security plans face a $1 fee for small balances - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQmpVdFVodWpNeXUxa1lHeFpURktBLVpoV1djMEFadXo4QWtUT3o3Z2VWMUc4UFdTRExkOFd1UGVrRU1NblRsbVppTFNGdEduMXdaMEFJSzc1S1ZWaTJpc0pxajNoZkx6UmVLOFpPS2Y1M2tpaVVHWmVzRW5DVFM3YXhqVmxKVHRMV2RjZjRaMGRoMndmZ0duTTdDczJkci0xUU5ha3BfQTFlTE5ZNHppa2NaeTdiNU1LdGZIMw?oc=5",
@@ -1165,27 +1125,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3d3916a3e1dc3da2": {
-   "title": "U.S. Spot Ethereum ETFs Post Second Straight Day of Net Outflows; 62 Billion Won Withdrawn from BlackRock's ETHA - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EdzB5RGFxYnJ0cHlPLTE4ZEVpSE1iUV9QQ1Z2ZHcyaS1jTkFXazluTUlCUkVVMzkyeEw5T1kyUHhBNHpvenY5dGxaME1ySmktUmJoMDhVeTNGYUdMUm5qcm5SVGJwcWdsMmNnVlZyRWNnTUNlT0E?oc=5",
-   "summary": "U.S. Spot Ethereum ETFs Post Second Straight Day of Net Outflows; 62 Billion Won Withdrawn from BlackRock's ETHA BigGo Finance",
-   "published": 1798091760,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798099863,
-   "id": "3d3916a3e1dc3da2",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "eee13b39f2edfe67": {
    "title": "Ripple and XRP Ledger Foundation Successfully Test Quantum-Resistant Digital Signatures - FinanceFeeds",
@@ -23250,7 +23189,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a7a72e5c7bf36897": {
    "title": "Arthur Hayes: Rising DeFi Application Valuations Could Lift ETH - TradingView",
