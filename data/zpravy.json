@@ -1,41 +1,5 @@
 {
  "articles": {
-  "bce3112c58bc792b": {
-   "title": "Gold subdued as US inflation data fuels Fed rate hike bets - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHJKdGh0cEstX1cyemNvemx5aGNReU5FS01qTDUyQnRxQll5QmtER3FDU2JsalNjd2ZQZzFucjF2WFZTQUIwWFdpQXJVNndwNFFYXzFHZmJYbjRWMGhZUjQ0TnRGVHJsMWxjX09Objk3NXpUMVdwN0hKVlh3cDcza2dXRlJvQno2LVVpdEVISGswU3pyV3M2aDdfelhfYjRNeUppQ3psUXZGeE11Y2hvYQ?oc=5",
-   "summary": "Gold subdued as US inflation data fuels Fed rate hike bets marketscreener.com",
-   "published": 1798072933,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798073463,
-   "id": "bce3112c58bc792b",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 4
-  },
-  "9eee2bdeae90538c": {
-   "title": "Gold Slips As Traders Expect Further US Rate Hikes - Finimize",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2drdVRTc0hwcU93S1gyMW9CejRzajBvOEEtamRnMWJQMzV6MGdXc1BTNXJCdEY4NlhTekhSOGllalhtZWNlUnJYdVdoMW12MU9QOWkxaUV5QXB3S0MwdXhuRGhrUUFEWGhhc3g4TWZNTmo1RU5yemlZYmtJejFZOG9FcTBfQQ?oc=5",
-   "summary": "Gold Slips As Traders Expect Further US Rate Hikes Finimize",
-   "published": 1798073249,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798073463,
-   "id": "9eee2bdeae90538c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "042deecc6a333ab0": {
    "title": "What Could 10,000 Cardano Be Worth in the Next Bull Market? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2RsTlliOU5QemNNNTFldUVZX3Q4ZmxIV2t3V1BXcklKcEVMaHAxTmpLWXZ0bzl0UUpaNkZMeE9iaEh0ZFZXRHU0aG5saHdScWd2YlN4R0NzVlBoMVkwZ1doUWg4THZPZU1rdTF4bGhEUnJwaGJ6ODVkMEJ5TmVMWm1IMEw4alhEbGt2c1dMUUVDa1dKMXFiYkRXVENha3VxalFQakxMMjNTZnZoS1VPSnNWVzdUaVE?oc=5",
@@ -43498,6 +43462,61 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "b2dc5bae1fcf0dfe": {
+   "title": "DeFi Protocol Looputo Loses $438,000 in Crypto After Admin Key Leak - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SRUJOUmNsRWRNNFVab045SzFMNmhrVnl4YnMxcXJjaHBlOEF1ZkNrR0p2RU84eHF0TGZVenBaSkpDVnFGejZSZFdiZjEwZzJOZEJncA?oc=5",
+   "summary": "DeFi Protocol Looputo Loses $438,000 in Crypto After Admin Key Leak bloomingbit",
+   "published": 1798244935,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798246273,
+   "id": "b2dc5bae1fcf0dfe",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd22d76b7e242c0f": {
+   "title": "Euro on the threshold of Christmas: results and prospects - Курс України",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV1hmMFpVbkFlQ2lHbWZrQW1lMEZodXpCZkM3SEJ3RThWZXhfQURvQlBvelR1OWhVekpPWGNKNzFoUU5QVUFMXzBLeWJzeHlnWVl0TlFZV0thMEt1V0lpTDR3elB4SnBfeUMwSkZ4VER4bWZuQ181ODlHMlRzN1IwMG1CcjBZN1k5RmtB?oc=5",
+   "summary": "Euro on the threshold of Christmas: results and prospects Курс України",
+   "published": 1798180320,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798246273,
+   "id": "dd22d76b7e242c0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd4b9be65e6dfea5": {
+   "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Dunya News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXF2bDVYVG9jUUk2NVVfXzJ3NU1rRXBiUWk5NzBrbFJkSjZHWTlMRnZON0dablY3TEtCRE9GS3BqUENsZzdpb2lHaGlOLWFlbHRqVzJRaVd5QUxVZ0gyZU5rRXAzNFhmNXNiZWZpNkh4WXZVb1g2cVNqVjVMOWNFR1hrOVJtVjZNR3RudFJTRlM5cHRGMzVpQmlVQno1R0pBVDZqaGFLaVVVLTN40gFWQVVfeXFMUHB5NnhjRFpsbC1BcXpZWGgwSmF6Q0ptZTRQNzZSc1ByLWhIS2tMMVotVHREV3RvYjF4YVpWa0NXRUU4dndMcHpHdVhwT1J0N091ZjQ0Qnc?oc=5",
+   "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Dunya News",
+   "published": 1798180425,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798246273,
+   "id": "fd4b9be65e6dfea5",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
