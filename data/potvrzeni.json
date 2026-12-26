@@ -77,12 +77,10 @@
   "SOL-long": {
    "coin": "SOL",
    "direction": "long",
-   "since": 1798236671,
-   "until": 1798243871,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1798239600,
-   "confirm_price": 61.35
+   "since": 1798249284,
+   "until": 1798256484,
+   "status": null,
+   "trades": []
   },
   "DOGE-long": {
    "coin": "DOGE",
