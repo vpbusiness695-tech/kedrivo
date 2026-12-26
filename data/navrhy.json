@@ -1,122 +1,6 @@
 {
  "next_id": 399,
  "items": {
-  "185": {
-   "coin": "LTC",
-   "direction": "long",
-   "quality": 97,
-   "components": {
-    "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 32.4,
-    "RSI": 10.0,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 10.0,
-    "volatilita": 10.0
-   },
-   "why": "síla sentimentu 32, shoda zpráv a trendu 30",
-   "entry": 39.82,
-   "sl": 39.25127224894582,
-   "tp1": 40.673091626581275,
-   "tp2": 40.95745550210837,
-   "tp": 40.95745550210837,
-   "sl_dist": 0.5687277510541845,
-   "qty": 61.8560855653645,
-   "notional": 2463.1093272128146,
-   "risk_usd": 38.603,
-   "profit_tp1": 28.95225,
-   "profit_full": 67.55525,
-   "rr": 2.0,
-   "size_factor": 1.0,
-   "reasons": [
-    "sentiment LTC +0,56 (7 zpráv za 24 h)",
-    "trend: cena 39,82 $ nad 50h průměrem 38,93 $ (+2,28 %)",
-    "RSI 14: 60",
-    "ATR 14 h: 0,3792 $ (0,95 %)",
-    "riziko trhu: 🟢 Nízké (29/100)"
-   ],
-   "reason_short": "„Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi“; sentiment LTC +0,56 (7 zpráv za 24 h); trend: cena 39,82 $ nad 50h průměrem 38,93 $; RSI 14: 60",
-   "news": [
-    {
-     "title": "Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDRvSXNRdzdkaGYwYjdmUk9TOXdVMGVDSU16bmFCUGRvSHBUZzdzWGMzREJLZnMwM0lIQlRtaDBvVFBtWmF3SGFhdjBla3VLMG9kMGhJT1RGTGhmajJlMzIzeVNodnZnYndsV0ZYSVpLLTRVVjdYQVNkMUpaV1c0WXQzRmpBSUFoQTFIR1BYNy13cVdJeTJFbHNITQ?oc=5",
-     "source": "Google News: litecoin",
-     "score": 0.834,
-     "count": 1
-    },
-    {
-     "title": "LTC rallies as buyer support sustains an upward price move - Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTjAyUUhMV0hwVHBGSjA2ZHQyLWJpc28tWnppcVpXZTJZd2s1UmJxeDFITkZDRVlzbEUtSmw3YlNfRUg3dTF2aDZWQ0RYM20wWGZYYlJvUDkzVENYZ096VzRYdHZrQm42bC1JbVRYV1Z1QVFNX19VcVJtN1FvM24ySXZleDhzS2RPTjVnR0hibS1pY0NzUjdsZUIwM2Q2YTBlWi1TTQ?oc=5",
-     "source": "Google News: litecoin",
-     "score": 0.782,
-     "count": 1
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 39,25 $ nebo se hodinová svíčka uzavře pod 50h průměrem 38,93 $.",
-   "ts": 1797101454,
-   "valid_until": 1797124261,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 38.931828,
-   "rsi": 60.48685719940854,
-   "signal_type": "zpravy",
-   "atr": 0.379151834036123,
-   "base_risk_usd": 38.603,
-   "normal_risk_usd": 38.603,
-   "market_factor": 1.0,
-   "quality_factor": 1.0,
-   "sizing": {
-    "factor": 1.0,
-    "phase": "A",
-    "bucket": "80+",
-    "n": 16,
-    "winrate": 56.2,
-    "winrate_low": 36.5,
-    "kelly": null,
-    "why": "zatím neověřeno – 16/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi",
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": false,
-     "why": "BTC za 4 h -2.0 ATR – nelongovat altcoin"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 1.0,
-    "notes": [],
-    "risk_after_pct": 2.0,
-    "risk_limit_pct": 4.0,
-    "notional_after": 2463.11
-   },
-   "id": "185",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [
-    3233
-   ],
-   "checked_ts": 1797117061,
-   "text": "🎯 <b>Nový návrh: LTC LONG 📈</b> · skóre <b>81</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 30, shoda zpráv a trendu 30\n\nVstup: <b>39,97 $</b>\nStop-loss: <b>39,26 $</b> (1,5 × ATR)\nCíl 1: <b>41,03 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>41,38 $</b> (2R)\nVelikost: <b>50 % (skóre 80+, zatím neověřeno – 16/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 25,36383 LTC ≈ 1 013,79 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDRvSXNRdzdkaGYwYjdmUk9TOXdVMGVDSU16bmFCUGRvSHBUZzdzWGMzREJLZnMwM0lIQlRtaDBvVFBtWmF3SGFhdjBla3VLMG9kMGhJT1RGTGhmajJlMzIzeVNodnZnYndsV0ZYSVpLLTRVVjdYQVNkMUpaV1c0WXQzRmpBSUFoQTFIR1BYNy13cVdJeTJFbHNITQ?oc=5\">Litecoin Price Surges 13% as Shark and Whale Wallets Grow, Can LTC Hit $45? - Blockonomi</a> (Google News: litecoin, +0,83)\n📰 <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOTjAyUUhMV0hwVHBGSjA2ZHQyLWJpc28tWnppcVpXZTJZd2s1UmJxeDFITkZDRVlzbEUtSmw3YlNfRUg3dTF2aDZWQ0RYM20wWGZYYlJvUDkzVENYZ096VzRYdHZrQm42bC1JbVRYV1Z1QVFNX19VcVJtN1FvM24ySXZleDhzS2RPTjVnR0hibS1pY0NzUjdsZUIwM2Q2YTBlWi1TTQ?oc=5\">LTC rallies as buyer support sustains an upward price move - Traders Union</a> (Google News: litecoin, +0,78)\n• sentiment LTC +0,52 (10 zpráv za 24 h)\n• trend: cena 39,97 $ nad 50h průměrem 38,90 $ (+2,75 %)\n• RSI 14: 70\n• ATR 14 h: 0,4703 $ (1,18 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 39,26 $ nebo se hodinová svíčka uzavře pod 50h průměrem 38,90 $.\n⏳ Platí do 21:50 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 17×, úspěšnost 41 %, průměr −0,19R\n🥈 Druhý nejlepší: BTC long se skóre 65\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797117061,
-   "invalid_reason": "papír: pauza po 3 ztrátách v řadě",
-   "closed_ts": 1797117663,
-   "tracked": true,
-   "trade_id": 178
-  },
   "186": {
    "coin": "DOGE",
    "direction": "long",
@@ -24094,16 +23978,16 @@
   "396": {
    "coin": "BNB",
    "direction": "long",
-   "quality": 63,
+   "quality": 64,
    "components": {
-    "shoda zpráv a trendu": 30.0,
+    "shoda zpráv a trendu": 29.3,
     "síla sentimentu": 6.3,
-    "RSI": 1.5,
+    "RSI": 3.9,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, riziko trhu 10",
+   "why": "shoda zpráv a trendu 29, riziko trhu 10",
    "entry": 467.36,
    "sl": 464.88131432802135,
    "tp1": 471.078028507968,
@@ -24119,12 +24003,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BNB +0,54 (1 zpráv za 24 h)",
-    "trend: cena 467,88 $ nad 50h průměrem 464,99 $ (+0,62 %)",
-    "RSI 14: 70",
+    "trend: cena 467,43 $ nad 50h průměrem 464,98 $ (+0,53 %)",
+    "RSI 14: 68",
     "ATR 14 h: 1,690 $ (0,36 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar“; sentiment BNB +0,54 (1 zpráv za 24 h); trend: cena 467,88 $ nad 50h průměrem 464,99 $; RSI 14: 70",
+   "reason_short": "„BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar“; sentiment BNB +0,54 (1 zpráv za 24 h); trend: cena 467,43 $ nad 50h průměrem 464,98 $; RSI 14: 68",
    "news": [
     {
      "title": "BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar",
@@ -24136,7 +24020,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 464,88 $ nebo se hodinová svíčka uzavře pod 50h průměrem 464,97 $.",
    "ts": 1798305064,
-   "valid_until": 1798317670,
+   "valid_until": 1798318283,
    "paper": true,
    "trend_ok": true,
    "sma50": 464.97048,
@@ -24184,7 +24068,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2833.05
+    "notional_after": 2830.88
    },
    "id": "396",
    "status": "novy",
@@ -24192,44 +24076,44 @@
    "messages": [
     6655
    ],
-   "checked_ts": 1798310470,
+   "checked_ts": 1798311083,
    "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>61</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 20, RSI 10\n\nVstup: <b>466,24 $</b>\nStop-loss: <b>463,79 $</b> (1,5 × ATR)\nCíl 1: <b>469,92 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>471,14 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 6,22215 BNB ≈ 2 901,02 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUluc1lkeGtrTE5hWlJUcmZDMmlScmtuWXB1SzZMM0M0aWRvSlZkdmRUcUY0djEzUzdYNXdIWjQtNmV4MW1mSzNjZW5XRTZ1eUtBVUI0bXo0SXd1ZUstRVdHQXhpRlhWVmNSZENfVmp5dUFVcF9lYUF3WUswcUFzU25IcHdPWWM?oc=5\">BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar</a> (Google News: dogecoin, +0,54)\n• sentiment BNB +0,54 (1 zpráv za 24 h)\n• trend: cena 466,24 $ nad 50h průměrem 465,00 $ (+0,27 %)\n• RSI 14: 60\n• ATR 14 h: 1,634 $ (0,35 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 463,79 $ nebo se hodinová svíčka uzavře pod 50h průměrem 465,00 $.\n⏳ Platí do 20:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 48×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: SOL short se skóre 86\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798308666
   },
   "397": {
    "coin": "ETH",
    "direction": "long",
-   "quality": 70,
+   "quality": 67,
    "components": {
-    "shoda zpráv a trendu": 28.7,
+    "shoda zpráv a trendu": 22.9,
     "síla sentimentu": 10.0,
-    "RSI": 5.9,
+    "RSI": 9.4,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 29, síla sentimentu 10",
+   "why": "shoda zpráv a trendu 23, síla sentimentu 10",
    "entry": 1584.25,
    "sl": 1573.5195260972748,
    "tp1": 1600.3457108540879,
    "tp2": 1605.7109478054504,
    "tp": 1605.7109478054504,
    "sl_dist": 10.730473902725237,
-   "qty": 2.9830199213715147,
-   "notional": 4725.849310432822,
-   "risk_usd": 38.603,
-   "profit_tp1": 28.95225,
-   "profit_full": 67.55525,
+   "qty": 1.4915099606857574,
+   "notional": 2362.924655216411,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
     "sentiment ETH −0,04 (31 zpráv za 24 h)",
-    "trend: cena 1 584 $ nad 50h průměrem 1 574 $ (+0,64 %)",
-    "RSI 14: 66",
-    "ATR 14 h: 7,154 $ (0,45 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "trend: cena 1 581 $ nad 50h průměrem 1 574 $ (+0,45 %)",
+    "RSI 14: 63",
+    "ATR 14 h: 7,289 $ (0,46 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High - CryptoPot“; sentiment ETH −0,04 (31 zpráv za 24 h); trend: cena 1 584 $ nad 50h průměrem 1 574 $; RSI 14: 66",
+   "reason_short": "„Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High - CryptoPot“; sentiment ETH −0,04 (31 zpráv za 24 h); trend: cena 1 581 $ nad 50h průměrem 1 574 $; RSI 14: 63",
    "news": [
     {
      "title": "Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High - CryptoPotato",
@@ -24248,7 +24132,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 1 574 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 574 $.",
    "ts": 1798307469,
-   "valid_until": 1798317670,
+   "valid_until": 1798318283,
    "paper": true,
    "trend_ok": true,
    "sma50": 1573.8108,
@@ -24258,16 +24142,16 @@
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
-   "quality_factor": 1.0,
+   "quality_factor": 0.5,
    "sizing": {
-    "factor": 1.0,
+    "factor": 0.5,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 55,
-    "winrate": 41.8,
-    "winrate_low": 31.5,
-    "kelly": -0.2805,
-    "why": "pásmo vráceno do fáze A (ztrátové 638× po sobě)",
+    "bucket": "60–69",
+    "n": 22,
+    "winrate": 31.8,
+    "winrate_low": 18.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 22/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -24292,11 +24176,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 1.0,
+    "factor": 0.5,
     "notes": [],
-    "risk_after_pct": 2.0,
+    "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4724.89
+    "notional_after": 2322.58
    },
    "id": "397",
    "status": "novy",
@@ -24304,7 +24188,7 @@
    "messages": [
     6662
    ],
-   "checked_ts": 1798310470,
+   "checked_ts": 1798311083,
    "text": "🎯 <b>Nový návrh: ETH LONG 📈</b> · skóre <b>62</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 17, síla sentimentu 10\n\nVstup: <b>1 577 $</b>\nStop-loss: <b>1 567 $</b> (1,5 × ATR)\nCíl 1: <b>1 593 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 599 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 1,49459 ETH ≈ 2 357,34 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEhzeEZheUpuZE5KRUVySm9LcWRtNE9BdnRmMFpBWk9NZnBDNDRNN3g0S0RrY1drOEY1X2lPdmpob0pKU2x0cDZzRVVlRm9hY2M5Nk1SZDh4VEYtdFRWV0NDVGY4MFdXb3lscnVGMU1NaEpUMlU5TU1uTkM0Wi1wUjRSUQ?oc=5\">RLUSD supply exceeds $3.15 billion at a new all-time high as Ethereum holds $2.44 billion, up 20% in 30 days, and XRP Le</a> (Google News: XRP, +0,81)\n📰 <a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDBPZllicEhHbmdXRGQxSHk4a1lNV3RndmRQUTQ3XzJ0TEZBZGZVVHFHenVPUWJoY0pHdEllRUZhSDAxZUZYc3FZMEVabHhlUEpLY2RKcHNKTHp3WWFXbjFTNGk3Ui1iRjd2aFBNSGNjdm9peFc2X2RnNUxROVV5dm5wRzdITG9QZTdjRA?oc=5\">Ethereum Price Prediction: ETH Could Rally 73% by May 2027 - Coinpaper</a> (Google News: ethereum, +0,78)\n• sentiment ETH −0,11 (32 zpráv za 24 h)\n• trend: cena 1 577 $ nad 50h průměrem 1 574 $ (+0,23 %)\n• RSI 14: 58\n• ATR 14 h: 7,142 $ (0,45 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 1 567 $ nebo se hodinová svíčka uzavře pod 50h průměrem 1 574 $.\n⏳ Platí do 20:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ETH long): 6×, úspěšnost 50 %, průměr +0,07R\n🥈 Druhý nejlepší: AVAX short se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798308666
   },
@@ -24411,13 +24295,17 @@
     "notional_after": 4528.89
    },
    "id": "398",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     6670
    ],
    "checked_ts": 1798310470,
-   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>77</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 31, shoda zpráv a trendu 11\n\nVstup: <b>0,8087 $</b>\nStop-loss: <b>0,8029 $</b> (1,5 × ATR)\nCíl 1: <b>0,8174 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8202 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 55/50 obchodů)</b>\nPozice: 5 600,10614 XRP ≈ 4 528,89 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEhzeEZheUpuZE5KRUVySm9LcWRtNE9BdnRmMFpBWk9NZnBDNDRNN3g0S0RrY1drOEY1X2lPdmpob0pKU2x0cDZzRVVlRm9hY2M5Nk1SZDh4VEYtdFRWV0NDVGY4MFdXb3lscnVGMU1NaEpUMlU5TU1uTkM0Wi1wUjRSUQ?oc=5\">RLUSD supply exceeds $3.15 billion at a new all-time high as Ethereum holds $2.44 billion, up 20% in 30 days, and XRP Le</a> (Google News: XRP, +0,81)\n📰 <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPMldoNWVRT0JLU3p4REh0eTEwNTFtYTlEajF2MHpXekRGd3Z5YTZHZG9BYkZtVTVLOG0xcDlQT1FsVk9JeFprWGVfZXM2dmtTbUZZaDIxUi1qSC1jS1JtZTVTT05tQm5jODFkdkFybHBucmRhZkVBTWttdGpvVzlxRGRUYTJfUlpLVHI3Y0R5ZEpGeEVWQllj?oc=5\">XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - Yahoo Finance</a> (Google News: XRP, +0,98)\n• sentiment XRP +0,36 (17 zpráv za 24 h)\n• trend: cena 0,8087 $ nad 50h průměrem 0,8084 $ (+0,04 %)\n• RSI 14: 56\n• ATR 14 h: 0,0038 $ (0,48 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,8029 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,8084 $.\n⏳ Platí do 21:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP long): 7×, úspěšnost 43 %, průměr −0,01R\n🥈 Druhý nejlepší: BTC long se skóre 80\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>77</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 31, shoda zpráv a trendu 11\n\nVstup: <b>0,8087 $</b>\nStop-loss: <b>0,8029 $</b> (1,5 × ATR)\nCíl 1: <b>0,8174 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8202 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 55/50 obchodů)</b>\nPozice: 5 600,10614 XRP ≈ 4 528,89 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEhzeEZheUpuZE5KRUVySm9LcWRtNE9BdnRmMFpBWk9NZnBDNDRNN3g0S0RrY1drOEY1X2lPdmpob0pKU2x0cDZzRVVlRm9hY2M5Nk1SZDh4VEYtdFRWV0NDVGY4MFdXb3lscnVGMU1NaEpUMlU5TU1uTkM0Wi1wUjRSUQ?oc=5\">RLUSD supply exceeds $3.15 billion at a new all-time high as Ethereum holds $2.44 billion, up 20% in 30 days, and XRP Le</a> (Google News: XRP, +0,81)\n📰 <a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPMldoNWVRT0JLU3p4REh0eTEwNTFtYTlEajF2MHpXekRGd3Z5YTZHZG9BYkZtVTVLOG0xcDlQT1FsVk9JeFprWGVfZXM2dmtTbUZZaDIxUi1qSC1jS1JtZTVTT05tQm5jODFkdkFybHBucmRhZkVBTWttdGpvVzlxRGRUYTJfUlpLVHI3Y0R5ZEpGeEVWQllj?oc=5\">XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - Yahoo Finance</a> (Google News: XRP, +0,98)\n• sentiment XRP +0,36 (17 zpráv za 24 h)\n• trend: cena 0,8087 $ nad 50h průměrem 0,8084 $ (+0,04 %)\n• RSI 14: 56\n• ATR 14 h: 0,0038 $ (0,48 %)\n• riziko trhu: 🟢 Nízké (25/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,8029 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,8084 $.\n⏳ Platí do 21:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP long): 7×, úspěšnost 43 %, průměr −0,01R\n🥈 Druhý nejlepší: BTC long se skóre 80\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "cena je pod 50h průměrem",
+   "closed_ts": 1798311083,
+   "tracked": true,
+   "trade_id": 388
   }
  }
 }
