@@ -1,122 +1,6 @@
 {
  "next_id": 396,
  "items": {
-  "184": {
-   "coin": "BTC",
-   "direction": "long",
-   "quality": 74,
-   "components": {
-    "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 10.0,
-    "RSI": 9.2,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 10.0,
-    "volatilita": 10.0
-   },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 10",
-   "entry": 48025,
-   "sl": 47745.1840212075,
-   "tp1": 48444.72396818875,
-   "tp2": 48584.631957585,
-   "tp": 48584.631957585,
-   "sl_dist": 279.8159787925006,
-   "qty": 0.11129431037152226,
-   "notional": 5344.909255592357,
-   "risk_usd": 38.603,
-   "profit_tp1": 28.95225,
-   "profit_full": 67.55525,
-   "rr": 2.0,
-   "size_factor": 1.0,
-   "reasons": [
-    "sentiment BTC −0,18 (75 zpráv za 24 h)",
-    "trend: cena 48 025 $ nad 50h průměrem 47 534 $ (+1,03 %)",
-    "RSI 14: 63",
-    "ATR 14 h: 186,54 $ (0,39 %)",
-    "riziko trhu: 🟢 Nízké (31/100)"
-   ],
-   "reason_short": "„Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire“; sentiment BTC −0,18 (75 zpráv za 24 h); trend: cena 48 025 $ nad 50h průměrem 47 534 $; RSI 14: 63",
-   "news": [
-    {
-     "title": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzYxTWtrRzJUOEpPcjEycExCeEFSdnhfVnBLS0dlZ284S20xNG5lZHVkMGtrdmFuMFNCV09iM2t6VGVyUURGZWE4WE1UbU1DN09SOGhPYzE4dGlzSlM4bkVLTkNzR2duTFRqWkxfamhHZzlRRFlzZjd0YVFmNVNxclY3Yk9MQ195c0Roa09UWDdzUmNCb3FkVHBkSEM5T0FWRTlUNXNjTTdTemNRZHRhQ1FnYlpjazZHeVFQLUkwc2RKR3B6Y2c?oc=5",
-     "source": "Google News: bitcoin",
-     "score": 0.96,
-     "count": 2
-    },
-    {
-     "title": "Why Is Bitcoin Up Today? Price Jumps 5.35% to $48,131 as It Recovers Part of Its December Slide - Around Prague",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2EtMFFuVTI1akdGY3g1d3VZaTdHd0czSW0tVWVncE1IZVBqLUluMzZxOV93NS1DZ0gyUXY5cHdFNWhJLWsxMVBKb2J2VjE1Mkx6MGNYMzc5NE84NzRBeGl1TW8yM25tTEtXclRrWFVvUWVDaWpKb2xBMi1RVm1OMHloOENIUE1zTmFzRzdxMHY5YkxJWFFDVXRZOEhtTC04U2hVTjNVY3ZqNS1FLXBHb2F3?oc=5",
-     "source": "Google News: bitcoin",
-     "score": 0.938,
-     "count": 1
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 47 745 $ nebo se hodinová svíčka uzavře pod 50h průměrem 47 534 $.",
-   "ts": 1797094263,
-   "valid_until": 1797119399,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 47534.41,
-   "rsi": 62.76342295329554,
-   "signal_type": "zpravy",
-   "atr": 186.54398586166707,
-   "base_risk_usd": 38.603,
-   "normal_risk_usd": 38.603,
-   "market_factor": 1.0,
-   "quality_factor": 1.0,
-   "sizing": {
-    "factor": 1.0,
-    "phase": "A",
-    "bucket": "70–79",
-    "n": 28,
-    "winrate": 35.7,
-    "winrate_low": 22.7,
-    "kelly": null,
-    "why": "zatím neověřeno – 28/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 1.0,
-    "notes": [],
-    "risk_after_pct": 2.0,
-    "risk_limit_pct": 4.0,
-    "notional_after": 5344.91
-   },
-   "id": "184",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [
-    3214
-   ],
-   "checked_ts": 1797112199,
-   "text": "🎯 <b>Nový návrh: BTC LONG 📈</b> · skóre <b>73</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>47 977 $</b>\nStop-loss: <b>47 653 $</b> (1,5 × ATR)\nCíl 1: <b>48 462 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 624 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 27/50 obchodů)</b>\nPozice: 0,09887 BTC ≈ 4 743,45 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzYxTWtrRzJUOEpPcjEycExCeEFSdnhfVnBLS0dlZ284S20xNG5lZHVkMGtrdmFuMFNCV09iM2t6VGVyUURGZWE4WE1UbU1DN09SOGhPYzE4dGlzSlM4bkVLTkNzR2duTFRqWkxfamhHZzlRRFlzZjd0YVFmNVNxclY3Yk9MQ195c0Roa09UWDdzUmNCb3FkVHBkSEM5T0FWRTlUNXNjTTdTemNRZHRhQ1FnYlpjazZHeVFQLUkwc2RKR3B6Y2c?oc=5\">Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire</a> (Google News: bitcoin, +0,96)\n📰 <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2EtMFFuVTI1akdGY3g1d3VZaTdHd0czSW0tVWVncE1IZVBqLUluMzZxOV93NS1DZ0gyUXY5cHdFNWhJLWsxMVBKb2J2VjE1Mkx6MGNYMzc5NE84NzRBeGl1TW8yM25tTEtXclRrWFVvUWVDaWpKb2xBMi1RVm1OMHloOENIUE1zTmFzRzdxMHY5YkxJWFFDVXRZOEhtTC04U2hVTjNVY3ZqNS1FLXBHb2F3?oc=5\">Why Is Bitcoin Up Today? Price Jumps 5.35% to $48,131 as It Recovers Part of Its December Slide - Around Prague</a> (Google News: bitcoin, +0,94)\n• sentiment BTC −0,18 (76 zpráv za 24 h)\n• trend: cena 47 977 $ nad 50h průměrem 47 309 $ (+1,41 %)\n• RSI 14: 64\n• ATR 14 h: 215,67 $ (0,45 %)\n• riziko trhu: 🟢 Nízké (32/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 47 653 $ nebo se hodinová svíčka uzavře pod 50h průměrem 47 309 $.\n⏳ Platí do 19:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 15×, úspěšnost 47 %, průměr −0,08R\n🥈 Druhý nejlepší: ETH long se skóre 96\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797112199,
-   "invalid_reason": "zprávy nepodporují long (sentiment −0,18), skóre kvality 35 < 60",
-   "closed_ts": 1797112889,
-   "tracked": true,
-   "trade_id": 177
-  },
   "185": {
    "coin": "LTC",
    "direction": "long",
@@ -23909,7 +23793,7 @@
     "trend: cena 5,700 $ pod 50h průměrem 5,818 $ (−2,03 %)",
     "RSI 14: 32",
     "ATR 14 h: 0,0292 $ (0,51 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
    "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,48 (1 zpráv za 24 h); trend: cena 5,700 $ pod 50h průměrem 5,818 $; RSI 14: 32",
    "news": [
@@ -23923,7 +23807,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,744 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,822 $.",
    "ts": 1798296667,
-   "valid_until": 1798310461,
+   "valid_until": 1798311075,
    "paper": true,
    "trend_ok": true,
    "sma50": 5.8223312,
@@ -23979,7 +23863,7 @@
    "messages": [
     6630
    ],
-   "checked_ts": 1798303261,
+   "checked_ts": 1798303875,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, RSI 10\n\nVstup: <b>5,730 $</b>\nStop-loss: <b>5,775 $</b> (1,5 × ATR)\nCíl 1: <b>5,663 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,641 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 55/50 obchodů)</b>\nPozice: 731,30403 AVAX ≈ 4 190,37 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5\">Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.</a> (Google News: XRP, −0,48, 3× zdroje)\n• sentiment AVAX −0,48 (1 zpráv za 24 h)\n• trend: cena 5,730 $ pod 50h průměrem 5,832 $ (−1,75 %)\n• RSI 14: 38\n• ATR 14 h: 0,0298 $ (0,52 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,775 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,832 $.\n⏳ Platí do 17:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 74×, úspěšnost 42 %, průměr −0,02R\n🥈 Druhý nejlepší: SOL short se skóre 91\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798301916
   },
