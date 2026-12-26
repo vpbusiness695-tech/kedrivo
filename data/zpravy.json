@@ -1,24 +1,5 @@
 {
  "articles": {
-  "e964da66cb605c13": {
-   "title": "Ethereum Attester Slashing Pause - App Developer Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tcHQ2bDFpTmlzMzQtaFVud0dtcjBabEVxdW9aekU3bWFONnpxRlZ1ZHQwM0hRTDRGMkpzbmhNZWVkQlhkRmx2d3lYYUVRQjdtME1kSWZSSTZGWkxWbHV0Uy1RaUFad0lrd2JiUS1PNWVJaXZ3?oc=5",
-   "summary": "Ethereum Attester Slashing Pause App Developer Magazine",
-   "published": 1798126220,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798126871,
-   "id": "e964da66cb605c13",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "01854dc083be51ad": {
    "title": "Why Is Ethereum Up Today? Ether Reclaims $1,500 While Wall Street Opens Its Santa Rally Window - Around Prague",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUZRSHlXbDZOVFRGOTNVNEJNdlBMamVQTkUxdTMtUkRqNXJ6andWbEVPTjdCNHdZNVJPSlF3ZTltWkkyUjhkM2RSX1VVTWcyUG9XaFpGdFFHbURRN3RoRUhJekdMc01ESTA4SktYeF9wSmo0NUZwTTNtSUExcXhLSXNOazlpTFBpMXVnU1ZrQ0xCQmZ6ZTdSX1NDb1QzOHhzV3FyOTBDNFFpN0s5NEJOMlFUS1k?oc=5",
@@ -101,27 +82,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6d8fcb5c63cf6fd7": {
-   "title": "What's driving Dogecoin gains? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb0hjTVYxdk1yNHBzOFdkckxjTWNyTFdnX3JrMnljVVF1NUpUcWgxam5sWG5wTktseTJfMGNNMWhwMHo4TGZ1ZXpRLTIwUmhWVUVpWHFaelFzWU41OWtuemg3amNxQUZFRVRFT1haWkFkallRbXlUakwtMjE2Rzl3S3YtSVVKWHFIUXU1TzZWNkhKNzRoMmFvZjV3R2ZqMFl6TFJSVjA4QnN2aDl5UmdrRVlsYng5dDRPYVN1N2ZLaHV0VEN1T2c?oc=5",
-   "summary": "What's driving Dogecoin gains? FXStreet",
-   "published": 1798126090,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798126871,
-   "id": "6d8fcb5c63cf6fd7",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "affaf9a1b6052b70": {
    "title": "Dogecoin Price Forecast: Long traders increase positions as DOGE edges higher - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeEltMmNac3BYUGN5YzJjRnJFQ1ZiWFdyOWhSekJBVVJwcThDX0RaUjhIVHRNQ2ZVZzRjb0pLR2NUX0lXemhGb0NJRDBKNzFUVG1iOGc4NFNYNjk5dldOYnBaRE5iNjBYTGt2SEtCdTRLbWpZZXhLMDFWYTNjTXVacmxSdHNpamMtUmhUQU4zRDhJWFN6c05qWjNlVnJfWERRbFVhcHVYNWtSOTh0NXF5dzljcUFiSU51cjlrWWF6aUhickxlbkFXeElDamVhRHc?oc=5",
@@ -142,45 +102,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "5db63f3823e73b0e": {
-   "title": "Avalanche rallies amid strong technical setup and improving buyer sentiment - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUtBSmpnZFNuOEQzXzZTeUx0aGRNMHREaWhUOEVCMWdOeDlxOXVDNmVyZXdZdWNsTzZpb2ItUkJJWGFNV3BoclhWMnF0SF9DUVlRT0ZjU0R4SXFPaThGWXoxVmZkUkNwYXNjcDQzcDd6VkF6UHJzM3ExS3MtU19yVmNENmxZUFZyMklobHlXeXZxdEdlWE5jRDJXRlZaUnpRS3lNQg?oc=5",
-   "summary": "Avalanche rallies amid strong technical setup and improving buyer sentiment Traders Union",
-   "published": 1798125821,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798126871,
-   "id": "5db63f3823e73b0e",
-   "score": 0.891,
-   "words": [
-    "rallies",
-    "strong"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "47d932e55e0b0575": {
-   "title": "Two transformations in crypto markets: the licensing era in Europe, tokenization in stocks - Haberler.com",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WSUxlRlltMWJtdnFNVk9XNFNFeS1NUXhRbG4ySFV5WmtwdlMzckh5ZHlXZUdramlpWHJMTDRfNmJZN2FrMmdUM1B6OTlfZmFrYXJqb1UxVE1yR2tEQlYteEtmNllqSHA2dmVnRWtvYmNGNWVxYVpWZ2R2aDY5QVE?oc=5",
-   "summary": "Two transformations in crypto markets: the licensing era in Europe, tokenization in stocks Haberler.com",
-   "published": 1798125736,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798126871,
-   "id": "47d932e55e0b0575",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "62246a0851dd1287": {
    "title": "Broadcom Seen As 'Winner' In AI Race With Nvidia - Investor's Business Daily",
@@ -215,26 +136,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "304075bf1a21c4b6": {
-   "title": "British Pound climbs above 1.2800 but Fed rate hike bets limit upside - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNE91WGRBTTY5ZDl1b3docDBwbm03UDcxZTk1QUQxRXZYeHRpZlJCR2RsUWc5ZjJ3aHp5X0lQVmpEUktqdDBrQW1Ydnlya2lyNkhNNGNZYnRWUGpycFd3b2UtbjNUa1VtU1UwQjNKbWtMWWl1Y3JQSy1lRkx5M05objRhbXhzNi1FN1Vqek15UkZJa2FqYTJ6cFN3cVk3Qkx3ZXA3U2ltQXh0MFdYbkRrTQ?oc=5",
-   "summary": "British Pound climbs above 1.2800 but Fed rate hike bets limit upside FXStreet",
-   "published": 1798126218,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798126871,
-   "id": "304075bf1a21c4b6",
-   "score": -0.422,
-   "words": [
-    "climbs",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
   },
   "e26ecaaa3ff1599a": {
    "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - Zacks Investment Research",
@@ -373,25 +274,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "85f125c9f178221e": {
-   "title": "Michael Saylor predicts Bitcoin’s future after 2140 - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wMDFHdGtEekNUcGtzeDFXUktMSXRaanRDZHZ0c05LcVhMeFdEOGpsODIwRTFMYUVsWWtfS3gxX1llb2tWWU5hbVNyd2hYeWJMdDVaQ081MF9CYXNLSUVEWEJlTTc2VnhFYXc?oc=5",
-   "summary": "Michael Saylor predicts Bitcoin’s future after 2140 Crypto News",
-   "published": 1798126200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798127465,
-   "id": "85f125c9f178221e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5991c723f780df19": {
    "title": "Crypto stocks climb premarket as Bitcoin tops $48,000 on Christmas Eve - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EUGNXWXJkUjlUdzZrRGtUT1NLYUFiMkdlTTJKYUtlcFBLQlo2NjRDOVFxSnJoUlBway11RU9TZGZndXFiNzVvby1LTGhIX2drQmNhVi1oTHg?oc=5",
@@ -410,40 +292,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f9204a0be964286f": {
-   "title": "SpaceX Stock (SPCX): Could It Be the Next Nvidia? A Top Sequoia Investor Thinks So. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVURLVGo5MzlJZUlGRlJTc09sTEdiTWJvQTJULUxwblktZmxEZER4dE5KaktNVThMMTdOU3VHZUVIMTM5M2ZHZVR1VERkZEdlY3FwSlBJTThLb1JMclFRbXRsdkhkeHV6Y1EwTHRwVWdzRFp0cS1WTEl1U2o1anhST2dFall6a3NZLU5hOEhEelZ3NWFQemF3SEJZQlFQbmNyVVZ6bldzVQ?oc=5",
-   "summary": "SpaceX Stock (SPCX): Could It Be the Next Nvidia? A Top Sequoia Investor Thinks So. Nasdaq",
-   "published": 1798125840,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798127465,
-   "id": "f9204a0be964286f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "816d8f43d9cc9d79": {
-   "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFdzZ2I5ajhCWHFUQmRPamh5Ri0tQS14RFZmamlDWjc3MzkweFVkYmd4ZFFvempjOUlQcFA5cTB4c0sxWHlmMlBqMm5GcktveWhocV9BdDA3SElvbGFJTm5qZjFOM0dja2F5VjlvaWE0SjRHdHRfN1pORi00aXhxenRCNUs5S19nYnBDV3FVVTdtOGd1UmtkSGY5Q3JZcFZwQTRETWt0SGpsN0pLSUFJ?oc=5",
-   "summary": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027. Nasdaq",
-   "published": 1798125840,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798127465,
-   "id": "816d8f43d9cc9d79",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "887627a88c0c8897": {
    "title": "Wall Street's biggest Nvidia fan lowered his price target and identified four risks for the stock - Oninvest",
@@ -516,23 +364,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "ae4057a0b0c9dae5": {
-   "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdnNrWVdndHZvREwwMTYyUUpwRUNzY1ZXY0NjM29FM0ozT1EzalNmcHQ5alFSekhOQTJaR2Q4LV9nd3duQTA3RnI4LS1vR2c1SFVwbC1IZVdLWVlUWjRUbDdpLTdNUjdPNjhpMjF2REdxdlhINFVCaVJ2TW5jaUtpRjV5aXUyV1RIb2lfWF82czNncEEyYVliM1pR?oc=5",
-   "summary": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027. Yahoo Finance",
-   "published": 1798125842,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798128097,
-   "id": "ae4057a0b0c9dae5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "0f5bc1ccbc819a02": {
    "title": "Pound Sterling Price News and Forecast: GBP/USD climbs above 1.2800 but Fed rate hike bets limit upside - FXStreet",
@@ -13139,23 +12970,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "73de67e43c465b3e": {
-   "title": "Brad Gerstner Says Nvidia and CoreWeave Got ‘Too Cheap to Ignore.’ What if AI Chip Rents Keep Falling? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1daZ2YweDlUXzFockRqQjFKSlk0cEU4dlE0cjVWWnltd0xHQTVjMkFEMlRTM19RLXJhaTlTOXM2OUV2aTk3SWliVndLdk1xT3Y5c3pMbGJLMG5wWWhOYUhOOEFIT3ZkaHZjZ1VTeFdva0tJVWJCMTVKcVhNdXp3bHcxZHNsaVJkYm1PaGlDTTBONHF3eElQLVdmS3luXzJG?oc=5",
-   "summary": "Brad Gerstner Says Nvidia and CoreWeave Got ‘Too Cheap to Ignore.’ What if AI Chip Rents Keep Falling? Yahoo Finance",
-   "published": 1798126031,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798193485,
-   "id": "73de67e43c465b3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "17c2409e9253d295": {
    "title": "Christmas Rally Hands Bitcoin Back Its $50,000 - www.trendingtopics.eu",
@@ -40213,6 +40027,238 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "43bdaac740e3ac98": {
+   "title": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGFnQ3NvbjM3b25nOVFsYnpIUGlQVFY0M2Y5LUZmajJleDgwUFJVVk0wazFLTm5GalR4T3ZVSW5BX2REcE9wNTctS2E2LU9tajNJRGZsem1KZTRzYUJPM0pwX2lCVkVkdEY0SUJENFZrXzg0bjl0WDQ2WXNYVk1EeGlGekNaSVRGOS1rNnQ0RVJOelcwaFdCYk5XZjlYN2x4Y3o5OVJVbURCZHcxbjloeFJEX0FGeXNsRXFOUHJ0aER2OGtFREp6em8xNzA?oc=5",
+   "summary": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? 24/7 Wall St.",
+   "published": 1798298400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "43bdaac740e3ac98",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d59aba50c4b0b132": {
+   "title": "Bitcoin ETFs erase weekly outflows as IBIT short interest sits at a record - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMFhRcUFPdkF1MkxSUDlHcGQtdzFhR3otX2JGb2ZtcGx6dWNfNjRxNWxUTjJER0Q4M2V1TDh4SGEtZUFVMlJTaEt0TWxlRUhDX0o2ZzFsTVRtRmhCU0xrQ2NuUDYxbVUzaWh2LWpoUE9CMHh4c1BFeU40M2NvbDlaSDJGNlNyc2MyaUhadTh2RzlFTDFhYWwwQ2h3cDlDeXVlVk5J?oc=5",
+   "summary": "Bitcoin ETFs erase weekly outflows as IBIT short interest sits at a record PrimeXBT",
+   "published": 1798290321,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "d59aba50c4b0b132",
+   "score": -0.422,
+   "words": [
+    "outflows",
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d04c36251c3a0c39": {
+   "title": "Fresh Cash Meets Ethereum’s Downtrend as NEOS ETF Draws $1 Million Inflow - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGVBUTBiV1JucGduVF9XbjVDLTBITnlreGF0REpaUU44T2s4djRpN01CTi1xQ25VMno4elluSWRSTmo2cWNwa1g1QVM3TEF2RmJ1ZXdMVkdnejVwdzRnY0xieDBMUFhwaHpYWDdhV1lWNVhRdVdNWThFMWo5MXgySTJReVVpM1l0MG5PVG5mNFNPdlBldzZSZTNvNWlCUUkwTWtzeWRnaXNuS1NpMzR4eHJHQTg3cjhWRUE?oc=5",
+   "summary": "Fresh Cash Meets Ethereum’s Downtrend as NEOS ETF Draws $1 Million Inflow TipRanks",
+   "published": 1798279461,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "d04c36251c3a0c39",
+   "score": 0.635,
+   "words": [
+    "inflow"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c5f380c0aba187fe": {
+   "title": "Convert 0.1 SOL (Solana) to THB (Thai Baht) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZRFRZMWo0X2FMLW1SSDFoSlpyWjRfa3VGRUJnRjRqVjk0c0cwdFd3YjQwSFo1MlZac1BFQnUyakJoUmZnbG1PVVBvWS1HZnpYM0NzUExTNkJ4cVdJ?oc=5",
+   "summary": "Convert 0.1 SOL (Solana) to THB (Thai Baht) Bybit",
+   "published": 1798243200,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "c5f380c0aba187fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "42055d6f180f1d9b": {
+   "title": "Kaspa Quantum Hard Fork Explained: PQAI Roadmap for KAS Holders - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXE1RjctSmtDRkN6MF9YczU1SDJCYWJnbUQ5dVh0LXQxSDJUaUt0ejdXQTlUWWlEMHhzV2w3aEN2VXVBOXNVbFM4dUNmTFMwVDdRcnd0eXhuZUFWbFlDbVhIVGJEZVZ2SklqUm1oT0JyNVZBa0kzNTF6VVJRQktDZE01eU8tS21VTTlycjh6Mk96WTJkMlpZ?oc=5",
+   "summary": "Kaspa Quantum Hard Fork Explained: PQAI Roadmap for KAS Holders CoinGabbar",
+   "published": 1798276560,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "42055d6f180f1d9b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90031baa1cf59004": {
+   "title": "A New Proposal Wants to Burn Ripple's Escrowed XRP. What Would Happen to XRP's Price if the 30.8 Billion Escrowed XRP Were Burned? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONmZxbjFSNnViaTZWQm90MjljSWQ5Mm1kNXZhQUVPUGd1OFVyVWJPampyelJya2MteEJsbFRfdjFIeFpiZFFBLXZNbzlQMEtHSXREOENYSG4yRHRNeklEa2tjTVB3VVFuZnVmWXFpaUtxRVRUVG1ITDR2ZjRVN2pEdDJybzF4dVJGeUp2RGVlVG1yaTZlcUo1X1huREw2cEkyNHJLSmxPazJHalZZRnNxQlJoZWpaNmdPdzhvTlJNaWhoT3BWTG5BT0trdjJOZFlPWjcyU3JhY3NJbTdtNW9xTDN3T1duSFcxS2J2a3pMY09ydmJIaDFBMm14Yl9vQ2tjLWlzRURRMWFFSTYxbGxoUTQ1OA?oc=5",
+   "summary": "A New Proposal Wants to Burn Ripple's Escrowed XRP. What Would Happen to XRP's Price if the 30.8 Billion Escrowed XRP Were Burned? 24/7 Wall St.",
+   "published": 1798298160,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "90031baa1cf59004",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7a47bb707a95f844": {
+   "title": "XRP: Ripple and the XRPL Foundation plan a post-quantum signature proposal - Q1 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSTN6anJpZjVRYjd5MGJxcnNjUE5fWldUZFk3VXNWbEI2R1U1TkF3Y1RjQjRaRzNYdnJBaTBNUmRDTE5NTzNya2xsZGpNemE3WDlUMVg4ako3QldwbGNSckdLeFVBRDRiYXZ4QkZaVWp5ZkhReGdXMi1lRkRCbXp5aEprRlJ1UTNLc0FkczQ1emhqMXVMZ1RCVmxpbWlGMGxJeTRLeGlySm9jS2wtT29KbmdsVlg0cW9VUlpkTndBalc0VHgwdTk5dG02VUZTam02cVZBWkRaUE5adHdNVVE?oc=5",
+   "summary": "XRP: Ripple and the XRPL Foundation plan a post-quantum signature proposal - Q1 2027 TradingView",
+   "published": 1798297233,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "7a47bb707a95f844",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbe4c020079bac4b": {
+   "title": "A New Proposal Wants to Burn Ripple’s Escrowed XRP. What Would Happen to XRP’s Price if the 30.8 Billion Escrowed XRP Were Burned? - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVWlfTUdUcVJiUE9WZlRzNmZCTTc4ZVBYdjNzMVRoSU80Y2tzSWJBV0Z3ejJQWjBMTTJoT0pVYWdjZExmNEtFSFlqRnlSekZIbVNTalJLdGtWeURsRkh3NFFjdTVsRWZkLUI2TXdSNjA0b1pwejBCOC1jWmt6MzUtb1ZlZ3Vsdw?oc=5",
+   "summary": "A New Proposal Wants to Burn Ripple’s Escrowed XRP. What Would Happen to XRP’s Price if the 30.8 Billion Escrowed XRP Were Burned? AOL.com",
+   "published": 1798298203,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "cbe4c020079bac4b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f32c089159224732": {
+   "title": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMldoNWVRT0JLU3p4REh0eTEwNTFtYTlEajF2MHpXekRGd3Z5YTZHZG9BYkZtVTVLOG0xcDlQT1FsVk9JeFprWGVfZXM2dmtTbUZZaDIxUi1qSC1jS1JtZTVTT05tQm5jODFkdkFybHBucmRhZkVBTWttdGpvVzlxRGRUYTJfUlpLVHI3Y0R5ZEpGeEVWQllj?oc=5",
+   "summary": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? Yahoo Finance",
+   "published": 1798291181,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "f32c089159224732",
+   "score": 0.978,
+   "words": [
+    "rally",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "872d9ccbfe388d6c": {
+   "title": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR19ZcUFpbkVKb3FvUC1EY2ctMDBZNDFtUDZmQzhaYnNmeDZqZHZzWmtqRHp4OVhNOHZOMXQxanU4ZlBsZlhOZmIwckJ0MjctdjZqUDZfRWk5Z1FYYTY4TVlkYXliX284V0RRYXV0SzRIcVFMU05jVEJxbzJKQk5MTjFEMTg2Ul91cllkZnhWZ29WeWVYVmdzVUJ3MlA2TEF2MjVKdzlxMHU0NkVQajQ4QTFMMUdST3NYVWpNXzRqVi1MbDJrVHFfMkJ6V0NCZUFURGQ0TXRlRW42MFpWTldWOGppRDRoY2Ru?oc=5",
+   "summary": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? 24/7 Wall St.",
+   "published": 1798298160,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "872d9ccbfe388d6c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3032112dc8b6e4e": {
+   "title": "Cardano Price Prediction for January 2027 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLW5EWGVkMVUxMlJYSV9pWnJNSm5yZ3NWaDdWT000TF9nWElIWnVuQndDM2xJU3BtUW5wTzY3MUtKU0g1TDUwaHV1dkwzY0Nia1FpQmxrX1dBbnJZQ05UdjNpTFJ5WEprSy1jUUVBaUc0NExqY3ZxYy1aZHVYMmp4OWNEdmFxZ28yMk1VbElPb2FrZjlQOEs4WVRJVVV5NzE0UHc?oc=5",
+   "summary": "Cardano Price Prediction for January 2027 24/7 Wall St.",
+   "published": 1798298520,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "e3032112dc8b6e4e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d29b21d1b98e0041": {
+   "title": "Buy Solana in Malaysia | How to Buy SOL with Credit & Debit Card - Changelly",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tMFp3UENfQVlFSHRvX3ZXd0pfdnRkbm9VMm9uWTBJN1J6c1h6Y3Z1dGVqVUtOLVB6cE16d3QwZDNFanlXRE44?oc=5",
+   "summary": "Buy Solana in Malaysia | How to Buy SOL with Credit & Debit Card Changelly",
+   "published": 1798260353,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798299089,
+   "id": "d29b21d1b98e0041",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

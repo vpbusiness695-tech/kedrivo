@@ -24206,13 +24206,17 @@
     "notional_after": 2290.28
    },
    "id": "392",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     6625
    ],
    "checked_ts": 1798297874,
-   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>61</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 17, shoda zpráv a trendu 13\n\nVstup: <b>49 340 $</b>\nStop-loss: <b>49 709 $</b> (1,5 × ATR)\nCíl 1: <b>48 786 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 602 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 0,04401 BTC ≈ 2 171,61 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVVNhMXRVaWVuWDhSNDNtbmhIempBeC03MHlSOFdpeHZsZVQteG1SN0dxSVIyLWZ1UDNRRllMVklQRlZNYkdNUDJjV01zbFhyRk1sejVLUDRQMnJyY09CWWpNbHdiNHVKYWVCczBSeWp0clBqN0x0QmZWUmFnLThKMjl5dzFMQ0hINTkzdW04OE41X2JSR3FxOGptMXZMeVlmQUhvT0QtR29MRTBWcWk2akFrdzVpZ0xwOFNXeGxCQVdkUF9QWXI2d3NLMmY2bmM5V2toQS1hRDI2QjVrRGJTbDYyZFMwT3VsNFZHRE90Ny01XzJ6WWdsX3NubjByQVhrejF6U1FNUjUzVDjSAZACQVVfeXFMTVNVZE5HR2JaUWREVVJ3aFo0NzN6S1hmckg5TkFoQk9Hby02U3hjSWoyLXFhMGNYOHdOVUg2OWM3SW52Z2tWM2QtYUxha0ZBZ3hhMTB1Q25ZeklNaU5GVkY3bGNWUklyb2dRSHdYR3FQdU9nMEtuOXhPM0J5UVg0SVNENXRSOVFwRk05YnN1R1lXcjZPME95R0xqam9qeVNxN3gzQjNXUnJOVUZLZUZjcXYxM2hsVVpiYl9TQUhpQWVMbUszNE0wNzl5ZEw0aFV2OHJNUWJKVUN6MGdRc0dYalV4OWRKSzlOR0lGYkc0S2dlZEl2UzdiSWk4aFBJOWxpbEtBRzdFWm4zTzhtWDlRdG4?oc=5\">Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic T</a> (Google News: bitcoin, −0,97, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHdKTmUwZVUzR1RoUVg5QXluQU55UmlEaWVDRVBqZ0k0aFVLekctbVRuQnhyWHVJYTR5MW1qTi13LWJQTFZoaUl0WmFDeU9OcnlCVU1EQndfQnk0SlhVY2dsc1dNQ3JPVFlCRFQ5cXhfN2w5WlhjZXN1Q3Nna29ZajRxSEpzY1ZTQ3RGS2M3RVlOaXNIQXpyWGNQZFcza3I2WE83SXFjLXpBTktw?oc=5\">Are Bitcoin &amp; Ethereum Preparing For Another Crash? - TradingView</a> (Google News: bitcoin, −0,93, 3× zdroje)\n• sentiment BTC −0,12 (64 zpráv za 24 h)\n• trend: cena 49 340 $ pod 50h průměrem 49 402 $ (−0,12 %)\n• RSI 14: 53\n• ATR 14 h: 246,14 $ (0,50 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 709 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 402 $.\n⏳ Platí do 17:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 26×, úspěšnost 50 %, průměr +0,17R\n🥈 Druhý nejlepší: SOL short se skóre 94\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>61</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: síla sentimentu 17, shoda zpráv a trendu 13\n\nVstup: <b>49 340 $</b>\nStop-loss: <b>49 709 $</b> (1,5 × ATR)\nCíl 1: <b>48 786 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 602 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 0,04401 BTC ≈ 2 171,61 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVVNhMXRVaWVuWDhSNDNtbmhIempBeC03MHlSOFdpeHZsZVQteG1SN0dxSVIyLWZ1UDNRRllMVklQRlZNYkdNUDJjV01zbFhyRk1sejVLUDRQMnJyY09CWWpNbHdiNHVKYWVCczBSeWp0clBqN0x0QmZWUmFnLThKMjl5dzFMQ0hINTkzdW04OE41X2JSR3FxOGptMXZMeVlmQUhvT0QtR29MRTBWcWk2akFrdzVpZ0xwOFNXeGxCQVdkUF9QWXI2d3NLMmY2bmM5V2toQS1hRDI2QjVrRGJTbDYyZFMwT3VsNFZHRE90Ny01XzJ6WWdsX3NubjByQVhrejF6U1FNUjUzVDjSAZACQVVfeXFMTVNVZE5HR2JaUWREVVJ3aFo0NzN6S1hmckg5TkFoQk9Hby02U3hjSWoyLXFhMGNYOHdOVUg2OWM3SW52Z2tWM2QtYUxha0ZBZ3hhMTB1Q25ZeklNaU5GVkY3bGNWUklyb2dRSHdYR3FQdU9nMEtuOXhPM0J5UVg0SVNENXRSOVFwRk05YnN1R1lXcjZPME95R0xqam9qeVNxN3gzQjNXUnJOVUZLZUZjcXYxM2hsVVpiYl9TQUhpQWVMbUszNE0wNzl5ZEw0aFV2OHJNUWJKVUN6MGdRc0dYalV4OWRKSzlOR0lGYkc0S2dlZEl2UzdiSWk4aFBJOWxpbEtBRzdFWm4zTzhtWDlRdG4?oc=5\">Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic T</a> (Google News: bitcoin, −0,97, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHdKTmUwZVUzR1RoUVg5QXluQU55UmlEaWVDRVBqZ0k0aFVLekctbVRuQnhyWHVJYTR5MW1qTi13LWJQTFZoaUl0WmFDeU9OcnlCVU1EQndfQnk0SlhVY2dsc1dNQ3JPVFlCRFQ5cXhfN2w5WlhjZXN1Q3Nna29ZajRxSEpzY1ZTQ3RGS2M3RVlOaXNIQXpyWGNQZFcza3I2WE83SXFjLXpBTktw?oc=5\">Are Bitcoin &amp; Ethereum Preparing For Another Crash? - TradingView</a> (Google News: bitcoin, −0,93, 3× zdroje)\n• sentiment BTC −0,12 (64 zpráv za 24 h)\n• trend: cena 49 340 $ pod 50h průměrem 49 402 $ (−0,12 %)\n• RSI 14: 53\n• ATR 14 h: 246,14 $ (0,50 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 709 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 402 $.\n⏳ Platí do 17:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 26×, úspěšnost 50 %, průměr +0,17R\n🥈 Druhý nejlepší: SOL short se skóre 94\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "cena je nad 50h průměrem, skóre kvality 47 < 60",
+   "closed_ts": 1798299089,
+   "tracked": true,
+   "trade_id": 384
   },
   "393": {
    "coin": "AVAX",
@@ -24242,12 +24246,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment AVAX −0,48 (1 zpráv za 24 h)",
-    "trend: cena 5,750 $ pod 50h průměrem 5,828 $ (−1,34 %)",
-    "RSI 14: 45",
+    "trend: cena 5,740 $ pod 50h průměrem 5,828 $ (−1,50 %)",
+    "RSI 14: 42",
     "ATR 14 h: 0,0291 $ (0,51 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "riziko trhu: 🟢 Nízké (26/100)"
    ],
-   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,48 (1 zpráv za 24 h); trend: cena 5,750 $ pod 50h průměrem 5,828 $; RSI 14: 45",
+   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,48 (1 zpráv za 24 h); trend: cena 5,740 $ pod 50h průměrem 5,828 $; RSI 14: 42",
    "news": [
     {
      "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
@@ -24259,7 +24263,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,794 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,828 $.",
    "ts": 1798296667,
-   "valid_until": 1798305662,
+   "valid_until": 1798306289,
    "paper": true,
    "trend_ok": true,
    "sma50": 5.8278516,
@@ -24278,7 +24282,7 @@
     "winrate": 41.8,
     "winrate_low": 31.5,
     "kelly": -0.2805,
-    "why": "pásmo vráceno do fáze A (ztrátové 618× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 619× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -24307,7 +24311,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4288.28
+    "notional_after": 4281.98
    },
    "id": "393",
    "status": "novy",
@@ -24315,23 +24319,23 @@
    "messages": [
     6630
    ],
-   "checked_ts": 1798298462,
+   "checked_ts": 1798299089,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, RSI 10\n\nVstup: <b>5,730 $</b>\nStop-loss: <b>5,775 $</b> (1,5 × ATR)\nCíl 1: <b>5,663 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,641 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 55/50 obchodů)</b>\nPozice: 731,30403 AVAX ≈ 4 190,37 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5\">Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.</a> (Google News: XRP, −0,48, 3× zdroje)\n• sentiment AVAX −0,48 (1 zpráv za 24 h)\n• trend: cena 5,730 $ pod 50h průměrem 5,832 $ (−1,75 %)\n• RSI 14: 38\n• ATR 14 h: 0,0298 $ (0,52 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,775 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,832 $.\n⏳ Platí do 17:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 74×, úspěšnost 42 %, průměr −0,02R\n🥈 Druhý nejlepší: SOL short se skóre 91\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798298462
   },
   "394": {
    "coin": "BNB",
    "direction": "long",
-   "quality": 60,
+   "quality": 62,
    "components": {
-    "shoda zpráv a trendu": 19.3,
+    "shoda zpráv a trendu": 20.2,
     "síla sentimentu": 6.3,
-    "RSI": 9.5,
+    "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 19, riziko trhu 10",
+   "why": "shoda zpráv a trendu 20, RSI 10",
    "entry": 466.6,
    "sl": 463.9943484691783,
    "tp1": 470.5084772962326,
@@ -24347,12 +24351,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BNB +0,54 (1 zpráv za 24 h)",
-    "trend: cena 466,60 $ nad 50h průměrem 465,39 $ (+0,26 %)",
+    "trend: cena 466,62 $ nad 50h průměrem 465,29 $ (+0,29 %)",
     "RSI 14: 62",
-    "ATR 14 h: 1,737 $ (0,37 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "ATR 14 h: 1,739 $ (0,37 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
    ],
-   "reason_short": "„BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar“; sentiment BNB +0,54 (1 zpráv za 24 h); trend: cena 466,60 $ nad 50h průměrem 465,39 $; RSI 14: 62",
+   "reason_short": "„BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar“; sentiment BNB +0,54 (1 zpráv za 24 h); trend: cena 466,62 $ nad 50h průměrem 465,29 $; RSI 14: 62",
    "news": [
     {
      "title": "BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar",
@@ -24364,7 +24368,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 463,99 $ nebo se hodinová svíčka uzavře pod 50h průměrem 465,39 $.",
    "ts": 1798298462,
-   "valid_until": 1798305662,
+   "valid_until": 1798306289,
    "paper": true,
    "trend_ok": true,
    "sma50": 465.39194000000003,
@@ -24412,7 +24416,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2765.09
+    "notional_after": 2763.37
    },
    "id": "394",
    "status": "novy",
@@ -24420,7 +24424,7 @@
    "messages": [
     6636
    ],
-   "checked_ts": 1798298462,
+   "checked_ts": 1798299089,
    "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>60</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 19, riziko trhu 10\n\nVstup: <b>466,60 $</b>\nStop-loss: <b>463,99 $</b> (1,5 × ATR)\nCíl 1: <b>470,51 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>471,81 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 5,92604 BNB ≈ 2 765,09 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUluc1lkeGtrTE5hWlJUcmZDMmlScmtuWXB1SzZMM0M0aWRvSlZkdmRUcUY0djEzUzdYNXdIWjQtNmV4MW1mSzNjZW5XRTZ1eUtBVUI0bXo0SXd1ZUstRVdHQXhpRlhWVmNSZENfVmp5dUFVcF9lYUF3WUswcUFzU25IcHdPWWM?oc=5\">BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar</a> (Google News: dogecoin, +0,54)\n• sentiment BNB +0,54 (1 zpráv za 24 h)\n• trend: cena 466,60 $ nad 50h průměrem 465,39 $ (+0,26 %)\n• RSI 14: 62\n• ATR 14 h: 1,737 $ (0,37 %)\n• riziko trhu: 🟢 Nízké (27/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 463,99 $ nebo se hodinová svíčka uzavře pod 50h průměrem 465,39 $.\n⏳ Platí do 18:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 48×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: LTC long se skóre 78\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
