@@ -1,5 +1,5 @@
 {
- "next_id": 388,
+ "next_id": 389,
  "items": {
   "181": {
    "coin": "LTC",
@@ -23642,6 +23642,114 @@
    "closed_ts": 1798271470,
    "tracked": true,
    "trade_id": 379
+  },
+  "388": {
+   "coin": "AVAX",
+   "direction": "short",
+   "quality": 70,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 12.2,
+    "RSI": 2.5,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 12",
+   "entry": 5.77,
+   "sl": 5.8202488627451014,
+   "tp1": 5.694626705882348,
+   "tp2": 5.669502274509797,
+   "tp": 5.669502274509797,
+   "sl_dist": 0.05024886274510143,
+   "qty": 661.4402446871062,
+   "notional": 3816.5102118446025,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment AVAX −0,35 (3 zpráv za 24 h)",
+    "trend: cena 5,770 $ pod 50h průměrem 5,912 $ (−2,40 %)",
+    "RSI 14: 31",
+    "ATR 14 h: 0,0335 $ (0,58 %)",
+    "riziko trhu: 🟢 Nízké (23/100)"
+   ],
+   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,35 (3 zpráv za 24 h); trend: cena 5,770 $ pod 50h průměrem 5,912 $; RSI 14: 31",
+   "news": [
+    {
+     "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5",
+     "source": "Google News: XRP",
+     "score": -0.482,
+     "count": 3
+    },
+    {
+     "title": "BlackRock's BUIDL Fund Records $166 Million in Net Outflows on Avalanche - Kriptofoni",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94U1NYN3Q3SXdGMUVVMk9yUV9UdE1xcDhpZ3AwaGlyaWZwRzRWa05iMkpGZ1hSekVjYklEZFBHZFV2dTBzclNLZlVUWk1sU0FieUViZXNPY3hLVGQ4X3ZqVll6X3d4MHFlVUNveXB0Sk9DbkRpTHozXw?oc=5",
+     "source": "Google News: avalanche",
+     "score": -0.716,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,820 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,912 $.",
+   "ts": 1798272092,
+   "valid_until": 1798279292,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 5.9119064,
+   "rsi": 31.152567545470703,
+   "signal_type": "zpravy",
+   "atr": 0.03349924183006762,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 54,
+    "winrate": 40.7,
+    "winrate_low": 30.4,
+    "kelly": -0.2861,
+    "why": "pásmo vráceno do fáze A (ztrátové 574× po sobě)",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.1",
+   "news_source": "Google News: XRP",
+   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.8 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3816.51
+   },
+   "id": "388",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798272092
   }
  }
 }
