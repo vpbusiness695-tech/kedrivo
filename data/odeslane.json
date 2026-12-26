@@ -2,7 +2,7 @@
  "navrh-SOL-short": 1797310900,
  "navrh-BTC-short": 1798273217,
  "navrh-XRP-short": 1798233609,
- "navrh-ETH-short": 1798261304,
+ "navrh-ETH-short": 1798274474,
  "navrh-LTC-short": 1796747474,
  "navrh-BNB-long": 1798236108,
  "navrh-AVAX-long": 1798133481,
@@ -14,8 +14,6 @@
  "navrh-BNB-short": 1797447061,
  "navrh-AVAX-short": 1798269674,
  "navrh-LINK-short": 1798034491,
- "zpravy-fb13f16a09abde84": 1796460055,
- "zprava-fb13f16a09abde84": 1796460055,
  "zpravy-2ca59470474f88eb": 1796461859,
  "zprava-2ca59470474f88eb": 1796461859,
  "zpravy-c47ace2e5d59974f": 1796463657,
@@ -4559,5 +4557,7 @@
  "zprava-e6f193b8aba7f644": 1798273217,
  "zprava-9262dec8819f81d4": 1798273217,
  "zpravy-f5c9a25877a6fb3e": 1798273897,
- "zprava-f5c9a25877a6fb3e": 1798273897
+ "zprava-f5c9a25877a6fb3e": 1798273897,
+ "zpravy-ff45d93ecedec99b": 1798274474,
+ "zprava-ff45d93ecedec99b": 1798274474
 }
