@@ -1,44 +1,5 @@
 {
  "articles": {
-  "02100d5d65badcbb": {
-   "title": "Bitcoin's Quantum-Security Race Intensifies - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3BkWVpYSU1zZ0VRUkpiaXFTQVMzU1kyQjFqMVFXX0Z2TmMza0pyNmMzOE1HM25KdkdLQks1S1NFUnpRN1VfQnZhUXJvQ3d2ekJ6WURzWFFNVXl4dTVkRjg4SDJGbWFSd3pZSmE1dnREbkhsRzA2aC0wcEZLeHlLS0VFaUpNQjk0SXc?oc=5",
-   "summary": "Bitcoin's Quantum-Security Race Intensifies Briefs Finance",
-   "published": 1798077660,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798078274,
-   "id": "02100d5d65badcbb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "758da54bb7106242": {
-   "title": "Solana or Avalanche: Which Has the More Realistic Road Back to $100? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWGhSbEpCWUU5Mm54Ykt1ODl1eU0tcGFDU1YtbXRsRUVFS0pZR0ZYdEF4QmtrMWZNekItdEZzM1J1cGNuX2RRYjRGcmJYU2dVdDJ4MVA3dTdPU1FuV1dicE5oVFp3UmFhNnNZV0xNY3hLakJsRm1YQUdVYW1LQlZxS1pWVGlndVVWTzdySDNPdmFqOUNFaV92VjJZcTNyV1VFTHpOU0xFVWM5RmhLZFptc2ltb1ZQZF9BeFNucGlDNzl0QQ?oc=5",
-   "summary": "Solana or Avalanche: Which Has the More Realistic Road Back to $100? 24/7 Wall St.",
-   "published": 1798077660,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798078274,
-   "id": "758da54bb7106242",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "7ec7640d589cb767": {
    "title": "XRP price at Dec 23, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeG1JbFgyamdKanpoOGFnY1h6N2F1SGxXNFZWSFY1T2laTC1zSnM5OU5ZbE8yLXNWaXdxN1RwNVE3V3lEWV9sWWlJYW5XLXlPSWlLa1ZCSTA1emdDRmRYamt6RHZWWUxLZHhIYVJHd3VEMzR2Sk42czVTOUduNmppZzVlZTVfUHRpMEcxNlBUMGF2STZQOXlUQ3RyWnB2cmRQN184Z3M5VmlkbUl2SjNv?oc=5",
@@ -961,23 +922,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "04ec9d37d1d9699f": {
-   "title": "Bithumb to List Notcoin (NOT) in South Korea - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOazhSaGNpX2czaThwYTc2SlA2WmI5MTlLOWFlanpBWEFRTHd1cmNBajVmcV92UmhQcE9VU3VuOXE5R2k5WFRCSnRic0xhX05URVpFa2xhSHZYd1NKemhkTFRRckowdWlfc0EwMGFDTUdtS1BpaXpOcmh6SHdXRXc1UXZwV3htdEsx?oc=5",
-   "summary": "Bithumb to List Notcoin (NOT) in South Korea Koin Bülteni",
-   "published": 1798077517,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798084892,
-   "id": "04ec9d37d1d9699f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -43248,6 +43192,23 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a06dff9f21ad96e8": {
+   "title": "How to Prepare Your Crypto Records for New African Tax Reporting Laws - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVFNRZ2ljV0NBM25DZ0dHMUVlSHNtSEVaS3BkaUtaRk9DeVFVVVp6dzhnSmREemFDalNMcWt2cEdwaUVqLUdabW5kWUwyR3MxMkFlZ2tHYzNjcU1Udjh4V1pQM1hnR3VCX3lxRGdtbDc3bWNFU2xMTDE3ZkZ5VGhiSG94Q2Q1VEVKVkJuY3ROVkg2b1hLMWg3TV8xZw?oc=5",
+   "summary": "How to Prepare Your Crypto Records for New African Tax Reporting Laws FinanceFeeds",
+   "published": 1798228020,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798250496,
+   "id": "a06dff9f21ad96e8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
