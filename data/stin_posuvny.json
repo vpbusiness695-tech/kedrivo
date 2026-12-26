@@ -16,15 +16,15 @@
    "risk_usd": 9.89,
    "notional": 891.35,
    "entry_ts": 1798254000,
-   "checked": 1798278063,
+   "checked": 1798278664,
    "reason": "„Lido operator Launchnodes to exit Ethereum validators following security breach“; sentiment ETH +0,18 (28 zpráv za 24 h); trend: cena 1 572 $ pod 50h průměrem 1 582 $; RSI 14: 40",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.57,
-   "last_price": 1566.17,
+   "unrealized": 6.07,
+   "last_price": 1560.0,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 9.84,
    "notional": 895.25,
    "entry_ts": 1798257065,
-   "checked": 1798278063,
+   "checked": 1798278664,
    "reason": "„Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News“; sentiment BTC +0,01 (72 zpráv za 24 h); trend: cena 49 382 $ pod 50h průměrem 49 727 $; RSI 14: 40",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.8,
-   "last_price": 49026.9,
+   "unrealized": 9.22,
+   "last_price": 48838.1,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -16044,14 +16044,14 @@
   ],
   [
    1798276269,
-   1705.34
+   1712.26
   ]
  ],
  "next_id": 224,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798278063,
-  1705.34
+  1798278664,
+  1712.26
  ]
 }
