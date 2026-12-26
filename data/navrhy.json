@@ -1,5 +1,5 @@
 {
- "next_id": 387,
+ "next_id": 388,
  "items": {
   "181": {
    "coin": "LTC",
@@ -23524,6 +23524,117 @@
    ],
    "checked_ts": 1798263663,
    "text": "🎯 <b>Nový návrh: ETH SHORT 📉</b> · skóre <b>68</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>1 561 $</b>\nStop-loss: <b>1 577 $</b> (1,5 × ATR)\nCíl 1: <b>1 536 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>1 528 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 1,04702 ETH ≈ 1 633,89 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound\">Lido operator Launchnodes to exit Ethereum validators following security breach</a> (Cointelegraph, −0,87, 4× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9UR0ZMSkprMV9qQmRNbzFLLTA2Ull5cFFydW9NRWpsVUdVRWo2R0Y1Y2pKVV9TOENSMDVZMXg5RkZ4ejNVLU9Vak5YeFQ0eVJrVUZNNHFtR1BIcFlRN28zSE93R3Z5TG03LUdUSTZpVGVMbkFC?oc=5\">Lido begins 20-day Ethereum validator reshuffle after hack - Cryptopolitan</a> (Google News: ethereum, −0,95)\n• sentiment ETH +0,10 (30 zpráv za 24 h)\n• trend: cena 1 561 $ pod 50h průměrem 1 582 $ (−1,38 %)\n• RSI 14: 32\n• ATR 14 h: 10,83 $ (0,69 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 1 577 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 582 $.\n⏳ Platí do 08:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ETH short): 5×, úspěšnost 60 %, průměr +0,27R\n🥈 Druhý nejlepší: DOGE short se skóre 95\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "387": {
+   "coin": "AVAX",
+   "direction": "short",
+   "quality": 73,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 12.2,
+    "RSI": 5.6,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 12",
+   "entry": 5.78,
+   "sl": 5.837545639460035,
+   "tp1": 5.6936815408099495,
+   "tp2": 5.664908721079932,
+   "tp": 5.664908721079932,
+   "sl_dist": 0.05754563946003407,
+   "qty": 587.7622064254277,
+   "notional": 3397.2655531389723,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment AVAX −0,35 (3 zpráv za 24 h)",
+    "trend: cena 5,780 $ pod 50h průměrem 5,916 $ (−2,31 %)",
+    "RSI 14: 34",
+    "ATR 14 h: 0,0384 $ (0,66 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
+   ],
+   "reason_short": "„Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,35 (3 zpráv za 24 h); trend: cena 5,780 $ pod 50h průměrem 5,916 $; RSI 14: 34",
+   "news": [
+    {
+     "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5",
+     "source": "Google News: XRP",
+     "score": -0.482,
+     "count": 3
+    },
+    {
+     "title": "BlackRock's BUIDL Fund Records $166 Million in Net Outflows on Avalanche - Kriptofoni",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94U1NYN3Q3SXdGMUVVMk9yUV9UdE1xcDhpZ3AwaGlyaWZwRzRWa05iMkpGZ1hSekVjYklEZFBHZFV2dTBzclNLZlVUWk1sU0FieUViZXNPY3hLVGQ4X3ZqVll6X3d4MHFlVUNveXB0Sk9DbkRpTHozXw?oc=5",
+     "source": "Google News: avalanche",
+     "score": -0.716,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,838 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,916 $.",
+   "ts": 1798269674,
+   "valid_until": 1798276874,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 5.9163992,
+   "rsi": 33.98749924264898,
+   "signal_type": "zpravy",
+   "atr": 0.03836375964002271,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 54,
+    "winrate": 40.7,
+    "winrate_low": 30.4,
+    "kelly": -0.2861,
+    "why": "pásmo vráceno do fáze A (ztrátové 570× po sobě)",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.1",
+   "news_source": "Google News: XRP",
+   "news_title": "Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -1.8 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3397.27
+   },
+   "id": "387",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    6551
+   ],
+   "checked_ts": 1798269674,
+   "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>73</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 12\n\nVstup: <b>5,780 $</b>\nStop-loss: <b>5,838 $</b> (1,5 × ATR)\nCíl 1: <b>5,694 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,665 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 54/50 obchodů)</b>\nPozice: 587,76221 AVAX ≈ 3 397,27 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5\">Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.</a> (Google News: XRP, −0,48, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE94U1NYN3Q3SXdGMUVVMk9yUV9UdE1xcDhpZ3AwaGlyaWZwRzRWa05iMkpGZ1hSekVjYklEZFBHZFV2dTBzclNLZlVUWk1sU0FieUViZXNPY3hLVGQ4X3ZqVll6X3d4MHFlVUNveXB0Sk9DbkRpTHozXw?oc=5\">BlackRock's BUIDL Fund Records $166 Million in Net Outflows on Avalanche - Kriptofoni</a> (Google News: avalanche, −0,72)\n• sentiment AVAX −0,35 (3 zpráv za 24 h)\n• trend: cena 5,780 $ pod 50h průměrem 5,916 $ (−2,31 %)\n• RSI 14: 34\n• ATR 14 h: 0,0384 $ (0,66 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,838 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,916 $.\n⏳ Platí do 10:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 73×, úspěšnost 41 %, průměr −0,03R\n🥈 Druhý nejlepší: DOGE short se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }
