@@ -1,79 +1,5 @@
 {
  "articles": {
-  "912762ce7e6fd91b": {
-   "title": "21Shares plans to close six U.S.-listed crypto ETFs, with final trading set for January 4, 2027. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQlhWTEU0dENPZWFvaVIzbm1WcWVVYVllYUJvYXdnYU9uSDZDbkhoMi12bUZYOVJKOVhaaHo2NF9HQ183WTRJMXlaNERvNDR1RDNCVVBVWndzVmprbGpXVGdYYVRINnFNWEZmQ1BfR2hvWlBKS1NLb0VUTTl5clhZVQ?oc=5",
-   "summary": "21Shares plans to close six U.S.-listed crypto ETFs, with final trading set for January 4, 2027. Pluang",
-   "published": 1798075533,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798075906,
-   "id": "912762ce7e6fd91b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5fb46657989867f2": {
-   "title": "Zelensky Signs Law Regulating Ukraine’s Crypto Market and Taxing Gains - Law Commentary",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUU5XZWlka1ZzdTJZaE9Sb0E1N21DLWFNVGJYdXQwanJCaUt1WTdZbWxhU1Jad0w1eG5ySDd3dXRjOENpQ0E1eGJ0Qlh2VkRDVmNwQlNCZVpOY2VONk9iUmhlSFRZbVJma3JmUDZIV2lYWnJCT2FVY1ZPcFJZNGVUVDJFcm5SZUU5ekcycXF3N0t2RTcyVE5qSFpURQ?oc=5",
-   "summary": "Zelensky Signs Law Regulating Ukraine’s Crypto Market and Taxing Gains Law Commentary",
-   "published": 1798075380,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798075906,
-   "id": "5fb46657989867f2",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "050f169475caa76e": {
-   "title": "Trump says Fed, not China, is US' 'biggest problem', calls for lowest interest rates - Firstpost",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUlQ2STF6QmhuT2k4YlEzM1Vrd242aEJ2X01PWThUSDBxaGpCV0JLSWlCWFFiLW0xeTdwMHNoTXdxOTB0cWsyaXpGemVCRVRxR1llOG5hTkJqSWZUalpQLWIzeGlaTl9NSGxrZFlOMmNuVVBrNFE2cm9hTUFtTm41ZHV2X3RjckF5V0VPRTh0bjBIZ0w4MzNBUHptT2ZOTWgzWk8xU9IBqgFBVV95cUxPUk9FVm1XcGoxRGF4YTBvTC1ySzJwOEt3al92Zkg5Wm1Ha3hHd2lVYlUxbzBLZENFZWhWRUlWVWMtU1otQ3hDdXlHR0x6UmEzSGc3Z2U4c1E1YXNUVEV2ekpDYWhYSDBvTmhFb2ltNWZueEJ3YjdRU00zb3phREliQmN3cF93WGxkcEpSRWt3M25xM2gyNHNWejYydExQOTJCWDlQdWdzd3M3QQ?oc=5",
-   "summary": "Trump says Fed, not China, is US' 'biggest problem', calls for lowest interest rates Firstpost",
-   "published": 1798075280,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798075906,
-   "id": "050f169475caa76e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ba733464ec25c381": {
-   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-   "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
-   "published": 1798075706,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798076458,
-   "id": "ba733464ec25c381",
-   "score": -0.949,
-   "words": [
-    "down",
-    "hack",
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
   "10d77cad295a6245": {
    "title": "Fed Rate Hike Plus Stronger Dollar Pushes SHFE Copper to Second Bottom Near 86,500 Yuan, While Spot Premium Surges to 3,500 Yuan - finance.biggo.com",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45d2I1eXEzR1hPV2hQalNxUjRyMk9TbGtpUHlmemVmT2tfQVZmRjNSRzJRVWZUMGNQcXlzVFQ2QjZjQ0c3eUk2aXNTXzVXaDVzTEI2bE40anIySDNGSWxWU3FvZURvYV9mMkV1aGFaYUN1WS0tZVE?oc=5",
@@ -259,25 +185,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
-  },
-  "52c84f565614dead": {
-   "title": "Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSXRUaWd4a1FBRnRqdFVwcTBTdy04UHJ2MVlSTjBmZ3JjTEIzQmhqb0gzOVRHVTJwOFFiMnpSUDJsUDNoWjRTRDVOMmlvUG05ZS0ydi1nWXFRSHBqc0JkQzhoN001ZEZJWFhZdzRvMlNMRnZHd3hJb3ZnZ21hZW5JYUZyMEo0c1NheC1tNzhrSFl2eU5zQXpweGhuWGhDaFF2NTdoUURKaGVkaFV1Z0M1RUVsQmtZWGkwYm9wTU1obWVhNUJ1SFI2aGxtc3FBaW95Sl9TMXIyaEpxZw?oc=5",
-   "summary": "Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike TradingView",
-   "published": 1798075860,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798077705,
-   "id": "52c84f565614dead",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 2
   },
   "02100d5d65badcbb": {
@@ -1618,25 +1525,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "bc17097681aa2487": {
-   "title": "Wall Street Underestimates Bitcoin's Quantum Options, Strategist Says - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzFpR0NVRzBNNklQMGhsVGd2STRZRjFTUWRhYTZPay1wMkh3cE1DWG9PRW95QWh4MEVzZF9kbTFUd0xieDkyZ09ieXpTSHZqbnNGN1VqX0RRRkh5UC04MEwxWVFQZVNwSGZqWUExV29LdjFZNVFVc3BVaWVGS3pwOXVZZ1VRZC1yaFFuOXM1dFZuRmhnc3hHTE1qTkFhb1ZhNkFaXw?oc=5",
-   "summary": "Wall Street Underestimates Bitcoin's Quantum Options, Strategist Says Bitcoin News",
-   "published": 1798075800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798087870,
-   "id": "bc17097681aa2487",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1fcc3ca40e266dcc": {
    "title": "Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY - Newswav",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSWlSU0FCelVWblZiT19QV3hSNjhuemRVeDk5SUNtdnI4a0RKdThKWGpaMVRMR3luRmY2U0lJQXQtdzF1RkRvVm44eUNjWjhlNFc4MnZwakctZTlMMFpCNzlacGNqU24taktMcy1mUURBckpLNDJRZ0YzU0RwNDdwZzRsSkxTZU42bWV0UFVQV2FRS2J2S25TbmF0SmtYb3ltRjNmR2ZhVGswekI5enc?oc=5",
@@ -2513,25 +2401,6 @@
    "words": [
     "losses"
    ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "00145f4d3cb003ed": {
-   "title": "Ethereum ETH - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSldtc1JiNUVmd1pYRWw0Y3NfZTU4Sy1DQjFhUEpXamE0ZnRLMk1wM0t3b09RNWtsM1lPelJYYjI3TzM0MjJaTDItaWhqbUNNc1ZPOWRtZkpNcVF3YXZYaVBLdw?oc=5",
-   "summary": "Ethereum ETH Blockworks",
-   "published": 1798075573,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798093210,
-   "id": "00145f4d3cb003ed",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "ETH"
    ],
@@ -4678,23 +4547,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "15b5381c4c0e2f2d": {
-   "title": "Polygon (MATIC) MATIC - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EU2ZDZ09hWEdDdTJvRmxQcG5WeU8yODdVdERqeU1EbE5oYi0wVVVYdENPektXWnpFTkNqWldWdG9xNlgwekVheGVLUV85cFl4bkVTc1JxdEgzejVudm1uQjM3Q1kyQVFKZHFzUg?oc=5",
-   "summary": "Polygon (MATIC) MATIC Blockworks",
-   "published": 1798075661,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798103467,
-   "id": "15b5381c4c0e2f2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "bba81dbcdeac4e16": {
    "title": "Hyperliquid whale bets over $90M against Ethereum, Nasdaq and Anthropic - Crypto News",
@@ -12822,23 +12674,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e9d2b2021f3eb15e": {
-   "title": "Two French Online Banks Win MiCA Crypto Order Authorization - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FMXNnaGdvb0gwWm9OaUdUNEhHaWhrZUJlWVB4R3lNWUx6aUdWZ0ZpVDl2amFoQVZkRXo1bFlnRmk5RmE4Q3BTY0F4X214MHlSSDZLTUdJY2lWRjQ?oc=5",
-   "summary": "Two French Online Banks Win MiCA Crypto Order Authorization TOKENPOST",
-   "published": 1798075680,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798125669,
-   "id": "e9d2b2021f3eb15e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "36f2d5c8cbc8f63b": {
    "title": "Why is NVIDIA stock gaining today? - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHRndVhncnJkdkVhN0k2cFNMMFdGWTFzVkVEc0loS0lSRk9qUFdxQ1ZjQjZnS1I4ZXdwY0ZNYzVQRTRGY1dmOF9XNG8xYTBmVXZIclhZN080U0JlZG13dVBDVDctSVZQcktCdVJUTTgxX3dWa2lCUkpWTWVzVlV3OGJiZk5HbGxjOEFoQmRONFJnLWRUYjNLRjNaMA?oc=5",
@@ -17614,25 +17449,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 8
-  },
-  "08e108a68fadd56d": {
-   "title": "Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFZ4MlcySnpyMG53LUVDSzhmU3hxSzMyOEEwN1hTNV94QmNXQkluUlE0b1U1bmI2M3JqdkpUTnFwSHpocms4SUhoeHRvRXlNeHZGWUFkVWV5LVA4QXVFMDJXUVFlV3MxSEFXSzJHNHJmdV8yRG5NcmF3MFFxa0NfemZDV1BzbTNKOVVKM0I2MGlISFpIU2ZRNnNXVQ?oc=5",
-   "summary": "Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike Yahoo Finance",
-   "published": 1798075860,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798139467,
-   "id": "08e108a68fadd56d",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
   },
   "67229dc78e56c58f": {
    "title": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? - Yahoo Finance",
@@ -23820,7 +23636,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "75b7945b6e7cefc9": {
    "title": "XRP price at Dec 25, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -25393,7 +25209,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "31d7c98057407f7f": {
    "title": "BNB Chain Post-Quantum Security: Can It Handle Quantum Threats? - CoinGabbar",
@@ -26701,7 +26517,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -28156,7 +27972,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "146e1a0869d73280": {
    "title": "Bitdeer's $65.6M profit is a $179.2M loss under US GAAP - Cryptonews",
@@ -28272,7 +28088,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "601813f2d5aa7622": {
    "title": "Should Export Curbs Require Action From Nvidia (NVDA) Investors? - Yahoo Finance",
@@ -33065,7 +32881,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "a68fd0b75d8f6bdc": {
    "title": "Litecoin stalls below resistance amid mixed technical signals: weekly analysis - Traders Union",
@@ -33365,7 +33181,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "1b435751265e1929": {
    "title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending - Yahoo Finance",
@@ -37125,7 +36941,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "cd0eee5ed61dc469": {
    "title": "Peezy price today, PEEZY to USD live price, market cap and chart - The Block",
@@ -37448,7 +37264,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "a00a2af4843f380c": {
    "title": "1 LINK to HTX - Chainlink to HTX Live Exchange Rate - Bleap",
@@ -37486,7 +37302,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "5b827d63d58bf490": {
    "title": "Convert 1 KWD (Kuwaiti Dinar) to LINK (Chainlink) - Bybit",
@@ -38223,7 +38039,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "d60762c91fb01ee2": {
    "title": "Quantus Price (QTC/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40030,7 +39846,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "495e04385efb46bb": {
    "title": "Binance Wallet launches $1M program to cover cross-chain bridge exploit losses - Crypto Briefing",
@@ -40987,7 +40803,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "17571abdc979f753": {
    "title": "Zcash Price Today | ZEC to USD Live Price & Chart - Bitcoin.com",
@@ -42083,7 +41899,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "06afb05c5f10aa34": {
    "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia) - AOL.com",
@@ -42359,7 +42175,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "02c2f9dd4591e6f5": {
    "title": "How Wall Street Embraced Tokenized Stocks in 2026—And What to Expect in 2027 - Bitcoin News",
@@ -43068,7 +42884,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "d518519f46f2f0ae": {
    "title": "XRP Community Proposal Aims to Destroy 30.8 Billion XRP in Escrow - KuCoin",
@@ -43144,7 +42960,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "af1818600035919d": {
    "title": "\"I'm Going to Sign It\": Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks - 24/7 Wall St.",
@@ -43309,7 +43125,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "546e10599480c1b2": {
    "title": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News",
@@ -43405,6 +43221,82 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
+  },
+  "5625351636347a30": {
+   "title": "Solana price on 25 Dec at 4:35 pm ET Prediction & Odds - Solana - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SamxfWE9GWkczcVRmblRnZGpJcXA5Y3ZSVjhqQ0tpRGpOUTFBX3NxOHNCU2dnNU9nVXN4TEI1VnRhelVtTFZyRG9YWDE5UTgyb2JkcjlMRjkxalRNMUp4a1g4aXpDQjlOUTR6T0pScUNFcEk?oc=5",
+   "summary": "Solana price on 25 Dec at 4:35 pm ET Prediction & Odds - Solana OG Prediction Markets",
+   "published": 1798234500,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798248702,
+   "id": "5625351636347a30",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 12
+  },
+  "e9ef17145f0e0bbc": {
+   "title": "XRP edges higher as traders monitor sustained net selling and reduced liquidity on Binance - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTU5lblhGYURQZmJmdFMxUTh2VE1sYXQ3MWlNX2VyS3dvSk5fV3ZrNWNDY0NGMG5CUEZiaXAwS1Z4cl9uVzFuR0lJT2Rmc3NjTVFSVk90bS0yc25EaVR0MjFCWHdTcmR2MnFPQlNiaEZ2bmM4U3lNOTYxb1FYdm5TSGFHV1pQTGpoZkhmNllB?oc=5",
+   "summary": "XRP edges higher as traders monitor sustained net selling and reduced liquidity on Binance Traders Union",
+   "published": 1798247904,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798248702,
+   "id": "e9ef17145f0e0bbc",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3efa397da073c7a6": {
+   "title": "Nvidia Stock News Is Sending Investors Toward AI Infrastructure Leaders - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGxvWkJObC1oaldNM0hXbkVxZVRhTXpwZ3BubWdCZGphRG1PUWN0NVFZd24wdEowVkFhakc3SVEyb1R4X25JNW9HbkZ3R2xNUHJrV3g2WHFZbjZsa2RILTVtYVlpeE9KSlB6cnFmTFBFbEpET2Zwd3FQUm04cFlfcll5NGN1dFlSekNYdUNfblJLRGpxcmpFX2dRYTEtd3Z3?oc=5",
+   "summary": "Nvidia Stock News Is Sending Investors Toward AI Infrastructure Leaders Yahoo Finance",
+   "published": 1798247160,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798248702,
+   "id": "3efa397da073c7a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "092f2af5ce5f1cf2": {
+   "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNllPdGpTejZYQjJKOWtKSEsxVF9ack1rbGpMNFd1ZHhuZ0tNZ1NyTzI4VXRUTUFZdk5ZenVZR25ucWRzczNKVWVxdjgxYXdURWN5Z0ZQbjFKNzQ1WEk1MGR5Tk1UMlhLRkxSaThwa1lWZXNydFNTekQ4dXZvUDVRbURHLUhSbk1RT3lSUXN4Zzd5NUJjbUtrejFDTTdfZw?oc=5",
+   "summary": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027 Yahoo Finance",
+   "published": 1798248000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798248702,
+   "id": "092f2af5ce5f1cf2",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
