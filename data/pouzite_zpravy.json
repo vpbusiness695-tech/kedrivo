@@ -1,22 +1,6 @@
 {
  "papir": [
   {
-   "key": "dogecoin cofounder reacts to crypto market surge doge rises 10",
-   "title": "Dogecoin Cofounder Reacts to Crypto Market Surge, DOGE Rises 10% - TradingView",
-   "coin": "DOGE",
-   "direction": "long",
-   "ts": 1797701483,
-   "trade_id": 95
-  },
-  {
-   "key": "bnb chain and xrp ledger lead in 30 day rwa inflows as solana and ethereum bleed",
-   "title": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia",
-   "coin": "SOL",
-   "direction": "long",
-   "ts": 1797701483,
-   "trade_id": 96
-  },
-  {
    "key": "avalanche avax stablecoins lose 94 million in a week fall below 1b",
    "title": "Avalanche (AVAX) Stablecoins Lose $94 Million in a Week, Fall Below $1B - Cryptonews.net",
    "coin": "AVAX",

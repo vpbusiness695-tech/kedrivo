@@ -23765,49 +23765,49 @@
   "393": {
    "coin": "AVAX",
    "direction": "short",
-   "quality": 68,
+   "quality": 71,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 5.6,
-    "RSI": 7.7,
+    "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, riziko trhu 10",
+   "why": "shoda zpráv a trendu 30, RSI 10",
    "entry": 5.72,
    "sl": 5.763817185713417,
    "tp1": 5.654274221429875,
    "tp2": 5.632365628573167,
    "tp": 5.632365628573167,
    "sl_dist": 0.043817185713416446,
-   "qty": 372.2144583067969,
-   "notional": 2129.0667015148783,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
+   "qty": 744.4289166135939,
+   "notional": 4258.133403029757,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
     "sentiment AVAX −0,48 (1 zpráv za 24 h)",
-    "trend: cena 5,720 $ pod 50h průměrem 5,815 $ (−1,64 %)",
-    "RSI 14: 36",
-    "ATR 14 h: 0,0292 $ (0,51 %)",
-    "riziko trhu: 🟢 Nízké (23/100)"
+    "trend: cena 5,730 $ pod 50h průměrem 5,811 $ (−1,40 %)",
+    "RSI 14: 43",
+    "ATR 14 h: 0,0299 $ (0,52 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„Prediction: Can Avalanche or Sui Recover Its 2026 Losses in 2027? - 24/7 Wall St.“; sentiment AVAX −0,48 (1 zpráv za 24 h); trend: cena 5,720 $ pod 50h průměrem 5,815 $; RSI 14: 36",
+   "reason_short": "„Prediction: Can Avalanche or Sui Recover Its 2026 Losses in 2027? - The Globe and Mail“; sentiment AVAX −0,48 (1 zpráv za 24 h); trend: cena 5,730 $ pod 50h průměrem 5,811 $; RSI 14: 43",
    "news": [
     {
-     "title": "Prediction: Can Avalanche or Sui Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcGJ5TjdXNV9ubjRaejgxQUF0MDVORFlPZW04M2YtM2NQUDRWMTRXQVQxMk5TZlZpWUd1VjZlUFlacG5SMmM3OHpvRk1QVTZIMkk2YnBlT1pNWnJsd3dNbThBc2RPVE5UYUk2TUFYSERMSkxSc3NDOTZTanFybzAtYnBpRTZmZUo0M1JVNjJiNlNNM1dzRzBIandWenFPd3RGZXc3ZnZvOFZ6bXRIa3hTVXoxUUl1THI4RmdzUXhnWQ?oc=5",
-     "source": "Google News: solana",
+     "title": "Prediction: Can Avalanche or Sui Recover Its 2026 Losses in 2027? - The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGZjS2k3WDBhNWxiSEcwOUFPdXZ5dm52cWVoNnk3Xy1GUUFWcVJobWVRN1ZkZlFYYjFlTWlIUmo1NnhVeVV2Ri0wOUx3NnA1N0tTUDFGb1hrV2xDOWdLV21PVzdtTWl4THhpZlcwYWJQb1NzUHA1azJLUllCVXpRVGNsbG1kcERsLVZfSFNlbTdNX1M3ZGlPM3RPV3E4ZXlaYURNV3l3TDQyY2toM01jWnpuSDhwV2hrNzlhQ1FvWG5GQU1jLVEzZ1had2szMXgyRVNIUmljdHFPYVR0dXp0ZFdn?oc=5",
+     "source": "Google News: avalanche",
      "score": -0.482,
-     "count": 2
+     "count": 1
     }
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,764 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,815 $.",
    "ts": 1798296667,
-   "valid_until": 1798312873,
+   "valid_until": 1798313503,
    "paper": true,
    "trend_ok": true,
    "sma50": 5.8151176,
@@ -23817,16 +23817,16 @@
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
-   "quality_factor": 0.5,
+   "quality_factor": 1.0,
    "sizing": {
-    "factor": 0.5,
+    "factor": 1.0,
     "phase": "A",
-    "bucket": "60–69",
-    "n": 21,
-    "winrate": 33.3,
-    "winrate_low": 19.2,
-    "kelly": null,
-    "why": "zatím neověřeno – 21/50 obchodů",
+    "bucket": "70–79",
+    "n": 55,
+    "winrate": 41.8,
+    "winrate_low": 31.5,
+    "kelly": -0.2805,
+    "why": "pásmo vráceno do fáze A (ztrátové 631× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -23851,11 +23851,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.5,
+    "factor": 1.0,
     "notes": [],
-    "risk_after_pct": 1.0,
+    "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2129.07
+    "notional_after": 4178.06
    },
    "id": "393",
    "status": "novy",
@@ -23863,7 +23863,7 @@
    "messages": [
     6630
    ],
-   "checked_ts": 1798305673,
+   "checked_ts": 1798306303,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, RSI 10\n\nVstup: <b>5,730 $</b>\nStop-loss: <b>5,775 $</b> (1,5 × ATR)\nCíl 1: <b>5,663 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,641 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 55/50 obchodů)</b>\nPozice: 731,30403 AVAX ≈ 4 190,37 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2F5bG4tOGtuYXdqMUZoeTc2cGhaWmJnV3BObFZJT3FsN0poTzRNbmpCTzdfbHZ1WlNpR2pmT242LU9TR25vVVhhb1AzOF9weDBUOE5VUDJHaGFhMV82d3p3d1kzVm1ON3ZtUWFWY0pOc3lIOFNYQlpseWdWQ2JGZVR4MzhYYkV2VTlOY2VybkZreW5SOTJsTGpwc0xsYjlneWg4SkpxVFM4akppRXc?oc=5\">Prediction: Can XRP Recover Its 2026 Losses in 2027? - 24/7 Wall St.</a> (Google News: XRP, −0,48, 3× zdroje)\n• sentiment AVAX −0,48 (1 zpráv za 24 h)\n• trend: cena 5,730 $ pod 50h průměrem 5,832 $ (−1,75 %)\n• RSI 14: 38\n• ATR 14 h: 0,0298 $ (0,52 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,775 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,832 $.\n⏳ Platí do 17:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 74×, úspěšnost 42 %, průměr −0,02R\n🥈 Druhý nejlepší: SOL short se skóre 91\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798305064
   },
@@ -24090,16 +24090,16 @@
   "396": {
    "coin": "BNB",
    "direction": "long",
-   "quality": 61,
+   "quality": 60,
    "components": {
-    "shoda zpráv a trendu": 20.1,
+    "shoda zpráv a trendu": 18.6,
     "síla sentimentu": 6.3,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 20, RSI 10",
+   "why": "shoda zpráv a trendu 19, RSI 10",
    "entry": 466.15,
    "sl": 463.7086009386005,
    "tp1": 469.8120985920992,
@@ -24115,12 +24115,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BNB +0,54 (1 zpráv za 24 h)",
-    "trend: cena 466,24 $ nad 50h průměrem 465,00 $ (+0,27 %)",
-    "RSI 14: 60",
+    "trend: cena 466,00 $ nad 50h průměrem 464,94 $ (+0,23 %)",
+    "RSI 14: 58",
     "ATR 14 h: 1,634 $ (0,35 %)",
-    "riziko trhu: 🟢 Nízké (23/100)"
+    "riziko trhu: 🟢 Nízké (24/100)"
    ],
-   "reason_short": "„BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar“; sentiment BNB +0,54 (1 zpráv za 24 h); trend: cena 466,24 $ nad 50h průměrem 465,00 $; RSI 14: 60",
+   "reason_short": "„BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar“; sentiment BNB +0,54 (1 zpráv za 24 h); trend: cena 466,00 $ nad 50h průměrem 464,94 $; RSI 14: 58",
    "news": [
     {
      "title": "BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar",
@@ -24132,7 +24132,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem klesne pod 463,71 $ nebo se hodinová svíčka uzavře pod 50h průměrem 465,00 $.",
    "ts": 1798305064,
-   "valid_until": 1798312873,
+   "valid_until": 1798313503,
    "paper": true,
    "trend_ok": true,
    "sma50": 465.00023999999996,
@@ -24180,7 +24180,7 @@
     "notes": [],
     "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 2901.02
+    "notional_after": 2899.84
    },
    "id": "396",
    "status": "novy",
@@ -24188,7 +24188,7 @@
    "messages": [
     6655
    ],
-   "checked_ts": 1798305673,
+   "checked_ts": 1798306303,
    "text": "🎯 <b>Nový návrh: BNB LONG 📈</b> · skóre <b>61</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 20, RSI 10\n\nVstup: <b>466,24 $</b>\nStop-loss: <b>463,79 $</b> (1,5 × ATR)\nCíl 1: <b>469,92 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>471,14 $</b> (2R)\nVelikost: <b>50 % (skóre 60–69, zatím neověřeno – 21/50 obchodů)</b>\nPozice: 6,22215 BNB ≈ 2 901,02 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUluc1lkeGtrTE5hWlJUcmZDMmlScmtuWXB1SzZMM0M0aWRvSlZkdmRUcUY0djEzUzdYNXdIWjQtNmV4MW1mSzNjZW5XRTZ1eUtBVUI0bXo0SXd1ZUstRVdHQXhpRlhWVmNSZENfVmp5dUFVcF9lYUF3WUswcUFzU25IcHdPWWM?oc=5\">BNB Chain Hooke Upgrade: Optional Post-Quantum Security and Its Costs - CoinGabbar</a> (Google News: dogecoin, +0,54)\n• sentiment BNB +0,54 (1 zpráv za 24 h)\n• trend: cena 466,24 $ nad 50h průměrem 465,00 $ (+0,27 %)\n• RSI 14: 60\n• ATR 14 h: 1,634 $ (0,35 %)\n• riziko trhu: 🟢 Nízké (23/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 463,79 $ nebo se hodinová svíčka uzavře pod 50h průměrem 465,00 $.\n⏳ Platí do 20:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 48×, úspěšnost 40 %, průměr −0,19R\n🥈 Druhý nejlepší: SOL short se skóre 86\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
