@@ -16,15 +16,15 @@
    "risk_usd": 20.28,
    "notional": 2028.95,
    "entry_ts": 1798282902,
-   "checked": 1798357864,
+   "checked": 1798358506,
    "reason": "„Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite“; sentiment BTC −0,19 (65 zpráv za 24 h); trend: cena 49 340 $ pod 50h průměrem 49 559 $; RSI 14: 52",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -9.43,
-   "last_price": 49536.5,
+   "unrealized": -11.89,
+   "last_price": 49598.0,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic Times",
    "fees": 1.014475,
    "slippage": 0.40579,
-   "funding": -0.066109,
-   "funding_ts": 1798329600,
+   "funding": -0.143486,
+   "funding_ts": 1798358400,
    "trailing": true,
    "atr": 282.51636136682384,
    "shadow_rules": {
@@ -73,15 +73,15 @@
    "risk_usd": 10.09,
    "notional": 1054.23,
    "entry_ts": 1798313484,
-   "checked": 1798357864,
+   "checked": 1798358506,
    "reason": "„AVAX Is Already Down 96% From Its Peak: Could 2027 Bring Even More Losses? - Coinpaper“; sentiment AVAX −0,64 (1 zpráv za 24 h); trend: cena 5,750 $ pod 50h průměrem 5,798 $; RSI 14: 51",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.9,
-   "last_price": 5.767,
+   "unrealized": -2.04,
+   "last_price": 5.757,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -94,8 +94,8 @@
    "news_title": "AVAX Is Already Down 96% From Its Peak: Could 2027 Bring Even More Losses? - Coinpaper",
    "fees": 0.527116,
    "slippage": 0.210846,
-   "funding": 0.048645,
-   "funding_ts": 1798329600,
+   "funding": 0.01996,
+   "funding_ts": 1798358400,
    "trailing": true,
    "atr": 0.031300421348729304,
    "shadow_rules": {
@@ -16378,14 +16378,14 @@
   ],
   [
    1798355474,
-   1650.93
+   1650.33
   ]
  ],
  "next_id": 228,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798357864,
-  1650.93
+  1798358506,
+  1650.33
  ]
 }
