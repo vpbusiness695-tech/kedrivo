@@ -108,12 +108,10 @@
   "XRP-long": {
    "coin": "XRP",
    "direction": "long",
-   "since": 1798366873,
-   "until": 1798374073,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1798372800,
-   "confirm_price": 0.8087
+   "since": 1798394518,
+   "until": 1798401718,
+   "status": null,
+   "trades": []
   },
   "AVAX-long": {
    "coin": "AVAX",
