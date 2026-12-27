@@ -1,75 +1,5 @@
 {
  "articles": {
-  "1573b1637fc3cf5f": {
-   "title": "Seven crypto privacy protocols are advancing mo... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnd1lramR1MzltVHR5eTJBMGRmWnFMTG9XcVNyNkdJTHFFdnpQOE5tRkhHdGQwSHNMbmdGamFpMGFnVENXM0NpTmJlTGotNTgxcUM5bnNUU1g4b0Z5NE9MQi1GSVVYNHhMUkpIV1E1SFE1NmJvY1gxOFVJdWdadVU?oc=5",
-   "summary": "Seven crypto privacy protocols are advancing mo... Pluang",
-   "published": 1798187117,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798187374,
-   "id": "1573b1637fc3cf5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "70afa96d87a60274": {
-   "title": "Is Bonk (BONK) a good buy? Price analysis - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OTUdZSEFEUklPa0hXNlpweDZieG5tR2JLWVN4TWJIMmV6NUtWZmJobDA2MTNBNHBLbWR4T1d3QXZBdkNrUWpXWlU1ZTdrcy1aV05EanlPd2g4UDExLW9tZUJrX2ZMbVF1SGJYOGJVOXgxUQ?oc=5",
-   "summary": "Is Bonk (BONK) a good buy? Price analysis CryptoTicker.io",
-   "published": 1798186931,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798187374,
-   "id": "70afa96d87a60274",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "12dd7ddbc6efe7e5": {
-   "title": "The US government is now DeFi’s toughest competitor",
-   "link": "https://cryptoslate.com/defi-us-government-competition/",
-   "summary": "For a brief period in the summer of 2020, some of the most lucrative opportunities in finance involved vegetables. People moved tens and hundreds of millions of dollars between experimental DeFi projects named after yams, sushi, and other assorted foodstuffs, buying tokens that had barely existed long enough to get a price and occasionally making… Read the full story on CryptoSlate Understand the ",
-   "published": 1798187442,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798188074,
-   "id": "12dd7ddbc6efe7e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5d21e99fa65350b3": {
-   "title": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbG0wNE45akRpXzk2bjhYbVFybno3aXUwUFJ3eXVYLWc3RmtBbnJ6cTI0cTluZTRhc0NHeVl4cUsyUjVfYURlVC1VVmpKZk1wSmEySGZOMTNpUEw4dENaaG03NkJqY2trVFcwYXFNazhuQXI0ZjBlQUs2MWllMFF5Rk5FZ3hKbFQ2REstRUNsYUZObk5Nb19UMkRHOHRaMVBtdlBnQUtQbUhPa3otei1TOEpNOWlERm5feFVyaFRPd2ZkUDdkTV81b2V1WHNmTWc0YTd5bzhQbWNIdm4zOWNRdmhPZEUzenRuYmFRMFM4MzU4bjJk?oc=5",
-   "summary": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever? The Globe and Mail",
-   "published": 1798187331,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798188074,
-   "id": "5d21e99fa65350b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "4ca5bb5bc5f99474": {
    "title": "Bitcoin MVRV Z-Score stays negative for 21 days despite price recovery - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTVpRRFZneUIwbzVzVU10cVJVS2VIUUtBOTRET1hYdnU4cTJic0VRVTRleDNHZzVhaEMwQVF4QlV5M0NnTGQwSDN0ZTYyX1lfT2Jic3hQYklQbWZfRnFfQ1FsaUxoV2FIV1pCdnFiaEJlalBybHZSdkU0Q1NGazEwN2wtUmFuQnpYTW93ZXBMbWFYcnNGT1E?oc=5",
@@ -105,23 +35,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ac898cab74193e2f": {
-   "title": "US China Trade Truce Extension 2026: Deadline Shifts to July 10, 2027 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR1VJS2hOdEdZY0RJdktIcU95TUNaMEFMT1M3b1pqQ1NHWGsyMWZIMThMVGJ6WXhteWdrMExFUWNxbFR1YTBlclF4OXBhSVl5TGwxaGNpMjc3dWZyOHllRjh4SEN4VVdPbWtKWXZtTlFSTjdDRzctb1FEWVUzYUZUVA?oc=5",
-   "summary": "US China Trade Truce Extension 2026: Deadline Shifts to July 10, 2027 CoinGabbar",
-   "published": 1798187100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798188074,
-   "id": "ac898cab74193e2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -316,23 +229,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3f78de1db55108ec": {
-   "title": "AI Boom Defies High Rates as Data Center Demand Outstrips Supply - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSZHVxX2tNenNqQ1Q0THg0R3I3aWFyOGotZ1B3YlNYckxNZWZrMEJmSm9CXzNueU1tWDNYZGVYYnRHTzlqN1Y3d19mVzhDR00?oc=5",
-   "summary": "AI Boom Defies High Rates as Data Center Demand Outstrips Supply 매일경제",
-   "published": 1798187467,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798189302,
-   "id": "3f78de1db55108ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "f0ccca4ed239f9f7": {
    "title": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever? - The Globe and Mail",
@@ -17241,25 +17137,6 @@
    "big": false,
    "cluster_size": 87
   },
-  "d130b8d3916eca6c": {
-   "title": "XRP fell 19% on Binance in a month as spot trad... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY19vZ0xYWW5mWUk0X2dhTnduM0k2M2thNGRtbGV2U2hfM3JQZ3hYTUZZYTVFbDV3MHB5RzlsTzNYSVdmZHVKYmg3WTF3RlR1S1ZPRGVKNmw4TWxLLUFkelB6amF1aThnZUcyc0xwcU42TDk5RVl3dEw3UHB4LVRLZVZ3?oc=5",
-   "summary": "XRP fell 19% on Binance in a month as spot trad... Pluang",
-   "published": 1798187240,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798272668,
-   "id": "d130b8d3916eca6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2b271396b8602ddd": {
    "title": "Citi sees USD/JPY near ¥160 until Fed rate cuts, then falling toward ¥150 by mid-2027 - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWldpdFVvR2RJb1Zpa010Z2QyMXVFYnd6UmRIN1NRdC1rVmRwR3ZuNUdNWWs5WFlFMFE1ZHNjT2pmMnJWXzBIenVPMXkxX25xbG80Y1haNzN2TlR4Y2lfTy1mQk5WUWJCb0FNRl9YaGdiMzlQMG5ydWxaYm9KMGhLZW41NU9qZU9WcTA2RGxQaFBWb1NuaFdob3drdw?oc=5",
@@ -18180,7 +18057,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "28093c151e77aefe": {
    "title": "Bitcoin is back near $50K, but leverage is growing twice as fast as price - CryptoQuant",
@@ -18367,7 +18244,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "07580b207a7b95f1": {
    "title": "Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic Times",
@@ -18855,7 +18732,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "133025970e980c50": {
    "title": "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia? - TIKR.com",
@@ -20828,7 +20705,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 45
+   "cluster_size": 63
   },
   "4220ec2013be4259": {
    "title": "Solana price on 25 Dec at 11:30 pm ET Prediction & Odds - Solana - OG Prediction Markets",
@@ -21513,7 +21390,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7e8c227b94cea784": {
    "title": "Kalshi Traders See $63,000 as Bitcoin’s Potential December Target - PrimeXBT",
@@ -32370,7 +32247,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7724ee80906e0c04": {
    "title": "SCHD Doesn't Own Apple or Nvidia. Fidelity's High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016 - 24/7 Wall St.",
@@ -40473,6 +40350,179 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "ba745ba78ed81e00": {
+   "title": "FSL Pledges Jan. 4 Payouts After MOOAR Cyberattack",
+   "link": "https://thedefiant.io/news/hacks/fsl-pledges-jan-4-payouts-after-mooar-cyberattack",
+   "summary": "The company behind STEPN says affected users don’t need to file a claim and warns against links asking them to connect a wallet.",
+   "published": 1798359710,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798360286,
+   "id": "ba745ba78ed81e00",
+   "score": -0.173,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "327fe25eec6fd61b": {
+   "title": "Bitcoin Quantum Fix Could Cost Small Wallets the Most - Memeburn",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XcS1uM0JyTkhLVjlZNXpDOWpBSHEwc3FEdGQySGJlS3Q1V0kwVGRPR0N0YnR4cGR6TXdMbFIzLTBXZWpiRU1hbHJYeGx2bmRfNldGR3AzU0p0Zw?oc=5",
+   "summary": "Bitcoin Quantum Fix Could Cost Small Wallets the Most Memeburn",
+   "published": 1798338314,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798360286,
+   "id": "327fe25eec6fd61b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "74732af7bd700a79": {
+   "title": "Bitcoin Hits $50,000, But The Santa Rally Myth Falls Apart - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT3pvZGZHb2p3emQ1eEZyMXN3dUYzOEhXR0JEM0VkSzBZNEdGNnctYmV0cWpta2V2MVJLMVZua1UxMUl3cE4wTUJNMlFZNVZyUW93UmNTd2hYNXJMUnFra09hMkhCV3Z3ZzQ2c2hkSlZRYzhET0loQXAzMUN3NTE5bVl2WVEweWF6RjNPRktBS2Y?oc=5",
+   "summary": "Bitcoin Hits $50,000, But The Santa Rally Myth Falls Apart Cointribune",
+   "published": 1798359300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798360286,
+   "id": "74732af7bd700a79",
+   "score": 0.422,
+   "words": [
+    "falls",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f71d13ab89e536b6": {
+   "title": "Are Bitcoin & Ethereum Preparing For Another Crash? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95VWFoeUJNWjNpdldhRURBR2pvTTZFWjdveGR5WmtTMXVKQ2FTMVVOX0FZRHN1MDduUGRiVTRJcWRKMVh3TmZsN0RNSTBQUkM5RklCSzBTc0Q0cE0?oc=5",
+   "summary": "Are Bitcoin & Ethereum Preparing For Another Crash? Cryptonews.net",
+   "published": 1798317004,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798360286,
+   "id": "f71d13ab89e536b6",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "3c4d1d66588f8fec": {
+   "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pa3F6MEtoUnFSWjVfTkZab1F6a2RhOFZiamdad2tLcnRtNVJKU0wxTlk5dzFWSTJyRlMtNlVJTm53NFZBZmdkSTJobkVoYnJ1WWhkZ05hZlp5LTdOR2lwUHJPVW8xOGEzS1lwS1dYRVlMRlJLVlE?oc=5",
+   "summary": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin OG Prediction Markets",
+   "published": 1798354262,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798360286,
+   "id": "3c4d1d66588f8fec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 45
+  },
+  "d7c0f5de057c2a2c": {
+   "title": "Binance Co-CEO He Yi Says Most Permanently Suspended Accounts Were Linked to High-Risk Addresses, Activity - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HaDQwVldaUG1fT05CMVR4QkQtNXpVbGg2Qk9FSk51N0dxaDdkMndlczZva1FZZDREQURtQjJtRVd0NVMxUmZmanVyZ2pzSlQxbDBaOQ?oc=5",
+   "summary": "Binance Co-CEO He Yi Says Most Permanently Suspended Accounts Were Linked to High-Risk Addresses, Activity bloomingbit",
+   "published": 1798359978,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798360286,
+   "id": "d7c0f5de057c2a2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "13256d079c149b71": {
+   "title": "Sifi exploit drains $235k; users on 7 chains urged to revoke - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oaURkckh0SERvMzNWZV9rOGJrckVnelIySzVXQkVOWGZ3T3lYNnEtWFRtU2FaSUljcjVVMXVhVFBRTUF2UVJuNjZGM1Y5alo0MDlZTHd0c3k1cUhYQkhnNThSSW5mQnZ6bTZDWndwdXFuQQ?oc=5",
+   "summary": "Sifi exploit drains $235k; users on 7 chains urged to revoke Cryptonews",
+   "published": 1798358939,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798360286,
+   "id": "13256d079c149b71",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "3aedf95d46161efc": {
+   "title": "BITCOIN Act expires as Cynthia Lummis leaves the Senate - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QV1A2eG5XSWVoNVpCQXluaU1TQ2JZUFczcUVtU3FQd0NnckNoTVpJanFQb1dLWmphNkQzVFVPMkhXSGc4QUcyYUl3cURWXzRPRDEtNUI5cVNVS1BVWE9IaENFRklIRjVmRHRYMEI2MHpuaTJm?oc=5",
+   "summary": "BITCOIN Act expires as Cynthia Lummis leaves the Senate CryptoTicker.io",
+   "published": 1798352103,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798360286,
+   "id": "3aedf95d46161efc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c137dc14af301f4": {
+   "title": "Ed Yardeni Sees A Rocky Start To 2027, But Still Expects S&P 500 To Hit 8,500 — 'Worry But Be Happy' - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR3YzQ2t6aTVXVEpjZ01hS2h5R2QxZGFZMHBGYmtUOUZHMVBLQjRKUlRHTUlBbzhRZ1ZoLTRSUEVfN2lRODdYOFcwTFlxbnVhV2hfRDB2Ynh0N1d3OGNsY09wZ2YzT0xCeWdvclY1c21tT21FaTdNbUpiSmktUkIzRW9wb05zWjh3NTlYX2ZEdTVOeGJsWFZjSjdkdTFtTmFDSkVCQzB3NDBhQ2NTNHBOSkd1eFVCOHM0bU9xZzZscGU2Znhjd1I2cVlDczJSLUtJM1prVUdCckdoR1k0bFlFT2VPUVBCOXFnNm5vTA?oc=5",
+   "summary": "Ed Yardeni Sees A Rocky Start To 2027, But Still Expects S&P 500 To Hit 8,500 — 'Worry But Be Happy' TradingView",
+   "published": 1798359749,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798360286,
+   "id": "7c137dc14af301f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
