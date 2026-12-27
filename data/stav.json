@@ -2,11 +2,11 @@
  "last_level": "green",
  "suggested": {},
  "limit_alerts": {},
- "last_run": 1798412381,
- "last_hourly": "2026-12-27 23",
+ "last_run": 1798413066,
+ "last_hourly": "2026-12-28 00",
  "config_version": "v6.2",
  "config_hash": "ee88283a99ba",
- "mc_day": "2026-12-27",
+ "mc_day": "2026-12-28",
  "hours_blocked": [
   "16–20",
   "20–24"
