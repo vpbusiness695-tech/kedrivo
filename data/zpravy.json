@@ -1,28 +1,5 @@
 {
  "articles": {
-  "fcbaea5229268920": {
-   "title": "Crypto on Christmas: Bitcoin (BTC) Nears $50K as Ethereum (ETH) and XRP Extend Recovery - Brave New Coin",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEp1VGZ0WVJBTVliQ2lkM2lKN1FxNEY1VDJqUHFtYkNkV0g3b3BOQjBCZ1ZaREdBSGZkbGh6LXpyQktOcDNBNnBzRVd0WnhvRUN1OFBPRnIyOFVIaGI4WmVKeUVrQmpKcUFZWlFrTjhTZk5WOWlSbE01akZBUlhXdDdDNXRQY1RjZnJEekFsb2psdXJsRUoxUWFFdmZnMXpva3JkUkU5Y0JiQW5NQ1BTb3VpM3ZVQQ?oc=5",
-   "summary": "Crypto on Christmas: Bitcoin (BTC) Nears $50K as Ethereum (ETH) and XRP Extend Recovery Brave New Coin",
-   "published": 1798182044,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798182662,
-   "id": "fcbaea5229268920",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "72e7ee8269d35a61": {
    "title": "XRP price at Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWdLdWFQSmlpaDJ1elJ5RDI5MzBrNUNCS0Jid3hKcEl3QjFLVlB6MVhRc2pZZFh5c29KYktTSjJqRlJPREpIZUdNd21HV2hxYnh3NDFscTBYZWM3TDZtUC1KVEtRNXZFOFlkZFBQN0ZjUXphVXhNSDIzVjVlZ001T0JFblZvb1ItVm1RS0FIUll6Nl84Y0xnaWt1U1Flb2VvX0xISVpUSE1rZm5OQWc?oc=5",
@@ -3110,25 +3087,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5d459e8f9e990920": {
-   "title": "Fed's \"Warsh Era\" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGNVF4Sm56OUwyTGF0SF9GaWhuNmxJclZhVUtjTFZ0dHAtNk00dmJjWVFVYy13ME9pMWo0b0RaY19taGg2V2V2em1JRDNnZ2EwQzZSNjZ2cG8tYndpanZpWjNJamE3Q1JvejhnemhGSzFHSEstZkE?oc=5",
-   "summary": "Fed's \"Warsh Era\" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half BigGo Finance",
-   "published": 1798181700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798198304,
-   "id": "5d459e8f9e990920",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "91606aa5ab1d6b54": {
    "title": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORnZ6aEZYZDN2RmQtME4ta3hPQS1DMmVSQXo1UWFfd3EzZDR1WWRfWm8yanFOU0Q0X0xCUUpJV0hQbG5jLVNEN3RSOU5MRzgxZjdkcFNXMTlXUzNSalF2Wm05a3lkeENOUlZ1V1loNG1pSnNQelNQQ2RncDFsTXlFM3h3WDR1cTJGcmFybjFKeERTTFlmcGktUg?oc=5",
@@ -4778,23 +4736,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d75d0c16d4cd7301": {
-   "title": "SBI's Yen-Denominated Stablecoin \"JPYSC\" to Move Off-Platform on January 6, No ¥1 Million Cap - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42SnR6Zk9iYm1YTFBjYVphN2ExUkUwRjhHMkhZaEI1VHFTbEZLSHI4VGhmU0xLZzVWZ0JuX1ZxeU9zOXFmeHpmRzhqYXhKc3k0ejdpaUtPMEJublkybnpXdEJsaS1KUmZXWC02c0UyNm5GaW5OYWc?oc=5",
-   "summary": "SBI's Yen-Denominated Stablecoin \"JPYSC\" to Move Off-Platform on January 6, No ¥1 Million Cap BigGo Finance",
-   "published": 1798181700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798203695,
-   "id": "d75d0c16d4cd7301",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "81534ded4ae4e432": {
    "title": "Coinbase Faces Reports of Suspicious $80 Million Transfer Amid Cyberattack Concerns - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fQ3hIU0FhTW5IenRDcGRlUXo1NjVaVVZJMVo5S2JRRms0ZEp0eVk2aDFnWlFiYXBLY2g1NW4tTmMxWlhNenV3VjlzSGNJcnB4NnVTbTlUR2N3dW1PUjlDTnNwcWVISHhHYWY1QU1aQWJaM0NWMGwwb3Rn?oc=5",
@@ -4821,23 +4762,6 @@
    "kind": "regulace",
    "first_seen": 1798203695,
    "id": "a0e3f93053e02cde",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aa9501c75a0928f3": {
-   "title": "Coinbase Adds Prediction Markets to Its AI Agent Platform - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XUTFPczU4S1BZUlA1dTVrUGdFTk9obUJwWXd1a0JRbDg1QXFzSFdEVm96T0FrMDQyd1ZVcjNyTmxDWS1DeGJhc0JIdU5lanpVSmd5cVFzbFFFX0lUWnltcXVTaERfRkNTV3huc3RuQnVOOTlaRlFJ?oc=5",
-   "summary": "Coinbase Adds Prediction Markets to Its AI Agent Platform Cryptopolitan",
-   "published": 1798181735,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798203695,
-   "id": "aa9501c75a0928f3",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -5026,25 +4950,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 35
-  },
-  "b81bff85cc37e657": {
-   "title": "Two Crypto Exchanges Announce Delisting Decisions Affecting Eight Altcoins - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpTW04RE9ZQkpUVWtpZDVRY2dVbl9xVTRaQ3dCU0xQN1A1S2x4S0ZtQlI4M2Y5eUFyQnZwODN0aVR5ZjRNY2lfMUpYZlZpU1diLU0wSm1YZ0xHSFl2RVI4d1kyV3U4RTZ1ZHI4QXVLckU?oc=5",
-   "summary": "Two Crypto Exchanges Announce Delisting Decisions Affecting Eight Altcoins Kriptofoni",
-   "published": 1798181629,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798204268,
-   "id": "b81bff85cc37e657",
-   "score": -0.874,
-   "words": [
-    "delisting"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b0a980cbbfb6169b": {
    "title": "The 6 Biggest Crypto Predictions for 2027｜Bankless - finance.biggo.com",
@@ -8218,25 +8123,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6423d42b514cb097": {
-   "title": "Dogecoin price on 25 Dec at 2:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRWhXMjJ2LXVPcUIzeVpLdEpOcWxJc04wanhlck84MUhIeGNQenlNOUpwalp6NlROVkZsUEJGWDFCeVhxMW1HTUU2aUtwcXpPX0l2b1RCMEkzMUYxRUd0Z2x5U055eUhfazQ0M05nUXZCTnhKRGc?oc=5",
-   "summary": "Dogecoin price on 25 Dec at 2:00 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798182000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798215671,
-   "id": "6423d42b514cb097",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 46
   },
   "9f9e4536efd3e2c3": {
    "title": "Supreme Court to weigh prediction market cases on Jan. 8 - Cryptonews",
@@ -31043,7 +30929,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "90672e0a6e81e666": {
    "title": "Convert 1 SOL (Solana) to NOK (Norwegian Kroner) - Bybit",
@@ -40650,6 +40536,101 @@
    ],
    "macro": true,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb8de2061c862d01": {
+   "title": "Did Ripple CEO Brad Garlinghouse Just Pass a Lie Detector Test on XRP? Not Exactly - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUDlpR0Z0RDlrQ3VQSHQzOTNsR0RnVGV6elhEWFdfTk14UHFDU1UwTWtuak45cnpIZzhTU3BvQnNDWW1RT25wSjRWVmN0Z0p0WmxKV1hzVFVOakpYVENvQWdCY0R5QjRmQV81OWl2ZlhQdS04a3QxbmVFcUtKLXYtQWNfOUVSRGxhTVgtSFAwV19NZktCZk16OHgyMnVzRlNwaFd3OGN0bi01VUU?oc=5",
+   "summary": "Did Ripple CEO Brad Garlinghouse Just Pass a Lie Detector Test on XRP? Not Exactly CryptoPotato",
+   "published": 1798354200,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798354904,
+   "id": "bb8de2061c862d01",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8b90393e951503d": {
+   "title": "BNB Price Recovery Faces 3 Key Levels on Daily Chart - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQazc4Rkp0c2JfbU5SVGQzX3M2akJtZzhBQzlJMjlIVzF4R19odVBEay1DUlR3N0NGRUFYcUJadGlJYXVXa2c0VlA1NFFqdzB5ZHlCQVl1cjFvMm9WOWRIRXdYSU5lWTRidjJhZTJoWlFtd2U1ZG1CcFBBamFmenJOcVlTak9GSEs2OGRDTDdNWTBkeEl3SW1fbA?oc=5",
+   "summary": "BNB Price Recovery Faces 3 Key Levels on Daily Chart The Cryptonomist",
+   "published": 1798353548,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798354904,
+   "id": "d8b90393e951503d",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "121e191e6ee3d30b": {
+   "title": "Binance Wallet Sets a $1 Million Bridge Protection Budget a Day After Butter Network’s $2.8 Million Router Drain - Blockchainreporter",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3MnB5ZDlhbmRMdDA1WEdpeVllY0xCamtmZGVBaktpR3RTdVlFN2RkNU5iNTJrdDJfMkFFTW5EbFdpSFpaTjNhWTVNb1plUW9ic194bG50N3N6SHQ4eGhGemNVQmRJdUY4azd0cUtGNjVVT2ZJZDlyMEJNOTk?oc=5",
+   "summary": "Binance Wallet Sets a $1 Million Bridge Protection Budget a Day After Butter Network’s $2.8 Million Router Drain Blockchainreporter",
+   "published": 1798317671,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798354904,
+   "id": "121e191e6ee3d30b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2a1f1f5a8e844f2": {
+   "title": "Is Bitcoin’s Santa Claus Rally a Myth? Eleven Years of Data Challenge the Narrative - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcUlDVWZQVnFyYnEyeUNrM3h3eDhCZUNhVEVYdTBfSkpkNjUxQ2FVbGNtblk2X21aQno5b29Mai1JQXd6UV9raFFCUFd6TDVFZGF4MV9QUXoyczN2c25vUEY1VFBOQ3NlVmlGY1RFX1JPSVdPLTRNSGhVMzZPc09uN0dR?oc=5",
+   "summary": "Is Bitcoin’s Santa Claus Rally a Myth? Eleven Years of Data Challenge the Narrative Kriptofoni",
+   "published": 1798307409,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798354904,
+   "id": "b2a1f1f5a8e844f2",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a7f85e90be60f0ab": {
+   "title": "Cramer Sold Over 30% of Nvidia Stake, Picks SpaceX Instead - Seoul Economic Daily",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlJueGVUTmZmejIwTFVrZVR3WXZEMWVTNDFQUUtLVmV1T3Q2ZFV3QkZPM3d0RVJMZnN5ZE53ZGdIX0Zta05zMHo4WVMycjZPTkRaVWQwZFdsX2dILUdWc0tvam8za3o0OUlraEZkd2hKc1RuXzNCQ2Y5MkJWUnpCUlZ5Tm9RU3lqU1YzS0ZYQWhESGVJcG84LVpzNHM4UQ?oc=5",
+   "summary": "Cramer Sold Over 30% of Nvidia Stake, Picks SpaceX Instead Seoul Economic Daily",
+   "published": 1798347970,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798354904,
+   "id": "a7f85e90be60f0ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
