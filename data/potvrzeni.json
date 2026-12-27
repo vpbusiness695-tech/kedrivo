@@ -144,12 +144,10 @@
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
-   "since": 1798338610,
-   "until": 1798345810,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798349491,
+   "until": 1798356691,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",
