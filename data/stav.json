@@ -1,0 +1,16 @@
+{
+ "last_level": "green",
+ "suggested": {},
+ "limit_alerts": {},
+ "last_run": 1798341659,
+ "last_hourly": "2026-12-27 04",
+ "config_version": "v6.1",
+ "config_hash": "cf240ab97253",
+ "mc_day": "2026-12-27",
+ "hours_blocked": [
+  "16–20",
+  "20–24"
+ ],
+ "last_morning": "2026-12-26",
+ "last_weekly": "2026-51"
+}

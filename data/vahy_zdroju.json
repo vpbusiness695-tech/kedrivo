@@ -1,0 +1,89 @@
+{
+ "sources": {
+  "Google News: solana": {
+   "n": 12,
+   "avg_r": -0.799,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: litecoin": {
+   "n": 12,
+   "avg_r": -0.046,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: bitcoin": {
+   "n": 30,
+   "avg_r": -0.13,
+   "target": 0.935,
+   "weight": 0.935
+  },
+  "Google News: avalanche": {
+   "n": 3,
+   "avg_r": -0.183,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: dogecoin": {
+   "n": 13,
+   "avg_r": -0.2,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: BNB": {
+   "n": 4,
+   "avg_r": -0.338,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: XRP": {
+   "n": 10,
+   "avg_r": -0.125,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: cardano": {
+   "n": 9,
+   "avg_r": 0.376,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: chainlink": {
+   "n": 8,
+   "avg_r": -0.685,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Bitcoin Magazine": {
+   "n": 1,
+   "avg_r": 1.63,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: ethereum": {
+   "n": 15,
+   "avg_r": 0.537,
+   "target": 1.269,
+   "weight": 1.1
+  },
+  "Google News: Fed rate": {
+   "n": 2,
+   "avg_r": 1.0,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Google News: crypto regulation": {
+   "n": 1,
+   "avg_r": -1.0,
+   "target": 1.0,
+   "weight": 1.0
+  },
+  "Cointelegraph": {
+   "n": 1,
+   "avg_r": -1.0,
+   "target": 1.0,
+   "weight": 1.0
+  }
+ },
+ "day": "2026-12-27"
+}
