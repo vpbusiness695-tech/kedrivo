@@ -1,24 +1,5 @@
 {
  "articles": {
-  "1cfd89f5a92c351e": {
-   "title": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdVJ2NVRxN3lDV2taVVIwZDZHM3RVcEpqSEpTOWtrS014aGJxQ3Y2M1ltS1lWa2o0YTJkX2ttV3hIWTBYWS1ydmlPSUpoS1FnU3RnY0lkZkowMnQ5cWRoRTNWY2xYa2xqLXFyMDBoNjZNR1N6WXhkNVpFUlVIUU5zM1RRbGpabnBpNFgzWmRoSUFxMzd3cndRcHhrYkNqaEYyclJabV9ybEtGb190TzNjODJaOUQwTkY0X1lQdU5tc1BrQVRmbGpR?oc=5",
-   "summary": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? 24/7 Wall St.",
-   "published": 1798224180,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798224666,
-   "id": "1cfd89f5a92c351e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "2ee3530b4aaceba0": {
    "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
    "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
@@ -59,25 +40,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "df4c11c6d36eddb3": {
-   "title": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMG9NZzV3a0lXWFZOZ0hBaWZtSHY4eUQ0ZHJ1ZkZubW1oOVFLWGV5TWVmRkVhUlRKLUhlb1hLeHM3WHpoM1lxU25QcmJOTUlMZTI5RTQ1Vy1zbDY3ZHYyWko5SzZCRy1tdFVkclhlNzlwNGU5YlNiTTY3XzU3cTdyVk4tcE5lQWNTdEwzQlUwak5sT3Q0UldWNjBDRWU1UQ?oc=5",
-   "summary": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? Yahoo Finance",
-   "published": 1798224182,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798225296,
-   "id": "df4c11c6d36eddb3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "784c2bd2344ba61f": {
    "title": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack - The Block",
@@ -198,25 +160,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 30
-  },
-  "0ca91d73ee78d6a6": {
-   "title": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcXNuMkVVUTh1ekI5b2hnVjRIdEhYbG1pbV80SzZQNHZTSnotZjdyLXlBcm1WR1FwY1lsbEhNWEd6U3VlT3lROGZoTThlelVab0ZWanB0TFc4eERucHc4LXh4ZXVyMDFiTGE1TjVLLUZNMnU4OVZhNDIxeTVCVXNyNzlR?oc=5",
-   "summary": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? AOL.com",
-   "published": 1798224182,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798226472,
-   "id": "0ca91d73ee78d6a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "8c07d97b8ead591a": {
    "title": "Why Did Bitwise's Dogecoin ETF Fail? SEC Filings Reveal the Numbers - Coinpaper",
@@ -406,23 +349,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f697999b9de03852": {
-   "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNN3NrWUliZ2ZlWlZkUGxzRFU1T2ctdHZQVGxLczVMRExWMm1JQkVHdzFRSGx1UDQzbzlGd3F4SDhjaGFPdmFtdDZqdXNiMWUxRlpjSWtCSVhZMTNBeXJTSnB4YTdCMDJ3eEo2LThkRjJRWUd0TjliQnA5WGlnOHlFdWttOUdURUV1ZzVJMlVyY2ZnQVoxVXdwckE5NDVjWnZDelBXU01NMnpqTDRZNTc5by1WcWsxdm9KcVQtM2Joc29TSFI3eFQ4LVhtSzk1Wnd1dUhZSl94d0ZBbGE5bXkyTzh5cVdxei1LeUg2ZERMbmJNQ19TMmRV?oc=5",
-   "summary": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia The Globe and Mail",
-   "published": 1798224093,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798229288,
-   "id": "f697999b9de03852",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -3429,25 +3355,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 106
-  },
-  "6caef83847211c12": {
-   "title": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? - AOL.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1JkSDNTNmVoLWwwaXphM2hNdXloYkZSQnBqc2toVnh1eDVYWE1JS0kxLUlEQlJ0SVo4djh6MWdFVGlrb1R4c3ZKQlJ4YjV4UnFjMEZNVkp0c2I4dWcweEJLSW5mQzN3VXZkWEszREdCalB1SnhSMEY1dW9wYTBGSndxZ2k?oc=5",
-   "summary": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? AOL.co.uk",
-   "published": 1798224182,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798256461,
-   "id": "6caef83847211c12",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "8712d863e9c1b03a": {
    "title": "Dogecoin price on Dec 25, 2026 at 11pm EST Prediction Market - Robinhood",
@@ -6678,26 +6585,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d256b8b294fb151a": {
-   "title": "With 6 Days Left in the Year, Tom Lee’s Bitcoin and Ethereum Predictions Are Back in the Spotlight! - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pNmc1VXRMRHozVDVqZEpQblFEZ05zb19rOVlCYjBha0duZDBIZi02Q0Nqd09VUURoUXdsdUdoWGI1cEE2d1A3SmlTaWxNaVA2TjdvNldZRWVtUQ?oc=5",
-   "summary": "With 6 Days Left in the Year, Tom Lee’s Bitcoin and Ethereum Predictions Are Back in the Spotlight! Cryptonews.net",
-   "published": 1798224604,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798276269,
-   "id": "d256b8b294fb151a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -37049,7 +36936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6b9e4b00e3394892": {
    "title": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP - 24/7 Wall St.",
@@ -37068,7 +36955,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b5df009f6120a542": {
    "title": "XRP price at Dec 27, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
@@ -37256,7 +37143,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "56be6b75f943b44f": {
    "title": "$NVIDIA (NVDA.US)$ - Moomoo",
@@ -37535,7 +37422,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "508fe8a4f9ae6955": {
    "title": "Dropee Question of the Day 28 December 2026: Quiz Answer - CoinGabbar",
@@ -37624,7 +37511,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0333378d7a151471": {
    "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - 24/7 Wall St.",
@@ -37828,7 +37715,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "30e8c8e3b0926831": {
    "title": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027. - AOL.ca",
@@ -38000,7 +37887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "63bbef5058e94b80": {
    "title": "CyberLeek Price (CYBERLEEK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38240,7 +38127,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6c58f995028cfc45": {
    "title": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More - Yahoo Finance",
@@ -38466,7 +38353,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7d58fb1dfd30c296": {
    "title": "“It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia? - TIKR.com",
@@ -38869,7 +38756,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "508c238dab75d90e": {
    "title": "Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Than Its First AI Boom - Yahoo Finance",
@@ -38920,7 +38807,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "22ba2314ff7d39e1": {
    "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
@@ -39053,7 +38940,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "29df9bac698a0112": {
    "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027? - Longbridge",
@@ -39292,7 +39179,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d5abbd32be28584d": {
    "title": "Three red Bitcoin days in a row: is green due? 211 cases for COINBASE:BTCUSD by viprasol - TradingView",
@@ -39680,6 +39567,172 @@
    "kind": "makro",
    "first_seen": 1798396864,
    "id": "fad425ca0cb420dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e861d888040f692": {
+   "title": "Axios: White House Warns of Taiwan Attack Over Chip Bill",
+   "link": "https://thedefiant.io/frontier/regulation/axios-white-house-warns-of-taiwan-attack-over-chip-bill",
+   "summary": "The reported text called for an emergency meeting with lawmakers. Congress passed the export controls without opposition, and the bill awaits presidential action.",
+   "published": 1798397177,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798397463,
+   "id": "0e861d888040f692",
+   "score": -0.336,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98659d8aad07447a": {
+   "title": "Bitcoin Has 176,000 Transactions Waiting. Why Does Priority Cost Just 18 Cents?",
+   "link": "https://bitcoinist.com/bitcoin-transaction-fees-mempool-backlog/",
+   "summary": "One Bitcoin node had 41 blocks of work waiting. A small transfer could still get ahead of much of the queue for pennies.",
+   "published": 1798396663,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798397463,
+   "id": "98659d8aad07447a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b019c8673adbdc14": {
+   "title": "BlackRock Bitcoin ETF Short Interest Surges To All-Time High Of 79.4 Million Shares - Crowdfund Insider",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeTh0ck13MXA1aTFpX3dUX0xFcGlvTkR5T1drVU1vRkRhVDZpWWJJVkVXQTRjVUVxNzVUc245OFhOQ2hWSV9kWHNHVm04ckluMXNFWGF1MDB1VDBrM1BZRF9aY2FDRHFzbE1iYTNGdWZscUViN3dUYUlTSTd3dkUyUW5VOTlCaG0xaHFyR205dHJCZ1BESHI1aTRpQkM5S3JHWmRIZElpOHI3NHpfU3JicUo4UGdLSVZDYng4SmN4NU8zQWlYaVFZODM2OG0?oc=5",
+   "summary": "BlackRock Bitcoin ETF Short Interest Surges To All-Time High Of 79.4 Million Shares Crowdfund Insider",
+   "published": 1798396367,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798397463,
+   "id": "b019c8673adbdc14",
+   "score": 0.991,
+   "words": [
+    "all-time high",
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b7d37e79e5a71c02": {
+   "title": "Bitcoin Price Prediction: Investor Sees BTC Falling to $25,000 in 2027 - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS0VsMGVKNjI5Z29Kdlkxczdia0xmYnJUNC10cTBVbnptR1VUWmprU01XMjBBOG90R1pXV2gtSkQxTVBDSmpGRVZzUXJCOFBiVDV2di1QRU01blpVdjlreGZIRzJoNDJEVXBBa1pOMW5SVlhvVzBraWNCdTZRWVhudTZkRGlCS1h3cjRoTHItbFNJMEZXRUMyek9WMWw?oc=5",
+   "summary": "Bitcoin Price Prediction: Investor Sees BTC Falling to $25,000 in 2027 Coinpaper",
+   "published": 1798396480,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798397463,
+   "id": "b7d37e79e5a71c02",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dae0425f355ce46d": {
+   "title": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP - AOL.ca",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa3h0LUlTVEh4dVJ0WGdLa2xERXA3dGtMbjc2MllpRzRjckxyRnRkQWQ0aDNKbk56OTJuTjFFNGlwOFU5QW1VUjU4cFZ2ZXNEOXZYbzNITF9GN0pnVm5RLThRSG4welJDbnpXVURGRENMSTlUVUhVZUZ5SU5KZm9FM2t6bVZqVy1KaHgzeDVKZGk?oc=5",
+   "summary": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP AOL.ca",
+   "published": 1798387674,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798397463,
+   "id": "dae0425f355ce46d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "8315f64409b5729e": {
+   "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXhBenFTOTJZTFFKTk1VV05ib0ZacjJQTmlreGI4LXpiX0FRRXM2Wk5wS2t1TS1lTUNSbDZtbEpoSzFqeGpVcmg2QTJJMmdmVlR1b2JuLWN6UXBOOEx4TXpyNzRfUnM1RTYxVzZmOTczdjlPLW9yanV1VmRNZkpQYmVsWXg2NzdLRkdBQ0UwNVdvb2liazVfRHJhQkhTeXlPSHA3Mk5KSTJ4dw?oc=5",
+   "summary": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? Forex.com",
+   "published": 1798394435,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798397463,
+   "id": "8315f64409b5729e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee38a716cd2e3e08": {
+   "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdS14bjNBWW9mTTRyQWVBdmlqM3FmUTU0amxnZnZjOVR5SFA2U245N3k3OGlPQkJCSkV0SHhqLXFkdmQ2Vi1EYzhHX0xUYUR3VVF6Skh1WEstN0hiYkJBWk5TalZEb3VHR2xSZGMwUHBzOTdPZlJoRzRXN0ZBajVwLXd6Y280QVpfeDg3WUU2UUNtSkdRYVpQeVlPM3l5Y3dnTFV4UG94T3pUNmtVSkhHLWpuc0VHODA0aTlvc05KdzY5bkpTQU9ialI1WV9Fci11TXZXbU5hbVgwSUxwSW5B?oc=5",
+   "summary": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. The Globe and Mail",
+   "published": 1798389816,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798397463,
+   "id": "ee38a716cd2e3e08",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "ed3f9b2ff5294693": {
+   "title": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU3JOdHlpaW42ODY3VjlIMUgzNWYxTlAyNnNaSWVkQU5ndlp1a01RdERwcTRBS3dSQUQ2N2o2a3FGSFZjVGZvU3lDV2p1d2d1OTdneHRaYkYzcV9wRzg0ZXdNdmltRlpGanRWWWZEMTV3VFFZSDY2MEtfb3Fua3BzUg?oc=5",
+   "summary": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street AOL.co.uk",
+   "published": 1798390081,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798397463,
+   "id": "ed3f9b2ff5294693",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "fdaf57871d2a500d": {
+   "title": "U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, chec - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQnp4cXIwVml5dkJFa3JONi1kUTctcWwxVVZINlpGd3pvczBlaTg4VXVZX0t1TnUzTkNQR2hxcHRLUTNtMl9DYmhYc0Jjd2ZETVRsM0ltVmp0Y3hQSmlMbmRYdGhxZFN2Y0lBZ1FhTElfZ0h0QnBGWmRrdS03S2lUd1Rsd1RJbUROV0ttOGYxbXFKSzl5WERBSklNSlpNaXJnOHRMNDhIWk5kMXJmUDFpMkFVRlpKR2ZHdTJXeWYteGNaYnlGSV8xMlhsbWpsWk9LVXRIaWJ2RE9EYU9uTEl0NVFVOXpEbFk5WTVXRHVRQVR1OU02OHNsc01MWkxwdjdwUlBudlBBOEhjNDZ6WnE2ODRXaXYyQ1N6ZkhaSUF2ZXVMVWd5aHA5MEdrd212Yk9P0gG2AkFVX3lxTFBEVG8ySE1TREZyeENXZ3NuX0FWb05DYzR4Wmxrb1VoSUh6T3gzYU41M3BmNHQ3WEp2RmZFaTZDWWlZbW1zaHptMEtYbWVxbXJKRUtrRjVTNlhkZlRqQWVEX3pGTDFrNVZjU3dqeFZMMEJCM0pzVnVFOGp4RFNLZ2RFTEpxWDJnU2lYM3NfaU05d25qS2wyNXhvR0RIUmVJYlFQR0FwWVJUWEVwcWROX2wwb2EzLW1hdzdMdjBHeW5MSmxWWmRkd0JjSl9CWTE2Yy0yNmtkYXdGZGo2UmRIMEJmSk9JYUkySXo5TC1hUDBicktBSzVUZTQyUnMtSVBhNjdDaHYwS2dySW9UVVQ0bnU0NTVfNTJfV2NhNXlrT3ZDakJXWGQwV2RCenNXbVpKcEdSWmgxZWc?oc=5",
+   "summary": "U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, chec The Economic Times",
+   "published": 1798388863,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798397463,
+   "id": "fdaf57871d2a500d",
    "score": 0.0,
    "words": [],
    "coins": [],
