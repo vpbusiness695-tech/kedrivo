@@ -18288,23 +18288,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "039d14d2c9192866": {
-   "title": "SPX6900 Price Today | Live SPX to USD Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TSWwyZUhYX3cxQThxZjJPb0dmaTI2bFVFWUFINEM2RlpOX0VpRkNsaW9EMVBTTEtFdlVqUHZzR1FzLU9XcThpaEsyLXVNOTUxcHB6NDBB?oc=5",
-   "summary": "SPX6900 Price Today | Live SPX to USD Price, Chart & Market Data Binance",
-   "published": 1798240380,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798323067,
-   "id": "039d14d2c9192866",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "3ef2527013d106ed": {
    "title": "Binance Launches $1M Cross-Chain Bridge Protection Program for Users - Coinfomania",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW5ER1RTaklZdF80Y2EyM3d6S1dtXzJaVFl0NnFqTngzQUphanhvaTI5Ty1ySmg0ZV85VTV1TGpnSW1aWDBfb01sR042RnUxWk5SM2hNV1NYQ0dzTzdiUi1GVUVJb1hJc2NFUndqcHE2bjAyWDRTTlFVOW1Dbm1ldzl2R2ttbDBEc3ZrcGg2NWZnM2RFNlNR?oc=5",
@@ -39894,7 +39877,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7a2d0b35c62b5641": {
    "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -41445,6 +41428,44 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "984fe09e5839b406": {
+   "title": "Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BZzFYUDI5cE1La1pMZUVNVzllMGkwakZsUXVxSUd2elpvbE5kaFMxbHI4ZEg2Q1QxMlBtZnEzMGpENDZKM2NfY3dGaVFVeDBGQlhWemxuWFk1QQ?oc=5",
+   "summary": "Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? Cryptonews.net",
+   "published": 1798413369,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798413673,
+   "id": "984fe09e5839b406",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3e124bdac9a6e1fb": {
+   "title": "2026's Biggest Crypto Winners and Losers: Only 7 Billion-Dollar Coins Made Money - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTk0zY2FvWm1TeEpMdFNrTXdvVGtodVdTSzdVTGN2bVp4UGxucUJIQWlfdnR2akVPc3FlLWNDazRhbk1aM0hXWTFxV19DQVd2Z0NwQUdra0NWNkxBVkEyWl9LcHpvYmk2N0E2M0dhNFBSaFZwM2lkMmdpaFpZcHR5bTYtQWh6Z3ZfQmxvS3FZb0xvY3BUbzdRUXRVMmZ6bXJMMTI1VnRmd1NWLTg?oc=5",
+   "summary": "2026's Biggest Crypto Winners and Losers: Only 7 Billion-Dollar Coins Made Money Bitcoin News",
+   "published": 1798412841,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798413673,
+   "id": "3e124bdac9a6e1fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
