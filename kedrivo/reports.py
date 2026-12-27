@@ -331,8 +331,9 @@ def zpravy(ctx, n=8):
 def _book_stats_line(name, st):
     if not st["trades"]:
         return f"<b>{name}</b>: zatím žádný uzavřený obchod (otevřeno {st['open']})"
+    dd = "" if name == BOOK_CZ["odmitnute"] else f" · max. propad {num(st['max_dd'], 1)} %"  # odmítnuté nemají limity
     return (f"<b>{name}</b>: {st['trades']} obchodů · úspěšnost {num(st['winrate'], 0)} % · "
-            f"výsledek {usd(st['realized'], True)} · průměr {num(st['avg_r'], 2, True)}R · max. propad {num(st['max_dd'], 1)} %")
+            f"výsledek {usd(st['realized'], True)} · průměr {num(st['avg_r'], 2, True)}R{dd}")
 
 
 def vysledky(ctx):

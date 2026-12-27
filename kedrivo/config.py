@@ -8,6 +8,10 @@ from pathlib import Path
 
 # Seznam změn nastavení obchodování (datum, verze, co, proč). Nejnovější nahoře.
 CONFIG_CHANGES = [
+    ("27. 12. 2026", "v6.2", "„Papír – jen graf“ zastaven (žádné nové obchody, historie zůstává); účet Odmítnuté "
+                             "se zobrazuje jako součet „kolik by stály odmítnuté návrhy“ místo kapitálu",
+     "jen graf: naživo ze +17 % na −12 % za měsíc, ve zpětném testu na ověření ztráta; odmítnuté bez limitů "
+     "spadly pod nulu, kapitál tam nedává smysl"),
     ("24. 12. 2026", "v6.1", "jen účet „Papír – denní graf“: každý další obchod stejným směrem má 70 % velikosti "
                              "(dřív 50 %, hodinové účty beze změny); hodinové návrhy v Telegramu nesou upozornění, "
                              "že jsou jen informace",
@@ -27,7 +31,7 @@ CONFIG_CHANGES = [
      "moje rozhodnutí"),
     ("30. 11. 2026", "v3.0", "10 mincí, korelace, celkové riziko, přísnější zprávy", "kedrivo-v3.md"),
 ]
-CONFIG_VERSION = "v6.1"
+CONFIG_VERSION = "v6.2"
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -115,6 +119,10 @@ def paused_coins(now_s):
             out[sym] = int(ts)
     return out
 
+
+# 27. 12. 2026 (moje rozhodnutí): „Papír – jen graf“ už neotevírá nové obchody – hodinové návrhy jen z grafu
+# prodělávají naživo (−12 % za měsíc) i ve zpětném testu. Historie zůstává, otevřené obchody by doběhly.
+PAPIR_GRAF_ACTIVE = False
 
 DAILY_CORRELATED_SIZE_FACTOR = 0.7  # v6.1: jen „Papír – denní graf“ (obchody drží až 10 dní, 0,5 je skoro nepouštělo)
 MAX_TOTAL_RISK = 0.04          # součet rizika otevřených obchodů max 4 % kapitálu (lze změnit; dřív 2 %)
@@ -231,7 +239,7 @@ JOURNAL_ANSWER_H = 6           # B5 na otázky deníku se čeká nejvýš 6 h
 # --- Parametry obchodování hlídané kvůli CONFIG_VERSION (verze 4) ------------------
 TRADING_PARAMS = [
     "RISK_PER_TRADE", "MAX_RISK_PER_TRADE", "MIN_REWARD_RISK", "MAX_OPEN_TRADES", "DAILY_LOSS_LIMIT",
-    "WEEKLY_LOSS_LIMIT", "LOSS_STREAK", "LOSS_STREAK_PAUSE_H", "YELLOW_SIZE_FACTOR", "CORRELATED_SIZE_FACTOR", "DAILY_CORRELATED_SIZE_FACTOR",
+    "WEEKLY_LOSS_LIMIT", "LOSS_STREAK", "LOSS_STREAK_PAUSE_H", "YELLOW_SIZE_FACTOR", "CORRELATED_SIZE_FACTOR", "DAILY_CORRELATED_SIZE_FACTOR", "PAPIR_GRAF_ACTIVE",
     "MAX_TOTAL_RISK", "MAX_NOTIONAL_MULT", "MIN_SIZE_SHARE", "SMA_PERIOD", "RSI_PERIOD", "ATR_PERIOD",
     "RSI_OVERBOUGHT", "RSI_OVERSOLD", "SL_ATR_MULT", "TP1_R", "TP2_R", "TP1_EXIT_SHARE", "MIN_QUALITY",
     "MIN_QUALITY_CHART_ONLY", "CHART_ONLY_FOR_ME", "SENTIMENT_SIGNAL", "STRONG_NEWS", "MIN_NEWS_COUNT", "SENTIMENT_DEADZONE",
