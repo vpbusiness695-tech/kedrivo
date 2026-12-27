@@ -1,24 +1,5 @@
 {
  "articles": {
-  "3381318ed556a8b7": {
-   "title": "Bitwise’s Dogecoin ETF lost nearly 59% of its n... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVk9pRVdXcUlyVnVuM014RDZkQ3FZMjFZRDNkNGZSV3g2azhJX3p6aWxucGZEWHZYUE9Ya1RseC1PLUtlZ25OR0ZtZG9FV20wZi05dWpOU0VBcVJOZkFLVnF3WjBXX21DQ0lsMXlJYnFZMFU4cndxMnpIckJ1RWg5dklwdVJQSlJVdTJnRHRSVkFTNGpiYXk5TQ?oc=5",
-   "summary": "Bitwise’s Dogecoin ETF lost nearly 59% of its n... Pluang",
-   "published": 1798226859,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798226995,
-   "id": "3381318ed556a8b7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a448fbc91487d535": {
    "title": "10 Top Solana Wallet Options in 2026 - FinanceFeeds",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LSXN5TEwzYXBEMkRhNzhBcFIwQ0VuVmZLbTcwazR2QmFEZ2JrYmVISTg5Q21wNXFPcEs2ZEVwRk5pcng5LU9SUzJlUU5RVnJ4THRVWHhpWXZueFFQSU1RcDJzMk9HMDhDNzJ4dFhrMA?oc=5",
@@ -186,25 +167,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6f8a745041c601eb": {
-   "title": "Avalanche's Tokenization Market Grows 74%, Reaching $854 Million - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUdTk4Tm4zVmdqa2RMVV9qcFplU1E0dnBqemVPLXhqN3FqZXBpT3NOMUFPVkhpQ01NMzJMNGpWbjRBRkNBaXdUVEstNTg1MEU3dDFTQlFLVTd4aDQ1MWREbWVwdDUxX2FHVDFTbjhmLXBuTVRUWHN0MkRWQVo?oc=5",
-   "summary": "Avalanche's Tokenization Market Grows 74%, Reaching $854 Million Kriptofoni",
-   "published": 1798226520,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798230073,
-   "id": "6f8a745041c601eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -1366,25 +1328,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "896e45b675468603": {
-   "title": "1 SOL to ASTER - Solana to Aster Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvMTJIRzROemZyWktlS20wZUNuS3dmM2xDWm5lNFNKYWxJSW9nOW5aZHFiYnVIdm5sb0llVk91cXlRODBsSWJ3dzZBUk1odDJ5OVhtMEdjMjVnMk5LUHZSd25iSjRSejQxNGY0MA?oc=5",
-   "summary": "1 SOL to ASTER - Solana to Aster Live Exchange Rate Bleap",
-   "published": 1798226544,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798242671,
-   "id": "896e45b675468603",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -9286,23 +9229,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 3
-  },
-  "0e757a2e5b7627c2": {
-   "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - KSLM Radio",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaERaMVNuck9rTzFQQ2JyOWxpU1NjNjJOaFg3TmpSR1J6a1lMVUF1anBoQXdqaVNmZXpPeXF4Tk0xVS1BWlR0dWVpZldEbkQwYXR4UENNd184eFlUOHA2TFlOWTZPOEROYmFlQk8wc1hJQjlTSE04UmNPZHJBTVJneXdmTndrcnpmSWpxSXItMVF2RkVGQUNRbEVub1FZeXVkcHlzZ3RUVTkzVnkxVy1KeE5lWHRRX2d1?oc=5",
-   "summary": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year KSLM Radio",
-   "published": 1798226599,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798287074,
-   "id": "0e757a2e5b7627c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "70e426913821baaf": {
    "title": "Polymarket Odds Today: Cuba Strike, Bitcoin, NFL Saturday - RG.org",
@@ -25712,7 +25638,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9446b24c4cabeb1e": {
    "title": "SK hynix Begins Mass Production of HBM4E AI Memory",
@@ -25784,7 +25710,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "29352e7b9cb1e84f": {
    "title": "Ethereum price on 26 Dec at 1:05 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -30025,7 +29951,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "291ff3ed8b52f467": {
    "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Motley Fool",
@@ -40032,6 +39958,97 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "19eb9443f970cbcd": {
+   "title": "X Layer Mints Left a Data Backlog, Study Finds - LCX Exchange",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY3VsM2tMMEVZRG4zZWIyYl9sdTFsUEpleTJDekdSZGpFRjh0QzJPckJmVExaUHQ4TFJkaDFjd3RFWm13ZlFOa193V0FaR2liZ1otUjZWODczNXJTNUFYLTFORGFURGN6Q21SdXNJQ210Z21OZGNfRjhpUDRpT2lrbQ?oc=5",
+   "summary": "X Layer Mints Left a Data Backlog, Study Finds LCX Exchange",
+   "published": 1798369423,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798399884,
+   "id": "19eb9443f970cbcd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "61510cf01eeb07da": {
+   "title": "Convert 100 BNB (Binance Coin) to SGD (Singapore Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sc0ZyMmUtTk41b1h0aXI1Rlc0ZHBMdkZTTUNtOXdaSWZOUjdYbVMzd2pVLVZBQUYwQlZVWVMtd2UxSmdJZk9CT3lhdHFCRUdNQ01PUmZtRzZtVUZm?oc=5",
+   "summary": "Convert 100 BNB (Binance Coin) to SGD (Singapore Dollar) Bybit",
+   "published": 1798329600,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798399884,
+   "id": "61510cf01eeb07da",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e57d6ffb25dccd88": {
+   "title": "HairDAO (HAIR) Proposes a Major Move to Convert Tokens Into Company Shares - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YNHZiWDFPSDlfUGhlbTZnLUFsVkZ5T3Bsc1lETWpqVVA5S2pPYVVwNkNYU2RPWXJBejB3QlVSZlNhTGhWUXg3b0FmNzRFcW1oa2t4aDdyUzlQb2FtTW92eXVpaVJENGJ1RVR2RG1yTnNudGxWa2c?oc=5",
+   "summary": "HairDAO (HAIR) Proposes a Major Move to Convert Tokens Into Company Shares Kriptofoni",
+   "published": 1798384184,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798399884,
+   "id": "e57d6ffb25dccd88",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f5a4e6f5ac0b5d9": {
+   "title": "Avalanche Price Analysis: AVAX Down 96% From Peak as 2027 Projections Indicate Further Risks - index.vn",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNHdGcWxxeGszTUNCdnlVbzFOU3N2cHZvd2hqTk1Nb3h0SUJlSmhZTjdGZVpuN29Ya0RBd2hqOTV6VDZveEF3UlczQklETXVKWFFMM18wSnF3WGxOemhjNHc0V2JTUkl2WmZ0ektTUkRRMXlERk9iZ0prcTNhM0Jqd0pBV0NsbFE2UUJpU3QtaWVYdFVpelRZWkhRZ1RjdlpRWnpaRURCSVN2Y0x3VWlHOWY0TUNoeWdOZ3dFc1FSZw?oc=5",
+   "summary": "Avalanche Price Analysis: AVAX Down 96% From Peak as 2027 Projections Indicate Further Risks index.vn",
+   "published": 1798377720,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798399884,
+   "id": "9f5a4e6f5ac0b5d9",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da73b6d817aa869d": {
+   "title": "3 US Rate Sensitive Stocks Facing a Shift in Fed Rate Expectations - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWldzQkJ4c2JVbjhGb3RsT1loMUpuR3M0UDRraXVZdDNwdGtvS3dna3NfWWpnMWhXVjRnYVllT0pxaTJZaEx4eVN1Ym1LRndfb0ttRnJHbGxJZHY5cUs0ZTdlb2gwMWJjMk90UnRMb05wMWxOVDdYcEpXWTV5Vkh5Wnl1b0ptV21NaXlNcjg4NU5KUjNqMl9YMXpsblMzQ3BzMHdRb2NtV2xpeTZMaTlDQnpoUHR3VGIzdWdIZWtYemxrdDdIQ2t3UHJlQ3ZFVzVrYWFVMG5ndVdIMzTSAeABQVVfeXFMUFpGSUtCSjZUeHNyX0ZQNEpXNHA3emkyTTR3S1pJdldhbE53N2gzQTNGWDh1OFNkSVRydXgybGJCU05tOHRHY2s5OERId29nZ1l4SFd3YWhNSlNITmZ6eE1VV0o0NGxZZlBSbHlQUnJsdG52TVNJYl84ZV9mek1rcjA2WEdMMmNrRlhpWmpKY0hvZnF1UGVwMVN1U1FhbXN3U1MzOGMzcjVOTnVQclFId0s1TF9iZGFXM3RpaDNlNHFyandPc1JrVnI3QnRtTkNjX0N0TzJtZzBvSzVqRl9xWDA?oc=5",
+   "summary": "3 US Rate Sensitive Stocks Facing a Shift in Fed Rate Expectations Simply Wall St",
+   "published": 1798398674,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798399884,
+   "id": "da73b6d817aa869d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
