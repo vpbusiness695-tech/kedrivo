@@ -1,24 +1,5 @@
 {
  "articles": {
-  "cc9eb6ebea7177f6": {
-   "title": "35,864 Dormant Bitcoin Moved in 15 Days. Just 2.3% Hit Exchanges",
-   "link": "https://bitcoinist.com/dormant-bitcoin-exchange-deposits/",
-   "summary": "Over 35,000 BTC moved after more than a decade of silence. Only about 825 BTC reached known exchange wallets.",
-   "published": 1798190512,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798191100,
-   "id": "cc9eb6ebea7177f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d084a98989e40cb5": {
    "title": "Why Is Bitcoin Going Up? ETFs Draw $281.7M - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2FjM19tcnpGYVVEN0JwY2stUGw0Q05GMlZORkFwRXBDS2JpdnZfNGV0SzdMam5DaUt5QTFnY1VfcEgyX2RNVld5c1diQzZaaDFCUWJab0RYN05uUnFqLVNqeVAxdDRLc0h1NTFxNjBNekl5Mlp2YXlHSmNva3ptcTg3MW9qa29RcXI2MnpJakFrREhMczluakFmTnhPNVJmYVFPRW44Yl9hdw?oc=5",
@@ -40,23 +21,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "fec23c11fb32ac98": {
-   "title": "Safe Post-Quantum Security Plan: What Changes for Users in 2027? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92THkzSzlaak1qOXkydmZCRHZPT0tFTXluYkhEWDg1WVotWGk3U3NoZ0NPR0J3Znk3eU1wUGVWNFRkbzdnVXFyZjFQak5sbTYtWmNrdk5qMU5xdXpmc1o1R2dFYk92b1FFZllzQlBhMkJialhQSjh3Tg?oc=5",
-   "summary": "Safe Post-Quantum Security Plan: What Changes for Users in 2027? CoinGabbar",
-   "published": 1798191000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798191672,
-   "id": "fec23c11fb32ac98",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9d1260268133d451": {
    "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
    "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -77,44 +41,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "d12a66143f1d89a4": {
-   "title": "Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaXJsQk1wZnFqdG9iTG5vOGZ4RVpvYTlPa0NZRnpRcWlEa1NLcFBzd2Z5eGxpWTU5NFNRSGhUTDY1WEl1MlQyblVzYWVHeHA4aGtqUEU5SjY1aFh4Zk1OTk5DUVgxYlQ0RlVTY1dyRFZxdW56SDVkcmFmdzFlbHVEODZlV1UwNVJEWHF4eEpEWnRJRmhrM3UzdG9VZ3RoVnZLT2lMX0lOdDBQdzY0UzBwSnNVMmhWQQ?oc=5",
-   "summary": "Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test TradingView",
-   "published": 1798190676,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798192268,
-   "id": "d12a66143f1d89a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "25ebfe4ecba95588": {
-   "title": "BTCUSD: Bitcoin Hits $50,000 Just in Time for Christmas. But a $10 Billion Test Is Here. - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON1lXU3YwLWdJNC1BMkQ4Qjcyc1dULThaSlNpV2VtZUJxQnJOeHhHZ0VuUnJBc0RZUE85SVNMNXp2M0NxbUZyTUJ3M0hTQS1FMTlNa3c1MWR1aVhPT0JsMW02QTRuaEpBenVCdnE3ZElpQXM3YjNvV1ZTbUU4dTJzZ2RvQTUzLVI1THZTUkFlRW04aEp5ckRpNUVhUF9leThrXzJYWlZQU3dCWUVUS2luU19Eekx0UDlvNVc1aUVOS1BkR25PRVMta0J6YmtQa20yLWVnZDV0MUN0UU9Fd3c?oc=5",
-   "summary": "BTCUSD: Bitcoin Hits $50,000 Just in Time for Christmas. But a $10 Billion Test Is Here. TradingView",
-   "published": 1798191010,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798192268,
-   "id": "25ebfe4ecba95588",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9069585fe3191f07": {
    "title": "[Analysis] XRP Open Interest Surges $80.4 Million, Raising Risk of Short-Term Volatility - bloomingbit",
@@ -157,28 +83,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2c211e94de09d247": {
-   "title": "Crypto: Russia’s largest bank officially launches Bitcoin and Ethereum trading - Cointribune",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdEFDa1VOOWRXQ21vQU9GSEdXMHVSSDdXeFlSUDcxMC1LRlRPV3JnXzd0aHY3XzhuTFY4VXl1dWZDdDdXck01VXg3NnpiMGNha2gySV83RDJMU0FrU0dKUGZ4eXphVzBwNnd1UHNfelRfX3JnTjV0M3hIVTJqbWRVUDRGVGwyUnZoSmNWYlVhOV8?oc=5",
-   "summary": "Crypto: Russia’s largest bank officially launches Bitcoin and Ethereum trading Cointribune",
-   "published": 1798191007,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798192268,
-   "id": "2c211e94de09d247",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "08a17770cf467b18": {
    "title": "Gate Holds $1 Billion in USDT With Just $2.5 Million to Spare",
@@ -1359,25 +1263,6 @@
    "words": [
     "upgrade"
    ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9931f78e020382c1": {
-   "title": "XRP Legend Bearableguy123 Hides Garlinghouse's Childhood PC in Art - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDU3Q1J6UktLMW5xZGpKQXFOeHZ2VjFxdE4tMk45NzZzbmNNN3M4NC1WWFl4MlU5d3JYVjc4UVJOZEFEc3RPRWw2NG9MWGhYWnVOOFZrUnM3bUlibEpVZnpKbmJNV3FKU3R1NnJsQnVUNzhNMWdXcHloOXJrbFVsVnhab240MndMUmVyYWN2eThMZXIxdm9UdzA4RGVXQkRURk1wTXd5bzNoa1lNeE9NSEMtRDhSajVBSXJzMWFGd2Zldw?oc=5",
-   "summary": "XRP Legend Bearableguy123 Hides Garlinghouse's Childhood PC in Art TradingView",
-   "published": 1798190935,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798199462,
-   "id": "9931f78e020382c1",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "XRP"
    ],
@@ -5371,23 +5256,6 @@
    "kind": "makro",
    "first_seen": 1798213268,
    "id": "6272bab34f0d0c46",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6b3634754721c7df": {
-   "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40Sm5FZWI1eHhJYXBQX0pvWExmWHI5dTh4bnZjaldVTERWZDNFRHhZbERSQUw3X1R0N3h0MDZ1aWlTM0dyVnJCa3hfV2tyaUVpalJfaE5STGhoekR5OVdYTzQwUUZsOXBOa2dGb1VjNUxjMGJZU2VkX0R3?oc=5",
-   "summary": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President AOL.com",
-   "published": 1798190762,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798213268,
-   "id": "6b3634754721c7df",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -11296,23 +11164,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e1772186b1cc846c": {
-   "title": "Satoshi Is No Longer Crypto’s Richest Person: Who Is? - Coindoo",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lYnBKSTQwSGtnMC14VGZLM2FYSHVZUXE2U1Z4SHR4SkpGd1kyd1BGVEtNN0IxOUdQNVdEOWFZQVViM2tMdmotREh6SXQteGsxN1EwWXhmS25qRjdzMFdVWmo2WUp1UngtUUY5Q0ZXSXJWaGpoblZoWXdBYw?oc=5",
-   "summary": "Satoshi Is No Longer Crypto’s Richest Person: Who Is? Coindoo",
-   "published": 1798190776,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798243310,
-   "id": "e1772186b1cc846c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -31398,7 +31249,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "021a46720ce5cc61": {
    "title": "Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.",
@@ -34903,7 +34754,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bd0154fa1a5ee9ae": {
    "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - Yahoo Finance",
@@ -40068,7 +39919,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a6d3e65c4c535d10": {
    "title": "Strategy's 2026 Bitcoin Haul Hits 182,500 BTC, Yet Per-Share Exposure Drops 8.7% - finance.biggo.com",
@@ -40460,6 +40311,82 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "8fa3d1403c98ae08": {
+   "title": "Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSXRkR2xkNHhCRHhRRklwZUJ0OEI5WHR0N0dNbmxSeGg1VnFoZFQ4emtQRDdDMEswNi1pV0RqMmdEd0RoWTFrdHprZFdrU2M4c3dGcEs4Q212TlB6ZFUxQ2F6bjJHOUZBQW82S3pqYjRVOW0tM2t3ekVNWWxJTkFUMXNfWVZHTUk2TDRkbFNlZE0wc2M2cmF6VmlQNjFBQ2k2UkF1UXktVzQ3RHFuVFZoN0xkRTNBZ2d1T1RRNDdJT3YyV0tpSk1taWxhSkVDWXBOUEdyVEU4bGNQR1lD?oc=5",
+   "summary": "Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win? TradingView",
+   "published": 1798362410,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798363896,
+   "id": "8fa3d1403c98ae08",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "610b42ffe55c6e8a": {
+   "title": "Ethereum Co-Founder Vitalik Buterin Urges AI Labs to Slow Down Over Superintelligence Risks - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ZhTFMyZUtlOTA1Y1NxV3BucEctWkJwNjhPLUVHLW9hOTNTRmloemwwVlJMdExLLS1tYy1DN2s2bjMxbGc1U1IyWVZqSGtwWHEwc3ROOXlqZDN5VjJ0cmU5VGdneWpiTUQ0d2FJLWZlUngxZDR5b2ZqZUpHV0k1eC1aSDF2WWxzNFZlSFM4S0lma2FXYjg1Q19ZWWNGZjRzdFBhajhJZC0tdjJRaDk0RHRhYw?oc=5",
+   "summary": "Ethereum Co-Founder Vitalik Buterin Urges AI Labs to Slow Down Over Superintelligence Risks CoinGape",
+   "published": 1798363284,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798363896,
+   "id": "610b42ffe55c6e8a",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "858b59b54fe5c6c7": {
+   "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSnlXaW9ta24xNExOcHN5OFQ2VjJwZjh6d01IVGZMVFlLVFFJc1NZSWhiVmw0TDR3eEtpNEd4RVFfdk02RTNtbC1QZ055cjRWQjZNekdJU2Z5X0FCOHhXQ21jbnN2Qm15WUVma1Z0UkxUQ25xUk5fTGVzQnpsX0NDRGdHRUlxcXRuVmZUOEE2VFNkZGQ2NVBNVA?oc=5",
+   "summary": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027? Yahoo Finance",
+   "published": 1798339920,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798363896,
+   "id": "858b59b54fe5c6c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bb6b31237b4ffbff": {
+   "title": "Greenback heads for best year since 2022 on Fed rate outlook, renminbi gains - The Business Times",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWNBa1lQQzVlQ21iV2dhVjJGbmw0b19KMUVpV09US3d5MGNQYkFaWDRsSlZjVXNKR0s0aVdFVFRfUmg2U0puZ2NNYmg5andnNWdTemEwOHRmX2IwZ3UzVUVNZE93bmpvTFVwbW5wLVZheEo1cm5vTDJMOUd1SnBodXZvS2pwcmpRclR5STB1Qi1ndmVIUDdSOXJrS2dlNnRIbl9OS0RhaHNER1BmM3c?oc=5",
+   "summary": "Greenback heads for best year since 2022 on Fed rate outlook, renminbi gains The Business Times",
+   "published": 1798363440,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798363896,
+   "id": "bb6b31237b4ffbff",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
