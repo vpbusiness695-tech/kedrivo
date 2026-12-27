@@ -1,78 +1,5 @@
 {
  "articles": {
-  "0899a88fd6d22ba4": {
-   "title": "Emmer Plans to Reintroduce Bill Excluding Noncustodial Crypto Providers - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45aHNTdVlvakNHeXZIN3NHLTB5RTZXdjFTcDh1bW1qbWxldURVRjdlOVFVejg4SXVLT1pURTgwN0tTMTNVUnptOTFfTE5TbUF6VXZyUjd1bmZndEE?oc=5",
-   "summary": "Emmer Plans to Reintroduce Bill Excluding Noncustodial Crypto Providers www.tokenpost.com",
-   "published": 1798211825,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798212068,
-   "id": "0899a88fd6d22ba4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b35ece2fc2c5f62": {
-   "title": "Nvidia’s biggest bull resets his stock price target for 2027 - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVh3aXZwLWIzZ0JIZW5OZXJzWkE3dkhncjZkS0x4c1ZOTG1jSGE4ZkNMYjdBMmt1QVhpbk12cUJ2ZGg2c1hkaV9hbVRCTjZCbmU0QlBVM3E5c1lqdno4b2p3WFZyUC15VlJCdEl6a0QtOWFNaWxHUWdvOVNYaW52UWxPWmVrSElvUlEwY1NlRC1VX0t6VnlYZldLdGViTm5qbmc2NQ?oc=5",
-   "summary": "Nvidia’s biggest bull resets his stock price target for 2027 TheStreet",
-   "published": 1798211820,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798212068,
-   "id": "4b35ece2fc2c5f62",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "30b262c88a866f02": {
-   "title": "Nvidia Stock and Long Duration Growth Ideas If Fed Rate Cuts Come Into View - Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONVUyREtaeVRIeEw3ZnF6Vkt5Y2pyWkVjQU9EZWdsbUc1NE1RQ1dIajVNQ0J0eGplMVFGdTFMNWJxMm9VR3FMS0JGQTFfdVJEdEh0dWdSNFVVWGFEbDRkUVh3UVBSZ0U3TW1NWnljRHotY0xRN1B2WDJLV2oxWjBRRzJLRndKb0ZQSGNuOTBjNUx6dGRTZTlmTFN3ckhPMTdBV3gxa0xhZEhQa3pVNlg3VW1OemotZHM1eHRFakhxOHdVQlpuRktBazhqY9IB0AFBVV95cUxQTDliSm85ZEhMdmJqYXF3a1c4TTdMcGh0azhKUzhuckRweDJJSDZXZEhmc1VubXJUMU9BdE9sTTJGbkhWS0R3WS1RdXBMUjFpUmhjSlV0elAtdm5FRFEyR0RXX0JBNVI5elpDeFhrdXNFU0l2WVJ0VG1LNmpKa0c4TEdNZjJ0cFJwWDFpTTRVX0k5U0RhNVdqZ1FrOVFsQzJ1YVZCSjNNdDZDbW9ldHF4MXRNY0QxbkQteUNsVkc2b3owYUFfN1VvVlR4eERLM1RW?oc=5",
-   "summary": "Nvidia Stock and Long Duration Growth Ideas If Fed Rate Cuts Come Into View Simply Wall St",
-   "published": 1798211552,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798212068,
-   "id": "30b262c88a866f02",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8363bd93d5426a86": {
-   "title": "What $10,000 in Bitcoin and XRP Last Christmas Would Be Worth Today - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN2tLMVJUWVd2LXhkR1ZGVThKQ01nTXBWVXV5c3BkMU5zekQ3OTdGV2VCUVExVE1BQi1tUnZwc2RJVE9NREpkaEpwWlhjTk81NENRNTdSdFZveUVlc1F0RkJEaVlyTnZmRkNRT2U0NkY3SEhYOTEyQmt2UTJuMDhWbk9kNF9KMFMyMFN4dldvWHo1a2c4TnlUTDEwMXZrRmNSUi1qZnAtZ05XQWRfTTJZbWIyVjNJbi1pVWdXUDBmUGJEdw?oc=5",
-   "summary": "What $10,000 in Bitcoin and XRP Last Christmas Would Be Worth Today 24/7 Wall St.",
-   "published": 1798211940,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798212688,
-   "id": "8363bd93d5426a86",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "eeb8168914312a00": {
    "title": "SOL Strategies sold about 35% of its Solana hol... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObGs2WDdERHZUU3d5aTFIN3NFWjRqQlBUd2lJUlZMejJkV0Vyb1NZTm9uTE5ObTJMWEdPdW1rRk9zWG5wWVJtNmQ0STJuaEo3aVBBLW5EMnFfbUY4aEk2ZkNwVzIyV0hacVNQZlEzemY1SWpaN3o5RXRvdm9rZWZjbmR3?oc=5",
@@ -86,48 +13,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "88f473a698c5c5db": {
-   "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRl9UZ2dkLXdRcHp1ZVktcUVmWF8xMVJEc2ZvbGl4U3o5OE5sNUdxYU9lWTlDY0RSV20yWlY2YzVXTlN5RDBnOThmVVJkRW9hUm45cC1UVmtsa2lJZHNHd1J6czBEOGpfbDhic0Q2UTRZZFRnWW9EX1RZUmV5T2NmeW8td0FRclFwVmVLRmFpdWYzTFdjcWpIYXp1b25xVVBncWk1cw?oc=5",
-   "summary": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque Yahoo Finance",
-   "published": 1798211627,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798213268,
-   "id": "88f473a698c5c5db",
-   "score": -0.929,
-   "words": [
-    "collapse"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 4
-  },
-  "46aebf170614a18b": {
-   "title": "Dogecoin Network Transactions Surge 408%, Reaching a 49-Day High - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTDU1UzBqQ24xMkdUYXJmWjdmY2pJVXVXeGV6aFdiUFdROHVYa1BUNkFmR0FGYzg5SjI4WHBEejJFcW5Dem5Fa0l6MTkxWTJ5d19JSjV5c05WdWQwMmpYa2hkNm9aOFM4cUFENGFpOFJBcGNxUlYzcFVXVVd3WWtaZjl0SkgybDdrTjlj?oc=5",
-   "summary": "Dogecoin Network Transactions Surge 408%, Reaching a 49-Day High Kriptofoni",
-   "published": 1798211880,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798213268,
-   "id": "46aebf170614a18b",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -529,25 +414,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "47869eb982581eb8": {
-   "title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWjVKNUwwSnc1WHpTRW84YTlQcGxyZ0tPekpuQnFCTy1xcjFpVVZUM3VkTGJWaGtiaElBSWlWVl9qTk9zU1JzOHNDLWhmc0xMQmZoTjE1dVdmQ2hLV2xGb3dzXzRrU09lSUxlRl9sS1M5WGQ5TFh2MVlRU1ZBbjd5aWwxVUFMb2xBeWF2bzgzemhZVkpMV1dGMmIyTTNpeFlsZ1dIR25aTHpSN2JZMTJIZ2VKVEdmVjdKMzAwUDJLM1RRZERxVmJNYlJSYjBrUFZpbW5aUUdWcjQ0NV9pazBqbm16V3lOS3d0NGZjekN3dw?oc=5",
-   "summary": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending TIKR.com",
-   "published": 1798211475,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798215071,
-   "id": "47869eb982581eb8",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "3a3a4bd45f795b1e": {
    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
@@ -1836,25 +1702,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "3b703bbbd7e70159": {
-   "title": "XRP Hits Near-Perfect Balance on the World's Biggest Crypto Exchange as 2026 Ends - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbTNXcUZoMGg5dkVnT2Jyb0trZlVXSUZMSzhsUk1IR1BRSWl1aHMzTl9ELWkzcVJwdnd6MUxkWlVtcFlfcVVvQXZlNk5rZkJwbnRQNGcteFVhOWt6elpCRzhNMTY5RzlWTjNYOXZFak42SmcySzBSdF91c01tN3hJZEpuc2FLMjdUOFlOTThlRGg2ZktMNWhHYmJ6d2k4b3N6QXB0YURhSFVuS1ZlRHRuVDR3cDNkZ1A5bGtXckdmdExfaGRSdDlldkhtME1iOE52c3NWdmxR?oc=5",
-   "summary": "XRP Hits Near-Perfect Balance on the World's Biggest Crypto Exchange as 2026 Ends TradingView",
-   "published": 1798211585,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798221070,
-   "id": "3b703bbbd7e70159",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "aca281d8288f2e82": {
    "title": "Dogecoin price: Open Core proposal targets ActivateBestChain race - AD HOC NEWS",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdVg2Vm51SDBPdFJYNVdyZ2g5TDBEZExTQkZlekF5UXdQMlNySnZZd0pfMHY5UV9EYUI4dUJ0bUVva2l5a3QyTk0yMS0xUGd4SC03dGo4aUxIYmx0UjVlUDRGSzRKbW1PTUNuSGVmckpaUnUzRXZoYml4TFhXTF9rc0ZfY3VMQmx3czZCc2VDb3pXeXZzT2oyaFdsLUdWZlc0V1o1ZXBGNHpXRG1Lb3FWSlg1U1NMV2xFbTJpWTRadWI0T1dq?oc=5",
@@ -1926,23 +1773,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d769d624ba43fa05": {
-   "title": "Tokenized Assets Are Moving Beyond Bonds - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUpWMkpSRDVqME9EZkpLamJ0T3VoUWFjcmNNTkhWZGVEUWtmQmxndE94ckJDa1ljUnp2REJoc3FjdVBUYS1NZGZ6WmY5UXBBTnRodVRPUTkwa0lfc3UzR2VhZjR3RWhoTzV0b3czeDluRnZtc044YS1zMUo1OWRSSFh4MFFMNkpf?oc=5",
-   "summary": "Tokenized Assets Are Moving Beyond Bonds CryptoRank",
-   "published": 1798212000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798221578,
-   "id": "d769d624ba43fa05",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "faf1694ec2ca7205": {
    "title": "Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni",
@@ -3637,27 +3467,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "70d3b5b89608fb5e": {
-   "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQnd5TVFXR0cwaVlwUEhFQWhHeW1xd2gxODZZZWNYOFlmbmtzVDJ2SU5QYnhDRldUUXZZX3hKMXBCaF9GWkNvNENTQmlmZ0xneXl5aC1Cemp5T3NCdmxwZUxCRTQxQnZjNDZGWEl6TVVzZk0wNTA2cnpCaHM0SV9NeWFxWTZBaW1OVVB4SU1xdFVHSk5KS0lZZzNkUGVkak52UUpSaDR1UXpVOGdKR0YwSjFVWTZ0RzF1a2hlMC1qTWhRb3lIbm5sckJPUUxzbXk4?oc=5",
-   "summary": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque 24/7 Wall St.",
-   "published": 1798211580,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798233609,
-   "id": "70d3b5b89608fb5e",
-   "score": -0.929,
-   "words": [
-    "collapse"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 4
-  },
   "f79d5d42d7dea8d0": {
    "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTUVOMGlaazlGc1Q5OGZGMThjYVZ0SWxQY3ZGMU1yYk1vQXQySk5iTjFxV3BKU1VDQ1RidEdsbWMwUE1LeGxYWXJaWlBOckxtUWZ4RV9pcDIwT2sxa0ZHMm5fVkJjZG5faVR6Y3dKaUZ1QW96a3lxZ09QWDFrZXRLWmFPQ0oyNTA1N0xqSFFta21ZUFJKQnF6aURqR3FNSFItb3BaWmlreVdJLUpKM3lZb21mdVpWZVlxYkRoS1A3LTBCM2FzMFFFbTlaNzlqZkxMRlhDUnpHbGxOWXhzMVRsU3FlQ1dTdk5uZ1hWT0JVTGttQ2lPdWUtYVhDcVh1eEI0VEdWOGdzdUxDYU4wWkU0?oc=5",
@@ -3805,23 +3614,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9dcfd3375c0d424a": {
-   "title": "Nvidia’s biggest bull resets his stock price target for 2027 - AOL.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOE1WZmR1bF9HY05BZHZaWHlORVFrNzFDc1l3ZlBZNVM4TlFxU29uQ0pwanhsYVVkdEUxYndRRlQ1UC1BSkJsTEVxd2ZncFppSy1WaC04S2NmcUxuSWxwX00tSHFSQWRwaDdGOXBIeUZOWnd3R0YtNXBsYlpYYXRuMGZKMGc?oc=5",
-   "summary": "Nvidia’s biggest bull resets his stock price target for 2027 AOL.co.uk",
-   "published": 1798211820,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798234279,
-   "id": "9dcfd3375c0d424a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "b5613691af47b5a3": {
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -6831,23 +6623,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d9720371e7d20cf9": {
-   "title": "Convert RNVDA to USD — NVIDIA Tokenized Stock - Reality to US dollar Converter - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE55N0NsdlVubk5sTjhOVDJibW9vdjl0cmJHbVg4bG5uNUE1cEdkMXRTZ1lPc2Z0a3hhZ0RyTTUtampZWG5DN3E0QTVBV2ExaURkcEtIX0VfNkgtdVZmckhlc2dYanFaMDU4SmJzQmJvVnZ2Zw?oc=5",
-   "summary": "Convert RNVDA to USD — NVIDIA Tokenized Stock - Reality to US dollar Converter CoinCodex",
-   "published": 1798211820,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798258861,
-   "id": "d9720371e7d20cf9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c82569c0cdc8b22a": {
    "title": "Oil rises 41% as Thai stocks beat Wall Street and Bitcoin falls 43% - Nation Thailand",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3RXc5ODd5SWpGWFJNN214VG5EdlNhUUx4Vk1IdWdfWW1WdW4xTXlkeUFjemxoQjVnSGRZdmVOdnkzRUZNazF4c0xBU1FGVWpKT2JDOUs3Y0NKN1BXeGdydkNqZEVzWEVhSzlEaG9Ya2tPQQ?oc=5",
@@ -7434,23 +7209,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "1cdbe7c1beb45b5c": {
-   "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - SRN News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb2F4QUNSV3UwbWx3RkhYVmlxcTltUVgwekJkb1lsS3k5M2pSS0x0dHNZazlsWXRMb191RlFrRjFpTG1pSExxVUxpdS1kcWE3R05DMFZhZEFuekYzSS0yaldEQUNCMVl3VnZsNUNmSDYyQ1MyWXVNamZNWmY3bW9CSzg2bEJFZEFpZ3FJVktLR2p6djZCcktNUnFkS1ZSRW1QQmdXRg?oc=5",
-   "summary": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year SRN News",
-   "published": 1798211889,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798261870,
-   "id": "1cdbe7c1beb45b5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "1749934a79325cfb": {
    "title": "Strive CEO Says Now May Be the Best Buying Opportunity in Bitcoin History - bloomingbit",
@@ -15410,25 +15168,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "ffaf70abfada7be7": {
-   "title": "SOL Strategies sells 35 percent of its Solana to pay its lenders - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fV3pveUZXa2xjQ1pLSURMc1BlUzlWYlZjT0VSUldpOG5PZGFsaC1JS3N1YzlLQ2dreWtyWE55Y2JQVDBZLWRDNFl0ZE1IMGVZZ2NrU3FjanlFNTEzeGJPY21KX1Bkby15cl9uLVB4WDE3dS1mV09rZmg1OGo?oc=5",
-   "summary": "SOL Strategies sells 35 percent of its Solana to pay its lenders CryptoTicker.io",
-   "published": 1798211623,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798294868,
-   "id": "ffaf70abfada7be7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "5c038ec00ceffd1b": {
@@ -35977,7 +35716,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0118f5548cf44d5a": {
    "title": "What happens if Satoshi moves his bitcoin? - CryptoTicker.io",
@@ -37667,7 +37406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "24e8708e98c1c7c8": {
    "title": "Could Dogecoin Ever Reach $1? - Coinpaper",
@@ -37957,7 +37696,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "049ae5f5ffa56843": {
    "title": "Can Bitcoin survive the quantum threat? Zhao says upgrades are key - The Cryptonomist",
@@ -38109,7 +37848,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dc7fcf40f7d37251": {
    "title": "Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto - Benzinga",
@@ -38268,7 +38007,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c0dc1fb4e178a49c": {
    "title": "Cardano price on 26 Dec at 10:15 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -38454,7 +38193,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dabb65cb9c794301": {
    "title": "Chainlink says LINK reached more institutions this year through ETFs, brokerages and futures - Crypto Briefing",
@@ -39029,7 +38768,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8b5171aac2a70545": {
    "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - Nasdaq",
@@ -39328,7 +39067,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9709cd8348f8be0e": {
    "title": "Prediction: What Could 100,000 Dogecoin or 40,000 Cardano Be Worth in 2030? - 24/7 Wall St.",
@@ -39404,6 +39143,169 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "065eca13fbd2e78f": {
+   "title": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZG8zMDA4c25rSjBvQTByQThpWnd1NmswS3d3eEdVZU1uYXNIaFFKczhlUzVWR2lKX0JIZ0ZjblhFVE9TYVozbTZkQ0xUcS0xVVJVSU1qSXhHb1VySFI1MDU4NFJaZ3pET0hIQkI5R1dZT0xhVXQ3bzZzWEg1UHZpLUloRXZJaEVIZ2hnZ2xJcXFPVWRqZlh4QUVtREhxa2o5SjduZlF6ckFpcTZCSVJhVnVOeFB6SkE?oc=5",
+   "summary": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99 TradingView",
+   "published": 1798383458,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798384864,
+   "id": "065eca13fbd2e78f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9601bb203860030b": {
+   "title": "Chainlink Has Outperformed XRP in 2026. What Could That Mean for 2027? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOGx6YzlXYlF5Rjl3YmtpTHNpTkQyM2FoSjNuX1BuNTBybUMyM1lyZjM2Z19QOXoxNW9sbmNBNFQ2X29YclctUjhzZndTdkdNWkt4S2s4Q2Rrckd6Y0Q0LVg3anpzT0FJdzUxOFdKYlc1Y0cyX2p2ajdqR044am4zREh4aG9TOGVtUHRidVkxNFMyOXU3Q2RiaEQ3cG1qaWJHZk5FSA?oc=5",
+   "summary": "Chainlink Has Outperformed XRP in 2026. What Could That Mean for 2027? Yahoo Finance",
+   "published": 1798377598,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798384864,
+   "id": "9601bb203860030b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "cd48521fc2ecbf3b": {
+   "title": "Cardano’s proposed 7% staking margin could cut or raise pool fees - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa05CdmxhbGFPMEl0VnlyZWJYS1ZCZlpDWkxQWFFqVWpSYUkzeGxLczJ1NjBCN3dyM1ZmZHN5M3Q3ZUtTSktyd3hteXREMlA3S2QwN3hrTTRiN1ZMckE2XzhRME0xUEt2bXNVNzI3am9xaG1JYUJRdmU4SkNNZEUxSzFON2ZfTXZ2QUJnQVJYQlVmenAx?oc=5",
+   "summary": "Cardano’s proposed 7% staking margin could cut or raise pool fees PrimeXBT",
+   "published": 1798383736,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798384864,
+   "id": "cd48521fc2ecbf3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ed802bded69ee5b6": {
+   "title": "Convert 10000 USD (United States Dollar) to LINK (Chainlink) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ydHpEU21MOUtoRGs1UmotY2hPLWZNYWhLZmYtRU1XRW5XTEY2RzdMdS1keUs3TWdfUTlxRWFJZmNSNzZtTWotOHNuWVdkRWRVUEF3S0xROXVqR1dfNVotaA?oc=5",
+   "summary": "Convert 10000 USD (United States Dollar) to LINK (Chainlink) Bybit",
+   "published": 1798329600,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798384864,
+   "id": "ed802bded69ee5b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "a0206bccefd61061": {
+   "title": "Polymarket and Kalshi tighten rules as insider trading becomes prediction markets' defining 2026 scandal - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNajVla1VnOGFrWWJPZk5aR0pNRWtNUURHZlJJZXRsdnNkMFNfbHhsVVc1SlRBZGlrLUxYVnhwa0FvRGxYRy1xSWZqbXBNNThZLUE4NDBfZ0JBSWU2V3dkYW5pSVhpUVd6YVBRT1RPQ1R2aWZFVkx2RFZDOW1MOW1hUTM3ZDVmcHUwUW1ZMmt3?oc=5",
+   "summary": "Polymarket and Kalshi tighten rules as insider trading becomes prediction markets' defining 2026 scandal Crypto Briefing",
+   "published": 1798384075,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798384864,
+   "id": "a0206bccefd61061",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a30e9649c208863": {
+   "title": "Analysis Finds Just Two Direct White Paper Links in ESMA’s MiCA Register - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMXI1WHFlbk9jbHhZYXBZSFkxZEFleFBYaUljOFJxZ1p4NWVRY0RNZm1TQVRQWmk2WWlUM3RTTDJ5RXVhcl9mV1lYdC1JNGZHMkxrV284R1QtSUlKeTVfVE4yRnhpYzE3bnhvQWlPWlcwdnRiUHFIRDFjQVBLUTNSdmtOZHRSWlA2SG5mUmpObDVjbjhYRTN1d0lfc0wzYWx0azNqZWo3R1NlcmFOb1VhRVBkQlE4aGt2UWd5SjZQZVZhMDkyYkNCQ0swWGJnQQ?oc=5",
+   "summary": "Analysis Finds Just Two Direct White Paper Links in ESMA’s MiCA Register WEEX",
+   "published": 1798304096,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798384864,
+   "id": "8a30e9649c208863",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "492a41c565be5315": {
+   "title": "Saylor Rules Out New Bonds as Strategy Sells $629.5M of Stock - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45QjNSb2pHdlFUQkJXWG5teDA3angtYVd2Mlp2VXZyd0l4dmYyWjE0cE05dl9ueFBEdW1MWWp0ZGhYc3NwVVBHTlpLaVIwOEVmaVFDUkdMWXk0MGJmZW5YMzc0WnZUMHktNWNiclJR?oc=5",
+   "summary": "Saylor Rules Out New Bonds as Strategy Sells $629.5M of Stock Altcoin Buzz",
+   "published": 1798384051,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798384864,
+   "id": "492a41c565be5315",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "620d256e60f4ea77": {
+   "title": "Analysts’ average target puts Nvidia above $5.1 trillion by the end of 2027 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ0xLX2oyaE5mRHlhSC16TlgteUVqM3FIM3d4Q2p4VUFhdi0tQVJRakpoSDNINmJMX0VFTTVmQ3dfaWRyMDM1QkNKYlk3SEdPeUI1bThGRkU3TWJ3cnZQZU04VEZsWE10N2lqMjQ1R2VuMjRSWVR6ZGtSVmo4Nkk0dktCaFJlWGZqMkN6VGZRVGo3SWtibEVybXdPOHpQUnNiLVE?oc=5",
+   "summary": "Analysts’ average target puts Nvidia above $5.1 trillion by the end of 2027 PrimeXBT",
+   "published": 1798383745,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798384864,
+   "id": "620d256e60f4ea77",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8cd3f6bf065d1f27": {
+   "title": "Stop Insulting Wall Street With A Pretense That It Craves ‘Easy Money’ - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGFVVUlWdlVrWk42S2RDUUoxdElOQjdLbjZVS2Jqa2JjcE5Semt5VFpRWTRsTUxwbW05RTRWajI1THQ0dEhRS0pvM09SaGpfTnYzSUFkYTJqcXlvcVFacUp5QlotakpId1ZRWmZJb2xyaE50Q09MZlRsM1VDcHhWLWZ1OVhMYlZxVzVUTA?oc=5",
+   "summary": "Stop Insulting Wall Street With A Pretense That It Craves ‘Easy Money’ Yahoo Finance Singapore",
+   "published": 1798383600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798384864,
+   "id": "8cd3f6bf065d1f27",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
