@@ -1,24 +1,5 @@
 {
  "articles": {
-  "941ebfe870ee03aa": {
-   "title": "Opinion | The battle for bitcoin’s future is about to begin - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa1Rqb1MxOVBHanBzRjIyY1duTl8ycHl5T0xWQTMyVTZxSFFzaS1FZmVJS204OXNwVEZ2SC0zMjZGZkNEblRwWFVNbGlnMU1RNm9OaC01T1NCcmNuVjlkYjBYdUJoYlk2RklnOXhVM3FSTkxDdEllT1diRWVKc0FfMVU0cnZxZFRsSUxTdXpJMHB5Z0QtLUtWdENHUE0tQlEtdVRjN01zcw?oc=5",
-   "summary": "Opinion | The battle for bitcoin’s future is about to begin The Washington Post",
-   "published": 1798199236,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798199462,
-   "id": "941ebfe870ee03aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3826f6b2eae924ea": {
    "title": "Key facts: Bitcoin Strategy bought 1,500 BTC; Sberbank trades; Gemini moved 99.87% - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNjNLWWU1ZklqUThUUldsMW9BT1pTQ2xlR3lrbEhreERLWXFLVHMydWk1Z0dSN0pTbVQ0TWdlX2drc2l1N3hnTWhZXzhMR3MyYzJFdDhGSG1kZzhROFhadVhBNThFYWtpRHZwcXZSaC1fQl9BMjdVMWVmUENTWFB6OXZtSUJ0V1dORDBqS0VZT0RVMVBxcjIyYldWOGtmY0pVTkhTaHgzRGVuZXZMTm5RdUJEOVVDNzgyT0RVczQ4bm41MXQzOVJ4dW9Tb3pzLUU5U3RaT2p1Zw?oc=5",
@@ -167,25 +148,6 @@
    "score": 0.537,
    "words": [
     "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b6354efbe2133e2c": {
-   "title": "PYBOBO Price Prediction: Can AI 3.0 Spark a Breakout? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXNWS25RcnA2UEtlYjhlUjFyOUEtVklFZktIVU5GUWxDbDhPUTdha2FEb3pYM2xvYTJwMS0zaDBjQ216QVQ2R3R1c3ZJbHpoZnNiLWtyRElPeWEtRGtRZDJOUjNKQlRhOWlHQm4xTmRnUmFzWENlb2RYc0ZQWjNGeTRKOW44czA2?oc=5",
-   "summary": "PYBOBO Price Prediction: Can AI 3.0 Spark a Breakout? CoinGabbar",
-   "published": 1798199400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798200668,
-   "id": "b6354efbe2133e2c",
-   "score": 0.716,
-   "words": [
-    "breakout"
    ],
    "coins": [],
    "macro": false,
@@ -911,27 +873,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "0b8e8b77422f8dfc": {
-   "title": "Bitcoin’s Biggest Mystery: Could Satoshi Nakamoto’s $50 Billion Fortune Wake Up in 2027? Blockstream CEO Adam Back It Might - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSm5fRGRvZVEtSGY5aU95RDhaTE4yUHgxeW5fMDJYdGEyVlpDaWd0X2c4Q1NMS29vVzlmZWFFR3UyeG1xZC1PMDlFU1VRbjRMSExNamZUOWpVdTVRRFRJYmFQbGU5UGhDb0IyQmZKOENibllObEpnbVpfUXdWckZtcXhxSVZZWmw0TVhYSEVuZkxHUFhIa0dDU2MzYWpKXzFpVFlmdQ?oc=5",
-   "summary": "Bitcoin’s Biggest Mystery: Could Satoshi Nakamoto’s $50 Billion Fortune Wake Up in 2027? Blockstream CEO Adam Back It Might Yahoo Finance",
-   "published": 1798199104,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798204268,
-   "id": "0b8e8b77422f8dfc",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b6aebdf62f23f26e": {
    "title": "Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash - Gizmodo",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTFRNGtvNGM1UGdPeUp4N09JZXlGY1htS3hlV1J0WVBkaFRsTmpnZE9uend2SXA4aXpiTjBXc1J2enRESjBmV003bi1PTG9YRkRDR19LQ042cjFsLVBGWjVXajh4RUJCV2RMMEF4MnpFei04elFCbERSX1ZGcnhmRE81Smh2QkdoZF9wMEFTNA?oc=5",
@@ -1639,27 +1580,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "55461503f01d7c6c": {
-   "title": "U.S. Spot Bitcoin ETFs Draw $281.7 Million on Christmas Eve, Reversing Weekly Outflows as Fidelity and BlackRock Lead: - HedgeCo.Net",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSGxrd1I5dElORUdKNVhFUmpHN1JGRmQyelVRWGZxMXppRVpFaDNXRXh6bURQT3hqeFF1dWcxU0xiZ3cwRlRjamVKQjlGUkpqcXNia1ZJbWkzcUpVRnUyUUU2Y29PRnZHM1YxcWx3OC1OT2FHdXhQSDdPTnFQSHQxZFg2X1ZRVXFHTEdkemhwTXdva0VqU1hEOWEzNTNaZ2FQREgyQ0RiNjJFN3RycmUwRUoxeWM3SnozUjZWS25TWFk4cWlGMHR2S0tXV0xGQTlLcmtpS1pLaUFSUDVSWFdHZmdhNFFpQQ?oc=5",
-   "summary": "U.S. Spot Bitcoin ETFs Draw $281.7 Million on Christmas Eve, Reversing Weekly Outflows as Fidelity and BlackRock Lead: HedgeCo.Net",
-   "published": 1798199319,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798207292,
-   "id": "55461503f01d7c6c",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e27d49a6dcba026a": {
    "title": "Gate Announces Critical Decision for 13 Altcoins: Collateral Support to End - Kriptofoni",
@@ -5865,23 +5785,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "889ba2ee972a00bb": {
-   "title": "Prediction: Here's Where Savings Account Rates Are Headed in 2027 - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTd5SE9kVjgzb2pSeFU4V0N2RjRjNHJ0WDFfa1U3MVNxdUhuVHFMRWhrRW54NTREamtJMVVNaEthN0I0VnpPcUtnQ2l1ZXVNZVVrMjZNX3JGR29yMk94NTl4UC1wNm9wblVhVkxyM1luWHlCRXBEVVJ6YlRsdHJlOVEtTzdENHFzNlE?oc=5",
-   "summary": "Prediction: Here's Where Savings Account Rates Are Headed in 2027 AOL.com",
-   "published": 1798199449,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798222270,
-   "id": "889ba2ee972a00bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "036a52d93fa696cb": {
    "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOTJRTzd6Rmk1YTVGSTlFX2ZuMmd4R2dtMG9SUzdsVk85ZDUyVG5lZVJEajI1VURubHVaZHNraGtzSkxfaGYtZWZ1YmVYN2ZMODZ6TFVkSFNFbDNSVllqZ19YMmFqYThIdFd5dm43SW5hQ2wzNVRINGlLaUMxNG1nS0JhTGxzRmpyLUEzb3lKVjVHMWhUd0dKM3hIQVJHZlpxQkRJVzZTeVNuMmVyeElvTXlEMzV6QUtQS0RiQ0tn?oc=5",
@@ -8878,26 +8781,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b33234ac3a8c611e": {
-   "title": "Fortinet is up 40.0% in December as cybersecurity stocks rally - Opening Bell Daily",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNXc3ZThJUE16R0tTMVFJYndTaTRJZ3Vvcm5LbEliVWRwQ3ZvLWxNRTRZYVo5Wkh5YXlGOTNsdTNwdEhsSTk5WC00QkpyenBoSFFiMkNZTzA2V2ZhN3BTWWhVNkhyZnpKQ09QSHNMTFFCUFozQWpZaUhYZGtka3F0YmhfUW8yYzQ?oc=5",
-   "summary": "Fortinet is up 40.0% in December as cybersecurity stocks rally Opening Bell Daily",
-   "published": 1798199116,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798242671,
-   "id": "b33234ac3a8c611e",
-   "score": 0.855,
-   "words": [
-    "rally",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "491394cdb83551ca": {
    "title": "Gold Falls To Near Three-Week Low As US Rate Hike Bets Support Dollar - BW Businessworld",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd2wtcTRCUk9odzVsSjA3MzVfNnVMRV9nczFsNVpzY1gtRkNlTVBNNE9hVnhqOVZwc3VUazJKU3Jmam02UHo3ZFFnUkxJRGZLTmtmNlZxQnhRZ2c1T2FObTFQb0txVU5fblVYM0IxQXAxbzVvQmhqcGJWTXR0SmozaTNNaHMtTWh4V09UbDVJXy0tYi01azh1Yl9YOHc1V0I3Y3FNR1d5ckl0aF9rUzZhOGVlcw?oc=5",
@@ -11116,23 +10999,6 @@
    "kind": "krypto",
    "first_seen": 1798257065,
    "id": "c59d27914fc265b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "45300e14aa8aeee9": {
-   "title": "SanDisk Tokenized bStocks Price (SNDKB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01cXMtV3ZybU4xVUtwR29DY19HNFRocHVYUVFfUGJJNE80YjhWUnJmWGRqeVk1aTk4M2lMS05aWDNkVjNhV0dDYlJtUnFiM1I1UkxnWmVyV1VvQjM5a0RjalVUSjNjb0c5MFE?oc=5",
-   "summary": "SanDisk Tokenized bStocks Price (SNDKB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798199386,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798257065,
-   "id": "45300e14aa8aeee9",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -13919,25 +13785,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "20fba2dad259962b": {
-   "title": "XRP price prediction 2026–2030: Where can XRP go next? - SunCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50ZzA0UE1WREFqUjBNWUctUHBUam9OQmpDOG5nVVJtRE5lcTBpdEZzOUQwelVkajlDUkVNbkRUaHVlNmdKeVJiTDJXaUd2T1RLdXNPVTNTS0xwMkJkRTdmZ1ZMX0JpWVE?oc=5",
-   "summary": "XRP price prediction 2026–2030: Where can XRP go next? SunCrypto",
-   "published": 1798199024,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798273897,
-   "id": "20fba2dad259962b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -18047,7 +17894,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "0e757a2e5b7627c2": {
    "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - KSLM Radio",
@@ -18275,7 +18122,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "49a26d1e721b4f49": {
    "title": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - AOL.com",
@@ -18292,7 +18139,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "f47d51603294295c": {
    "title": "Precious Metals Could Extend Recovery as Dollar and Real Yields Lose Momentum, BTIG Says - Yahoo Finance UK",
@@ -18331,7 +18178,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "282fc18bc309bc08": {
    "title": "BITCOIN’S QUANTUM EXPOSURE HITS AN ALL-TIME LOW OF 27.1% - Moomoo",
@@ -20167,7 +20014,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "79d9173ffad6455e": {
    "title": "Ripple's RLUSD Surpasses $3 Billion, but Its XRP Ledger Supply Is Shrinking - Coinpaper",
@@ -21499,7 +21346,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "3a0a8f3f7a49f21c": {
    "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
@@ -23283,7 +23130,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "0e8f5c22088808d0": {
    "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600 - The Globe and Mail",
@@ -24174,7 +24021,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "8d66dc40b0b4b3b2": {
    "title": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target - Commercial Dispatch",
@@ -27491,7 +27338,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "d241d99d57c8d5b5": {
    "title": "Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.net",
@@ -27533,7 +27380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "056c70902767299e": {
    "title": "Could Validators Burn 30.8 Billion of Ripple’s Escrowed XRP Soon? - Cryptonews.net",
@@ -31477,7 +31324,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "a2c5ff298e8d0861": {
    "title": "Ethereum price on 26 Dec at 4:40 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -31869,7 +31716,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "c6a0f3d021f1b114": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -40212,6 +40059,25 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "683df7279b75df53": {
+   "title": "Ripple will unlock 1 billion XRP on January 1 – What to expect? - Finbold",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeXNnRHZYQVJCYnhWNGlPS0ZlZ1p3VksyMUZyVUw4S0Fva2VkMlFyNWtBRlM3d1lUUm9OZHUwaTlfSm1zYThXcHBRZlFRNzdvODVuT2ZTNlg1eGhDRUZuLXZudENXRnMzb1BhZ2x3RWQya2ZRNkpFeXJBRkVQdEdvWDR1SHp6MkVlbE5V?oc=5",
+   "summary": "Ripple will unlock 1 billion XRP on January 1 – What to expect? Finbold",
+   "published": 1798371047,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798372270,
+   "id": "683df7279b75df53",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
