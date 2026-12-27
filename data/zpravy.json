@@ -1,81 +1,5 @@
 {
  "articles": {
-  "549bdc825caff30d": {
-   "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdU9SaWs4bEQwc2VmejNMZGtsWkxfTXE5NFB0aEhpS3FOc3R0OE5aZjRPV2ZtNDR0b0tLQ04tQlRoSXA3MWlmbjFKWlFuQXNSYTdwQUdsU01SaWVCMlRyVFF3dFQwVG5hLW5IZVg3cVlocTJDT2kyVFhyNFRiQm91Szc5a2NDcnBqQWx3ZzU2UVJZUWktRFZBSXVfTk0ya1RaV2xBc3l3?oc=5",
-   "summary": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market 24/7 Wall St.",
-   "published": 1798206720,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798207292,
-   "id": "549bdc825caff30d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "f6d267c7dd09bab6": {
-   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
-   "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
-   "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
-   "published": 1798207263,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798207872,
-   "id": "f6d267c7dd09bab6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "5cfbdeb23f517536": {
-   "title": "Take a $50 Shot at a Full Bitcoin Block Reward From Your Desk - Entrepreneur",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUlNJVHFFaFJGWm44M21fOWFRMGgwMlo0c2JyVTJUUEVtbVJqZ2p5Q3NhR0pLc1VmeUdzZ3JsbElSNkRCLVBESmNPSlREanRrQzExYUNzcVRYTHBEcENPRnMtREJ4MENtZGhZMEV6TXdnTFBRRnhMWG1Vc2t5bGIweU9QS05IZjllaUkyNHJ3ckJQamNERjFRRTdpRnRnT1JVM0FpRTFPb3ZPY0ND?oc=5",
-   "summary": "Take a $50 Shot at a Full Bitcoin Block Reward From Your Desk Entrepreneur",
-   "published": 1798207200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798207872,
-   "id": "5cfbdeb23f517536",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "617ec64673c0e84c": {
-   "title": "If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Wou - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbEtwcFg4SjBRMUROanNZNi1XRmdqT096bWRQZGlybFhCV3RvYlBUcno0M3ZOYTFQV0tlSk56WWluZF9VdkpBb0FBTkdtbUZMWGZ5RFUxU3Jfa3RUSkRXaXUtMy1IVmp6U0tXWFhMUThYSzVyYnFzd3Qxc3BvSnVoTENUeTNwTFVUZkxkTUdtcExuMzZjVDNSbXRFWU9HTndGampQY2ZSbUYtSXNoQzFvUzZpczNvU2M2OFBPWFhId0Z6OVd6REVvQVlmdkJLdkc1c0dGUGs3TFNxMmFjODVISUx2V2hac2RYZE5pX2ZhSlNzYmlEbkhXOGtQWFJFaVVsWmc?oc=5",
-   "summary": "If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Wou Benzinga",
-   "published": 1798207205,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798207872,
-   "id": "617ec64673c0e84c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "873748d017b62260": {
    "title": "Bitcoin miners face a revenue gap at the 2028 halving, long before Saylor’s 2140 scenario - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEZTVlJJUWxxQW5uQkZ2eWlhOE5GMVpuQ3RSTFhrdFVFc2VnY3dFVzNFdWxwWk9janZOb3BzQ2g2OEFCeTV4MGxJTTVWWkR3QWh4RnZIUm1RUXBJYkNzOHd1d1lydFlDN0doUl9Mb0tILTRFazNtLXZpdXkzODBMOVdFaS1PRzFxS0JSdGxPSFpyalBJUGVNTmZUdTVIVXlLUzRQNWRMb0MzZzg?oc=5",
@@ -169,25 +93,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8cb25b8123b8c6c1": {
-   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTZCQVB5d2hacXhFdWxBRE1Nel9GUV9hamZxQThsYWNyZUluUzAyMW9WQlN3SzRpQzZzVmxueTl0V1VITW1HdUlCcEZGbnFmZ3lXWDlzajRvTkNqM1p3T2V0MURObW1PX0JYb1RSX2cxNFp2cFRDWHdYYXlNQktuZ25n?oc=5",
-   "summary": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder Decrypt",
-   "published": 1798207263,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798207872,
-   "id": "8cb25b8123b8c6c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "b2d43a865b1bf6da": {
    "title": "SBI and FPT Weigh 49% of Vietnam Crypto Exchange VIXEX - CoinLaw",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTLXZxSnpDRlhLeWZwZXp3SkNpajFxaklncDRxU0FRcnRfcUVUTndsWGhtbGtleDZyXzF0Z3FDbGU1ZnZfUXJnSW1KWTVkbVBQUGszblNqd2dCQTVYVUxB?oc=5",
@@ -204,40 +109,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7982029a43c50079": {
-   "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVBhUEQzUExMWjhnR2MzcUpxVGVrcjlkVWZSZ01hUTZHS0FxMF9YeFFKWHhwOGd4Y3FLbVJmRHdRMHBUUEhMcWNQdl9mTXpkcEgtOTJSOEFFVk9WVDAxZHN4aDJ4ZWQ4bGQtR2UySmNKbjFZaVNOTkQ1SmVTTHRTcXI2d0c1RVdEU2J2cy1QVWV5MWJFal85cjFQbnlMWVE1Rl9neWtVSWRyaldYSDBDOFp6aFVabU1ZVEFKS0VrVE41YXo2MzBKZUZvNEtQeFNWUjhr?oc=5",
-   "summary": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. The Motley Fool",
-   "published": 1798207202,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798207872,
-   "id": "7982029a43c50079",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "6d6b9a02ba89b012": {
-   "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQnNVaTZPWFJ4SmRXbUJJOUlqVld6RF9HTkRpNmtYZHlnZlV3NFhoWkc2andLeVZrdWhuWUs2R3lPclNzSGd4aXU3LXBSc0VGRlliZEpubXRIaGVKemhBSUxvbmlDcVZtM1JNdUkydWdWMEd0N2w0Y2E4Sk5laGZqQQ?oc=5",
-   "summary": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market AOL.com",
-   "published": 1798206738,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798207872,
-   "id": "6d6b9a02ba89b012",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "c64e8f871d4b2bc0": {
    "title": "Gold trades 33% below its 2026 record as Fed rate hikes weigh - PrimeXBT",
@@ -275,27 +146,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b94098efbe6d7998": {
-   "title": "Bitcoin: The Fed Stole Christmas",
-   "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-   "summary": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1798207205,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1798208469,
-   "id": "b94098efbe6d7998",
-   "score": 0.149,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c59fac8ad2b672d6": {
    "title": "Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover? - CCN.com",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT1ZSbE9vTzhvWm1WdEw0Vk9hWHNBdlpUbWR4LXctS3pReG4ydFVVRkFNY1dtOTVTTjM1U1BiMzMwS2UyMlFCbnhWbkJycFo3RkEtZDM2ZmVNeVZrTzRUMWVLaGtEVGlkT3JFR1lUbHhJZGJQODlTNXdRZzROaUE2R0RRdFRzNkFyMEFFWndYcXBPV0VodjBXUGln?oc=5",
@@ -313,25 +163,6 @@
     "BTC"
    ],
    "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "37b1de92f8df2e79": {
-   "title": "Bitcoin: The Fed Stole Christmas - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5V3RRUGZsUVhvR0dUMFlURE9zX3VHdHdFNmNPY0pDSnR5bnhWcV9rZno0dkxZUFdqWjNMeldpWk5uRnd5bDg5M0lJOXpIdWVaS2VYRFA2VHA1R2ZGdjZDMC12ODZsbnJpNjZ0Sk4tU21weVcw?oc=5",
-   "summary": "Bitcoin: The Fed Stole Christmas Bitcoin Magazine",
-   "published": 1798207205,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798208469,
-   "id": "37b1de92f8df2e79",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
    "crypto": true,
    "big": false,
    "cluster_size": 2
@@ -378,25 +209,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c526a846e3e90b2d": {
-   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2piMWZTc2V6bllZbHJ1S2xlLUhuSnZwSm5pQVJENWFpWDE4aWVCVk1LMld1a2EzYWlMWmxpYjVuMW5kS3FOVUNIR1NqY1Qxcm5tQndPS2t2OEprV0hyaHc5TFIyRGJjTjhZbU5DUVdCcUZzdDdzY3R1RFR1OHpMSXlDYjBFaG5RcGxRTkVZbGttUElrVFEzVQ?oc=5",
-   "summary": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder Yahoo Finance",
-   "published": 1798207263,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798208469,
-   "id": "c526a846e3e90b2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "378bed741e54bae1": {
    "title": "Dogecoin landed an ETF and a commodity label in 2026, but investor demand never showed - Crypto Briefing",
@@ -512,42 +324,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "986c94f999e938c5": {
-   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQXBYOS13RnFQUEF3WnNNZFdUMFZGTUx6YkNOYXlfaHduSjFwdVBKeG1hczd4U2h4ZnE2SnN3akM0SWN4Ul9MUnNVQ0ZTODNTZnpjRWxnMzliVkQ1dkZVTk9vQWU0akxCWjNFWC14OVJGQ0xldjBjeEhJRm03Z3kySg?oc=5",
-   "summary": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder Decrypt",
-   "published": 1798207263,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798209088,
-   "id": "986c94f999e938c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "588c7fbd784a6fab": {
-   "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNEpKQ0RoZUFWVGtQQl85LXFJOFROaTI5ZG9pbjNScUFxemJtcHVUaVdpV2s5RndiNVV2bXloZDZDNzBldDdVYU93cmFuaU93MXIxbHZxUGFLWU5tVHBNZDlwV25RbHdLaXdUZ0tlTHVwblZGWHo5NE5BeVpZclBJTTBkWDQxUFI4RkR6bGRPS05LVm5RREFNZzBBaEpURnAxN1pWMzFmMjBqV0l3MFNubmFPYmNBMHVCeG5RTUUtM2dkNk5aWXpaOHI3RmtBTnlBSWl1eA?oc=5",
-   "summary": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market 24/7 Wall St.",
-   "published": 1798206720,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798209088,
-   "id": "588c7fbd784a6fab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "0f8d148545c61bf2": {
    "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPQThkUlVVTVpnS2RBY2syZmpERVY4NlJadUtOa1lYc0NRdUtMS2RPM1RVa3Y3OWFJZnpITU5uSHQyVEZwRlBtQy1XV04wcG1NQmJkeTQ5R2x6NXBfNTh0VnBoUFNOSUZxVVg2NWdfek9MR0lBc2lDakt6MXpfMnBkNzdpX2pxZmdvUjJPLXp0cVZlWW9YVFQ2aGJtWWJfb2NWcVpnMGgxT2ptbG92R2I0ZU16RVBiRDJHalN2d1preWNodHUzdF94VWdFU19ZSEZQZzFCN1dGVktZQ0RxTmRjdEwyZDNVclBwX0xDQmd4Q0VCNFBub1lKaElEN1RzOXk2cDhzb1plWm45OU9EbzVaSjRRUXk1Y0tmaE1la2d2UnZXYWVBVFEyamloTUw2NkhJVXprMVA2Yw?oc=5",
@@ -621,25 +397,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6e655e34b59db6c7": {
-   "title": "Bitcoin Price Forecast: BTC Reclaims $50,000 As Selling Pressure Wanes - TalkMarkets - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fRVRzTTM5RXpidDA4ZE16ZnlrdE5qN0VrenJXSlVYTXozYmtDWlFjai1PbFJoS3J5dGtR?oc=5",
-   "summary": "Bitcoin Price Forecast: BTC Reclaims $50,000 As Selling Pressure Wanes - TalkMarkets Howl.link",
-   "published": 1798207200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798209659,
-   "id": "6e655e34b59db6c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f7420454604a03be": {
    "title": "Ripple Is Bigger Than Ever: So Why Is XRP Losing Ground to Bitcoin, Solana? - Benzinga",
@@ -971,25 +728,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "e45871e2cc9aee9e": {
-   "title": "1 ADA to M - Cardano to MemeCore Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PelZYWDJuZkU5OE1mOHE3WnR3N0ZLSl9Xbmt2TUxxLVhFekR5bFg3emg3bEFMbzdta0haWVVINEhNQk8tMDNRaFVrdzR4WWVXblp1SGgySQ?oc=5",
-   "summary": "1 ADA to M - Cardano to MemeCore Live Exchange Rate Bleap",
-   "published": 1798207004,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798211473,
-   "id": "e45871e2cc9aee9e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "fa378c00e319285c": {
    "title": "Crypto DATs in 2026: A year of reckoning and changing business models - The Block",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQXRaRy1SdTU4YXYyaDVZWFU0dlRFUzNGWHZkZEJzQkRBcEwxcGp5OW1VS2ZSN0dudE5MakdSY2RQNFZFbmk4c01mcDRQUDVNSHNDSWRTNk1wczQxUEpmaTFPVGxOcVZwVGRtX0htRGtzLWV5OTZwcS1zVUpSZkpwNEpFVHMtdWNTa2Z2bEs3aDNtZG84ZUZ3eGpjb0dUOFdUbDl2VEZPRmNwMHB6Z0lzbmR6d3VfWVZlQXlHa1BLeS1ZSWFL?oc=5",
@@ -1026,27 +764,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a4de298b066d7f26": {
-   "title": "If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Would Have This Christmas - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRFYyM1FoZGVfOXRDLTFFUkM4QWtZMEwtT2UtWHVOT0FQX2RNc0xWY1pXY3hrT3lXUjJMS0VodmJQMjFORG9PcXp0X3VWdm5JZVBzeGVWRDhKTTBMaU5fOXRDbWlpZ0NUTl9ROE1oang0SFZuZ1pKMFpWMlNZcWs2cXREOEFVQzNiaWlTLVAtVS1Hdzd2UjkzM1VrNjdRMVkxTmZkSEhyaTkteVpjalZ3dkJ1Vk1nOW1HQ2ptMFFvVWVTWjRaNkdlU25pSXIzdlJUcElfeEtXZ3VZejJ6S0JvUWNoMFUwNHNMWXlxeGhZN2U1YlJyNm9QdXQ0OXlwLVhaRjRSV0o2OTg4TWxmbk1jRA?oc=5",
-   "summary": "If You Gifted Your Family $100 In Bitcoin, Dogecoin And Ethereum Last Christmas, Here's How Much They Would Have This Christmas TradingView",
-   "published": 1798207205,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798212068,
-   "id": "a4de298b066d7f26",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9a2a88d90c50e524": {
    "title": "Midas Hyperithm Alpha Price, MALPHA Price, Live Charts, and Marketcap - Coinbase Germany - Coinbase",
@@ -1194,25 +911,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "036345ea8cb397da": {
-   "title": "1 ADA to MORPHO - Cardano to Morpho Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaR3hmR2JScGJfTEdZZU80MVpxMEVja0VtNm9zRU41ZDJsaDlRS3JDM0NRVVF1YXdDVmtmR1RrbzY1RFhfNkJJWDFnX3JGckxPMFFFRnU4b0FRenFGcUE?oc=5",
-   "summary": "1 ADA to MORPHO - Cardano to Morpho Live Exchange Rate Bleap",
-   "published": 1798207007,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798212688,
-   "id": "036345ea8cb397da",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "88f473a698c5c5db": {
    "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - Yahoo Finance",
@@ -1694,23 +1392,6 @@
    "big": false,
    "cluster_size": 37
   },
-  "e110dfaf62ac6a52": {
-   "title": "Binance Red Packet Code 26 December 2026: Claim Guide - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTYzZVRsWXNmM3NtczFOSmptdWx2bzh6aXpyY1h5M3JJNm1ZUXlEX3l1TC1OTTNQWEU5bjJJZFpnYjFLSkhrOVhuQ0JkY29vWFdDYi0xMTVJUjkwTktGT0l4eXBkdl9JZy05SWZxNWo2VkpRaHFTLXVvWnZyd21Ed3FPMGtyTzZTN0E?oc=5",
-   "summary": "Binance Red Packet Code 26 December 2026: Claim Guide CoinGabbar",
-   "published": 1798207260,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798215071,
-   "id": "e110dfaf62ac6a52",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8eb7ee384ebe8f40": {
    "title": "CryptoUK Advocates for Regulatory Clarity on Cross-Border - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tNFdaangxd3I2NlN5X3R0VmNYTUtZcFEzdzhRNjhJdHB1eElVRUJpa1pBQ0JzVVp6d096eVA1WnpZZnFnZHNiVDBvUVBJMnlyTGt6WHp3?oc=5",
@@ -2170,27 +1851,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b51a5ddf1e8c5bb2": {
-   "title": "Bitcoin Reclaims $50,000: Whale Accumulation and Two On-Chain Indicators Signal a Market Shift - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWdteEdRdS1xS0FSM1c5a2R0X3ROZjc2aXpCRVkxNG9MMkQ1ZmNtcVVGMmRjbXFuMFdUR2s2eFZTU3NsYzFjN253WDNUQXFMZlRhTWVKcGVrUjBWTmx1emdQMHg0YjA3Z0hmVHJVSWFqRVFfVGlZS3JCTElpWE82OVBjdHVnRHJnWmFzTDdudnE2Y3F3OUgyTUNpZlFxa3JVNDkwc0pySUl6M2oyaExmRmVvalNVVE5DSW96UkdVdW9TNnN0WTBwLWY1alhRTS15MGlZTVVIdGkxN25hazdBc3Nn?oc=5",
-   "summary": "Bitcoin Reclaims $50,000: Whale Accumulation and Two On-Chain Indicators Signal a Market Shift CryptoQuant",
-   "published": 1798206857,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798217473,
-   "id": "b51a5ddf1e8c5bb2",
-   "score": 0.537,
-   "words": [
-    "accumulation"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "11fdcb1843a49699": {
    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds - Cryptonews.net",
@@ -4599,23 +4259,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "d27df8678526737a": {
-   "title": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORk90b2FkZE5rOVRzSDVPS3RRUzc5a2U0b2xZMjBLbTMwUU84eTVKQkhwbjVJdENhdFZGZXlOVHRWMC05ejlfRUpneTBacWVNMXJaMk8zY3IwR0c5WHpPRXFHRHVBT09JMElQaXIwUlBwbUw1TmF5MG1NVk51eXNPWU9fU0NYSXdxLWhjYTR0NjJrT2l1UV9YQ3czSnc?oc=5",
-   "summary": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market Yahoo Finance",
-   "published": 1798206738,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798230073,
-   "id": "d27df8678526737a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "cbdb860480b354d9": {
    "title": "This Oil ETF Crushed Nvidia and Bitcoin in 2026. What Could Go Wrong in 2027? - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUNiYl90WVlpMWRCRUxqVVp6R2dIV0g0d0Z1M1Q3WUhCTms0X1pMWHdNZ2tGM1M3dE9JNllwNC0yamk2NjZ5OXhNX1RlYi1VS1hpRGFsWjFNWUxCLUs1X2Jtaml4aWdCcGVDbHlkM2Fja2JzTTFtVWpyZnU5akQtWUgzTkU1aWhhU01hbzYxMlo5TklrVmlBNDhDSFgtREpEMlNleXVHMDNiUXo4TS1uMm91MGxxOUNIdktybWFLZk11YktJSnE1YUpWdFE?oc=5",
@@ -5337,25 +4980,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "f06c55fdc191c73e": {
-   "title": "Dogecoin price on Dec 25, 2026 at 9am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWZ2N2ZYQTUtNi1aYk1GN1dfOHRqZmRmTlJhakdLNnNmWHRTb3FhY1p6ckNyR0ZzNnRjdTBSaEkyUHBUTmlhMWJfMnFTVXFiMWJpWmJUcUVjcVdFanFNY0QwX1pSeEVrNTJjbjI2VEF4S2VrRll6bmlFT2xBcDhsQmhiU19FTm9zSWphOHM4clAxNl9uNXcyTTh6OEljaTI3MlJKYlpBMmhfNG5IZmw1TUN2MWY?oc=5",
-   "summary": "Dogecoin price on Dec 25, 2026 at 9am EST Crypto Prediction Market Robinhood",
-   "published": 1798207200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798235470,
-   "id": "f06c55fdc191c73e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 33
   },
   "111395d7ff400d23": {
    "title": "Prediction: What Could $5,000 in Chainlink or Stellar Be Worth by the End of 2027? - 24/7 Wall St.",
@@ -9662,23 +9286,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "333909982ac4b5f6": {
-   "title": "Microsoft, Alphabet, Amazon Earnings Meet Fed Rate Decision: 3 Charts To Watch This Week - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdWtQaFg3UWhNeTFPVTFPMVJpalA1dTMwQjZ3Q2FpdVRDbGtjYVZnOXkwQnZwOXVVR3dNQTNLaGs2b3NMUGFyZDdJRkN4TFJfdHlzeklXNFFrWUo3YVdLNGJXa2VYNEV0SVdscXlaa3BWSUtiY182bGkxYVphWXkwclpwQjV5Z1QtMTIwZHFvSjZKaEx3OW9selo2Q0RDRDc4V3lORFlDWjVVQlZBQ3JLa1hrc1NpYVFaU0FQNHEtbG9heGdSY0pFMzhIWGF1cFlvV3JQVmFDLXY4NFNaOHY1Wi1nQQ?oc=5",
-   "summary": "Microsoft, Alphabet, Amazon Earnings Meet Fed Rate Decision: 3 Charts To Watch This Week Stocktwits",
-   "published": 1798206765,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798265478,
-   "id": "333909982ac4b5f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0e22ed8f4278aa46": {
    "title": "ETH price range on Dec 26, 2026 at 12am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWhZeGt4S1AxY2lPMG95WHJYVzVMdS01UmtwN3pkR3g1OWtLaTk4SXpKRlRtbzhGSkFkajZhTnRNYks2SVgwN3NmSDBZRnVxWFBvLUtSLXBzcWpLa3BkMjFuM0x6Yllnb0pKeEF3RmxudEFXSWlTdW9YYUt2cFFucFU1N05ubmZfajEtODlaT2drZE9tTzNLa1diUEd3YWZqeE9GZkFqN3hGdFRQbHNSVy1VN1I3WkU?oc=5",
@@ -12854,25 +12461,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "846cd2dfe00babb3": {
-   "title": "1 ADA to PAXG - Cardano to PAX Gold Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ncHltekVuTkR2SnhGNEJOM2w4Z0RBT0M4VjhhWnJtajVfMDdnTWFfN1dsZUNHTUk4MlhmY0VsSFdCN2RHZU9FemkyTy1NRktZWFFybXdWMm9tcWM?oc=5",
-   "summary": "1 ADA to PAXG - Cardano to PAX Gold Live Exchange Rate Bleap",
-   "published": 1798206989,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798279864,
-   "id": "846cd2dfe00babb3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "0399b22bf2ab6adf": {
    "title": "$604K in Coinbase Attacker-Linked USDC Sent to Bybit; Teams Work to Freeze Funds - Koin Bülteni",
@@ -16800,23 +16388,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6312a48713aa8891": {
-   "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLUJVM2F4dlNDNlk4S0VrN1FKLV9uaXdyMkt6X1k0anREOFFlNXdYazJiaklkZFJScU1YTzU4OEkyV3JvdmU0c3Z5bFFaOFlXMHRiRkp5QjRONkxxeTZ0SzYtSEhhZ3Izb1I1N1hYMFItazFvd1RRODZ1alVULVRzLWRGUTBLOWV5dkx3Q09PaEczeVRYSFV3REdEZzBMYTlWakE0Z2NaRVMxcjlNNk0ybXhvcjNDSGs0elA0bWh5dkxlRDZUa1Rzb0N6T0s4eTVzOXd5aDFVNC1GckFKcVh4dXNNUTZUaE5TMkRORVc2TGtXeXBVR1I0TExpTlF0TlJw?oc=5",
-   "summary": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect The Globe and Mail",
-   "published": 1798206937,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798293080,
-   "id": "6312a48713aa8891",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -24475,7 +24046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "056c70902767299e": {
    "title": "Could Validators Burn 30.8 Billion of Ripple’s Escrowed XRP Soon? - Cryptonews.net",
@@ -30852,7 +30423,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "bbaf358c3d42cca7": {
    "title": "ProPublica Traces $366M to Trump-Linked Crypto Wallets",
@@ -37442,7 +37013,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "7adf5d75088ac24a": {
    "title": "1 FCR to OKB - Federal Crypto Reserve to OKB Live Exchange Rate - Bleap",
@@ -39957,6 +39528,25 @@
    ],
    "macro": true,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "658d7a55f4e20036": {
+   "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+   "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+   "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
+   "published": 1798380000,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798380113,
+   "id": "658d7a55f4e20036",
+   "score": 0.336,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
