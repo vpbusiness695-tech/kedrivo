@@ -1,79 +1,5 @@
 {
  "articles": {
-  "81af5abef590f088": {
-   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-   "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
-   "published": 1798205501,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798206065,
-   "id": "81af5abef590f088",
-   "score": -0.848,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "034bbd834d548e1e": {
-   "title": "Solana conflicting momentum signals challenge near-term trend: weekly analysis - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQkNERFQ3dWxSNkgtamk2OEc1M3psMVVQZFJaVXBtb0UxY01OQUNaVHZVMTlBUWFIR3BiRTUtelN3MkdjeU9hREFZSWFfODlZYzNDTjFiSS1SX3oxdDVtVHdUd2lmWnpGaTlzOFo4cDVJNEUtcUtIZ0pObmtTRjMxMWdFU25Fc1VnMVpOTEpHdERRRVFfelA1aTFZZ2t4SkpnWDhn?oc=5",
-   "summary": "Solana conflicting momentum signals challenge near-term trend: weekly analysis Traders Union",
-   "published": 1798205735,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798206065,
-   "id": "034bbd834d548e1e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "274492334e496fdb": {
-   "title": "Solana gained about 11% in a week, while CoinCo... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONmd0aFNVVUNpYW43QjdVbVIyenIyaUhvYjI4SzYwTFlBTzFDajUtRFhTamN4bkw4a0VOVGZFRjZFam1BczRSZXF0RGVBN3lBQWJucGxseXFrdV9MbVhXLXJvUDltSmZQckdpNUhlMmNUeXpKSV9EbXo2T2V5cHRYdDBfTEg1bjBiQWo0?oc=5",
-   "summary": "Solana gained about 11% in a week, while CoinCo... Pluang",
-   "published": 1798205835,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798206065,
-   "id": "274492334e496fdb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "017d321e457c8228": {
-   "title": "The state is bringing cryptocurrency out of the “shadows”: what the new rules and market conditions will look like - Українські Національні Новини (УНН)",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQzZXQUtGWlhjU3IxbkptQjRJNGMtZnRJOHJ4LUI3eTBUTVgtZldualhRRi1NZWlXUWpSY1ZuSElsNjJYZU8zVXYyZFd2VV9HN09MWTF2Y2NDUUxMODNHTl9tV21TZ001T0x1OU5jWHpISDlTZWNqUVZsRHlzMEx4bkhiUEswVHJNZ1BSU3JXZjR2aEJlUktGNURTUFpUX3JidGkybUJTTlBXeTlaV1N1QTA3amJ1WjRlWEJhTlpDRURwVmhSOHJleUlnZUZMNW_SAc4BQVVfeXFMTURBNkhaOHEtSkw1Tkg5RWhGUVRNUkZrV2stOUhBa2djVjN6dVpHNUVCRm9tRWhpVWZkMWpaeUt5Rm9SNXpTcFB4c2ozSGVIWThkNnp0NVN2eGVCSHRabkRLcEhfblB3Ri14d211bGpCaTRmSjlFcjRPWmhlQTE2NVZqS1Y0WVViVXZIZlJoVWlOMU9DSkYtaFRWakl1dGxNbEQzZnZ5anpSNzBfM1Y0X1l0YUdRczZCUDFxb004UTJxbkE2U3FKbHpjRE8xS2c?oc=5",
-   "summary": "The state is bringing cryptocurrency out of the “shadows”: what the new rules and market conditions will look like Українські Національні Новини (УНН)",
-   "published": 1798205693,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798206065,
-   "id": "017d321e457c8228",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b45465e980c4fb08": {
    "title": "Polymarket Odds Today: Bitcoin, Ether, NBA Christmas Day - RG.org",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLV9xXzdWU2dYczBJRDBGQUdhdDBoOW9xMEhBTHIzMVc2eXgxQ1FzYnBEcS1sRUtWQUpKNm90eGxTbTJVVTFQdjBvUXdxSDVicEFQaUhYVnY4c3AxYXk3VG5pODlRX3Q2UFZ5SFNUdzlURmxDUGRWRGZIeENNTW94ZDVxQkFQMmo0eEZBelU1cmhURm55eW92RldlVHMzaGI0RkE?oc=5",
@@ -93,44 +19,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "29587cc58aacbc84": {
-   "title": "All I Want for Christmas Is a Bitcoin Bottom — Week in Review - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWpnbDRQV2FyMXBkYXUwcHdrbTFQa2dmd2tVRTNnVHUxX1NuSVFDMjdCYmVWLVFoMkFEYnQxWm9ma2dfMVVyb3VCR24ycnk0d0pIVDFCQ25YcGlrcWtva1BRLWpVeEM1S0lMS251Q3kyQlZLMWsyMngxOG90SmhiN3JUYm1LWVVJRDd4NWkzRVY2U2JFeXNJLWJWelBMTmJZenFsTl9pSll3Zw?oc=5",
-   "summary": "All I Want for Christmas Is a Bitcoin Bottom — Week in Review Bitcoin News",
-   "published": 1798205852,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798206669,
-   "id": "29587cc58aacbc84",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3413daf91ce17c43": {
-   "title": "Japan’s enish to end Solana treasury business and scrap ¥400 million crypto investment plan - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpRkpHMkhyRll5Q0NJSklwWWhMVllycDFvdDd0UVVpcnFJNlNxTWM5TmhOSUIyUjNyc2N6X0xTcWdLcVo0N2xydmJkc25NYXlka0ZDWGpBRHFrb3piWUZJTjc3SVBMWlVaMzZkdnAtSlhib0U?oc=5",
-   "summary": "Japan’s enish to end Solana treasury business and scrap ¥400 million crypto investment plan Crypto News",
-   "published": 1798205971,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798206669,
-   "id": "3413daf91ce17c43",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7d027bae456d7572": {
    "title": "Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically Cheap, but Comes With an Enormous Catch - Yahoo Finance",
@@ -4727,23 +4615,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5f98bb644caa38a7": {
-   "title": "Midas Hyperithm Alpha Price, MALPHA Price, Live Charts, and Marketcap - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbTVXUzFxVUV5MXlwZkJaMmhYRjI1b3FNMWE2QlFHUUJuWWxQSWxjMW01UDNac19HaTR3dXR5a1hPVU5FaGo0UjRLbzVmcS1uMjJrWlNzWHN0bllyMjh2NVpFTHBfVkRFMFVzdXlJT0ZyWUlkeldBVlZYSGthTjdiSjktSWxZdE9pVzJfMDhOc2hHN0FQWHhCOU9qbm1CSjNYM05CdnFEcw?oc=5",
-   "summary": "Midas Hyperithm Alpha Price, MALPHA Price, Live Charts, and Marketcap Coinbase",
-   "published": 1798205794,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798230073,
-   "id": "5f98bb644caa38a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "ccdeedd0f1d046de": {
    "title": "Solana Price Prediction: SOL Targets $68 as Bearish Momentum Begins to Fade - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50dGVVYmw5Q0xGX1g4bFZQSEtfZnN4T0V5anZiOU00bUY2b0EtRUhid3FUcTJTczBBZ3lVSFAyTlF4RjVWb0M3X3BoNTRJR0lPTXBvd2U1b0FYclk?oc=5",
@@ -8008,23 +7879,6 @@
    "big": false,
    "cluster_size": 22
   },
-  "c95567082472e39d": {
-   "title": "Direxion Semiconductor Bear 3X ETF Tokenized bStocks Price (SOXSB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNDZfeVlqM3NZOGpjSndpZ3dXQTFVdmVncGdqSFlnN3hJN3ZNelhaQ2hmR1pFUUVOakg5MVpzNkJzM2tNQzFIQWE1VEJXREVvdnNSeEVGaVh4d3Q4V1ZyYTVXSngxMG1GU3c4SzBOdHFteHVWcEJYZUZWbV9oTGlQVVhrdEtBOVJKcmEwVGtn?oc=5",
-   "summary": "Direxion Semiconductor Bear 3X ETF Tokenized bStocks Price (SOXSB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798205806,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798253470,
-   "id": "c95567082472e39d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "3b94b8fbffc283b1": {
    "title": "7 Trading Mistakes That Made Bitcoin's 53% Drop Worse for BITSTAMP:BTCUSD by DomicChaina - TradingView",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOanhXTVJsb2xvblVoZ2FNVExLVjBkY2MtSGtqSzdxbW5uc0FLMXlnRVljQWM1QllmQ2pPRFVPekllckV6NXNHdWZEb2x1MnVUQWVoT0xiMkpYUlkwU3BSSFotbjRzTlA2d1JIU0N1cmV2aDJWRzlpOXMtTEdyZnh0WkNHYktyTVhEY1QyblJpMC10enQ4TXlFLWo4UFhRUzFMaC1qQ3pn?oc=5",
@@ -9828,25 +9682,6 @@
    "words": [],
    "coins": [
     "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "043a2bf5f6f78168": {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "published": 1798205618,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798265478,
-   "id": "043a2bf5f6f78168",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -13164,23 +12999,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d53e3a0c252387d1": {
-   "title": "Salesforce Tokenized bStocks Price (CRMB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkUlVDWFg5cXlkc3R1aTBZNEw5VU5IVllxWXBzMGxOYWJwMTlPNkFRZHg3bHdaVEpyY0tGX2htTVU2YVZnSEJhamU2bllFWlRHMFFiV0hYZnZWXzNZQjdFU2VzTzVVSzVjSGttSWtB?oc=5",
-   "summary": "Salesforce Tokenized bStocks Price (CRMB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798205700,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798279864,
-   "id": "d53e3a0c252387d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "6bfc287def028634": {
    "title": "How Much Dogecoin Would You Need to Retire in 2030? - Coinpaper",
@@ -19444,7 +19262,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "035e3bc086ee5546": {
    "title": "Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect - Yahoo Finance",
@@ -21721,7 +21539,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e61cb2daf7fdbaec": {
    "title": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package - AOL.com",
@@ -22813,7 +22631,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6b7f8817b79a68f6": {
    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
@@ -23159,7 +22977,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "dec1fe557468dcc1": {
    "title": "TradFi News | Nvidia Draws 36% of Retail Stock Buying This Quarter Despite 41% Drop; S&P Cuts Its Rating to AA− - Binance",
@@ -25205,7 +25023,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "320d3472ce1fbb53": {
    "title": "Does Trump’s Meme Coin Move Differently From Dogecoin and Pepe? - 24/7 Wall St.",
@@ -33706,7 +33524,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "5e24872e13828634": {
    "title": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
@@ -39082,7 +38900,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "ae904020a5751337": {
    "title": "Jim Chanos Asks Why Any “AI Business Wholly-Dependent” on Nvidia Should Trade Above It. That’s Bad News for CoreWeave - Yahoo Finance",
@@ -39262,7 +39080,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4325ff8e9ca84375": {
    "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027? - Longbridge",
@@ -39949,6 +39767,105 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "96d9b21450f6b8cd": {
+   "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTXlPMWp5MENzRXRIUjAzQzF0TnA3alFzY0V0UHVsdWRPbE5ILWgtdU9BWUZBcHN2MXVTdlVFeWVMT3lTMWVHWDk2Z2drMm81V2pOdm1Rek1LSzExdmFoREZuVWVJb1hqQkFTdFRES2oxdl8wNFRyQWpad0R4Q1U0TWE5a0tRY0tYR2tUVEZDeHJiaktXWnlQZTh4T2hOWk9Vb0lVTjNfT3lxVGtUUmNuTXdYWi0ySTZGY3h6LW14ZWxpX0pQMUFQaWFfa1EyX29UTTd2d3RmaGhvYV9JTFlXcEtMeGJCRU0?oc=5",
+   "summary": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? 24/7 Wall St.",
+   "published": 1798376460,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798378783,
+   "id": "96d9b21450f6b8cd",
+   "score": 0.0,
+   "words": [
+    "down",
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d65a9abab7a2983": {
+   "title": "Chainlink Has Outperformed XRP in 2026. What Could That Mean for 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2N3SWdKUGNLc2xSVDJjRGRydG5TWHdFbFlqY2lpNWFBaGExZTNkeGdRSEpXanR4QmF3NG93bHJzRGRyUWx2NDVpOC02QWZqWDl2dE1fQl94emM2TkZVYU1iOFZHQThxVExlQV9GWnRzVi1ueTZfM0tCSGQ2amt3bzVhNFlKUTR6Wnl4Z2Z6Nm55Z3U1MFZnZVprbjNTajNfazBEczVnaVptWEo2TWlfaVNMSmxXTTlha2dYejFjdU9mZXhiN0E?oc=5",
+   "summary": "Chainlink Has Outperformed XRP in 2026. What Could That Mean for 2027? 24/7 Wall St.",
+   "published": 1798377540,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798378783,
+   "id": "4d65a9abab7a2983",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "24e8708e98c1c7c8": {
+   "title": "Could Dogecoin Ever Reach $1? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PV0VMZ3h6TF9DYmV1MU5ZZjlIZ0NFM2dXa1pDVjBydTBwRzRsY05ENktqNExFZlJXQXlEZFBkNUd2ZXF3OHk5TlFPZ2ozUE5vZkdYZkdfNHRtNzNOMW9XbC1WRjlZdw?oc=5",
+   "summary": "Could Dogecoin Ever Reach $1? Coinpaper",
+   "published": 1798378504,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798378783,
+   "id": "24e8708e98c1c7c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d887597f0c8a2cf7": {
+   "title": "Week Ahead | Hong Kong’s New Crypto Asset Reporting Rules Take Effect; DefiTuna, Velocity and Other Projects Shut Down—Withdraw Your Assets - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPaVVYYVlyMDVndXd0RDdwa18wUXhLemd2dFpWckl4NTZUQUxnZkpxUGxCUURxOHpENzRQNGRza3lraVREOUpBbFBRdFprVG9VZjZDVGhhU1Y4M193TzRzRU81VHN3ZnVvc0JaMk56NkNXVnMzYjVnWXlLMDlaU21iOEd3RlBqcDBRS2REejR5c2tNdnhGREZQZVlNbjBnX0V0Q2RXdV9xNVpReDBFTExfaE9MQ2lUX0tjUXNrZVVvUHRLNWdNQXVlbkZ6aFZGeTctN0lCYnV3Q1ZzMndKNVJ0d2tjYU5LS1U5M2RidkR5ZWdIa0RFSlJ1MUVpREctUVc2NmxEWTAyZXpEcFQ3aE9UclNpMjdXbVBzYl9r?oc=5",
+   "summary": "Week Ahead | Hong Kong’s New Crypto Asset Reporting Rules Take Effect; DefiTuna, Velocity and Other Projects Shut Down—Withdraw Your Assets WEEX",
+   "published": 1798374812,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798378783,
+   "id": "d887597f0c8a2cf7",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7223f2e3eccfae6d": {
+   "title": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnhwTUkycmpTblZLMzdreXd2ZDFzbUlmRm5ndWhVMk83OEdJenN5V1BXRVhhUDhkXzJpcXQ2YjhZZDZnUzJobWFESTg5TjBPTWtzMnJmMmpfbFRWd2xudVhTcnNqaHhNUktpSDNnZkk4Z3hYUklLc1ExbTh0SnNUT055M1JLbXFPSTlMYVhDU1lGbTd0SGhhTGdFdERYSVhsZ180WkRB?oc=5",
+   "summary": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 Nasdaq",
+   "published": 1798375260,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798378783,
+   "id": "7223f2e3eccfae6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }
