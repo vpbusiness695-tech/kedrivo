@@ -347,8 +347,9 @@ def cmd_hlasite(ctx, args):
 def cmd_alarm(ctx, args):
     """/alarm SOL 69 · /alarm SOL -5% · /alarm SOL -5% koupit 4000 Kč (poznámka = signál, přijde i e-mailem)."""
     usage = ("Použití: <code>/alarm BTC 90000</code> nebo v procentech <code>/alarm SOL -5%</code>, "
-             "s poznámkou <code>/alarm SOL -5% koupit</code> (mince: " + ", ".join(COINS) + ")")
-    if len(args) < 2 or args[0].upper() not in COINS:
+             "s poznámkou <code>/alarm SOL -5% koupit</code> (mince: " + ", ".join(COINS)
+             + " a jakákoli další z OKX, např. TAO)")
+    if len(args) < 2 or not args[0].isalnum() or len(args[0]) > 12:
         notify.send(usage)
         return
     sym = args[0].upper()
@@ -356,6 +357,15 @@ def cmd_alarm(ctx, args):
     if rest and rest[0] == "%":  # „-5 %“ s mezerou
         lvl_txt, rest = lvl_txt + "%", rest[1:]
     cur = ctx["ind"].get(sym, {}).get("price")
+    if cur is None and sym not in COINS:
+        # mince mimo sledovaných 10 (např. TAO) → cena z OKX
+        try:
+            cur = alarms_mod.okx_price(sym)
+        except Exception:
+            cur = None
+        if cur is None:
+            notify.send(f"{notify.e(sym)} na OKX nenacházím (pár {notify.e(sym)}-USDT). " + usage)
+            return
     if cur is None:
         notify.send("Aktuální cenu teď nemám, zkus to za chvíli.")
         return
