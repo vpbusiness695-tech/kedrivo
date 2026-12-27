@@ -1,64 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 226,
-   "coin": "AVAX",
-   "direction": "short",
-   "entry": 5.75,
-   "sl": 5.796950632023094,
-   "sl_initial": 5.796950632023094,
-   "tp1": 5.679574051965359,
-   "tp2": 5.656098735953812,
-   "tp": 5.656098735953812,
-   "qty": 183.34469849610238,
-   "qty_open": 183.34469849610238,
-   "risk_usd": 10.09,
-   "notional": 1054.23,
-   "entry_ts": 1798313484,
-   "checked": 1798360286,
-   "reason": "„AVAX Is Already Down 96% From Its Peak: Could 2027 Bring Even More Losses? - Coinpaper“; sentiment AVAX −0,64 (1 zpráv za 24 h); trend: cena 5,750 $ pod 50h průměrem 5,798 $; RSI 14: 51",
-   "quality": 68,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -8.28,
-   "last_price": 5.791,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.1",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: avalanche",
-   "news_title": "AVAX Is Already Down 96% From Its Peak: Could 2027 Bring Even More Losses? - Coinpaper",
-   "fees": 0.527116,
-   "slippage": 0.210846,
-   "funding": 0.01996,
-   "funding_ts": 1798358400,
-   "trailing": true,
-   "atr": 0.031300421348729304,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.6 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 20.18,
-   "orig": "papir:126"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 1,
@@ -14055,6 +13997,69 @@
    "gross_pnl": -17.43,
    "pnl": -20.14,
    "r": -0.99
+  },
+  {
+   "id": 226,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.75,
+   "sl": 5.796950632023094,
+   "sl_initial": 5.796950632023094,
+   "tp1": 5.679574051965359,
+   "tp2": 5.656098735953812,
+   "tp": 5.656098735953812,
+   "qty": 183.34469849610238,
+   "qty_open": 0.0,
+   "risk_usd": 10.09,
+   "notional": 1054.23,
+   "entry_ts": 1798313484,
+   "checked": 1798360286,
+   "reason": "„AVAX Is Already Down 96% From Its Peak: Could 2027 Bring Even More Losses? - Coinpaper“; sentiment AVAX −0,64 (1 zpráv za 24 h); trend: cena 5,750 $ pod 50h průměrem 5,798 $; RSI 14: 51",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 5.791,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.1",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "AVAX Is Already Down 96% From Its Peak: Could 2027 Bring Even More Losses? - Coinpaper",
+   "fees": 1.058536,
+   "slippage": 0.423414,
+   "funding": 0.01996,
+   "funding_ts": 1798358400,
+   "trailing": true,
+   "atr": 0.031300421348729304,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.18,
+   "orig": "papir:126",
+   "exit": 5.796950632023094,
+   "exit_ts": 1798360380,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.61,
+   "pnl": -10.11,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -16388,14 +16393,14 @@
   ],
   [
    1798359668,
-   1635.84
+   1634.01
   ]
  ],
  "next_id": 228,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798360286,
-  1635.84
+  1798360870,
+  1634.01
  ]
 }
