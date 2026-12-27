@@ -1,60 +1,5 @@
 {
  "articles": {
-  "ebf3e3af54e1c487": {
-   "title": "21Shares will end trading in its 2x Dogecoin fu... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUhZYkJlMmdDT1c5TUZtZWFvMWl1X25DOEVQQnFMTmowRURVRjZrZlByV1NOazZDYUctU2swbG4zak1JckRYNE8zTEpnRFlFSGlMaXI1Z0lnYzhJb0pnQmlEQzZTaVVnSU9GUnN5Z2JIWmRrejNEZEdTTTNMZTUzZm8tVQ?oc=5",
-   "summary": "21Shares will end trading in its 2x Dogecoin fu... Pluang",
-   "published": 1798209257,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798209659,
-   "id": "ebf3e3af54e1c487",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7480528dca45b5dc": {
-   "title": "Butter Network bot operators claim $600,000 recovery - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BWUJrc0xpaDd6THBUZlVqRGRRb1l2QWNubVB5U2FINzBIWG5LdTlmdjlhTzVUaWVtQWpuT3NvbU1SRXl6X3c0SkZra00yby1WbVB0VkZyZUdtREZrUm1IRjdJRXJ4Y3c?oc=5",
-   "summary": "Butter Network bot operators claim $600,000 recovery Crypto News",
-   "published": 1798209608,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798210263,
-   "id": "7480528dca45b5dc",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c843b1e791becc6c": {
-   "title": "Here's How Much $1,000 Invested In NVIDIA 20 Years Ago Would Be Worth Today - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdm1qN1l2c21iWVFCYjdQNmZaRXd0NHBwT1F4S1QxTHBwZ3JJSTE1OVRXMkVOdTRVNVVfZ2JpTzdtbDhHcGJtLURfU2FjYk8wcFFYNDhKXzJHZDJEVlR4a2RwSmM5bWI5bFdWbzJ4RFBSR1BvSUVrQ0JJa2thN3RHZ242VjFQVGxTOHZrV2Z4b1dDQzNGSFhmNGZ3SE14b2Q1QmZHWDNnX0V2M0RjWHZIZFFEWDZGUDVj?oc=5",
-   "summary": "Here's How Much $1,000 Invested In NVIDIA 20 Years Ago Would Be Worth Today Benzinga",
-   "published": 1798209631,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798210263,
-   "id": "c843b1e791becc6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f31efce845a2b39e": {
    "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
@@ -1346,23 +1291,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 66
-  },
-  "cd0eee5ed61dc469": {
-   "title": "Peezy price today, PEEZY to USD live price, market cap and chart - The Block",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rZ1ozck9GcjhQX0hlRWpYbDhYUzFhVU93ZDBmQ21wdnNkUTNST1pNblVEQ1IyTVVrU0p6NEg0WGpXVzJtb2llckdPZw?oc=5",
-   "summary": "Peezy price today, PEEZY to USD live price, market cap and chart The Block",
-   "published": 1798209451,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798217473,
-   "id": "cd0eee5ed61dc469",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "62c6fd0612a92ab6": {
    "title": "Ether supply hits record 122.33 million as staking rewards swamp fee burns - BigGo Finance",
@@ -3723,23 +3651,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ab5818d961bd4862": {
-   "title": "Zcash Has Gained 26% in a Week. How High Can ZEC Go in 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVzUzeng1VGxNU3R2UDFPeXZUYkVRa0FVR0F0WXpfM3Q0aDN2UlhrRzVjN2t6V0lQaXJZekxFejZpcmhYNUxsWW43cjBJSDRTLWdZRkJXM0NpNnhIZVRSTkxKNkNleXB2UW1aZk5nSlM4SzBBX3RkOXp3S3N1WlRGNjlHaUtOTGF5S0E3MHJWOWpkVXF6d3FCVFNsTHFjdmV0TGxwV2lpUTY4aXdhSTNQSU0yX1V1UUE?oc=5",
-   "summary": "Zcash Has Gained 26% in a Week. How High Can ZEC Go in 2027? 24/7 Wall St.",
-   "published": 1798209540,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798231262,
-   "id": "ab5818d961bd4862",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -6333,27 +6244,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09d4d576ca54b946": {
-   "title": "Sifi Under Ongoing Attacks on Polygon, Optimism, and Ethereum; About $235,000 Drained - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU0ZtNVJqeGxham9FQ191dU8zTTVndW1KcmNVckxoQTBmeWhla0ZMWnJaVVBGUUtYOW9fUjFHQmtMaTYzVVI1NGxMVGFxWDRhUWlNaE41OWJnOV9aNTJiUlYxX2hhLWxTWFVISzlDNWNIakxUX0NGZlFpOFVISDNnVXdiTVFFYlNEckozQVVJc19IY3BmclZmT0dEeDdkRUs0QU1jc3pMZ09Da1FwRmpDVVNtWVc2TzByUExMNzAyc0FQdVhmWURtTk55a1ZqM25OWXZmLU9VWlJuam1F?oc=5",
-   "summary": "Sifi Under Ongoing Attacks on Polygon, Optimism, and Ethereum; About $235,000 Drained TradingView",
-   "published": 1798209416,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798252858,
-   "id": "09d4d576ca54b946",
-   "score": -0.929,
-   "words": [
-    "drained"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -19962,7 +19852,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "e61cb2daf7fdbaec": {
    "title": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package - AOL.com",
@@ -21054,7 +20944,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "6b7f8817b79a68f6": {
    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
@@ -21400,7 +21290,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "dec1fe557468dcc1": {
    "title": "TradFi News | Nvidia Draws 36% of Retail Stock Buying This Quarter Despite 41% Drop; S&P Cuts Its Rating to AA− - Binance",
@@ -31947,7 +31837,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "5e24872e13828634": {
    "title": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
@@ -37323,7 +37213,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "ae904020a5751337": {
    "title": "Jim Chanos Asks Why Any “AI Business Wholly-Dependent” on Nvidia Should Trade Above It. That’s Bad News for CoreWeave - Yahoo Finance",
@@ -37503,7 +37393,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "4325ff8e9ca84375": {
    "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027? - Longbridge",
@@ -38288,7 +38178,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "818ff443daa86cd6": {
    "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - Yahoo Finance",
@@ -39239,6 +39129,129 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "c0dcb4831b3655d2": {
+   "title": "Cardano Proposal Would Set 7% Minimum Staking Pool Margin - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLQkJoSHZ6UzZ1MDZrazc4MncxQmtNb2dPcEg2cmhOcktpRHZMRlgyZEF1Sk1TVDZFWkxPRlFSWUxlUUE5VnAxNWtMa2RTOXlrLWFmUHpvT3NPNGc?oc=5",
+   "summary": "Cardano Proposal Would Set 7% Minimum Staking Pool Margin TOKENPOST",
+   "published": 1798380526,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798382476,
+   "id": "c0dcb4831b3655d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a0d0644ac106416": {
+   "title": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3lRWmNWcFhWc3V5RTE4WUt2V0N4LXc5YUx2emZoYThBQVgzRk5RMVlCVTJ6YWVPUjNEZXVpd1hleGRTNk1IWDhNTldPOHRObXFaZGFrNE9HdldDbnFrdnpVTFM0WWFEMF83MThnOFpJUUhnS0xCVllyQWo4TUNySHpTTHBvcm5kczB3cmNsbGFEOTZ1SXFlUVMtbU00MEtUV2RnNGN6bGEwOE5IbmszTQ?oc=5",
+   "summary": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants Trefis",
+   "published": 1798382063,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798382476,
+   "id": "3a0d0644ac106416",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b427d04254766e0d": {
+   "title": "Nvidia Or Anthropic? Own Both, But Not Equally - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlZ3NURQTnJEV0FLa2EyMWdZSklKc2h1bkYwX2dIWkFpNm1zMFlVWVhYOWhTUVBqWFR6MDRkWmI3N3pGa0t4ZGplc3B6X3pGS05hby1ScGNCQlVMcmFDUHV1S3NoXzBnUDhJODZvX1lCeW8xM1k0VHJUc1FvM0xfaVg2UFUyZkJXV3RoX3lnT0pvdzR2aGdFZU1ndnBPVC11Zk5kTEw4eHY?oc=5",
+   "summary": "Nvidia Or Anthropic? Own Both, But Not Equally Trefis",
+   "published": 1798382058,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798382476,
+   "id": "b427d04254766e0d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19c37750f9b2e6b1": {
+   "title": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckpIMlhXekxhdzNqSXMyV0Q0TW13eTNBYlRjVm93dnVmcWhXNXMyeU9ZZnBBU3BXYjFJNzM5ZjBJaDBWQlpiY1NUTmR0dnlfWUNIYUxMVDRlUzNvMWIxaGZhTlVPWmFwdHl5M0VlTWgyZGlQTGtkX19zM3FuX1N5SVpFVVRYZTFadVBqTG5RSC1IWWhXdTZkSFk1S2luWVNiUHFCaHZGYlo1RHFDOFoyRWtn?oc=5",
+   "summary": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More Trefis",
+   "published": 1798382069,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798382476,
+   "id": "19c37750f9b2e6b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3efece9d1b5c6a8": {
+   "title": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdzlWc1BjZzNaV3pFbzlfbk5PbjYyWVJWb2R3c1NLcnMxVENaNTN0SXpoUEI5ejR4RHY1T2Z1b2R1aURqTHQwcUM4RWJmaC1WdF8tbm40eWhPM29nMjJ0UGNnQ0hZSnVZMDB6a1FLSUZDSjA3aGZYQVYzOTg0amJoRWl3elJWUQ?oc=5",
+   "summary": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 AOL.com",
+   "published": 1798375262,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798382476,
+   "id": "b3efece9d1b5c6a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 8
+  },
+  "735bf0b7df22be7a": {
+   "title": "Federal Reserve takes its fight against inflation into 2027 - Hürriyet Daily News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzMxemI4b2k1MGRibG55OTFvMUdHVmwzQVF6WUFIMFhmYUFULXNZWGNyYTE4VXZDQ3FrNnJ5cF9wUWo1TktqOTZubWR0RXozSFhuVTlURVlTbWN5UFhpd0hrdmY0RnpWdy1vbU1PVWYzOTdPcG1lZzc1emtXbGNpWmRuSGwwdTk4QVNLbXVfXzNZR2t4MVFRaUw3YkJlRGZwd0E?oc=5",
+   "summary": "Federal Reserve takes its fight against inflation into 2027 Hürriyet Daily News",
+   "published": 1798357193,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798382476,
+   "id": "735bf0b7df22be7a",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "22a25acb349b631e": {
+   "title": "Gold prices in the final week of 2026: Holding our breath awaiting signals from the Fed and employment data. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVWIyWUZWeGdTZldtY2VXT21mV3dhVjg4aHgyVy1jR2U1YjVMdkFBakx3UjZ4VS1MSlVkZG9xcHphaDRhZExTQzdENDJmek81aTZJTjNudjJocXhmdFFxcDJscEJuTmdVeWgtS2JPdl9LbW5mS1ZpRE9qV2FFY0lTMUkycWRzVFNXTGREMGJHVXNUalNRZVVfNldnaGRfbkE?oc=5",
+   "summary": "Gold prices in the final week of 2026: Holding our breath awaiting signals from the Fed and employment data. Vietnam.vn",
+   "published": 1798378184,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798382476,
+   "id": "22a25acb349b631e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
