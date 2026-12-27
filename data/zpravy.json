@@ -1,67 +1,5 @@
 {
  "articles": {
-  "e3cb4ea560b1a76b": {
-   "title": "BTC price news: Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUVMVkdndWJJWm5yVVRPbUY1VGxPOWdMbzZxWDUzZDczSEVRdURfWTUxYmw0S0NYeXFERU50S1F1YnAxSjRYWVRiMnJfUmdBbzRFS3JkSl8xcURHaWJXTmJrRGFUZzR1ZjhfWjhGY2EteDZva1RfMnk4QUo1VFMzd09GU01USnNMWHhKUXVYYzVNZzhhRVhHelVYN3RyOS01MUxvZC15UW1UTmpGd3ZuU29n?oc=5",
-   "summary": "BTC price news: Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce CoinDesk",
-   "published": 1798179141,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798179477,
-   "id": "e3cb4ea560b1a76b",
-   "score": 0.149,
-   "words": [
-    "climbs",
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ebef078f633e84a1": {
-   "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
-   "link": "https://bitcoinist.com/arthur-hayes-ethereum-hyperliquid-defi/",
-   "summary": "A trader can open a $100,000 Ether position without buying ETH. Robinhood Chain gives Arthur Hayes a stronger example of how DeFi could lift demand.",
-   "published": 1798179256,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798180279,
-   "id": "ebef078f633e84a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed569a3f6631710d": {
-   "title": "Why is Bitcoin price up today? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xZGNkV1A1NG1KakhjOVlSUjFCdjV6TWJ3UWVFcUlWYXNpOTRXSE12bnByaFlZS05qNS11d1JkZW02STVpMFFUa3c2YzhHbF9jUzBQTUVTMjJkWDNCd25j?oc=5",
-   "summary": "Why is Bitcoin price up today? Crypto News",
-   "published": 1798179420,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798180279,
-   "id": "ed569a3f6631710d",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9924c23815d7f6d7": {
    "title": "Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQVJCWDZhc3Z1NlIyV1VlSEU0cDFkcXVKdUFpVFBtc3FDdlE3c3pvYkFxOGhmYXZqMFFNeF9yRVhQUzhfZGppRTlVaUZzdE5ZTEdNc1lkOTZkR0FFVVR1eDZ1ektITmFyTmhHeGQyVjNVcmw4cFVCS1lWUTI4SlhkUzF2d08xU2Q1YWJFSzJIVENrcHhTUng2SFJ6RGRnRFJqbkJN?oc=5",
@@ -97,42 +35,6 @@
    "words": [
     "warning"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "21390ee32cc04440": {
-   "title": "Cardano Price at $0.1324 Tests Hourly Resistance Today - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUUYtT0U5MHd6RlNmal9GLWtMODBQY3FkQUo4ZFFwZ3dKUDdBTnpGLXVkXzJXMUlaU1NpRHNBTkNYY3NnQUFUY2Y3U2RUVjJRZXN6TkNFQjFpU2pCWVI2WmEydWhNazZxN1BHUHpQZHVZTTE1ZVl6eXpxcXhIR2hndDBNYXV1RVI0ZTA1VGpYWXZmeXR2djMwRERpZy1Ldno0ZjVta1ljMXE?oc=5",
-   "summary": "Cardano Price at $0.1324 Tests Hourly Resistance Today The Cryptonomist",
-   "published": 1798179628,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798180279,
-   "id": "21390ee32cc04440",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a2d49a357555825": {
-   "title": "Nvidia Investors Pay '60% Less' for Doubled Revenue, Says Shay Boloor - NVIDIA (NASDAQ:NVDA) - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaEI2YlFILWxqdnNqOV9WQjRJWTRra0pPQ2hXa044NGVzdjFGQTlwMDlqaVhoWHJEWXVEdzdCX1FsakxyZ1V1b2d3N3lRN3V0RWZud0xDTzlsdFBxeXN1WFpsTERQOXk0UUhMa0Uwa2dkXzZLTEdEWnF3b2ZGNEt1NWx6OHMxQUwzV1U2UmUxUTRsdWdhVDV5Qi1aZE0xLUF6OHF6TXJZZnNTaU1ZdTk1NEtVbFNoZGNPTG1wOGFwMUFvRUlFWi1LTmtUN1A?oc=5",
-   "summary": "Nvidia Investors Pay '60% Less' for Doubled Revenue, Says Shay Boloor - NVIDIA (NASDAQ:NVDA) Benzinga",
-   "published": 1798179505,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798180279,
-   "id": "2a2d49a357555825",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -1020,25 +922,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b28b719a1ac60aa1": {
-   "title": "Bitcoin and Altcoins: Market Overview (December 25, 2026) - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYVEwT1NqVGVDSklIN2wtOVBDdmRPN0V2VVF3YTZvamprRlNPTGpaYXJudVBfY0FDM1hkT0VaR0o5eDJ0UHMxSUUzTEV2Q0RVaHA5Tk9LaFcza0xyQVZ0TEFTUHNRdkwzRF9WS21SN18zOGxMZ3ZWbVU4MHlVWjNLS0VXeVBmb1VrSVZUd0NRSXBsd3ktbl9Z?oc=5",
-   "summary": "Bitcoin and Altcoins: Market Overview (December 25, 2026) Koin Bülteni",
-   "published": 1798179580,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798187374,
-   "id": "b28b719a1ac60aa1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -2692,25 +2575,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 45
-  },
-  "1c633c8f5aa850df": {
-   "title": "Ethereum price on 25 Dec at 1:20 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxWDJ6bkdPMmktSURrUms5TUlFSWNuUjUzNEVZN3diRl9xajY4MHFnTFp6bG9PbXBXdDRRYWJReTg3Nk5kVkJFUmhtNm1YRlYxcnZVQURmOTgzOGdCUGZWY0poRFNRWWd3R2dJRkVXVW0wQS03OUE?oc=5",
-   "summary": "Ethereum price on 25 Dec at 1:20 am ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798179600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798194704,
-   "id": "1c633c8f5aa850df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 38
   },
   "8c52a0ebfacddb41": {
    "title": "Ripple re-locked 8.4 billion of 12 billion XRP ... - Pluang",
@@ -5694,25 +5558,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "d3b1fd464bccc15c": {
-   "title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHJSMUR4czZSNGl0bVlMSzIyS0RzWm5HdGRIYW51eVRiTVp3akJxM3FoX0JZcEQwMDRPV3R6Skt3N203c1dHUWdESnFUZVZHcWVBU2hpM3IySG1VYUh5NVRDQW5SU0pZNUhyNWJuTWxnN1Jra1ZqcDBWeHZheWtnVHBYc0p1WjlYRE8zczd3TzdnRWs1LTUyZQ?oc=5",
-   "summary": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026 Yahoo Finance",
-   "published": 1798179480,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798205482,
-   "id": "d3b1fd464bccc15c",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "e03ea9b5cf6055d9": {
    "title": "SpaceX Stock $155: Nvidia-Report Gain Holds Into Christmas - FinanceFeeds",
@@ -40394,7 +40239,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5322597f89d2936b": {
    "title": "zkLink Nova to Shut Down Jan. 25 With Five Exit Routes",
@@ -40623,6 +40468,143 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "09040ca1765d6c45": {
+   "title": "FT Links AI Tools to South Korean Bank Breaches",
+   "link": "https://thedefiant.io/frontier/ai/ft-links-ai-tools-to-south-korean-bank-breaches",
+   "summary": "The newspaper reported that one person breached up to nine banks. South Korea’s financial regulator said on Oct. 14 that no breaches involving credit card numbers had been reported.",
+   "published": 1798352431,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798352464,
+   "id": "09040ca1765d6c45",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab15195557f2c7b8": {
+   "title": "Orlando Health Links Cyberattack to AI Hacking Tool",
+   "link": "https://thedefiant.io/frontier/hacks/orlando-health-links-cyberattack-to-ai-hacking-tool",
+   "summary": "The hospital group says its Florida emergency rooms are open, but patients still can’t book appointments or request refills through MyChart.",
+   "published": 1798352289,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798352464,
+   "id": "ab15195557f2c7b8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "717fdf30f1a802a8": {
+   "title": "Early Repayments Traced After Butter Network Exploit",
+   "link": "https://thedefiant.io/news/hacks/early-repayments-traced-after-butter-network-exploit",
+   "summary": "TraceFast counted about $9,100 in early refunds. The bot operators say they’ll revisit rejected claims only for tokens their bot moved through Butter’s router, and only with timely filing and a valid signature from the affected wallet.",
+   "published": 1798352117,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798352464,
+   "id": "717fdf30f1a802a8",
+   "score": -0.914,
+   "words": [
+    "exploit",
+    "rejected"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "35b07d37336b3689": {
+   "title": "Bittensor’s TAO Ignites On Supply Cuts And Musk’s AI Shoutout — Is A 200% Rally Against Bitcoin Next? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVlFCbTZLUVdkY19QMTU1QlZkQUkxZWs3V1JQV3hnOXhYMENaNE1YWnhmdmk4b09OSXFzMmtSZEJMQ3Q4dDJ2Tkx0SjRsRmZFMmZlS3FLX1FRdUpja1lTM0ZUeVFzYkZaTWpUMjRxVkJJZWk3TF9MQlBQdlVDX0o3bjJBVFZBbUNWNnFJYkF6MG5KU2pUaGRETXBYcHJjbm5pTlFneGdfTVFJV1lleGpXbE53ZFVnRzNJcFpqRUdYZjAwQk9iWkZzeXJ5VlplbktfRER5MEZYMW4zTnpKaHYwN2E1RDVzWUR1Z1ZoZFFRaw?oc=5",
+   "summary": "Bittensor’s TAO Ignites On Supply Cuts And Musk’s AI Shoutout — Is A 200% Rally Against Bitcoin Next? TradingView",
+   "published": 1798350900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798352464,
+   "id": "35b07d37336b3689",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39977b078c6074f1": {
+   "title": "Bittensor’s TAO Rallies On Token Burns, Elon Musk’s AI Nod — Analyst Sees 200% Upside Against Bitcoin - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLXgwTXF3V2RTb0tZMHE5TXhGZ0NydWV1NFp1WEJCS1AwNzVJSjVRZ19LWmVCQUg5eERUNVhyLTZOdDR3bnhnQUFxNjBEaWJYVTJOOXAyTzBUNmRhUGdKWDZqZ3c2V0pSWVlHaW5PTHlOREtmNlFIZ3JHeVlqYnAzNTBKNHlrTGJVUkhaU1hhWDUxbEFQUFE1UGJvNHpoTXZBXy1VMDZ0X25KVk9XdFQ2cmdrWnA5Qnk5NFpCWnQ3SVI2eXBUNUJRaXRzYnhwc1ZudG9zT3k3d0hPZUFKQW1Yd0NLdWwzVGNy?oc=5",
+   "summary": "Bittensor’s TAO Rallies On Token Burns, Elon Musk’s AI Nod — Analyst Sees 200% Upside Against Bitcoin Stocktwits",
+   "published": 1798351020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798352464,
+   "id": "39977b078c6074f1",
+   "score": 0.782,
+   "words": [
+    "rallies"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd79ed4cf30c5187": {
+   "title": "Jensen Huang's Christmas Letter Promises to 'Win Back Trust' as NVIDIA Shares Plunge More Than 20% in Six Weeks - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Edk1LYVFmcV9hVTdibk15OWFPdi15WjkwbmhMeG1DbmVLWVVpZUtsREcyaTdvdk9Bc1UxczFocWFKeWNQTldYUHFMdmlWMkpQZFBBVnpkbzZWd211MDdNd19FRUFRaGMxRGQ1YzlrUU1pSGViU2c?oc=5",
+   "summary": "Jensen Huang's Christmas Letter Promises to 'Win Back Trust' as NVIDIA Shares Plunge More Than 20% in Six Weeks BigGo Finance",
+   "published": 1798350900,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798352464,
+   "id": "dd79ed4cf30c5187",
+   "score": -0.874,
+   "words": [
+    "plunge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dcdcdc8c827ba287": {
+   "title": "Rs 13,805 crore selloff in 4 days, 1.1 lakh short contracts: Why FIIs are turning bearish on India again - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVVB0LWdUZ25YTWotTEhnZ19OREthTXFhUGFkd1VybDhDT3p6LVFMcFBqZmd0X2dmUXhnLURRdTJBVXdJcmxmTmZCYTEyaXpYeG1vWTN3ZkRqTFpJZWVwMmlPUGF4a3o2RURJX2dRaWNXTWJmOGlHckZ5dDZCY1pudXEtR0VOdEFFZDBnOW0xX2pEZHJXeVVhckhiNjhOdFlULVRGOC1tRk1iRV93RTBOeTYtODRkU0JjVmoxNFZrMmlBdjZhcF9RRmtEYmwxaDNnNFl1ckNEblV3TE5IUzgwUEVyYWVmQWoyVjRWdmp0cXM2WUptU2dvblp3cUpFSGh4MDNDMWhB0gGLAkFVX3lxTE1EUHBWSklhLVV1aU9iWTZQdDUwVjczc0VRZmg0TDZjZ0I2OW5YSHEwWXRxM3ZPSzl6WllvT0l2NVMtd2tkaWxKYjctbmdDdGNnaXZfZDJFWlBueXZ1MmZfZzNMOTVqMms4TnpvZkRpdDZFX1pLc2dheGNDZE80bXpWSEE2OWhBUHNaSTdncXRHSElMUmdyNUtULVVZZ0l0NTA5M3Z0RHZvdndnTm9wN1NCS3dBdE1UaDJWMkY3MDBYLTRCX2JjekhyOFBSZ2lNQW9uMWt1N1BoZlJibDlRU0w3aVcxbzk2MF9rWUZyenJTd05vRGx0UHN3WHREU2ttOVBSNTNaaG9QZ0NkTQ?oc=5",
+   "summary": "Rs 13,805 crore selloff in 4 days, 1.1 lakh short contracts: Why FIIs are turning bearish on India again The Economic Times",
+   "published": 1798350293,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798352464,
+   "id": "dcdcdc8c827ba287",
+   "score": -0.966,
+   "words": [
+    "bearish",
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
