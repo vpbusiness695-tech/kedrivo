@@ -1,27 +1,5 @@
 {
  "articles": {
-  "eaf9f41ac6bb2b2e": {
-   "title": "Altcoin spot ETFs: XRP and SOL draw inflows as others hold steady - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoUzZLanBqbzRkSnhVbDJLR0VTbkVmY1M5Vm9JWlRoLTVDSkZLWmIzRGVlM05PWXloek1VcHQ0LVlXQnMyT3VNN3FGdkZ6N1FRSWk2NlkzeHBWZw?oc=5",
-   "summary": "Altcoin spot ETFs: XRP and SOL draw inflows as others hold steady TOKENPOST",
-   "published": 1798170000,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798171304,
-   "id": "eaf9f41ac6bb2b2e",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2b01785b3ba52613": {
    "title": "LD Capital Founder Backs Short-Term Crypto Rebound, Plans to Exit All Positions Before Democrats Return to Power - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NYkdzWU5yVjRIdDQ1ZXVDd1lSRV8yZjdncU1Mc2tYb0wwRTliUzNDaHNYX3g1SHBDc2M1TDBVczdoMndzakstMXVPRXZ3OF9hUElSaw?oc=5",
@@ -124,25 +102,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8dc211177761d6df": {
-   "title": "12 Institutions’ Crypto Forecasts Reviewed: Bitcoin’s New High Never Came - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMTZmUFhyQmR5YmViREh0TkQxUnJkY1FLdGphRHdCRGlNbFpnQjNreGJURkg1Z0t5MzZqNDUtT0hvb2VRMnlsMWpuUGdwYWZXaGNmXzJrTFZkdGlCSTNreWV4ZG9FcVFBbnQ5ZEh4MVp4clJydWkxMG9EMGhQMHh4bVo3U3M5UWwwLWZUTXFNeG5nRHJHMG9RMFBOcW5ieFlpaWxNV0dhZDVzSUxMbWc?oc=5",
-   "summary": "12 Institutions’ Crypto Forecasts Reviewed: Bitcoin’s New High Never Came Koin Bülteni",
-   "published": 1798169834,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798173086,
-   "id": "8dc211177761d6df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "163e0a9333d4e57d": {
    "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWZlbE0teHlMZ0xtX0YydjM3SEJGc0ZUaTctYVh0NnRjTlltMVl0cmlmbHVBdTk4WjhEMkFpamt1N0JKZ1g5dnYxOUxiMkpwRzllRlltdnN3akRybVJCSXQ0cmJoZXVSZ1V4T1BjUXAxRG81RHlCYkkzdUgwZkhMamEzdHFCRThTa012a0tURE93NWZKcVNSQXBvTDVxRHRwRXprd0pfUzF2bllNcnd6R2lkT00za2lVenJDaHFpZ3R1RTdBNGt4eXViTWJiSzdX?oc=5",
@@ -173,25 +132,6 @@
    "words": [],
    "coins": [
     "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ac8dbd928a2bf89f": {
-   "title": "Ethereum Price Prediction: Could $1.33 Billion in Options Push ETH Toward $1,770? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3FfM1lvRHBybHZneEx4VkpLTW9NeFVUOS1WbnhYY0xOZlE4czRMbDAySnYtd0hTRGhQTy1xRklIQU5qNXcydE1VdEVjUlFibmowcVJzX0JxMUNFd1JhdkJRaXF6bDRUSmxwTFhXNUQ5WUhMSlc2NFpSTm9abDg3cTdkMUNOZkZDV1c3ZzEzQzhhSnFzSUlZMTF4NTgzMUhTXzYwRHVNUDZBWXowalY1VE1lOWdFQQ?oc=5",
-   "summary": "Ethereum Price Prediction: Could $1.33 Billion in Options Push ETH Toward $1,770? CryptoRank",
-   "published": 1798169739,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798174272,
-   "id": "ac8dbd928a2bf89f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
     "ETH"
    ],
    "macro": false,
@@ -39672,6 +39612,64 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
+  },
+  "6c43e7c8c991bacf": {
+   "title": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVE1ZURUN190SFdVb2hBc1lCX0oyWmk5TWNncmt1US1vVlBfTXE5RUttYl95c0FIZnBYdWcwVlNzdVlycktrQTZ4OFBtbzBPOWJvQnNxUzFSUHNjM09yZWRGQnRHVEVMd0ZLSGg4RXhtOWRMaGw0aHdUd3FPYjl2ZllTeGZzOTJ3a29yZGdlZEtJM1dnWTdHUWZlc20zTHNmM1c5YkNpZHIxRmpUaFhPTnZQeEg3d3h4X29JWFV5UnhFcjJIZHp6VjhDcmRCRHB6TmYw?oc=5",
+   "summary": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns Stocktwits",
+   "published": 1798342080,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798342873,
+   "id": "6c43e7c8c991bacf",
+   "score": -0.635,
+   "words": [
+    "lower",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19eed17135cfc383": {
+   "title": "What price will Bitcoin hit on December 26? - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDlvX19iNHYxbzFRcTRHTUtPVVBFYjRybkJvd0hDUE5ZYkI4cW9yRjZuZWVQSTBhV2FQRmxQWHVxVVJBdnlkbUxWZFJPeXVESVRaRmZaZFo3Vk5PMWRFejdkSXRqU2xQZ3M3Q2Y1c096S1FjOTBqY0o1SElUekROTmxB?oc=5",
+   "summary": "What price will Bitcoin hit on December 26? Decrypt",
+   "published": 1798342348,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798342873,
+   "id": "19eed17135cfc383",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc216e285260f4f7": {
+   "title": "Morgan Stanley Stock and Other Financials Facing the Next Fed Rate Test - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTUdNLWtkXy1FbDZROTdkcTg1MWlaN0YwSVBpZ1RMalNRQzhVWXJkcnNwYVlxSTlDVzJIMHB4YlRsbk9VN2Z5OGMxbzZhZTlCUXFQZXBZRjhEOHJzUFpHNlFzdF9nZ1BBVmphX0w2U1E3NTA3N3NXUktWM1pXT1R5MHR1MldVXzNDcGx6R3VJdTEzbXNzcWVyU0M0QkdvQmJydzlQbg?oc=5",
+   "summary": "Morgan Stanley Stock and Other Financials Facing the Next Fed Rate Test Yahoo Finance",
+   "published": 1798341060,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798342873,
+   "id": "cc216e285260f4f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
