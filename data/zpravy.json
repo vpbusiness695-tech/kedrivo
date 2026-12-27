@@ -1,44 +1,5 @@
 {
  "articles": {
-  "8c52a0ebfacddb41": {
-   "title": "Ripple re-locked 8.4 billion of 12 billion XRP ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YRWJ4MnVjYjVreERUa0E1S3hTT25DaGtCRExwY24wd2gwOXBKcS13anBNdlFVQWZNenh4cG5pX0ZuNWtTcGN6V0UwRklUS0ZoNTd5NnBmbUdzWHZJUnlPWkoyLUwwTHRoUXkxZldmVlp2TEEz?oc=5",
-   "summary": "Ripple re-locked 8.4 billion of 12 billion XRP ... Pluang",
-   "published": 1798194281,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798194704,
-   "id": "8c52a0ebfacddb41",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a4a1d75c79231218": {
-   "title": "Bitcoin and Ethereum options worth $10.83 billion set to expire today - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qdTlVVFU5YnZWc1pnZm5EMGlqMVlMQTJWekdoWXViTkNmS1BvamdTRVpnWl9MOFZxM0dzcW1pUWhnVi0wdC01NjY2UVlhT0l4SXJqZFhhM0toUQ?oc=5",
-   "summary": "Bitcoin and Ethereum options worth $10.83 billion set to expire today Cryptonews.net",
-   "published": 1798194691,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798195262,
-   "id": "a4a1d75c79231218",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "840d8575885c01dc": {
    "title": "Claude AI Predicts Dogecoin Hitting $0.95: Could It Happen? - Cryptonews",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdDluMGcyMEw1SnFySFRmX1V1RmJQMUsyMmNEQ05VOUhQc2lMWUUzeU8yaVdYV25zRk5pdllCb05hRl9ZLXBGNGFPYXVIVzlqbThRNDUwUElta3dBalF4a2gxazF1eUtpQUZvaTVRWkxwME94R3JmU1NYSlluZ0Z5UDYyQW0yQQ?oc=5",
@@ -52,67 +13,6 @@
    "words": [],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5df73ec6b50cc0a3": {
-   "title": "XRP Price Prediction: Can a Christmas Santa Rally Lift XRP to $0.90? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNzA1YnNIU3hhLWlpRG9YSHpWNk5DTVo5LU5UMU5FSjBuelAwd3lQWV81a00zZDM5VWlnSFJncWczazBVYTNEUmFIdjNnMUVFYVY0dVU1UHNpcnpjcXFsMFBBN0tiSzVBTkhaNTJwTkhTLUJsVWJVUmx1RUpIYmRfUXR3?oc=5",
-   "summary": "XRP Price Prediction: Can a Christmas Santa Rally Lift XRP to $0.90? CoinGabbar",
-   "published": 1798194660,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798195262,
-   "id": "5df73ec6b50cc0a3",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "362083b3fa819c08": {
-   "title": "Catizen Price Prediction: Is CATI's 29% Rally Losing Steam? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc3R5djIweUdncVhqcXdkTUdxVmtISHlNSnFwVk52a2JlcnJtbW10aXhxRkRDREcyMjRVUlBXZFNOV0dXMmVvR1lQVE9faHh6ZkNwczRqNll3M0VkMnlGbUNMbzh1Q1pWWkx3Q0hDVENUT2o4Z2hvZzJLajZ1dWx6cg?oc=5",
-   "summary": "Catizen Price Prediction: Is CATI's 29% Rally Losing Steam? CoinGabbar",
-   "published": 1798194360,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798195262,
-   "id": "362083b3fa819c08",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9032f1f529a267d1": {
-   "title": "Cardano Moves to Amend Constitution Ahead of Scaling Upgrade, ADA Delegates Must Vote on 15 Governance Parameters by January 24 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44MDJPb2pkd0xzUktyT2NkbmFJLXlLS3pGUlpBUDd6Smx3V1RFWVRfVGVHRVN6VWNWdUdJX0p6VHFseFpLYm01NXNSNEI4RnJxRWRKVWtBeE0yZ2YxcXA5SW00QUNkbWxZYTg3UFFfOGpoU3RsVkE?oc=5",
-   "summary": "Cardano Moves to Amend Constitution Ahead of Scaling Upgrade, ADA Delegates Must Vote on 15 Governance Parameters by January 24 BigGo Finance",
-   "published": 1798194300,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798195262,
-   "id": "9032f1f529a267d1",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -517,23 +417,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4e4288a54c3e5156": {
-   "title": "Nvidia Stock Outlook Into 2027: Can NVDA Earnings Beat AI Doubts? - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSllOc2QtRlMtVF9vdWpyVXJSRWJkLTF6RjROUm8xVmhNUFNLUkFjQmFhVTZaR1pESkc4SU91enVRUmJ3VHUxQVZsallhdVdtOW15XzBkLVZrdkVaeVA0SjJLWF84UVJSV0lzXzNfSm80RWM1dHJaX3BJNlNyUE1SSWVMdkdZdS1SMVc2eG1COWhGVEE2SE5SNEs1U1o5NnZYS2tmRUNiMHlyR0lUMkp5R1QtaEg0T3lPTEd0cEFSX3EyZw?oc=5",
-   "summary": "Nvidia Stock Outlook Into 2027: Can NVDA Earnings Beat AI Doubts? NewsBreak: Local News & Alerts",
-   "published": 1798194170,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798198304,
-   "id": "4e4288a54c3e5156",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "91606aa5ab1d6b54": {
    "title": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORnZ6aEZYZDN2RmQtME4ta3hPQS1DMmVSQXo1UWFfd3EzZDR1WWRfWm8yanFOU0Q0X0xCUUpJV0hQbG5jLVNEN3RSOU5MRzgxZjdkcFNXMTlXUzNSalF2Wm05a3lkeENOUlZ1V1loNG1pSnNQelNQQ2RncDFsTXlFM3h3WDR1cTJGcmFybjFKeERTTFlmcGktUg?oc=5",
@@ -730,25 +613,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "59aa49ab6f8a54a9": {
-   "title": "Solana Prime Price, SOLP Price, Live Charts, and Marketcap - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGtoSThYazZPYkwwRXd1Z05obUNJTDNoVHRQSlo5b0JWQ29zTEtIR3FaTG1Dd0xRZ0tHOHc0NmZXRkhFMXZKOTlEQUM4cHhrQTlSWVQtaWhFVFlMSGhQTFFmZXJicHJNZFlZZEd5d0t0aDRzdnhnR1FlRy1kOXl5ekpEczdDal9BZlpmYUltdzNnVDVaaDJ0M3E2dzE4eTJCUWRv?oc=5",
-   "summary": "Solana Prime Price, SOLP Price, Live Charts, and Marketcap Coinbase",
-   "published": 1798194137,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798200092,
-   "id": "59aa49ab6f8a54a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "7db9e588d9729be3": {
    "title": "1 DOGE to FCR - Dogecoin to Federal Crypto Reserve Live Exchange Rate - Bleap",
@@ -1061,23 +925,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d4d3cdaaa6e004c4": {
-   "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtfU083NDA4SFYtUGZwVGQwNk81MmxVSWhCeGZpQmJvbGlKd0ljOW42MExZN0d5WHNIckRkSFdBdGExWk1sX183T3l5Q1AzUERmOXBscEVLNU9nYnhaTklYSzNSeDBHODd6akcyTmFZaDFMaUc0NjNDWml6M0tsR1B2VHhWbzlLLVlPbWRJQk9PYzQ3SXowTktJSWdXbTl1aTVkazNzYw?oc=5",
-   "summary": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street Nasdaq",
-   "published": 1798194540,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798200668,
-   "id": "d4d3cdaaa6e004c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "6bef21c3a9bdcb24": {
    "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWlfMVhvSFN4WVRTVUhhYlNFLTU3R1RPXzdXRFNLVFpzTGRUTnRBcVJ4Y3pmS3Z4SGhOc0dVbHBRZDk1MElRT0l2V0RraEw0RUxNaGI3aWJDQWRDOV9qRm1oR3dPVVY1MUlhSF9TWDZMbmNDOGxja3YyME9Xd2RwcExSazJkSF9GRldqT1ZvdE9ETVdjN3Zv?oc=5",
@@ -1219,42 +1066,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "06a53090b5071ea2": {
-   "title": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQ2cwWG15Rm9rODhCaE9tWFFLRzFPY3ctSzlsZTBhSjdERmlfWEJuX1FNc0NmSWxZU2dJWU5UTnI0R01BMjUtNnhubDJjZmMtVlZqNHVac1pwcHFTeVI4M2EwdXVtQTVwN01acDcyQS1ZZExLcmFsc0pLWEw3WER5Rkk1NXMxU0h1bndqb195d2N6UW80Y095amd4d2FHSlMwZ18wTGJOZFdOR1QySk8wR1BmeGstbldwNFRSdXR6SFl3MzhTUDAzSzJvN1JrNzZITjRPMDdNdHBwejc0TTBMUi1VTXhucDBVRDB0b3ZuZzg?oc=5",
-   "summary": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street The Globe and Mail",
-   "published": 1798194585,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798201269,
-   "id": "06a53090b5071ea2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
-  "680b25f03a0b8646": {
-   "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQY0VQanpkM1l3WUZubGhKVEZXTkFfbTRrQjY1TE5Bdld0S3FCUHZpN0k0RmNMbG1UWW9CNmNJT1JxUlBIVldBdlNlZXFxNW1sTG1QVUtxc0RESlUzc1dzT2o5aS13elNrbWw5VkZuZXQ4S3VBR2kzcmVaTUxsNmpTcUl4eWNmemJsNDZqb0p2dEVPVnptMTNZandTbzFyLXp4VnN6WW1LaFVjemFIN0lCTlJ4MzhfZElwVS01RGVYLXJ0Wm56b1cxNi16bWlsMzBxdU5rQTNtVGV0UktJekk1eThYcXI0LWlfY2dGMHFSNy12S2g2YmZieVhpYkpyYmduSUdvdWhTMjhKaVNEUldKYkQ4MDhGdw?oc=5",
-   "summary": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. The Globe and Mail",
-   "published": 1798194598,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798201269,
-   "id": "680b25f03a0b8646",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "a233243e216c3ba2": {
    "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
@@ -1498,25 +1309,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "51b14804621f455a": {
-   "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOYTVKR0dnOFl2T0JReVIwU2R4U0IzV1F5WlYyMVRQZEhjX2JmNDE3S1FoNTJBclM1VUE4cS11T01WRVppQ242V1hwY1VuRFZQWG1TOFJxVGZjcGlzVFM3R2JWSTk5X2tWTFlmekl2emgtd082bGliV1ViS2t1bTVydy11VFFwcGJGWE54WFBRbDMxLTB1aFFweDFxeVFrSTROajJSVUcyM3F5N3U1SnNJVGc4eVRXam5HWk81M21IZl9Qc24wRkc3Z1N3Q0VFeWFJdkhMVFBKczFfN012b09ySENkTFloc0dOQTluRDE3RFRzSVpQSmY2UGtRQmh5SUJVRlo0cll5cUtMcEsxdHRROEpXRQ?oc=5",
-   "summary": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. The Globe and Mail",
-   "published": 1798194578,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798201885,
-   "id": "51b14804621f455a",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "527bbf7007a16d21": {
    "title": "Best CD Rates of December 2026: Up to 5.10% - NerdWallet",
@@ -5290,25 +5082,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "2e54cfaee7be5254": {
-   "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaXF6MFRPRTJyV2hzaVdkUUxndF9CdThPSXZyR2F3SkJEbnJKWG13aXpqdHducGtwdGc0WkJUSWxRQ2piSW5udDBaaW5IY2RQVE5BY3JmcUl6NU5heExkWXpNc3pFVDBTc0k5ZklEcnUwbGpKZmpfNzR3Yl9FbEpocTNZa3pQdGxoQms5Z0I4RXpUR3dZaTZBTWhac1g0UXlGSklFbU5YYXJ1c0U3SXpIS0Ixem5qMDNHblo4?oc=5",
-   "summary": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. Nasdaq",
-   "published": 1798194540,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798215671,
-   "id": "2e54cfaee7be5254",
-   "score": 0.834,
-   "words": [
-    "soar"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "a26f23fab0a58e5f": {
    "title": "Bitcoin and Ethereum options worth $10.83 billion set to expire today - Cryptonews.net",
@@ -18207,7 +17980,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a344df694ec742f2": {
    "title": "Bitcoin Hashrate Falls Below 1 ZH/s, Down 14% From Peak - BigGo Finance",
@@ -19085,7 +18858,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "49d6ac49ac61961c": {
    "title": "Bitcoin Price Prediction: Options Markets Eye $62,000 by June 2027 - Coinpaper",
@@ -19463,7 +19236,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c6b519c4bcbbb8ff": {
    "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
@@ -20487,7 +20260,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4f7906edc1d01d25": {
    "title": "CC Defies Altcoin Correction While Bitcoin Slides to $49K: Weekend Watch - CryptoRank",
@@ -38830,7 +38603,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7104c710ff3f0a72": {
    "title": "Ukraine Signs New Crypto Rules For Tax & Licensing - DailyCoin",
@@ -39297,7 +39070,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8ad9df3ffe793cad": {
    "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 - The Business Times",
@@ -39787,7 +39560,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2307aae2fbb50366": {
    "title": "Bitcoin and Ethereum ETFs Ended Week \"in the Green\" - Incrypted",
@@ -40296,6 +40069,97 @@
    "kind": "trhy",
    "first_seen": 1798366873,
    "id": "6ba87070cd07d694",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5caee3bbeea8567b": {
+   "title": "ethrex v35.0.0 Launches With a 42-Minute Ethereum Mainnet Sync Benchmark - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcmxCaFFFTnFhN2tpUlhLUUw2SzFHWlR2Z3FGSWZGendKWlFLelZ6UDg3Q0U5VEkxS2RodVlZMVpxZ2pqNDN0dVpkTjBCTVQ0cVB0djE0ODJraUNlWEhWcHdhRUt1T3lRbmNfekZiY0tkaUFZbk9HdXhxOE5WTWxKdFgyRWU2Y2EtNFJxRFdQWFg3ZF9aZFhmVzN3eEJvT25yOXRoWXBYRVRGZGVYcVJPSVZpRDRwQ1NTQlpDS19LVGs3UV96eWlCN3h2NjI?oc=5",
+   "summary": "ethrex v35.0.0 Launches With a 42-Minute Ethereum Mainnet Sync Benchmark WEEX",
+   "published": 1798340441,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798367493,
+   "id": "5caee3bbeea8567b",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fecfa7ea28ae53f": {
+   "title": "350ms Block Times for XRP Ledger? Ripple Partner Lead Says It Is Achievable - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WUmZEZDd1T213V1Q3M0FFV2s3Q1ZpdUpya05ITHd4cVprX0pwTjU0bThCc1F6MU1melBwNkxuR1NrbmFHeWgwZ2lCc21ONHhIeFM3ck1DZlJLdw?oc=5",
+   "summary": "350ms Block Times for XRP Ledger? Ripple Partner Lead Says It Is Achievable Cryptonews.net",
+   "published": 1798316404,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798367493,
+   "id": "7fecfa7ea28ae53f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5bcd168de1371b7": {
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREZROF9BTFZ6Q2NNb29sQklYNXU0UHVsWVloVWkzcWJNSEQtcEtfN01tSURWcmxjWHdhV1Q4TkViaUJlZzR1U2p1bzRrMHZTT2ZWNEQ0NDBVMWptZ3dvSW5HX1ZuOG00cEdONXl1dWxpakExMmtpNjFxQ3FNR0JBQ3FaZkRJWFJ0NC0tTzk5OTdtNHZZaFVkLS1Mdkh6Y2hISGR4ZndfMExIWEZyQzItWFQtSU1KNjVjODdrM1RHYWxJdw?oc=5",
+   "summary": "EU’s MiCA crypto register shows cracks 2 years after rollout TradingView",
+   "published": 1798286400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798367493,
+   "id": "e5bcd168de1371b7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0429b4ea87abe65d": {
+   "title": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPc29nMjR2Q1Nqalg5bEkwSHNvVnp5UHZyYmxVbjdfWGZhTkpRRmQxWFlxWnJWUEtJbmk1b3AxWVpJS1lwd2sxYjNyd3ZjcG9Fdi11QU9GTW1GdGlDajI5UmZ2SU85bGN4RGNHS0t1YmVHZkhmSkhBaHJ1Q3ZVTVlLdW4wbGcwd1FfWVpPZF9EMmRQUlp2aGVhRXJLbTZIeWttUmcxcGZDWk5TUTR3NUFyN0xGenFFRW1BcWFTUWg5alJFejZRMVlYWko4ZWxTTzFGV1pjdlJWamxpc1FKWGVDZERVSEE1UFJPWnBnamw1Z0c0cU01cEt4WUNBQkhQdw?oc=5",
+   "summary": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027. The Globe and Mail",
+   "published": 1798363964,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798367493,
+   "id": "0429b4ea87abe65d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1a5b91e8d0088d5e": {
+   "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdkJzZ3ZtZ1FPSER6M0JWZHliaDhSOXdfS0tXV1piTl9nQ0s2M3ZieXVzSG5Hak1qS21pdEV0dVRqSTlmOThJS0RzNlozRWRWcEVoWDNuQW05Z3I1ZW9zZnc0ajlyd3BBbTRlUGtLejNzU2EwNXRXZDJWUkVGWGlaeGI5M1hIN0l6Y1ktVXRHWk5oQ3AzM1pBZ01nRzYzVWlZWmN5eHJ3QlNsdWNRbzVLOU5tYTJJc0xoTkxNeWctRWhDUjRrbGU3bjh2NlRRakd2RE9PUUUyS09jS0c5bUFNZEtnQUtWaGlX?oc=5",
+   "summary": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? The Globe and Mail",
+   "published": 1798281750,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798367493,
+   "id": "1a5b91e8d0088d5e",
    "score": 0.0,
    "words": [],
    "coins": [],
