@@ -21,27 +21,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "e1357add85e0031c": {
-   "title": "2027 crypto outlook: Open-weight AI regulation and modest Ethereum gains - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50OWFxbEt4SzRNWEFUM0NMaVNhdnNxV0plVVdxckxDVXVBSUU5dDNvRWV0UlZQUGRJelZmdG1ZR1NDMTg3V3hsYkw5UnB6VFVPUzdwWkZqQ2E?oc=5",
-   "summary": "2027 crypto outlook: Open-weight AI regulation and modest Ethereum gains www.tokenpost.com",
-   "published": 1798242031,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798242671,
-   "id": "e1357add85e0031c",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ef7eac69437eb63b": {
    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WaHh4NnhudEJwR3ExbllNVmU0TkxxUV9NSWJfRGIxR3RTMGx2Zml6VjZnclZodHQxYUJ1VFZsYmJJU2NsYUNfV1QwU0hpY2xoLVNTRmRkTUdTZw?oc=5",
@@ -31341,7 +31320,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4d65a9abab7a2983": {
    "title": "Chainlink Has Outperformed XRP in 2026. What Could That Mean for 2027? - 24/7 Wall St.",
@@ -31440,7 +31419,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b2789cded8d68af6": {
    "title": "ETH price range on Dec 27, 2026 at 9am EST Crypto Prediction Market - Robinhood",
@@ -32553,7 +32532,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "138c48d7e55f6f5e": {
    "title": "Ethereum price on 26 Dec at 8:00 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -35366,7 +35345,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a163c12ba9cfb58b": {
    "title": "Crypto Tax Data Sharing Expands to 79 Jurisdictions; US Starts in 2029, India Yet to Commit - The Crypto Times",
@@ -38128,7 +38107,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fc1b227ef3f3ab01": {
    "title": "Trade Crypto CFDs Online 24/7 | Tight Spreads - ThinkMarkets",
@@ -38689,7 +38668,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "138d6c17f2f77011": {
    "title": "How 3.4 Seconds Could Cut Annual Dogecoin Supply Growth by 280 Million DOGE | Bitcoinist.com - Bitcoinist.com",
@@ -39070,7 +39049,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2d8504a9ad1c935c": {
    "title": "Ripple plans a January 2027 quantum-security ro... - Pluang",
@@ -41688,6 +41667,106 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "82059522641b20ec": {
+   "title": "$Bitcoin (BTC.CC)$ - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JSGpVNDNBRThiUzBjaDFROUM0S2JnR20zNE5ycDJFWDRqaldjUnpzTC1Ld1FYWUliNlFHVHZYRUtIRTFpU0VJZ05uakFSdmRUSGV6YWVjOXRFS1IxRG54QXZqYVZ1UnJCOVhmdTlGZUFjMFZ1Z05F?oc=5",
+   "summary": "$Bitcoin (BTC.CC)$ Moomoo",
+   "published": 1798373220,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798414869,
+   "id": "82059522641b20ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "13e8e6c607ffbd71": {
+   "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
+   "summary": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel Blockworks",
+   "published": 1798358411,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798414869,
+   "id": "13e8e6c607ffbd71",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a8fb04f5cd8d464": {
+   "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - AOL.ca",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zNlhSMHVtSHpzMG0tZ1o5dWNFWFNvLU9BYmJPX21Db0psSGEza2diZklmY1BBdVlaYVNnVWZVQlNCM1BBeXBJQlVLbHAtU2M4ejZsRW9oNlFBbmNyVE51Y3NDZkxTVHdDWXJ4NHRsYjI5SElxU2FzTXdlcw?oc=5",
+   "summary": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? AOL.ca",
+   "published": 1798378207,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798414869,
+   "id": "9a8fb04f5cd8d464",
+   "score": 0.0,
+   "words": [
+    "down",
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "0aae07fdc10138cc": {
+   "title": "A First Since 2009 for Bitcoin Mining: Difficulty Could End the Year Down - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX0dUTWRvQ0lTU3lPOFBTUWIyWXN2cGxMQUlISVVYTmV6SnlQeGFNZkhXMmdMT3VpOFNfRks3bklwaVJROHhmT3V3NVVpX3ViTW5jeklLTXVJWTJHbUNGNjEwaUYtSk05VzlPU2E0aXNaT2lZWU5SaG9BRk10a0lxRTVwTXBScUowcnVNN3poY01ubzVPakNWSXNCektjVDE4RDZ3RFVGMXBUaGFOalJwSA?oc=5",
+   "summary": "A First Since 2009 for Bitcoin Mining: Difficulty Could End the Year Down Koin Bülteni",
+   "published": 1798407571,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798414869,
+   "id": "0aae07fdc10138cc",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d0a831a4521a825": {
+   "title": "Trump calls the Fed America's 'biggest and most dangerous enemy' - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUWJBM3g5ZVpHRTNQMnhYd2xrQmtDRDJIVGFpMTV5T2lNUFI2QUdkVVpxNXVvRlRMZHlOZjNxSExHTG9SOWxCbmkxek9FNVIwWUUya2NONk1JSkROUHdORzAtRHB5X1lFSnBKNTZhaU1NVDJIMGdFbURZaThLT1gwSFh1SDdzS0RRMm1qQWNUczR4dDMtQUctSmRDMDlBdjRD?oc=5",
+   "summary": "Trump calls the Fed America's 'biggest and most dangerous enemy' Seeking Alpha",
+   "published": 1798414342,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798414869,
+   "id": "9d0a831a4521a825",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
