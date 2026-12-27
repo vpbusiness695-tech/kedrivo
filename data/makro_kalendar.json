@@ -88,36 +88,12 @@
  ],
  "auto": [
   {
-   "nazev": "Inflace PCE (sleduje ji Fed)",
-   "cas_ts": 1798032600,
-   "druh": "pce",
-   "detail": [
-    {
-     "co": "Core PCE Price Index m/m",
-     "ocekavani": "0.2%",
-     "predchozi": "0.3%"
-    }
-   ],
-   "zdroj": "ForexFactory"
-  },
-  {
-   "nazev": "HDP USA",
-   "cas_ts": 1798032600,
-   "druh": "gdp",
-   "detail": [
-    {
-     "co": "Final GDP q/q",
-     "ocekavani": "4.3%",
-     "predchozi": "4.3%"
-    },
-    {
-     "co": "Final GDP Price Index q/q",
-     "ocekavani": "1.9%",
-     "predchozi": "1.9%"
-    }
-   ],
+   "nazev": "Zápis z jednání Fedu (FOMC)",
+   "cas_ts": 1798657200,
+   "druh": "minutes",
+   "detail": [],
    "zdroj": "ForexFactory"
   }
  ],
- "auto_updated": 1798344673
+ "auto_updated": 1798366873
 }
