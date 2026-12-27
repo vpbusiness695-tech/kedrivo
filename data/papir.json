@@ -16,15 +16,15 @@
    "risk_usd": 20.28,
    "notional": 2028.95,
    "entry_ts": 1798282902,
-   "checked": 1798356606,
+   "checked": 1798357280,
    "reason": "„Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite“; sentiment BTC −0,19 (65 zpráv za 24 h); trend: cena 49 340 $ pod 50h průměrem 49 559 $; RSI 14: 52",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.83,
-   "last_price": 49521.8,
+   "unrealized": -13.03,
+   "last_price": 49623.9,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 10.09,
    "notional": 1054.23,
    "entry_ts": 1798313484,
-   "checked": 1798356606,
+   "checked": 1798357280,
    "reason": "„AVAX Is Already Down 96% From Its Peak: Could 2027 Bring Even More Losses? - Coinpaper“; sentiment AVAX −0,64 (1 zpráv za 24 h); trend: cena 5,750 $ pod 50h průměrem 5,798 $; RSI 14: 51",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.25,
-   "last_price": 5.758,
+   "unrealized": -4.27,
+   "last_price": 5.769,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -10175,14 +10175,14 @@
   ],
   [
    1798355474,
-   1976.75
+   1970.53
   ]
  ],
  "next_id": 128,
  "streak_reset": 1798330500,
  "pause_until": 1798416900,
  "equity_last": [
-  1798356606,
-  1976.75
+  1798357280,
+  1970.53
  ]
 }
