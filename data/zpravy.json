@@ -1,138 +1,5 @@
 {
  "articles": {
-  "a703d54aa420c219": {
-   "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
-   "link": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
-   "summary": "The same 1,000 BTC cutoff captures just 5% of exposed bitcoin in outputs at least a decade old. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798219819,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798219890,
-   "id": "a703d54aa420c219",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e8f98dbfb76b4a0c": {
-   "title": "Bitcoin rebounds 4.29%, but daily trend remains neutral - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UNzFEWjVOS3VwaDFmLTJGVGVYVmtXTzJrU3R5dlZlNWMwU3hYVjRhS0pfSk1LUU1jbjFnWmJmcGVqWUNLakxCbFQxLVNxalhqWUtodmtVYTU?oc=5",
-   "summary": "Bitcoin rebounds 4.29%, but daily trend remains neutral Cryptonews.net",
-   "published": 1798219504,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798219890,
-   "id": "e8f98dbfb76b4a0c",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5844b32d16932864": {
-   "title": "Ethereum gains 9.91% in a week, but daily trend stays unresolved - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RcFRyRFpWYnFHT1RpTG43WDVIOG5KLUw4bHMxQVhSWUhhS080TU9xTzRVd2c1Z2k5Zl9aX2lwVXQ1SzJuZTRvYUZRaUVWdFY2a1VvSkhwRU5WUQ?oc=5",
-   "summary": "Ethereum gains 9.91% in a week, but daily trend stays unresolved Cryptonews.net",
-   "published": 1798219462,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798219890,
-   "id": "5844b32d16932864",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aee32b2467ff8fb2": {
-   "title": "ChatGPT picks 5 cryptocurrencies to buy for start of 2027 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZbXZGUFFhUnpyQ0FaMVdsaVlvb250V2stVGpiTWJCRVQ3YU05Q3lURGs2cXBnQUl5eDFPaHNXQzdqRUU5UjNMYktGQmszNHZSSHg2d0I0MVpGQWc?oc=5",
-   "summary": "ChatGPT picks 5 cryptocurrencies to buy for start of 2027 Cryptonews.net",
-   "published": 1798219463,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798219890,
-   "id": "aee32b2467ff8fb2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0ae9c01e1302902a": {
-   "title": "Dawn (DAWN) Lands on Coinbase Roadmap Before the Token Trades - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EZ2tjMGtCNWRPcHZmVGRKVlpJUFZuMDRTWmladkxGOTltUGdkcnMtY2UzeE41Y3pUYlJyMHBtRWpIME9IOEZ3M1hMeUNDSFl3c0hhYXpocw?oc=5",
-   "summary": "Dawn (DAWN) Lands on Coinbase Roadmap Before the Token Trades Cryptonews.net",
-   "published": 1798219504,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798219890,
-   "id": "0ae9c01e1302902a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d85c102ddc459cad": {
-   "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkd0enB6QV82d040LS11dmtKNWN4QXhUMXQ3WmVFeXhZdHJyS3o5UkJvbm1wTDN4anFVeWNRNXZpc0xPaHJ5Y18zbUZoSm11N0U0ZlBJeXM0SkhjSEFRdUxrYUEzdVpyWERvcFJLaUVvZDlmT0RPQXdveXBuRGMxY0s3RmY0c0JGTEFKVmxQQnE2cGtnM0paQy1DZThfUUlmRm9IUFVR?oc=5",
-   "summary": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins CryptoSlate",
-   "published": 1798219819,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798220464,
-   "id": "d85c102ddc459cad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3934cce216fad6b1": {
-   "title": "Sifi exploit drains $235,000 from wallets in just three transactions - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lNDlfWkJCakxwcTBIU1RQT1VBZlRqYjhRVmZQN0JDQ1l4ODZPRld1Z3J5RlBQNFJmbXVGY003b3hWcXFmenJpYTJ5cFdxR0dSaEpabGp2Z1E1c05VNDNiclRzNGdNdw?oc=5",
-   "summary": "Sifi exploit drains $235,000 from wallets in just three transactions Crypto News",
-   "published": 1798219480,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798220464,
-   "id": "3934cce216fad6b1",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "7ebf06c94d8ceda1": {
    "title": "Bitcoin Price Reclaims $50K on Christmas Day After $10.83B Options Expiry: More Recovery? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zQlk3Z2xrWVN3eWdIX1BUaU8tSEU3dDBXbGY3NV80bkNYSlNNaVoxcUlqZUNqd2N1RWZFSmk5anRBZXk4WTJkd1Jqb1NTamZNdHE0VGpWcWY?oc=5",
@@ -154,27 +21,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c768ae2501d940ee": {
-   "title": "Prediction: Can Avalanche or Sui Recover Its 2026 Losses in 2027? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcGJ5TjdXNV9ubjRaejgxQUF0MDVORFlPZW04M2YtM2NQUDRWMTRXQVQxMk5TZlZpWUd1VjZlUFlacG5SMmM3OHpvRk1QVTZIMkk2YnBlT1pNWnJsd3dNbThBc2RPVE5UYUk2TUFYSERMSkxSc3NDOTZTanFybzAtYnBpRTZmZUo0M1JVNjJiNlNNM1dzRzBIandWenFPd3RGZXc3ZnZvOFZ6bXRIa3hTVXoxUUl1THI4RmdzUXhnWQ?oc=5",
-   "summary": "Prediction: Can Avalanche or Sui Recover Its 2026 Losses in 2027? 24/7 Wall St.",
-   "published": 1798219740,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798220464,
-   "id": "c768ae2501d940ee",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c0468b8a836e1177": {
    "title": "Ripple can withdraw 1 billion XRP from escrow o... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85aXVxMnBPc0R6QW01cnZkcXJnV0hWNHdCVEdPOW80Z1ZNWXpKQnN4SEtyczV4OTctZDV2Y2VTVk82c1EyRDh2OGI1UkEtb1BtcS1iZlNFNVFOd1BkWFdlUG93MHNTRnJLZEdMWk9IWnVjY0Y5YUpVeEhXVHU?oc=5",
@@ -188,25 +34,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f9a3ab192ec53761": {
-   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TSXducUdGNEQ0blVDTFhnMkpZU2V1V01LZW9hTDNYSlZVSUpBSmgxemlXZTkxS2FUOHp6dm1BSk9XMmNlbk42bnNwcFhUQnE3R19TTFltbDRfZw?oc=5",
-   "summary": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder Cryptonews.net",
-   "published": 1798219504,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798220464,
-   "id": "f9a3ab192ec53761",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -2580,25 +2407,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dad0b9185bae9167": {
-   "title": "Dogecoin’s 2026 Milestones Failed to Spark Demand as DOGE Slumped Below 5 Cents - SSBCrack",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMjI5RWlTRU1JWWVfV05rcUNZaFkwTHJFSnA1WUM2SzFtQ2JBa1pFVElLSzRVTl9oc3hLbUlqT1ByT0t4NDluR3A5TmJRblZLbmtodnpnbkk0MFZzOVFGWlg3SzdWdkRHNDFCRkJRbTBfN1l3MkM2YndodzhKa0VHSEhialMtQ0ZhYVNSV2hZNFBFMVdTTDFzT3FGRDctMWlDc2RWUi0zQ0k?oc=5",
-   "summary": "Dogecoin’s 2026 Milestones Failed to Spark Demand as DOGE Slumped Below 5 Cents SSBCrack",
-   "published": 1798219818,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798241953,
-   "id": "dad0b9185bae9167",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "240b2c0fb29446f5": {
    "title": "Lido begins 20-day Ethereum validator reshuffle after hack - Cryptopolitan",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UR0ZMSkprMV9qQmRNbzFLLTA2Ull5cFFydW9NRWpsVUdVRWo2R0Y1Y2pKVV9TOENSMDVZMXg5RkZ4ejNVLU9Vak5YeFQ0eVJrVUZNNHFtR1BIcFlRN28zSE93R3Z5TG03LUdUSTZpVGVMbkFC?oc=5",
@@ -4878,25 +4686,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 84
-  },
-  "5570252bc810e605": {
-   "title": "Kyle Samani deposited 270,551 SOL, worth $16.55 million, with FalconX since the previous day. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMm1LUTVOXzlucEZOcUZkdXhTT2ZrRk9nTE0zZGl1SVBkZ05EVHpwWEZiN3VRZllHZ0JkVjUyV1ZQdkp3S3NsS2sxXzBYdEU2QTVzZE1VbFZhaTljbFd5dlNBWXBmQmktc215WnQ3U0xya21fdFEzWVExT213VUNfQmh2bEFfcnM?oc=5",
-   "summary": "Kyle Samani deposited 270,551 SOL, worth $16.55 million, with FalconX since the previous day. Pluang",
-   "published": 1798219615,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798260074,
-   "id": "5570252bc810e605",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c30e84eb8870ee63": {
    "title": "Chainlink price on 25 Dec at 10:00 pm ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -18895,7 +18684,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "172521e93fa8cce3": {
    "title": "Bitcoin Above $45,000? Manifold Traders Say 92% as Quantum Scare Fades - shattered.io",
@@ -22806,7 +22595,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5ccb10d3624fe64f": {
    "title": "XRP price at Dec 26, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -30376,7 +30165,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "68c6b2e2a7150be3": {
    "title": "Crypto in Germany 2027: what changes on January 1 - CryptoTicker.io",
@@ -38065,7 +37854,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "434af3ad00022a7c": {
    "title": "Bank of Korea Sets February for Bigger Deposit Token Trial",
@@ -39656,6 +39445,99 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b70667461d5ebc03": {
+   "title": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TUFFQelBULXVUU1pQNVc2UEdWV1p5X2w4VVZYWmE2SmF5RUs0dFN6emY4S0xPTmE0SmphYnB1LTJMUElWc09zdDVSMG5KSVMyaDJKNXY2Ukk?oc=5",
+   "summary": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026 Cryptonews.net",
+   "published": 1798387126,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798392684,
+   "id": "b70667461d5ebc03",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bfd8f6d7797b1cc3": {
+   "title": "5 Crypto Narratives of 2026: Stablecoins Fall to $285B - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0dnMDRjbmpGNWNVQlJnaFczMnQzZTRhdmszQXpVdnBLZGc0UmNITFo1S1NDMDdsekpKQy1hV0Q5UzF3ZThDeFEybVZmbVIydE9kQ3JUTkJ3Y0NNeGJZZnB2X2lVTVA3a1JXdHFtN1NYbkwwMWt2enB4MlVSSWhkX0ZaVUhHWUt5cVJjS2poa2pKYjQ5dm90MG53?oc=5",
+   "summary": "5 Crypto Narratives of 2026: Stablecoins Fall to $285B shattered.io",
+   "published": 1798389531,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798392684,
+   "id": "bfd8f6d7797b1cc3",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "88d820a8ba7cc5c0": {
+   "title": "How Much XRP Would Banks Actually Need to Hold? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNel82dmllR21ndnJjenN4NHVtMVhCbERJeU1KVDhLNkl3NW1kZFlrM1RaV2pZX0R6TGFnUEkzYnhaR3BMYlRrQUl6QVdqVHFlQ1FPV3FkR3lieE1WY2RPZGFEM1c5U0dEMEpETmV5eHUxU1lINkFyT2NCUEJMQ0hELWwxTTNVWUk1dFcwUw?oc=5",
+   "summary": "How Much XRP Would Banks Actually Need to Hold? CryptoRank",
+   "published": 1798325688,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798392684,
+   "id": "88d820a8ba7cc5c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5fdd1e600068bce": {
+   "title": "$25 Billion XRP Burn Proposal Draws Skepticism - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SOVo0aUZpRG1MT3dmVUVwS01OajQ5eUI1MzlvNVZldjZuWlhkYTAyZEJSZ2FsdFZUQWR0VjRPMDNVN1lEdFRmM0tQRl90SUhwZ0NiVDZIYlVVYlQzWlJHd2dIZFdOUXJxRVFQVFd30gFzQVVfeXFMTWxoeUhzUXg4YkFRdlotaElpcHp2MThWalZ3dmVtMUdDb2dLS09JNnp4Sk5tMVQ4Z0xpa1hFT0lMbE1SQVJ2TkRCRllVYWIwblZQdC1aTFRKWkVaem9VQ2tpd0d3TFJyR1JPYlJvNnhOZUVhOA?oc=5",
+   "summary": "$25 Billion XRP Burn Proposal Draws Skepticism U.Today",
+   "published": 1798378051,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798392684,
+   "id": "b5fdd1e600068bce",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ae81f2930eae671a": {
+   "title": "Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Than Its First AI Boom - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOXBCOEhfNUZYTkdNdTFraUQzVVlNMXdTWWRCN2dENDZUeG9ZWm1TWHdtU1hRdWxiMjJ3cng1bWhXMUVwNVMyalFjREJ4OF9TZHJKTXA3anJjbExTSnozcFlmQjRBUFpMUzRXQ0FVTVlfZjBoUHhibnZaeGVDMV9MaFBiVmJRVVVORDVQYUFmbW1nMDlEdkdQQ1lRWXg3eEpkTVdnWlE2TEV4eDNiaGY3enBlQkxncHZJaFUwMi1zUFZpQndCR3hOMTZEYW5kSERlSHFFYjQ3djMxUklGdmZNaWxGcGhTcnBBd2xyWXdsYTFPUzJl?oc=5",
+   "summary": "Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Than Its First AI Boom The Globe and Mail",
+   "published": 1798388229,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798392684,
+   "id": "ae81f2930eae671a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
