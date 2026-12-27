@@ -398,7 +398,7 @@ def pomoc():
         "/vysledky – papír vs. moje vs. odmítnuté",
         "/ticho, /hlasite – vypne/zapne tiché 10minutové souhrny",
         "/kalendar – makro události na 7 dní",
-        "/alarm BTC 90000 · /alarm SOL -5% koupit · /alarmy · /zrus_alarm 1 – cenové alarmy a signály",
+        "/alarm BTC 90000 · /alarm SOL -5% koupit · /alarmy · /zrus_alarm 1 – cenové alarmy a signály (i jiné mince z OKX, např. /alarm TAO -10%)",
         "/zavri 3 61000 – ručně uzavřít můj obchod č. 3 za danou cenu",
         "/rano – ranní přehled · /tyden – týdenní report",
         "/kalibrace – dávkování podle šance (pásma skóre)",

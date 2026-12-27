@@ -239,3 +239,14 @@ def test_cmd_alarm_percent(monkeypatch):
     al = ctx["alarms"]["active"][0]
     assert al["level"] == pytest.approx(95.0) and al["note"] == "koupit 4000 Kč"
     assert "−5" in sent[0] or "-5" in sent[0]
+
+
+def test_alarm_other_coin_from_okx():
+    from kedrivo import alarms
+    a = {"next_id": 1, "active": [], "done": []}
+    alarms.add(a, "TAO", 170.0, 188.0, NOW, note="koupit", pct=-10)
+    market = {"coins": {}}
+    hit = alarms.check(a, market, NOW + 600, fetch=lambda s, t: ([[NOW + 300, 175.0]], 180.0))
+    assert hit == [] and a["active"][0]["checked"] == NOW + 600
+    hit = alarms.check(a, market, NOW + 1200, fetch=lambda s, t: ([[NOW + 900, 169.0]], 172.0))
+    assert len(hit) == 1 and hit[0]["coin"] == "TAO"
