@@ -117,16 +117,6 @@
    "confirm_ts": null,
    "confirm_price": null
   },
-  "BNB-short": {
-   "coin": "BNB",
-   "direction": "short",
-   "since": 1798143081,
-   "until": 1798150281,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
-  },
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
