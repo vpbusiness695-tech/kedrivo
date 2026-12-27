@@ -1,85 +1,5 @@
 {
  "articles": {
-  "484c1c7f3196df4b": {
-   "title": "Could Zcash Become the Next Bitcoin? Here's What the Numbers Say - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejNPTms4RldzWkc1U3ptUF9FUFVaSThIVERqTXpLTmc0YnpmR3ljU1Atb0dDWnEwQjlXdHBGX2NWVDE0bjBNNEdTdUVzWXh4OGFtRTdLX1hhZXBGXzVSU1FJRFktMngwTm00UjJiRVljX0dYaGxJV1RIUnJwQzUxZWVwU3E2X0xQVnRSWDFIaWFGSF9KbmVvTjlDNGI3dnFJcGpZ?oc=5",
-   "summary": "Could Zcash Become the Next Bitcoin? Here's What the Numbers Say CryptoRank",
-   "published": 1798201996,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798202464,
-   "id": "484c1c7f3196df4b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c2da857fea4db648": {
-   "title": "Ripple Accelerates XRP Ledger Quantum Security Upgrade to 2027 - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU0tPTExOaWRiNDQ3SExJc0I5X1JSY1ZDZGhrU05iT2FUbG9NbEN2UXJvWFp6Qkoza3pERXBLcTNTb1QzSE04dFRLTndOOTNPNTJ0WmU3UWcySXZuVXVrTVMyaE1pNUZfVmd3QlhubXhlU05tb0dMN25VN3ZydDZKdk03S0hjZ3J4MVFBdzF3TWs0UQ?oc=5",
-   "summary": "Ripple Accelerates XRP Ledger Quantum Security Upgrade to 2027 FinanceFeeds",
-   "published": 1798201928,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798202464,
-   "id": "c2da857fea4db648",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "1032f33dead5cdd7": {
-   "title": "Cardano opened voting on a constitutional amend... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbjJUSHBKYWR0QVd2bGt3TEw3aWJ4VzE2Tkx5Tkw4bnJtaWhuVmRLcU92aldjSkRqRmxLVzE4Rl9Gbjc2WHBMbTFsTzhIZUp1c2JrSTFTQ29oQ3ZWX3E4VVhRNWRBUGRmVk92dDhpdUxoX0t1aTBrNkM3dEpCY0RyLVJzWlJrdDlPdjdhYUdic3ZTWmdjZERCakZQZw?oc=5",
-   "summary": "Cardano opened voting on a constitutional amend... Pluang",
-   "published": 1798202223,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798202464,
-   "id": "1032f33dead5cdd7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d6d528529cf14057": {
-   "title": "Bitcoin Price Breaks $50,000. Did Whales Really Spend $4 Billion?",
-   "link": "https://bitcoinist.com/bitcoin-price-50000-whale-accumulation/",
-   "summary": "Big Bitcoin wallets added more than 80,000 BTC before Christmas. On Coinbase, the busiest hour of the rally ended below $50,000.",
-   "published": 1798202232,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798203068,
-   "id": "d6d528529cf14057",
-   "score": 0.336,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7e2763d4a7e2e30d": {
    "title": "SBI and Startale to launch yen-backed JPYSC stablecoin on Ethereum January 6 - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GaFUxalhJejhCYXozTVdwWTFOcE41M3VaVDF5NGdFMEx6clplbER5cmJoN2h6Y0g2S0s0bk9mWUY4NFYxVHF3MExKWGhKbVdUT3RGREgzbw?oc=5",
@@ -154,57 +74,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "ec9be13c38bc7f84": {
-   "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01eVZUbF9wc2Nkb0JEWnN2azdnQXd3bGhBdlhQWnVhcnh6bjRqNGVoSm5ZYldoRE1nUjlwbllrUmFwTm1OSGFiUmlNQVFOLVd3akVFRjVUYVRRU285d2U1X0pEcnU0cmhfcUctNV9tLXpQSDc5?oc=5",
-   "summary": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 AOL.com",
-   "published": 1798202221,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798203068,
-   "id": "ec9be13c38bc7f84",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "81534ded4ae4e432": {
-   "title": "Coinbase Faces Reports of Suspicious $80 Million Transfer Amid Cyberattack Concerns - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fQ3hIU0FhTW5IenRDcGRlUXo1NjVaVVZJMVo5S2JRRms0ZEp0eVk2aDFnWlFiYXBLY2g1NW4tTmMxWlhNenV3VjlzSGNJcnB4NnVTbTlUR2N3dW1PUjlDTnNwcWVISHhHYWY1QU1aQWJaM0NWMGwwb3Rn?oc=5",
-   "summary": "Coinbase Faces Reports of Suspicious $80 Million Transfer Amid Cyberattack Concerns Kriptofoni",
-   "published": 1798202021,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798203695,
-   "id": "81534ded4ae4e432",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "775e1f0460133440": {
-   "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzFYSGlGbHlDblhMMGJnMVd6VTBZVDFZT1kxS0hhWGpjYXk0enJiSDRobEpiOVpaeXZDczRXeHRCT05iZElhYjVYZEd1a01CRnE2cnVwUUlKNkFDdS1rVUt6YW5mTVljU3pBMHFxZ1g0ZWhJSWZmRktnMG1FSE01Y1R4Q09RQjJILVhjRWV4VWQ?oc=5",
-   "summary": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027 Yahoo Finance",
-   "published": 1798202221,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798203695,
-   "id": "775e1f0460133440",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "b6aebdf62f23f26e": {
    "title": "Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash - Gizmodo",
@@ -306,23 +175,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 35
-  },
-  "d06a4ef5b3d0bc36": {
-   "title": "Budget 2027: Simplifying Crypto Tax Compliance For India's Expanding Digital Asset Investor Base - BW Businessworld",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOemlQbUNlN2lGZXNyTXpYQkxhRnM5b1E5YUFQYVBlZzFpZkRWbGZBdUpfQ0NjOGRpemNwVnJyUVZyTkZhMFRSb2w3LUdBaXBZVUw0d3hzaXp6ZHNiQ0kxSnotaURnVGJaNHlZc2FPdV90MlZpQnVKVGFLbklNWlU2MmdCeXZQd3R4UVJPMDlleFhQSzBKdkNUN2ZDWGlfUUc1NlM4MDBCRE51a3FXRjBwV2MwbnpQOS0zY2NMNXNFTF95SXVpaTRVYkdnaThwX0M0OFFBQnF3?oc=5",
-   "summary": "Budget 2027: Simplifying Crypto Tax Compliance For India's Expanding Digital Asset Investor Base BW Businessworld",
-   "published": 1798202275,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798204866,
-   "id": "d06a4ef5b3d0bc36",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ec1f98e4bf1d321a": {
    "title": "Bitcoin Is Down for 2026. Is It a Buy for 2027? - The Motley Fool",
@@ -740,25 +592,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "f92b3a514ab64839": {
-   "title": "1 ADA to PIEVERSE - Cardano to Pieverse Token Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QUG5lVDJuZXA3a0k4Q0xxZmZsUlFrWENOZ3hLeDdTR1pWUnl0RnFhbURFdGFGMmJ4cDZGLVozYzZpQWdaX0hpd2hRYXYtUG9RN0JLczgzYkJUaDJVaWZ1dw?oc=5",
-   "summary": "1 ADA to PIEVERSE - Cardano to Pieverse Token Live Exchange Rate Bleap",
-   "published": 1798202471,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798206669,
-   "id": "f92b3a514ab64839",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "1b435751265e1929": {
    "title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending - Yahoo Finance",
@@ -1321,25 +1154,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "d1e396023feb8daf": {
-   "title": "Fed Rate Hike Keeps Mortgages Over 7%, Leaving Houston Sellers Outnumbering Buyers - The National Law Review",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUGE1ZUc1cTNwck5odDFhTWc0TjhIeHJEcllZZW9KNmRETjF4d0hwa25TUlFhc3R6TFVTMkgycVV3NFYzNkdVcFduUDJVN2M5dVJlcDZHc2o2cW1HZktFTGZRd09OM3NMNzd1Q0I0N3dkVGJlNXp3TzVYTm5HZ1FvOEt4Vnc4SXZwTVg0Q0FWREMtSTlnNXhQRGR1a1FmRDNCdEVrQUVaTXpLWkNXTl9YMUFnOA?oc=5",
-   "summary": "Fed Rate Hike Keeps Mortgages Over 7%, Leaving Houston Sellers Outnumbering Buyers The National Law Review",
-   "published": 1798202148,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798208469,
-   "id": "d1e396023feb8daf",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "2f029d28f47f407f": {
@@ -3445,25 +3259,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "d6b3c80a5c1c78ed": {
-   "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - www.stonex.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU3V4cXdsRU9fRzNKeHIzMkZtT1RBdGZZRTlIc0owb2YxQ3lOY0MtdDVCbkhFaFRyRS1GMWFoZUlQRU1UUFEyVnpXMUFtREJtS1BOM2poeFhESG9GcF9oSXhVM3NLZlBBc1dSSGlVV3hSSUc4a1RWRExKYVlfTTd0dWw2NVE0VkxfNGVMNm5RLWcteGNDai1nRG9JRTl0OVdiMFpuX3dnTklieXV1Rjd6QkxrdnBPRlJSeGtIY1N5cGJDUQ?oc=5",
-   "summary": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. www.stonex.com",
-   "published": 1798202313,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798217473,
-   "id": "d6b3c80a5c1c78ed",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "62c6fd0612a92ab6": {
    "title": "Ether supply hits record 122.33 million as staking rewards swamp fee burns - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pV1FvMUlxZ1dZaHV2R0x5NGlMTzItWGJ4bjJzckZ4ZXFHLVVMRGRVZTRzaHZTcm5JVjFZeVFqbE5IWHNlMnBseDVUR3ZLejVHMzAyVGl3WUc0Nm5UU3ZLZmNXLVExTno2bTRsZjRsMzhReEotSXc?oc=5",
@@ -4010,23 +3805,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "50c02698ce091132": {
-   "title": "The Fed’s Great Reversal! Will Interest Rates Return to 5% in 2027? - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTXo1M2QtN2V5MGgyZTExbWRUd2dudExuVllnSncwYnRCbzY5ei1MQW1KM3F1ZFJvTkx2QjFPVVFHaktpdUEydXVOdWw5TkxDeXNwNzV6d1Z5SzhLb0hRRW5kY0x3dlNEWGhBdmI3T1dEOVZVSzRkZFZrMC05TDJ3cldaTnpPdWJhSnVCXzIzMUx5dEVSVHVWSlRuYVZOaUJkaUlzOERFTmdFTUJFSm9RTEtuNHgxeWdWR1dvYXpB?oc=5",
-   "summary": "The Fed’s Great Reversal! Will Interest Rates Return to 5% in 2027? WEEX",
-   "published": 1798202406,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798219264,
-   "id": "50c02698ce091132",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -5193,25 +4971,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "95a9f3bc0ac684c5": {
-   "title": "1 LTC to SHIB - Litecoin to Shiba Inu Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qdjlXOWZVb1dJcU1wWV9iSm9pdEFMUFR5d1hBXzFuc0s5Y19SMHJackprcEhWaFBOWWNxbEpiQ2c0Rk43QlFHdjRsSkNKU2dLM1F0TzdOenpIdlk?oc=5",
-   "summary": "1 LTC to SHIB - Litecoin to Shiba Inu Live Exchange Rate Bleap",
-   "published": 1798201987,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798224666,
-   "id": "95a9f3bc0ac684c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "44e8dcf6478f7a1c": {
    "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600 - Yahoo Finance",
@@ -7899,46 +7658,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bed257fbf10fc5de": {
-   "title": "Ripple (XRP) Price - newsbtc.com",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uT1JTLURUYWVXTEdGbm5qdzk4NUMtZXdMb0ctdGJpbWtlenFaNVNuSVE3QTdqaWlqS29mU1hjSlY2aHl0R05xSm0xVzhrT011UnJMdkJBSW51ZGJG?oc=5",
-   "summary": "Ripple (XRP) Price newsbtc.com",
-   "published": 1798201957,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798243310,
-   "id": "bed257fbf10fc5de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c81d858f892d42f0": {
-   "title": "XRP Exchange Reserves Fall by 52.8 Million, Buyers Snap 21-Day Streak - NewsBTC",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42R1R4NW1qdmlrNUFseTVZaWJnZ0swdlpsSzB4djhrSXBybVdxWnpRMzh2NHd1cFBMS1I2Qkt0WkNPZVd1QVBuLXJmQkt2UzZocTVadUtRcXNqei1OeEcwRUx6SzhRSVVzZ18zeUhjYW81YU11XzBScdIBfkFVX3lxTE85TVpiUURtOVgxbGh6UF9jM3JmMTV5ZzNKd1N6Y0UzdlFadEhNTmV3Yk9OSWhCUFE1VXRJaGN0bWdiaWRJNE52dXVIUVRzREhVTTZpREYtQ09WYkF5dWtPX2lRbDJGVWUzTjlHVS1iSnFxSjg0bW9FQ2FKYWIwUQ?oc=5",
-   "summary": "XRP Exchange Reserves Fall by 52.8 Million, Buyers Snap 21-Day Streak NewsBTC",
-   "published": 1798201957,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798243310,
-   "id": "c81d858f892d42f0",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -15456,26 +15175,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9ceb690135a6ec44": {
-   "title": "What Would XRP Be Worth If It Had Bitcoin's Market Cap? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWXkyQU0wRzU2b1k1ejQ5ZzJJMkx4bU9ZZm44NHJ0WjhIRFlTeVpQUThOcFljbWhsVGdIZXRUa0JDQnFHRURiMmV5VXYyd3Excm9XMDlfNUNMa1R0VDJEWGFBcnp6Z0IxbE1sbmF0clBpdzMtMHFScEFVMmFXNHlaekFnX0E1UnNJdXR1QnM2a1RNbUlIMnlj?oc=5",
-   "summary": "What Would XRP Be Worth If It Had Bitcoin's Market Cap? CryptoRank",
-   "published": 1798201997,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798283471,
-   "id": "9ceb690135a6ec44",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "54afd6c7c5fdece5": {
    "title": "At $1 per DOGE, 1 million coins would be worth $1 million; Dogecoin’s supply could reach 178.3 billion by 2030. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OWkpYU3dJcV9xenpwLUEzNkVkaGgzSzJPalMtdVQyVkZHU05sRDFSSXRsa20ydzQydUkxQTd3MC1LT0FaTnItTkpKZUJjMVpFRkpTNmVxR1N1QktQekk1VTB5RklqSkliRDBCUmlpZ3NLY0dtdVB0YWZiYw?oc=5",
@@ -22713,7 +22412,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9655e72093a938c0": {
    "title": "ETH whales are buying, and Ethereum’s validators are leaving: Which side wins at $1.5K? - Cryptonews.net",

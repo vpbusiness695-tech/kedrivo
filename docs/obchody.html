@@ -31,7 +31,7 @@
   const NAMES = { moje: "Moje obchody", papir: "Papírové obchody", odmitnute: "Odmítnuté návrhy", papir_graf: "Papír – jen graf", papir_denni: "Papír – denní graf" };
   const NOTES = {
     moje: "Návrhy, které jsi přijal tlačítkem ✅ Beru. Kedrivo hlídá stop-loss a cíle a po cíli 1 připomene posun SL na vstup.",
-    papir_graf: "Samostatný papírový účet jen pro návrhy „jen z grafu“ (bez zpráv) – tobě se nenavrhují, tady se ověřuje, jestli naživo dopadají jako ve zpětném testu.",
+    papir_graf: "Samostatný papírový účet jen pro návrhy „jen z grafu“ (bez zpráv) – tobě se nenavrhují, od 27. 12. 2026 zastaven (nové obchody neotevírá – prodělával naživo i ve zpětném testu), historie zůstává.",
     papir_denni: "Samostatný papírový účet na denním grafu: jednou denně po půlnoci UTC hledá návrhy „jen z grafu“ na denních svíčkách, časový stop 10 dní. Tobě se nenavrhuje – ověřuje, jestli denní graf naživo dopadá jako ve zpětném testu.",
     papir: "Automatické obchody na všech sledovaných mincích podle stejných pravidel jako návrhy (s limitem korelace a celkového rizika). Po cíli 1 se polovina zavře a SL jde na vstup.",
     odmitnute: "Návrhy, které jsi odmítl (❌ Neberu), nechal vypršet nebo které přestaly platit dřív, než jsi rozhodl. Kedrivo dopočítává, jak by dopadly.",
@@ -46,7 +46,7 @@
         <div class="kv"><span>Úspěšnost</span><b class="num">${s.winrate === null ? "–" : K.num(s.winrate, 0) + " %"}</b></div>
         <div class="kv"><span>Průměr</span><b class="num">${s.avg_r === null ? "–" : K.num(s.avg_r, 2, true) + " R"}</b></div>
         <div class="kv"><span>Průměrný zisk / ztráta</span><b class="num">${s.avg_win ? K.usd(s.avg_win) : "–"} / ${s.avg_loss ? K.usd(s.avg_loss) : "–"}</b></div>
-        <div class="kv"><span>Největší propad</span><b class="num">${K.num(s.max_dd, 1)} %</b></div>
+        <div class="kv"><span>Největší propad</span><b class="num">${k === "odmitnute" ? "– (bez limitů)" : K.num(s.max_dd, 1) + " %"}</b></div>
       </div></div>`;
   };
   const rows = (k) => [...B[k].open, ...B[k].closed].sort((a, b) => b.entry_ts - a.entry_ts).slice(0, 60);
