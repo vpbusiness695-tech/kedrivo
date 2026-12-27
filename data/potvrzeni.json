@@ -28,12 +28,10 @@
   "ADA-long": {
    "coin": "ADA",
    "direction": "long",
-   "since": 1798372270,
-   "until": 1798379470,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798395067,
+   "until": 1798402267,
+   "status": null,
+   "trades": []
   },
   "LTC-long": {
    "coin": "LTC",
