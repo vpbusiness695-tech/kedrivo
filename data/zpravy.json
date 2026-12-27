@@ -1,25 +1,5 @@
 {
  "articles": {
-  "85febc83fb83c475": {
-   "title": "Prediction: What Would It Take for Chainlink to Reach $100 or Solana $1,000? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaHBzOHlLVzM4eEtYcmJ2X3l0dWpTLURpM0VtMkxRdXR3d01zTjg0T3hQTFM4dnFOSWZhZVg1RkFZXzNXMjVHdTZHWGQ4SXg2ZzJmSVNLTUZkdmVSYTNteEN6VWhaelhJWFVCQXpjSWpaNW9POWVRckxFYlZqYTdsU1dDM1hJaVhzb3R4UEVSNzZ5SlR1cUxKUTZxeHNHSWJ5MTdkbjhzaHhIMzRKSVhjQ0Zja3VtVmxoZHNVRElsaDFRQUZQcXJZWTR3?oc=5",
-   "summary": "Prediction: What Would It Take for Chainlink to Reach $100 or Solana $1,000? 24/7 Wall St.",
-   "published": 1798231740,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798232493,
-   "id": "85febc83fb83c475",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c81436a9e613e846": {
    "title": "SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43% - AMBCrypto",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUplNXhqeVZISDl1ZnJKb1V3S3lobHlTT25DY2pNNkJudUpnbDBiTTRDVGdvMmdham1xOWx4eC1PYVF4QUxaTUdiTjhuLTBSWmdOOWwtVTBLNGR5cmJYc1otTk1TM1JMcDZiTGQ3MmJxNkt6WHczR3hDd19aS0YzLWhnTDZ1a0RGc3NJbTB0NDhhblNQdTMwVW9SQUppUGc?oc=5",
@@ -18523,7 +18503,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "bc8ccd878d448361": {
    "title": "Crypto Market 2026 Scoreboard: Bitcoin Down 43%, Ether 47%, XRP 56% With Five Days Left - FinanceFeeds",
@@ -19038,7 +19018,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "deed60df926a2907": {
    "title": "S&P Global Just Lowered Nvidia’s Credit Rating. What That Actually Means for NVDA Stock - Barchart.com",
@@ -23110,7 +23090,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "62bd64e934cbbb5c": {
    "title": "Dogecoin fell nearly 70% from its January 2026 ... - Pluang",
@@ -35686,7 +35666,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6aa4b0f82f2b67b3": {
    "title": "How RLUSD became Ripple’s main product in 2026 as XRP faded - Cryptonews.net",
@@ -38105,7 +38085,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "984057bf6277592b": {
    "title": "Convert 1 LTC (Litecoin) to MDL (Moldovan Leu) - Bybit",
@@ -39186,7 +39166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6f088dd92296da29": {
    "title": "How 3.4 Seconds Could Cut Annual Dogecoin Supply Growth by 280 Million DOGE",
@@ -40006,6 +39986,239 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5518dfceed53f09": {
+   "title": "USDC Falls Below Half of Solana’s Stablecoin Market",
+   "link": "https://thedefiant.io/news/markets/usdc-falls-below-half-of-solana-s-stablecoin-market",
+   "summary": "USDC’s circulating supply on Solana fell 36% from Jan. 1 to Dec. 27, while the market value of all other stablecoins on the network rose by about $1.9 billion.",
+   "published": 1798404448,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798404666,
+   "id": "e5518dfceed53f09",
+   "score": -0.38,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "62e20166c86f50c6": {
+   "title": "WalletConnect Warns of Phishing After Data Breach",
+   "link": "https://thedefiant.io/news/security/walletconnect-warns-of-phishing-after-data-breach",
+   "summary": "The breach exposed personal details of some Pay users and records tied to two dashboards. WalletConnect said it found no evidence that any wallet connection or transaction was compromised.",
+   "published": 1798404426,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798404666,
+   "id": "62e20166c86f50c6",
+   "score": -0.935,
+   "words": [
+    "breach",
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a91f396d0479eb5a": {
+   "title": "Binance to End Deposits and Withdrawals via Scroll",
+   "link": "https://thedefiant.io/news/blockchains/binance-to-end-deposits-and-withdrawals-via-scroll",
+   "summary": "The exchange plans to move SCR deposits and withdrawals to Ethereum and says SCR trading will continue during the migration.",
+   "published": 1798404405,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798404666,
+   "id": "a91f396d0479eb5a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d1b14bae6da92525": {
+   "title": "Google Starts Rolling Out Gemini Cryptography Limits",
+   "link": "https://thedefiant.io/frontier/ai/google-starts-rolling-out-gemini-cryptography-limits",
+   "summary": "Google says the safeguards start with Carbon and Neon. Security reviews and post-quantum upgrades are still supported, but the company warns of occasional false refusals.",
+   "published": 1798404058,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798404666,
+   "id": "d1b14bae6da92525",
+   "score": -0.173,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "064fdebf440cc33f": {
+   "title": "10x Research: Signals of Recovery Emerge in Bitcoin - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HZTRfLXB3cS1Gall3dTh1bmRuNTlKWDhwMGtYdUtrc2xxT1Z5SkFOUmRoZWxWc3NuUTJhY0VZMzlwS1lKMmJmZDJfeWxpd0RyZjZkdU9fMms?oc=5",
+   "summary": "10x Research: Signals of Recovery Emerge in Bitcoin Cryptonews.net",
+   "published": 1798404271,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798404666,
+   "id": "064fdebf440cc33f",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a705ae7a07a31b73": {
+   "title": "Binance to End Deposits and Withdrawals via Scroll - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOEZhRm9JWmZqSWotaUFLbGVJU1A1LURrM2czTHlSeEVjd3NLQXhOdkRXVHBXd21rMk5sR1dpUWdvS1NLRVQzS19uZS1EVHJtNUpOS1J6M0ZrX2dZdzlxZW9zekI5aGQyVmNRSTBfbE00UGFXemY0b2xGTzlCMkhXV3loMnFaZDUzWENKOEx2amVRZUE?oc=5",
+   "summary": "Binance to End Deposits and Withdrawals via Scroll The Defiant",
+   "published": 1798404612,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798404666,
+   "id": "a705ae7a07a31b73",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "311395e9aee7b51c": {
+   "title": "USDC Falls Below Half of Solana’s Stablecoin Market - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDZTYm42WExzS2Q5UGdfV0V4M3VoakptT2R0amg1VUFIcXVoY0ZEZ0lVMnZJZmt6MXBJOUd1cEo0YU5oVnFTZ3pOSEkxa19JZ3E5RHBnUTBWNGI3RU5VM1kwa3VZSWhYWWJBTDhsWFpNMWcwdHZyenFtT3VIaXFsYlZncERJYmp1RXUwbkpoMA?oc=5",
+   "summary": "USDC Falls Below Half of Solana’s Stablecoin Market The Defiant",
+   "published": 1798404612,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798404666,
+   "id": "311395e9aee7b51c",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a49fbdd29d8bf2af": {
+   "title": "Four Days Left for XRP Cleanup Upgrade as Expectations Remain for 2027 - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVW5oQ0pMWm9nelZIVFdEd0RhbXhrUnl2RFNuM0VIZGEya3F3QTJ0a1pQWklBZmtEQ2NLN0dVNE42X0d0c2tlb2dGX0otWjhqMDhUVlp0RTBLaVdxYTB4TVd1ZzVWTDNQY3hzTFNJWUY3M0trZmptMm15V0RqOHNlT3dqNWhObk9fajJ6LXZGONIBlAFBVV95cUxQOWkweWtBRzU4dDBjd2x3anZaSDVrNmo5LWV2WGUzV0c1bF8yUV9fdmgtVVNHNkdvQ2ExWllUZDZnNk02R2pEV2M5QkUyYVVsX0F3UnFoS29OVGZuNlp1bnBhTW5mNGJJVmhSZDVKcEhGb0hwQ2RVRGZYQmd1YlJpMlJQeTFTSTNjMEtmYnNzSDVMMld0?oc=5",
+   "summary": "Four Days Left for XRP Cleanup Upgrade as Expectations Remain for 2027 U.Today",
+   "published": 1798387650,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798404666,
+   "id": "a49fbdd29d8bf2af",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e06d3414695b9fb4": {
+   "title": "XRP Ledger Sees More RLUSD Payments. Where Did $193 Million in Volume Go? | Bitcoinist.com - Bitcoinist.com",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWT3JnSnBlak1CTHR4ZDJ5a0R6Ylo4OXI2WnVfSHMyUm8xaTMtODhMN204c0s1RmRsRm5SdlJxcVgtY2dyMFlLYk1FX0xvMDRYZkwzbWRXbmdVZk5tNXZobGRqR1RCd9IBa0FVX3lxTE1NUk80Qk1OckFXYnRhbVJjX0N3MmZ4QV9lVzNXOWxsMGFLeFZsbDVsUkN5bGlPMWV1X3NQdjRNRnRVekhwYWtqNy1jMXY5NF9NWGFOS0NMaDFyM25NcjZUTklDTGJldXNHeFFB?oc=5",
+   "summary": "XRP Ledger Sees More RLUSD Payments. Where Did $193 Million in Volume Go? | Bitcoinist.com Bitcoinist.com",
+   "published": 1798400566,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798404666,
+   "id": "e06d3414695b9fb4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b8382dd0e2a813c7": {
+   "title": "Cardano ADA (ADA-GBP) Live Price, News, Chart and Price History - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUanJ1ZUVBRmg1ZVJwUnBOOW0ybFJreElwX01xQjFqSXJ6b2lLWkhnZ1ZJZ3lYZVBGMi1zVndkUl8wejEzZWVUS084YngwVDV5R3pzWjBn?oc=5",
+   "summary": "Cardano ADA (ADA-GBP) Live Price, News, Chart and Price History Yahoo Finance UK",
+   "published": 1798396730,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798404666,
+   "id": "b8382dd0e2a813c7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f6b4e8de7dc9372f": {
+   "title": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGZqb2x1OUVRYTFiN0lMU3pSZXRtVXdWWGxDbUF4VXB1eWhhWUlidXotZUV1c2VuNDJOYmpnYTN1dmRNcDJENWwwTTdDTmxIdzZEWllJSXNiNElFTjJjdUFaZ1ZSZEtULWpINjRSZ09TRFhTeXkxTTlJV0dJMkhYVDR4bGw3TnBqZWd6TG9DYUhZNkZpazFjVFpn?oc=5",
+   "summary": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI Yahoo Finance",
+   "published": 1798399805,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798404666,
+   "id": "f6b4e8de7dc9372f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1578ad113afd46b8": {
+   "title": "US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkZlR3RSeUJzUFp1QXRDLXBjVXY5RmVEUXhJaGJJa24xcFU2ZDJZOVZIZFp6bl9xYldGR3BDOU9RbnZPTzVObHlQYUFEeGtUNlQ1WXB5TkY4SmZDLXJSX2tvWnB1TFQ5U0ZkOFNkYk9TRDh4YVp5T1V5M2lwTUxMTkpEU1FEWHVKZ0RtcUlzTE1KckJlb3BTVkJFc2VJSll3TXc?oc=5",
+   "summary": "US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost? Coinpaper",
+   "published": 1798404313,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798404666,
+   "id": "1578ad113afd46b8",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
