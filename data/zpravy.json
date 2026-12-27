@@ -1,45 +1,5 @@
 {
  "articles": {
-  "7cfc396abf20e14d": {
-   "title": "Ethereum Rebounds to $1,610 but $1,600s Resistance Threatens Slide Back to $1,300 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yekktMVBaVm4wdHJQU0Y3US1LLXl3QW54R3pjYm9tR2JfVTA3U3hIYWJNR3J1cVZkVUVwdERFNXctN3dabEZDRmYza0l1bGlIamtYY1hPcGw0RnF3ZXA0ZkpuUDJMRjdzT1ozSkU5XzlaNy1Kc1E?oc=5",
-   "summary": "Ethereum Rebounds to $1,610 but $1,600s Resistance Threatens Slide Back to $1,300 BigGo Finance",
-   "published": 1798223700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798224070,
-   "id": "7cfc396abf20e14d",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b36949a07e6e41a9": {
-   "title": "Coinbase confirms Christmas Day exploit: what it means for your balance - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYlRyU3ZuSXVQNmFWdmF5TGpZSnhDUzJDVTQ4LTRWaXBmZ1RGdUZFQmdfSkR0Mi1jZzNsOXMyOS01dHA2UTNZTEIzNk1iNFhrcExHUEpoS2RfOVlMODRiTWJ2aWIyeXFYalc2aENYSWxLeWM2Z3dEeGZOdDNtU2dvYV9HUlI?oc=5",
-   "summary": "Coinbase confirms Christmas Day exploit: what it means for your balance CryptoTicker.io",
-   "published": 1798223781,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798224070,
-   "id": "b36949a07e6e41a9",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "1cfd89f5a92c351e": {
    "title": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdVJ2NVRxN3lDV2taVVIwZDZHM3RVcEpqSEpTOWtrS014aGJxQ3Y2M1ltS1lWa2o0YTJkX2ttV3hIWTBYWS1ydmlPSUpoS1FnU3RnY0lkZkowMnQ5cWRoRTNWY2xYa2xqLXFyMDBoNjZNR1N6WXhkNVpFUlVIUU5zM1RRbGpabnBpNFgzWmRoSUFxMzd3cndRcHhrYkNqaEYyclJabV9ybEtGb190TzNjODJaOUQwTkY0X1lQdU5tc1BrQVRmbGpR?oc=5",
@@ -58,46 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 6
-  },
-  "da43e24d70990e37": {
-   "title": "Enish Ends Solana Treasury Business, Cancels ¥400M Purchase Plan - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmpvY0xWZGY3MkhZcG9NQzBuNVRKSzZPQzlTOWFXOVJ6VjdhWS01RFh4NV94TGtFRUlGLThqc3pwT2liTEJUazRjclRuZDB5Y0Jfa1JhSXVpeTRPeXVFSTlnaGdmLXZFa0JXVVFZRHhRcDU2ZUpLQUVjc0FieDFVLVZkN2dqcU1HYXNsd2ZYX3JfaTlZdzdjQUljMG8?oc=5",
-   "summary": "Enish Ends Solana Treasury Business, Cancels ¥400M Purchase Plan KuCoin",
-   "published": 1798223726,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798224666,
-   "id": "da43e24d70990e37",
-   "score": 0.422,
-   "words": [
-    "purchase"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d034b9210c26b27": {
-   "title": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQVJYVnJmcFkyVlpNVlJ2VjBxQncwdnhFeVpoZ2RIOGtQdVI5emI3VmdxQ2JYX28tWkRtWXlxdnl0R2ljNWFhOTV5SklpdkI3ZVZKaWYxMEJPemFBdFNqS05fQUxUT2VOLTZzVTdjSElVay12dTdFY1oyVEhjOG9Jd2EwTk9iYkI2aFg4TFNBZ0xCbl9KU2wySDJOTFR3RC13YldZa3FLLUZxS0FfMk93eE5vdjVXdW50b1VBMEo5XzRfVE5TZlhKc19jTkpPX0YxZ0FRdWt5c3Ezd2lZdkFPMUxvd1VSOS1YdVNWM1lob1h5eUZGbTFDc005dTRSQzNHcHBKNWpXYw?oc=5",
-   "summary": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders TIKR.com",
-   "published": 1798223610,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798224666,
-   "id": "7d034b9210c26b27",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2ee3530b4aaceba0": {
    "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
@@ -179,25 +99,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "3c527e91224a6f5c": {
-   "title": "Bitcoin’s Move Into Wall Street Puts Decentralized Ethos to the Test - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBadzRYMDVjcy1wWm92c09Kd29yMWFud2JhemVuZlhxTWhkUURhTDVaR3czb3YzdGlpOUkyR21ZQlRsMmFpSkg2UGJwLWFZREhHS3NJZQ?oc=5",
-   "summary": "Bitcoin’s Move Into Wall Street Puts Decentralized Ethos to the Test bloomingbit",
-   "published": 1798223940,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798225874,
-   "id": "3c527e91224a6f5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "8e75d63742a2b576": {
    "title": "Ethereum or Solana: Which Could Deliver the Bigger Recovery in 2027? - 24/7 Wall St.",
@@ -410,25 +311,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "9ddca0deccb25dff": {
-   "title": "1 PIEVERSE to LTC - Pieverse Token to Litecoin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RSUc1MmNXcnFReVFVUGlLXzk3YmE5VmdfbzBEMWFoUDI4eWtlZHRlYkpIZmZMVTZFRUpTN0VTMW5DVXNwclR3TUVVZS1Hem1FcmhCZ3VhWS16X1c3V0hhVg?oc=5",
-   "summary": "1 PIEVERSE to LTC - Pieverse Token to Litecoin Live Exchange Rate Bleap",
-   "published": 1798223994,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798228272,
-   "id": "9ddca0deccb25dff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "86e2152c1a51a796": {
@@ -1436,27 +1318,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "64abf59c01b35873": {
-   "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSjdzYnlqRmhoc2x4MTR4WWl0anZucFhHdG1zeVlqS2dpOWE4SjVLMVlTbHJZVXpSdktWUFFxLTJWUWI0aWNMcnQ1QXg3TVdhYnctMlJ6NHRSazU0dEJaQ09xdDRERTRFZHhFNmtENm1RcjFBME93WjJvZWRUQVhuaV9WUi1maVpHNFh1YnpkT2hYbEZ5OTlwWndhYXFaZXdUSHFZVGlrTE5ycFRvQjU5UXViSTZoemFwVTM2eDFFQVE5YkFvdFkxaW1HSXNUcUpPTDJISmN4SVFLWUNZblUtUHU1Y2JpNndya0tuSW9B?oc=5",
-   "summary": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls The Globe and Mail",
-   "published": 1798223553,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798237825,
-   "id": "64abf59c01b35873",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "b613aad0292780d3": {
@@ -18396,7 +18257,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "82e90bf33b716199": {
    "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - AOL.com",
@@ -18685,7 +18546,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8272ccd7c1f1e0f2": {
    "title": "Nvidia analysts’ price targets range from $151 to $350 amid uncertainty over demand, financing and regulation. - Pluang",
@@ -19224,7 +19085,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "028ed20491071917": {
    "title": "Why Nvidia Stock Rose: The $250 Billion SpaceX Chip Report - FinanceFeeds",
@@ -20294,7 +20155,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2f346148093d8f5b": {
    "title": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off - Yahoo Finance",
@@ -22677,7 +22538,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4f8db15bffeea997": {
    "title": "XRP Ledger XRP - Blockworks",
@@ -28830,7 +28691,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "78c270420632da48": {
    "title": "Fed minutes dominate holiday-shortened week, providing insight into inflation fight in U.S. - Japan Today",
@@ -33462,7 +33323,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1e229dab76c99eed": {
    "title": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - Yahoo Finance",
@@ -33998,7 +33859,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c570ce88372ace41": {
    "title": "Nvidia stock price prediction: China, Donald Trump hold key for Jensen Huang-led company - The Economic Times",
@@ -34555,7 +34416,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0ccd9acfe54bdb99": {
    "title": "Market Currents: Truce Be Told - TipRanks",
@@ -35146,7 +35007,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c431da4a7ae2c639": {
    "title": "79 Countries to Share Crypto Data With Tax Authorities From 2027 - Howl.link",
@@ -35588,7 +35449,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d6d261933189fbc5": {
    "title": "Wall Street Says Nvidia Will Be Worth $5.1 Trillion by the End of 2027. Here’s Why That Prediction Could Be Too Low. - Yahoo Finance",
@@ -35716,7 +35577,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "378ff6e25a9cb4cd": {
    "title": "Solana Founder Sees No Fed Cuts, Still Bets on Stablecoins - Coindoo",
@@ -36819,7 +36680,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "4e2805c28c1a71ea": {
    "title": "Sensex, Nifty Fall In Early Trade As US Inflation Data Strengthens Fed Rate Hike Bets - BW Businessworld",
@@ -37780,7 +37641,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "9110b464a795fa3a": {
    "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - The Globe and Mail",
@@ -39042,7 +38903,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "c25c09bbe756bd83": {
    "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -39665,6 +39526,165 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8017b1d6586c80b8": {
+   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+   "published": 1798396140,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798396864,
+   "id": "8017b1d6586c80b8",
+   "score": -0.149,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9a15a542df1d78e": {
+   "title": "Solana SOL (SOL-EUR) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TMy1rYktpYVhnZDlvVnFqQ1NvNU1zcU5YMTBJZE9rckJUaVhvX2ZYbnZkOGdTV3ZYS2NtZV9iY3I4djY5R1pCWDB3a1I4UnU1aEFsTEVn?oc=5",
+   "summary": "Solana SOL (SOL-EUR) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1798378795,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798396864,
+   "id": "d9a15a542df1d78e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "984057bf6277592b": {
+   "title": "Convert 1 LTC (Litecoin) to MDL (Moldovan Leu) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02WjNNX25BRnBhSTdjejJsYnhqTGtoSjI2c0VTQ1BYSEFFNVNfSlN5blNXZng0WkViLVcwOENGblZFdWpvTXZJcW1TN2xHSnAydk9QaFQ5cVBtUQ?oc=5",
+   "summary": "Convert 1 LTC (Litecoin) to MDL (Moldovan Leu) Bybit",
+   "published": 1798329600,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798396864,
+   "id": "984057bf6277592b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d917d800a0c7d9aa": {
+   "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUE5HX1pjQ0c2bTVVa3ZKSEtUQ3RMTzN0UTJFX2pKbjNNRzZLY3o1UHphUjdPYURoZHE0TjFLY1l1c21ObXZiWHVBa2dHajBZMTNsRFBhRHFMM1l1RWdTb2prMktBOVhYejhpaDJOZHdKM2lUS2JhdnFNcmg4OXlFSG5teTRLelZoa3pEZlR2aExyTk0yaVE?oc=5",
+   "summary": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner Yahoo Finance",
+   "published": 1798389192,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798396864,
+   "id": "d917d800a0c7d9aa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "6884703139b23458": {
+   "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdTRIeExXWmdYTXpoN0JOTmpBcmNocjB4UEZsTVFNaWxEdFMwMjhMdUxMRHM2azcwOFh1TXhIcXFSQzZxenRoMGZTSTBvUzJCYzRET3VWUTRfbXR1Qjh5bEZrR1VpNnJGQS1kaER5RnVfV2h0Z3h2N0wyWjNTR3VkVDhGeHEzLVlqS1c0NktFX0kzVHRTMjUwSTlEMTFYYlpGc1VXQ0NoR1pkaWlINUNXS19MeEdxbjZabnB5NEJIemtvaXN1S2c0NFRFbm9VSHE0VDVkYTlrdw?oc=5",
+   "summary": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner 24/7 Wall St.",
+   "published": 1798389180,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798396864,
+   "id": "6884703139b23458",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "b095ba1c9062a91f": {
+   "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTTF1d3NaZl9zcXREV2N6ckRmOGRKZzktTnM5cTdnZnk5cHlyN01XT3FZejVpMHlfRXJYQ3FVNDFzeUJ3TEg4dG9YNTZwU1A0allOZmE5aDYxcXBZUUY1OW1HdVRZUnhXWDl3MzVITWt3T09PcTJpTlJ5MXZHenR3eVFQZWctTWs0OUFkRVJhdkxtMHNndk5EMmI0dmZEbkN0eUtfZWtRY1pWNENpMnFiaUlpRjlIY0FSeXBsTnIwY3hKc281bGZuVXNTQXliSmM5cHZOSElCSmlnTlQzNmdF?oc=5",
+   "summary": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner The Globe and Mail",
+   "published": 1798390174,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798396864,
+   "id": "b095ba1c9062a91f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "90dc3ae2a53f983c": {
+   "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOSHJYNTIzenFVcWJTakFUaXJxWEpyLW9tWDNvSEpLRU9Ha1NrR0xncXNvcHpLZ2FfR2NvUGZERXZyTmNyM0FZeHdFSHJTbWxRU0hRYzZ0TWdhdGJFbnhjNTdCSEE4QXp5c2doR3JjMmxKQjhqZjZ4NU1YcGY3Wng2eWl2U20tOURpYVJFeXdjSHZjNFhhNEx2bjNVSVJETkU3bGcxUlVhWmZ3cHdTdVJ2ZXNqbF82TGlJWmV5NDdzd203a3pobjlDLVRKb3BBaG5ITXRWcTdkaXBCdlpqdFNJUWRmN0xsM0h2WTY2YUE5ZVdMUnZ1ZUJmcURCdTY2SE1fVVBzT29GY0lDWjBuWXduZWVoNjZlWFFnNjg3RktFZlRXd1VBdHhTU1liVS1EM3Aw?oc=5",
+   "summary": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right. The Globe and Mail",
+   "published": 1798314049,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798396864,
+   "id": "90dc3ae2a53f983c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "372c677c3931e7ce": {
+   "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - AOL.ca",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeGFEb3M1OTVTMk5XeExLWk1zM3ZmN3VBa3ZtcjU4YnU0RWtRQnFDaW44eVdQRXZwSVY2Y3BMc0hXLVBvQlZvbEVLUXVlZ2tDaV9kR29JeW8wTWxPNnlJRFV6TkI5dXFycWRKaFN3TWhrdEl5dXpzM2lEdjZDRDgwOF9n?oc=5",
+   "summary": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. AOL.ca",
+   "published": 1798361822,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798396864,
+   "id": "372c677c3931e7ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "fad425ca0cb420dc": {
+   "title": "Fannie Mae Mortgage Rates Forecast for 2027 - Norada Real Estate Investments",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY3hXamowbmdiTU5zNEpsaUJTVHh1ZmpvVFFTaEVaWm1tTHBzWFgtZjVfeVVKVVk2U3VISmcxV2w1MG1YaEk2UVg0eV9wV3lkYXA0dmhvRHBfOTR0T21FYWZGYWJoVWl3S3VWSWp1MUpXR28ySmw0RmNoYmd0Wkh1NHEzODI?oc=5",
+   "summary": "Fannie Mae Mortgage Rates Forecast for 2027 Norada Real Estate Investments",
+   "published": 1798392328,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798396864,
+   "id": "fad425ca0cb420dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
