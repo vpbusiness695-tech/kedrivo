@@ -1,77 +1,5 @@
 {
  "articles": {
-  "d3367ba505edba30": {
-   "title": "Jacksonville vs Dallas: Both Teams to Score in Every Quarter - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41YXhEYmFpVXo0emo3QmhkNFBMeWFZWFVJcjZmX09nMnVmbU9tTUF2UzVJTFVscWE0SmdIYmNMeUFIRjI4dV8tdmd6YTJRTVRud25Tbm40aHI2clpJMUZMMUx0YkxQc3JrMmpBajN2SDFxanYxaVBz?oc=5",
-   "summary": "Jacksonville vs Dallas: Both Teams to Score in Every Quarter Coinbase",
-   "published": 1798235017,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798235470,
-   "id": "d3367ba505edba30",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b6dea92dc0610e0d": {
-   "title": "Pittsburgh vs Carolina: 3rd Period Spread - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9feGdSQ1RFUDBoQ1ZOaFhLMTd2aWRqblQxdVdkN09lVnFrNlYxZVYxX1Bid093VkRmWVhwT21Zb0ktRHRBR3FHUldnR2ZqQk5NZ2lMd1ZydGhXVzVUcVZEWlhYbk5hWWhtcUVNUWJPUnhBdklfcUNlVW9n?oc=5",
-   "summary": "Pittsburgh vs Carolina: 3rd Period Spread Coinbase",
-   "published": 1798234937,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798235470,
-   "id": "b6dea92dc0610e0d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a171b0b4aad710e4": {
-   "title": "Carolina vs Pittsburgh: 1st Carolina Touchdown - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUTY1a09POVZyN0k2a0JGdjUxQTN2MTlOTDR3amE1M0l3Y00tbjlla0NNcy1sSUhjQVFtQ0lZem1YTXJGZkJlUV8zb211SjVSUlNvVkx3TER0NkVOV3dfMEMybE1EeWxpTHlmeUtzdzRtZEg3amlTWlpqOGEyY2l5dFBqNA?oc=5",
-   "summary": "Carolina vs Pittsburgh: 1st Carolina Touchdown Coinbase",
-   "published": 1798235018,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798235470,
-   "id": "a171b0b4aad710e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "625f928363d3e61e": {
-   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-   "published": 1798235446,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798236108,
-   "id": "625f928363d3e61e",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "c2fb9328f77b3bae": {
    "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
    "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
@@ -181,27 +109,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "b613aad0292780d3": {
-   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNHAzVmZjaDl0SXZMakhvYkFFcnVhUTB2ZUtfTjROTElDTVZuS0ZFQkRyWk83ZmZ3aHBmRmhlS0Q4WVMzUUl6UW9XVmFYam9QUC1KbHRBZTNoSTg5Qnk4MXh4a1U0TXFoaXJHVlpGWEN6N1lZdEplZXRJRGtkNzd3blRJSnVJVUZveW1BU0U4OU9HTVJqamZGbjlKVDQ2d0g3dDVzenFUWnAwR1lJWnNLYkVmdGhMb24yQ0Jyd2RVYkRTcnJaUjN4TU1zTWgyRFZobDZTZW1Tc0tITGs?oc=5",
-   "summary": "Lido operator Launchnodes to exit Ethereum validators following security breach TradingView",
-   "published": 1798235446,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798237825,
-   "id": "b613aad0292780d3",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "c46cd18d5f6d0e84": {
    "title": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target? - CryptoRank",
@@ -33469,7 +33376,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7eb4f1f3aa84f62b": {
    "title": "Dogecoin price on 26 Dec at 1:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -36908,7 +36815,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 7
   },
   "4b9b78130793617b": {
    "title": "Dogecoin price on 26 Dec at 4:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -40427,7 +40334,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5a04da7126a9c904": {
    "title": "ETH price range on Dec 27, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -40623,6 +40530,100 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
+  },
+  "760c08492f1c7acb": {
+   "title": "Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbmI3UEdLYmFvYVVRWE1IOGNjN004eFlxVW52bFpYOEV5dkhOS0gtN0lyYk1ndUx1RXl6R2pSMEhOWUNDSXdtR2JHYzF3a2t1Wi14OGlsZFRHNDBVaU50WU00YUt5YWdtZkFOV3JESGNjaG5VSVk3VmhnRWVaR2RGTlVYS3Q5M2NpWWJuUVFZZDh3MG9SZDQ4N2FnZ2dWelJGVEE?oc=5",
+   "summary": "Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000? CryptoRank",
+   "published": 1798407632,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798408268,
+   "id": "760c08492f1c7acb",
+   "score": 0.537,
+   "words": [
+    "beats"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "433491c28706e111": {
+   "title": "Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLU9ZZjNxbjhBT1lLWW40RGVLczVpazR6S1QyeGpqaUhUYXhsSThwU0hvMUhQOWdtRkJDTS1NaFRoM0F5TWFhTTY4MXpvX1BCRGdhQl9LLVE0TGRlc2w3T2VRT0FXZHJ2RXU4d19TYnFSQk5aZUg1anFDWlotTl9wMndJamxFZHZqUHRyY0NQV09jVmRkM1JZVGMwVTVMal9RdEQ4?oc=5",
+   "summary": "Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? Coinpaper",
+   "published": 1798408175,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798408268,
+   "id": "433491c28706e111",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7a2d0b35c62b5641": {
+   "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RbzFjVm5DbndjTlh1SDYzWWtLUExOSklpUVZPSnY0YjdTVU5peUxQazZOQVFfb0JIdjVTLTVmcFo0V0NPNnJGY3BGX0d3bWk5?oc=5",
+   "summary": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798366500,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798408268,
+   "id": "7a2d0b35c62b5641",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "74e9d6f0f7ab318d": {
+   "title": "Convert 100 ADA (Cardano) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HNEJza3FhNkJtNE9MNnlza0tfSlZwVndaeW12Z2xPaWRwM1luOGNxUndlN1d4RllWM0I0Q0x1Mm1vWW0wSEtUeEh3N0NEZURWWXFTa3pxaDdRcnB3?oc=5",
+   "summary": "Convert 100 ADA (Cardano) to USD (United States Dollar) Bybit",
+   "published": 1798329600,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798408268,
+   "id": "74e9d6f0f7ab318d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c0f6458bc033828": {
+   "title": "Dollar-Yen Stuck in 161 Range as Fed Rate-Hike Bets and Intervention Jitters Pull in Opposite Directions; 170-Yen Scenario Eyed for Next Year - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQQWdMdnIzR2xxelduWnRjU2xkM2xfRHpvUERZaV9vYTdnQ0NlSTFqb1FqY0FWbFBlLWctUEotOVBUUHZiZ09Rczk5SUV0UU1PWmhad2JrZE9VNGdlSko2LXowZjJGbk5iMU1BS2Y5cjhYNWppbmc?oc=5",
+   "summary": "Dollar-Yen Stuck in 161 Range as Fed Rate-Hike Bets and Intervention Jitters Pull in Opposite Directions; 170-Yen Scenario Eyed for Next Year BigGo Finance",
+   "published": 1798327550,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798408268,
+   "id": "0c0f6458bc033828",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
