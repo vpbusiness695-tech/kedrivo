@@ -1,43 +1,5 @@
 {
  "articles": {
-  "378bed741e54bae1": {
-   "title": "Dogecoin landed an ETF and a commodity label in 2026, but investor demand never showed - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tQ3NyamlqZFExcmpaaTJaeW1mM0c4NVNCMFlMMFlUUkwya3dxNXhza2JhWnc5c2Z1dGxQa3l6YjRfempibXVMU1RDcGJ3WUllWC1Obm8zVktZMG1Hc2NUR0RYczl3VEZKTGUwRUtZSEUxWjNEb2JMaTF5MmE2Zw?oc=5",
-   "summary": "Dogecoin landed an ETF and a commodity label in 2026, but investor demand never showed Crypto Briefing",
-   "published": 1798207946,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798208469,
-   "id": "378bed741e54bae1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9dc25f3897c328cb": {
-   "title": "Dogecoin price: 21Shares closes 2x fund TXXD - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEhoMkZwckZxeEs1akg3YWh4LXFGNzdIWTI4anBveWtzcGN3c0lrSmFRXzBLYVhVcTd2VWg1WW1GM25kUngyVy1zN25peGpRSWsyTjFGRXVJTERZNG9Qd3NSM19SeTN0V1Q2bk1aWmtGc0lnSlhJRjJDcWc3V2ZXXzJodFlEWEZnc3c?oc=5",
-   "summary": "Dogecoin price: 21Shares closes 2x fund TXXD CryptoTicker.io",
-   "published": 1798208195,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798208469,
-   "id": "9dc25f3897c328cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2f029d28f47f407f": {
    "title": "What Has Bitcoin Historically Done in the 30 Days After Christmas? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcTRKZV93NG95VXdsR2xXN3pRLURIOGZiRGs4cTQ0YjF1WkRmZWp1NVc0QzBNaHpMb2U2eVdFaVZRZWs0UUF6SVY3QXprQi1ydEcyTnlIUTM5SDFwLXZzeEh6aFI1WWtqT1hFWlg3dTBEWWZIV1hGcmNNN09zN0xlb2ZwNmVTN0JRZ3poeER2dFdILVZVRWhteHpaZ3hsdUd3RjVvSS1rbXBvb3VfOVNhdS1kZHpIY1RLX0tHZF9vc2d2dw?oc=5",
@@ -56,44 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "57cedd74115e8d1d": {
-   "title": "Why Bitcoin’s Strongest Protection May Not Suit Someone With Only $50 of BTC - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOWxvWXk1TTUzUFVrdGhXWENjamRPQ0wtZjNISlp1aS12akduSUkzMFJVVXAxOWJnTFkyY0hiTHEwZHZpNTUwUGxfVy0xckZzazYxOW94NWJPVmFpVFRTdWdnaVAybFhxdmhNM3lya1RLWC01MkNGUEpYYUZ6V1kyU2tYNzBQWW9NVUZJ?oc=5",
-   "summary": "Why Bitcoin’s Strongest Protection May Not Suit Someone With Only $50 of BTC Yahoo Finance",
-   "published": 1798208100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798209088,
-   "id": "57cedd74115e8d1d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1a3db18308d28bcb": {
-   "title": "$Bitcoin (BTC.CC)$ 15-30-1-4 so aligned wow right before its biggest moves needed 4 hour n daily. thats a lot of valid gaps all intertwined at once. you don't see that often. could mean something big coming upon fills 🤔 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uX3BSTExyVEhRWFpmOUNzRi1wYTBTYVZ1RmRvSFR0eTltakpsU3VMTFRZU2d3R3FMTzNkOE03NG0wVnc0QktZTkM1LUQ0SGRsdG5nRlI5a3dvTDRQaU81TWZycXFaTjJ0ejRFOHUxOUExVFEteVdV?oc=5",
-   "summary": "$Bitcoin (BTC.CC)$ 15-30-1-4 so aligned wow right before its biggest moves needed 4 hour n daily. thats a lot of valid gaps all intertwined at once. you don't see that often. could mean something big coming upon fills 🤔 Moomoo",
-   "published": 1798208227,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798209088,
-   "id": "1a3db18308d28bcb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0f8d148545c61bf2": {
    "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
@@ -240,26 +164,6 @@
     "recovery"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "201c4fd72bb068db": {
-   "title": "Major Whale Is Converting Bitcoin Into Ethereum in $337 Million Portfolio Rotation - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uZjRXSTVoLV9QekNQcld1THZ5NUxqRmhiTXJ2QjdkcEdLZ2k4WTAzZjFsbkVCOVZlNkFUcklSTXkxdzNUeEZDT2xZLU9LLVFlcTFjaTV2QlA0Z0FrN0x5eHRJRkI4ZlBMWWk3MmJLLWlrNW1McHFXcnoxLWZ1NUk?oc=5",
-   "summary": "Major Whale Is Converting Bitcoin Into Ethereum in $337 Million Portfolio Rotation Kriptofoni",
-   "published": 1798208220,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798210263,
-   "id": "201c4fd72bb068db",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -496,23 +400,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9a2a88d90c50e524": {
-   "title": "Midas Hyperithm Alpha Price, MALPHA Price, Live Charts, and Marketcap - Coinbase Germany - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZXFKYzVVMUFMMDM4bERkMUJUQ1ZWd0RxUmxvT1pvYTRneF84ZFdUa1NON203ejBuZk9MUHk4Z0NycVZEMDFBWnE4M0hOWDNHb0RtUHp6ZjdmdkYtV3pjVWRxOEZlVmhtRHZLengtMHNnS2FzNWhFQmRrWWRHNjVrTTZER0lXOHBwTFNMblNGSVBsYVN1ZWtnSllCcGh2ckpWdEhrZWNZWldUME9NWXVV?oc=5",
-   "summary": "Midas Hyperithm Alpha Price, MALPHA Price, Live Charts, and Marketcap - Coinbase Germany Coinbase",
-   "published": 1798207886,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798212068,
-   "id": "9a2a88d90c50e524",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "0899a88fd6d22ba4": {
    "title": "Emmer Plans to Reintroduce Bill Excluding Noncustodial Crypto Providers - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45aHNTdVlvakNHeXZIN3NHLTB5RTZXdjFTcDh1bW1qbWxldURVRjdlOVFVejg4SXVLT1pURTgwN0tTMTNVUnptOTFfTE5TbUF6VXZyUjd1bmZndEE?oc=5",
@@ -618,25 +505,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f018edab5ab184f0": {
-   "title": "1 ADA to HYPE - Cardano to Hyperliquid Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYMGtLazR2djg1cG9PR1M5UzdSNUZDamxQZy1vQ1NqSGZmOFVhaC1HZ3VmWTlEd1padDdRUHNwOEpkOC1idzQ3YnZVbm9VUDZDanNaNkc0ZlBUR3M?oc=5",
-   "summary": "1 ADA to HYPE - Cardano to Hyperliquid Live Exchange Rate Bleap",
-   "published": 1798207971,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798212688,
-   "id": "f018edab5ab184f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -840,23 +708,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "be71b2aad9549289": {
-   "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnZZRFNTQkx2THVhTFBiLWprbGNOVGRhbzljVzZEYmZ6Q1NHMjBtemF2d1hsaWt2emY5MUNyNlNXTF8zMXVxQkMxQ0taaUhScW5XNkptb0lQaUlyU0lfcXZzUDJBWEVUQVdMdEkxOHdmUTBadEg5ZFdpX1praEhfUGJvWE1vZC1VM0pPN29BM01LZGZrMEE3UVdpMHBrV1ZIVGc?oc=5",
-   "summary": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. Yahoo Finance",
-   "published": 1798208402,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798213886,
-   "id": "be71b2aad9549289",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "fdb44a8d35d80570": {
    "title": "Forget Nvidia: 5 chip equipment stocks could face bigger risk from new China chip bill - moneywise.com",
@@ -1525,23 +1376,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "f55adfb2ee47a483": {
-   "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOSXdacTdtbnhUd25mblNxMFAxNjRHT2tyZlNmLVB1eFhpS3N0WmhTS2lXT3lXUlJBYTNMU05zaEpxRENaVjFWdTRZaG9hZDZKYmhXdlJiUkVtM3J6WEk3TjduZGZBQmx5Wk9zUmZxdjZpR2VRQlNYRU9nMktqTjRJdGRMbjBScEZ0amxaeWZZcTI5LVlRNDE2bDlDRVNQcEFZemZSZkdMcHhoX1V6bUNaUjNxTlBNbUVXSGtnRTJWVzNPNlBxZ3hWenZnOHc3QTBNbWJPTzNnNXZRSU1vU3k4YXhoWTg4NjU0Vl96eWJ0SXRiY29MaWVGbmdrRmpBUUJqd0ZTTFFlWEttZnU3anRnb1dqcEJOLWJtRDNkckFZZUZzZG5wVy1lX2dUc2FtbnZPYkttbmlWQ2U?oc=5",
-   "summary": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. The Globe and Mail",
-   "published": 1798208445,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798216868,
-   "id": "f55adfb2ee47a483",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "8f71a54224e907ba": {
    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in - TradingView",
@@ -4821,25 +4655,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "73dadb8184ba1b87": {
-   "title": "Solana 2099 (2099) Price History & Historical Data - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4eTZlOXJQSlpFMHlWdi0tNXZyaHhHWG1udllYTUc3TnhMT1BKWUxVaEFSLW5rd2NUUEtZMk5YQ19ZWEl3MG8wX2pMTDJtNHp0Zmp1RzhLYzFic0pPX256bGMydUs3Mndz?oc=5",
-   "summary": "Solana 2099 (2099) Price History & Historical Data CoinCodex",
-   "published": 1798208037,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798236108,
-   "id": "73dadb8184ba1b87",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7514a51889b0f3ec": {
    "title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOWNmc01TbGhxaGJkS2RCVmpXRkJ5WEpCSmxpUjRqeld4ZDRURXQ4aFZMbjNHMldIcTNFSHZVODJfTUYtT3ZVbExtcXp2MkRfTWxpYlA0VXJ5ODRDTFh4cEt3MzM4MlAxZXQ1UUF2TWd2ZDQ1TVdHTXFjR1ZWOVBFRUlYMWM0QjlIeHk4eWg2d0w0NklabGloV2lQZXR0SjBqbVpCb3kxRlBwSGhWVXVFNnVwNmN5SFk4VjRPX3RUZ1NObDh0Mk1FMlNTQW5aSkVTdjVBOW90OVpLU1d6aFE?oc=5",
@@ -5213,23 +5028,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1b42246f68ba7367": {
-   "title": "Dow Crosses 50,000 as Wall Street Shrugs Off Inflation and Fed Rate Fears - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmU1V21JNG05S2kzNVJZcFFEUnAyTFRRYzlqNm4zRkhHMTZNZHpnbUNQZWdBaU5OY3Jwdnp3QV9NVGcwc0thM3pVcENKVWgzWnk1N2NaRHhxZk1icFJDc21RNnl0aVkxT2Q0VG1ENlNiU3l4Qk1rM25IZE5hY3EwRU9CMjhMaFFXYkdDT29zRktpWC15aFpIbkFyc3k0aXVtU25Ca3hIeWctaGdvY1IySm1RWmh6WlQt?oc=5",
-   "summary": "Dow Crosses 50,000 as Wall Street Shrugs Off Inflation and Fed Rate Fears Investing.com",
-   "published": 1798207969,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798238483,
-   "id": "1b42246f68ba7367",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -11774,25 +11572,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2be1cf4643044cf2": {
-   "title": "Trump Family’s Crypto Bank Plan: UAE Investors Give Up 49% Stake in Holding Company - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOXJwVkpMQ0tHVG9RWmM5dXJYTF9ueUNaWHpyREpvOXllcjhhQUZxZWJ5NVN2RG14RXZaYU5rOS1vZmF0c2dQSXhCd1RJTE0yaFZhTlVhbUNBd0dGemVweHVvVW1aVWJ3QmdGS2RrS09LU2t6MHViWkhsbTYwZ3h4a1ZrOFBmTzVPNnZwbVczWkQ2RS1sTHZ2QmVySmw2SlV3QjgtWmw2WmozRG4zTV9YV2dVZFpuMml6RXVj?oc=5",
-   "summary": "Trump Family’s Crypto Bank Plan: UAE Investors Give Up 49% Stake in Holding Company Koin Bülteni",
-   "published": 1798208328,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798278664,
-   "id": "2be1cf4643044cf2",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5fa014cac9e55228": {
    "title": "Nvidia stock was once the tech world's darling. Now it might do something it has never done. - Mashable",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YbXZBZ1k4SVZ1TGw5VzF1RW56djY3aWlyY3RiNGlSWHZkMno5OXU4N1I4RmJFRlY0c0xweTdQLUxYTThCSndGeDljejEzQ3oxUEpxd1pB?oc=5",
@@ -14689,23 +14468,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2051bb8f73f2bc0a": {
-   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ekJ6UlFKU2poaFhIS1oyakluWndNWG5jRS1WTGJQakJONXR0eUIwMmlzTFNmWFVjdW5JSzZiMFpMLVVtSzBHQ0VQUnR1WXRIcmtGdWtn?oc=5",
-   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798208280,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798288738,
-   "id": "2051bb8f73f2bc0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "e48051ff861a5ed8": {
    "title": "Convert 1 GBP (GBP) to BNB (Binance Coin) - Bybit",
@@ -28966,7 +28728,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "efd90894fc528bbe": {
    "title": "ECB's Three Rate Hikes Still Can't Beat the \"AI Dollar\" as Euro Falls Nearly 9% for the Year, a Step Away From Parity - BigGo Finance",
@@ -29711,7 +29473,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e34137b26580adca": {
    "title": "Anthropic’s Biology Catalog Flags Patent Applications",
@@ -32431,7 +32193,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5e0d166e08f8877e": {
    "title": "Litecoin price on 26 Dec at 4:30 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -35542,7 +35304,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "e0664890804e0438": {
    "title": "1 HYPE to FCR - Hyperliquid to Federal Crypto Reserve Live Exchange Rate - Bleap",
@@ -35561,7 +35323,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "f969db745b0e0d93": {
    "title": "1 TRX to FCR - Tron to Federal Crypto Reserve Live Exchange Rate - Bleap",
@@ -35580,7 +35342,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "802bf9ca7f0d4a02": {
    "title": "1 FCR to U - Federal Crypto Reserve to United Stables Live Exchange Rate - Bleap",
@@ -35637,7 +35399,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "ce4ee6427e142016": {
    "title": "1 FCR to PIEVERSE - Federal Crypto Reserve to Pieverse Token Live Exchange Rate - Bleap",
@@ -35656,7 +35418,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "9c7424a7a6a25f94": {
    "title": "1 AWETH to FCR - Aave v3 WETH to Federal Crypto Reserve Live Exchange Rate - Bleap",
@@ -35713,7 +35475,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "3a655fe8aa87b466": {
    "title": "XRP price at Dec 27, 2026 at 7am EST Crypto Prediction Market - Robinhood",
@@ -35920,7 +35682,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "5d94a1d8d84e9be4": {
    "title": "1 FCR to PAXG - Federal Crypto Reserve to PAX Gold Live Exchange Rate - Bleap",
@@ -36442,7 +36204,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e18aa872bddcfbbf": {
    "title": "Dogecoin price on 27 Dec at 12:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -37560,7 +37322,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 2
   },
   "fe22ef4751f1860a": {
    "title": "1 FCR to HBAR - Federal Crypto Reserve to Hedera Live Exchange Rate - Bleap",
@@ -37735,7 +37497,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 2
   },
   "c5d6599f50195ddb": {
    "title": "Convert 100 LTC (Litecoin) to PLN (Poland Złoty) - Bybit",
@@ -38174,7 +37936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "314f49f1a5f0c6e1": {
    "title": "1 FCR to U - Federal Crypto Reserve to United Stables Live Exchange Rate - Bleap",
@@ -38231,7 +37993,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 9
   },
   "d277320f574b301b": {
    "title": "XRP price at Dec 27, 2026 at 9am EST Crypto Prediction Market - Robinhood",
@@ -38525,7 +38287,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b813b9841c28482a": {
    "title": "Hyperliquid (HYPE) Whale Unstakes $35.43 Million as Profit Reaches $7.54 Million - Kriptofoni",
@@ -39212,7 +38974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dc7fcf40f7d37251": {
    "title": "Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto - Benzinga",
@@ -39405,6 +39167,209 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "437d1477ae41cd14": {
+   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+   "published": 1798380900,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798381269,
+   "id": "437d1477ae41cd14",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aaf9830c2c91fdac": {
+   "title": "Grayscale Bitcoin ETFs closed over 2% above NAV on Christmas Eve, but timing could explain most of it - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjV1d1JPQmMtX29ocEtGUXhyaEpyRnFXNjJtWTFaUnJSRkVDZmRlS2V5by1vMDVfVmtIS2E0aFFoMThjQWxDMzRFOElDcVZZNmZvTXVxRDBMeGlzRU5tNzNLOGptcXZ2Vk03dWdQTU1WQlA2MF9WLU5nTGlvallpMW9jS0JGLTJiQnotM2FEYm9ETjBKaVk5eTZVYzNwd2o3LUQ4TnVwSzM5UWs?oc=5",
+   "summary": "Grayscale Bitcoin ETFs closed over 2% above NAV on Christmas Eve, but timing could explain most of it PrimeXBT",
+   "published": 1798380136,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798381269,
+   "id": "aaf9830c2c91fdac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f274aec52ee56d5": {
+   "title": "Bitcoin Miners Collected 912 BTC in Fees by Mid-November, vs 1,720 in All of 2025 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM29QVmtZS2VHeTVLelNuWEg2STJrdnBvUlBRaEJoOHd0VFFCYVd6WEM4TmhFODFfdHBJNEJFWWZ4bjdjb0FhQ3h6MXlHVkgzbWNfeENLV3FyZDdXVTJHZFNOVS1VZ3NtVFpGN2QtSUNOTWRHLXQxV08ySXpGb2hhMmlNUjdoWXNOa3p1bS1qRVlLNEZsMUU4UlJqTmxUZzRZUmNpQjJaQnRVZw?oc=5",
+   "summary": "Bitcoin Miners Collected 912 BTC in Fees by Mid-November, vs 1,720 in All of 2025 PrimeXBT",
+   "published": 1798380136,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798381269,
+   "id": "8f274aec52ee56d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f26221873b6d64b": {
+   "title": "1 NEAR to FCR - NEAR to Federal Crypto Reserve Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tWXF4X2VXcmF4WEZTVUNXTEdUOEdtUDREX3RCMXVjZ09YVmJ2SmFSQTlHY0NZMEF1clk1dDRrOWtQRGFyTnR4dHg1OU9ENURWQ1JkU2NBbTc4clBkbkxkSjNVQThyUlcwaUV1MGVkaDY?oc=5",
+   "summary": "1 NEAR to FCR - NEAR to Federal Crypto Reserve Live Exchange Rate Bleap",
+   "published": 1798371990,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798381269,
+   "id": "7f26221873b6d64b",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "f324c39d17f513a3": {
+   "title": "David Schwartz’s XRP Ledger hub now handles 32,000 peer messages per second - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWVRWFdITGJtSUpldFU0OFBIcGxxTG5WNkIwZlFxbkZNSkJoV2RCWnJlbVh6VGZQeWo3NkJjUHlERFJDaFNQUjFWVXdnRnEweUZtWnE3dUE3RzBhNTZ3dm9NTHNPLU80QnVCZUZwMFNaLWtWNE91dE1oaS1mbERLUWprQlVaaklnU1RTZHpidXVlUkFlQ2RZVEh0QkhMbDlxQXc?oc=5",
+   "summary": "David Schwartz’s XRP Ledger hub now handles 32,000 peer messages per second PrimeXBT",
+   "published": 1798380137,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798381269,
+   "id": "f324c39d17f513a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a414907fe9f4ffc6": {
+   "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BVjBSOHFkX2ZHX0ZFTFNtdW4zZmhsT3lDYWVoQkwtcm41NjU3RUV2VnM3cEhaNEt4ZVBLejdvUHpMRUFFeU1ENHNfME52VjhzQVdzMFcxdw?oc=5",
+   "summary": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798307820,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798381269,
+   "id": "a414907fe9f4ffc6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "224514fa80e8578d": {
+   "title": "Dogecoin would need to rise about 1,951% to rea... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBycnVXT05DQUY1TVFURXplekFhaTVjSExIdDk5ZWY1NHFQc19FSFBzMm9xb1BDQ3RXY1VkclBpMElESXMwQWpzcXJ0STBzMUl1bGxWMVdUUE55azAta3puN0J1dEl3N0JDd0swNDI3aEZnMThhc2hVVg?oc=5",
+   "summary": "Dogecoin would need to rise about 1,951% to rea... Pluang",
+   "published": 1798379844,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798381269,
+   "id": "224514fa80e8578d",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd36480c9b1cc7e7": {
+   "title": "Cardano’s proposed 7% staking margin could cut one pool’s fees and raise another’s - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOGQyQkJqUnFmVmloa2YxdVM1RHhDcFY1V3pPTWdrYUZiZENkZlJLRXk5ZGdXelNYV000YmxVZVdNeWt6aUhUXzNOMjJBbTNfempNTEZmRXJoUjZ3aWJiVlBuQjdSdlVEQUhtbFlGZ0o2WWxta0hpQzZHWDBCMWpVRWxlN3NvSDlpamFiMGFUZWdHZzNLRFF0VER0ZFJyeEdXWFkzVGR3?oc=5",
+   "summary": "Cardano’s proposed 7% staking margin could cut one pool’s fees and raise another’s CryptoSlate",
+   "published": 1798380282,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798381269,
+   "id": "dd36480c9b1cc7e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dabb65cb9c794301": {
+   "title": "Chainlink says LINK reached more institutions this year through ETFs, brokerages and futures - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94dFBZcHcxajhIUFNRSGJmTlpmcEJOMUR5RFZNNWt5dkdHQ0FFNmI0UklVX09xWlZyOWQtdkpYdmlCakJZSTdrRkl5SmhlOEVJUGQ5RWtwSVk4TWxSajFTQ3BMLWFYRldlN2tJMjRBSXh1RWplMzU2bkx1WHp4QQ?oc=5",
+   "summary": "Chainlink says LINK reached more institutions this year through ETFs, brokerages and futures Crypto Briefing",
+   "published": 1798380265,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798381269,
+   "id": "dabb65cb9c794301",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "858f33e48b9602f3": {
+   "title": "2026 was a brutal year for crypto. 2027 is going to be even worse. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTBWVXNMNUlTV05mbjRRMmI3dENETG5TMWUtQnBvRXBpcW5jVHpnajdfN05mNEJxdHowUU5YRGNQZkp0YmIyak1FQmx0djlraFVjQnh6d1U4THdrWU5SbXJzMno3dGZiMV85a2N4SkJQdmdWZDc5VUFfUlNtekJvR05SR2lTWHYtLW0zSFZlcG8tYzBhQ2Y2Vkx3?oc=5",
+   "summary": "2026 was a brutal year for crypto. 2027 is going to be even worse. Yahoo Finance",
+   "published": 1798369200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798381269,
+   "id": "858f33e48b9602f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7df54932fc7a1efc": {
+   "title": "Wall Street Says Nvidia Will Be Worth $5.1 Trillion by the End of 2027. Here’s Why That Prediction Could Be Too Low. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaUN1dVNoUmlqb0JmTDA2TFIzalUzaXE3bEM4b0tMRmw2VzhCTFR5UUdQWXBCSEsyaVdha29YNnd0Zm1PaXdrQ29FRkhTVTRNRk5OS19rcW82OEQ5R0NVc0ZacklELVRyNVFQaElhWEV1bFJVa1FxN2czSEJZbXZ0S1dlcENLcHVvcWhlN1FmX1hIMWNIVzhnbWhrSi1zWEFkcEZ3RFp6ZG1FQjBvOG1OUzc0bklPMjhzcVE?oc=5",
+   "summary": "Wall Street Says Nvidia Will Be Worth $5.1 Trillion by the End of 2027. Here’s Why That Prediction Could Be Too Low. The Motley Fool",
+   "published": 1798380661,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798381269,
+   "id": "7df54932fc7a1efc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
