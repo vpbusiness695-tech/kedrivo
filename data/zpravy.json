@@ -1,45 +1,5 @@
 {
  "articles": {
-  "fd37ef8264d72b76": {
-   "title": "Where does Ripple’s billion XRP go after every monthly unlock? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2hwMUduMWtRZTJSVmhmX2tlaEZhVHNySkhYOElKV3k1UWpXdEkxMHhoNXdZRTRkT3ZEc1ZwTktxWmtYaWVTSmpXcVVRc1ltQzIza1kzbi04ajFUd0dnTnQzQk54cXZXLW9hUmdnT1J1T1hQY3cybDc1eTFiaUdMSXJiRG9uR0My?oc=5",
-   "summary": "Where does Ripple’s billion XRP go after every monthly unlock? Crypto News",
-   "published": 1798192395,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798192890,
-   "id": "fd37ef8264d72b76",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8d853c2d9643e0e1": {
-   "title": "Cardano Seeks Vote on Governance Rule Changes Ahead of Dijkstra Upgrade - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VOE11TnRkaGpBSXoyNXNzSzNBSTBBcmZCTUdQSGwwSXVmLV9WNUpvNlAwNmxaTVUtYjg5YjZBdjllZDl0TU5TdGR0cU5iQkxlR1QwQg?oc=5",
-   "summary": "Cardano Seeks Vote on Governance Rule Changes Ahead of Dijkstra Upgrade bloomingbit",
-   "published": 1798192314,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798192890,
-   "id": "8d853c2d9643e0e1",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5316df165f4bf0ff": {
    "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
    "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
@@ -115,25 +75,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 42
-  },
-  "2d9d0cef290ffccb": {
-   "title": "Cardano Price Prediction: Can ADA Clear $0.1400 After Node 12.0.0? - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQTgzam9ydnZCLXJsbDVoazZ6aTMxbHpMcUNqdVJUUFNOTV9tYXJCLW9WOVdTclFza3VzNzQyMnhSakRvcnROeDlpLXpYdktrZ2I1SEY0TXdMckVXcG5TTVM5ZXdpemVIQ0tqWHVMWUZTd215aC1pU1I4amZLdlNvVHBBRlBjN0VDcjEyU1hscF9xZw?oc=5",
-   "summary": "Cardano Price Prediction: Can ADA Clear $0.1400 After Node 12.0.0? Coin Edition",
-   "published": 1798192800,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798193485,
-   "id": "2d9d0cef290ffccb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "17c2409e9253d295": {
    "title": "Christmas Rally Hands Bitcoin Back Its $50,000 - www.trendingtopics.eu",
@@ -556,23 +497,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "3f119a121f9c76ce": {
-   "title": "Canada’s housing market under pressure from interest rate hikes in 2027 - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUZGM3BucEduU25yeDVOUWR3QlY3MEdrcmJrTmgxMTFUMlYwYk42NVRzbGhqODN6R0Q1bkwtcjRZN0d6WTRRS1liNWZwajNnMzZtTENpT3hJd2JVUTZwc2hVUkwzeTVzNXB5Q04xeUU3a1g0VlpzUm9vUjQ5cldjQVJrVWc5M3NBc2pwaFVPWGJ5N1hSbmRUSWdaN2lOV0HSAaQBQVVfeXFMUGxuTVBoQUpKajdUenZHV1phOUF6TWhNdHZzZ2kwTnZSMUJMZ2FrZXRkUGVpX2d0S2VlSGMwdVF5NGl3SmZtTFVyMnFjWE5KMTdRN3NwOVZNMzBOazZKd3d6cVdVOGg5ZkdxVlpYLVlPMkxKYnJjUkxkbVdsaFJJRGk0S0diNFlYRGRqNDFJczJhXy1QNGUyTjBhNlgyZ015YzFsX1k?oc=5",
-   "summary": "Canada’s housing market under pressure from interest rate hikes in 2027 Forex Factory",
-   "published": 1798192320,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798196492,
-   "id": "3f119a121f9c76ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "392b7045dbb33f24": {
    "title": "Will Bitcoin Recover in 2027? The Answer Rests on Post-Quantum Fix - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUNUVWN0TlV6M0M3QzFwNnhzWnZsS2tqeHlyX3U2cmxuSXQwRjNhZnhDWEI4TnV4X3Y5RVI5bkpycVRZdHNJcXF6dWlWNG1NeEZSTUhPaEEtRHlyS0JxV0hoSXl1SEtLQkMwR09nZDN6aENRa0l1Yk90ZHdiRUhEY3luTUpsdzQ?oc=5",
@@ -857,27 +781,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "66d137a67a027b22": {
-   "title": "Cardano Proposes Constitutional Amendments for Dijkstra Upgrade with 15 New Parameters - KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRk1mM25fTTB4TF9taVBiWURhc09lTTNqMjk4WHZOQ1RYU1Rqa1pMMmNDOUNuelh0SF84Y2tTaGxXa3VfdWRBQ0JzcFVqYml2ZjQtN1ozNURZamZYME1mWG9sM0VXanZiN25LOFgtSk5SYjJueUtnNmFUNjZGMzFzakk4RVZiWVVqU21nT0xHVUlGWVpqR2dYc05NNUpCX3BDOTNWX0tsNk85Sk96Ni1pVFF3V1diU0s3ZlZpNA?oc=5",
-   "summary": "Cardano Proposes Constitutional Amendments for Dijkstra Upgrade with 15 New Parameters KuCoin",
-   "published": 1798192833,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798198304,
-   "id": "66d137a67a027b22",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4e4288a54c3e5156": {
    "title": "Nvidia Stock Outlook Into 2027: Can NVDA Earnings Beat AI Doubts? - NewsBreak: Local News & Alerts",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSllOc2QtRlMtVF9vdWpyVXJSRWJkLTF6RjROUm8xVmhNUFNLUkFjQmFhVTZaR1pESkc4SU91enVRUmJ3VHUxQVZsallhdVdtOW15XzBkLVZrdkVaeVA0SjJLWF84UVJSV0lzXzNfSm80RWM1dHJaX3BJNlNyUE1SSWVMdkdZdS1SMVc2eG1COWhGVEE2SE5SNEs1U1o5NnZYS2tmRUNiMHlyR0lUMkp5R1QtaEg0T3lPTEd0cEFSX3EyZw?oc=5",
@@ -1150,25 +1053,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
-  },
-  "1736775d1ef6725a": {
-   "title": "$Bitcoin (BTC.CC)$ - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOWVRhcFhMRk1aWUNJcEVEU1Y1MU10N2JEWW9XVXFieXJXQm5oYU1yRzFrU2Z2Wmh3blpNREZPS1V6eG5RanFLaDVKelUyaW8yU0x0NjdBOEtRSU9vZUZfWTd4RDVoWE9rNjRQU0JVMUVNNnZteDVQU2swa3FUdTZhSGIyR1VFZlNRazByMEVfcW5kblZQMVFDOTNsbDdYR1U3Y0ZjU0dRUUpjZlFhUjlSSTUyc08wd2JUbTRNbTlaa29EVlNvLXNIOV9RcUQ3MXYwTzExbDFic1NuMEJTa1Nta2NySjJaeVN5bkJoalZxdUxvSFVxV0VKWmtmRFg1cTJFZlVDbE0tOFpqOXp3YTdYaVd1UUhZQnJfMjhPOHJvemxTQUgxdG5iZnd5YUFjUW5UUFB2VG1hSnpXYmFONlRXcW1taElZbXF4WkVSTjVZN3ctajFNWExPeg?oc=5",
-   "summary": "$Bitcoin (BTC.CC)$ Moomoo",
-   "published": 1798192888,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798200668,
-   "id": "1736775d1ef6725a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "3826f6b2eae924ea": {
    "title": "Key facts: Bitcoin Strategy bought 1,500 BTC; Sberbank trades; Gemini moved 99.87% - TradingView",
@@ -9858,26 +9742,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "180c35d762f6be3f": {
-   "title": "US Inflation Surprise Keeps Federal Reserve Rate Hike Expectations in Focus for 2027 - kalkine.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVJBZFRGeVFuVjd1MWhyU0x2dS1FNHdGalpKdHQyUGc3d0YyamtsSHZzSU0wUnBNTTdocmd4WEtDNUE0bUF0TS1CT1RjcDFueTFnbnQ4VHI4cFAyektteHRoSVkyS2t0NS1ZZGNLdXlzbjBvenJIY0FtVTBnUGE1ZEdudkFFWlNUcm5zaF9wWElrWGFjbFFFU0syTlR3T0dWTzRJYUQ4QXdGc3ZwUmdpN1N2SVpfUnhJemx5dC1YX29Kdw?oc=5",
-   "summary": "US Inflation Surprise Keeps Federal Reserve Rate Hike Expectations in Focus for 2027 kalkine.co.uk",
-   "published": 1798192800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798235470,
-   "id": "180c35d762f6be3f",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "625f928363d3e61e": {
    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11748,23 +11612,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f152bd8d195b85ba": {
-   "title": "Trump Says The Biggest Problem America Faces Isn’t China — It’s The Fed - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMzBzclB4VDY2dl8zZmVZRTUwT3pvTHRCWkVUSXg3QXFhWDhoSVVPeGV0aFlPeHlNbTkxTEZ0dUpKSHFfODA1cjJnUjVxaHRHZWFhR3VrY1pnalA4MkY3a1ItdElPdDU1X1MyMUo4ZDRFTTVGbDBad0d1dlhmZmRhZFRvUTdXOU5ELTZObEp4R3BnQldMMzh5cGxvYlAxSUhMbHBzR1hIUC1pdG1Nd19YeTdZeGR2T0FWR0dDNzVSQQ?oc=5",
-   "summary": "Trump Says The Biggest Problem America Faces Isn’t China — It’s The Fed Stocktwits",
-   "published": 1798192435,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798249863,
-   "id": "f152bd8d195b85ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -15726,25 +15573,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 50
-  },
-  "b72d50ad07b061a8": {
-   "title": "BNB price today, BNB to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IMjVMdjNhNHBEWFVBQ2cxbjY1NGdVeUlhdW1mNXk2ZXlzSk9fc1lIencwMGJxYUJaNEsxOWE2TFByUHhqclFWNWxNc2g5bUZkRGRR?oc=5",
-   "summary": "BNB price today, BNB to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1798192313,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798272092,
-   "id": "b72d50ad07b061a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "c1350e694781969d": {
    "title": "Cardano price Today at 4:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -19833,7 +19661,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "82205dbf49b7aea6": {
    "title": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - The Motley Fool",
@@ -29886,7 +29714,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5cc063680cca6284": {
    "title": "Ethereum’s Teku v26.12.1 Goes Live - Cryptonews.net",
@@ -35669,7 +35497,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3559ebbb93b7e98c": {
    "title": "Nvidia Lost a Notch on Its Credit Rating and Faces New China Limits. Why NVDA Stock Investors Shouldn’t Ignore Either - Yahoo Finance",
@@ -35866,7 +35694,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "64a7ccb92e2104a6": {
    "title": "币安人生 price today, 币安人生 to USD live price, marketcap and chart - CoinMarketCap",
@@ -35883,7 +35711,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "da801189632943ed": {
    "title": "Dogecoin price on Dec 27, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -37068,7 +36896,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "71e4b2a461d815a0": {
    "title": "Dogecoin price: Open proposal targets failed-branch validation - AD HOC NEWS",
@@ -37676,7 +37504,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "306d76543e97a8cf": {
    "title": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net",
@@ -38493,7 +38321,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5e0d166e08f8877e": {
    "title": "Litecoin price on 26 Dec at 4:30 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -38870,7 +38698,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "a2ed77cf104c332b": {
    "title": "SEC Rescinds Reg NMS Rules 611 and 610(e): What It Means for Your Brokerage Account - Tokenist",
@@ -39307,7 +39135,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5dca73b9eefd6297": {
    "title": "1 QNT to FCR - Quant to Federal Crypto Reserve Live Exchange Rate - Bleap",
@@ -39326,7 +39154,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a573e90aff057e15": {
    "title": "Solana price Today at 1:40 am ET Prediction & Odds - Solana - OG Prediction Markets",
@@ -39436,7 +39264,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0096af82a8f24ad8": {
    "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Motley Fool",
@@ -39510,7 +39338,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "980949cc14c60a88": {
    "title": "Starknet Opens Poll on Proposed Layer 1 Security Design - The Defiant",
@@ -39548,7 +39376,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9103a28d9def718b": {
    "title": "🐕 DOGECOIN (DOGE): Market Interest and Community Momentum - Bybit",
@@ -39757,7 +39585,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "aebe7d50803e2f72": {
    "title": "XRP Stalls at $0.80 as Binance Longs Pile In and Momentum Refuses to Confirm - BigGo Finance",
@@ -39795,7 +39623,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "176b67be7f6ca71c": {
    "title": "4 altcoins to buy under $1 for start of 2027 - Cryptonews.net",
@@ -39925,7 +39753,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "7f7bb81614653022": {
    "title": "Ethereum price Today at 3:15 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -40451,6 +40279,135 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f3e63882628d01ab": {
+   "title": "ETH price range on Dec 27, 2026 at 5am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSGhPaGJYTmZJLTNlcHZsSkdZVHlHTTM1cERpY1pzOGJYcmYtQ3hobVlScElldWFnS1J0eDFoSDV1VTMwUkZvUEIxZ3hYT1Z6M0hoWS1iNW9Ob2xSeGViX3ZiTkJCOFlhcy1pclJ0VllQUDR0dHdhUmJuNGNLOFBlMUtOZDVSNURjSXpDcjRzYVFPV2huVUhVOXRuSGRKTEZ3M2VLY0F2VDdEY2RlVGR6QjVmN0NmUQ?oc=5",
+   "summary": "ETH price range on Dec 27, 2026 at 5am EST Prediction Market Robinhood",
+   "published": 1798362259,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798365697,
+   "id": "f3e63882628d01ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "476d39cc7c6be230": {
+   "title": "Solana co-founder predicts no Fed pivot in 2027, maintains $1 trillion stablecoin forecast - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ITWFzaURDY0cwb01oT2dJTHIxSGJ0YUo3aC1IUmZCbXZhUXU3M2U4NWZ4NURKY0FmS3Z5UXRvbS1QQklrMXF2T29OajdvUXJqUlgxY1JFN1c2ZEhnSWpWeW1kV1MzY2Frb2J5R1llZnZzWjFYc09tRGJkYkZuZw?oc=5",
+   "summary": "Solana co-founder predicts no Fed pivot in 2027, maintains $1 trillion stablecoin forecast Crypto News",
+   "published": 1798364872,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798365697,
+   "id": "476d39cc7c6be230",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c9865fb5c9b7243": {
+   "title": "1 FCR to BNB - Federal Crypto Reserve to Binance Coin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxcmNORHk4M0diWjhjenVMU3dzSk5OaUtLa0hReUdQaGs2eS10X3czQ3J6SFdZcWpNU3JhVzVBR2p2OWQ1QTdBV2dMR1NpZVk2NkhtT3lDWEpNTHB2WFlwSTFLWGZaUkI5dlR2V09qOA?oc=5",
+   "summary": "1 FCR to BNB - Federal Crypto Reserve to Binance Coin Live Exchange Rate Bleap",
+   "published": 1798363111,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798365697,
+   "id": "5c9865fb5c9b7243",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "655e23aed57a806b": {
+   "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PS1JpbVlGVGpLOG83VHg0MnBBU00wWnJXWjFKRmtTMFlTaHNTZFY3bGFZZVA5OV9kLWZUamltSHZoal9JSzVPLVA1aHhFV3BOOWFybXFsZjc?oc=5",
+   "summary": "NeoSoul price today, DNA to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1798360818,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798365697,
+   "id": "655e23aed57a806b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4455f1bf300542b0": {
+   "title": "o1.exchange Price (O/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Ba1JLdGw4T2FPT0NlU2lhVWhyVXlqVWg0b1paU0ZvMDhYRHZTZUdqeElMSlFNQVd1ZEJwdzA2N0tBQUVEd25FLUJILVBkWnR0bHFRcmk5SQ?oc=5",
+   "summary": "o1.exchange Price (O/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798312320,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798365697,
+   "id": "4455f1bf300542b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4e270307970dbfab": {
+   "title": "The Fed is expected to continue raising interest rates in 2027 - SteelRadar",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm5HdTd3blpqTGFsMmFYdm13bUZTdTF6ZEZVTkM3UnUwUlBUVlZNSlRRWkI0YU9HdlJDREZEbUQwb2laZzZGekQ3Ni1BQzBDc2xWY1oxdVRBZXZQWnZncWY1d0RjY3d0VVctMFlEUFFidDJURVBQTm1EbF9Hbl8tTVdQN0Q3WTRxYnFseS10QjFvR1FvVzNjNXpRQUhES1Yy?oc=5",
+   "summary": "The Fed is expected to continue raising interest rates in 2027 SteelRadar",
+   "published": 1798358704,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798365697,
+   "id": "4e270307970dbfab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ff2f486ba088b45c": {
+   "title": "Dollar heads for a 7.9% annual gain on Fed rate outlook as yuan rises after trade truce - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWVBvYllibS1pQXVTNGZvOWFiVjlOWmpBaURRSHd5cnN4Rng1elQyM28zMXZTUWtrYmlVRnpFZGdzQjFoT1RHOExwYVlMVHBIMWJjRmRXcUltNEVFNHNmRGdrMkRSNUo0OTZZZFlBMVNZenVremJSTVI0SmJ4Q185aEVXQVNKckNGTURGVk5HV0J5RUlnN2IyakRZV0hSMW9ERkdmVERKQnNxeWxVUWwwSE1UQnlzb0g3ckpxSkphd2FMd0U?oc=5",
+   "summary": "Dollar heads for a 7.9% annual gain on Fed rate outlook as yuan rises after trade truce JournalArta",
+   "published": 1798364883,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798365697,
+   "id": "ff2f486ba088b45c",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
