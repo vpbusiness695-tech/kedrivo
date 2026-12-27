@@ -1,45 +1,5 @@
 {
  "articles": {
-  "7ebf06c94d8ceda1": {
-   "title": "Bitcoin Price Reclaims $50K on Christmas Day After $10.83B Options Expiry: More Recovery? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zQlk3Z2xrWVN3eWdIX1BUaU8tSEU3dDBXbGY3NV80bkNYSlNNaVoxcUlqZUNqd2N1RWZFSmk5anRBZXk4WTJkd1Jqb1NTamZNdHE0VGpWcWY?oc=5",
-   "summary": "Bitcoin Price Reclaims $50K on Christmas Day After $10.83B Options Expiry: More Recovery? Cryptonews.net",
-   "published": 1798220063,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798220464,
-   "id": "7ebf06c94d8ceda1",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c0468b8a836e1177": {
-   "title": "Ripple can withdraw 1 billion XRP from escrow o... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85aXVxMnBPc0R6QW01cnZkcXJnV0hWNHdCVEdPOW80Z1ZNWXpKQnN4SEtyczV4OTctZDV2Y2VTVk82c1EyRDh2OGI1UkEtb1BtcS1iZlNFNVFOd1BkWFdlUG93MHNTRnJLZEdMWk9IWnVjY0Y5YUpVeEhXVHU?oc=5",
-   "summary": "Ripple can withdraw 1 billion XRP from escrow o... Pluang",
-   "published": 1798220215,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798220464,
-   "id": "c0468b8a836e1177",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4ed3238d85f6ebc2": {
    "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbXJab2lhQzFQNkZDRjRiUVdjR2RDQnA2RVRtV3hIYmUzUzhDNDNPREZBUXJmS1h4UHFlbThITks3Uk10ZkdaR1JtMWFwTFJ4UGdHQXlSVEdIS2dJbEViMTN2UEpEdkR1WVFwTHpHMjJVX2hHaFd6eS1nMWJkT3NuVmhtOWpqQTVkODB0OF9OOWt6RmRFSnJXd1VxWV9PZVpDa0Jnc2lvUG5SR1V4emg2V20tVEMtYzI1YlRmT2Zn?oc=5",
@@ -60,25 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "aca281d8288f2e82": {
-   "title": "Dogecoin price: Open Core proposal targets ActivateBestChain race - AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdVg2Vm51SDBPdFJYNVdyZ2g5TDBEZExTQkZlekF5UXdQMlNySnZZd0pfMHY5UV9EYUI4dUJ0bUVva2l5a3QyTk0yMS0xUGd4SC03dGo4aUxIYmx0UjVlUDRGSzRKbW1PTUNuSGVmckpaUnUzRXZoYml4TFhXTF9rc0ZfY3VMQmx3czZCc2VDb3pXeXZzT2oyaFdsLUdWZlc0V1o1ZXBGNHpXRG1Lb3FWSlg1U1NMV2xFbTJpWTRadWI0T1dq?oc=5",
-   "summary": "Dogecoin price: Open Core proposal targets ActivateBestChain race AD HOC NEWS",
-   "published": 1798220306,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798221070,
-   "id": "aca281d8288f2e82",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3015be61c4df0eea": {
    "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia - The Motley Fool",
@@ -2465,23 +2406,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "85e3f49db284ed1b": {
-   "title": "Catecoin (cate.meme) price today, CATE to USD chart, marketcap and volume - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BYVdHVEhOeWdtSi1jS0szdEtYdlo4SnJtX3Q3YldSYnQ3eHVDWmM1QmxLOVV2Smk4UjM1cG4xVUx0STNLcUtIZmdCc0djVEEyNGE3bGhlYWhOOWZMcWc?oc=5",
-   "summary": "Catecoin (cate.meme) price today, CATE to USD chart, marketcap and volume CryptoSlate",
-   "published": 1798220268,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798242671,
-   "id": "85e3f49db284ed1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e1357add85e0031c": {
    "title": "2027 crypto outlook: Open-weight AI regulation and modest Ethereum gains - www.tokenpost.com",
@@ -5445,23 +5369,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "41725b156f196824": {
-   "title": "Coinbase Tokenized bStocks Price (COINB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04cGU4R09CWjFYa0w0SmNMejVCM0RVZTFDV213ZGVybUpwUDRQbzVtSEdiRDhWN2d0ZTY2Qlo2RndyYUtTRHpPNkdhNUFmQXZvT2FYMUJlTWxabHJIS3hWRThLV3hxTDJudGsw?oc=5",
-   "summary": "Coinbase Tokenized bStocks Price (COINB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798220147,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798265478,
-   "id": "41725b156f196824",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "597d0e8dda6ed45d": {
    "title": "NVIDIA Tokenized bStocks Price (NVDAB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -17321,27 +17228,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "935a4a7b4f0250bd": {
-   "title": "Prediction: Can Avalanche or Sui Recover Its 2026 Losses in 2027? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGZjS2k3WDBhNWxiSEcwOUFPdXZ5dm52cWVoNnk3Xy1GUUFWcVJobWVRN1ZkZlFYYjFlTWlIUmo1NnhVeVV2Ri0wOUx3NnA1N0tTUDFGb1hrV2xDOWdLV21PVzdtTWl4THhpZlcwYWJQb1NzUHA1azJLUllCVXpRVGNsbG1kcERsLVZfSFNlbTdNX1M3ZGlPM3RPV3E4ZXlaYURNV3l3TDQyY2toM01jWnpuSDhwV2hrNzlhQ1FvWG5GQU1jLVEzZ1had2szMXgyRVNIUmljdHFPYVR0dXp0ZFdn?oc=5",
-   "summary": "Prediction: Can Avalanche or Sui Recover Its 2026 Losses in 2027? The Globe and Mail",
-   "published": 1798220229,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798306303,
-   "id": "935a4a7b4f0250bd",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bdaf8b917695c00e": {
    "title": "Sui Ecosystem Under Pressure as Suilend's TVL Drops 40% - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkWmRHVW8yZXBTS1BqSGlZZWYyb2UxeE82Umx3cEhJNmRUR3A4TkdwLS1qVm5ZT3hrSGJrVGstWHBnN0dCckc1MFFmZ3Atendib2xFLWtXZTd2V3J2SVVJSndsMFhkYWYxUWx1SXY4NDQ?oc=5",
@@ -26065,7 +25951,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "da801189632943ed": {
    "title": "Dogecoin price on Dec 27, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -30711,7 +30597,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4455f1bf300542b0": {
    "title": "o1.exchange Price (O/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -30728,7 +30614,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4e270307970dbfab": {
    "title": "The Fed is expected to continue raising interest rates in 2027 - SteelRadar",
@@ -32686,7 +32572,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 4
   },
   "e18aa872bddcfbbf": {
    "title": "Dogecoin price on 27 Dec at 12:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -38145,7 +38031,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7faefe2b921f06d3": {
    "title": "Dogecoin price Today at 11:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -38352,7 +38238,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "085a9abfa83e16bf": {
    "title": "GTA VI Price Today | Live GTA6 Price, Chart & Market Data - Binance",
@@ -38806,7 +38692,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d91b7cc5a791233b": {
    "title": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch - CryptoRank",
@@ -39538,6 +39424,174 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "81789dcc09a88d02": {
+   "title": "Zcash Holders Face a $5.87 Million Decision. Four Projects Want Half",
+   "link": "https://bitcoinist.com/zcash-grants-vote-december-quorum/",
+   "summary": "A proposal can win a majority and still get nothing. An abstention can change the outcome before voting closes on December 29.",
+   "published": 1798392648,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798393211,
+   "id": "81789dcc09a88d02",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "384ddc1c65e51ebd": {
+   "title": "Bitcoin ticks up near $50,000, but sentiment remains subdued By Investing.com - Investing.com Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFdhc1B3eHFaVG9LNU9uNEhCM1czeGtjYXFPRUMzX3dGU19XbGFKbTBhcGZKODEwOTRFWFVMSnpKU1c5SE4zUGRmX3ZWQTMyTEhoU3NUMWZfNVhiUWtEd0hyajlvaGoxSHVQb0lHV1hNSjFFbldDSDYtNjFRQ3cxQUZRb3hrM196c0twbkR5THV2VW9nYjZ3enJvTkdyZkFqWThLRjd0ZjRvUmVfc1owOGl5UEgxMm1xeU9pQndIU0c?oc=5",
+   "summary": "Bitcoin ticks up near $50,000, but sentiment remains subdued By Investing.com Investing.com Nigeria",
+   "published": 1798386190,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798393211,
+   "id": "384ddc1c65e51ebd",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d0bea4b827b9f66a": {
+   "title": "XRP Burn Proposal Can’t Stop Ripple’s Next 1 Billion XRP Unlock - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tNUFRdTRpeTNzczdqY0o5SWlpZGJUS3k1V3p5R1B1NzdZRkRSZXk5MmRrMXJPY3Q5UzBTdEZMMWNkSXk0Slljd1VHRzNrelBwR1FXS0tlY3EzeHI4ZmMwa3VwUmxNWm9FRjZaTTktb3BCRU85cFBycEx3?oc=5",
+   "summary": "XRP Burn Proposal Can’t Stop Ripple’s Next 1 Billion XRP Unlock CryptoRank",
+   "published": 1798309346,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798393211,
+   "id": "d0bea4b827b9f66a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f8992faa4c6fe3b": {
+   "title": "Can Ripple Freeze XRP? What the CertiK Review Found - Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5oNF9MUi1wbGREeF85ZThUX1NyNk9VdmJMTlJIcHlHTk9WcVVTdjNyaGhha0V3Tm1CUnlv?oc=5",
+   "summary": "Can Ripple Freeze XRP? What the CertiK Review Found Howl.link",
+   "published": 1798376018,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798393211,
+   "id": "9f8992faa4c6fe3b",
+   "score": -0.716,
+   "words": [
+    "freeze"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d60762c91fb01ee2": {
+   "title": "Quantus Price (QTC/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tMjdoMnhGLUFUVWFOSndoZVF4NTZNUkpOT3ZpUG04VEhjckU1VGRhYjBFLVRJc1ZQNFRoaElMVldQWS1Wa0M5TmFTc2YtVmFQWHc?oc=5",
+   "summary": "Quantus Price (QTC/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798323240,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798393211,
+   "id": "d60762c91fb01ee2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 8
+  },
+  "b40c59271ec2ae25": {
+   "title": "Valuation Analysis: Cardano's Potential Price at Solana's Market Capitalization - index.vn",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVNPbWZFWDFHNFdJWHZKQm1mQUNMTjZ3cV9KekVuZ3Q4enp6Zl9GUmplNHRQdWtXWF85aUVDOHpxZUhOT1ZNa01pU0MtU3hUdjYxdU5wRWdIR0lOOElpMk9OUy14RDhCM3BkaUlkdUNYQ09NZUhNSEpLOWhqM3Q4UkJuT2E4bnNWWXNMLXprYllkSlBFZS1OLVhla0VEUU9PbHNn?oc=5",
+   "summary": "Valuation Analysis: Cardano's Potential Price at Solana's Market Capitalization index.vn",
+   "published": 1798343160,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798393211,
+   "id": "b40c59271ec2ae25",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5d14f05c5100205": {
+   "title": "Chainlink price today, LINK to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43RFdobTM1M1ZQdkM5VWItem1mX2F1d0QySFlUMVFxTHcwbFdqUUVZYWlWV0luRUxyZzhlbFVjVWduaVQ4Wmw2YjUyeHY2YS1jY0hGRlNZR0Y0dGs?oc=5",
+   "summary": "Chainlink price today, LINK to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1798378008,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798393211,
+   "id": "e5d14f05c5100205",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6a8520268fc14522": {
+   "title": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM215ZW1VTGRGY0JFWEZQSGpwUGRXRFdoZWhQWVlfYk9vMFEyTVRtNlJERllIZ1BvRmZRTk9JQXZMbGV1cE9lX1RqVFd5R3dvSVUyOFN0MmNtVklpd1pnWldWYTdKVHo0dWFVNVNqYVJsUHY5Rk9jUGExUXVDdFZZTG12bGhXRDdDQWt1WTVRSjBMeHdtdXNfZmJvd1paVkE?oc=5",
+   "summary": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival Yahoo Finance",
+   "published": 1798386686,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798393211,
+   "id": "6a8520268fc14522",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4eb7a505224a6b62": {
+   "title": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMTJaY1Vqc2tUdFNKQlJlOV9vQ0h1WXFtbDVRZWY5MnZ0cE1iZF8zWmpyOU1vLUtKYVJQT0N0a0d3ZGdzWml3LTZlNkZPRGY5eWJDWnJyZkIwTEdLSXU4cy10NkNLX0p3cmx5VHB6eXJWaXZ3NTluVUpXME9nZU94dXNnZUx2UUhvX1Y3S25ZYTBaOFh3SzIzS1FXbzR3eWRBaFNRSnBRdEZubjdNUHZQV0NtaUFjYlM5eG0xMnM1TklWc094MmhkWW1Mcw?oc=5",
+   "summary": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip. The Motley Fool",
+   "published": 1798392602,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798393211,
+   "id": "4eb7a505224a6b62",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
