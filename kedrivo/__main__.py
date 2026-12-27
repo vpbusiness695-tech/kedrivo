@@ -141,7 +141,9 @@ def run(now=None):
     # 6) nové papírové obchody (stejná pravidla; blokuje trh a limity papíru; korelace a celkové riziko)
     opened = []
     if have_prices:
-        for kind, valid in (("papir", news_valid), ("papir_graf", graf_valid)):
+        # v6.2: „Papír – jen graf“ zastaven (cfg.PAPIR_GRAF_ACTIVE) – nové obchody neotevírá
+        accounts = [("papir", news_valid)] + ([("papir_graf", graf_valid)] if cfg.PAPIR_GRAF_ACTIVE else [])
+        for kind, valid in accounts:
             scale = limits[kind]["capital"] / limits["moje"]["capital"] if limits["moje"]["capital"] else 1
             for ps in signals.paper_entries(books[kind], valid, limits[kind], ev["market_blocks"],
                                             scale, now, used if kind == "papir" else None):

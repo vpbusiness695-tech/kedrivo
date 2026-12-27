@@ -109,6 +109,7 @@ Cíl: obchodovat podle pevných pravidel a výsledky hodnotit čísly, ne pocite
 ## 4. Změny pravidel (záznam)
 | Datum | Změna | Proč | Na základě |
 |---|---|---|---|
+| 27. 12. 2026 | **v6.2** – „Papír – jen graf“ zastaven (žádné nové obchody, historie zůstává); Odmítnuté se zobrazují jako součet „kolik by stály“ místo kapitálu; limit otevřených obchodů na denním grafu zůstává 4 | jen graf naživo ze +17 % na −12 % za měsíc a ve zpětném testu ztráta; odmítnuté bez limitů spadly pod nulu | zpětný test denního grafu: max. 6 obchodů – vývoj −153 $ vs. −151 $, ověření +308 $ vs. +282 $, propad 17,6 % vs. 16,7 % → jasně lepší to není |
 | 26. 12. 2026 | LINK a SOL ručně pozastaveny do 2. 1. 2027 22:00 (žádné nové návrhy ani papírové obchody, otevřené běží dál; `COIN_PAUSE` v config.py, sám vyprší) | moje rozhodnutí | – |
 | 24. 12. 2026 | **v6.1** – jen „Papír – denní graf“: další obchod stejným směrem 70 % velikosti (dřív 50 %); hodinové návrhy v Telegramu s upozorněním „jen informace“ | denní účet kvůli korelaci skoro neotevíral obchody (9 platných návrhů denně, 0 otevřených); hodinové návrhy po nákladech nevydělávají | zpětný test denního grafu: vývoj −115 $ místo −276 $, ověření +465 $ místo +101 $, propad 7,2 % místo 8,2 % |
 | 30. 11. 2026 | Korelace (½ velikost), celkové riziko max 2 %, přísnější zprávy, 10 mincí | BTC a ETH short současně = dvojnásobné riziko; návrhy stály na slabých zprávách | rozbor prvních 3 h provozu |

@@ -41,7 +41,8 @@
   function headCard(r, k) {
     return `<div class="card">
       <div class="label">${NAMES[k]}</div>
-      <div class="value num">${K.usd(r.equity)}</div>
+      <div class="value num ${k === "odmitnute" ? K.cls(r.pnl_total) : ""}">${k === "odmitnute" ? K.usd(r.pnl_total, true) : K.usd(r.equity)}</div>
+      ${k === "odmitnute" ? '<div class="sub">Kolik by tě stály odmítnuté a propadlé návrhy (účet bez limitů, proto se neukazuje kapitál). Záporné = odmítnutím ses vyhnul ztrátě.</div>' : ""}
       <div class="sub num">Od startu <b class="${K.cls(r.pnl_total)}">${K.usd(r.pnl_total, true)} (${K.pct(r.pnl_pct, 2)})</b> · realizováno <b class="${K.cls(r.realized)}">${K.usd(r.realized, true)}</b> · nerealizováno <b class="${K.cls(r.unrealized)}">${K.usd(r.unrealized, true)}</b></div>
       <div class="sub num">Dnes <b class="${K.cls(D.stats[k] && D.stats[k].pnl_day)}">${D.stats[k] ? K.usd(D.stats[k].pnl_day, true) : "–"}</b> · otevřeno ${r.open}</div>
       <div style="margin-top:12px">
@@ -222,8 +223,8 @@
       body.innerHTML = `<div class="card"><div class="label">Křivka kapitálu – papír vs. můj účet</div><div class="chartbox" id="eq"></div>
           <div class="legend" style="margin-top:8px"><span><b style="color:#4c8dff">━</b> papírový</span><span><b style="color:#23a979">━</b> můj</span><span><b class="muted">┄</b> start</span></div></div>
         <div class="card flush tablewrap" style="margin-top:16px"><table><thead><tr><th>Účet</th><th class="r">Kapitál</th><th class="r">Od startu</th><th class="r">Obchodů</th><th class="r">Úspěšnost</th><th class="r">Průměr R</th><th class="r">Profit factor</th><th class="r">Max. pokles</th></tr></thead><tbody>
-          ${rows.map(({ k, r }) => `<tr><td><b>${NAMES[k]}</b></td><td class="r num">${K.usd(r.equity)}</td><td class="r num ${K.cls(r.pnl_total)}">${K.usd(r.pnl_total, true)}</td><td class="r num">${r.n}</td><td class="r num">${wr(r.winrate)}</td>
-            <td class="r num">${r.avg_r === null ? "–" : K.num(r.avg_r, 2, true)}</td><td class="r num">${pf(r.profit_factor)}</td><td class="r num">${K.num(r.max_dd_pct, 2)} %</td></tr>`).join("")}
+          ${rows.map(({ k, r }) => `<tr><td><b>${NAMES[k]}</b></td><td class="r num">${k === "odmitnute" ? "–" : K.usd(r.equity)}</td><td class="r num ${K.cls(r.pnl_total)}">${K.usd(r.pnl_total, true)}</td><td class="r num">${r.n}</td><td class="r num">${wr(r.winrate)}</td>
+            <td class="r num">${r.avg_r === null ? "–" : K.num(r.avg_r, 2, true)}</td><td class="r num">${pf(r.profit_factor)}</td><td class="r num">${k === "odmitnute" ? "–" : K.num(r.max_dd_pct, 2) + " %"}</td></tr>`).join("")}
         </tbody></table></div>
         <p class="hint">Papír bere všechno podle pravidel, můj účet jen to, co jsem vzal. Rozdíl ukazuje, jestli moje výběry pomáhají.</p>
         ${rejectedCard()}${healthCard()}`;
@@ -232,7 +233,7 @@
     }
     const r = R[tab];
     if (!r) { body.innerHTML = '<div class="card"><div class="empty">Účet zatím nemá data.</div></div>'; return; }
-    const grafNote = tab === "papir_graf" ? '<div class="notice warn" style="margin:0 0 14px">Samostatný papírový účet jen pro návrhy „jen z grafu“ (bez zpráv). Tobě se tyto návrhy neposílají – zpětný test na ověřovacích datech ukázal ztrátu. Tady se ověřuje, jestli naživo dopadají stejně jako ve <a href="backtest.html">zpětném testu</a>.</div>' : "";
+    const grafNote = tab === "papir_graf" ? '<div class="notice warn" style="margin:0 0 14px">Samostatný papírový účet jen pro návrhy „jen z grafu“ (bez zpráv). Tobě se tyto návrhy neposílají. <b>Od 27. 12. 2026 zastaven</b> – nové obchody neotevírá, protože prodělával naživo (ze +17 % na −12 % za měsíc) stejně jako ve <a href="backtest.html">zpětném testu</a>. Historie zůstává.</div>' : "";
     const denniNote = tab === "papir_denni" ? '<div class="notice warn" style="margin:0 0 14px">Samostatný papírový účet na <b>denním grafu</b> (spuštěn 7. 12. 2026): jednou denně po půlnoci UTC hledá návrhy „jen z grafu“ na denních svíčkách, obchod drží nejvýš 10 dní. Tobě se nic nenavrhuje. Ve zpětném testu měl mnohem menší propad a náklady než hodinový graf, ale zisk kolem nuly – tady se ověřuje naživo. Obchodů bude málo (zhruba 2–3 týdně).</div>' : "";
     body.innerHTML = `${grafNote}${denniNote}${btcLine(tab)}<div class="grid cols-2">${headCard(r, tab)}${statsCard(r)}</div>
       <div class="card" style="margin-top:16px"><div class="label">Křivka kapitálu <span class="muted" style="text-transform:none;letter-spacing:0">(šedá = držení BTC za stejný kapitál)</span></div><div class="chartbox" id="eq"></div>

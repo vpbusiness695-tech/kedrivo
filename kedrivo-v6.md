@@ -201,3 +201,18 @@ Zvoleno **0,7**: zlepšuje vývoj i ověření, propad se nezhoršuje a pravidlo
 obchody stály na jedné sázce. 1,0 vychází v dolarech výš, ale s větším propadem a pravidlo by úplně zrušilo. Vyšší
 celkové riziko nepomohlo – brzdou byla korelace, ne limit 4 %. Hodinové účty se nemění (`CORRELATED_SIZE_FACTOR` 0,5).
 Pozor: varianty se vybíraly i podle ověřovacích dat, výsledky jsou proto optimistické; rozhoduje živý účet.
+
+## Doplněk 27. 12. 2026: v6.2
+- **Papír – jen graf zastaven.** Hodinové návrhy jen z grafu prodělávaly naživo (za měsíc ze +17 % na −12 %) i ve
+  zpětném testu na ověření. Účet už neotevírá nové obchody (`PAPIR_GRAF_ACTIVE = False`), historie i výsledky zůstávají.
+- **Odmítnuté** nemají limity, a proto spadly pod nulu (−143 $). Stránka a Telegram je ukazují jako součet „kolik by
+  stály odmítnuté návrhy“ bez kapitálu a propadu. Data se nemění.
+- **Denní graf, max. otevřených obchodů** (zpětný test s korelací 0,7, data do 26. 12. 2026):
+
+| Max. obchodů | Vývoj | Ověření | Propad (rok) |
+|---|---|---|---|
+| 4 (beze změny) | −151 $ | +282 $ | 16,7 % |
+| 5 | −83 $ | +276 $ | 17,6 % |
+| 6 | −153 $ | +308 $ | 17,6 % |
+
+  Jasně lepší varianta není (6 má stejný vývoj, o trochu lepší ověření, horší propad) → zůstává 4.
