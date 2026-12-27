@@ -1,47 +1,5 @@
 {
  "articles": {
-  "9d1260268133d451": {
-   "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-   "published": 1798191745,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798192268,
-   "id": "9d1260268133d451",
-   "score": 0.604,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "9069585fe3191f07": {
-   "title": "[Analysis] XRP Open Interest Surges $80.4 Million, Raising Risk of Short-Term Volatility - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kZk1wQlJmcXZvNmVRZjg2Mm5oazhsVzItOWk3VXJKdE1pQXFmWTAyTFhQOGh3M3AzUWNnRkRWMGJ4aTRXSGhYeWxjZ2E3Y012S2ZPVg?oc=5",
-   "summary": "[Analysis] XRP Open Interest Surges $80.4 Million, Raising Risk of Short-Term Volatility bloomingbit",
-   "published": 1798191702,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798192268,
-   "id": "9069585fe3191f07",
-   "score": 0.834,
-   "words": [
-    "surges"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fd37ef8264d72b76": {
    "title": "Where does Ripple’s billion XRP go after every monthly unlock? - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON2hwMUduMWtRZTJSVmhmX2tlaEZhVHNySkhYOElKV3k1UWpXdEkxMHhoNXdZRTRkT3ZEc1ZwTktxWmtYaWVTSmpXcVVRc1ltQzIza1kzbi04ajFUd0dnTnQzQk54cXZXLW9hUmdnT1J1T1hQY3cybDc1eTFiaUdMSXJiRG9uR0My?oc=5",
@@ -60,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b40f96f80c714f6f": {
-   "title": "Ripple’s New US Patent Application Details XRP’s Role in Cross-Border Payments - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVJIMTRNamtyMTNDZUNXeHRnOUttOGt1dEJNaktVQ0wwLTd3RHVFQVV2anZRX09MS2twQnIyNkxyV0w2ZVcyUEFmRkNra3Y1MlRLSWlxd014QklpbzQ0eUVEenFRaWNVdEJYRDFsNTBTWURsaDFxS1pXZHdrZTY3YWpyVnhLVjNDSWlndkNKV0xLdl9hTTBxeHZrM3M4MVE?oc=5",
-   "summary": "Ripple’s New US Patent Application Details XRP’s Role in Cross-Border Payments CoinGape",
-   "published": 1798192183,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798192890,
-   "id": "b40f96f80c714f6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8d853c2d9643e0e1": {
    "title": "Cardano Seeks Vote on Governance Rule Changes Ahead of Dijkstra Upgrade - bloomingbit",
@@ -117,27 +56,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "56e14f1d40d0a369": {
-   "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa25kMnU4dU02Q181U1FZMW5iM19XWW91S2ZrZmFOM0JwNVk0elZTamw1dld1ck9IWVBiV3pLNlNIMzNrbXdlWFR1dHJ6UGJZaklDc2ZfaHRBUUt4YVhhV3lmVUhReEF3alEyWWxwWHJYUkNpWndSckozajJqYmluNktDSXV3a3UwWVN3aGFBUkpaUzdjRTk4UThMQWREOGFMRVlGeGNKekVaTGF6QmhNZXhmdExNWjRxN3ZqelJzeFVoa1JSTmhWbw?oc=5",
-   "summary": "Bitcoin taps $50K for first time in two weeks as Santa rally holds TradingView",
-   "published": 1798191745,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798193485,
-   "id": "56e14f1d40d0a369",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "9c351f24a2d32c07": {
    "title": "Satoshi’s $51B Bitcoin Fortune Hasn’t Moved in 15 Years — Is That About to Change? - CCN.com",
@@ -197,23 +115,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 42
-  },
-  "762bf4c4f2213f55": {
-   "title": "Pi Network News: Can App Rewards Drive a Real PI Price Gain? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORF9BdzFTVXJmT29QR3JuZUpKUXZDLWRkOVJqc1BDZ1BBODhGcHBGRDNfTWpWOExKR1pjMHN1SzVnRG1BTmNta2p5NEo5Y0FEalFIRW5RNUQ3U2p6NU9Zal9FaXh0TV9zU2lUN1laTEppXy1abnJKMEE2T2lKN21rVnFkSWdRQl80a0lXTkxR?oc=5",
-   "summary": "Pi Network News: Can App Rewards Drive a Real PI Price Gain? CoinGabbar",
-   "published": 1798192260,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798193485,
-   "id": "762bf4c4f2213f55",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "2d9d0cef290ffccb": {
    "title": "Cardano Price Prediction: Can ADA Clear $0.1400 After Node 12.0.0? - Coin Edition",
@@ -3002,25 +2903,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "da6de14ad05f88de": {
-   "title": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUThIMkVHRzcwUXVDY0c5QzhFbzRoRDR6endMZnBiSXY0c19rSWQ2bEkyM1l6MWp0UnFQdXhTb042VVFWMU9aWE1YM0xpUGV2VThsWDVrbDhJQU81WVNVSEd2bkRxeF82MnpzNWR2QTJVMFZTS3NBbDFUcHItdEJ0aF82NV9kYWp5VlZ6WThZcV93TG1seXZpSHBERE42RC1yRWl3YWZTYlJ5N00zUV93WERpUW43MWM?oc=5",
-   "summary": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow Forex.com",
-   "published": 1798192244,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798205482,
-   "id": "da6de14ad05f88de",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "4677d70f6b83ef05": {
    "title": "No more glitter: Gold to suffer third straight weekly loss on Fed rate hike concerns - The Star",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcDRmWEdTTEE0cXNGQ0t4NExuZDExX1dlZU9fTVpSejdhQk9vcnVadlVpV2ZBeU9PQXBhdzE2RFFvTmpieU56ZHFpUXNtcVpkSWJ3Z3NqV0FwYm4tTHZtUUktX1RzZTd5bmJDMkFRbHZkU2U4dDVMTzNaQ3ItbDNFSHM4MW5qQ1ZVTklXek1YQ2NPYlA0YmV5VXMyVWduTjNnOHFabWpoTjRUWkN0UTFqcndvV1JyN2Z5eFVBVENHX2tBWjhiVFMyaW9Oek5qQi0xWkJ6N1pZQXZXU19hcXVzMQ?oc=5",
@@ -5225,27 +5107,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "63bb73e94a3c2f20": {
-   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2dGcmNYaWxWTHlobjh2T2RfWUVOa2tXaFY1OVdZYVZsYVNBUW5ib1ZpTGc5WG1sbDRaZVR3TWh0YnVDdl9yM24wQ1hkNGVnMFFlQ0htR3lvZEhGTjFseGlvTjFOUk1hemxEVFlsWlBRc01xbzB2OUhRby1ZLThKRVV0a0VJcFF6a3B2cGdTQ2JHSGV2U0F5RUE3SDlLczk0bWJCRUdTWTIzaVFzRmMzc2czUzFnUFRBTk5GZlZrNmxXQS0xSWc?oc=5",
-   "summary": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds TradingView",
-   "published": 1798191745,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798213886,
-   "id": "63bb73e94a3c2f20",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "6a29187131d4eed5": {
    "title": "Why Are Validators Unstaking Ethereum, and What Could It Mean for the Price? - 24/7 Wall St.",
@@ -13385,27 +13246,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "73db7ec2b54778e6": {
-   "title": "Cardano Seeks Constitutional Amendment for Dijkstra Upgrade as ADA Delegates Vote on 15 Settings by Jan. 24 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZGFyV0hocjZ2WVBITGtqamM1bGJ4WVFLZkt1UnlXYzVlaWlwUkgtRFltaTZoeVVySVo4TzZISGxUbWhBS0dva0pySWpiUS1nZk0wT2RjRHBERXlWYjF2Sm9DVU5aWkVNN3lIM2lSUzM5VEo0eW9WLTJvakhXU2k2SGZ0bjZFYVU0MzRRS0plOWM4Rm1veDd0SnVFMERLOURwV3ZSX2pIclFnMVVpLTVMd2lyV0N6aWNxcjM1emk5VFJoYm8zNGpxWktRdmREbERHZnhESWwyWHg1b0diSVFwMG9mZGlFd0FxTGhXcVBUOUVfdi1RNmdrU3hBd21iUQ?oc=5",
-   "summary": "Cardano Seeks Constitutional Amendment for Dijkstra Upgrade as ADA Delegates Vote on 15 Settings by Jan. 24 TradingView",
-   "published": 1798191701,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798257698,
-   "id": "73db7ec2b54778e6",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9f50b9b23284b784": {
    "title": "Zcash (ZEC) Whale Who Made $2.56 Million in Four Hours Opens Another Major Position - Kriptofoni",
@@ -36043,7 +35883,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "da801189632943ed": {
    "title": "Dogecoin price on Dec 27, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -40177,7 +40017,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ff61f657289bbf7c": {
    "title": "Japanese Yen Forecast 2027: Fed Hikes Could Push USD/JPY to 175 - FXEmpire",
@@ -40499,6 +40339,121 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "2307aae2fbb50366": {
+   "title": "Bitcoin and Ethereum ETFs Ended Week \"in the Green\" - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWlNLSjZGcGNmU0tPT1FIWnJjdGsxaFFmN0hmMk1EblRHNlVBV0d5aVFpUGpzQ3Y3SmgtNEY1a2NTaW9fY2FzRkFGSktmTWtvSVNnSXFPNXVKa2I3RGVPWGFGNVhEZldzQTVjUVhqUUR1bW9EWVRaRV82WHhDN25xVg?oc=5",
+   "summary": "Bitcoin and Ethereum ETFs Ended Week \"in the Green\" Incrypted",
+   "published": 1798356727,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798365065,
+   "id": "2307aae2fbb50366",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "393110faf3468eff": {
+   "title": "Bitcoin Mining Difficulty Heads for First-Ever Annual Decline - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxZlNEX3FRQ2FMVHZmU3VnRXMwenc1OUNMaVVSMi1yeS1pYWJqV0pKeFVzUlBrc0h5MGlzTkl0TWxJS0NKLUNXOHE2dzhkUFFJQkFFLQ?oc=5",
+   "summary": "Bitcoin Mining Difficulty Heads for First-Ever Annual Decline bloomingbit",
+   "published": 1798364609,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798365065,
+   "id": "393110faf3468eff",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4dbe997252924f99": {
+   "title": "How Much XRP Is Actually Available to Buy? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZC1KbnZ6Rk9idGNDZC0yMHF3dU9keVRNNGRNck95ZGRWR3d3eFVENzNBb2ZkVlBEeWJIeUJtRGloUTdDVDVBWFJVek9QSEhVd28yY3lLRlBNa20xMTVpZklwSm5ldlRnY0hJbDB1dDR6NXJhMWNOUjhEaklPd2VHdTV4TmdQdw?oc=5",
+   "summary": "How Much XRP Is Actually Available to Buy? CryptoRank",
+   "published": 1798279535,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798365065,
+   "id": "4dbe997252924f99",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "036ee9c20cd24920": {
+   "title": "BNB Price Is Back at $472. The Last Rejection Sent It Tumbling to $445 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVFMxM0MwYTVGZXpKVUpkNVEzM3ZtdWhDUm95RWFQdEQyZ1hma0RfUThOeU4zVTFrektpbFdPRmpjNGZ5ZkVoTk5nTENBZzVfRzZndDdXejRNWUUxbDFOaFJKcWkxVXZYcTBWVmZibDRlcWMzX05tZXhHcmc3dW5UY0FPWVR6dWVGM25odDBGX05tcEpxcVhPbFBtWFpGUXRQTnFUSlYxM09pSXpaOTdLMmlkYjU2dFN1ajJMZE4xbGQxR0E?oc=5",
+   "summary": "BNB Price Is Back at $472. The Last Rejection Sent It Tumbling to $445 TradingView",
+   "published": 1798363813,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798365065,
+   "id": "036ee9c20cd24920",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1dac2518bc5732e5": {
+   "title": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOejNXM1ZPc1czSm1peHcxY0k1cS12ajk3cS0tNUJRTXZTejlESFpsRm5mYUdhNUd2WnVwRFNVNmFlU3pzVnRmZDZrR21wQ2hFNkNlT00zMmxZOXdVNVhhQ0NRUE94YWtNVmJBQW1XQklBWUNSclRrbUhvY010TXhaRTlXbEt3MUJGNHdwcjIwSjRXYzZlNk1sbnpDM2RtWGRwNGNxbG5vbHdnZHFTRVhENW9kWUdhaTlVdzZEYlFMZ1Bvc2pyOUhlR2Y1VDhxRmRianpoNzVwVXljdUMxVERaRXhiTDlSQnVrVVBGdzdnUnZHYzZpS1Y1NDlB?oc=5",
+   "summary": "If You Buy Nvidia Today, Here's What It Needs to Do to Double Your Money in 2027 The Globe and Mail",
+   "published": 1798363826,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798365065,
+   "id": "1dac2518bc5732e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2a6032ead457b9f9": {
+   "title": "Biggest One-Day Stock Losses 2026: Google $497B, Nvidia 4x - FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FeWRFVVFDbVk5VTdaYUJoRl9OaUphS2hrZkVNU2M5ZzNJbHFmbHNPOXFpM215N05jTnhtWmdCS2FObXBfbV8wbjFDUW05dkgzaGpTZVZlZ00zX1ZxeFpERXpUaFJPV2s3SlE?oc=5",
+   "summary": "Biggest One-Day Stock Losses 2026: Google $497B, Nvidia 4x FourWeekMBA",
+   "published": 1798364676,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798365065,
+   "id": "2a6032ead457b9f9",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
