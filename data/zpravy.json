@@ -21,23 +21,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "1d7e06a00b0058ee": {
-   "title": "MiCA crypto register has faulty links in 100 entries - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JZmUxUjRsMVJlN1RnVWhVMnhxY0hvQlg3eU5ESlJfN1NwVGxFMTVuLUU0b1NIMjZsUTE3aElxRkYtLXZyaEFYUS00dDB4a2ZpazZkcEl4NVMzWVVadmthTk9ZR0w2V0JCb3dN?oc=5",
-   "summary": "MiCA crypto register has faulty links in 100 entries The Cryptonomist",
-   "published": 1798292982,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798293718,
-   "id": "1d7e06a00b0058ee",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3876c30f6b1b2833": {
    "title": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve",
    "link": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
@@ -359,25 +342,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e76476d0461fa954": {
-   "title": "Bybit Freezes $604,095 in USDC Tied to Coinbase Exploit, Investigator Says - CoinLaw",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZcUdpbjBMLUppU1M2eGRVekNlTjlTMHhMamVfSVV2aVVvQVhacTF0QTFGX0dqOGlfYk1kOHZfdW1FREhYMWpBZE9qY0lCdGNCeGNVZzM1SkF4ZkNnQ0hqYmJ3Z0Yzem1KV2xyYVkwY1k?oc=5",
-   "summary": "Bybit Freezes $604,095 in USDC Tied to Coinbase Exploit, Investigator Says CoinLaw",
-   "published": 1798292512,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798295883,
-   "id": "e76476d0461fa954",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "26c10825121d334f": {
    "title": "Bitcoin's Quantum-Resistance Upgrade Splits Community; Adam Back Proposes Compromise Allowing Users to Opt Out of secp256k1 - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iV2ZtZGtZd1pPV0txNUs1Rlc4VGRWSDFuNGZaNWp5UmM0UEEwUG5yc2lLTkRVYmxzbXl1VVh6MkctMVJiLXdOMWlkcFB3LUlERmNSX0x4M3AyZDdYZFlaOC1XOWlWNllsZDJCSzRtaU81NmFFSWc?oc=5",
@@ -417,25 +381,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 31
-  },
-  "78a6a47a4c694b7b": {
-   "title": "Why Did AI Seem Better at Detecting Bitcoin Addresses Linked to Crime? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGwyLXBqc3AzdVY2ZVZtd3RGaGlXRHVfMU1uOXVCMlBHNldVVVRUYWJFZWZWekMxTHNVRldOWFdPUFVkVy00azBlRk96MFI0dW85bTZlLVVMTUFMU0JCTVBrUEU5dTVMQWpOSTJkMmVJcFZZNmJVWjI3d3JCMDZENUxyVmlUREoxRGFyOTlVVFdkZm5xYjVuVXBaa1o4c0REaXNPSWxETWNTNEVk?oc=5",
-   "summary": "Why Did AI Seem Better at Detecting Bitcoin Addresses Linked to Crime? Koin Bülteni",
-   "published": 1798292646,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798296667,
-   "id": "78a6a47a4c694b7b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d27f18b0f887b2a6": {
    "title": "Ripple Partner SBI Brings $201 Million Yen Stablecoin to Ethereum Instead of XRP Ledger - Kriptofoni",
@@ -4380,25 +4325,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1adb0fcca34ff0b7": {
-   "title": "Chainlink price on 26 Dec at 8:45 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wbExKQnBXTmQzMVBMUzNhNVdYMXU1eWtOV1dfWFFSbTJBclJscFdBSXZoUnJ2R0lGb1NGUlMyQUNNNDBLcDZPUGREdzlLYjZmZVlRemhnd1VFQ2VzSU5vcHVpc1hMY2VLdGU1YTVURU84enRFLVk4?oc=5",
-   "summary": "Chainlink price on 26 Dec at 8:45 am ET Prediction & Odds - Chainlink OG Prediction Markets",
-   "published": 1798292700,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798314070,
-   "id": "1adb0fcca34ff0b7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 50
-  },
   "d03fdc5c998cec2f": {
    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
@@ -4524,25 +4450,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6ea8f6ca483490bb": {
-   "title": "Bitcoin today quoted at US$ 49,369 after rejection at US$ 50.8 thousand - portalcripto.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVU3eEZXcTltb1E2NGRTNld3enVVVG5UMWJndE9teHNEb0R0MGJ4dHduQmZWRTVWWjM3RHZFYkpRRFlVVWp5TDgtYjZGOXlFa1F5RU5QeVJGRS1IX3hCXzlsT1RUVjUzZnl4eDZxODRUSFIxM3F3TUtTM2lxNm92MXJBRERQdkFZZDlkVXFaV3EtVzVrQWxpenpWTVV2d0JucWc?oc=5",
-   "summary": "Bitcoin today quoted at US$ 49,369 after rejection at US$ 50.8 thousand portalcripto.com.br",
-   "published": 1798292650,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798315867,
-   "id": "6ea8f6ca483490bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -5976,25 +5883,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "12ec1e5c4a72dfd8": {
-   "title": "Solana price on 26 Dec at 8:45 am ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfWUxtMnVyVjhPU2g4WFZfYmNtWlhjVUI1UmhNRnp5dHBnRWhKRTBmODBzLW4xVHkzUGRBYkxnM1dXc09IZzZTMGF0UWROT21ZNVZnX0FleGxsSDQ5MDZOVmlHcUUwWkVpSkJsMjFFYm43Mlk?oc=5",
-   "summary": "Solana price on 26 Dec at 8:45 am ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798292700,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798321264,
-   "id": "12ec1e5c4a72dfd8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 50
   },
   "9af9ccc656e65eb5": {
    "title": "Dogecoin Slips Below 5 Cents, on Track for First Three-Year December Losing Streak Since 2013 - BigGo Finance",
@@ -9225,28 +9113,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b84c109f52273859": {
-   "title": "Bitcoin’s quantum exposure falls, but Ki Young Ju says an upgrade is still needed - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VVXVKSGxtTUJham1ZV3lZZzlpampNM09EUzQ0OV9rbG8wcUJtbzRrQ0Y1a1hzOUxsNE5ZcFlubVNuOUlNMkZ1QjlLQXRpaWRNdjJxMzJpcUQzUWwwSDhmVGRwMF9KVjZnYjV3R0VsOXk?oc=5",
-   "summary": "Bitcoin’s quantum exposure falls, but Ki Young Ju says an upgrade is still needed The Cryptonomist",
-   "published": 1798292805,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798344102,
-   "id": "b84c109f52273859",
-   "score": 0.0,
-   "words": [
-    "falls",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ed5500565c611c94": {
    "title": "Stock markets trade marginally higher after US Fed rate hike; NSE IPO in focus - DD News",
@@ -18388,25 +18254,6 @@
    "words": [
     "warns"
    ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bd1916bc6a79eac0": {
-   "title": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWXJ1a3RRSEJrM3VxOTNjcXJBbWNmMkdpQkFEX05HRW1McFpZa2hrZU14dEpWcW90andPamhWOExxOFdRM09EQ0M3M3E2alRzWHA0eV80ekFSSW1kV1NNc1BvcnBkQXhWOWRNMnd6TGVqTnhEblJLeUk1MWNJYkxzRlVLU2tiTWdrVU16V3lVYVQ3VWh6aTZ2OEV2YzluTzhCcnQwN1l2VC0zWG9DUVNaQ3FjT0RCUVczTkZ1UGtIZF9kcjg5Njl3WXhxUDIxVWFvcFhjRnVZc3RvOHZRMXlJN0JSTS1DTEE?oc=5",
-   "summary": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine. The Globe and Mail",
-   "published": 1798292700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798378283,
-   "id": "bd1916bc6a79eac0",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "ETH"
    ],
@@ -31974,7 +31821,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7e1ab2ce74decc80": {
    "title": "Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming? - TradingView",
@@ -32420,7 +32267,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2ad4d30868010f47": {
    "title": "Ethereum price on 27 Dec at 10:35 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -34398,7 +34245,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "60d618f7892afed0": {
    "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - TradingView",
@@ -37911,7 +37758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7fc6c60c254d4faa": {
    "title": "Upbit resumes Onyxcoin deposits and withdrawals after December 24 attack - Crypto News",
@@ -44060,7 +43907,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "eb38454800730b62": {
    "title": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid) - The Globe and Mail",
@@ -46421,6 +46268,337 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0390095e41d48d9": {
+   "title": "Vietnam grants first crypto exchange license to SCEX",
+   "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
+   "published": 1798465721,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "e0390095e41d48d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b31637d4f1c1d13b": {
+   "title": "Metis Plans Automatic 1:1 Conversion for Regular Wallets",
+   "link": "https://thedefiant.io/news/tokens/metis-plans-automatic-1-1-conversion-for-regular-wallets",
+   "summary": "Eligible smart contracts would keep WrappedMetis. Metis urged DeFi teams to check whether their apps can handle native balances before the upgrade.",
+   "published": 1798465473,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "b31637d4f1c1d13b",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b1f3b64fda2b797f": {
+   "title": "Bitcoin pullback reflects capitulation, not a bottom signal: VanEck's Sigel - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUHgzUWpwd0dKS3JwZjVmSTU2bUVSekhzaENIUUdhczU2U2JqaVpmTHU3Q2p1LXR3WDlicHhBX0xZeHphWTFvWXZCTC1ucWRyT1A5OU1SblJlSkpkLTdNNEhMalRFdnlUcTgzWmktWGhxRjYwM3I0bHFsZ09iQjNYUG5SZC1aVU1NNkJkTERMZHpNUUFVZ1lJVWZaWDh6ZFc1ME16a2pCRzRTcGMzWHNWU3pLR0tCUQ?oc=5",
+   "summary": "Bitcoin pullback reflects capitulation, not a bottom signal: VanEck's Sigel CNBC",
+   "published": 1798465078,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "b1f3b64fda2b797f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fb9d675a6b19c5ef": {
+   "title": "Strategy's 855,000 Bitcoin Sit About $23 Billion Below Cost as Shares Fall - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTTF2bmg3TUdmZk1taklXZjFfeUxHbVJENDhxMEw5S3ZZYWlObTJsSEZ3Q0M4bDRLUTVuQUk0RXJlQlZabHA0TjA5WFBJbldxVG9KalFTaW4tb3FINWxmUnM3aU56Ti16SzNzWHBPQnNJRlpRSkxwMGlvYWNDSnM3NlJZcXNJbndsallZUHU4OGNsem0xNnlVZXozbmZoQU1zNEh2bXIzTGRhcFkwNkpGdnNpd2VjbnVwTWtfNWFCeHNzMnZPZ2xRcGRnQ2RGdw?oc=5",
+   "summary": "Strategy's 855,000 Bitcoin Sit About $23 Billion Below Cost as Shares Fall TradingView",
+   "published": 1798464119,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "fb9d675a6b19c5ef",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0806cf85f69cd38": {
+   "title": "Why is American Bitcoin stock sliding today? - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMmVJa0szN0Z0UUp2eHQtUzM5azdpTFlRLXVsTG53T2h3UlN0VWNWTTdzcjBOeG05OERaV0I2Zm52MklCcm9TV0V4UWw1UTN2M014b2ctM29XdFVpYkdMeXRZSldnU3l2THNSSlBmYkI5RmpYTGRacVhvUUd2UWhnQk1vckNSVW13V1BLbXI4RjNmM2hsVUVHR3pJOUY3WXlCRUVUeHdVb2Y?oc=5",
+   "summary": "Why is American Bitcoin stock sliding today? Investing.com",
+   "published": 1798464712,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "e0806cf85f69cd38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e082dfe3d503f957": {
+   "title": "Strategy Bitcoin holdings stay at 855,000 BTC after $242.6m STRC buyback - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNVp5TDZUX3lUNktaY1BlQXlDRV9qeXZrMEtETWNHZUdnMnFaS3ZDODEwQUtrcUUtY1VYczl4dFhWeHVsTVFNM2YtekYwYkE0eVhFRUVNbDZpTzlOWmRTbm1jeWZGa3ZjaGxxWF9HOGJNaWFWckd0bEVfdW1LMGszY29NbFhKY1Vrdng1S1hERjVpM1VaWGc?oc=5",
+   "summary": "Strategy Bitcoin holdings stay at 855,000 BTC after $242.6m STRC buyback Crypto News",
+   "published": 1798465200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "e082dfe3d503f957",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f69530d07d57656": {
+   "title": "Bitcoin price prediction: BTC USD briefly topped $50,000 on Christmas before slipping back - what price r - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPWVNrRmJZaHhVUjhrNjVZazdIamNkZnpfSTl0d0hFUlpKQ1lGenM5T084bnZpSkl3R0s0R2NoN3RQaXVYaVYtRmdBMDh0SzBodDNYalNqQkdDZXpLc2xsek9rcE9ZODBMRkJxdUZPMk5nLXo5OWpXMHBmZkhzVXdfc3BRU3hIUVpEdUduSUYtcUhqWmJ4OHItbHQ4Wk5JelJMT19WVG80SDRDZ2ZyZmFKUktIMzViYVdfTGtzYV94clVuV0xCaWluMzFmamIxTWxBbVVabHd5TGVqRzMxbGh2cDB4aFpQMWxlSVNET1hRZ2V3eXpvbk91bGdOSUJ4dUhnZ0VIaFEwcHAzWGdfbDJtQVdRR1lTajdRaHlUSkdBM3ZYRnVnVUFVWFFNUDlFMHpuOUFaeXNaUHdRRGlhS3dnUVBiQjUzQdIBvwJBVV95cUxOcGpoTG9LMENYNzhETVI2MWZUWUg5ZnppcjQtcTRWNldDelAwZzZUbktmdGlqc29uV1FydG5FcHVVbGZ3LU9QQzItbzJxbExvbGZyeGY1cHdFZDRkQjNNU3YzdTc2YmFNRmE5aFdZdFNOdnliazJHQ1ZvMFdqSFpTdms0eDFxMWJxVklTOHVETTJpY2tpMjBuLVBIN1ZSRUVHd3pXWFhCTC1XckFodjVUVTN5dlNsYXhiWTAzdmZsYlZ1ZmxiVkJCNWpGcHFEQlhNa3JSVXZGNjNtS2tiVGlHTGVEWnpWUVVPcjVzQ3c4MmZKbjlFbHl4bWRMLU9tWlBFdUtHTE1ZT2RyNHBfMTNpamRyNjFIUjNoVFZma2xXZHFOZlJHU29EUlhpdDJxWm04S2x4V1Q4dExtSjFSRGUw?oc=5",
+   "summary": "Bitcoin price prediction: BTC USD briefly topped $50,000 on Christmas before slipping back - what price r The Economic Times",
+   "published": 1798465085,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "5f69530d07d57656",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1f4d3ec6fb0dcff": {
+   "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - www.stonex.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVdtanFQY0c3dHkybEoydERxdXE4dWItczRRdl9pcE10SVctczRfcXdjekdjRFNEMmtaUkpPa2I4bUlYa3dwR29CQU85MElTSFZzZXZ3RjJEY0VoMlNaWWZORkdseEJyakhDTUdLRzdHU0FXZkRoVHNkVVd5WEdBSnFrLURtSHBLcTBoQm40aVVHcDRvc2EtUFhLTGptSzJCRDZOSHpIQS1sZGxHU1FRTQ?oc=5",
+   "summary": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? www.stonex.com",
+   "published": 1798424084,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "e1f4d3ec6fb0dcff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9b2dfd345dc3f7aa": {
+   "title": "BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85NVM5WnJ0QllpZW5jRW1HcUxYNTJWZXNJc0c2aTR2OWpBSUs5YTFYbTJwQ1FiaUJNdlZBM2lqVW5NTDZ5M1ZKT1U2Mlh1MEh1cG5hWEdMbGdSRk5RZkxYUDB1RzRwY2NxQzZsUGQ0bmxhX0ZPOHM2UEkya3BwR3M?oc=5",
+   "summary": "BitMine hits 5% of Ethereum supply, buys back about $27 million in shares Crypto Briefing",
+   "published": 1798465269,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "9b2dfd345dc3f7aa",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c505f58f59969d4": {
+   "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOR3ZfUEk1NU4tYk9OeFBPekM1bkh6YVduckgxWDJnTWVrSmI1TFFtb2t1RXNOUXp5OTNzWHQ3MkRKWG5SV1Z2X19jenRmMFZhcVVHNHU3b0dJYVdBTDhudV96UEZIOWc2U3ZRaWEtV0tPUkRQTGZkNnREUHFSRnU1NFRIUVI2a3l6a1A5RXRaTXRsMVpZUlVKclFkSWROX05NanV2aVhmVWV3a2U0cVVZakVHNThSd3VZOThLUXhfLW1RRHlOX0RkTFlVeERjX0tCQlowSTdrQzdVM2FjeF9ma21zanF0dXBfVzlycDNIUWJleG9oNFpPZTVYUjZtOFUyS0h4c1YzbnJNVUg4QWJVSWVvZmN5RUxmUUxsNDhhQXI4bS1zTDFrU2g0Mno5OU9CTm84Q2FyQUU4cWhRd1FOTG9lTHN6d1Jv?oc=5",
+   "summary": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion TradingView",
+   "published": 1798464600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "0c505f58f59969d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "11b7164335a882ec": {
+   "title": "Bitmine Continues Stock Buybacks After Ending Ether Purchases, Spends $27 Million Last Week - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XMjNCSUJBYlZKZHJJc09GWHhBWFk1YlhXbkxzRUdxT2xmbzFXMXZjRWYtWk56bm5QYmJ4RVhjZWQxdWNwOWhMWlN1Y3N6Sm5Nd1N2YQ?oc=5",
+   "summary": "Bitmine Continues Stock Buybacks After Ending Ether Purchases, Spends $27 Million Last Week bloomingbit",
+   "published": 1798465720,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "11b7164335a882ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "398979690d841174": {
+   "title": "XRP Lands Wall Street Journal Ad as Analyst Backs $26.30 Despite Looming Q4 Record Loss - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWZmODNkeUk5NWlmU29hbkFkc3FBd2kyNGhJRExaZG52aTdnNE9kTzFsRlM3YUdwelNjd2QxdTM2M1ZTZmxFb1hURkFSTUMtU2FON1doMFNVWkhBQU9XT1Vydzk3MEpQYmlOdUJVNGZrdGlOLXVWaEUzNXg3MlFwNDdfVVhHOEM4aFloS1lVX0otMkczcHc?oc=5",
+   "summary": "XRP Lands Wall Street Journal Ad as Analyst Backs $26.30 Despite Looming Q4 Record Loss CCN.com",
+   "published": 1798465036,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "398979690d841174",
+   "score": -0.0,
+   "words": [
+    "loss",
+    "record"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39f51a23b1a5de24": {
+   "title": "How Much XRP Do the 100 Largest Wallets Control? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdUdfMXBtQ3ZHSW83Nkx1UGFlY1dnMTFXb1N1eGhQZHE3eTQxenlocTJYR1l3ZTEwOTg2MWdwR29KUWZJUmhTbGI3M200dmpIRjZheW00cHR2RlRYemhhem11MHFYM2ZEWUgzTDllbDVhQmRYLXdCTkJPcm1Rb2NjUA?oc=5",
+   "summary": "How Much XRP Do the 100 Largest Wallets Control? Coinpaper",
+   "published": 1798465514,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "39f51a23b1a5de24",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f4883a498b0cf09": {
+   "title": "XRP Sees Biggest Deposit Dominance of 2026 on Binance - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHVrejZ2Y08yZWVucThtS1dSM2JmYTk5TU1Bbk8tLUNfRUY2MVJwYXdzaW1TWDlTYkV6X0FQTkxlRkd4OVVZLUxsUGlxZ1dWbzU5eW11SmZheFdWQjRDaThRZHRCeDZSR2pONlRaV21XejJvVGx0bXI3M2RXV3kzdjJRMDNEb2dILTJXUk9vS1MxcUZOTjRxZzJBNGd6YXp1NmJUMm9lSVV4dlYxT2IwTw?oc=5",
+   "summary": "XRP Sees Biggest Deposit Dominance of 2026 on Binance TradingView",
+   "published": 1798458279,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "1f4883a498b0cf09",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1614f02bb2ec0b62": {
+   "title": "XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM1Qxc24xNFpBdkhuN2NwYndOdUd0eVVMN21vMlo5V1hVY2dYUFNRZjdsRUVkNEgya0lEaFl4SHdEN1I4MGc1Z1lCOUN5Y29WQWNBcXhtZmJ3UVNXSDF3Z1ZqT0RqUENqcWc2amhjZDk4UWMzMWVQOElGNW1Sd01aOVV3MkRyelZIa3JkYjBfLWNRSTBfeks0cTBIS1p4SWtUaFV5X3k5cktWdw?oc=5",
+   "summary": "XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? CryptoRank",
+   "published": 1798443579,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "1614f02bb2ec0b62",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "967c38712f89fa81": {
+   "title": "Aave Whale Builds $310 Million USDe Position on Avalanche - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbVFTeTlRVDdfRXZQc19Fa1ZVamI5REYtaFFDV1lfRWJsNjY1bzVWWnRTakh4VGFBb2RUNmpuNkp5QWp2dHRuUG41bzhPZlZfQnlwS0htS3U4eUFnQWNsNWQtWkFLdXNlSmhvekxBME9iRmowTC1CcVNLTWM5alpVTWlWX2hkR0JIazJ1eGVEZWJPU09SWFg2RUZVeVJNemJ0dkM3M0p4VThMZEtPbG1reUVnU2lLeDVDRWc?oc=5",
+   "summary": "Aave Whale Builds $310 Million USDe Position on Avalanche WEEX",
+   "published": 1798449799,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798465867,
+   "id": "967c38712f89fa81",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b870d4ee85606ca": {
+   "title": "Bitcoin Quantum Debate, Stablecoin Rules & Circle’s $300M Deal - StealthEX",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSE54MnJ4MDBBRm1sVHhJR0JSa3B0ZkRXQ3dpa2haRXFNcGVuLS1IeDVSNHBjcnZmeWlkbDBvbkdBQXY4X0hmRGM3VXpSbXRDVUpPamJHYWxPZnVBSFZuSzA4OTJTYUI1REJsOWowb0V2NE0zSzF6SVJud1dvdWFuR1NGRV85ZVQtRE9EWQ?oc=5",
+   "summary": "Bitcoin Quantum Debate, Stablecoin Rules & Circle’s $300M Deal StealthEX",
+   "published": 1798465379,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798465867,
+   "id": "2b870d4ee85606ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
