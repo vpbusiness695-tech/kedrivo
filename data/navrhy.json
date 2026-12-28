@@ -23504,11 +23504,11 @@
   "409": {
    "coin": "DOGE",
    "direction": "short",
-   "quality": 80,
+   "quality": 84,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 22.2,
-    "RSI": 3.1,
+    "RSI": 6.8,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -23529,12 +23529,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment DOGE −0,38 (5 zpráv za 24 h)",
-    "trend: cena 0,0475 $ pod 50h průměrem 0,0485 $ (−2,03 %)",
-    "RSI 14: 32",
-    "ATR 14 h: 0,0003 $ (0,66 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "trend: cena 0,0476 $ pod 50h průměrem 0,0485 $ (−1,83 %)",
+    "RSI 14: 35",
+    "ATR 14 h: 0,0003 $ (0,67 %)",
+    "riziko trhu: 🟢 Nízké (29/100)"
    ],
-   "reason_short": "„Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees“; sentiment DOGE −0,38 (5 zpráv za 24 h); trend: cena 0,0475 $ pod 50h průměrem 0,0485 $; RSI 14: 32",
+   "reason_short": "„Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees“; sentiment DOGE −0,38 (5 zpráv za 24 h); trend: cena 0,0476 $ pod 50h průměrem 0,0485 $; RSI 14: 35",
    "news": [
     {
      "title": "Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC - Benzinga",
@@ -23553,7 +23553,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0480 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0485 $.",
    "ts": 1798434110,
-   "valid_until": 1798442464,
+   "valid_until": 1798443087,
    "paper": true,
    "trend_ok": true,
    "sma50": 0.0484752762,
@@ -23601,7 +23601,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3426.78
+    "notional_after": 3388.9
    },
    "id": "409",
    "status": "novy",
@@ -23609,7 +23609,7 @@
    "messages": [
     6970
    ],
-   "checked_ts": 1798435264,
+   "checked_ts": 1798435887,
    "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>81</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 22\n\nVstup: <b>0,0475 $</b>\nStop-loss: <b>0,0480 $</b> (1,5 × ATR)\nCíl 1: <b>0,0468 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0466 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 46/50 obchodů)</b>\nPozice: 72 288,51120 DOGE ≈ 3 434,87 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE00ZUVwOU5KbjJRY3k4NUN5WlhOQ2JTSnpsaDVnYUVlamxkeVlGUF9ySThGZ1R5VjZOU3dQTF93V21acjUwcEZhb0taMXppU0R4N3Y1eWs5TkF4QQ?oc=5\">Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net</a> (Google News: dogecoin, −0,98)\n📰 <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0VMenJIeEZVd1lzNkw2U2dRTTQwelc5TG5iTE13alRQRmZzdmNwc3dRWllUNUhRSm10M1hFTjl4ZnJhTWNXbFdYYWRFZDhIZ0JiQWduV1AxRmJYdVlLNVFjOVFrZUFDdkdmMWxrN2QtT0NncTNnRkJ1T243cktEbzE4aHoxdXV5Wlp6M3NxVDJDaTB5akJYS2ZVbzE1ZHZxX0hMeXFIMkhfcHl6?oc=5\">Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC - Benzinga</a> (Google News: bitcoin, −0,68, 2× zdroje)\n• sentiment DOGE −0,38 (6 zpráv za 24 h)\n• trend: cena 0,0475 $ pod 50h průměrem 0,0485 $ (−1,98 %)\n• RSI 14: 33\n• ATR 14 h: 0,0003 $ (0,66 %)\n• riziko trhu: 🟢 Nízké (28/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0480 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0485 $.\n⏳ Platí do 08:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (DOGE short): 8×, úspěšnost 38 %, průměr −0,18R\n🥈 Druhý nejlepší: LTC short se skóre 91\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
