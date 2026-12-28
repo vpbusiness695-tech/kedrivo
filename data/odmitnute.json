@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 402,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.12258,
+   "sl": 0.12387874369057444,
+   "sl_initial": 0.12387874369057444,
+   "tp1": 0.12063188446413832,
+   "tp2": 0.1199825126188511,
+   "tp": 0.1199825126188511,
+   "qty": 13118.984328055913,
+   "qty_open": 13118.984328055913,
+   "risk_usd": 19.3,
+   "notional": 1608.13,
+   "entry_ts": 1798447872,
+   "checked": 1798447872,
+   "reason": "„Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance fu“; sentiment ADA −0,26 (3 zpráv za 24 h); trend: cena 0,1226 $ pod 50h průměrem 0,1253 $; RSI 14: 33",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": "411",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.13,
+   "last_price": 0.12258,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance futures stay heavily tilted long - blockchain.news",
+   "fees": 0.804063,
+   "slippage": 0.321625,
+   "funding": 0.0,
+   "funding_ts": 1798447872,
+   "trailing": false,
+   "atr": 0.0008658291270496326,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 30 je přeprodané"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -28072,11 +28131,11 @@
    1.09
   ]
  ],
- "next_id": 402,
+ "next_id": 403,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798447872,
+  1798448502,
   1.09
  ]
 }

@@ -22821,7 +22821,7 @@
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 10.0,
-    "RSI": 5.7,
+    "RSI": 5.6,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -22841,13 +22841,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC +0,06 (90 zpráv za 24 h)",
-    "trend: cena 48 189 $ pod 50h průměrem 49 338 $ (−2,33 %)",
+    "sentiment BTC +0,06 (92 zpráv za 24 h)",
+    "trend: cena 48 184 $ pod 50h průměrem 49 338 $ (−2,34 %)",
     "RSI 14: 34",
-    "ATR 14 h: 311,07 $ (0,65 %)",
-    "riziko trhu: 🟢 Nízké (30/100)"
+    "ATR 14 h: 289,21 $ (0,60 %)",
+    "riziko trhu: 🟢 Nízké (28/100)"
    ],
-   "reason_short": "„Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView“; sentiment BTC +0,06 (90 zpráv za 24 h); trend: cena 48 189 $ pod 50h průměrem 49 338 $; RSI 14: 34",
+   "reason_short": "„Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView“; sentiment BTC +0,06 (92 zpráv za 24 h); trend: cena 48 184 $ pod 50h průměrem 49 338 $; RSI 14: 34",
    "news": [
     {
      "title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView",
@@ -22866,7 +22866,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 48 656 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 338 $.",
    "ts": 1798447872,
-   "valid_until": 1798455072,
+   "valid_until": 1798455702,
    "paper": true,
    "trend_ok": true,
    "sma50": 49338.044,
@@ -22885,7 +22885,7 @@
     "winrate": 42.4,
     "winrate_low": 32.4,
     "kelly": -0.2555,
-    "why": "pásmo vráceno do fáze A (ztrátové 867× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 868× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -22914,7 +22914,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3481.01
+    "notional_after": 3708.42
    },
    "id": "410",
    "status": "novy",
@@ -22922,7 +22922,7 @@
    "messages": [
     7007
    ],
-   "checked_ts": 1798447872,
+   "checked_ts": 1798448502,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>48 189 $</b>\nStop-loss: <b>48 656 $</b> (1,5 × ATR)\nCíl 1: <b>47 489 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>47 256 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 59/50 obchodů)</b>\nPozice: 0,07224 BTC ≈ 3 481,01 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmwwQUZxalAyT3NFSEVDSUxMbUZseU41TUVsVHNmYXdvNGVUVXdlRTFZMHBkbUg5bG5IdE9YZWo2LVVWeG9qX2lZelVNd3k5QzB2SG1zUTRyS2JyYVlCOW9CNUUzWTRSVGVJZ1hyQkdkTWFpZEk5aHNTTTYzSmlRV3R2a1BORHA3UHZpUHhQNHZ1blJibXo0bjQyX2RoTGt4UUc2OEtqT083emlJUEVFcVpuU2xKczljODFsYnZWWQ?oc=5\">Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView</a> (Google News: bitcoin, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2pCcU9ZZ0tCbzI2WjJ6eEwwcWpIaFJhczJhN3ZtLTZEZjdEdGRjTzFvNUUtS0NzOTdzbGZ6NnhYZ1hCb0FLTFJNWWRXaWdLLWQzLXYybS1YanE1MXN6eFBfMW9IWjJnamxKVkVsQlljT1B0NGRMTnQ1T2Fwa3lBel9lelU3Wm1RU3BFSGJlNndUOWMtSE5jYnAzTS1XaEtnSi1KRi14aTZpMG0wcDloYlNIb0xFOENkMTAw?oc=5\">Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun</a> (Google News: ethereum, −0,95)\n• sentiment BTC +0,06 (90 zpráv za 24 h)\n• trend: cena 48 189 $ pod 50h průměrem 49 338 $ (−2,33 %)\n• RSI 14: 34\n• ATR 14 h: 311,07 $ (0,65 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 48 656 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 338 $.\n⏳ Platí do 11:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 28×, úspěšnost 50 %, průměr +0,17R\n🥈 Druhý nejlepší: ETH short se skóre 83\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   },
   "411": {
@@ -23021,10 +23021,14 @@
     "notional_after": 1608.13
    },
    "id": "411",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1798447872
+   "checked_ts": 1798447872,
+   "invalid_reason": "RSI 30 je přeprodané",
+   "closed_ts": 1798448502,
+   "tracked": true,
+   "trade_id": 402
   }
  }
 }
