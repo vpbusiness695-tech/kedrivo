@@ -16,15 +16,15 @@
    "risk_usd": 39.15,
    "notional": 4184.95,
    "entry_ts": 1798417270,
-   "checked": 1798425103,
+   "checked": 1798425675,
    "reason": "„Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bl“; sentiment BTC +0,09 (66 zpráv za 24 h); trend: cena 49 176 $ pod 50h průměrem 49 601 $; RSI 14: 34",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 38.38,
-   "last_price": 48690.6,
+   "unrealized": 32.76,
+   "last_price": 48756.6,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 19.02,
    "notional": 1687.79,
    "entry_ts": 1798425103,
-   "checked": 1798425103,
+   "checked": 1798425675,
    "reason": "„Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net“; sentiment DOGE −0,38 (6 zpráv za 24 h); trend: cena 0,0478 $ pod 50h průměrem 0,0486 $; RSI 14: 30",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.18,
-   "last_price": 0.04777047,
+   "unrealized": -0.46,
+   "last_price": 0.04775,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -10367,14 +10367,14 @@
   ],
   [
    1798423306,
-   1994.78
+   1989.88
   ]
  ],
  "next_id": 130,
  "streak_reset": 1798330500,
  "pause_until": 1798416900,
  "equity_last": [
-  1798425103,
-  1994.78
+  1798425675,
+  1989.88
  ]
 }
