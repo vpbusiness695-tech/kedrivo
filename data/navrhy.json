@@ -23607,10 +23607,14 @@
     "notional_after": 3306.7
    },
    "id": "408",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1798429874
+   "checked_ts": 1798429874,
+   "invalid_reason": "RSI 30 je přeprodané",
+   "closed_ts": 1798430420,
+   "tracked": true,
+   "trade_id": 400
   }
  }
 }
