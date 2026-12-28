@@ -2,65 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 409,
-   "coin": "LTC",
-   "direction": "short",
-   "entry": 40.28,
-   "sl": 40.28,
-   "sl_initial": 40.7654756348139,
-   "tp1": 39.55178654777915,
-   "tp2": 39.309048730372204,
-   "tp": 39.309048730372204,
-   "qty": 71.19599469849075,
-   "qty_open": 35.597997349245375,
-   "risk_usd": 38.6,
-   "notional": 2867.77,
-   "entry_ts": 1798462911,
-   "checked": 1798475504,
-   "reason": "„Litecoin drops over 5% amid bearish technical alignment below key moving averages - Trader“; sentiment LTC −0,71 (2 zpráv za 24 h); trend: cena 40,28 $ pod 50h průměrem 41,76 $; RSI 14: 31",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": "422",
-   "tp1_hit": true,
-   "partial_pnl": 25.92,
-   "unrealized": 43.5,
-   "last_price": 39.71,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin drops over 5% amid bearish technical alignment below key moving averages - Traders Union",
-   "fees": 2.137869,
-   "slippage": 0.855148,
-   "funding": -0.286208,
-   "funding_ts": 1798473600,
-   "trailing": false,
-   "atr": 0.3236504232092662,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.4 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "RSI 29 je přeprodané",
-   "tp1_ts": 1798475340
-  },
-  {
    "id": 410,
    "coin": "ADA",
    "direction": "short",
@@ -75,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3373.26,
    "entry_ts": 1798449677,
-   "checked": 1798475504,
+   "checked": 1798476075,
    "reason": "„Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance fu“; sentiment ADA −0,38 (2 zpráv za 24 h); trend: cena 0,1230 $ pod 50h průměrem 0,1245 $; RSI 14: 43",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "412",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 25.74,
-   "last_price": 0.122,
+   "unrealized": 23.0,
+   "last_price": 0.1221,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -133,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 3457.15,
    "entry_ts": 1798456870,
-   "checked": 1798475504,
+   "checked": 1798476075,
    "reason": "„Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfe“; sentiment DOGE −0,19 (6 zpráv za 24 h); trend: cena 0,0472 $ pod 50h průměrem 0,0480 $; RSI 14: 43",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": "417",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 11.99,
-   "last_price": 0.04694,
+   "unrealized": 9.79,
+   "last_price": 0.04697,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -26442,6 +26383,71 @@
    "gross_pnl": 60.69,
    "pnl": 57.11,
    "r": 1.48
+  },
+  {
+   "id": 409,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 40.28,
+   "sl": 40.28,
+   "sl_initial": 40.7654756348139,
+   "tp1": 39.55178654777915,
+   "tp2": 39.309048730372204,
+   "tp": 39.309048730372204,
+   "qty": 71.19599469849075,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 2867.77,
+   "entry_ts": 1798462911,
+   "checked": 1798475504,
+   "reason": "„Litecoin drops over 5% amid bearish technical alignment below key moving averages - Trader“; sentiment LTC −0,71 (2 zpráv za 24 h); trend: cena 40,28 $ pod 50h průměrem 41,76 $; RSI 14: 31",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": "422",
+   "tp1_hit": true,
+   "partial_pnl": 25.92,
+   "unrealized": 0.0,
+   "last_price": 39.71,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin drops over 5% amid bearish technical alignment below key moving averages - Traders Union",
+   "fees": 2.837531,
+   "slippage": 1.135013,
+   "funding": -0.286208,
+   "funding_ts": 1798473600,
+   "trailing": false,
+   "atr": 0.3236504232092662,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 29 je přeprodané",
+   "tp1_ts": 1798475340,
+   "exit": 39.309048730372204,
+   "exit_ts": 1798475820,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 60.48,
+   "pnl": 56.79,
+   "r": 1.47
   }
  ],
  "equity": [
@@ -28915,14 +28921,14 @@
   ],
   [
    1798473074,
-   -122.14
+   -113.79
   ]
  ],
  "next_id": 415,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798475504,
-  -122.14
+  1798476075,
+  -113.79
  ]
 }
