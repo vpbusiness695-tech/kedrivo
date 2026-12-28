@@ -6,7 +6,7 @@
    "coin": "BTC",
    "direction": "short",
    "entry": 49176,
-   "sl": 48639.337436870046,
+   "sl": 48622.23743687005,
    "sl_initial": 49566.937436870045,
    "tp1": 48589.59384469494,
    "tp2": 48394.12512625991,
@@ -16,15 +16,15 @@
    "risk_usd": 39.15,
    "notional": 4184.95,
    "entry_ts": 1798417270,
-   "checked": 1798435887,
+   "checked": 1798436461,
    "reason": "„Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bl“; sentiment BTC +0,09 (66 zpráv za 24 h); trend: cena 49 176 $ pod 50h průměrem 49 601 $; RSI 14: 34",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 24.95,
-   "unrealized": 57.79,
-   "last_price": 48301.4,
+   "unrealized": 57.84,
+   "last_price": 48300.1,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -58,7 +58,7 @@
    "base_risk_usd": 39.15,
    "orig": "papir:128",
    "tp1_ts": 1798425960,
-   "trail_best": 48248.4
+   "trail_best": 48231.3
   },
   {
    "id": 229,
@@ -75,15 +75,15 @@
    "risk_usd": 19.02,
    "notional": 1687.79,
    "entry_ts": 1798425103,
-   "checked": 1798435887,
+   "checked": 1798436461,
    "reason": "„Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net“; sentiment DOGE −0,38 (6 zpráv za 24 h); trend: cena 0,0478 $ pod 50h průměrem 0,0486 $; RSI 14: 30",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.25,
-   "last_price": 0.04756,
+   "unrealized": 6.61,
+   "last_price": 0.04755,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -16586,14 +16586,14 @@
   ],
   [
    1798434668,
-   1698.05
+   1698.46
   ]
  ],
  "next_id": 230,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798435887,
-  1698.05
+  1798436461,
+  1698.46
  ]
 }

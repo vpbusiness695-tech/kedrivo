@@ -1,22 +1,5 @@
 {
  "articles": {
-  "9228d854510947ad": {
-   "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSnJXR2pTV1ZtTmF1dlduaTZRUy1mZnFkYmlsSlBJWE1FbEEwazd2cDVfanNuZU9jMV9QM3kwWHRMNFFuSFllaTRTNnQtUDBhWng5MnBXUURhWlU4NlA0YUpPczkxT2l6YTBPQmRHeEY4Q1p3Tl9Wb0NWbTBvVHdUVExYeV9QZ3JXMVZwejhvdmMzSzdGMjV1Q2ltNUZBY2psakhwcEp4dFZiQnZjQlJvNUd2RWFlVTllTEdwZWl2U1dTUGpkbXdUUmdNT085by1nZjloRm1ZWHp4b2pVNk9pWGk3WW5UNmU2SnozVzV0X3dSdVl5cV9IOW44djNWMVVlT01OcXhVb1c3bmJiU2IyNHJVcmFrN0x5TkpYTA?oc=5",
-   "summary": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth. The Globe and Mail",
-   "published": 1798263221,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798263663,
-   "id": "9228d854510947ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "883bac4a1b683475": {
    "title": "Coin Edition’s 2026 Crypto Review: Did Institutional Bitcoin Adoption Pass the Bear Market Test? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FX3UzV2lrUmg3WHEwajBPSUpuU1M0ZzdEZlFnNjl6WXFFOElLMm5FXzdabHFGWFNxb1IzY2QzWm1WWE5UREpGSnJMdWJKWEN6YVBaUXdMUG8?oc=5",
@@ -1062,25 +1045,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "f5c9a25877a6fb3e": {
-   "title": "Thanks to expectations of a Fed interest rate hike, the US dollar strengthened significantly this year. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTVvRFRuQmJuakI0Nl9OV25ibXU1TV9oNUFEby00RS1RajJBc3REYmpPU0ZOZkJwOURjbkI2ZkxjMHFsaEpNZUZBcGJHZXFhRUNBUXV3NFNpLXRrb0dwdE54dDhtbVVlYmdxdTNRVENfRDhBY1B3UTI3NnF4ckNwa3VOaEZWSDFUTG8waQ?oc=5",
-   "summary": "Thanks to expectations of a Fed interest rate hike, the US dollar strengthened significantly this year. Vietnam.vn",
-   "published": 1798263357,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798273897,
-   "id": "f5c9a25877a6fb3e",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "1f5a8a277940a09c": {
@@ -4559,25 +4523,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2ceb7dbea67a83a4": {
-   "title": "Chainlink (LINK) Price Prediction 2027,2028 – 2030: Will LINK Price Reach $100? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sUHhJNVRNT20tQnFZZXE1TGZpd2lybVBqQm5xZHpaWHIzdHB1THlaOHhzOHJkT2piQTFLNmRDcFRKdGZ5YndVNnhFM0hNMHpFcVhacnpXX2gteWlaRmJtZUZ4WlMzbXE4ZDl5azFXU2haWDlw0gF6QVVfeXFMTllBUVRYSklBOUtPZmo3blVyTUdMQXJnMjd0Y1k5cUhKMWdoeGVRTldIOGJwRk9LWldGVlhPMFFKZU9RT2ZWNmVXRk9RWTdWNVV6RFNmOUpFNW5CT0NHV2RWMGl6M3MtOV8zOXV6TXNoUmplT3JwVnJlR3c?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction 2027,2028 – 2030: Will LINK Price Reach $100? Coinpedia",
-   "published": 1798263488,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798288738,
-   "id": "2ceb7dbea67a83a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "09d2ed038cdfe000": {
    "title": "Bitcoin Rally Faces Weak Spot Demand Despite $50K Recovery - Coinpedia",
@@ -17858,23 +17803,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "323cceb23fcbe954": {
-   "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth. - Longbridge",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wLWlTTEVCbWVhN0dfR00tQ2tVRmpiT09jSVNHbHVLNWRKTVktNWlqVVo5d3hiWnBEUGNQQ2M1WEUxaF9kTS1zUmRoM003V3dHS0E?oc=5",
-   "summary": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth. Longbridge",
-   "published": 1798263375,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798348103,
-   "id": "323cceb23fcbe954",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "ba63c484bf701593": {
    "title": "Etherscan to End MegaETH Explorer and API Support Dec. 31",
    "link": "https://thedefiant.io/news/infrastructure/etherscan-to-end-megaeth-explorer-and-api-support-dec-31",
@@ -24424,7 +24352,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "e18aa872bddcfbbf": {
    "title": "Dogecoin price on 27 Dec at 12:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -24856,7 +24784,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e8bcb03b3081997d": {
    "title": "Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - TradingView",
@@ -26964,7 +26892,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e3b50871fedabb8c": {
    "title": "Cardano (ADA) Price Today | Quotes & News - Moomoo",
@@ -31496,7 +31424,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "4b9b78130793617b": {
    "title": "Dogecoin price on 26 Dec at 4:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -35251,7 +35179,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7a2d0b35c62b5641": {
    "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -35268,7 +35196,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "74e9d6f0f7ab318d": {
    "title": "Convert 100 ADA (Cardano) to USD (United States Dollar) - Bybit",
@@ -36710,7 +36638,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "eae3a2651979d644": {
    "title": "As Bitcoin Rose, This Altcoin Fell 77% in a Week: Weekly Winners and Losers - Koin Bülteni",
@@ -36822,7 +36750,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3e124bdac9a6e1fb": {
    "title": "2026's Biggest Crypto Winners and Losers: Only 7 Billion-Dollar Coins Made Money - Bitcoin News",
@@ -37005,7 +36933,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "e01199e51a7d2562": {
    "title": "Dogecoin price on 27 Dec at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -38758,7 +38686,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "861e6a1843cb9611": {
    "title": "Avalanche price on 27 Dec at 2:15 am ET Prediction & Odds - Avalanche - OG Prediction Markets",
@@ -39801,7 +39729,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2e987a5e6d1f9453": {
    "title": "Ethereum price on 27 Dec at 9:30 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -39877,7 +39805,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "49216fe61c105175": {
    "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com India",
@@ -40454,7 +40382,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c9e7a5d294ff9998": {
    "title": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears - BW Businessworld",
@@ -41367,7 +41295,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3ec2e834f29518a0": {
    "title": "Gold Heads For Worst Annual Performance Since 2013, Prices Slide 1% - BusinessToday Malaysia",
@@ -41702,7 +41630,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "75d51eed6b89a51a": {
    "title": "TRON Price Today | Live TRX to USD Price, Chart & Market Data - Binance",
@@ -41719,7 +41647,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "846325cc77bbb7ec": {
    "title": "New federal law makes data centers pay for the grid costs they create - Crypto Briefing",
@@ -41988,7 +41916,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "31f2fa01e2be413a": {
    "title": "Bitcoin's Christmas Surge Fizzles as Price Slides to $48.5K, Slipping Below Key Cost Basis - finance.biggo.com",
@@ -42201,7 +42129,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "495f878104c950fb": {
    "title": "Dogecoin price on 27 Dec at 3:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -42543,6 +42471,135 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "a87f4be5b6c2632a": {
+   "title": "Solana Founder's 2027 Predictions: AI Risk, Robots, Quantum - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkNDRTFQUFRmZGRpLWNfOEVhM0h0WnlGSnd1bmsyaTVCdVE3ejlFS0x3TTVqOER1MHR3ajMzYU92NXBZY3BJVVI4VkxyY1JaaEYxVVF4WDdIbHY1Rzd4MDY2UlZUX3JFS2ZORFc0ckh6TGZqa29UM1dQd0pWcXhNVUlCRTh0TEhvcjF3UTM3MFl5WGc?oc=5",
+   "summary": "Solana Founder's 2027 Predictions: AI Risk, Robots, Quantum CoinMarketCap",
+   "published": 1798435800,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798436461,
+   "id": "a87f4be5b6c2632a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "624f339adf9e2380": {
+   "title": "Why is XRP still failing to beat $2 resistance from 2017? - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2k4WFZJaWxJQWZtc21GM19BVGxDdnJzRWNHSTJBQUdLUF8zaTJLWWhEYTc4b0tmOVhybDYwOE9UNmdXeGp2TVFqbktGeEp1VUpQNU9qUDh3VlQ4TTNsOHJIVjFyY1FIcDZYVGlxX3dPcU56c001YVU0M3RXZ0ZBaGJ2WTN3QU1FZGlEWGx0ZW5lZEJ3azlPYjhOSUpNZ0E5dzJyVlAtSGdBcEN6bWdUMnhR?oc=5",
+   "summary": "Why is XRP still failing to beat $2 resistance from 2017? CoinDesk",
+   "published": 1798435888,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798436461,
+   "id": "624f339adf9e2380",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26465bd67d3bae7d": {
+   "title": "Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84akZpbDdMOU8wdF9GM3hfVUtBUXVMbmRnYmNRYkJtZmxqRXVGMVpsVExFcjZxRDFPMkhIY2wwMmRRd2t0SmZtSzdZZDhLT1ZSNXpQOERmLUtuaFE?oc=5",
+   "summary": "Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? Cryptonews.net",
+   "published": 1798436254,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798436461,
+   "id": "26465bd67d3bae7d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f3f28b69f99cea8d": {
+   "title": "XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORkVKSnRqZm95S3o3dzVkZUFtMTdmQjZid2ZyajdKNTJsblJyZDNPN1BIeVd2enVjUlkzMGh1ejVtcXMzbkxwZXRlWkdYWHlmR2xvT2g0TU1yMmJMaHdFeTVoaUkwWXFrNGtRV0NYSEZ1ejBOOHBNaThtYWJhcUltcXVucno0S3RTNWQ4ZFF6MGFvVGllQ1czRGFyNjltNzRyUTRtVnhSelZoQdIBrwFBVV95cUxPdzd1UWpfeFAwOFNxclVQNURNeldXSF9IT1F6QldDeGVnMWQzTWFtZzA1eGNHZ1VjZUdBWW15OXd6Vm5vWjgwZDhKRVJoNUFadmU2WWlsWVAtX1M1RzdUb3J4SFpreHA3TGRxeHkzMkNCS3B5QXZtLUtfR0ViV2l1Zi1wM0JQYXgwRk0xMHk3SnJvZzN0V0wzN3NLTWhsdWdTejJPVDkxSXl1enhfT3dn?oc=5",
+   "summary": "XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? Coinpedia",
+   "published": 1798435582,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798436461,
+   "id": "f3f28b69f99cea8d",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "60d618f7892afed0": {
+   "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUVkQXJzc2xTczR6UDJFdDZPb2pDdW4td2U4OXNoVm1pdmFkbm9fUGFBYzUzV0RpWmhtZ1J5cWFDUjRUWENDRnF1Mm9obDNqVVJYcVB0elRWdE1fY0FkaGVoN1BRWlp0aDFwd1ZsdlhrZmI2VVBMMmVLYUZyT2o1N19GUFVWQkw3X3dmV28wYVh2MVJkQmZRVVRCLUwyNDY2blIxM2UzNnBIYlBwdW5kV0xLbWFmSnEyVUQtXw?oc=5",
+   "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh TradingView",
+   "published": 1798425780,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798436461,
+   "id": "60d618f7892afed0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "28f649fa6bc84f65": {
+   "title": "BOJ December summary signals backing for further rate hikes while urging caution above 1.5% - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaFdpdmsxbjhpWEFPbVBoZ2h0N3JCSGdidWt1azRGMDJON1dYdC1VbDlsX0VtRGhZd0tnaXJYT2ZZVzNaaGtwbUN0eW1hU195X3RoanZHNmJNa0hiRlhkb2Q1R0tGQld4cnY1X1VsUGhQeDhLcERHam9wZmNXdWQ4bXRGZHdUNUlackEzbWQzZ3pWWTEzXzU3NzQwS3R6bUVySDFFbGFvbmh5QXRWcjRlY3BUelppQ0ItdDZKWmNzQW03TUx6RjRJbkxQaDlLRnFwRmNPeUpPOGNxV3NMb2xLeEN4U0VrR3Ja?oc=5",
+   "summary": "BOJ December summary signals backing for further rate hikes while urging caution above 1.5% TradingView",
+   "published": 1798435310,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798436461,
+   "id": "28f649fa6bc84f65",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c77041ba670c475": {
+   "title": "CII seeks time-bound disposal of tax appeals, two TDS rates, rule-based refunds in FY28 budget - bfsi.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONUl6cjRHYlkxVUwxWExMVnlIS3ViNmdPdFZuSW9FMDdHZXJwMlc4WTl4WnZaN0xvbDBhNHBaTDFvemNITldrMjdVVTVFS0lYeVF0U3ZBQ3J5bmh0aWFrdWRWVFdzNkZ1MThYQVlaZHBwNURPNjZMckw0amdlYWx0Y0ZlZTdsUVV1RlF5TUtxa0U2RndOSzlkOEloX0lQUGY4Y2doT3dsVjd2NVVzZmpBaFlTU0hlV2pHTFR1STVLdEZhWnEzdTdTRFFYMUNISzJJaVI1V3MwWjZIaHlWVmNpSU9ZRVQ5Q3Bf0gHuAUFVX3lxTFBoeXo0WVg4RGNCcUtPMGtVVWZCTkJ6T0stS1VMUnBmWGhEQkVSNkdrU2R2RjVKVjZpWi1KWkJkTWtOWTdtY25TaGI4ZXRzSXU5c1dRMnN3dHhrcVdWMk1ITjhMS0kzSkMxZG5OLVN5b3dDdlI0ZVRuYnAzU0pjZnU5czZxZDBhZk0wZkFVeXN0ZERYTFkxdXYxWUtzVXVBUWRuLUNzS1ZOUVJMS1VrRmo4dHFHaGYyajFjQ3lZQzE2NV90bV80MlAwbmRRSzRCMTdOS2xBM0g0QlZOSXRaWVV1ZFJPUDJEaHpUMHhEUFE?oc=5",
+   "summary": "CII seeks time-bound disposal of tax appeals, two TDS rates, rule-based refunds in FY28 budget bfsi.economictimes.indiatimes.com",
+   "published": 1798435675,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798436461,
+   "id": "0c77041ba670c475",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
