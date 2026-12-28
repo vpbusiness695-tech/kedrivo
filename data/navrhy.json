@@ -1,5 +1,5 @@
 {
- "next_id": 410,
+ "next_id": 412,
  "items": {
   "210": {
    "coin": "SOL",
@@ -22813,6 +22813,218 @@
    "closed_ts": 1798442469,
    "tracked": true,
    "trade_id": 401
+  },
+  "410": {
+   "coin": "BTC",
+   "direction": "short",
+   "quality": 71,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 10.0,
+    "RSI": 5.7,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 10",
+   "entry": 48189,
+   "sl": 48655.60570241912,
+   "tp1": 47489.09144637133,
+   "tp2": 47255.78859516177,
+   "tp": 47255.78859516177,
+   "sl_dist": 466.60570241911495,
+   "qty": 0.07223656816155491,
+   "notional": 3481.0079831371695,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment BTC +0,06 (90 zpráv za 24 h)",
+    "trend: cena 48 189 $ pod 50h průměrem 49 338 $ (−2,33 %)",
+    "RSI 14: 34",
+    "ATR 14 h: 311,07 $ (0,65 %)",
+    "riziko trhu: 🟢 Nízké (30/100)"
+   ],
+   "reason_short": "„Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView“; sentiment BTC +0,06 (90 zpráv za 24 h); trend: cena 48 189 $ pod 50h průměrem 49 338 $; RSI 14: 34",
+   "news": [
+    {
+     "title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmwwQUZxalAyT3NFSEVDSUxMbUZseU41TUVsVHNmYXdvNGVUVXdlRTFZMHBkbUg5bG5IdE9YZWo2LVVWeG9qX2lZelVNd3k5QzB2SG1zUTRyS2JyYVlCOW9CNUUzWTRSVGVJZ1hyQkdkTWFpZEk5aHNTTTYzSmlRV3R2a1BORHA3UHZpUHhQNHZ1blJibXo0bjQyX2RoTGt4UUc2OEtqT083emlJUEVFcVpuU2xKczljODFsYnZWWQ?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.929,
+     "count": 1
+    },
+    {
+     "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2pCcU9ZZ0tCbzI2WjJ6eEwwcWpIaFJhczJhN3ZtLTZEZjdEdGRjTzFvNUUtS0NzOTdzbGZ6NnhYZ1hCb0FLTFJNWWRXaWdLLWQzLXYybS1YanE1MXN6eFBfMW9IWjJnamxKVkVsQlljT1B0NGRMTnQ1T2Fwa3lBel9lelU3Wm1RU3BFSGJlNndUOWMtSE5jYnAzTS1XaEtnSi1KRi14aTZpMG0wcDloYlNIb0xFOENkMTAw?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.947,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 48 656 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 338 $.",
+   "ts": 1798447872,
+   "valid_until": 1798455072,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 49338.044,
+   "rsi": 34.1314275380299,
+   "signal_type": "zpravy",
+   "atr": 311.07046827940997,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 59,
+    "winrate": 42.4,
+    "winrate_low": 32.4,
+    "kelly": -0.2555,
+    "why": "pásmo vráceno do fáze A (ztrátové 867× po sobě)",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.2",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3481.01
+   },
+   "id": "410",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    7007
+   ],
+   "checked_ts": 1798447872,
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>48 189 $</b>\nStop-loss: <b>48 656 $</b> (1,5 × ATR)\nCíl 1: <b>47 489 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>47 256 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 59/50 obchodů)</b>\nPozice: 0,07224 BTC ≈ 3 481,01 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmwwQUZxalAyT3NFSEVDSUxMbUZseU41TUVsVHNmYXdvNGVUVXdlRTFZMHBkbUg5bG5IdE9YZWo2LVVWeG9qX2lZelVNd3k5QzB2SG1zUTRyS2JyYVlCOW9CNUUzWTRSVGVJZ1hyQkdkTWFpZEk5aHNTTTYzSmlRV3R2a1BORHA3UHZpUHhQNHZ1blJibXo0bjQyX2RoTGt4UUc2OEtqT083emlJUEVFcVpuU2xKczljODFsYnZWWQ?oc=5\">Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView</a> (Google News: bitcoin, −0,93)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2pCcU9ZZ0tCbzI2WjJ6eEwwcWpIaFJhczJhN3ZtLTZEZjdEdGRjTzFvNUUtS0NzOTdzbGZ6NnhYZ1hCb0FLTFJNWWRXaWdLLWQzLXYybS1YanE1MXN6eFBfMW9IWjJnamxKVkVsQlljT1B0NGRMTnQ1T2Fwa3lBel9lelU3Wm1RU3BFSGJlNndUOWMtSE5jYnAzTS1XaEtnSi1KRi14aTZpMG0wcDloYlNIb0xFOENkMTAw?oc=5\">Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun</a> (Google News: ethereum, −0,95)\n• sentiment BTC +0,06 (90 zpráv za 24 h)\n• trend: cena 48 189 $ pod 50h průměrem 49 338 $ (−2,33 %)\n• RSI 14: 34\n• ATR 14 h: 311,07 $ (0,65 %)\n• riziko trhu: 🟢 Nízké (30/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 48 656 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 338 $.\n⏳ Platí do 11:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 28×, úspěšnost 50 %, průměr +0,17R\n🥈 Druhý nejlepší: ETH short se skóre 83\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "411": {
+   "coin": "ADA",
+   "direction": "short",
+   "quality": 68,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 9.1,
+    "RSI": 4.4,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, riziko trhu 10",
+   "entry": 0.12258,
+   "sl": 0.12387874369057444,
+   "tp1": 0.12063188446413832,
+   "tp2": 0.1199825126188511,
+   "tp": 0.1199825126188511,
+   "sl_dist": 0.001298743690574449,
+   "qty": 13118.984328055913,
+   "notional": 1608.1250989330938,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ADA −0,26 (3 zpráv za 24 h)",
+    "trend: cena 0,1226 $ pod 50h průměrem 0,1253 $ (−2,19 %)",
+    "RSI 14: 33",
+    "ATR 14 h: 0,0009 $ (0,71 %)",
+    "riziko trhu: 🟢 Nízké (30/100)"
+   ],
+   "reason_short": "„Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance fu“; sentiment ADA −0,26 (3 zpráv za 24 h); trend: cena 0,1226 $ pod 50h průměrem 0,1253 $; RSI 14: 33",
+   "news": [
+    {
+     "title": "Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance futures stay heavily tilted long - blockchain.news",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjdYN2IxRHpsOWN4RE1PR1hOS1FQVEw5TmxEa3dYQUxPbndhQWZMRVpaNDBCaE5vYzBmZFRhc2JpaVQweWJLSXVNdHA1cFlIbkp1VlVLTWUtbW9sVFpMMlBOdmFZTVByX1YyTk9uWnA1amp3ZjBwYVIzSkxnRWR2Y01zMTBOSUZLLU9hZi1WUl9qdw?oc=5",
+     "source": "Google News: cardano",
+     "score": -0.537,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,1239 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,1253 $.",
+   "ts": 1798447872,
+   "valid_until": 1798455072,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.12532152,
+   "rsi": 32.889373445067534,
+   "signal_type": "zpravy",
+   "atr": 0.0008658291270496326,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 24,
+    "winrate": 29.2,
+    "winrate_low": 16.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 24/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.2",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance futures stay heavily tilted long - blockchain.news",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1608.13
+   },
+   "id": "411",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798447872
   }
  }
 }

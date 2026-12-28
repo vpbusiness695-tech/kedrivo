@@ -16,15 +16,15 @@
    "risk_usd": 19.02,
    "notional": 1687.79,
    "entry_ts": 1798425103,
-   "checked": 1798447266,
+   "checked": 1798447872,
    "reason": "„Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net“; sentiment DOGE −0,38 (6 zpráv za 24 h); trend: cena 0,0478 $ pod 50h průměrem 0,0486 $; RSI 14: 30",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 12.48,
-   "unrealized": 26.35,
-   "last_price": 0.04689,
+   "unrealized": 25.82,
+   "last_price": 0.04692,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -59,6 +59,120 @@
    "orig": "papir:129",
    "tp1_ts": 1798441980,
    "trail_best": 0.0467
+  },
+  {
+   "id": 230,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 48189,
+   "sl": 48655.60570241912,
+   "sl_initial": 48655.60570241912,
+   "tp1": 47489.09144637133,
+   "tp2": 47255.78859516177,
+   "tp": 47255.78859516177,
+   "qty": 0.07622648631905736,
+   "qty_open": 0.07622648631905736,
+   "risk_usd": 40.74,
+   "notional": 3673.28,
+   "entry_ts": 1798447872,
+   "checked": 1798447872,
+   "reason": "„Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView“; sentiment BTC +0,06 (90 zpráv za 24 h); trend: cena 48 189 $ pod 50h průměrem 49 338 $; RSI 14: 34",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.57,
+   "last_price": 48189,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView",
+   "fees": 1.836639,
+   "slippage": 0.734656,
+   "funding": 0.0,
+   "funding_ts": 1798447872,
+   "trailing": true,
+   "atr": 311.07046827940997,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 40.74,
+   "orig": "papir:130"
+  },
+  {
+   "id": 231,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.12258,
+   "sl": 0.12387874369057444,
+   "sl_initial": 0.12387874369057444,
+   "tp1": 0.12063188446413832,
+   "tp2": 0.1199825126188511,
+   "tp": 0.1199825126188511,
+   "qty": 6921.799476727497,
+   "qty_open": 6921.799476727497,
+   "risk_usd": 10.18,
+   "notional": 848.47,
+   "entry_ts": 1798447872,
+   "checked": 1798447872,
+   "reason": "„Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance fu“; sentiment ADA −0,26 (3 zpráv za 24 h); trend: cena 0,1226 $ pod 50h průměrem 0,1253 $; RSI 14: 33",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.59,
+   "last_price": 0.12258,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance futures stay heavily tilted long - blockchain.news",
+   "fees": 0.424237,
+   "slippage": 0.169695,
+   "funding": 0.0,
+   "funding_ts": 1798447872,
+   "trailing": true,
+   "atr": 0.0008658291270496326,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.36,
+   "orig": "papir:131"
   }
  ],
  "closed": [
@@ -16606,14 +16720,14 @@
   ],
   [
    1798446072,
-   1726.63
+   1722.94
   ]
  ],
- "next_id": 230,
+ "next_id": 232,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798447266,
-  1726.63
+  1798447872,
+  1722.94
  ]
 }
