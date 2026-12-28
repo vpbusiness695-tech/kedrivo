@@ -1,94 +1,5 @@
 {
  "articles": {
-  "6b7f8817b79a68f6": {
-   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-   "published": 1798307760,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798308094,
-   "id": "6b7f8817b79a68f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "61be188df663b823": {
-   "title": "SHIB’s Chain Just Made Its First x402 Pay. What Now? - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JWW1wenMxVjVOcnlDdmhYUWVzZU9rX0hHQnhLak03ZnpvN0ZMNUc5YlpKZXc3dVY0TUYzY1FNU294LVdwN3EtX0prdkt0YWxaSUQ3N3dHYU8tLXRkVGpPYjFVaDdPUTJqTkFmRVdfMlEyZzZOODh6OU5xM0s?oc=5",
-   "summary": "SHIB’s Chain Just Made Its First x402 Pay. What Now? DailyCoin",
-   "published": 1798308000,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798308094,
-   "id": "61be188df663b823",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "68b2dfdc9d0c1c63": {
-   "title": "An XRP Ledger proposal would burn 30.8 billion ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOU0ycWZIb1BjUVc4N1lIMXp3THdRcF9BLUUyYXQ2RHRVWEV6Q3plWEgxZTdwU1VkUkNtYmFibDBWc2JoLUZYNFJuSEpYZmN3SXlkcW1MR0kyNk5IUzBFT2dRSE5mLTFfTjlXeWllWFpLZC1WTzBfdGNrWTlfOFU2Zm1GamNFNGdUaWtzaEJhQS0?oc=5",
-   "summary": "An XRP Ledger proposal would burn 30.8 billion ... Pluang",
-   "published": 1798307506,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798308094,
-   "id": "68b2dfdc9d0c1c63",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fac48696a8aa854f": {
-   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-   "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
-   "published": 1798308000,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798308666,
-   "id": "fac48696a8aa854f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "77fb5b73573fe879": {
-   "title": "Bitcoin Bull Michael Saylor Says People Fail Not Because of Bad Ideas, but Because They Chase ‘Good’ Ones - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWFF1OUJFQ01LUVVJSzJUSVBGbGRDTUIwSzJ6YTNTVVRoQ0xYTWtJbEhEMzRnazFMS2pBWXZJSUxpNVBBUGNybE1jcGo5U2VJbXcteDB5TmtuR21KUE5sa2lLek43MVdIbjZiSnQta1FUS2x1cUFmWVpxc1FfZzFydnMwWTNKYnpwMjFEVXZyZHlYSUZFWW41V3FJWEgtd00wRFNraDFjVzZZaXJLdzRnZ0d4Mml0NnV2OXhiWDJPdXZhY2NGOGZnMURuaVE1b2tzejA1dC03ZW9KUW5pNWpNWncxMWw0SjRZdzYwaE1iVkRIQQ?oc=5",
-   "summary": "Bitcoin Bull Michael Saylor Says People Fail Not Because of Bad Ideas, but Because They Chase ‘Good’ Ones Benzinga",
-   "published": 1798308006,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798308666,
-   "id": "77fb5b73573fe879",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "0c5b2dd16d470127": {
    "title": "Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWdfLWZBdHg5Ymc1N2RzYVhFQ0hneHB3UEtSUEptSlh3eXZOeC14OERScE1SRW5EOUd0V0lBRDFDMUgxYUpCNXVuOXMtQmJrTGdmNDhwRWQzaUVRckdpYUdkQWxNMUJKUE9wM2sxMTlZNWstbThTdmw1a25mUjF5NjZ3cGNNZFg3TVZ5ZlZfSjdWR1NzREoyRTVLWldXVDFib2FkQ0N2MXYzX1lULXdLdUVFakZfYXE5NTVEWHc4YThDdw?oc=5",
@@ -422,44 +333,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "47ceeb84d7903bee": {
-   "title": "Cardano would trade near $0.995 if it matched S... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3hsTmJpekRNeHMyeThZVGdLSkctSkdWN29GTExZUGg2Um5Xb3UzT2VrVmhwMm1WMnc2bTdEM0lOVkg4cnMzTVotQ3N6R1ZaQnctQTZ5NXBrbDJkbENGbmdoTjBYYzdUaUtmaWlZUlktQUZRLU0yR2E5Y0hVa1ZhQmhnU2pUXzVUSlM5ZjBB?oc=5",
-   "summary": "Cardano would trade near $0.995 if it matched S... Pluang",
-   "published": 1798307916,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798311083,
-   "id": "47ceeb84d7903bee",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ec3e79688f59489f": {
-   "title": "A proposed XRP burn targets 30.8 billion escrow... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFNuNVhCWUhBR3NOZFFselA5b0JEbHdUdWxzNGt2UzFTaktrdXptSXhZNmJSMHpoMUx4RnVKSjBNNHU1OTREb21LelQ2YjcwWTVGYnpFekZOc0NPdm8tVDVFNjA5X1lRZkduZThKN2c2RVllSkxUUkRLZWFXeGt0ck9yTUJMcEs0SEVlY2ZmS1pBVTg?oc=5",
-   "summary": "A proposed XRP burn targets 30.8 billion escrow... Pluang",
-   "published": 1798307916,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798311083,
-   "id": "ec3e79688f59489f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c281cf36b49a520d": {
    "title": "ESMA’s MiCA Crypto Register Faces Link Errors and Duplicate Entries - KuCoin",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQjdFcFphMG5Qdl96bVFmSTdrLVZTZ1Bkbld0Y3BRRVhNS2xuT2FwdWFYT0dxZ3F6UjNKT3N5THpBNzRkSFBSbHBNVWI2UHhsUXJQdDFTLU1zLUVYSzJscXh4UFFvdWR2b2F0SnA1MXpyMy1NeTJLakhKa2NBNC03emQ3S3Y1bGotaHd2bWdJck5oQm9DLUtSMVFhNDd4RXA2dUNN?oc=5",
@@ -645,25 +518,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a87ee6940999670d": {
-   "title": "Bitcoin Bull Michael Saylor Says People Fail Not Because of Bad Ideas, but Because They Chase ‘Good’ Ones Instead of Doing This - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcTctQXhDRUpYdWRud1JsYVpIeXVVNWRSTVVWbVktOHhiek1WU0pUR0xNMUtBZ2VnNTRGdllKZGxkTndkejlqb0p5VjZJNFRlbU5kVl9scHlPRFoyTmZCbFFmVV9WMy0yTG9RMm04bzlaOUlCaW9LRnRTLXJKeG45MnVkdUJ5SjlKV2hNWHBXZ3BPamxJTVBDWE8teGMxOW52MXhuUVp0bVpYSTdWZjU0TGQtaWNIaVpFZDlwWmt4VFlfdjlkQ21kWVlsaTZBWFZ1UUkxUXJKeVdzbUVrTVNfVmZVVXl6eXozU0EwVnI5TEg0Y2NRQWtLcXR0c0lRcEdkM1MtbTIxMVBDaVNGWWFoLQ?oc=5",
-   "summary": "Bitcoin Bull Michael Saylor Says People Fail Not Because of Bad Ideas, but Because They Chase ‘Good’ Ones Instead of Doing This TradingView",
-   "published": 1798308006,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798312874,
-   "id": "a87ee6940999670d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "b0161c421640ea22": {
    "title": "TEPCO Divests Bitcoin Mining Subsidiary as Japan’s Surplus Energy Market Faces Commercial Test - FinanceFeeds",
@@ -5592,25 +5446,6 @@
    "big": false,
    "cluster_size": 95
   },
-  "b865450d556ee99d": {
-   "title": "Solana price on 26 Dec at 12:55 pm ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HVi0tWWxaYXVIcjN0azBSWUNOOFRRenZQclBGRlEwSmZZUUdJYWFHbXFxU0xiNlppMTNNR0FFRUEzS1ZRRDV5NUtybW12ajN1NHNxR0NhT1VGNmU4LWpERkdxYTNwMVVSQURQUDJxdmxIMFFK?oc=5",
-   "summary": "Solana price on 26 Dec at 12:55 pm ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798307700,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798347709,
-   "id": "b865450d556ee99d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 48
-  },
   "5dbe90cb84e1760a": {
    "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82dWNkLVJBSmYzSkY5SHFtTkV0em56U0xBcVU1dGloMVZ4THBfcy1QQ21OdWVmYm1uR1FpeGRlR01DR0xSeFpxbnYtakgwUFhFMkIyMmt3RFhMZy1VQzBB?oc=5",
@@ -7776,23 +7611,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c09b384654d2447b": {
-   "title": "US crypto regulation: The year in review and what’s at stake in 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNHp2T0JlRWRfZ2w1Wm50MTBsWWt0Z2E4UTlVSXhORTZsRzFRYlJiVzZYTkZ1SlotZF9kVTctcm1VektUd2VtVmZUQUhObFNPNndJTkVsei1qYWoxeUluNi0yZWF4U1FPRmZCaERwVkZmYnFReFpEc21YNlR1R0lpSGdLZThvVzlQOWllQTl3MWR6MWI5VUZyc1ZYU0VvOGtoaE9OdmRYallaUWd1QXk1Ukw0NVhiSVZoMHZ1XzRfR3JnTEp0WW1FVlVwUQ?oc=5",
-   "summary": "US crypto regulation: The year in review and what’s at stake in 2027 TradingView",
-   "published": 1798308000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798356078,
-   "id": "c09b384654d2447b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2ac08e848213d7bb": {
    "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027. - The Motley Fool",
@@ -11700,23 +11518,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "2395f1777a1d1bdf": {
-   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-   "published": 1798308000,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798371671,
-   "id": "2395f1777a1d1bdf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3829747754692131": {
    "title": "US M2 Money Supply Hits Record $23.6 Trillion. Will It Move Bitcoin? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY2tuZEd1N2F1dkQ4Y2gtYzlvWllVYmdBbVF3eGF6dTVKX1hNS2Z4eTZ5TXVOM0dMSkFqUUk3SWNpNHl6SEFNdlI3bkthdC11QnlYX04tMWVGNmt1UndBVmt1NFloSzlVTkljbzRZdjB4N010VWpUZ0lNT05fcE5rUG95b0oxU2drZDBuRGFYMEVOZw?oc=5",
@@ -14856,23 +14657,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a414907fe9f4ffc6": {
-   "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BVjBSOHFkX2ZHX0ZFTFNtdW4zZmhsT3lDYWVoQkwtcm41NjU3RUV2VnM3cEhaNEt4ZVBLejdvUHpMRUFFeU1ENHNfME52VjhzQVdzMFcxdw?oc=5",
-   "summary": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798307820,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798381269,
-   "id": "a414907fe9f4ffc6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "224514fa80e8578d": {
    "title": "Dogecoin would need to rise about 1,951% to rea... - Pluang",
@@ -22755,7 +22539,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6c1afca5f157b999": {
    "title": "US M2 Money Supply Hits Record $23.6 Trillion. Will It Move Bitcoin? - Cryptonews.net",
@@ -43429,7 +43213,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0b3d563a2d71e682": {
    "title": "Bitcoin Holds Above $49.7K Amid Liquidity Pressures; Ethereum Leads Gains with 2.27% - صحيفة مال",
@@ -44761,7 +44545,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "54ccb243b7a2c2c5": {
    "title": "AltLayer launches eth-rattle, an Ethereum execution-layer client built in Anthropic’s Rattle language - WEEX",
@@ -46258,7 +46042,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3501688884de0bde": {
    "title": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers - Yahoo! Finance Canada",
@@ -46673,7 +46457,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0c79cedd60fe9ce1": {
    "title": "Nvidia, Chip Stocks Fall Amid U.S.-China Trade Tensions Over Export Curbs, Cuba Attack - Investor's Business Daily",
@@ -47674,7 +47458,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3b0dd276b49a6704": {
    "title": "NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027? - 24/7 Wall St.",
@@ -48557,7 +48341,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6441eedc6e5e38f8": {
    "title": "Azerbaijan’s Parliament Passes Bill Barring Crypto Payments",
@@ -48574,7 +48358,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "adefd1514790a412": {
    "title": "Strategy Falls 4% as Bitcoin Slides Below $50K: Schiff Says Saylor “Forced Shareholders to Sell Their Bitcoin” - Yahoo Finance",
@@ -48808,6 +48592,230 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "4dd222331af8fc3b": {
+   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+   "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+   "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
+   "published": 1798480247,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1798480896,
+   "id": "4dd222331af8fc3b",
+   "score": -0.664,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "651d63b0c3ecc5fe": {
+   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000 - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XdXMwMDVuUjctWlNieVdyREFfTXRwbHJUWTRfV3B4UFhLYUl2d2ZYd0w0d3I0NU1CcmRPMVc1U3YwRHdQU1hzWmUtWFZSaWNQaDFWc0hENkZ5MnM4aWlNRGpfcWJ0RDFxOWdNQW15U09oTkJSbnRn?oc=5",
+   "summary": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000 Decrypt",
+   "published": 1798480247,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798480896,
+   "id": "651d63b0c3ecc5fe",
+   "score": -0.834,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b13ef4d633619313": {
+   "title": "Why the IRS can count a Bitcoin futures gain before you close the trade - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNejNqaE1YRGdWb0Flel9kWkdCS2FXVDlveWZjUlNWbVNhcEtJcHpDZ01vWDFuWG53X1NKSXkxNDRia1JEMk52endRbkktTllLNkFDYjh2dU1xUDNPTHBRdmJzTmdLNHZUMkRNRVRzWHBJRWZDU2JUWUpYd1Q5UjM4czJyS25HbE54MmJtMS1CNElWeTYzanAyV1FuUTI?oc=5",
+   "summary": "Why the IRS can count a Bitcoin futures gain before you close the trade CryptoSlate",
+   "published": 1798479636,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798480896,
+   "id": "b13ef4d633619313",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7f2d6d974dde3bcf": {
+   "title": "Ethereum Post-Quantum Security: Can the Network Handle AI and Quantum Threats? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOODgzLXRXTEFNcTZUWGhOOVozZnV3LUVDNmhEN3NnbjEzYmNMelhRTjVDYzJldEtUNVhhUTU5aUdiOXJqTFRzMW0zUks2Vjk3dHZfeG1CbmZvZzNJdldHempNOVNaRkZhTGtQbmZoWWpOckxGbUJCOEJmYjNhcHBCWXBiSUdxYk1EckdGV0ZCMnB5U3NQaEdlRFBJLXN0c3dXZzFNSjl5NNIB4wFBVV95cUxQZ3JXbEpuTmxPNXREc2xVZUR0SDl1ak9aQzNoeE14YVQzYnZpTUlRdm16YUhwMGtyWHhuRGIyNklQNmVEYkpXQXJiMDdIYzZ2NVQzd3pBYTBhRVBJZjlOYTQ4TW1TbXhpQm9YRFpDdUVtckxtYkI3cXU4bGV1ZE9TTEd6VHhmZHNJblktcWpUSUFLa0RxaVFYcWhIZFpHaDNVT2RrVWY1TEJIY0dmMjlIdU1mSHI2cEdKWGs1SzQxX0luRldkeDB3bXZDUHhKcVVGRVFYSjhCMzF2T1hDWXhMMUFSUQ?oc=5",
+   "summary": "Ethereum Post-Quantum Security: Can the Network Handle AI and Quantum Threats? Coinpedia",
+   "published": 1798465894,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798480896,
+   "id": "7f2d6d974dde3bcf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3f0e895c5cfdadde": {
+   "title": "Azerbaijan’s Parliament Passes Bill Barring Crypto Payments - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaV9MQXpuVnNLNU1HdDZ3Nm5VRThPUG5kdzcxbXhWaEpuVUtaTUhnSmxFVmVkbnBMcDlOU3ZaWjVmT0JmWGlCTzIyNVoxTWVObTd1WXRRMlZNYWRGRjVRUXZORjd3U3ZvZWZ3TDlMZXJEaUo1Tl9VU21nY0tVY0VhNlRpN05iak93WVlGYzlscnJCSU5yLW5aaXUyR2F4dw?oc=5",
+   "summary": "Azerbaijan’s Parliament Passes Bill Barring Crypto Payments The Defiant",
+   "published": 1798480688,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798480896,
+   "id": "3f0e895c5cfdadde",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1d2b327da4dccbb0": {
+   "title": "SCEX Gets Vietnam's No. 01 Crypto Exchange License - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUJGMzduT2VndWp3NG1lZVRGaFFJVVU2Wi1pMG9wSUo4NDhXalduWWh3UjRaYnMweVNKNHlnU2FUU3huUWg5ZHZPRkVZcHBkcjEwREhVS0pvV25UeF83OGtJelMzUThFNTNpdjF2VTdEX2xSZFBhU0VkcGQyM3RfOGJxMGVIUXVYQi10UzlRc0VBc090dXhxY1NtdHVaN2x3UENlVGhQUQ?oc=5",
+   "summary": "SCEX Gets Vietnam's No. 01 Crypto Exchange License shattered.io",
+   "published": 1798476542,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798480896,
+   "id": "1d2b327da4dccbb0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1e06d76e01d63e9": {
+   "title": "INSTITUTIONAL | Why is Nomura Selling its Crypto Arm Just 4 Months After Winning a Japan Licence? - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IWVdWc000RzVFdU44U19KTGNaZUR1MWdOZGdZek56dGl6QXhOMHdVUzBBb3J6Tmt6WjNZUVh1NnpsSVNWZzk1NkxvSHhUOHo5X1BBbHVldHlEcHdqNExHNTJRdnh2dlBxUW9jZmZFOVA?oc=5",
+   "summary": "INSTITUTIONAL | Why is Nomura Selling its Crypto Arm Just 4 Months After Winning a Japan Licence? BitKE",
+   "published": 1798477200,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798480896,
+   "id": "c1e06d76e01d63e9",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a0eacb7558bc0ba": {
+   "title": "Luxembourg Adopts Major Financial Regulatory Reforms - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZmVpS0tjZXJZTERET2pvVHhFanNIVEwzM0hZRGI3NTRmamYzRVRPeUtLd0dNd1VZeWsxNWxkZ2RGNm90Q3h1bks4bU9Lc3dlMzU0QldtLThzbWVvY1pLY3M5Z21zU0EzYVNSNE1Qb0c4OE5ucEZUNHlVRTlOdGVSTU1QcTdLc3pMYVBiTy01bHhkWlRFb3JETDVZVktRTUpkTk1vODhITjV4RVhsRWJNZjY0UnZ0SzZuNWxWOTh3?oc=5",
+   "summary": "Luxembourg Adopts Major Financial Regulatory Reforms Legal 500",
+   "published": 1798447026,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798480896,
+   "id": "9a0eacb7558bc0ba",
+   "score": 0.635,
+   "words": [
+    "adopts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ed29e133b0e06bb": {
+   "title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOWdwQW56cWg0RHhhMnRvUW1xTUxUbkg2T1BRTkROWnMzSkNTRnNLWnhEWEl1MVhpZ3h1M0lwaFpSWHN1ZHZ2cTliS3FNWmdTS2cyVHQxM3VrQUIyVkgwenkwYUt3RUU2TVhVQlgtRC1Rc2FlbHZfVEMxNE9vaGF4VVhZSy1sSUtjd3hqZWlhUTI0ZEw2djRrRUpuQVpnU0tvVnFDd0xzYmYwX3VDbnVCRGkyTnp5RGpPdzh2TXpvXy1KelNzLVZJblJvTG5rcGZmbTc4OHc0ZGNUdmNEZ3lJXzRkaEZhYmpFY3M4M092Mm5VZWppZ0dJ?oc=5",
+   "summary": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years The Globe and Mail",
+   "published": 1798475614,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798480896,
+   "id": "8ed29e133b0e06bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1c10d61e13dd7c28": {
+   "title": "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlA3OWtWWncwaTJkOGYwRVJkZEZWeFU1eEhnZU5aeTluMjZ6R1ZTNEM1TmhzVXkySzhaczVCM3lUUTc0ZkYyQWxGTl8ydjRFUkllcmpJb0FuTGp5T296cGZnaWlmaVFBRGgtWU1NcGlUWkZ1TEZ2bXZNclVjS3hUbkF2dzg5VkY1b1RwdHg2eFIteGpyNEZqMUFUa09kUG1KeXhvQXRxV1U2U2dUT0JRTHBoMWZVZ1RCV0pfcFBwZVozc096cmVVcUxYTQ?oc=5",
+   "summary": "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed Trefis",
+   "published": 1798477783,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798480896,
+   "id": "1c10d61e13dd7c28",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "79f367c18bc76f6d": {
+   "title": "Cathie Wood's Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Two Weeks. The Stock Is Up 15% This Year - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWHVTNTVFaGVnRnhaU2VyNmtIVXkyMnhBWTNNOGcyWG90N2p3Y1JEczZYcmp3RVRJWElBRFI3RFFtT3JFVXlmQVZydnc1RG51NTVFMmEzaHo4dWV4QjJaUnBUY19MZWpEYzh5WEFPeGUtdFJNRWdjWWdrTlVYMUpkTXRFYjdHSDU3ZV85SVN3cWN2bHpSQ2YyeTNTOGlmQm92NUJ1WUROYXJ2MkdrYkJlN2ZGak1vYmJmZFdySFcxdDh2WmM0MkVsZUtwWGx4TTFxMFBJVXdRdVBocmtPM2pQdng0eXVGcl9jcGxBSEMyTQ?oc=5",
+   "summary": "Cathie Wood's Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Two Weeks. The Stock Is Up 15% This Year 24/7 Wall St.",
+   "published": 1798480320,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798480896,
+   "id": "79f367c18bc76f6d",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1a55b1bb1fdd4b89": {
+   "title": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaFBrZGZFNGtEd1QwVWVEOVc0dkFtVG1LWDZfNEh1Y19VQXFZeXdDTHBlcVNNdkhKbkNqU2E4YVM0ODlUZkExMC1CZ2FlZm5OZ0F4dHFxOTZyLVR4VndqaEgyVUZPdUhNTmVEV25WV1k2VXk0SUhZZjJKZXBEMWhGU045ZlFCSW5tY1FRaV94R01GNTE2U1F4WkhJckJXQzdVemhWbWJrdDJlWDRxaTBKTWwxbDB5N21CQ3FfTGFGaWEtdl9JV1BubDJZY3ljUE40TkE2NUZOQmN2RU5FeENHSzkxTEc4MVJBQ19HVUNkVXZpMU44?oc=5",
+   "summary": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide 24/7 Wall St.",
+   "published": 1798480380,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798480896,
+   "id": "1a55b1bb1fdd4b89",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
