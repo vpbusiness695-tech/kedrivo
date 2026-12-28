@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1608.13,
    "entry_ts": 1798447872,
-   "checked": 1798447872,
+   "checked": 1798449072,
    "reason": "„Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance fu“; sentiment ADA −0,26 (3 zpráv za 24 h); trend: cena 0,1226 $ pod 50h průměrem 0,1253 $; RSI 14: 33",
    "quality": 68,
    "trend_ok": true,
    "suggestion_id": "411",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.13,
-   "last_price": 0.12258,
+   "unrealized": 1.24,
+   "last_price": 0.1224,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -28128,14 +28128,14 @@
   ],
   [
    1798446072,
-   1.09
+   2.33
   ]
  ],
  "next_id": 403,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798448502,
-  1.09
+  1798449072,
+  2.33
  ]
 }

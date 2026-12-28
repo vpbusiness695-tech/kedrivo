@@ -16,15 +16,15 @@
    "risk_usd": 40.74,
    "notional": 3673.28,
    "entry_ts": 1798447872,
-   "checked": 1798448502,
+   "checked": 1798449072,
    "reason": "„Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView“; sentiment BTC +0,06 (90 zpráv za 24 h); trend: cena 48 189 $ pod 50h průměrem 49 338 $; RSI 14: 34",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.61,
-   "last_price": 48255.1,
+   "unrealized": -2.08,
+   "last_price": 48182.5,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,7 +72,7 @@
    "risk_usd": 10.18,
    "notional": 848.47,
    "entry_ts": 1798447872,
-   "checked": 1798448502,
+   "checked": 1798449072,
    "reason": "„Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance fu“; sentiment ADA −0,26 (3 zpráv za 24 h); trend: cena 0,1226 $ pod 50h průměrem 0,1253 $; RSI 14: 33",
    "quality": 68,
    "trend_ok": true,
@@ -10517,14 +10517,14 @@
   ],
   [
    1798446072,
-   2029.8
+   2035.33
   ]
  ],
  "next_id": 132,
  "streak_reset": 1798330500,
  "pause_until": 1798416900,
  "equity_last": [
-  1798448502,
-  2029.8
+  1798449072,
+  2035.33
  ]
 }
