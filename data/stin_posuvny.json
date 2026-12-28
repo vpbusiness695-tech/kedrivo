@@ -16,15 +16,15 @@
    "risk_usd": 39.15,
    "notional": 4184.95,
    "entry_ts": 1798417270,
-   "checked": 1798444274,
+   "checked": 1798444903,
    "reason": "„Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bl“; sentiment BTC +0,09 (66 zpráv za 24 h); trend: cena 49 176 $ pod 50h průměrem 49 601 $; RSI 14: 34",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 24.95,
-   "unrealized": 76.32,
-   "last_price": 47865.9,
+   "unrealized": 73.91,
+   "last_price": 47924.9,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bloomingbit",
    "fees": 3.126239,
    "slippage": 1.250496,
-   "funding": 0.0,
-   "funding_ts": 1798417270,
+   "funding": -0.104584,
+   "funding_ts": 1798444800,
    "trailing": true,
    "atr": 260.62495791336187,
    "shadow_rules": {
@@ -75,15 +75,15 @@
    "risk_usd": 19.02,
    "notional": 1687.79,
    "entry_ts": 1798425103,
-   "checked": 1798444274,
+   "checked": 1798444903,
    "reason": "„Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net“; sentiment DOGE −0,38 (6 zpráv za 24 h); trend: cena 0,0478 $ pod 50h průměrem 0,0486 $; RSI 14: 30",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 12.48,
-   "unrealized": 26.09,
-   "last_price": 0.0469,
+   "unrealized": 24.23,
+   "last_price": 0.04701,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -96,8 +96,8 @@
    "news_title": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net",
    "fees": 1.259598,
    "slippage": 0.503839,
-   "funding": 0.0,
-   "funding_ts": 1798425103,
+   "funding": -0.083046,
+   "funding_ts": 1798444800,
    "trailing": true,
    "atr": 0.00031405620362326414,
    "shadow_rules": {
@@ -16596,14 +16596,14 @@
   ],
   [
    1798441876,
-   1736.42
+   1732.15
   ]
  ],
  "next_id": 230,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798444274,
-  1736.42
+  1798444903,
+  1732.15
  ]
 }

@@ -1,26 +1,5 @@
 {
  "articles": {
-  "f11be95fc1a56200": {
-   "title": "🚨𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: ethereum:native gas price falls to $0.002 Transacting on Ethereum is practically free right now. - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXo3WllFQ3pjcGI5ODdYZkFjWmRaVHVyMXRfczBBYTB0Yno4ekpYSnNVd1hjaGNtWnhXcEFFYWNyRU1Fb2pQVjBMX3dfd0dkZml3cFVkSFRIcDF2SGlpYmRiWmhPUFBLaXc0emhNck5USl9QOURnc3ppaktnT0Y5SE1rU2NBZTNmTVdFTElaYlNQSUQ4MzZHaHhNcTdTWUdMNWVXSU9ld2RpNEd4dmc?oc=5",
-   "summary": "🚨𝗕𝗥𝗘𝗔𝗞𝗜𝗡𝗚: ethereum:native gas price falls to $0.002 Transacting on Ethereum is practically free right now. Moomoo",
-   "published": 1798271834,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798272668,
-   "id": "f11be95fc1a56200",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4c60b5011f0da835": {
    "title": "Ethereum holds near $1,560 while 1.6 million ETH waits to exit staking - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV3ZMUGNNM1pISEl5WEVmU0xudnlLeWl6RDZWblc1a3FBVVR3b0tybjNkcDNDUFlscW9oNmpxY3JTSXpYTnpVR2Q4dm5XdVc5SzVPbGo1Wm1PbnRMWlBCUy1Fd1VOdHlqYno5RENJZm9FN2VOa1dsdDdIRFFzMk9jdzJVS09NT3d5R2tFSlBUSWFVWVBrcW9rLWliRQ?oc=5",
@@ -378,23 +357,6 @@
    "kind": "krypto",
    "first_seen": 1798275064,
    "id": "0d1e3541522656b7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "81e9d95b9aaebd1c": {
-   "title": "Big Traders Are Long This Altcoin, Most Accounts Are Short: Binance Futures Data - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmZPUmtZbVVIQmRjM1V2elJQX0pJWG9tbjV4ZDh3VHF4WEtVY1dLRG5EZW9DTUVjMVhKN2prMmY2blFXSEN5X1ZpV0JlYjAwamp2NUh1d0VGcllmaHRmZU92Uk56bkV6VVlINmNvejZVU25DY2NSTWVxUkx2SnRYRzVSNk5oNmJqbW1VM3V1ZTVvX2hzTkpwbEYxT2N6MU5fN2pZOUFDOXVFSnZHRTNiMExaUGxjbDFD?oc=5",
-   "summary": "Big Traders Are Long This Altcoin, Most Accounts Are Short: Binance Futures Data Koin Bülteni",
-   "published": 1798272000,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798275064,
-   "id": "81e9d95b9aaebd1c",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -6463,26 +6425,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1aaa1220507b390c": {
-   "title": "Nvidia Is Down 24.9% in 2026 While Revenue Doubled. Is It Time to Sell, or Load Up? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVFA1aGo1M3poa05uOFR1QlQ2TnVoaTlvVmczYmhQR2VGNkxEWE4yWHNFN2pkN1AxR19PTHBoV3d1WFhRNFVxUE1hSkQ0Z0x2VV9kMGhSOTd5aERFUUhLZEctMTBKVmZ6QU9tRFVwY25wSWwxTDBuajF3NWctcXhzV1Q5ZTNwLTdLUTBFVktLZw?oc=5",
-   "summary": "Nvidia Is Down 24.9% in 2026 While Revenue Doubled. Is It Time to Sell, or Load Up? Yahoo Finance",
-   "published": 1798271580,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798300207,
-   "id": "1aaa1220507b390c",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "405883ac55d35a45": {
    "title": "‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWxSazJVVG9KV0MyUGlLN1BVYUVybzU2UlE1LWFOem1na0t6SXgwSDZmRjhKUFk5SmEzajUyOGZGVlJGNk8tSjhrZjVaMU5FT1Q3WGs5VnUyOHlfQUNjbjdhNmFlMlQxMVdST2huWjR2RUFIZy11ZGRQZlQ2ajJrVENRMWZMMnFfazZaM1JoV3BxZEJRaTF3VDI1T01zSkpSdzNqRl8tME1QZV9xS3FUOTZSdw?oc=5",
@@ -9360,23 +9302,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "837bb5d43b9ed441": {
-   "title": "Anthropic's Claude Goes From Crypto Threat to Crypto Researcher - Galaxy",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHVkZzNXaWlMVXhRVlFOZXZSQU83ZS11X1h2RU93OExrbTlGaHdxT2NqZXR1TnB4VjhKV1o1MG5xak1JMzlaVV9HSEdTNUNZSVFqbldYN0xGS3lUR3p4am9USnNSaFo4RTBwNGRJWjJnZ2diMDdMVnlQWGdYX2VnYkJ6ejhkUzFYaDZKcHRaOXhrUDhKOFZIQUl0ZEJSOXJwVHFCOVRRc2VGdFlkQWk1VlF2bzJXaGlnYWRTQ1E1cGFta0k?oc=5",
-   "summary": "Anthropic's Claude Goes From Crypto Threat to Crypto Researcher Galaxy",
-   "published": 1798271850,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798309275,
-   "id": "837bb5d43b9ed441",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -25125,7 +25050,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 5
   },
   "accbe41f3d317344": {
    "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share - WEEX",
@@ -38349,7 +38274,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "2e987a5e6d1f9453": {
    "title": "Ethereum price on 27 Dec at 9:30 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -38425,7 +38350,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "49216fe61c105175": {
    "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com India",
@@ -39002,7 +38927,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "c9e7a5d294ff9998": {
    "title": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears - BW Businessworld",
@@ -39915,7 +39840,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "3ec2e834f29518a0": {
    "title": "Gold Heads For Worst Annual Performance Since 2013, Prices Slide 1% - BusinessToday Malaysia",
@@ -40536,7 +40461,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "31f2fa01e2be413a": {
    "title": "Bitcoin's Christmas Surge Fizzles as Price Slides to $48.5K, Slipping Below Key Cost Basis - finance.biggo.com",
@@ -41186,7 +41111,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "28f649fa6bc84f65": {
    "title": "BOJ December summary signals backing for further rate hikes while urging caution above 1.5% - TradingView",
@@ -41492,7 +41417,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "043a2bf5f6f78168": {
    "title": "Here’s what happened in crypto today",
@@ -41801,7 +41726,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "57b733cf0591b3a7": {
    "title": "Mt. Gox Bitcoin transfers move $1.66b after nearly 7 months of inactivity - Crypto News",
@@ -42004,7 +41929,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b5731688d775c1ae": {
    "title": "Rebate service operated by crypto streamer 짭구 found to be an unregistered virtual asset service provider - WEEX",
@@ -42498,7 +42423,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 10
   },
   "2adf6fc3073f7b16": {
    "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh - Crypto Briefing",
@@ -42801,7 +42726,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "60be19de1f9ea670": {
    "title": "Bitcoin Price Tests 2 Hourly Support Levels - The Cryptonomist",
@@ -43204,7 +43129,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a6e8efa9a8023389": {
    "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh - KLSE Screener",
@@ -44035,6 +43960,160 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbbc89513588e5af": {
+   "title": "House Party Protocol to Shut Down HPP Mainnet on Feb. 28, 2027, Shifting Products to Base - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iUzY1OEJCVUU0UGxwT3hPRjVaWFppT3JIZk01SEdKZTljNk5hNjhLT3JjLUoxNTJ1MlNlZjFLLWRscXNBRkhoYU9MbXdkN2E2ZEFsbVM1XzRzUk9oblZzaGpfYVNvX25JaWlGQmI0UHVZNmNhLWc?oc=5",
+   "summary": "House Party Protocol to Shut Down HPP Mainnet on Feb. 28, 2027, Shifting Products to Base BigGo Finance",
+   "published": 1798443360,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798444903,
+   "id": "dbbc89513588e5af",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "615712150b24fa1f": {
+   "title": "Ethereum price prediction: $1,500 support faces test as Cuba tensions escalate - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazFwSWZuZE1BZVhpTmJCN1BEVjN2eTl2WWlmOWdIeENkT0lZTlcya0ZSVUFZNzlFZEdaR3pDaWt6YWRvcVdCenloVjl3MEhGaGhoX3JvYXM4dGFnSjlVT2xvbEptUGhyN0JZYUpzRVZFQVdBQmgyMER1WlFQcFE1SWNQTDVyOERILXJXVEliT3RMMGp5VnpQQ2xJd2l4X0U1?oc=5",
+   "summary": "Ethereum price prediction: $1,500 support faces test as Cuba tensions escalate Traders Union",
+   "published": 1798444100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798444903,
+   "id": "615712150b24fa1f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee177ccae3a6a7e5": {
+   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUGxpSVJPZzd5QUJZU2lkaE5ubk5hRVowMlZCbVRFSzRmYVdwQnhkSnlmdEpwSG1qR0g1eml5aXFtc21vTnhWZDhud3pzZHpzZ3I4ckExRVozM080ZklvMjJiMXcyZklCQWZrS3p1NVdhMlFLRVcxaG5pV0dxR0pHd3Uzb3plcjNhdTBqbUNEeUZSb2Exd0p1eVJSd1BvZXZ4RC1NRw?oc=5",
+   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
+   "published": 1798416240,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798444903,
+   "id": "ee177ccae3a6a7e5",
+   "score": 0.291,
+   "words": [
+    "crash",
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5637189e5de81369": {
+   "title": "Trump Federal Reserve Biggest Enemy: President Wants Lowest US Rates - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0plbEhWVVJVQ080Q2pLOXNfNkN3ZGZ6bG5icDVVcmpQU0t6RmJHSkZIaUgxSXpMR3hEeTdYNzJuOFVtbnVRMUgyLXh0LW1kcDZyQ0REUTF0cnpldXBNaThPdHZndVBTRUN3ZEtySHpQSEl2dzliSG5GUEJ5d1FucVVZeTA?oc=5",
+   "summary": "Trump Federal Reserve Biggest Enemy: President Wants Lowest US Rates CoinGabbar",
+   "published": 1798439820,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798444903,
+   "id": "5637189e5de81369",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9edfea1d2b67de9a": {
+   "title": "Shiba Inu (SHIB) Price Prediction: Virtune ETP inclusion meets a weak Binance tape as RSI slips to 37.52 - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3NIbFRtZEtwTmFuNlZGdlFKYkVxZXpOakl2TXE1ZmpQUkRNWXpiMXZBdzhYdzZscHhLa3lubUlrSVdlZkZzRjg0VV9qRWZyYWVIWUNHMGloU0hReTdrZDlaaDNQM25CTzRNWEk4d0JqNXpPYXlLMDNWQTBNTE96MmhhaVE2RUVqREhoQ3ljX3JXZlpBUEFlMFZn?oc=5",
+   "summary": "Shiba Inu (SHIB) Price Prediction: Virtune ETP inclusion meets a weak Binance tape as RSI slips to 37.52 Blockchain News",
+   "published": 1798443443,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798444903,
+   "id": "9edfea1d2b67de9a",
+   "score": -0.422,
+   "words": [
+    "weak"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2f907be72e70455d": {
+   "title": "A Cooling AI Investment Boom Will Send Interest Rates Lower - Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZllLRXZuRm1Fb2l6a3FHcXlIQ1N4UUZldGQ4N3RUTzZjZnptS2N0Y2tReWhYT21ZdzdPY0RhSG1LVGtVc3djMjhoRHE1UXhzVWdodkVhWTVROWJKSjZKTnNmbEZpNnlLT0dCcnhpR3pCT2pkZDlSdjZIQ3I3SFJESnpWLVBFYmlRZlE3WC1CX1B1OWgwcm5RVlhuWGdZTzI2TzE5UA?oc=5",
+   "summary": "A Cooling AI Investment Boom Will Send Interest Rates Lower Morningstar",
+   "published": 1798444838,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798444903,
+   "id": "2f907be72e70455d",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0baea71578049320": {
+   "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZWVCYVlzVV9qdkROLTRQWVdyMEZiNEFfOFBDVEdPMjJVQVh3Qm16OVU2dnlQOGlqaTg4MFhzMkNRdk1aYXlHa1VkTnlrRV9BeUpRSnJlM094VFo3Z2xBQ2ozZEhGTEpWZGt5S1Fqa2VIMnMzM01nQ2FRZ1RPdHR3R2dHTW9ESlhxeEJsd0hmMGp1RWFwZFRMclRlYVNkXzVYeV96ZDNvNjRUNkdjdExDTU5tTlByczRVNU82Z1VhOA?oc=5",
+   "summary": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh TradingView",
+   "published": 1798437840,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798444903,
+   "id": "0baea71578049320",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 10
+  },
+  "ac0041d131847d45": {
+   "title": "Yen Briefly Hits 162.28 per Dollar, Weakest Since July as Fed Rate-Hike Bets and BOJ Caution Weigh - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YbGptQk5WRzhVWEZ1VS05cFB2T3pRcDhOLWlHRmVwV0ZFcGx1aXE4MWs4U29lZmRZWTZramNYYzZ5dUM1NnhzMVlSb1U0bzVqUXJMNGNIR2V1cDRCdGVZdlBGYWcwQ1c2NHhiMWhCbkhfLTBwRlE?oc=5",
+   "summary": "Yen Briefly Hits 162.28 per Dollar, Weakest Since July as Fed Rate-Hike Bets and BOJ Caution Weigh BigGo Finance",
+   "published": 1798436100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798444903,
+   "id": "ac0041d131847d45",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1

@@ -130,8 +130,10 @@
    "direction": "short",
    "since": 1798436461,
    "until": 1798443661,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-short": {
    "coin": "AVAX",
