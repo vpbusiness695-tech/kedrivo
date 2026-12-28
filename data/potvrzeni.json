@@ -125,8 +125,10 @@
    "direction": "short",
    "since": 1798462911,
    "until": 1798470111,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }

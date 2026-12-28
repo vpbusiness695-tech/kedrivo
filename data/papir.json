@@ -16,15 +16,15 @@
    "risk_usd": 19.86,
    "notional": 1748.66,
    "entry_ts": 1798464088,
-   "checked": 1798473074,
+   "checked": 1798473705,
    "reason": "„Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfe“; sentiment DOGE −0,19 (6 zpráv za 24 h); trend: cena 0,0472 $ pod 50h průměrem 0,0480 $; RSI 14: 43",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.06,
-   "last_price": 0.04711,
+   "unrealized": 5.39,
+   "last_price": 0.04705,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfers - TradingView",
    "fees": 0.874328,
    "slippage": 0.349731,
-   "funding": 0.0,
-   "funding_ts": 1798464088,
+   "funding": -0.108668,
+   "funding_ts": 1798473600,
    "trailing": false,
    "atr": 0.0003132453068191308,
    "shadow_rules": {
@@ -72,15 +72,15 @@
    "risk_usd": 9.93,
    "notional": 910.69,
    "entry_ts": 1798464088,
-   "checked": 1798473074,
+   "checked": 1798473705,
    "reason": "„Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low - Kriptofoni“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,570 $ pod 50h průměrem 5,683 $; RSI 14: 41",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.18,
-   "last_price": 5.565,
+   "unrealized": 1.88,
+   "last_price": 5.554,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -93,8 +93,8 @@
    "news_title": "Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low - Kriptofoni",
    "fees": 0.455346,
    "slippage": 0.182139,
-   "funding": 0.0,
-   "funding_ts": 1798464088,
+   "funding": 0.096044,
+   "funding_ts": 1798473600,
    "trailing": false,
    "atr": 0.03526279044172686,
    "shadow_rules": {
@@ -10731,14 +10731,14 @@
   ],
   [
    1798473074,
-   1978.89
+   1982.92
   ]
  ],
  "next_id": 135,
  "streak_reset": 1798465080,
  "pause_until": 1798551480,
  "equity_last": [
-  1798472476,
-  1975.78
+  1798473705,
+  1982.92
  ]
 }
