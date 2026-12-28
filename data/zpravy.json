@@ -1,43 +1,5 @@
 {
  "articles": {
-  "2ee6a86b153bfbdf": {
-   "title": "American workers are producing more wealth while their pay buys less",
-   "link": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/",
-   "summary": "American workers received the smallest share of what US businesses produce since the government began keeping records in 1947. Compensation accounted for 52.7% of nonfarm business output in the third quarter of 2026, even as companies were producing considerably more goods and services per hour of work. The latest GDP report put third-quarter economic growth… Read the full story on CryptoSlate Und",
-   "published": 1798326008,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798326664,
-   "id": "2ee6a86b153bfbdf",
-   "score": 0.336,
-   "words": [
-    "buys"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bb993ad3c5939668": {
-   "title": "Bitcoin missed a $50,000 close by $93 and buyers thinned out the next day - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVZwa1hIb2FGTGtLMGFWaDB4dFJSaEFDa1h6cVFPS0w0VENHdFJHakFtVFNVTW0zY2FRQVhXM3I2R0J1UEluTjRRSDRQUkNkY2tlUTc3LXV5WG5CRlBJZ0N6bERReVlvY1hud1lOY2ZTZ2Y2OVl4VWwzcXB2T1ExQTFoVWJLWmpyWUdqNEtZXy1VdVNTSEJ0b01pQ1NoM1E?oc=5",
-   "summary": "Bitcoin missed a $50,000 close by $93 and buyers thinned out the next day Startup Fortune",
-   "published": 1798325795,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798326664,
-   "id": "bb993ad3c5939668",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "0087e3e24dbe0922": {
    "title": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026 - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQS01MDZSa3JlNGI4dmFWdmFFQm1zaGJxSU84TnNYYm9IUE9SRDF3R0lrQ1gtYU56Vno2Z2w1SDdNY0F3Y3RmUW1zZldTQkVxeHhWMTJxN1k2NHJwTHRiTFdjb3JCQmxZR054VXUyaEhTeFIzZ0hlazlNQnhQcnZ3QVNXRE9JOHVpZHN0UjE3b2E5R1kzaW1WRU9jSTZjSzZmYUVNcjVaYw?oc=5",
@@ -90,46 +52,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "80b6e01f9e563acc": {
-   "title": "Crypto Markets Slide on Saturday Evening as Cardano, Dogecoin and Avalanche Plunge - Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLVFhMmlsQm9odlNpSXRFa3ZHall3QmVxdUJuNzAzWWZSYnphUU94LXFVN1hnZnBtSGNqWHd2bU53QkZhdDRIWFJtVDFteVlUakV2aGZ4MkhFVXlDUmpaRGJNNm5PWk9BejVoZUV4OHpqR1VuUUZEZVI2NElOd0oyR3NRSzZsZmx0d0lvR0xOVUt5ZkV1VmlHOHV4di1NNnJZTWNZa0VIZWlRQ1NyRURVT2l1ZHc0VEhEbWU5bWVLSzUtZ2FKcF9nVlZhMWFmUHM?oc=5",
-   "summary": "Crypto Markets Slide on Saturday Evening as Cardano, Dogecoin and Avalanche Plunge Business Upturn",
-   "published": 1798325700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798326664,
-   "id": "80b6e01f9e563acc",
-   "score": -0.874,
-   "words": [
-    "plunge"
-   ],
-   "coins": [
-    "DOGE",
-    "ADA",
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "97b4a1a743762dbd": {
-   "title": "GENIUS Act Stablecoin Rules Start Jan 18, 2027 - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdGdYZklNRDlZRUdpQVNTa0cwMDlBWGJhZUJiYWNRY3duNlNBam5lRXhHbGV0RXNQM2U2RENGamhraGFTak1JdFEza3VYWnEtS1BMNGpiZTcyd2xNbXJVZ0N3Um15UGhYbWc2OGFuSWRJTUhZel85LTQxVXFpTUZjV2VoTmdUZw?oc=5",
-   "summary": "GENIUS Act Stablecoin Rules Start Jan 18, 2027 Briefs Finance",
-   "published": 1798325820,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798326664,
-   "id": "97b4a1a743762dbd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -220,25 +142,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a816432401b7e8d3": {
-   "title": "What Would Happen to XRP's Price if Ripple Burned 30.8 Billion Tokens? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ044S3NmUThqRkJIQUZsQ2FpUHlBMHp0SmwxQ09abE5DUTZjaU1Sby1XSV9IUGdHNDl6UWZyal9BSGJLNHNGSDNIR3dmRzlxZXNlTVFmSkpITWFaZjU1dW0zN1ZGWUhmeUxYV3QySVRzR1ZuLWpPRDhTOUN2WkZZcTVJd0Nxel9jYmwxWkN4c3Z5MEtjWEtiT0Z4RURpbllnVWJ5VWNXS1Q5TGc?oc=5",
-   "summary": "What Would Happen to XRP's Price if Ripple Burned 30.8 Billion Tokens? CryptoRank",
-   "published": 1798325689,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798330274,
-   "id": "a816432401b7e8d3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -401,25 +304,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f7ca9a2d5807c992": {
-   "title": "Cardano price on 26 Dec at 7:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaeUtJcXRzVGZsczluNnFpXzBZdHpYTzJ4cHM1cGIyNVItcndiMDl4bUdOWlRFNm9vS3JDaWRKR2NJNFRzUWs5Wm1qQXJja0xUOGs1WmVtYUtyYVNTamhMQzUxQkx5VEhGVEFzS1p5SzByWDRU?oc=5",
-   "summary": "Cardano price on 26 Dec at 7:00 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798325991,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798333313,
-   "id": "f7ca9a2d5807c992",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 42
   },
   "9f87427718f96e24": {
    "title": "Today's USD exchange rate (December 27): The US dollar maintains its strength ahead of 2027. - Vietnam.vn",
@@ -824,25 +708,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 85
-  },
-  "625f0ea036759618": {
-   "title": "Ethereum price on 26 Dec at 7:00 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56UTRCdUp4OEplUnphdzl2aTdvZjFNNGxvVFlOX2k0WFhIcnBtdmY3emt3N195NzJvcFNwWUNFSDJQbGw3UEd1b2lfNGlTWW5idHJaRDFfSkk1V0NoTFhVRUJTZU1PSlZOdnFxbHJGM1NLYkx3V0E?oc=5",
-   "summary": "Ethereum price on 26 Dec at 7:00 pm ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798325991,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798337465,
-   "id": "625f0ea036759618",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 42
   },
   "207d34ac1d8f2bef": {
    "title": "Crypto Wallets at Risk: FireblocksHQ Shares Cointelegraph Warning - Coinfomania",
@@ -10796,25 +10661,6 @@
    "big": false,
    "cluster_size": 32
   },
-  "3f9976f11064e67f": {
-   "title": "Dogecoin price Today at 6:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80RHZwSUg5SW1GX2lqSXd3U1UyTl9tWmttYVF0WGdyTlhFRzVqLTQtNHNsSVVZTURHMnBqd3Z2Y21CU1VKZW1kQl95MHFfNmtieUQtS19DWDllSjh0NFVad2lETGlnb1VmdllCT2NRQVBMUDRFU3c?oc=5",
-   "summary": "Dogecoin price Today at 6:00 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798325600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798381882,
-   "id": "3f9976f11064e67f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 61
-  },
   "bb1fc37f259ff3fe": {
    "title": "Litecoin price on 27 Dec at 8:15 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GOVlIN2ZfRlQwRXFBZmc1YzhUWmRuZ01rSzFSYjlfbDBFYk9CUGhsTjNGeVJoS0t2dWN6RTRHX0NoVjVKOHdYd0w0M1BBYjlZNUVta1VKRFBTMzBJSnQ2QVBiaGJsbFBSSHJFOFM4LXZCU1ktVUE?oc=5",
@@ -14052,25 +13898,6 @@
     "fall"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "88d820a8ba7cc5c0": {
-   "title": "How Much XRP Would Banks Actually Need to Hold? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNel82dmllR21ndnJjenN4NHVtMVhCbERJeU1KVDhLNkl3NW1kZFlrM1RaV2pZX0R6TGFnUEkzYnhaR3BMYlRrQUl6QVdqVHFlQ1FPV3FkR3lieE1WY2RPZGFEM1c5U0dEMEpETmV5eHUxU1lINkFyT2NCUEJMQ0hELWwxTTNVWUk1dFcwUw?oc=5",
-   "summary": "How Much XRP Would Banks Actually Need to Hold? CryptoRank",
-   "published": 1798325688,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798392684,
-   "id": "88d820a8ba7cc5c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -17349,44 +17176,6 @@
    "big": false,
    "cluster_size": 25
   },
-  "e2331384f214ac50": {
-   "title": "XRP Price Prediction as $25B Ripple Escrow Burn Proposal Emerges - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOakExZDNlcVVlbjVzVEhjc2RJMGtPSU1XVmpCc3ZrQURtTjZMVlpzV29iVTh0X0hySk1BVWh5cEpXel9VTVB5a1V5T0Z3M1U5Q3JRS2RDdmFGS2NOUlluRmdhTVhKZlR1aUVmY3ItOGU0TGY5cjZBTktGRmVzQ09zZ3FYQ2psRWJGcVkyRXZJZWkwWVlmUi13MThuMUJ2NmxhUC1LYk1STWtCZGZoRG9zZFlyOEhWZXpfQ080UQ?oc=5",
-   "summary": "XRP Price Prediction as $25B Ripple Escrow Burn Proposal Emerges The Market Periodical",
-   "published": 1798326001,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798405867,
-   "id": "e2331384f214ac50",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "67fe8242b43ab393": {
-   "title": "Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next? - index.vn",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3h3eXZNZnl0X3paSmZXaWVvd0U4UjZYTFFGSlk3SU11ZVVYQTZpclZRWEVYeVU2SG52R3BjSnVvc3kzYm9VbG5sbmx0ZzB1al9rXzlhZWgzaXZTUWM2VlJSZnBXdTh3SFVJZEhGaElVd2xBRllHM09vTGFSbjJxZEJoYWNTN3NjUHF1bGs0Rm1rbWRJ?oc=5",
-   "summary": "Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next? index.vn",
-   "published": 1798325880,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798405867,
-   "id": "67fe8242b43ab393",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5e5e3b9f30a67335": {
    "title": "Dogecoin price on Dec 27, 2026 at 11am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmVnTkowVk1XREdFZHVvUkhwSFlvV3V0Y01Sa1Baak9ad2Q1SlBkLXdITXA3UzF0ajZDOGpPcE5aTzFWQ0F5WFFjenh5WHVWbHVoWXkzN1ltMU4yUFJ1d0I3bE1rRjk2UnRMSEo5ekVsLVpCMlB3dlZZY2JxSTg5dXFSUFBuZ3JQMTNtMHpVNWpDUzRmMlhyeEJDUzlnVVUzXzhpMmNsSFB1ajRlQ3NGUTlFOVpRdw?oc=5",
@@ -20255,7 +20044,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d47642d2788171b7": {
    "title": "Micron (MU) Would Be Worth $1.9T at Nvidia’s 15x Profit - FourWeekMBA",
@@ -49858,6 +49647,123 @@
     "BTC",
     "ETH"
    ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6a8fbb7a6eda123": {
+   "title": "What can investors expect from Bitcoin in 2027? - Burlington Times-News",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObE9XeUtjS3l0ZDFOZ0tBQ2NuVF9aLXo1dzBVSElrOG0zSlJDelV5Y2dyRFlBVWdvdEVxWGwyZDlZY3RURWlWYVFOWTcxYzlzOFZTUk4zdXdIWmVCOU16a1VwOXBraTFndjhkbzJERXg0aDdMS0pPalc2VXVmWlNkdVFOdll3UFpIcHFwWXpZbHptQUlYWU5xUEU1RzkxTWhnWDU0SGc1c1hEUWJMUXZOb3l5cGVBblBhb1VsTHc1ZmpuZmRoRnhJOXF2V3ZZVklz?oc=5",
+   "summary": "What can investors expect from Bitcoin in 2027? Burlington Times-News",
+   "published": 1798497660,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798498904,
+   "id": "c6a8fbb7a6eda123",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67275018074bbb73": {
+   "title": "Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVHFTRWhtWk8wMkVsdXNMQlR5MzZPWE1ESUdTQktDT0c5SF9qc0FfRGtvWm1qOGxLOHBUMVpqTkRPVGgwbXpLRDh0QjU3eFR0VlJQRmZQUW1NWFBtbFdxRjBrbER3cVVwQnYyS2tPOFNxTms0LXFCdkNJaWM4YkRXbkttZlEwd244Q1NzX0tGeXpBOTVFSlRDVkJEM0J6cHJyLXREM045a0xiWnlDX0hyWURDUlZ0eHpnNDlDdU1ZcEZLQ29aWjRaZVYwRzEyRGdmZ1A0?oc=5",
+   "summary": "Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows FXStreet",
+   "published": 1798494811,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798498904,
+   "id": "67275018074bbb73",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4fd50eb1c65b4e23": {
+   "title": "Which Could Return to $100 First: Solana or Litecoin? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkVPN0V1aFlFUThlMGJQS3hfSGx6MjcxU2RXU21VM1ZXVlpMUjRTOVZpaTBOYnJfUXdOOUZKRDNfelRjV0p2T2U3VGtqeExhQk41WWhsV0lNYTFBamVIdDlubFBYWHduOWY2T1hWc24tM0loeXBRb29XX3oyanlCOXJvdnBwQTVBT3BwOXdMR0JZWC1OM0pnSjFTN0h0cXRIai1tWEExVHN0TlExeXc?oc=5",
+   "summary": "Which Could Return to $100 First: Solana or Litecoin? 24/7 Wall St.",
+   "published": 1798498620,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798498904,
+   "id": "4fd50eb1c65b4e23",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ccfbfcbb7a0804bf": {
+   "title": "XRP Price Slides 4.2% As Global Investors Offload Risky Assets - MarketForces Africa",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGR3NDJGYzFQMzZvVTU0YzYtMWxlUUF4RklTdnU2MjJ4UU1RaWNkSzdlc0YzMHNfd1BfRFZpM0ZOVHNGOC1WanFPak1iMVU4TWFNZjBZM2lsbS1PMjJsRjhFX05kUWZURy1RLU9oMnMtYjFVRmdWX2JhWHpsbUJ3eDBGa3ZqaVlNU0hZa3ZhdDE2dw?oc=5",
+   "summary": "XRP Price Slides 4.2% As Global Investors Offload Risky Assets MarketForces Africa",
+   "published": 1798497884,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798498904,
+   "id": "ccfbfcbb7a0804bf",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7acf8a1cf638de0d": {
+   "title": "Gensyn Price (AIGENSYN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WeEJ4UUxoalgtSGZZaFo1RGljei1Ud043dmpIaGNMODJ3ZzM4akotejVUR2kxTmFla0txNlY4cTFjMUpXT0J0dDRWMjdtdlR2?oc=5",
+   "summary": "Gensyn Price (AIGENSYN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798490880,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798498904,
+   "id": "7acf8a1cf638de0d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ebf5d3a965a6871": {
+   "title": "Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNek9pZkZRaklJTTBMVkRlSnJMMk1lNW5UZHNaYk9qUmdWaU5ZWWhQQUxNWllHTjdCZ1JBRElhRFdLTklCS01NTFFQZGJ2Vmk5akdfYmZZNzdpdUdsbWR4NUNQTWEtNUFCSUFPRUxrejNlTXZPaTBPbmRZVDFBUXlhbVJQMldwX282TWpuclRfcmppbGJVMy1fSXQ5MnJVeDBaWGc?oc=5",
+   "summary": "Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt unchainedcrypto.com",
+   "published": 1798489500,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798498904,
+   "id": "5ebf5d3a965a6871",
+   "score": -0.782,
+   "words": [
+    "halt"
+   ],
+   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
