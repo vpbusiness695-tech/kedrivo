@@ -516,25 +516,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "28093c151e77aefe": {
-   "title": "Bitcoin is back near $50K, but leverage is growing twice as fast as price - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM1p5OGhQUERuZldnYWhteFRJQlNRUHl1RlBUX2xvMlRpdlFVNG50eFFHQ0xCbTNUODF2MnE4Q295X0Q5czB5NVNaNnh0SXdjdHZpaWZ1V3hLT1Jid1dIalZRZzIyN1p1djhuNmVuNkVWWTdsVkx6dHJmTFE2SW1fcnlvckFEQ0hNTGZ3cWhYYzZyS18yRVNuRmM2VDZuaFExNDZxd29PSXZ1ajQ1bDY1UnNINjBBSlFBN0xKemVJb1NEMmdSUDhKUlkxVHJpSjh3bThiVG93?oc=5",
-   "summary": "Bitcoin is back near $50K, but leverage is growing twice as fast as price CryptoQuant",
-   "published": 1798271447,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798276269,
-   "id": "28093c151e77aefe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ef54df65d53c5209": {
    "title": "Bitcoin’s 45% ten-week slide has only two precedents, analyst says - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GS0FyaGlIX2FURkhGazdIRTl6WFFFWURRN2ZnSWxnMU1IY3JkbzhWWnlnQ2J3b09NNGI3WkpEZ2tkUUt0Nms3TWRsal9GQUFBU0plTnN1OS0?oc=5",
@@ -1214,25 +1195,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "78752e7f9f698c47": {
-   "title": "Polish parish websites hit by Christmas ransom demand - Hacked.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zdnctU05YcEFRLW9fRjdPSXRqYm10OTcyLU4wdHI0SFU2TGZReW10UndQcGJmUWhnSzVvdVlpWG1vNXA0cjNyRHQyZlVndlhhVkEybDlVSnJfMVY4VTMtbGhfNFVmdW5Mc2Y0ZHY4WDNrMkpDS01KckNOZ1c?oc=5",
-   "summary": "Polish parish websites hit by Christmas ransom demand Hacked.com",
-   "published": 1798271129,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798279296,
-   "id": "78752e7f9f698c47",
-   "score": -0.954,
-   "words": [
-    "hacked"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "f6b0aa7bdf225dc5": {
    "title": "SEC Rule 611 to end June 21, 2027: tokenized stocks - Cryptonews",
@@ -4773,26 +4735,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cc747563dd595cc5": {
-   "title": "Why Is Ripple’s Long-Time Partner SBI Opening Its Yen Stablecoin on Ethereum? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXzIwVWhuRlNIYVBNTXhSTDlVeEFUUHdMZXNXaEdQNk1pa2FqdG9HMDNPVElvZzlRaHJ1cUlKYy1ZeG84VlhyQUw1Rk92VmxlZ1hkVEhvNkdRS0FrTHVZbktfYjZLXzhoTmZ0b3hEdzgtb3pMQlpqam56YlM3X0FicmNCc0s1Nk41VDB2MWIwUXdidGJzekJyMEg1LUxKcjVDZjN2SHdmMVZ2aHRYY1htU3d1dw?oc=5",
-   "summary": "Why Is Ripple’s Long-Time Partner SBI Opening Its Yen Stablecoin on Ethereum? CryptoRank",
-   "published": 1798271249,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798294868,
-   "id": "cc747563dd595cc5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -35996,7 +35938,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5683c7cddb2afd34": {
    "title": "US Stock Futures Hold Steady as Investors Await Fed Minutes - cwibc.co.id",
@@ -36300,7 +36242,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ae63d5e3e55747a1": {
    "title": "🚨 XRP ITS ALL PLANNED! (OMG ACTUAL PROOF) - YouTube - Howl.link",
@@ -40308,7 +40250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "75d51eed6b89a51a": {
    "title": "TRON Price Today | Live TRX to USD Price, Chart & Market Data - Binance",
@@ -41478,7 +41420,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0a8550c8a3b8eedb": {
    "title": "Telcoin (TEL) Treasury Council Approves Major 20 Billion Token Proposal - Kriptofoni",
@@ -42728,7 +42670,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5f3fafbb17ead5e5": {
    "title": "El Salvador plans to end $1M crypto citizenship program after limited uptake - Crypto News",
@@ -43032,7 +42974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cbe72b5429cdbc06": {
    "title": "Bitcoin’s Biggest Corporate Holders in 2026: Who Bought, Who Sold and Who Held On - Bitcoin News",
@@ -43226,7 +43168,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1c609a59dc790403": {
    "title": "Nvidia Stock and the Chip Export Bill Trump Won’t Sign - FinanceFeeds",
@@ -43840,6 +43782,259 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9fdd423b90ebb683": {
+   "title": "South Korea Maps Post-Quantum Shift for Crypto Firms",
+   "link": "https://thedefiant.io/converge/regulation/south-korea-maps-post-quantum-shift-for-crypto-firms",
+   "summary": "The FSC also proposed tighter wallet standards where technically feasible and wants exchanges to assess quantum risk in token listing reviews.",
+   "published": 1798444143,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798444274,
+   "id": "9fdd423b90ebb683",
+   "score": 0.197,
+   "words": [
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c7a97297528b44d": {
+   "title": "Bitcoin Slides Back Below $48,000 After Holiday Rally",
+   "link": "https://thedefiant.io/news/markets/bitcoin-slides-back-below-48-000-after-holiday-rally",
+   "summary": "The Coinbase low was nearly 6% below the Christmas Day high but still well above the Dec. 5 trough.",
+   "published": 1798443836,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798444274,
+   "id": "3c7a97297528b44d",
+   "score": 0.291,
+   "words": [
+    "rally",
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c213ff801fc1bbd7": {
+   "title": "Bitcoin Slides Back Below $48,000 After Holiday Rally - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOU94ZXgxWlN3NFIwenF6di1wdjFYVjZzWG5mR21kaVpHMkg5WVBMbnJMckZVNUdyQ05PMnF2R2VoQXNBVU9nc2hQZ0J5Ukh0bnl1LUNQVXZOR01ieEg1R0JvZmtBTHdINi1CeEVISlM5ZkItRGxDd19Jc0pOczItd24wVW51UDJmRmEtZHRjTVk?oc=5",
+   "summary": "Bitcoin Slides Back Below $48,000 After Holiday Rally The Defiant",
+   "published": 1798444103,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798444274,
+   "id": "c213ff801fc1bbd7",
+   "score": 0.422,
+   "words": [
+    "rally",
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fada4c54b8e16b4d": {
+   "title": "Tether’s Bitcoin Bet: How Much Cushion Is Left After a 44% Drop? - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmJjS1RsUGtDY1BMeGFla0E1RG5mZllQVDV6NzQ1ME1BUU9ZWklpeDZyTkV6RDcxWFk5Nmk1aWRuZE10SmF2UzZQYndNS3hIVjdkUEhiOWFLY2NSZUs2aGtXV2F3R3B1NmFtdXdmbTRNQUpvZHV2amh0cHNfTGxvNnQ1N2EzemM3T0RoMUc0OA?oc=5",
+   "summary": "Tether’s Bitcoin Bet: How Much Cushion Is Left After a 44% Drop? FinanceFeeds",
+   "published": 1798443863,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798444274,
+   "id": "fada4c54b8e16b4d",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "24a34eb8ee046113": {
+   "title": "Mt. Gox Moves $1.66 Billion in Bitcoin After Six Months of Inactivity - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU3g0VmFiVDIwY1hmMDBkenpMMEFQblN5MDk2dmI4bVlUeElDSlJqSGJnLWxHQV9ndzhvNXQ0bUdKWUNoWTNvZnRiZGYtNXRNUzRzSDdCa3F3TlluY3BtVWdIOXZfZnpkeTdDTzF3SFFpVm4yN2ZQYmEwZlJvMjVrT21heXRVWnBqQTFEZWVZdVJzejN6UElKVg?oc=5",
+   "summary": "Mt. Gox Moves $1.66 Billion in Bitcoin After Six Months of Inactivity FinanceFeeds",
+   "published": 1798443869,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798444274,
+   "id": "24a34eb8ee046113",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "e0cf8a145724a28f": {
+   "title": "Kyobo Life completed security tests for stablec... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTlFWS0tSGNMTGNTV0hlWExnS2d0dElPZGpDX0FGdzRZQTgyLXF4Vm5JdEoyZkV3alR6TFd1aDRCV3BwNzNWOVY4bDkycTB6bW0wMzdEdkEtTDJqVFhZdGpzQzludUU3STZPVld3UTBNRlVJZHZIdzR4Skg5MmpiSlA4eVNaZnM2NnhkaXJuMnJiOFJmbzFWWg?oc=5",
+   "summary": "Kyobo Life completed security tests for stablec... Pluang",
+   "published": 1798443945,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798444274,
+   "id": "e0cf8a145724a28f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b861a24e96574828": {
+   "title": "Solana’s Staking ETF Feels the Chill as $6.5 Million Exits - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMlZ1VU5CX1hfMFdMRzVNdTdydjFReGM2T3dDTEZ4aUU0ZGUyWVc0VWtaVHU4Skk1a0FGc1FUN2pNUjlINFQ1eXVFTmlTY0pyRFJsVnpJeFIyX3BHbTZpc19mLU1ydHhzMzY3M05xVzFXeHZJUWZaVE1iYVV2bWVqb2ZCOUhDUHBOZVR5dmthRTk0ODBGdVJvaldpXzExX3NPX1RBTzFB?oc=5",
+   "summary": "Solana’s Staking ETF Feels the Chill as $6.5 Million Exits TipRanks",
+   "published": 1798365869,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798444274,
+   "id": "b861a24e96574828",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c59d27914fc265b1": {
+   "title": "Gram (prev. Toncoin) Price Today | Live GRAM to USD Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96ZVRUdEVLUEV0RFNVYXJ6T2lXSV9NMGVrYW5INEg1My1KdHRwRUF3ZDRNZEo0VXBDVWRjc0paM3dwWW95QnlOWHduMkRQS3ptRVE?oc=5",
+   "summary": "Gram (prev. Toncoin) Price Today | Live GRAM to USD Price, Chart & Market Data Binance",
+   "published": 1798420413,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798444274,
+   "id": "c59d27914fc265b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "50055dd3b234ec83": {
+   "title": "Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wcjN2SWE2blRTZEt0LTk2QzY4SGlaeFliV3dZeGNUV3BsbEQ5TldvMGlqbWI2YWhuejAyRnBzYmJvS0p1S25LVVJWMDlvYzltUEpTTGxiZERhNTJfSVpsUTc2bWVEeEU3bVhDZ3RIbmZmdw?oc=5",
+   "summary": "Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low Kriptofoni",
+   "published": 1798443600,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798444274,
+   "id": "50055dd3b234ec83",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f3c5723c43af2ecb": {
+   "title": "South Korea's FIU Seeks Access Block on 9 Unregistered Virtual Asset Operators - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Tb25yS0VVNWZ6VV9BMVhxOWZoT1NLM3NwYjd5TDFoeEtNQUp3eTZ6b2RIc3NRVkFfQ3NuODcxejJvVmpIMlRyNExSa01RZVdrZC1fQQ?oc=5",
+   "summary": "South Korea's FIU Seeks Access Block on 9 Unregistered Virtual Asset Operators bloomingbit",
+   "published": 1798443771,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798444274,
+   "id": "f3c5723c43af2ecb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd03dd75bb322c4f": {
+   "title": "Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdown, XRP Ledger Foundation Announces Major Quantum Upgrade - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR294UDBFSl9Uckx5akxXSHMwWXczS21tRUhCZUxRLUdjN3VEaEJIazNGTHdYOVFOenRJa0gzMVhVSjVfR0xpMl9rUmw0NThRSDRkdnNRMUs2S2JQa1FSd1BWYV9IYWwzcmc1WTZXcHVFNnVmLUJfd29XeEh1NVhyUzFUSTdlVU1xV0pMZ1pQZFhTbV90aWdHTGJUaW1jYk9XOWdfTTlzbHF5bm1MY0HSAbMBQVVfeXFMTl9ra3JaVjY2S3J4OTd2UmR2OVBFb2lHVHF6bjJYUUxuTGhqRVk1SUtKblU4NzZyVWo0NGR4RUVGSlV1R1Ywb1d5c0JENVgyMjJlVmVnUHY3MnVGMHJCTzZ1d2pjM3I1bGhwUllLcVloZDlsczluMzNBYklRSkJvN0dFNFRUVEZsZnh1d3ROem9IMWdVWTlIQ2VfYUdtb00xX3hEUUNmcXVYaVEtbC1RMHcxRkE?oc=5",
+   "summary": "Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdown, XRP Ledger Foundation Announces Major Quantum Upgrade U.Today",
+   "published": 1798410905,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798444274,
+   "id": "cd03dd75bb322c4f",
+   "score": -0.635,
+   "words": [
+    "crackdown",
+    "upgrade"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1c161d9b3c7a3a6b": {
+   "title": "Firm dollar, Fed rate hike bets keep gold under pressure - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE5zSTNtWXp5TEpiMmkzR3pFYTZzeDNoUnpWV1RnRC14Vlo0c3dKS29qcTNyTTFkd0FIODRHOUhubU1pNm5PM1RQNHBEblRpbGVpUDNJekwwdU9PTnFKTm0xQVdNWlRYaDE5YlpQcGtScV9LN05qUS12T3VXMWdvWTY3RDFyVHY1MzdkRnE3Y1RTdnNvenRJcC1jeGVabzR1WDA4a2s5V3dYVklR?oc=5",
+   "summary": "Firm dollar, Fed rate hike bets keep gold under pressure marketscreener.com",
+   "published": 1798443976,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798444274,
+   "id": "1c161d9b3c7a3a6b",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d641b7e8c282ff69": {
+   "title": "EUR/USD has lost over 10% since January: Could the euro face an even tougher 2027? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTWlOTUNTRXNsM2hWX001dEg5andVbW5BQXg4OFQ3cWE1YU5YZzhSMHBUUlpLcG1ydkJTbUsyeldVRWctZ0U4ckJxN3dJeHN3Nk05NEZnbTYyQlhIUkhFR0NQYjlzUHhhLWFXVTdpd2dHTFY5RTNGS2pMTWFCNG5pdVFGRGxXUEZUZFdiRkJEcDBvZHRKSmowQzlqUlNlbDhKN2xZejd0cmVkaHYwUmg1S3p1SDAybDJNTjNKRVd5NktqWXNQ?oc=5",
+   "summary": "EUR/USD has lost over 10% since January: Could the euro face an even tougher 2027? FXStreet",
+   "published": 1798443431,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798444274,
+   "id": "d641b7e8c282ff69",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
