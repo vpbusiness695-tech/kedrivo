@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3425.8,
    "entry_ts": 1798425103,
-   "checked": 1798439487,
+   "checked": 1798440084,
    "reason": "„Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net“; sentiment DOGE −0,38 (6 zpráv za 24 h); trend: cena 0,0478 $ pod 50h průměrem 0,0486 $; RSI 14: 30",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": "407",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.93,
-   "last_price": 0.04775,
+   "unrealized": 4.09,
+   "last_price": 0.04768,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 3306.7,
    "entry_ts": 1798429874,
-   "checked": 1798439487,
+   "checked": 1798440084,
    "reason": "„Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net“; sentiment DOGE −0,38 (6 zpráv za 24 h); trend: cena 0,0478 $ pod 50h průměrem 0,0485 $; RSI 14: 30",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": "408",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.07,
-   "last_price": 0.04775,
+   "unrealized": 2.78,
+   "last_price": 0.04768,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -27983,14 +27983,14 @@
   ],
   [
    1798438271,
-   -165.24
+   -155.37
   ]
  ],
  "next_id": 401,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798439487,
-  -165.24
+  1798440084,
+  -155.37
  ]
 }
