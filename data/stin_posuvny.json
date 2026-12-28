@@ -16,15 +16,15 @@
    "risk_usd": 39.15,
    "notional": 4184.95,
    "entry_ts": 1798417270,
-   "checked": 1798422670,
+   "checked": 1798423306,
    "reason": "„Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bl“; sentiment BTC +0,09 (66 zpráv za 24 h); trend: cena 49 176 $ pod 50h průměrem 49 601 $; RSI 14: 34",
    "quality": 71,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 30.93,
-   "last_price": 48778.1,
+   "unrealized": 26.5,
+   "last_price": 48830.2,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -16512,6 +16512,10 @@
   [
    1798419090,
    1664.94
+  ],
+  [
+   1798423306,
+   1660.51
   ]
  ],
  "next_id": 229,
