@@ -1,22 +1,5 @@
 {
  "articles": {
-  "db6baedc76ebd23b": {
-   "title": "STRATO Token Claim Is Open: Turn Points and CATA Into Coins 1:1 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4NlFxSVdLNEN4eUFsc3JEaEw3d09CRUUtYU9qQUFQVVdQcDFWVE1JQ3hvb2VxSkZKYUNuWEdIbVk0REF5Vlk0UjY5Zmg0SW5wbVdZcG8tS2tzU3FycTlBcmVNNUg1amFidmNGM3N2VDdxTGFyNU9pTg?oc=5",
-   "summary": "STRATO Token Claim Is Open: Turn Points and CATA Into Coins 1:1 CoinGabbar",
-   "published": 1798264440,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798265478,
-   "id": "db6baedc76ebd23b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c5f4d14795136ace": {
    "title": "Ethereum consolidates near $1,522 support while oversold signals limit further selling - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSW1zUHVJenNzTDgxcmFoMTJIWUt0UDdubU1JUkkxTFpLb1JnQ1dQbzJpYml4UWphME9pVWxBV2pLLWNseXBoMEhTaG5yMEF0ZlpMTndRcURPUlBPZmZSWjZzY19JWng5Yjg3TDVWOU1RX2hFVTRha0UydzdEb2NhUS10RGJpNXphZE5DenVJSlhFNVk1TW5RNzc4U0VYNmgzWTUw?oc=5",
@@ -1651,23 +1634,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "64859f8140927af4": {
-   "title": "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc25wTUFSd21JOTNaUENmcG1iTThqckVORzlnaUdsUDd2Zm04bkdXUkptc0RHSXd0dmpob1hLaGs0RnVSVmlXZ2IydDFLdGJEX2FjaE5fZEdudnRFZFc4SkJZaEluYXFLbk9rbUZ0ZktfQ2dyWjR5YWRwZGhXQU9yTVkwZ1ZCOHdZT1dSMlZpUGljTFlWYUpiQW9RZmZsdw?oc=5",
-   "summary": "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia? Yahoo Finance",
-   "published": 1798264800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798276872,
-   "id": "64859f8140927af4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "972e881028419e58": {
    "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Jacksonville Journal-Courier",
@@ -6910,23 +6876,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "dfe114681350c09c": {
-   "title": "FILE PHOTO: Illustration shows NVIDIA logo, computer motherboard and decreasing stock graph - The Daily News | Texas' Oldest Newspaper",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQX1lKYlRPcE85R3VGSGt2QVVMRzVoTjlzQlZlZWhtYl9ySm85SmJQLXI5YUlHaE1DVk5KNmtxOWtvYVdpYkVIaXZhMm50NWQ5djRaRjBGZ1pIVDViSlJ6blZPOUxfV0dSY2p0LVVEYUtjaWNkcEZaTlA0QUwwbC1nT1VwdWZJU1RjQVpQSUNHS1JuVjFod0N0NnlxNHhVMUNUUTFyVDcwSjdULXB1NGJmYjc2anlucHo5YkpTQlFTaDk5a1ZlSUkteGZkRzE2Y3BhNEdXRmRNc3B2a2FqSDNlbW16ejVvTlZkOG5OREI3a2tJODZPZEl6MDdiNWJQZTYzMzhlbTMxQXNza2NnM1BOWjZ3?oc=5",
-   "summary": "FILE PHOTO: Illustration shows NVIDIA logo, computer motherboard and decreasing stock graph The Daily News | Texas' Oldest Newspaper",
-   "published": 1798264801,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798298462,
-   "id": "dfe114681350c09c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a11b94bf2fafa26c": {
    "title": "Forget Nvidia: Super Micro Has More to Lose From Singapore’s Megaspeed Charges - TIKR.com",
@@ -18784,7 +18733,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5b17a58f7b34791f": {
    "title": "X Layer Mints Left a Data Backlog, Study Finds - The Defiant",
@@ -24239,7 +24188,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2c3676b19d4c9eea": {
    "title": "ETH price range on Dec 27, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -24294,7 +24243,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e18aa872bddcfbbf": {
    "title": "Dogecoin price on 27 Dec at 12:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -31366,7 +31315,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "4b9b78130793617b": {
    "title": "Dogecoin price on 26 Dec at 4:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -34422,7 +34371,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e443acf4d904e5dd": {
    "title": "Only 0.035% of Scroll's SCR has left for Ethereum days before exchanges switch - Coinspeaker",
@@ -35138,7 +35087,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "74e9d6f0f7ab318d": {
    "title": "Convert 100 ADA (Cardano) to USD (United States Dollar) - Bybit",
@@ -38628,7 +38577,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "861e6a1843cb9611": {
    "title": "Avalanche price on 27 Dec at 2:15 am ET Prediction & Odds - Avalanche - OG Prediction Markets",
@@ -39671,7 +39620,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "2e987a5e6d1f9453": {
    "title": "Ethereum price on 27 Dec at 9:30 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -39747,7 +39696,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "49216fe61c105175": {
    "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com India",
@@ -40324,7 +40273,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c9e7a5d294ff9998": {
    "title": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears - BW Businessworld",
@@ -40741,7 +40690,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3e7c6f19d22ae097": {
    "title": "Analysis: Binance XRP Deposits Jump to 11,000 a Day on Wallet Reidentification - bloomingbit",
@@ -40874,7 +40823,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2e41c59ab6febf46": {
    "title": "Gold slips as Fed rate-hike bets dampen appeal - TradingView",
@@ -41237,7 +41186,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3ec2e834f29518a0": {
    "title": "Gold Heads For Worst Annual Performance Since 2013, Prices Slide 1% - BusinessToday Malaysia",
@@ -41572,7 +41521,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "75d51eed6b89a51a": {
    "title": "TRON Price Today | Live TRX to USD Price, Chart & Market Data - Binance",
@@ -41589,7 +41538,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "846325cc77bbb7ec": {
    "title": "New federal law makes data centers pay for the grid costs they create - Crypto Briefing",
@@ -41858,7 +41807,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "31f2fa01e2be413a": {
    "title": "Bitcoin's Christmas Surge Fizzles as Price Slides to $48.5K, Slipping Below Key Cost Basis - finance.biggo.com",
@@ -42071,7 +42020,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "495f878104c950fb": {
    "title": "Dogecoin price on 27 Dec at 3:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -42508,7 +42457,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "28f649fa6bc84f65": {
    "title": "BOJ December summary signals backing for further rate hikes while urging caution above 1.5% - TradingView",
@@ -42666,6 +42615,155 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "e313d8400324bac8": {
+   "title": "Ethereum Users Lost Money to a “Hi” They Say They Never Sent - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHMwREF3T3ZMLU5IY3R5MzNTUzdKOEFGMnVvbktVNXNIbElNR1FUMXRXakxJek93WXlIYVpGdkxPWllXVjRQY2I4QWV0dThaTzVsR0EwTGdzc0lTTTdnampqM0xSdjBzbWZMeVJxNGg0LU5aY3l6RHltMXRveU16cmIyalg3VXhJUWEzMHdzOXdTaHNRa0ZuUi1vTUxieEJsNENrTXNyTWl4dUctVDY1X09HR1JwZUhWRTJUblRB?oc=5",
+   "summary": "Ethereum Users Lost Money to a “Hi” They Say They Never Sent TradingView",
+   "published": 1798404260,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798437695,
+   "id": "e313d8400324bac8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0206d68caa32d3e3": {
+   "title": "ETH price range on Dec 28, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSHpVTW5id2dhSzN0MEptemtMWWY2SzNDSDVad1B3QTBhWVBIYTAwVzRTZzc1di1lR0Nfb1RERVdpVmNmeG80R2JyUHBCSlg3SzA4aERVZjZPREFNeDlYWm4xTGxHODRweGplcjI1bEVmZTdYYjBNVlI2b1JlNUowczY5bkFhdkNLTENQWlNjZVZvUUI0M215ZWttX1hlM1lWQi14MXdDc1dFVUd6bXZ0TkhqdU1NQQ?oc=5",
+   "summary": "ETH price range on Dec 28, 2026 at 1am EST Crypto Prediction Market Robinhood",
+   "published": 1798434243,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798437695,
+   "id": "0206d68caa32d3e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0b020e564f9fca3b": {
+   "title": "Kyobo Life verifies stablecoin insurance payout framework using Solana and Ethereum - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeE82VEhMSWQzbFJ0cnJyWFB4Z0drSzAzVzZQTkU2WUxSM3gwZlUwdTB2ZE9scGJMRUxya3lfQ1JlQnpiUTZHWWYzYmRYTHRHejkwS0RIWkFXbHBuUVg0OE9FZWdUcGdBNEdCNXBma0lnYmhydEVOREwwZkFUU3FTXzh2czgxZnBoRExz?oc=5",
+   "summary": "Kyobo Life verifies stablecoin insurance payout framework using Solana and Ethereum Crypto Briefing",
+   "published": 1798436901,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798437695,
+   "id": "0b020e564f9fca3b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fcf619d144b2077d": {
+   "title": "Mt. Gox Moves $1.66 Billion in Bitcoin After Six Months of Inactivity - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yWlVUdWhpUHVOUktvOFJhazZyVGZCNTR6SGwydkxkMnpseDNDancwSy1RVkMtZmttMHhUSXZFazdCVzNwNlZ4TXZ5RlFhUGY0TUxsQUtuVURxWUV6aFUya1E3SFN0aHFkQ3BvT29ZYjd6WUFKWlE?oc=5",
+   "summary": "Mt. Gox Moves $1.66 Billion in Bitcoin After Six Months of Inactivity Kriptofoni",
+   "published": 1798436367,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798437695,
+   "id": "fcf619d144b2077d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0a8550c8a3b8eedb": {
+   "title": "Telcoin (TEL) Treasury Council Approves Major 20 Billion Token Proposal - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04YXJqemN1UkdIUUtZRVhHaXZSTnNLbjBrc1IybTNqeFRYRWMzbEwzb0pqYmYzV2NTUXZkMXhMNTBSMjJCVGRZMWJjVXkwdEFudDVpaVJ1RmxidEpGNEVuWXNBaXV5a0RiUTFZWjQ5VWt0U3k3QXhOdVJFUQ?oc=5",
+   "summary": "Telcoin (TEL) Treasury Council Approves Major 20 Billion Token Proposal Kriptofoni",
+   "published": 1798358340,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798437695,
+   "id": "0a8550c8a3b8eedb",
+   "score": 0.716,
+   "words": [
+    "approves"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cc2dfd05cc6562fd": {
+   "title": "Sui DEX With Over $11.1 Billion in Trading Volume Is Shutting Down: What’s the Withdrawal Deadline? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZUJzamdISDJlNENQZ2U2d3JHWUNrbk5HdHljbEhmYVNmN2tmc2tKM3pCZ25yYnBGdG9PcF9McnZQSjE2S3pFVmppNDJ1NktXZHpfdDhtYWk5U2tnTEQ3dUZyZ29mRUxWTHVjanp3Wm4xcjZ6eHZsOW8tN3NzcDQxdFpvRFp1dTY1QXNXdVB0dTRYT3VFVlVHM2xZRkQ3WmUxMk11OWx2cjlveWdqbi13ZkpJU0JfNkt2aTZhNmZCLWJGYzBzb3pBdkN3dTBSc1E?oc=5",
+   "summary": "Sui DEX With Over $11.1 Billion in Trading Volume Is Shutting Down: What’s the Withdrawal Deadline? Koin Bülteni",
+   "published": 1798430011,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798437695,
+   "id": "cc2dfd05cc6562fd",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3d631374e9d8367": {
+   "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTVRQTZDcVVjSlVPQ1Y4dXA0T0tlSjV5LUNFeUN6YkZGVi1pZVdqMDB1T2syd0hwVlVYelotd2NSel9ial9MdUNSYjNKVThvR0o1aTIwOTJldGpRdF9NR1ljeFpmM1VaTDVLWEdpYUZkNzluTzNoVzF0WDl6bzAwTk1zQnZZTEtTQzlGSURqNNIBlAFBVV95cUxPZWh1aWpHSldQSFFtRkxzRWRYdTFrS1d5TGRUOEhkS2NTdThMZV8yWTRETUo3WVRibVJrSTBvakxNZWtCdDdPWUJFTDMwUWFMUVctbktSVUtDakhteWpoRXZIZmhYVkJsZVJGNkRPQTdoM0JIUWVLN05kZEJNSDNPa0hWT1dZRzlYcWNxem04V3ktVHhX?oc=5",
+   "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh Forex Factory",
+   "published": 1798431960,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798437695,
+   "id": "b3d631374e9d8367",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "db1614c2aec4f0bf": {
+   "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wRlA4bHBOeTk3Ry1NalVSZGlkNzNxMW9zbERCY1F2bHVReXFZblVpMzllRU1OMUV2RVd4OVR2QzRIajZGX0N3RXNjYWRWZ2Ey0gFWQVVfeXFMTzZVTVB3LXlWSUY0SGhEdml5Z3lPR0k3RzZkOUY4OS1PUEdvczA5RXh1WldoVUR0cGR4RkpOeFBnNDJodFhyVktuSHRrUHFKa3pxUmgyaUE?oc=5",
+   "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh Business Recorder",
+   "published": 1798428615,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798437695,
+   "id": "db1614c2aec4f0bf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }
