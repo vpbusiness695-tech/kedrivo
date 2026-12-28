@@ -1,58 +1,5 @@
 {
  "articles": {
-  "84c541310dd715b9": {
-   "title": "Bitcoin held near $49,300 as Coinbase reported ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3hBNF9Ic0hsVERoWkN2NDNMZlBJbEFKLV9xbF8xY1gwRXR4UE9nQ0hvWDRSUWN2TEF6clBqLVRHRXdlWWRUaFFDT3pWalZ0aXVrbUdydEVUTjVVdVB4OFc0R1hVN3JpSFlUTWdubUZFWXRRa08xUmJSSE5QUzNRb3gydkdMVDRBNGk4enlUQUVjSU1GWUE?oc=5",
-   "summary": "Bitcoin held near $49,300 as Coinbase reported ... Pluang",
-   "published": 1798273515,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798273897,
-   "id": "84c541310dd715b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a5669b226cff82dd": {
-   "title": "Tokenized Stock Market Grows Sixfold This Year - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14RDdaZU44SEhGYVhSUnhDUll0eW00YzBoa3pYQTJhVEUxZWVXM0plM3lXd2dRblN0UENycFQ5ekNyWDJVS1ZhVEQ3QlVoUU5rVHVieg?oc=5",
-   "summary": "Tokenized Stock Market Grows Sixfold This Year bloomingbit",
-   "published": 1798273525,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798273897,
-   "id": "a5669b226cff82dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1c454d98362870d": {
-   "title": "Nvidia Spent $62 Billion Buying Its Own Stock at an Average Price of $205 - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdGw4cy0wTWNpcm53RnNDWlVOWFo3UzdJQ0pzVDZ1X05kYjVlQzhqUlA2TXlNNmtwNHN6bGZYVmlwSVh0elBTdWdiV2NiMS1oS1BKUUJsdFdKNUx4SjZtT3RIZHZuNUJ1a2VKeHAxMmNSN2Z6VW5lOGhBOWYxeS1MUG43eEF1MUVxSS1Dc2dHbDZ5elNyczIxakxiX2Zmckdj?oc=5",
-   "summary": "Nvidia Spent $62 Billion Buying Its Own Stock at an Average Price of $205 Coinpaper",
-   "published": 1798273735,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798273897,
-   "id": "c1c454d98362870d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1f5a8a277940a09c": {
    "title": "Bitcoin per share drops 8.7% despite Strategy’s BTC buys - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tRTNkWkNMUkJMTFdDTkd4aG5pSkNpZ3AzVFlZd3ZxSlE2OU5XeURWOXI4T3d4Qy1WZUgtNFhfT3pVbGJJZkZ2c3g4NU9tczNRR09HZlNoZS1tcWw1ZzRyMGFBTnVkZlQ0?oc=5",
@@ -93,42 +40,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7a0327c7de956263": {
-   "title": "FSwap Bridge Exploit: Why Has Luminite Paused Cross-Chain Swaps? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWd3M0N6Nm9haS1xNHJkMmRRRnlnRXgzNGhQU0FINThOUDZDdmxvTHFzLXBWbFh6VmN5YmRvb1JFbHVQOXhKcHpuYno0MG1pT1gzLU9XQ29fVXA4ZjlYSTZGZmVjRGdTblB2MXlWdE5USVIzWE9ZdkFSMnlrYlJPWmRuT0F3UjI5Y3FxMg?oc=5",
-   "summary": "FSwap Bridge Exploit: Why Has Luminite Paused Cross-Chain Swaps? CoinGabbar",
-   "published": 1798273800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798274474,
-   "id": "7a0327c7de956263",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "f20f4948c4f893e1": {
-   "title": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGxVQWNTQTZ0XzBqOFFGQlMyWlF0NUVhZVIzQmdQM2x0WEhrTlpWaUQxWHp6VEdTN2wxN2JSRmlVMGFfeTVZanZ6czZGTk9DRWczWFlwdkRIYm9NdDh1Z1BvejROZVF6al9aaHFzNkdwTWZGdWllT3lXMjV0aUtHbXRZYXp2TVBDOUVYN293cGdpQ1piYWF2eG9YOWFLTlhrN3g4c0VsYWJrV3lCUldyQXdxUHpJVnc2UWU2VTF1ZHE0QQ?oc=5",
-   "summary": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off The Motley Fool",
-   "published": 1798273801,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798274474,
-   "id": "f20f4948c4f893e1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "a4b9ffb2e53255f9": {
    "title": "Crypto ETFs draw $51M as Bitcoin rebounds on Christmas Eve - Crypto News",
@@ -271,25 +182,6 @@
    "kind": "krypto",
    "first_seen": 1798276269,
    "id": "ef54df65d53c5209",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6698ddd6b66fdc16": {
-   "title": "Bitcoin Miners Deploy 1.5 GW for AI, But Contracts Outpace Revenue - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHYxR3lLZjBlN1BVUFE5S1VhcllLVGtpWk5GaFlnLWs4OVk1ZnBRalVtTnVwUzBsbEttVUxKejNlLW9RVUtmQ0tsLXkxUTM3THpDdWdjSmxzVi1GQWRhU3Y3b1VveU5wOVFmVURCZXpSLWZVRU5QS0w5bkJ3MU1QLVBpYVRCeVk5WE9TZFRuZmtxclU?oc=5",
-   "summary": "Bitcoin Miners Deploy 1.5 GW for AI, But Contracts Outpace Revenue ForkLog",
-   "published": 1798273644,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798276269,
-   "id": "6698ddd6b66fdc16",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -963,25 +855,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1d9c05d09a126ca9": {
-   "title": "Ethereum price on 26 Dec at 3:20 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pLUpQRnVSOXB3Um8zN3djek9ZNkRwRVRIX1VhU0s1aUFzWHRwalJRYnBCRjljbjdlVHRWanZldFJhSUk0Unl4VVVTMzhPQW1EWWRXeGRLbktGRkV6ek1hZ2tadVF2RERIcVhySTNJU25iT2dVeHc?oc=5",
-   "summary": "Ethereum price on 26 Dec at 3:20 am ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798273295,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798279864,
-   "id": "1d9c05d09a126ca9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 63
   },
   "6bfc287def028634": {
    "title": "How Much Dogecoin Would You Need to Retire in 2030? - Coinpaper",
@@ -1988,25 +1861,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8ebc5f1134c62688": {
-   "title": "XRP Burn Plan Could Backfire on Holders – Here’s How - Coindoo",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QM2JQWWJjR0xwSG8yeHBDOVZKblp6TDFlWmlIYmt6YlV2Ukw0ejVrOERIVDFKeThIbU1zam9BV2lpdFQzWEcyVkdQTC1YM213NXNPbjMzNE8wRVZDa0NrUmo5SEl5ajQyanFxWnZkMmd3MFB3bjBVcmJn?oc=5",
-   "summary": "XRP Burn Plan Could Backfire on Holders – Here’s How Coindoo",
-   "published": 1798273632,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798285262,
-   "id": "8ebc5f1134c62688",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "67c1b2fe0f81b742": {
    "title": "Top 10 Countries Where Cryptocurrency Is Restricted or Banned in 2026 - The Crypto Times",
@@ -18426,28 +18280,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
-  },
-  "5e24872e13828634": {
-   "title": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-   "summary": "",
-   "published": 1798273860,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1798357864,
-   "id": "5e24872e13828634",
-   "score": 0.1,
-   "words": [
-    "drop",
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "3eb02f1b25b9b3fa": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -42653,7 +42485,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1021c11cf7b2a23c": {
    "title": "Bitcoin, $Bitcoin (BTC.CC)$. I'm literally SHAKING right now. 🤯 - Moomoo",
@@ -44259,6 +44091,229 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "425ccd75d68b9872": {
+   "title": "Strategy could burn through 94% of its flexible cash in a single debt repayment",
+   "link": "https://cryptoslate.com/strategy-could-burn-through-94-of-its-flexible-cash-in-a-single-debt-repayment/",
+   "summary": "Strategy’s 3.8 years of coverage measures interest and dividends. The first repayment option alone could absorb nearly all its flexible cash. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798446028,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798446691,
+   "id": "425ccd75d68b9872",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3bc2c2103d4363b0": {
+   "title": "Bitcoin’s Liquidity Disconnect: Why Fidelity’s Jurrien Timmer Is Watching $58,000 - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOd1lBVjllckw5bVNENmxxVm1yamtzZnJfelUtYnUyMDdScDNoUWxiREJPV0IwRVpjZTF5VWdaZHdZYlZxdm0xYnJ0TFlISmRfSUhpRHVEMUZ1ODJZSjE2QlozZko0X3lEMk1pUTFUd1B3bkk2ei1tMVZDWkNuSVN1MFJjT2I2ZXlkNU5HdUxfaTgzVDRMbUY4MXpDS2tkbkxLUURtTzlCTV9QSmpwdm9mMEhKNk52YkFhdFlpWFEtaUFpMTBEbWpTNFdUdjE0S1RaUkhNZVdMSVc3am94SXFhRXNld19FOVhWay16bXBUV0wtZTlFRzFNcWItQkZqTDhY?oc=5",
+   "summary": "Bitcoin’s Liquidity Disconnect: Why Fidelity’s Jurrien Timmer Is Watching $58,000 Stocktwits",
+   "published": 1798444952,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798446691,
+   "id": "3bc2c2103d4363b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fcfd1f7b7dcf52ca": {
+   "title": "Ethereum Classic weekly forecast: Weak chart structure leaves prices vulnerable after nearly 5% decline - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV0NVVUhXMml4YlNid0UzU2hhUF9tM3kxcWZtdXNqWlkyQnJiR1lNNHZFaEVTaGJpaVNJd2FObmpHTENxaVdja2g4VVhWNFM1dHFraV9abndvZ05hSFQ1OV9jS3NFYmF2LU8yREdsZEdEWEdkSUptQjZNd0FkY1pGdzBEU3h5TGctZHRCbVNUNlpvME84SmtBM0FheUtrYWZjWlVPXzZn?oc=5",
+   "summary": "Ethereum Classic weekly forecast: Weak chart structure leaves prices vulnerable after nearly 5% decline Traders Union",
+   "published": 1798445925,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798446691,
+   "id": "fcfd1f7b7dcf52ca",
+   "score": -0.751,
+   "words": [
+    "decline",
+    "weak"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83846d8dbf974392": {
+   "title": "Lifinity’s USDC Claim Deadline Is Dec. 31 - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qZmJ1Rkh0MGViNmdXeTgyUE9CWmsybFh5VEV5MC1vLXlVQ01VN0k1TjZaRHVWWnV5Y0tUNjM3alIzMUxhd3RxSnBWYkpaLXR1TG5sZHRqaTlRRGV0TTZkZ2FiNV9STks4bzMwUzlkdw?oc=5",
+   "summary": "Lifinity’s USDC Claim Deadline Is Dec. 31 The Defiant",
+   "published": 1798417470,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798446691,
+   "id": "83846d8dbf974392",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "934420ef6734c513": {
+   "title": "XRP Posts a -4.88% Move With Turnover at 0.70x Median in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NbDdCZWExSVBtU2JKRjV0V3RQNXBUVDFiSGhvWE9obnVpcEl4cDR5NEwyZDhCRi1BeFNaTU90UmIzNEdLZ3BGNzE5aDRVOVozT2VOajh3djlVbS1ldnVmaUZvY0Qzdk9fblotWXdLUk8?oc=5",
+   "summary": "XRP Posts a -4.88% Move With Turnover at 0.70x Median in CMC Data CoinMarketCap",
+   "published": 1798443180,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798446691,
+   "id": "934420ef6734c513",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0e90ab7c91881038": {
+   "title": "Bitcoin and Altcoins: Market Overview (December 28, 2026) - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2hNVTIzZ3hfYnowMEE5STdXaEVTdXNCa1hqU0tEdmtlbnhvc0ZlaWhfR3BHMTMybFpsSlR0UHFXLVp6RThDN3FnRUU1R2lMNDlwNEJEX3RPX1pWcEpmTHl1YVU2eFE3ZWxTcnQ4TzRfaDNNTmwwZGtXYVN3eG9tT1Bpb0ZadUF4eS1Hb0V1cGxPTW1WVjg0?oc=5",
+   "summary": "Bitcoin and Altcoins: Market Overview (December 28, 2026) Koin Bülteni",
+   "published": 1798441405,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798446691,
+   "id": "0e90ab7c91881038",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f67d0d02f20e9d81": {
+   "title": "UE Crypto is a UK-regulated cloud mining platform that has recently gone viral online - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRU0dqYThKblJUMmpsZDNBZzlVVEg0Q05rZ0llZFVZYmdLc1NOTnZuQjFLQnNHZU9WTkVRZ0txYWpYdmNzWFUxX2t4WVZuY0RWQUFrVEo0OU40N25KdXlGeV91WnBwYVdjSzIxNDlrZ2ZRNlVVUHB4VTBB?oc=5",
+   "summary": "UE Crypto is a UK-regulated cloud mining platform that has recently gone viral online Crypto News",
+   "published": 1798445848,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798446691,
+   "id": "f67d0d02f20e9d81",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "93b1c930825871d0": {
+   "title": "Bybit froze 604,095 USDC tied to Coinbase exploit, investigator says - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iTnphWE5KZS03SDVsb3RSblZtX0NQTnJpTVJTbXlkYkdXeXVObTlMdjBmaHYyRk91N0J6VDl6UjNaRFBZVWFXMkx1WFd0RXVWQUJmOXFibm56NDJvZzVCd2xrRDB0elpXcmpnbldjbXJxQQ?oc=5",
+   "summary": "Bybit froze 604,095 USDC tied to Coinbase exploit, investigator says Cryptonews",
+   "published": 1798403027,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798446691,
+   "id": "93b1c930825871d0",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ef58ba657b50ad1a": {
+   "title": "Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWN1dE1NSV9DLVNadnl4ejhMb2ZWQ2FBVHRhLU9kcml0QVZCVkV6bUVmTzM3aFROWmFrNzc2allaelp5a0pMRms5WEFOY2lwZTVfeVZRQTZzQW9FSFdCWTlHV1drZnJvUnBrMFNsblFvZmlMSmRHbjJtWnpLbklMM0NsMlRXSE11c2g1M0lqaG0xZkVJWjdOajE2Z2MzeGJMUzBYTmRjRWU2U041YnVqWG1RYURlV0NVOFZLLUhVR1ptOUgzam5Ka3JyZldGUWxDeE15ZTV1VVVwQ1lkbmJMdzQzSS1uTUc0OHpzUlByc1NYLW9KMms5Qjg3UU1kWFdMNENaRTJnSjI4b3c?oc=5",
+   "summary": "Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound TradingView",
+   "published": 1798445502,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798446691,
+   "id": "ef58ba657b50ad1a",
+   "score": 0.874,
+   "words": [
+    "beats",
+    "rebound"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "08b1329654497a6b": {
+   "title": "Singapore charges Megaspeed in Nvidia chip smuggling probe (NVDA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0dIdHpneVRFTzFicmNCNHNhQ09uZDJSR3RHeXBuOFJQcTJTaVlUY1NPN3dZeGtLM0c4Um9CY2lDb1ZrSW9qSkJoaGhuVDhSeHowQlMzd1ZLNWlONXlrN3JwZEZBWHNXT1pZYXNnYVBwZWNKdUxOc0hmaFJHZlBGby1pcDB0T0RHRktPMVpvZmc3Y1FNR0VNWV9CWEw?oc=5",
+   "summary": "Singapore charges Megaspeed in Nvidia chip smuggling probe (NVDA) Seeking Alpha",
+   "published": 1798445329,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798446691,
+   "id": "08b1329654497a6b",
+   "score": -0.929,
+   "words": [
+    "charges",
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19f6a18d21e3edeb": {
+   "title": "3 AI Infrastructure Stocks Investors May Prefer as Nvidia Export Risks Grow - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVTFvR1V1bDY2dFYtek8wLVhCb2lpUTJDc2lVSGdoX2lmQUFXSFZCNzBwMzZySHN3UHNlRDFSaVVWVDZzbEo4TWdmeDd3c001R0p6ajZGQXRMeU5taXNGOFJzeF9RWC1zTi1pdnVXNFVMeDl5MzhYeGVGMGwtbDQ5MENzSEgwUHJNYmp2WTlCOWFlZnFaRzB4ajNpTDZpWG82UFlUU1E0ekU5NHBrakFyVGhTN1dmOTEtT2J5RGtMUlpsbDFSRWRFMnk2Z29OTlBwSnR1cGwwQWVWcmdBejBGalVUMlg1bWPSAewBQVVfeXFMTmJqemtBM0MyblgyaEdqVjNlWS1jVUhjZWxlRmxzWjlBeTdGUlotTWprX3VmVzkxUXBDb0J5bm16X3JYVlU1TFgteWhPd0ZfMGhhdXZ0QzNTR0FKZjFUaHJNQ3hlRXA3Yk1QOVZfOXBZWWIzQl9xYXRPcG80NDVNN1RrNWR2bEw2S044cm9IMUFRbnpQYXNZQ3JWOTdpcl9LQkI3MWhYQVpaVDJYTUg1eTJJWnFpMjJnZUlDb2FJMW5SYXpWRjJoaXVsakNOMzQ2TTlmYVRCRHJxNTJOakRkMTNUZTY2eE1hc3F2aFY?oc=5",
+   "summary": "3 AI Infrastructure Stocks Investors May Prefer as Nvidia Export Risks Grow Simply Wall St",
+   "published": 1798445302,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798446691,
+   "id": "19f6a18d21e3edeb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6bae6caf9a4d1263": {
+   "title": "\"Not China, Russia\": Trump names America's 'biggest and most dangerous enemy' in new rant - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtQnZWMTdEcklWb2RqV1l1NDg1WXoza1JJVTYtdmFZRFpaQVAzQ2Z5dk5lam1KaV9yMjdTU1RKcWRaeV9pNWRPRS04WHRxcUIwX253VGtrUmwtVExEWTVWUmJOY3VvR3NoSFlNYnd0QXNIbGxEdG4zOTFDYkI?oc=5",
+   "summary": "\"Not China, Russia\": Trump names America's 'biggest and most dangerous enemy' in new rant AOL.com",
+   "published": 1798446419,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798446691,
+   "id": "6bae6caf9a4d1263",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
