@@ -16,15 +16,15 @@
    "risk_usd": 19.86,
    "notional": 1748.66,
    "entry_ts": 1798464088,
-   "checked": 1798500065,
+   "checked": 1798500687,
    "reason": "„Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfe“; sentiment DOGE −0,19 (6 zpráv za 24 h); trend: cena 0,0472 $ pod 50h průměrem 0,0480 $; RSI 14: 43",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.75,
-   "last_price": 0.04727,
+   "unrealized": -14.97,
+   "last_price": 0.0476,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,63 +57,6 @@
    },
    "base_risk_usd": 19.86,
    "orig": "papir:133"
-  },
-  {
-   "id": 234,
-   "coin": "AVAX",
-   "direction": "short",
-   "entry": 5.57,
-   "sl": 5.622894185662591,
-   "sl_initial": 5.622894185662591,
-   "tp1": 5.490658721506115,
-   "tp2": 5.4642116286748195,
-   "tp": 5.4642116286748195,
-   "qty": 163.49957029933483,
-   "qty_open": 163.49957029933483,
-   "risk_usd": 9.93,
-   "notional": 910.69,
-   "entry_ts": 1798464088,
-   "checked": 1798500065,
-   "reason": "„Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low - Kriptofoni“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,570 $ pod 50h průměrem 5,683 $; RSI 14: 41",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -4.0,
-   "last_price": 5.59,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: avalanche",
-   "news_title": "Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low - Kriptofoni",
-   "fees": 0.455346,
-   "slippage": 0.182139,
-   "funding": 0.096044,
-   "funding_ts": 1798473600,
-   "trailing": true,
-   "atr": 0.03526279044172686,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.6 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 9.93,
-   "orig": "papir:134"
   }
  ],
  "closed": [
@@ -14494,6 +14437,69 @@
    "gross_pnl": -8.9,
    "pnl": -10.19,
    "r": -1.0
+  },
+  {
+   "id": 234,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.57,
+   "sl": 5.622894185662591,
+   "sl_initial": 5.622894185662591,
+   "tp1": 5.490658721506115,
+   "tp2": 5.4642116286748195,
+   "tp": 5.4642116286748195,
+   "qty": 163.49957029933483,
+   "qty_open": 0.0,
+   "risk_usd": 9.93,
+   "notional": 910.69,
+   "entry_ts": 1798464088,
+   "checked": 1798500065,
+   "reason": "„Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low - Kriptofoni“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,570 $ pod 50h průměrem 5,683 $; RSI 14: 41",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 5.59,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low - Kriptofoni",
+   "fees": 0.915016,
+   "slippage": 0.366007,
+   "funding": 0.096044,
+   "funding_ts": 1798473600,
+   "trailing": true,
+   "atr": 0.03526279044172686,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.93,
+   "orig": "papir:134",
+   "exit": 5.622894185662591,
+   "exit_ts": 1798500660,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.65,
+   "pnl": -10.03,
+   "r": -1.01
   }
  ],
  "equity": [
@@ -16968,6 +16974,10 @@
   [
    1798497086,
    1653.23
+  ],
+  [
+   1798500687,
+   1634.98
   ]
  ],
  "next_id": 235,

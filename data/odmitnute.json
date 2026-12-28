@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3373.26,
    "entry_ts": 1798449677,
-   "checked": 1798500065,
+   "checked": 1798500687,
    "reason": "„Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance fu“; sentiment ADA −0,38 (2 zpráv za 24 h); trend: cena 0,1230 $ pod 50h průměrem 0,1245 $; RSI 14: 43",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "412",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.06,
-   "last_price": 0.1229,
+   "unrealized": -15.39,
+   "last_price": 0.1235,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -49,64 +49,6 @@
     "A3": {
      "ok": true,
      "why": "BTC za 4 h -0.4 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
-  },
-  {
-   "id": 412,
-   "coin": "DOGE",
-   "direction": "short",
-   "entry": 0.0471335,
-   "sl": 0.04759348938880013,
-   "sl_initial": 0.04759348938880013,
-   "tp1": 0.046443515916799814,
-   "tp2": 0.04621352122239975,
-   "tp": 0.04621352122239975,
-   "qty": 73348.13995467636,
-   "qty_open": 73348.13995467636,
-   "risk_usd": 38.6,
-   "notional": 3457.15,
-   "entry_ts": 1798456870,
-   "checked": 1798500065,
-   "reason": "„Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfe“; sentiment DOGE −0,19 (6 zpráv za 24 h); trend: cena 0,0472 $ pod 50h průměrem 0,0480 $; RSI 14: 43",
-   "quality": 86,
-   "trend_ok": true,
-   "suggestion_id": "417",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -12.22,
-   "last_price": 0.04727,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Dogecoin Bulls Wanted 5 Cents. They Got $2.34 Million in Liquidations - CryptoRank",
-   "fees": 1.728577,
-   "slippage": 0.691431,
-   "funding": -0.215261,
-   "funding_ts": 1798473600,
-   "trailing": false,
-   "atr": 0.00030665959253341646,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.2 ATR"
     },
     "A4": {
      "ok": null,
@@ -26448,6 +26390,70 @@
    "gross_pnl": 60.48,
    "pnl": 56.79,
    "r": 1.47
+  },
+  {
+   "id": 412,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.0471335,
+   "sl": 0.04759348938880013,
+   "sl_initial": 0.04759348938880013,
+   "tp1": 0.046443515916799814,
+   "tp2": 0.04621352122239975,
+   "tp": 0.04621352122239975,
+   "qty": 73348.13995467636,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 3457.15,
+   "entry_ts": 1798456870,
+   "checked": 1798500065,
+   "reason": "„Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfe“; sentiment DOGE −0,19 (6 zpráv za 24 h); trend: cena 0,0472 $ pod 50h průměrem 0,0480 $; RSI 14: 43",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": "417",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.04727,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Bulls Wanted 5 Cents. They Got $2.34 Million in Liquidations - CryptoRank",
+   "fees": 3.474024,
+   "slippage": 1.38961,
+   "funding": -0.215261,
+   "funding_ts": 1798473600,
+   "trailing": false,
+   "atr": 0.00030665959253341646,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.2 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "exit": 0.04759348938880013,
+   "exit_ts": 1798500660,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -33.74,
+   "pnl": -38.39,
+   "r": -0.99
   }
  ],
  "equity": [
@@ -28946,6 +28952,10 @@
   [
    1798497086,
    -157.74
+  ],
+  [
+   1798500687,
+   -200.36
   ]
  ],
  "next_id": 415,
