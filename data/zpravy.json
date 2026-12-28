@@ -1,27 +1,5 @@
 {
  "articles": {
-  "8955ef2ed8f8a116": {
-   "title": "AVAX Is Already Down 96% From Its Peak: Could 2027 Bring Even More Losses? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZU5TWXJnYXAzZ3c4NFZlWkNxRXFuYkpvWmpSUzE5QUlmT2U4cVVwbFYyLVl3WTM5ZjUtMG1JNWlCOVdoU005cUM5X29Rd3BybVJoWWpabk5wZWFxVXpTYkF0ZGw1WWs5TkprLWZuc0NVQmRBbThidjRfb3JsWFh3Znh4ZGpqYVNjTjV1ak5hNWJPd0phWWRlNjBZZ1FFVVdJ?oc=5",
-   "summary": "AVAX Is Already Down 96% From Its Peak: Could 2027 Bring Even More Losses? Coinpaper",
-   "published": 1798312923,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798313484,
-   "id": "8955ef2ed8f8a116",
-   "score": -0.635,
-   "words": [
-    "down",
-    "losses"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "dcad780c8ab62934": {
    "title": "Circle mints 250 million USDC on Solana - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhNEJrV3dhXzhZMWZnYjNxeGJ5YWVnSEFERlhIUFBBTS1uTDNSZjdlMDUyeFpvMC1JMXdoZHdUMm5FQW5OQlBzQmxCYnpVN21acWhkZEdIOEkyYmFTdkhlZ2pERnl5SUhLRC05MHlsZkxTUQ?oc=5",
@@ -35,25 +13,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ef04297fbee8f3ab": {
-   "title": "A proposed XRP Ledger change would burn 30.8 bi... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWkya014dG5qeXhlYm83eVlNSnBnN2lEQ21fRkJpNENEZ0plX3l2aXVvY1lLZ3M3ZFUzdDJlYjZqQTdGb2hxNDJ1UWFLbm1RX05zaGtfOC04c1VfT3A3c01GN2lfNS1zYTMwVUpjdUk4aTcwOXFkdG9pVk95em5Cc2pfbnR3V283LVNQZDltdU1LTEplOUE?oc=5",
-   "summary": "A proposed XRP Ledger change would burn 30.8 bi... Pluang",
-   "published": 1798313463,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798314070,
-   "id": "ef04297fbee8f3ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -95,42 +54,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 60
-  },
-  "7718b7e0daaadd98": {
-   "title": "Falcon Finance (FF) Launches New Governance Vote on Token Distribution - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BZTZUQ0FOUW9tamU5NFBYWF9wQW5XS2lqU0lOTXV2WkJuSFFaVUxSQW1uUUVQVGVIQkpNbjlJaUZUcGNDaTA0UWFQcmVHUWNGaVkyV0dmb2VOdF9IUWFSME04NmtqbzJaUDZzYzhQQnM0Mk5zQUQ1dmFMZlQ?oc=5",
-   "summary": "Falcon Finance (FF) Launches New Governance Vote on Token Distribution Kriptofoni",
-   "published": 1798312920,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798315291,
-   "id": "7718b7e0daaadd98",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e816a790ecb4ef45": {
-   "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027,… - Longbridge",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15aEduV1ZWTzNySTJfSmpNUFJlYldVa3JCelJfdUhqWENaMmx6U3hTM3o5aG55Ull0OXExWllvcVBIa2RlU1l5SGdMZHgtQQ?oc=5",
-   "summary": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027,… Longbridge",
-   "published": 1798313218,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798315291,
-   "id": "e816a790ecb4ef45",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2468d09365409b41": {
    "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right. - Yahoo Finance",
@@ -326,23 +249,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "967c7af5bd02ed81": {
-   "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027,… - Longbridge",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rNnFINzhOdkdSQ2dMTEJocXI2QUw2OVNJYUV0WTkzTGhLNG9pbVFxSlpLbk83Z01TeThNQlBOa1RRNFJLdXEwWDJ6VnNOaHV6SEE?oc=5",
-   "summary": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027,… Longbridge",
-   "published": 1798313218,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798316471,
-   "id": "967c7af5bd02ed81",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "cb6549aac7c5e9a3": {
    "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Motley Fool",
@@ -19324,7 +19230,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "97099be03fb8cdf0": {
    "title": "$Bitcoin (BTC.CC)$ 4 hour 🧲 is almost in full effect around 50.7k gets jumpy no more of this nonsense - Moomoo",
@@ -27374,7 +27280,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "75d51eed6b89a51a": {
    "title": "TRON Price Today | Live TRX to USD Price, Chart & Market Data - Binance",
@@ -31064,7 +30970,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "50055dd3b234ec83": {
    "title": "Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low - Kriptofoni",
@@ -38618,7 +38524,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2360e28a6a08bb29": {
    "title": "Bitcoin’s 425-Day Bear Market Is Now The Longest On Record - Coinpedia",
@@ -42177,7 +42083,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c356d26a5456aec3": {
    "title": "Convert 0.001 BNB (Binance Coin) to IDR (Indonesian Rupiah) - Bybit",
@@ -42579,7 +42485,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "b04ed7618dc86fbe": {
    "title": "Convert 0.01 LTC (Litecoin) to PKR (Pakistani Rupee) - Bybit",
@@ -44990,7 +44896,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "51fd01b8a787f157": {
    "title": "Stellar (XLM) Just Beat XRP Ledger by $1.6 Billion in 2026 Tokenized Fund Growth - TradingView",
@@ -47475,7 +47381,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "09fa42e617b9346f": {
    "title": "XRP Ledger privacy upgrade falls 7 votes short - Crypto News",
@@ -47514,7 +47420,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "025a46235fcac808": {
    "title": "Bitcoin Recovery Pattern: Schwab Says BTC Moved Before Altcoins - CoinGabbar",
@@ -49145,7 +49051,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a04a190e340b3595": {
    "title": "Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts - Briefs Finance",
@@ -49165,6 +49071,148 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "28975112910dd342": {
+   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+   "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
+   "published": 1798485430,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798486287,
+   "id": "28975112910dd342",
+   "score": -0.482,
+   "words": [
+    "decline",
+    "inflows",
+    "losses",
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "aee52f284d0eee50": {
+   "title": "Grant Cardone Hints at 2027 Bitcoin Rebound but Bloomberg Analyst Sticks to $10,000 Call - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSEtZWlVQbklMazFfY3Nock90OWdfeEgxTVA0Nm41T1V6ZDNLNS1sRHMwUUMtdmJNQ29Sb1hOR0hsNWFUY1BKOFhIMml6NVEteUJrSXFJcXI3YWxVX25yUXdJQ0lMemh0eW1pYi1sck5oTHZack53WENfYWhZTkszVzRVWmZPMDUwcXU5UnpQSEJoRWdfN1FwNXJDb1lfTUd3eW5EZUlUeEdhVkloOFRXcHEyWlF3d3lyRW9WaGxxMWxsTlJ3ZXZJR2V3MGFxQlNNUENSTFgwdkRvcUJvZXprYXdn?oc=5",
+   "summary": "Grant Cardone Hints at 2027 Bitcoin Rebound but Bloomberg Analyst Sticks to $10,000 Call Benzinga",
+   "published": 1798484586,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798486287,
+   "id": "aee52f284d0eee50",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b58e5d9c8799f68": {
+   "title": "Coinbase’s Christmas hack rekindles Bitcoin’s security fears - MSN",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rV3YyU2JpX3V0blhGaWdZMlRpRFY2RDRJU0h4bHhCeDZKbjA4NWV0QzdvMDRlQUptY1I4RjFJVGN1Nk8yS0lOeWVvck1nd01CVnJwdTZxMkdQNk1ZTURzbA?oc=5",
+   "summary": "Coinbase’s Christmas hack rekindles Bitcoin’s security fears MSN",
+   "published": 1798484132,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798486287,
+   "id": "6b58e5d9c8799f68",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "63d6ec655c95d9c6": {
+   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY2Q2N25UZ3VEY1BCamZsMFQtWHVXVkszSlJSLUhzTmlqYTM3dHI2aU9yc1kwVVlWWFpzdDI1MWJCd1U4OUxtUWxXVDBoXzRQVFpNZFhfUUhhOUh4VEtrb0RvNy0xSU54ZkYwNWczVGlmejM2RmZGQmNQSW9NNU94SjZ0MGZKcTk0WTZOQVA2T2NseXRsQmpWTE02aDhCd0piZGp2NnN0MTNHdFNibzVhb1V1VkdLZFJjaUVpbnNpbG9qd2cybGJMMW9YajRFVDlSRXN0S1E2aEhIQQ?oc=5",
+   "summary": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses TradingView",
+   "published": 1798485430,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798486287,
+   "id": "63d6ec655c95d9c6",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "033b72d05da28fac": {
+   "title": "Why XRP Is Falling Today - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5abUpIemJaQlhSQlJjRnVCQU9xdktlX2dMQjFuZjFLUU5rUXdoZTRCSlBMMnplQjZ4U2F0T0hJSG1iRUNpZ295UVVPMFJkQnI1YXA1bDJPMEJ6Nk9vZDc1eE9CRVRGUmxKVHJEMUdRWVMwQkR1S0E?oc=5",
+   "summary": "Why XRP Is Falling Today AOL.co.uk",
+   "published": 1798476181,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798486287,
+   "id": "033b72d05da28fac",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e4f8420fa98d0bc6": {
+   "title": "Ultron Bridge Withdrawals Exceed $400,000 Across Five Networks - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UeGsyYUR2cjUtS1hVcFk2VmZLelJ5Mkt4bC1jS0g2OEVHLUlMTGNpOE1SNU5nelJSUjU1NE9CaFJIZ2JaUVhuV2pWN0ZPNENfbTBMLXJBci1tTEU?oc=5",
+   "summary": "Ultron Bridge Withdrawals Exceed $400,000 Across Five Networks TOKENPOST",
+   "published": 1798460998,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798486287,
+   "id": "e4f8420fa98d0bc6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b0d7b6933f44b69": {
+   "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQQTJoaXdzN2hiSGVMZUptTXBnVEQ3VmhsbHhIR0pRNmZWa29nR0t3UmZ3OGJiSEUwVGlBOU04QUI1Z25Gb1NLcDVyaWlVOXZRb01WZXhfSUUydlRDbG1UOUpnRElTWU4tbjFfSWEyOEd4ZUFKV252TlpUd1U3LXJKSzR4NkNzdFd2ZzI3NGtGNl9sQjhLOXhpX3JGMGMxNE9WczdFYllwaXJqeWtjVTc2ZmMyLTR0ZEVSbTlGWkdiV3hRdEJ1M2RkUEk4ekpVMWpZNGZVLVFwQ1p2NFBVR2JWejFtc2dPNnFvUDlON3dtX2lQbktsM01BU1BHWTVkMm1FNVdDVXExVVJqb3gzckdpMkdMa0hzVXROV1hwa2wwTWFfdDFoUGxZR1ZmRzZlb1JxOWNDazVnTGkwdDNPbl80M0ViLVRCeXZwdmctaTRfYw?oc=5",
+   "summary": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With The Globe and Mail",
+   "published": 1798483203,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798486287,
+   "id": "6b0d7b6933f44b69",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
