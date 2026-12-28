@@ -1,102 +1,5 @@
 {
  "articles": {
-  "61ad65c19705e76d": {
-   "title": "Ethereum price on 25 Dec at 10:30 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ld1JLUEhOYTFSTm9tcUF3Z2NQV2x0MllsQVZ4OE9aWndPa3dXaFo0Rm9uNnp0eldLOUlJYzlCUlFTUF9DNlZfelQxVnJxQmhPbkNpMFcwbnl2MFpmeXhYWXdHRkZfaFk4Zkl1NGtQUFV3eWluc0lR?oc=5",
-   "summary": "Ethereum price on 25 Dec at 10:30 pm ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798255855,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798256461,
-   "id": "61ad65c19705e76d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 110
-  },
-  "64ceae2f8203fc1c": {
-   "title": "Dogecoin price on 25 Dec at 10:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fZVZCaTBiMWRZdHlscG5zbzFrZEFwdzVUeHkxSFp6VzB1Mi16N1V5MmtyQnJjWTVFNTZ4YmhlaHdib2lTRmxzS3ZCX3pVdzhPb3A3eU1ha2RxQ3l1aGZKMEVhaW55dlN5Q2JRVk9CWlRabkVqUUM4?oc=5",
-   "summary": "Dogecoin price on 25 Dec at 10:00 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798255855,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798256461,
-   "id": "64ceae2f8203fc1c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 110
-  },
-  "e69d6252cf5f009b": {
-   "title": "Cardano price on 25 Dec at 10:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LYjduU3dfZmNRdmFIUndzaEVHeFlPTTBJZ2N2NUE3djRWWXlYYTRDWkpQdTNvYkpBbGg5a1ZndTMzTmZlcktmbDFkbi1Ra2FvV2U4ZUF6MVNSejhPWjNjd1lxZnRKNHhHNWVnTjdlcFJmbTBvQ3c?oc=5",
-   "summary": "Cardano price on 25 Dec at 10:00 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798255855,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798256461,
-   "id": "e69d6252cf5f009b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 110
-  },
-  "5329a3ee58c893b1": {
-   "title": "Cardano price on 25 Dec at 10:30 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PT3ppWHN0VE96NkEyVm1VcVVxMjl5VUpoZFBJNGdOZnkwTk9paHdnWVBUUmtBaVlxZ1VPMVFBbmdiOEg2cm4wdzV5Tmx4SUh2eXdYZzVJNmY1Uk95UTg0ZlJDQVo5MkJKZHQ0TnhmVE8yMjN5VGc?oc=5",
-   "summary": "Cardano price on 25 Dec at 10:30 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798255800,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798256461,
-   "id": "5329a3ee58c893b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 110
-  },
-  "4e783a28d6206efa": {
-   "title": "Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV18xaG1YNUhnOEU0dUJQWlVWR3lqOUJDUGpUbl83dVFhZ2JFT1czOHVSYlZPQ0ZDalpIeUdrSmpsdVd3TjQ0bElvRjRreG9ndXZyWm54NV93M1B2VWJUU0ozNll2UWQtQ3d6U2E0UHVzRTlUS0ZzOGRrLW90cnJ3VnRNLVk4MUc2WGd5QUlhcVpRbTV2YzdrczhBR1VFclpCMFJfNFZB?oc=5",
-   "summary": "Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ TradingView",
-   "published": 1798255277,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798257065,
-   "id": "4e783a28d6206efa",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "71118e616fc956cc": {
    "title": "Dogecoin price on Dec 26, 2026 at 12am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEJKRTFLVE94S1V6cXFrYkd5NksxdndTVllRUWItODZWRmpMX215VG5LcElBSVZOcGsyMUJyU3o0YTJBX2VETzE4U19ZTzNpRjNYVEt2eUNjZ0dSRmVab0dydVZoRTRIU0tZd0RDb1ZSNWd3NHVPTWlPeE94X0RFZDNERG51aW5ySzd2bTNxYXJLMXIzWXd2WjBwMzBRckxBNzRUN3dzVHZJY1pFZkNjWWRVZFAydw?oc=5",
@@ -154,25 +57,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a097c45977cee194": {
-   "title": "Japan’s Largest Utility Exits Bitcoin Venture; Mining Is Still Happening in a Café - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnp5bEhxbEtzYzR6V3IwczRGYUplV2ZQMTNXclBOdVhsaWtWdU14UzhvZzk1MUNTRjdoc1F5Um9vN2QxaHJQTzMyaW5DX0dGVW1XRlAwOTZTUUUxRC01SGZqR1NoR2xUMENSWFM2dGVDX1V6SUkwV2JmbjBNdHpZWlJIc3EwRndtajl3bm1jLUtyVzJTbVZVeWZOc0hqOUw5WUhXRzJNcmZNM0lfVTJUWEVPSkxKRWw1Z3lR?oc=5",
-   "summary": "Japan’s Largest Utility Exits Bitcoin Venture; Mining Is Still Happening in a Café Koin Bülteni",
-   "published": 1798255408,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798259353,
-   "id": "a097c45977cee194",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d975ec64e89a5d42": {
    "title": "US Spot Ethereum ETFs' Assets Under Management Drop 58% This Year - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12cTM1OGt2NEVvLW1TMm00VUJpODNTeVBjVVZIeUk1Y3FodWY2dDZUV2xHdXRqSVdwU01GdlJ0QTJYb3VYOXQ4Q3dGeFE1bWNRdXBRRQ?oc=5",
@@ -212,25 +96,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 84
-  },
-  "c30e84eb8870ee63": {
-   "title": "Chainlink price on 25 Dec at 10:00 pm ET Prediction & Odds - Chainlink - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WWm1xNmxVVEpOc0hYYVRyUnp3dzM2Q1NZSjVtd1I0TnFVMm9PMG9tTmRzRGMxVU9VNVZnbVRCdnJEajhyelpBYmpOZDFHTWRLN1ZhSG1jVldUOTVBeWVzWmhmVmV3aVpvUEx5cldCdVpQSEtuUzVTNA?oc=5",
-   "summary": "Chainlink price on 25 Dec at 10:00 pm ET Prediction & Odds - Chainlink OG Prediction Markets",
-   "published": 1798255855,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798260074,
-   "id": "c30e84eb8870ee63",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 27
   },
   "ed1ce87dabcfaa1f": {
    "title": "10-year Treasury yield breaks above 5%, on pace for biggest annual rise since 2022 - CEO Economy",
@@ -288,25 +153,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "862ec9f611653ee5": {
-   "title": "Solana price on 25 Dec at 10:30 pm ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GdXNWWHdXcC1Bd1dfNnBqNE5QREVoYXRZZDhlMTRfd3J5MjVLc0MtejZSLThqeVQzRzBmZG56MXBPaHlkNGhDODdrZmdkSXRfSUF2S0plN2FwbDdpQkZQMDdnRnBwT1gzdF82Z2UzdHB3NHMt?oc=5",
-   "summary": "Solana price on 25 Dec at 10:30 pm ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798255800,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798260665,
-   "id": "862ec9f611653ee5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 110
   },
   "c0137f1325ccfdbd": {
    "title": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days - CryptoPotato",
@@ -6294,25 +6140,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 49
-  },
-  "68f05faaebd4a2a2": {
-   "title": "Solana price on 25 Dec at 10:30 pm ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdmx0STRnVS1zVXZ2dVhNZzZ2UWM3VktieGd6NzB5QWdaWHhRZ3BFMnBkMVFoUm9OU3dmcjRvcHZHWWZwclppSDBJSlFYcWNOLUxEaFZ3LU9DNlR1UTU4TUxPdVdmMzlqaGxiNlR2LXJhR1E4?oc=5",
-   "summary": "Solana price on 25 Dec at 10:30 pm ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798255800,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798290667,
-   "id": "68f05faaebd4a2a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 110
   },
   "a52945ff727c8ed5": {
    "title": "XRP price at Dec 26, 2026 at 9am EST Crypto Prediction Market - Robinhood",
@@ -31799,7 +31626,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9110b464a795fa3a": {
    "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now - The Globe and Mail",
@@ -33061,7 +32888,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c25c09bbe756bd83": {
    "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
@@ -33759,7 +33586,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6884703139b23458": {
    "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - 24/7 Wall St.",
@@ -33776,7 +33603,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b095ba1c9062a91f": {
    "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - The Globe and Mail",
@@ -33793,7 +33620,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "90dc3ae2a53f983c": {
    "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right. - The Globe and Mail",
@@ -34995,7 +34822,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fc1b227ef3f3ab01": {
    "title": "Trade Crypto CFDs Online 24/7 | Tight Spreads - ThinkMarkets",
@@ -35937,7 +35764,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2d8504a9ad1c935c": {
    "title": "Ripple plans a January 2027 quantum-security ro... - Pluang",
@@ -38574,7 +38401,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "13e8e6c607ffbd71": {
    "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
@@ -40800,7 +40627,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c6f0e2e66bca25e2": {
    "title": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - AOL.com",
@@ -41649,6 +41476,187 @@
    "score": 0.422,
    "words": [
     "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3ab57e1177788a0": {
+   "title": "$Bitcoin (BTC.CC)$ - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01RlNGM3VSMlBWdDNSTTU0Z1ZmQzU2S3BOMnpFblZ5R2xVcU12Z1ZzckxMUkdIN1gtQ0l6RUcya1FPTzVsOGhZQTRPN1NpSG5xaDJpSHpIX3VvLXNDTVJYRjJMcGxxREQzaDhQUFJ5SE95NmtzR3dF?oc=5",
+   "summary": "$Bitcoin (BTC.CC)$ Moomoo",
+   "published": 1798426883,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798428691,
+   "id": "a3ab57e1177788a0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "7e1ab2ce74decc80": {
+   "title": "Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYmxCSTlBZWU1aGIxendrMmdMeVI5NzN3c0pPV2JuR0tkajJ4MkNwZjkta0xfUVFGRFNxMi15TEJJT0JVNHRMVXFzeW10eDNLN1d6bm9uRXFKZF9yS1U3QXI0anZUeTRzZ2dYSG5vX0g5QlVQWXdMVHZGSDhFUjR1MnJySGY5cFgyOWJ3a2g5TW5BWm1yMkp0bU1QZ01FaWt0dzRncF9lVUp3VG1Cdk5jTFBzX2NibUM2TDBqZDVuT0hnY2hLWmw3YkZES3lLSWgxRzI4cGJVOG4tanJhQmpCLU5tRnVvbS13VE0tUHln?oc=5",
+   "summary": "Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming? TradingView",
+   "published": 1798426260,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798428691,
+   "id": "7e1ab2ce74decc80",
+   "score": 0.855,
+   "words": [
+    "rally",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "49929c53d34a9865": {
+   "title": "Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC Consolidation Before the Next Bull Market - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQTFpzd2FCNzRXcl9BYjdWSTg5U0lSU0w3Q2tnWHhqRXNiNE5jeUY5STItcERxblNxaGctWGRTOHVIdnNjblRIb1J4N2VtTi1aWXg4Ukpobk5oTGxCWWFwMVBaRkh2Qzh2alE2ZmVaRnpKMGRXNmVjYVo4Qkx6SkthT0JDUGNDd09TT1dmNENjQkNvVi00eWxhSGNGTHotWGEwNGdhX0Z0R1FXVXVCVkFiWnRMU0puRDcza1k1Q1piQVJfVFhQa0h3Q2J4UkRFb3hRcFFocWdMMFk0Qk5nZlhDdEZTZ0dDWEEwb3d3cEl3XzRGdVJDamQyazJjdTFBT3cxT0U0RnRoUkV1Zm9nSHpOOUhXT3ZCZm1FR3Y4VDdXOXZLYmZKZlE?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC Consolidation Before the Next Bull Market TradingView",
+   "published": 1798424243,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798428691,
+   "id": "49929c53d34a9865",
+   "score": -0.678,
+   "words": [
+    "down",
+    "fear"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "681dcf32cb9338e6": {
+   "title": "Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1J1UnZPLTVyaHlaOWNidXJkQ2RBTl81RDV4YkhsM29zYU80X25IWV9ScjRUa1dnRXM0MGstX29DMDVPMVI0QUJSRkduTEo1c081UWJ5VVZOZHRTdV9ERFAtcnotanNvWkJpV2tjeUtfa0swMm4zNmlHNlFjMkxWeFRZa2lQMlV2TUMxOXRkYnVXdnhXWEk0Y3l6a09zTEk?oc=5",
+   "summary": "Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming? Yahoo Finance",
+   "published": 1798426260,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798428691,
+   "id": "681dcf32cb9338e6",
+   "score": 0.855,
+   "words": [
+    "rally",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fc0957676615bff1": {
+   "title": "Bitcoin’s 425-Day Drawdown vs. Prior Cycles (2013–2026 Data) - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2WGRoMDQ4SGpHd2U4YVVwRkxmcS1yR2tfOGpUTWJPbVBjajNhNzR4WUdSLXd0SjQ1M3NwdGZNOUZHZVZuMDdBY21MVDktRmFXOHJBblEwVFNBdWFfMGZKX21NUkhJS2F1Q0t1R0JKNlk0UVRzczIwNQ?oc=5",
+   "summary": "Bitcoin’s 425-Day Drawdown vs. Prior Cycles (2013–2026 Data) Phemex",
+   "published": 1798428549,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798428691,
+   "id": "fc0957676615bff1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "419668e6be33e812": {
+   "title": "El Salvador Plans to Shut Down $1 Million Bitcoin Citizenship Program, Visa-Free Status Becomes Key Variable - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hb19qMW0wdWNmYm5jTHdtZTRWYXE4SHJfTHRuMGpoNEN6eE5iRUhfRnhMX0hMSkpnenNicGUyT1F3VTY2LU5DbG9LM0U2N2VEZEdMdXZvbjZFbWNUdEV1R2toMzdrMVMtcFhFYXZ3V1NRN2NpQkE?oc=5",
+   "summary": "El Salvador Plans to Shut Down $1 Million Bitcoin Citizenship Program, Visa-Free Status Becomes Key Variable BigGo Finance",
+   "published": 1798425300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798428691,
+   "id": "419668e6be33e812",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "683cc1746fc24929": {
+   "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdURIVEpVT1VJSTZVMFRqX2xIdDJ0MXJHSmU1S2pXSlVEd29oYzY0azRIQ3JCdTBIWEE5Rk9UVnNyRm02UGdFVm1INk9sOERzWE9PbllYSW9GcTlmeU9qX0NNc0RiMHRDY21MR2hkUTliZ1kxUTdpdXVjaUtXdFI2NmJzNW9GVlN1Sl9oR1VlYUwyMzBqZHJQb2h2YmVzVjZEVVQ0UjNPeF9YY3A0RmprWXBYRjlJWVdIYmpSRENrZzJEeElnd3JIOVZYRk1QZjZiZ29RQzRNdmtxcXRaejhN?oc=5",
+   "summary": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner The Globe and Mail",
+   "published": 1798390117,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798428691,
+   "id": "683cc1746fc24929",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "1415be1a335b4c9f": {
+   "title": "US-Japan Rate Gap Stuck at 2.75 Points; Yen Breaches 162, Five-Month Low - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fOW1zbDgzZmtjLXFuUzc1eEhYLVB0Vko1cVVkTHVlVFN5UVVWRmNIbDN0eTBaMzBZQmN5OFpiNzJjOGlIcTZmODk4WG82RUMtS1JrY3B1SVNTclNjUmxhUUtENGpJMzNTRlJFZ2lJSHJXZ0RmOWc?oc=5",
+   "summary": "US-Japan Rate Gap Stuck at 2.75 Points; Yen Breaches 162, Five-Month Low BigGo Finance",
+   "published": 1798428300,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798428691,
+   "id": "1415be1a335b4c9f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d7cb955c86a56676": {
+   "title": "Trump officially declared war: Our country's biggest and most dangerous enemy is the Fed. - Haberler.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUEdDNmUxSi1XWkIyMy1NS2pudjY1eGJWbE9wSjA4dGtCQlJPWXZiZFZobUJNeFlrNFRmcV9HdGNUMnJpcG96b0R5U0F4VjN6VWxQNUxMejJ4dXNTX2g2T2pFOVZFOEcwZkdXVTU2VnA2elJJQnhNT1FGR2ZOSWdaYw?oc=5",
+   "summary": "Trump officially declared war: Our country's biggest and most dangerous enemy is the Fed. Haberler.com",
+   "published": 1798428348,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798428691,
+   "id": "d7cb955c86a56676",
+   "score": -0.716,
+   "words": [
+    "war"
    ],
    "coins": [],
    "macro": true,
