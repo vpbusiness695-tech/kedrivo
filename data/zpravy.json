@@ -1,26 +1,5 @@
 {
  "articles": {
-  "c9c77810df8388e9": {
-   "title": "Ethereum Staking Migration Begins As Launchnodes Exits Lido After Security Breach - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTXFSQzQzVFI2SkdrQWJXWkQ3MlRmcnhkOUYwNlp4RzlCS2I2THM2blBmWnlkekVTMGxlSDdCdW9uVW1aRHFXMmNjSkhNcnpBQkdRVWVWZUdMbGNkUHdDeTJ1bVE4R002SnZnWFhfT1NVUUFhWjE0RHp5VHBibUk2ZkFsRk1LSlhJQVFPcVN5bDNqQXFyeUdTcHhZbm1DbGlIS25YaVoybnFsQjQwZ1dMT3BiZWVRYUpCaEQwVjZZYWRESTBSOHdlVmx3?oc=5",
-   "summary": "Ethereum Staking Migration Begins As Launchnodes Exits Lido After Security Breach Crowdfund Insider",
-   "published": 1798293222,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798293718,
-   "id": "c9c77810df8388e9",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "3876c30f6b1b2833": {
    "title": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve",
    "link": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
@@ -78,25 +57,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bcb3b1e96fde946f": {
-   "title": "XRP News Today: Proposal To Burn 30.8 Billion XRP In Ripple Escrow Lands On GitHub - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXFaSk41OWhmSk1qU3NpMTFHaWpaVFlxRU5EdjRPdVE1ZmpPVnQtOEE5Q0dYWl8wTXdsNlBxWTg3YWhFcmJOUmxVZkNwNTR5RXRyRW4wMl92SkFtUUJuenRyR2g2aGFIYXdoUFFXZ3dyWnhMUk9RX0d2UzJEdUdDLXdfbXEzeUdmUWR1d3R2eVQzbXRLcWxMR1J6cTJQdDlWeWxZdnlSLWc5WVh4MlB6OUFnY21XeUJyUW9ieGtB0gHDAUFVX3lxTE1DTTRtcHcxODRBajg4LWlBb1JRZHBGSF9RbWNmWi13RkVEcnlRdHVkWFV0QmlOSG52Uml6OXRBVElIMlpkelNZc2RiTFhCVld0RU9QZGZFXzBNY2ZVVC1aM0o3eUlMS1lXXzhGb3lzaU16SEw2MnVzZUxlcjFkU3hjcGFIMjFCNFJQSjJ3OWlzcV9KQ1NDTkdCbmRkYjJVQXNxTWJnQjJYdHNoUlIwcGhaZ0l6bk5GV3ppU09nOU9ObEhuQQ?oc=5",
-   "summary": "XRP News Today: Proposal To Burn 30.8 Billion XRP In Ripple Escrow Lands On GitHub Coinpedia",
-   "published": 1798293551,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798294270,
-   "id": "bcb3b1e96fde946f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "79d9173ffad6455e": {
    "title": "Ripple's RLUSD Surpasses $3 Billion, but Its XRP Ledger Supply Is Shrinking - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcEZSNC1QNjRyMnhSVVo0V0wyR05saEo0OHFzVXVtSllMWGZNeWlUdzRXVUdXZ0pXTkpfVExaa2tHcmdGMlpjaDZLR2k2MHlWekJHeXpSbHMtRXNBRVMxNV9TalZGLXpBRGd0bTRVQUl1bmdqc1gtNnhTeXByeVZjTlFUSFJUQXBrWFdaaFo2Qzk4VGtaUk4zekpXM0tJWU8tNXpj?oc=5",
@@ -134,44 +94,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 31
-  },
-  "4cb3f041264ff89d": {
-   "title": "Proposal targets 30.8B XRP escrow; voting has not begun - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GRHl4S1F4RXlYaXNqUkREQ2c5am5xczZjZTJIYVhCMDd1UF9QemRnZFUtNjZCSHhPaVZIbXpVX1pWU1RsWG1wNXNpZ3Z6eTFBT1hON2Y2ZTFuSkRxZG9OOTh6T2k?oc=5",
-   "summary": "Proposal targets 30.8B XRP escrow; voting has not begun The Cryptonomist",
-   "published": 1798293444,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798294270,
-   "id": "4cb3f041264ff89d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c7ee827790b4c2e8": {
-   "title": "Finland to prefill crypto gains in 2027; transfers need data - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iRURkWUl0TjRMUUVlTU0wSmtfU25nYkE5Ml9YcnQzMndWQmZycGNHWHZQM0NGdXI2RDdyUlZqb282MEpMTVc3Nkd3eFJmVDJ0Q19jaVNjT3czMU9tRk44ZjBpYUtuTmxmeUIw?oc=5",
-   "summary": "Finland to prefill crypto gains in 2027; transfers need data The Cryptonomist",
-   "published": 1798293654,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798294270,
-   "id": "c7ee827790b4c2e8",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "104b2d793ff55d1c": {
    "title": "Ethereum price on 26 Dec at 3:45 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -23393,7 +23315,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "09aa1b92134d5282": {
    "title": "The $10B question: Where is crypto safe after 2026?",
@@ -34128,7 +34050,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "0a66142ed42b7d70": {
    "title": "Gold drops over 1% as Fed rate-hike bets - www.uaebarq.ae",
@@ -46597,6 +46519,79 @@
    "coins": [
     "BTC"
    ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d16c4775b66b7d55": {
+   "title": "Solana’s tokenization expands, but falling USDC capitalization and SOL sales raise concerns about liquidity. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0pjSEE0VUQwVkhtNS1ybGFmYkU3UHd6YjdkY2psSDJLZWtkTmlOVmFsTVdrSjZiajVNbDd1VHRIME9uam9kTjB3UWxRTnBxOFJXS2RheFBQeWJad09zVEVKdkNHUDVXUUZaLVJlaUtoMHpPZWJucmdoMW90NW0wSlY1MlB1eUk?oc=5",
+   "summary": "Solana’s tokenization expands, but falling USDC capitalization and SOL sales raise concerns about liquidity. Pluang",
+   "published": 1798464287,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798466503,
+   "id": "d16c4775b66b7d55",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cfd94a1d1c3ae705": {
+   "title": "Coinbase Exploit: Did Hacker Test a 99% Script Before $80M Losses? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdzVxMjhCVWY5WjA4bGlqcUE0SjFEUFFuYUg5eGZLa3psalhMX25xU0R3QzRBNUV6d1BiSFBlWTBDUjZxNFJOWGlGY1pSU2R6Q0s5MkJZRDNXMFE2Mnd3ZlRCZ0kwVTB5TVdaWm10dFRmNUZvUlV6clA5Q2QtUWgzY3RVRWJ0dw?oc=5",
+   "summary": "Coinbase Exploit: Did Hacker Test a 99% Script Before $80M Losses? CoinGabbar",
+   "published": 1798459620,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798466503,
+   "id": "cfd94a1d1c3ae705",
+   "score": -0.984,
+   "words": [
+    "exploit",
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9d6befbecdff4fcc": {
+   "title": "Nomura Laser Digital Sale: Marex to Acquire 100% of Swiss Crypto Unit - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSEhWYm1oWGszWmtlenhaSVJ0bDhvN2hmcXRZeDZmV3MyVDFjS2stNmJkNTdqNGJpaHB5VTE4T05QYTRZUUZTcmgxaWxFT2lIWmFZVTlvOVMtdkVUbXA1dTJOUTBRdkoxUEJxYV9CZUhBRnZhTkZISWphMXNSRGJxWHNnQXU?oc=5",
+   "summary": "Nomura Laser Digital Sale: Marex to Acquire 100% of Swiss Crypto Unit CoinGabbar",
+   "published": 1798460040,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798466503,
+   "id": "9d6befbecdff4fcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "348853fa17f7e0cf": {
+   "title": "Vietnam Licenses First Crypto Exchange, to Punish Use of Unlicensed Platforms After Six Months - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CaUZINnhJMThuLU03VS1HdnAzeFBsV0dyLTFraTd3cGk4RHhYM0tVRmJEV2h2N2c1ampYMU9ZOEtIUlczUllTdzVSRVhvdENWR00zNA?oc=5",
+   "summary": "Vietnam Licenses First Crypto Exchange, to Punish Use of Unlicensed Platforms After Six Months bloomingbit",
+   "published": 1798466346,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798466503,
+   "id": "348853fa17f7e0cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
