@@ -19,64 +19,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "bb949aa02366896e": {
-   "title": "Bitcoin Price $48,900: Christmas Climb Above $50K Fades - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT09pN0lFOUZkdHBfSGtMeHFrWVJaSHBaMGR5RDRwWDFLRWlrWGx6SVhTSEx6OTc4SThpOUhWR3BQWU0tVFkyTHRjRC1oc1hTeDloRnB0a25Ec1huSHA2eUJBZkt3eU1mMTR4NGtEbWpUbTNsZURNVHBzc2kxWGJZY2o4bDVrVjNpcWd2VU1ZSkhvUEJhcXl3NEUzRzktal9CeENZWG96d29TTERhWkI4?oc=5",
-   "summary": "Bitcoin Price $48,900: Christmas Climb Above $50K Fades FinanceFeeds",
-   "published": 1798268251,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798269077,
-   "id": "bb949aa02366896e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "735605a00024cd9b": {
-   "title": "Nvidia Stock $141.83: Chip Bill Deadline Falls on 1 January - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWURqblFMYzFMUUYtdnVLNFZsd1B1MGxJMU5WWEFkS3BuV2lvMDRCR01DUjBLYnFrdEFrd1FBVWRVdGo5N0E0cWxYaFJQbEJ6RFY3LTNOSDc2MTRTV21aME5KblJGWVVuQnBKOFU5Rkt6cVU0ZjA3bl9sdXAwRzljckZMczJpdXFFOVBkYVlXeG5XMUN1ZG03dGpYS0t5aXVEMWVYTjNCcS14bXY3OUF3NVljQ0c?oc=5",
-   "summary": "Nvidia Stock $141.83: Chip Bill Deadline Falls on 1 January FinanceFeeds",
-   "published": 1798268283,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798269077,
-   "id": "735605a00024cd9b",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "adfec5b83b65d1b2": {
-   "title": "Chip Stocks 2026: Micron Up 166.4%, Nvidia Down 24.0% - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZGQ0cnVScGhldXA3WkVqTjNyc05aNllSSzN1SWZKOXlGUGt6by1ZZUtKWWV3VktvMVAyT1R2bDJpcERaZEIyMXFMa0tlU2hDcmRUZ211amNnaExFQkhuTzhqSWxCM2VRXzhrakJ4aWsxdzdLYnZDTTVGUFVTYXRiT1ZiNjZGdXpR?oc=5",
-   "summary": "Chip Stocks 2026: Micron Up 166.4%, Nvidia Down 24.0% FourWeekMBA",
-   "published": 1798268083,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798269077,
-   "id": "adfec5b83b65d1b2",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "a443d8699080c481": {
    "title": "BNB Price Prediction: Holding above $455 as Binance Futures positioning stays net-long, but momentum is mixed - blockchain.news",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRENYQ2J1T3lMeTlZR3I1UW8tMmxQZURrRmhpR1JNM3pXUUMwWFE1THNWNzJudDlsWWUtbll2SW80cmgtU3kyTlp2MF81ZWFjRzdKRnlYWlVnSm1ULXhLVHpvZ2VzQ3k1QjFTQ1JwaGNrUml4VE84VzNzWk8xWlpZakxJRE1QRVE3eTJzRS1tYWMxZ3hJQ0FvRnZDQQ?oc=5",
@@ -227,27 +169,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b3d585695c9021ed": {
-   "title": "Bitcoin’s Four-Year Cycle Returns to the Spotlight: Could 2027 Be the Year of Recovery? - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjQlozLWJMSHJ4ZjdjQlFRcGFXU3pBbWRPYW5rNkpqbGR2bTlQRF9EXzlKMUJaN21WcWkzTHQyNVBhSEdSYmZUWFM4OWMycjlEWUJlUTE0bEE2Qy1KNWUxZkRvcDdLTVZnX1E3OVA5ckNMUzNsVFRj?oc=5",
-   "summary": "Bitcoin’s Four-Year Cycle Returns to the Spotlight: Could 2027 Be the Year of Recovery? Kriptofoni",
-   "published": 1798268244,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798270286,
-   "id": "b3d585695c9021ed",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "89d6f1faff34db61": {
    "title": "Sentinel Solana Migration: What Does Proposal 73 Change in 2027? - CoinGabbar",
@@ -816,23 +737,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "46b554bc8b57287b": {
-   "title": "Dow Jones 50,539: Four Sessions Left, Fed Minutes Wednesday - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTlpSnE3Sm9qYjlWT3o4dk50aVlMVm1XRTBxUkE2Z0lZcERzUlhmNG9WeWFkbWFFN0JBNjFKU2otUUZEcEljcnlxYUdlN2dIS2lRejkyX0lJaUhhcTFxVXU4Z2o1RkVvZHh4RjJKbHBZdkFrNlU3M1hsVlA2SnVrWHlRZjVuTkZiNE13S2pzdVo2Rk9SSFpqeER0Znl6MUtuZFVONmkyam1qc3QwMTFLcUUyRWNndVloY2xuY2lOODRDZw?oc=5",
-   "summary": "Dow Jones 50,539: Four Sessions Left, Fed Minutes Wednesday FinanceFeeds",
-   "published": 1798268273,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798275638,
-   "id": "46b554bc8b57287b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -15674,25 +15578,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "c84ad33938f70f7e": {
-   "title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate - www.stonex.com",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVkFRRXExX2JVQloySjJ6TTNZSENnakJrbUwwdjhMZ012V0Itb1c5emJLRnpGZVlLMk01MGg1aDhqaU82UTdTSGdQNVdqVEowcUFrbnk3blFRTGxwNmtSdTdXU3VFenNHZ3Y2d2k5bm5iRlVfQlZ4czB2R1hoZWU3Y0N3Zno3dVZqYjgzc0NpQ3A1WmVFZ0pfOHJ6QUhlOFpVdjd0SDBnMjRNVTY1ZDlDaU9xMUR0NjNQcm5HaHlRbkktYzN2TWw4a3JBWkx5U0UtMzExcw?oc=5",
-   "summary": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate www.stonex.com",
-   "published": 1798268458,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798339873,
-   "id": "c84ad33938f70f7e",
-   "score": -0.809,
-   "words": [
-    "recession"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8a913ee2d8acccdc": {
    "title": "Crypto exchange Coinbase says hackers stole small amount of corporate cash in cyberattack - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLUxxazlzbXdmZk5GS0VYa1VoYnhlQ0N2ZEItSkU5YVlTZU8wVzBkOVVaT3Q5eXN2R1NoU2w4YWpvVlZNdENNRkxWNWVDME5wQWFtdVFUT2pVWmZrRFh1NjV4aTJJcnIxdDdVX3BIajViMEIzNmZUcTRYVXRCZC1WNmhOM0ppUHdQZ0RnaGY0UndtU0lOUk9BekJ5WW5ZaU95NGZqbjZ3QVNmLXllZTh0bDVCMWpqb1ZEU1UxOURnYjBEd1BtTnUxTkozdFV2eHVwRzVrVjVJbWVqbGw3NzZVcjRoUjE5b2ltVkJvRjdoV2prNU91bzY5RXkwbmIzVWwz0gGGAkFVX3lxTE1iYzk4UHk1UjhFcExXaEZ4WUtmcTEtdmxMZVBXUEk3a1hUSHpxTms3c2wzQTJ3VlhrMTYxVExaZXR2UjBoR1Q2NURJMWstSmo4MFhUWmJnNFdrLTYxcDdMa29QbEIzenV5RGlmSkc3Ri0wR2NQVXpkejZOY213Qm9yb0F1aGFTY1JDd1RBVV90VG1GVW1KamdMblVDTG5kS0VReTFMTXBJVnd4Rl85dXRTVjhfTjRQeTlCNHV5cXBxZjgwU0tQZDZBSGk0R0ZZOEdxTTVHVXJMLXRlLXZ3WEUxcy1DWm4zSkVUeTU0QlVGSGg4OEVSUHllRnQ4RmNRZ05sMVgyTEE?oc=5",
@@ -29668,7 +29553,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d91b7cc5a791233b": {
    "title": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch - CryptoRank",
@@ -30550,7 +30435,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4eb7a505224a6b62": {
    "title": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip. - The Motley Fool",
@@ -38300,7 +38185,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "abda350686ef2e2f": {
    "title": "Dogecoin price on 27 Dec at 5:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -42580,7 +42465,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b5731688d775c1ae": {
    "title": "Rebate service operated by crypto streamer 짭구 found to be an unregistered virtual asset service provider - WEEX",
@@ -43298,6 +43183,122 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "38787241e49470a9": {
+   "title": "OKB Trades at $84. Its Trading Fee Discount Is Worth Exactly $0",
+   "link": "https://bitcoinist.com/okb-price-x-layer-network-fees/",
+   "summary": "X Layer collected more in six days than in the whole previous week. Traders holding OKB still get no exchange fee discount.",
+   "published": 1798440045,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798441296,
+   "id": "38787241e49470a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ea66db0cc812ddb": {
+   "title": "HPP Mainnet to shut down in February as Ethereum L2 moves to Base - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvMzd1dFRzbHJ5WWVsSE9HeC1UdG1PYzVnVmViTlVrd1dkdXBIMHlVajN1SXlGaVZXQmdnVVA4czhVNkNFUU9OOFFnSXVuRG9aTnhnRjVGeGFwOVRQMnhnc3dHeFd1TUpYS3gtNA?oc=5",
+   "summary": "HPP Mainnet to shut down in February as Ethereum L2 moves to Base Crypto News",
+   "published": 1798440840,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798441296,
+   "id": "9ea66db0cc812ddb",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c49bb84a362d8bc": {
+   "title": "Word of the Day: Test Your Knowledge on “Binance Year in Review 2026” to Unlock BNB Rewards! - Binance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmpzRFVFZmZIRkEzWjVJMDZtRmhSMHdmSFNTR3ZFdnpkOVEzc0x5LS1VVDRLdXRQRldEWUpKOTBnZU14Z3FqQTdKZlE4dHpVejRic3dwLUp3NWtqRVFfWTM0WFdNemFmc0M5NEVmcGV5Q2luU3Vsa2FINTF1MWZib1g3TWw4TElIZkVpdWw5SzQ?oc=5",
+   "summary": "Word of the Day: Test Your Knowledge on “Binance Year in Review 2026” to Unlock BNB Rewards! Binance",
+   "published": 1798424022,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798441296,
+   "id": "1c49bb84a362d8bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d94ed5ae0a589f01": {
+   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd24wcXhNcm1rSlRZUE1nSXNQNVBJaF9CbVNubVk0SEpjVWRCVUlKc2cyRER1V29naXFCOWlIaHFkQUN6STFnWkQ3QzAzOTJGaUNLejAtWVFaMmhCYzYzc25BMVViUWlVY0xWU3o0VmxQRFVtd2ZIV3cwM1IzMXlHVTFDekFZYk9jSEdFR2lHZXp5Z01mOVRGMmxaa2ZoUEo2UDNySA?oc=5",
+   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
+   "published": 1798416240,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798441296,
+   "id": "d94ed5ae0a589f01",
+   "score": 0.291,
+   "words": [
+    "crash",
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "60be19de1f9ea670": {
+   "title": "Bitcoin Price Tests 2 Hourly Support Levels - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ243YmtTZmhVTEI3a0tXUUQ1TTJyekRwMmo5TlJMbnNvcTVBbnJ2dU5acDlqZzAyeFptSXdsQW40RFc5cXhzNDJQOUpkcnF4V0syQy1ramtLMERtOVR1U2VqZzV0bVFndjluaTB2Y1NBUmZ2MW83bmJMcG5wTGVkcGFSNHU3eU1sM05wTTNJVXhMbXo0N2hheDExRTlnS2M?oc=5",
+   "summary": "Bitcoin Price Tests 2 Hourly Support Levels The Cryptonomist",
+   "published": 1798437819,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798441296,
+   "id": "60be19de1f9ea670",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "220b49488f8a4247": {
+   "title": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNjRGWVpYSnJKUV9fNGpFZWUwT1lTYmhlODZpMEhWVEgxZFJYbWZJWndmeEl0X2hIU19lUFpzVmxUTjlmaHc4LUR0TENURi1SYzE2aURxRnhzYkV6dHVkekFNZzRRUHVHRkNSUGNpRm9fUFJ1ZEx5a2JtM3pYWWVXTVdObTQwRFhtd2Q4WXFJVXlhekJFYVF1QXFRcm1LUmF5VkFNdGZIY0tDYjRyMkZTSHZCaHdRSTh1LUt4bTZ5eFJjNmVmd01GU2dIVENjenRpc24yZkdCS0g?oc=5",
+   "summary": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival TIKR.com",
+   "published": 1798391536,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798441296,
+   "id": "220b49488f8a4247",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
