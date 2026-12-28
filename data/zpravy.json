@@ -1,22 +1,5 @@
 {
  "articles": {
-  "09854c2506eeb3a4": {
-   "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
-   "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
-   "summary": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
-   "published": 1798288500,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798288738,
-   "id": "09854c2506eeb3a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a4c021f2c753dde4": {
    "title": "AI models built to catch bitcoin criminals look far better on paper than they are - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JUC1ZQzZ5cmZ3TC1JV21VNVNvZnNTUnZGRUJYNjJFM00xM1BnLXJfNUUyUW4wYlhTeHJWcU16M1NkQTZvdGxiRDBBcG1JaTl2VlZCUXhKaG0?oc=5",
@@ -30,46 +13,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "da12d0775ef5edde": {
-   "title": "[Analysis] Bitcoin Long-Term Holders Show Record Level of Activity - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kRU8wWWdXeFR3Wkdyb0U2dERza2M2ZVlzakxPZ2hpcjBjc2FWLWNjb1hHZW1CX1o0Tlhhenp4ZlBBVktEcWJ4blAxcWZJQWtTdGdfbg?oc=5",
-   "summary": "[Analysis] Bitcoin Long-Term Holders Show Record Level of Activity bloomingbit",
-   "published": 1798288650,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798289466,
-   "id": "da12d0775ef5edde",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a9a0d2c169b4bd88": {
-   "title": "Will XRP price hit $1 in 2027? - Finbold",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05Tm8zM0t6VTlMNGZHd0JFQkI4NVlZYzRsYkRqdTVxdWZsTGpYM2NOR1ZQZktaQjZsNXBHMWRYb25aSjFiYWxzOHV6R1NKYUg1cmVRa2N4ZjVJNUJkcVE?oc=5",
-   "summary": "Will XRP price hit $1 in 2027? Finbold",
-   "published": 1798288523,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798289466,
-   "id": "a9a0d2c169b4bd88",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -206,26 +149,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9ac8b91ff2858adc": {
-   "title": "Binance data showed top Bitcoin and Ethereum fu... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1NG1jSTdaUlVKZ1gwa1pHU015aV9FU0wtVm5PeWFlZHVGTWJFU1FtZ3IzbHFRMk1QYWpyY0xUS3JyWmpLUk1NaFhnQlpiRnFnUXJIbXlBWGdBb19QeVh4enJ1cFk5RjhfZGd5all2UFFpSXZGeE80Rg?oc=5",
-   "summary": "Binance data showed top Bitcoin and Ethereum fu... Pluang",
-   "published": 1798288861,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798290667,
-   "id": "9ac8b91ff2858adc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -1096,25 +1019,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "9e308a9f84f7b7d6": {
-   "title": "STRAX Rises 10.05% to $0.00635 in Just an Hour - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fem9jOVlUakRFLU81RWRLS3ZmcXFwajA3aWFhT0pvb2ZLMWRLdHFfTDBrQzBZUTlrYXg2VGFVQW9OdUxKX1piejN5V3A1WXpyNHpHVGJuYUJHdnZqSXI1cUlTSWI0X2p4aTZBYmhKRFVVUjhIZHJ4cg?oc=5",
-   "summary": "STRAX Rises 10.05% to $0.00635 in Just an Hour Coinfomania",
-   "published": 1798288456,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798295883,
-   "id": "9e308a9f84f7b7d6",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "26c10825121d334f": {
    "title": "Bitcoin's Quantum-Resistance Upgrade Splits Community; Adam Back Proposes Compromise Allowing Users to Opt Out of secp256k1 - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iV2ZtZGtZd1pPV0txNUs1Rlc4VGRWSDFuNGZaNWp5UmM0UEEwUG5yc2lLTkRVYmxzbXl1VVh6MkctMVJiLXdOMWlkcFB3LUlERmNSX0x4M3AyZDdYZFlaOC1XOWlWNllsZDJCSzRtaU81NmFFSWc?oc=5",
@@ -1938,27 +1842,6 @@
    "id": "ddd45f0af7234323",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a58a757dba4e416f": {
-   "title": "Bitcoin Miners Face Profitability Crisis as Hashrate Drops Below 1 ZH/s - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdDJWajB1bHU0MU8yZmNUcC1rSldITTBuTmNtdUxLblBEMWcydzNaM2JlbVUyTnJVQXUzdE0yeVlvTVRTb1hRR2NQamZfeFhGVjRUZXFJaWlfNkpTbXJEZXRYeWpRQy1HYjZ0R09VenBwTFNNZDBZRFdhenVVdDVvcW5lSXlXZXJ3aW1LTXQwdUNaUU0tdDBRd1RfYmZIaDd60gHGAUFVX3lxTFBwdjE2WFBCbnpIcEdKbS03ZHdKNmF0NTFFdDJHeU1wT01CS1NIbHBXVlBQRUV3V3hFMDdjWENDcEZtQXRXMHFzOU94SEZCZ0V6SkNMd0ZYYXJhT3ZUdEUzb0VjQXRyeWxDOWQtVjgzZ1Z6akJoVFdScnhLTGZVRW1MUlFpSi16c09pWVBuQXVDY1piOHJpaDdUNTh1LUUzRlhqN1UyTzRqbEdxcmEwNXpDd2VWSjRsS0xLbURhS0FCTkRzZmdIZw?oc=5",
-   "summary": "Bitcoin Miners Face Profitability Crisis as Hashrate Drops Below 1 ZH/s Coinpedia",
-   "published": 1798288597,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798300207,
-   "id": "a58a757dba4e416f",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
    "coins": [
     "BTC"
    ],
@@ -23487,7 +23370,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d0357b9ce3bd3b5a": {
    "title": "The Probability of Bitcoin Rising to $55,000 by the End of the Year Is 14%. - Moomoo",
@@ -28452,7 +28335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ebdcce32528af13a": {
    "title": "2.4M Wallets Now Hold Tokenized Stocks on Solana, Marking Major Growth - Cryptonews.net",
@@ -32562,7 +32445,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "586c9ea1caa711fd": {
    "title": "Gold slips as Fed rate-hike bets dampen appeal - NST Online",
@@ -40908,7 +40791,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5bc90f68cd9ecfa5": {
    "title": "Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger",
@@ -44101,7 +43984,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3e090a34cf1746bb": {
    "title": "Down 45% for the Year, Is Bitcoin a Buy Right Now? - Nasdaq",
@@ -44947,7 +44830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "39bdc0074d25f81b": {
    "title": "HMRC Clarifies Transfer Tax Relief for Tokenized UK Funds",
@@ -45556,6 +45439,254 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ad3a0fa5c36e8921": {
+   "title": "eCash Warns of Possible Seed Phrase Leak in Cashtab Breach",
+   "link": "https://thedefiant.io/news/hacks/ecash-warns-of-possible-seed-phrase-leak-in-cashtab-breach",
+   "summary": "eCash said the web wallet was taken offline and told anyone who opened the website during a nearly five-hour window Sunday to move remaining funds to a new wallet.",
+   "published": 1798461189,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798461672,
+   "id": "ad3a0fa5c36e8921",
+   "score": -0.848,
+   "words": [
+    "breach",
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ec3af8ac2c2438e": {
+   "title": "Weekly Recap: Strive buys 40 BTC and may sell if Bitcoin stays near $35,000 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdWRYMks4a0ZXQXdCZWQ1M0w3d09Qb3FWQ0Fqb19RTXo1bXFZLV90aTQtMHB1VVpkM3p1NXl1U0VjcUtqaU1XeDhtVmptS0xQNUFDQkt5dndZNE5GbUNES3pkM1BHbHk0TS1CLVhGcllpY0lleFk3UXNtZl9Lem5feUhBdzQ2V1h5bU1tYnZscS1VNVdRWW82TTAweGVtc3hybTJlMjVmaTNVcnhTeUQzX2lJVzR3bmFfVVBYVmxxSjgxZEtQOXNKQUhUUV9UQVZp?oc=5",
+   "summary": "Weekly Recap: Strive buys 40 BTC and may sell if Bitcoin stays near $35,000 TradingView",
+   "published": 1798455600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798461672,
+   "id": "2ec3af8ac2c2438e",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50e19047a0db8829": {
+   "title": "Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSEh5ak1zbi1XX3QyR0RoX1h4Y0R1WVhqWmJjanhNZmxCR0p5YVI2WDUtLTExOVN5M2ZIcnpXdFdfaG5ray03QncxeDlKa29uTWVnOTBleXlMU2NvemM3a3dwcGVqelFMU1JVOFlsLW1DR3FLZEVxdzRtNVh3a0VJNVQyTWJPVjlnS1hwQk1jVjZPSnpUUTBxb1FwMmdScVZnamNaenFLM1JsUUcxSm1rX9IBtgFBVV95cUxPUXd6Q2lydWFENVZmSFFaMFVUSEY5UWhrV29OV1JER1FNZHJCUVFpaGxleU14MnQxa3lGYWlseW12c1VRLXJTVTFKdTV5RjFuM3ZQTVpxZGZ3Zzc5bjFTOERMUWE4Z2xWSXBZdFZOZWFVMDE1cmM0RUtVTDdXSjB3bVdXSGEzaWdkMVNJSGVqTTVyYUhFbGQzT2tIeUR5RXNGX21UWHZmMEh3RlhTYVIwOVZITi1fdw?oc=5",
+   "summary": "Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling Coinpedia",
+   "published": 1798459924,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798461672,
+   "id": "50e19047a0db8829",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "879333036a55c726": {
+   "title": "Bitcoin’s $53 billion mystery deepens as hidden whitepaper fingerprints reveal no trace of Satoshi Nakamoto - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUU1OHlzOTU2WjJUbnpDQUNCcVRsZFJZMkRrQTFYNm1LWHBDM0RJVW9LY0dzODU4TzBvY1BwaWJlc2t6UTVYeEFaenRJa1ZWYnRJZWVoLVJJZWNjZEU2WWdOXzdxX1BIS0ZINm5pU3FCcXdXNUFLZWMtcVJEaF9FOGxfb1gydFdfTk56bzRmam5ndHJWRGJvNm5mLV9wSjBxZTlfUzRQNVFPbFVYYi1WNHFYUmdhenlXTWx5OTNadEg3b0ZiYWRCRlJ3?oc=5",
+   "summary": "Bitcoin’s $53 billion mystery deepens as hidden whitepaper fingerprints reveal no trace of Satoshi Nakamoto CryptoSlate",
+   "published": 1798460402,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798461672,
+   "id": "879333036a55c726",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "609cdd820114a050": {
+   "title": "Hummingbot (HBOT) Community Approves Key V3 Open-Source Proposal - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jRThvbllubDMzeDVqZHQ5ZmZxWmlPZmdOaHFTYWdiN2pPeWNEOWlrcFJKdWw2SnNKcG1wMndxdERRWElYY2NfaWMwUkNpSUI5NXpFVEVCMVQ2dUlaQ2hnTi1hd2hSaFVLaU00N2ZROGRZSS1xZlU5WXBn?oc=5",
+   "summary": "Hummingbot (HBOT) Community Approves Key V3 Open-Source Proposal Kriptofoni",
+   "published": 1798451160,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798461672,
+   "id": "609cdd820114a050",
+   "score": 0.716,
+   "words": [
+    "approves"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b591a1d111cc58f": {
+   "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWtpNWdDbmxONGhkX1BWWFJPR0tSZzkyMldqWE1kTTllQ0pPNURIZ2k2UEowSDhua1dEYW5jQjQwTVBYd1VtSXVZR1RMcmRjU05RamFlVEJtSmVwcnNKMUZWSnJBYnkxZ3YxOWstS0c1NjhOaEc0VTdLdzZJQ0RzYVcxOElZSjJwTm42ZWpqbEQ5WE9hb2xXS3dVa01ST3hINU94OWdKWlJkT3dsQmNFdi1MQ1BKOFY3NFpqQVVkTDZuMkMy?oc=5",
+   "summary": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex TradingView",
+   "published": 1798457987,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798461672,
+   "id": "3b591a1d111cc58f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "116a14ee0626c537": {
+   "title": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3V5Z1N6b2VCTVNOYzZQclpKcEdOUWcxQXdzR1c5cFRUSWVRUWx4TzNILXdMOU1uWkp4aXhuVFBkNDh2Z2hqNHNfd09QY0hkdS1wYTBXN0xjMFNmbVhCRFhtMGhZV0pMTEZCeVBwV1c1U3FobWpYMEFBdDAxUXc0VnNQbXBEZw?oc=5",
+   "summary": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens Barron's",
+   "published": 1798461300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798461672,
+   "id": "116a14ee0626c537",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3511e032dc798f66": {
+   "title": "Cisco Stock Rose 42%. Is It Dearer Than Nvidia? - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDZIMjFCaXpXUWFQZFhfVHQyeHZUaDNra1EzOWxPNWpoeUdySVVyeGJiZnNHRzNUUFBHcml4SDE3WHQzbUYwU0JkV3FzQm9ReG9uTnFvSFNPU0E4RUVDa0JCUnpNeVhQd29fMVlDUWg4Rmk2ZVFRYkpTUjA1WTljZFZDb1cwNHdMX19hcVR0TEdCSm1RR05RdmlaeVVsQksxczVJTHdQMUxHWUFtQkJXV3pqSV9FdGhoM0p4ZVByOE9fc3NCVk1IRQ?oc=5",
+   "summary": "Cisco Stock Rose 42%. Is It Dearer Than Nvidia? Trefis",
+   "published": 1798460675,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798461672,
+   "id": "3511e032dc798f66",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8e20cd89468fe34": {
+   "title": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxONDZJMUZKaDJLaEpOYUJjejFhTkdySWFraE1ibmF6YTJZY1l4UmdFZkxFTVA1RGxJTGN3NDBVaVBiNVAyT29ZbmRFVE0wRHhvMXJVdjAxdkJSWVZ5aXVYbHBHTGpGYUNsVjRJUTFQRkJWRTkxMkNGWXBud2ZqQWpxX2FOTWM4MnUxZnd5UWN5OGNDdkRXc0RrSUhBUTNwN2FsOGJlV1FGbVU2cnhLaTdhbTIwOHMxSHFGV2lUTlZkTkN6TmRKT01WeUNzZVBnYndJRjlpSjF0dUpJRllOMHcySnpkcXpoOUFYMkVUaXYxSms4TlUwckZ6Sl9aWHBReFNaUDRlVmU5Nmw4REVNV1NTSVBDWFpRN2x2YnBuM1NqaFk3azhRdDRqbkF0ZjI4ZXVzTXlwNVJwLWJPUUh3SG9NSjNndE1zdDZ6?oc=5",
+   "summary": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case GuruFocus",
+   "published": 1798461258,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798461672,
+   "id": "c8e20cd89468fe34",
+   "score": -0.905,
+   "words": [
+    "charges",
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1339ea838695fabb": {
+   "title": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUdvVjN3RHJDX0VOSEhSUTY3X3ZkV0h6ZXdaTHVhTHllYXNGUjlabC1nQ3BhTGp2bEdTM2dDMVR1QlN4OElZd0xSUHN4WUFfOTBLLU1RelgwSmNfdU1GNzdyZDBCcXEwOXBpRzNsWmJHQ1ltRFE2dmZ3amJqRUkzQk5pNTVtWWc2ZXd1ek1GTGlsanhtbDRRYlVNaXAxRl9vcXVxRXh5eWNzeFluOHBWcDZQdlE?oc=5",
+   "summary": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps Investing.com",
+   "published": 1798461112,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798461672,
+   "id": "1339ea838695fabb",
+   "score": 0.291,
+   "words": [
+    "fall",
+    "jumps"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "463dbc38d70c622e": {
+   "title": "Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3prSVJjYTNYQTNuWGtZVVFWVTdjRDVQMWVJLXl6d2k0SmdJRU5BSXdFUjJKRXJnRktqaG9ZWG1jeUFaUVdJV0R5dFNXSVZKVDc1T0R5V3RiVkRIN0J4VW0zWFA3anh1SzRaTEJjbVJhOHdwcjVNdlM5SVJqRXhrVDYwd2R5VnlNZHVJZUJqZkdLVHVwZ1h0M2NWdzBSMElZX0VxUWt2TFZGOFE?oc=5",
+   "summary": "Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike Nacionale",
+   "published": 1798461383,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798461672,
+   "id": "463dbc38d70c622e",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "00a9231e108ce31f": {
+   "title": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNFJUakxCTE5NQW9kZ2hLcDl0QjNBX0tmdW1GYU9KNkNpMEdxWWVKc1k3MEFCVWFmMzN0Q0NISnRieGRRRDhxNERxdFduWXRiZDZjUEFzQmVfbzFOY2NTSmpzMjRLaU04VDdCZ21WdjZfaUpSc25FN3Z0b0p6UF90Mlk0Z080WmhLcU1NQlgzWnlUdVRrNW0wRWoweXpzT1JheEc5QlFrODlEaTY4VVRBSklqLTRMOUxZT3FSZUhLa1RmZHdzZWxTOFlCbVFKQ3RDZGR0VDBlTTdrYUh5U3NzUGZXUnY4eE1ZSjV6VnBkamc3Z2M3dG5ReNIB_gFBVV95cUxNRHhmaU5zYnQxbkZxdnJRSE1kUkNhWkE5SXd5NzVMSmJ0bk5IZUluN2NuSmN3a3I2WW1aTGY5TGktTTlpUHNtLTBqaXJhOHp0SzFjcU9BMXhfOHZlOGZFTzNaaGF5Nld0M0V3dW1KOUdPWkgwZjZ5TEZQMFQ0MGVnbElic1lDX0szV3VTMk5CY0t6dExZS2dnSkUzZi1ld2ZXdmE0WEhmQ3VLVEo5ZGwwejRJOHFKbzRCQklDOTEybDJqZWdKOWFDWXFzOU15VzlzWlBoWS01S0xTcmlQaVB4M3B1T1J4czhkTGx2c2t1ZVVLRm1WZ01LdnNrTTdYZw?oc=5",
+   "summary": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates Livemint",
+   "published": 1798460964,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798461672,
+   "id": "00a9231e108ce31f",
+   "score": -0.537,
+   "words": [
+    "rate hike",
+    "recovery"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "8d6b999a6019adc2": {
+   "title": "Trump calls the Federal Reserve America's 'most dangerous enemy' as he demands lower rates - Quartz",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90WnNCUHplMF9DZVlNQWJRcUpYNTRUazRDT3RTeGJSWXhReUg3YnViWEp1TElzQjZPQld3U3N5Qmp0TG5mY1JDaEFqRTg0ZWhES3o0TUJYUG1pLVhvTHgyRThMZGtWdnJKTEVhTVotZHlxMkdfdkVldVlZWW1odWM?oc=5",
+   "summary": "Trump calls the Federal Reserve America's 'most dangerous enemy' as he demands lower rates Quartz",
+   "published": 1798461261,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798461672,
+   "id": "8d6b999a6019adc2",
+   "score": 0.221,
+   "words": [
+    "lower",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 2
