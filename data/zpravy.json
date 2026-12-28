@@ -1,79 +1,5 @@
 {
  "articles": {
-  "64a966a92d1e43be": {
-   "title": "What price will Bitcoin hit on December 25? - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0Y1OXhsQm55OUt5YUFSaEY0NFhYaDE2M3k5NWlvN3JIRFJQdHd1c1J3UHFJNFFjUVFaeXFBMEI1UXdocC00d1VaWFl0RmlaVFRRMHhacEZHZ0VGcnpsUHpPX2wzZFUtQkNVR2dKN1ZBVDcxODRHUUVxOXo5YXVrTXZB?oc=5",
-   "summary": "What price will Bitcoin hit on December 25? Decrypt",
-   "published": 1798249205,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798249284,
-   "id": "64a966a92d1e43be",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b54cc27dca736908": {
-   "title": "Ethereum price on 25 Dec at 10:35 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fNXUtNmstVEFqT1UwNElPOGFsa0ZLdVJfY3hObVREVE02dUk3dUtqVEp1WGxILXVkVzMtLWdfNkZUaHRvRFRqR1c3NTg1RnpFWlVteFpJckxIV3MwcmczaHZaUmZ4Y2I5U0taWlNYYUV4YjFuNEpj?oc=5",
-   "summary": "Ethereum price on 25 Dec at 10:35 am ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798248875,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798249284,
-   "id": "b54cc27dca736908",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 93
-  },
-  "111bd7fd6e0093f9": {
-   "title": "Dogecoin price on 25 Dec at 10:45 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JaUdFUVBOWDBtNUJkVTNySk9ra0JldGp5Ykoxa2Z2dFJOUVhKSkpIZzZNLVBzdFZPTVVnQ2p5VGRxd0ExbmJmTEstcUtib0NaaEViYkVPemw3RTdNLXFFa2JsYlF1R2hEbkxTbTVuS0FEd2x2cnEw?oc=5",
-   "summary": "Dogecoin price on 25 Dec at 10:45 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798248876,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798249284,
-   "id": "111bd7fd6e0093f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 93
-  },
-  "8aaa0048d24500e5": {
-   "title": "What will influence gold prices the most in 2027? The biggest factor to watch - The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGZQUEJYNTZwa0ZTQWxMbWZFSWh2dzJDcTBGWWFqMWNuSHNaYmVuYV93dmVTRDRNZkNsNWVJZmxYVnJFVDNBU1dNVVlPcUFMN0JGQVJPWENVeXpUSTE2SnJiaVlTZ3ljLVFRNnhhV1ZtUkpDYndkdHJkU2hsbkRTV2dQYkN2bUxEWkhhSUc4MUV0bHpXQVloRXMtdkVfT1J0S1JEOW5UNDIxTmtpVFUwZWlWbmhaZ3VjOGlWVFJzb29DUzZETng4TUoteS1UUDgtMHfSAdgBQVVfeXFMT29YVENZQjJRYS00WXprUHBXbTBZRi1pbDllWkNVYmNXdy1Ea05GbGhlZlBQM01ISTVvMEZJNktOVmg5cUViWWRKRmtsYzd6ZXJlNDV4TFBPM3g3dDdpRmdsZnlWanRENjZCaXVDM1NiWGt0OGt0VGU5Q1YzdTE4V1VBWDhORmlCMVN0ZHB1U25pWnRvMGtfVFdrdUE2WFJUQ3VQWGR2R1JiZl9xNjRvOUVONHp1MDVjWEtsMlMwdVEweGhsbWctVjRHbnZYR25wWXpNMmpETmNm?oc=5",
-   "summary": "What will influence gold prices the most in 2027? The biggest factor to watch The Financial Express",
-   "published": 1798249020,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798249863,
-   "id": "8aaa0048d24500e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "79c9faa220faaa19": {
    "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTRtcWhRX2RQelB6ZlVTRDVKcG96S0FBb0hzSXNad001ZlpzWGE3MXc2Y3Y2cGhEZ1Y5MS14WFhDeHZ1N2dZZjhqTjdKQVhZWlNXT0xwN29JZ3hMc0ZVNXc3LVk1RWJ4V3h2d2RyRHpQYWpoa0lFc0RCRU1INzRNWDJFUk92M1NkQXl2NEh4SkxWTzJhOWFucmFhSmtENHZ2RzN4LUJ0LXg2ay1qWUY5NGR0M1N1M1U5OHlSVVdYZE84T2ptTFZKOHJJQWZuRGViOGpZ?oc=5",
@@ -150,25 +76,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "597df5c1581ed495": {
-   "title": "Binance Moves 506,428 Bitcoin to New Addresses - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13SzVhajFtNUlDU2o0UmlhcUUzRkVOS1A5cC1oTUJFTy02NVg1MnJJTnhLcE5kSkNnZXJURzhlUHNoTTQwNlpWUlVkZkZETXFkMlVLeHpvbFZfWXZBY29MTW5yWWVTRWlGVmN1U0VWaFdObEI4MjVKbnNB?oc=5",
-   "summary": "Binance Moves 506,428 Bitcoin to New Addresses Coinfomania",
-   "published": 1798248833,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798251065,
-   "id": "597df5c1581ed495",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ef5d04a680a7e79c": {
    "title": "Bitcoin's Santa Rally Has a 50% Win Rate Over 14 Years for CRYPTO:BTCUSD by EthanCryptoLab - TradingView",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3Y4eHFyUW9OZWdfclFwcmhyX2k2UWdTNFZMdzRzZjBNekdlQVNXODJEMThaSmdQaEtUMlo4VTdRYkFOdVRHR2ZNdnBBS3dMX2ZucjBlSFNFbUVTTTZWeGN2N2lNT3VlVnJvYy1zRlZUVEZ3QW5FOXlhYkFPZExSWGdCSFdESm96WHowbTc1aEZoWUhob1VOT09YM1VDV1FTaXRMSTRfMA?oc=5",
@@ -208,25 +115,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5d360cb0aba12306": {
-   "title": "Cardano price on 25 Dec at 10:45 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qc1pKZnBibFJkZ0Joa1BHWkFRQWpBU3Y0ejZmSzZhc2Y3R1o0YzViVnM4WUp1akVMTzRqOFlCUkk0cEFmNUVLLVR6dVZYckNfRDFyT0o4a2kzdWRxRmxqQk5rS3E5VTlHTTE3ZTdzTjFhVTk0V1E?oc=5",
-   "summary": "Cardano price on 25 Dec at 10:45 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798248876,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798252278,
-   "id": "5d360cb0aba12306",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 93
   },
   "cc3d61c18d3e8330": {
    "title": "Ethereum price Today at 9:35 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -341,25 +229,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c5ca4d4e59d34a7a": {
-   "title": "Chainlink price on 25 Dec at 10:45 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pNmZrdXlOdjVYRXk1bzFpbDJFYU1KYXBHdFVYLVgxNExmaVpXajd0Z3h1OHpCZFFGOS1ERW9KWVdsYUhNdkh4TXRWWnd3Wk5wTHR2dWhCd0JCSXZXVWJ4TGtieFdZTzlPZ0REeDU5MU11ZUNRZzJibw?oc=5",
-   "summary": "Chainlink price on 25 Dec at 10:45 am ET Prediction & Odds - Chainlink OG Prediction Markets",
-   "published": 1798248876,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798254000,
-   "id": "c5ca4d4e59d34a7a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 93
   },
   "7d44986110bfd8d5": {
    "title": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside - Livemint",
@@ -660,23 +529,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a68e251a4b491963": {
-   "title": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hVXNOM1hnZ0JPelk1Vk90OVdrb285N18zYjFla1p3WU1Ma0xCZmNKakdiQm4yRmUwSlBUZGFWODVwTzJGUGhTVmVkNUJ6dllVSWkzTUxOTDNJSFB0VlJXS1hyenVSRlFpMm9ab1BBUzd4N0pBZFhj?oc=5",
-   "summary": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798249201,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798257698,
-   "id": "a68e251a4b491963",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "71118e616fc956cc": {
    "title": "Dogecoin price on Dec 26, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -7003,23 +6855,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4d80229d5482c862": {
-   "title": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QbXhWbHh2ak5kQ2l4T0lwUmtKSVVyWUk5WHozenlfSG9rdXBMa20wQ05oMmVkdE9xZ0tQSEJyM0wydjU0VTd6TTUwQUozeF9Dc3dF?oc=5",
-   "summary": "TartSwap Price (TART/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798249140,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798290097,
-   "id": "4d80229d5482c862",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "2cf99357d67b98b4": {
    "title": "Coinbase confirms corporate cash stolen via bug - Cryptonews",
@@ -16770,25 +16605,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5fd3aae4b9d20138": {
-   "title": "Ethereum Exit Queue Hits 25 Days: What It Means for Stakers - Memeburn",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92bFhIYUxuU09vS2VtV1VSREkwSHFwMVh0WkJuM21fVVpCNGx2TG0teGVrelk4QjcwQk5pOUFKeVhEUEpBUVBjY3pHLU5CSjE1aTVXVFdqMFV2alNaakRvNFpZNFQ?oc=5",
-   "summary": "Ethereum Exit Queue Hits 25 Days: What It Means for Stakers Memeburn",
-   "published": 1798248808,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798326022,
-   "id": "5fd3aae4b9d20138",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ae284922318cf15f": {
    "title": "What Would Happen to XRP If Ripple Processed $1 Trillion in Payments? - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVTJCdmd0RVp3UlFPSVN4NHI5TFBpYWRGU2lQTnRWYUpGV1FndkVXUWNDT3dtSTVLQmZUV1VEZE9WR3FITmg0N0RPX0QwNzJKVlVRUFJiaHk4azdubmNIVW84S2x6R285clRLZll0N20zV3dWODZOdElyLWxDM281QnFBaWpZN1UzaFpkaHhwTER6bWZuVnN1REJMYw?oc=5",
@@ -17037,25 +16853,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "77de413935ebf1a7": {
-   "title": "Cardano price on 25 Dec at 3:15 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hSmxQUkxUcDB1elFLY2ZJbHo5QmhyQU1BcWJxV3FDTlp6U3d1QU1GTWNnaGZBMHAzeTIzU0FoNHZ6akhUNGxrY0NEX0t4RGRRXzNjcEc3TXI0NG1XNlZxekxkTUU3eURhQ2pQUWZHUlVBb2hE?oc=5",
-   "summary": "Cardano price on 25 Dec at 3:15 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798248877,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798326664,
-   "id": "77de413935ebf1a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 93
   },
   "97b4a1a743762dbd": {
    "title": "GENIUS Act Stablecoin Rules Start Jan 18, 2027 - Briefs Finance",
@@ -26033,7 +25830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8297f04e8584902e": {
    "title": "1 HTX to FCR - HTX to Federal Crypto Reserve Live Exchange Rate - Bleap",
@@ -26954,7 +26751,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "035bfce4cd4db6f3": {
    "title": "Layer One X Price Today | Live L1X Price, Chart & Market Data - Binance",
@@ -27529,7 +27326,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "000bf471c78ee807": {
    "title": "Key facts: Solana users may face transfer delays; Norby sets $25B stablecoin goal for 2027 - TradingView",
@@ -41131,6 +40928,120 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "b6e6ee6463a30b63": {
+   "title": "Bitcoin approaches US$50,000 as quantum problem concern eases - The Star",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRzE3MzcxS3UyYWJpN2VTSjRNRHdZaE12S2RTcHNCWWdjS3FrMjFPaW1wcTJwRVNjYmFIak80cUVfdmh3UEtPdmVNNXJLb1dkYzlkRDJFTXFaZ1VQUUV5VUxxSEJObE9WcDJCVmJvOXNFdms1X0dFbnZlMjdnM2xUWGFfZUF2Mm80ZHR0YUdjVGl3cXJPdTlKQ01tajI3VHFEbUFhSjdKR2QzSnRJQ1NPbWhBQXN1OXp1aGUtRg?oc=5",
+   "summary": "Bitcoin approaches US$50,000 as quantum problem concern eases The Star",
+   "published": 1798417433,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798422074,
+   "id": "b6e6ee6463a30b63",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "476f6f4a55f7b12f": {
+   "title": "IREN tokenized stock (xStock) Price, IRENX Price, Live Charts, and Marketcap: bitcoin price, solana price, btc price - Coinbase Australia - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93RlpzeEJzRkI5NVl2WW5Pb1VBTThxcU93SHZVTUdlamVseTBGRzdsNDFEank5UlZsS3RrZkZoQ0ptXzBpWTlwSk1fY0stMUoxQmhkZUVZS1dhS1UxcGJBU2dvcWN6aDUyOENCZGFtZWV4UQ?oc=5",
+   "summary": "IREN tokenized stock (xStock) Price, IRENX Price, Live Charts, and Marketcap: bitcoin price, solana price, btc price - Coinbase Australia Coinbase",
+   "published": 1798416730,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798422074,
+   "id": "476f6f4a55f7b12f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c4ddb9648f7b95f5": {
+   "title": "Nvidia's China troubles could hand Intel its biggest AI breakthrough yet - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmhBQUhMNTRnNnpFdEM1YWI4ejhLb2VzaXZQTF9pQ2FGdEd3ODhLcDRTREVjeWt3WFZEZFI2U0ZWWjl1QXRzWXdiYWhVWUZ4ajU4MnBsdWpCTlZDNk4ycFJKa0NibzRqQjVIWUhFZzZNSF9tQlh2aWU4RnRMVm1hSTVNdVhQY3kzcU5TaVRSUWZDNHVkOW01Y3p5YjNxUQ?oc=5",
+   "summary": "Nvidia's China troubles could hand Intel its biggest AI breakthrough yet Yahoo Finance",
+   "published": 1798412700,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798422074,
+   "id": "c4ddb9648f7b95f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d9e0bba5b61f108": {
+   "title": "Bullion braces for choppy holiday trade; focus on Fed rate outlook - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWklCaWczbkttdEY5bHNyTGVKRmM0M3o1Ti1DanJZcXFOODhNdl9fX3BldHNadk13M1oxUXZMb1NjbU45bHB4TDRzd3hmQU5hZ3dabDEybG9LdTdLbVlLc0llckg2UHptdWo4M2hfbTY1Rkh3NDlVQlkwNlhiOEZHckhqUHdfZWNDSlhZaFluMXZQOFMxMWNYcl9sc0tIYi1mYkd5akY3dmNWTEFralV3V296cWtfc3VIUTFscF9GUHQ2c0ROQWxBTDJzN3l2MTVDSWstRldR0gHbAUFVX3lxTE8tczVtY3ItX01ZT2M2X2dLUDRRMVJfMnJsc1lBQW5GTnlnaGFOMVh4OWRlMWNkQ2s4XzBmT3Rtalh0eUJ2RU1UX0xNZDR4TDdieG5QN1hJN0ZqZGZXdTQ1em80TWtUNGVqcnJrbmdSdi1TbG5vVV9Val92QjAySDZzZnJlbXNqX0dpUkJpVXMxUm14ejhCcFgweUdsMEpMYVBIcnVvQ19RdUQxaWl5SkNHUmNrWkE2Z1FkSnQ4WElSd0FwVjF3U0h1TEc5MzN6QV9CcW52MnB3X3ZkSQ?oc=5",
+   "summary": "Bullion braces for choppy holiday trade; focus on Fed rate outlook The Economic Times",
+   "published": 1798421509,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798422074,
+   "id": "6d9e0bba5b61f108",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fcf39d998ddab8fd": {
+   "title": "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations - Sahi",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzNvVXVCOGFxbWZCVVI4QnpGZE1pdUlxeDVYSmlyNU04ZFJXNWNPZjZjMFBFYzFWaXp1NnBOQXpoNTJQQzJnOXNNSDJzcWhoOEJpbDNhLTZITGFfcHVtd1htMkFrTHduMHMtd3JieXo2aURGbUo2OWZCbDRLcU1hMlE5R1JQYTNTd0lLZF81OWxZcG40ZzdjYnNUcU1FY3ZsOTN4V19tbVRWQQ?oc=5",
+   "summary": "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations Sahi",
+   "published": 1798417764,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798422074,
+   "id": "fcf39d998ddab8fd",
+   "score": -0.947,
+   "words": [
+    "falls",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0d876d0dbd85e7bc": {
+   "title": "Solana Co-Founder Shares 2027 Predictions: No Fed Rate Cuts and $1 Trillion for Stablecoins - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOHRLWmRTRkdPSUtFZkVTNGpVMkNGMGRQcElRTUNXM3ZYdlY4SzZrZ0puWVctWEc2ZHRkY01CYWRlS2hFU3J0MEFRZkNMWXZUWk1hbW9sU2xXeFhUXzdHLVppaFRnUzBiVXlXZWlnS3pYeHEyWm5JQklnZnZnRC05SlZFVnRwakpwNEtpdzBKelFoZjB2Szc4dWpUWWZrNElJYkNoTGxBTDjSAa4BQVVfeXFMTWlyTVd1TlZyTjNMZm9BaVV4V003QTZHdVJ3cDVYM3J1TTFRc2NpNHg0aGtMOTFTVVBla09rMk9FNDBFWG5MME9hcnNQOHg4bDlxNXBicXVJYXBKUHFVUDl2ZXBEZ0Y3RzFxTVNnMlBJdFc4MHdTVXpsTzJ6eU1EYjNaV2llc2pVbnhBUV9sZkhKSlAzQS1lR2xnbm9ZandkQ0pDZW9qUlZqMllPU25R?oc=5",
+   "summary": "Solana Co-Founder Shares 2027 Predictions: No Fed Rate Cuts and $1 Trillion for Stablecoins U.Today",
+   "published": 1798396337,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798422074,
+   "id": "0d876d0dbd85e7bc",
+   "score": -0.686,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
