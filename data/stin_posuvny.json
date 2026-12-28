@@ -16,15 +16,15 @@
    "risk_usd": 19.86,
    "notional": 1748.66,
    "entry_ts": 1798464088,
-   "checked": 1798495870,
+   "checked": 1798496464,
    "reason": "„Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfe“; sentiment DOGE −0,19 (6 zpráv za 24 h); trend: cena 0,0472 $ pod 50h průměrem 0,0480 $; RSI 14: 43",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.87,
-   "last_price": 0.04701,
+   "unrealized": 10.57,
+   "last_price": 0.04691,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 9.93,
    "notional": 910.69,
    "entry_ts": 1798464088,
-   "checked": 1798495870,
+   "checked": 1798496464,
    "reason": "„Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low - Kriptofoni“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,570 $ pod 50h průměrem 5,683 $; RSI 14: 41",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.04,
-   "last_price": 5.578,
+   "unrealized": -0.41,
+   "last_price": 5.568,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -16963,14 +16963,14 @@
   ],
   [
    1798493481,
-   1664.81
+   1670.14
   ]
  ],
  "next_id": 235,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798495870,
-  1664.81
+  1798496464,
+  1670.14
  ]
 }

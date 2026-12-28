@@ -1,45 +1,5 @@
 {
  "articles": {
-  "b5a5241d4285251d": {
-   "title": "How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZVBZdHFGeEpneGR2OEN4UmZtNlN2Q1UtZnZqcDVqcWtmeTNaSUptcFhUMlBnVXpOeEpMcm52R05NaGF1ZlMtSl8yNGZKNVNGYzNhZzdFVm5QbU1HUmxjaV9aQV9icFNxX1hZQ1ZxSFdJQVNvUXBpWFdRSUdUOGpMbzZKNDA1Q0l5RzZic2dNcnVEOEM5eFlv?oc=5",
-   "summary": "How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH Coinpaper",
-   "published": 1798323591,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798323670,
-   "id": "b5a5241d4285251d",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "727922f3fc1b4f8c": {
-   "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzVvX0luOUl3QlBZVnBzazhPUWVRMDUyRTN0anFLYzBnX1RjQzZaWVN2Q1RfM0pHWjBnQmtTZFBUU1Btci1aS2c2ZXFmejlvb0xadTYzcm05TXhqd3ZMc1ZpUzRkSy12NF9aQW5yRmpWSGM3UVh2TFNpUWhJR1NOTktIX2tmb0xiWHhNb295dzktMDF5YVE?oc=5",
-   "summary": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 Yahoo Finance",
-   "published": 1798323363,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798324163,
-   "id": "727922f3fc1b4f8c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "5e868480e3a23636": {
    "title": "Coinbase hit by Christmas Day hack via deposit bug",
    "link": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
@@ -151,25 +111,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bd5278e6c235d1e2": {
-   "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMkoxNWx0bDBkNHU3R2dOY0hfWjF5YUV2MlJPODQ1NFJldlVUMTB2dk95UkF6TzZHVVNPZGtpOFpxUEUwaWFCQTd2X25JeWVOd29OTVRWMV9wNk5OOWlEZEhFX3VaT0pQaWtDQ1gzTXE1Vm5UTWZXX0JaSWxKcmx6d29wUEtqYnZQYTVEbHZoLVFHSEowWHpodm4tT0RBdDFjSE0yV0pLVy1DTkE3eGhCTzZaajM2eEptcTNYSDkxaw?oc=5",
-   "summary": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 Nasdaq",
-   "published": 1798323360,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798326664,
-   "id": "bd5278e6c235d1e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "bb993ad3c5939668": {
    "title": "Bitcoin missed a $50,000 close by $93 and buyers thinned out the next day - Startup Fortune",
@@ -3035,25 +2976,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "27b0bcc0d87a10eb": {
-   "title": "Solana price on 26 Dec at 5:15 pm ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LWDZXOWlWdVkwOU1saTcta2R1TE5YSEZibWtlOER2NnB0UGVhS19Sd3RvWndBMVA5dFBHdlVyN2JYUzZyc3ZmcERNOENMcE1mNVE4S2lLZjBxT2JuQmxQMW5jaEtHLU5VeWJ0MGRSQlg5NUU?oc=5",
-   "summary": "Solana price on 26 Dec at 5:15 pm ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798323300,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798351305,
-   "id": "27b0bcc0d87a10eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 77
   },
   "54de5b77d5db6af9": {
    "title": "Bank of Korea plans deposit token tests for up to 500,000 participants - The Cryptonomist",
@@ -14434,23 +14356,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d60762c91fb01ee2": {
-   "title": "Quantus Price (QTC/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tMjdoMnhGLUFUVWFOSndoZVF4NTZNUkpOT3ZpUG04VEhjckU1VGRhYjBFLVRJc1ZQNFRoaElMVldQWS1Wa0M5TmFTc2YtVmFQWHc?oc=5",
-   "summary": "Quantus Price (QTC/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798323240,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798393211,
-   "id": "d60762c91fb01ee2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "b40c59271ec2ae25": {
    "title": "Valuation Analysis: Cardano's Potential Price at Solana's Market Capitalization - index.vn",
@@ -44729,7 +44634,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1a55b1bb1fdd4b89": {
    "title": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide - 24/7 Wall St.",
@@ -49609,6 +49514,190 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "586e6b05ca49a43e": {
+   "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+   "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+   "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart.",
+   "published": 1798495921,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1798496464,
+   "id": "586e6b05ca49a43e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f8902125f4368ec3": {
+   "title": "PlayStation’s Privacy Policy Spells Out AI Training",
+   "link": "https://thedefiant.io/frontier/ai/playstation-s-privacy-policy-spells-out-ai-training",
+   "summary": "Sony says it may use players’ personal information to train AI. Its policy lists no dedicated opt-out. Some players can object to certain uses of their data under local law.",
+   "published": 1798496321,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798496464,
+   "id": "f8902125f4368ec3",
+   "score": 0.149,
+   "words": [
+    "lists"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cca00ccfea92dbef": {
+   "title": "TeraWulf Unit Closes $5.25 Billion AI Campus Bond Sale",
+   "link": "https://thedefiant.io/frontier/infrastructure/terawulf-unit-closes-5-25-billion-ai-campus-bond-sale",
+   "summary": "The 10.25% notes will help fund three data center buildings for Anthropic in Kentucky. TeraWulf provided a limited construction guarantee but did not guarantee repayment of the notes.",
+   "published": 1798496229,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798496464,
+   "id": "cca00ccfea92dbef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5099f79bc18b7215": {
+   "title": "Expert sets date when Bitcoin will hit $160,000 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43TGxDZk50XzdUUU9oamVVUlFkalpkMkRBYlFRWVZQeFNaUUtJc3VJVFBIbkFKRmFEM2JDVC1lUndrVTNfMklhU0h4dWZBdXl4ZWdObUprSzM?oc=5",
+   "summary": "Expert sets date when Bitcoin will hit $160,000 Cryptonews.net",
+   "published": 1798496162,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798496464,
+   "id": "5099f79bc18b7215",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c3b242b97925c41": {
+   "title": "Bitcoin Is Up Nearly 12% From Its Low: What Happened After Past Crashes? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFVjSDJMeTV0SlZldDl5d0hQX2x5TjhNS09LSFg1dF96YzlHRHI1Rm5SNk1XczA2amV4X2RMaG5QZEdfZHp6RTNSTUU3cjI3azk5azZGUzNVaVhrU3czQUdxbXlkUnlnRzc1VVM5T0RxbFJueURDd3hpT2daMWhhSWRJX0hPcS1odjNKcmVMRkU2aWJLZllRUlZBUkJ5V0ZfcHF4bTFYOWZPbnRh?oc=5",
+   "summary": "Bitcoin Is Up Nearly 12% From Its Low: What Happened After Past Crashes? Koin Bülteni",
+   "published": 1798491010,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798496464,
+   "id": "7c3b242b97925c41",
+   "score": -0.891,
+   "words": [
+    "crashes",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0d0c2b4499894b34": {
+   "title": "Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONUFWYnRVTTQwX2R5eUJONTNJMk5oWjNFTTBlakJUWWZneHhHZ1MtQXBDRWtMc1BocjdxRTM1bHJ0UGF1MEs1bmZXWGtqVExzcENiclRIdHdsd3hGeXV5UU5DZVBSMW1HYzJnclZubWl1X0RQWnFkekNjMW5GZTlaVFp2WUI0MDZqNkdBYV9KWnBFaDU4dVFzMEJR?oc=5",
+   "summary": "Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount Yahoo Finance",
+   "published": 1798473799,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798496464,
+   "id": "0d0c2b4499894b34",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ca25c2e6b8a017c1": {
+   "title": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future. - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTjRBMGdRc0tiWXZMdmdkd2hIN3dBQmM5Y1hqZEs1ZFkzRUZuVWYxcVlxYk15MTB3U1J5VUgydDd2RWVTLUJYNnFCUGxFdGZ5dEpxLW1hbG1hX3ZsZGI3TWtmUzQtejd2QTlDT0c1Z3drVkdQaWZVdEhKdmRGTE5jWkFBREtHOXR4dTM4YjNQWVo1Qm1jY0xrcDdvX0xWZVhDR3YyRHd4SklsYlZsVzQ2VFlZWDVkVVdYUUZxb2R3djZwRUp1UjFERkt6YXlPeVhMR0w1UFVONEFKREVuYkJMQ1dSUTVaTXNhcU9HRkVn?oc=5",
+   "summary": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future. Barchart.com",
+   "published": 1798495706,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798496464,
+   "id": "ca25c2e6b8a017c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d39eed9ffe5a818": {
+   "title": "Nvidia Near Lows as Chip Stocks Slip - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOWg1WDg1a2xjVHNjWE1ySEo5SzRBZ1hEZWlSaUtxRTRsNXBiZFNGRlBTeC02aFJpM0JpNFBhaFN3WUkzUFVEUm00UEtfZ1M5U0NLS2hVTnV6SzBjYmtYV2FVbGdpejBKLVQ4dFZGSm1IampHMVU2eklXMzFvQi1mbFl3?oc=5",
+   "summary": "Nvidia Near Lows as Chip Stocks Slip Briefs Finance",
+   "published": 1798495620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798496464,
+   "id": "4d39eed9ffe5a818",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c733df4d07d998c": {
+   "title": "What Should NVIDIA Corporation Investors Know After 4.34% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline - PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNS3FDektQQ2YwMkxPRDdjaDdIci15UFdvcnBfSXVKSTlFTTQxQTVTSFpXX3NGZHppT3FKT3VnZzZDMTMzWnA5a21Telg4bEpNZFRFRGdIei05Y0p4a3pod0p6aTJ1RXRjZWVGelUwcTM4cldGY2FBSmo4RGZJYTVRMUpxTWVlcDFWdm5HT0ExSGZaZlJMY0llNW9iSU1FZlY4emhkeGpPTmh6R1pnVVQ4UG83bmE5ZlhwSHJZR001M2RBaTZIM3NyY1oxTkZ1NUZuV0IzVTNpSVlVcURrbEl6RlVUX0FOQWduNFlwRWhDbWVRTEk0ZjAySGJITXc2SzUyYlZjdDNLV1gycFhiQTRVRWpEYUlSZEtkTVJlSW4xZ1A4aGlPMzN4Qjl4NXBVQWhCWnBzU0JSLS02OHJYNWx3?oc=5",
+   "summary": "What Should NVIDIA Corporation Investors Know After 4.34% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline PR Newswire",
+   "published": 1798493400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798496464,
+   "id": "6c733df4d07d998c",
+   "score": -0.97,
+   "words": [
+    "drop",
+    "fraud"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "92d0c3a50ca0b2d5": {
+   "title": "Nvidia Stock (NVDA): 30 Days Pay the Costs, 61 Are Profit - FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSHhucnFySFdVbk85Vzk5ZUNNRkJkSjJ2andfOHA4SlZ3YzJlLTFvWDJFOXh0S1NISEZQeEU4a3JUQTBOWVdvWVltSDcxWmo2UVlYaGN4NGxWUFZaUmdrVUxFdm14LWx3RlM1VmczQUtoZy1QUDI2X0lRZnVVQkNGVA?oc=5",
+   "summary": "Nvidia Stock (NVDA): 30 Days Pay the Costs, 61 Are Profit FourWeekMBA",
+   "published": 1798485643,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798496464,
+   "id": "92d0c3a50ca0b2d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
