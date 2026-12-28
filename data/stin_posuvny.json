@@ -2,65 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 228,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 49176,
-   "sl": 48070.937436870045,
-   "sl_initial": 49566.937436870045,
-   "tp1": 48589.59384469494,
-   "tp2": 48394.12512625991,
-   "tp": 48394.12512625991,
-   "qty": 0.08510153750184596,
-   "qty_open": 0.04255076875092298,
-   "risk_usd": 39.15,
-   "notional": 4184.95,
-   "entry_ts": 1798417270,
-   "checked": 1798445473,
-   "reason": "„Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bl“; sentiment BTC +0,09 (66 zpráv za 24 h); trend: cena 49 176 $ pod 50h průměrem 49 601 $; RSI 14: 34",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 24.95,
-   "unrealized": 70.51,
-   "last_price": 48004.8,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bloomingbit",
-   "fees": 3.126239,
-   "slippage": 1.250496,
-   "funding": -0.104584,
-   "funding_ts": 1798444800,
-   "trailing": true,
-   "atr": 260.62495791336187,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 39.15,
-   "orig": "papir:128",
-   "tp1_ts": 1798425960,
-   "trail_best": 47680.0
-  },
-  {
    "id": 229,
    "coin": "DOGE",
    "direction": "short",
@@ -75,15 +16,15 @@
    "risk_usd": 19.02,
    "notional": 1687.79,
    "entry_ts": 1798425103,
-   "checked": 1798445473,
+   "checked": 1798446072,
    "reason": "„Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net“; sentiment DOGE −0,38 (6 zpráv za 24 h); trend: cena 0,0478 $ pod 50h průměrem 0,0486 $; RSI 14: 30",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 12.48,
-   "unrealized": 24.41,
-   "last_price": 0.047,
+   "unrealized": 26.35,
+   "last_price": 0.04689,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -14179,6 +14120,71 @@
    "gross_pnl": -8.61,
    "pnl": -10.11,
    "r": -1.0
+  },
+  {
+   "id": 228,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 49176,
+   "sl": 48070.937436870045,
+   "sl_initial": 49566.937436870045,
+   "tp1": 48589.59384469494,
+   "tp2": 48394.12512625991,
+   "tp": 48394.12512625991,
+   "qty": 0.08510153750184596,
+   "qty_open": 0.0,
+   "risk_usd": 39.15,
+   "notional": 4184.95,
+   "entry_ts": 1798417270,
+   "checked": 1798445473,
+   "reason": "„Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bl“; sentiment BTC +0,09 (66 zpráv za 24 h); trend: cena 49 176 $ pod 50h průměrem 49 601 $; RSI 14: 34",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 24.95,
+   "unrealized": 0.0,
+   "last_price": 48004.8,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bloomingbit",
+   "fees": 4.148967,
+   "slippage": 1.659587,
+   "funding": -0.104584,
+   "funding_ts": 1798444800,
+   "trailing": true,
+   "atr": 260.62495791336187,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 39.15,
+   "orig": "papir:128",
+   "tp1_ts": 1798425960,
+   "trail_best": 47680.0,
+   "exit": 48070.937436870045,
+   "exit_ts": 1798446072,
+   "exit_reason": "posuvný stop",
+   "gross_pnl": 71.97,
+   "pnl": 66.27,
+   "r": 1.69
   }
  ],
  "equity": [
@@ -16597,6 +16603,10 @@
   [
    1798441876,
    1728.93
+  ],
+  [
+   1798446072,
+   1726.63
   ]
  ],
  "next_id": 230,
