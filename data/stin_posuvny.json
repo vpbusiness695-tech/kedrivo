@@ -2,120 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 230,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 48189,
-   "sl": 48655.60570241912,
-   "sl_initial": 48655.60570241912,
-   "tp1": 47489.09144637133,
-   "tp2": 47255.78859516177,
-   "tp": 47255.78859516177,
-   "qty": 0.07622648631905736,
-   "qty_open": 0.07622648631905736,
-   "risk_usd": 40.74,
-   "notional": 3673.28,
-   "entry_ts": 1798447872,
-   "checked": 1798463474,
-   "reason": "„Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView“; sentiment BTC +0,06 (90 zpráv za 24 h); trend: cena 48 189 $ pod 50h průměrem 49 338 $; RSI 14: 34",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -14.06,
-   "last_price": 48339.7,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView",
-   "fees": 1.836639,
-   "slippage": 0.734656,
-   "funding": 0.0,
-   "funding_ts": 1798447872,
-   "trailing": true,
-   "atr": 311.07046827940997,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 40.74,
-   "orig": "papir:130"
-  },
-  {
-   "id": 231,
-   "coin": "ADA",
-   "direction": "short",
-   "entry": 0.12258,
-   "sl": 0.12387874369057444,
-   "sl_initial": 0.12387874369057444,
-   "tp1": 0.12063188446413832,
-   "tp2": 0.1199825126188511,
-   "tp": 0.1199825126188511,
-   "qty": 6921.799476727497,
-   "qty_open": 6921.799476727497,
-   "risk_usd": 10.18,
-   "notional": 848.47,
-   "entry_ts": 1798447872,
-   "checked": 1798463474,
-   "reason": "„Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance fu“; sentiment ADA −0,26 (3 zpráv za 24 h); trend: cena 0,1226 $ pod 50h průměrem 0,1253 $; RSI 14: 33",
-   "quality": 68,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -4.19,
-   "last_price": 0.1231,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: cardano",
-   "news_title": "Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance futures stay heavily tilted long - blockchain.news",
-   "fees": 0.424237,
-   "slippage": 0.169695,
-   "funding": 0.0,
-   "funding_ts": 1798447872,
-   "trailing": true,
-   "atr": 0.0008658291270496326,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.4 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 20.36,
-   "orig": "papir:131"
-  },
-  {
    "id": 232,
    "coin": "ETH",
    "direction": "short",
@@ -130,15 +16,15 @@
    "risk_usd": 10.18,
    "notional": 915.69,
    "entry_ts": 1798450303,
-   "checked": 1798463474,
+   "checked": 1798464088,
    "reason": "„Crypto crash: crypto news on Ether below $1,550. Why is the market falling? - CryptoTicker“; sentiment ETH −0,12 (31 zpráv za 24 h); trend: cena 1 537 $ pod 50h průměrem 1 579 $; RSI 14: 32",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.09,
-   "last_price": 1537.32,
+   "unrealized": -4.37,
+   "last_price": 1542.83,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -171,6 +57,120 @@
    },
    "base_risk_usd": 10.18,
    "orig": "papir:132"
+  },
+  {
+   "id": 233,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04722572,
+   "sl": 0.04769558796022869,
+   "sl_initial": 0.04769558796022869,
+   "tp1": 0.046520918059656954,
+   "tp2": 0.046285984079542604,
+   "tp": 0.046285984079542604,
+   "qty": 37027.63982749111,
+   "qty_open": 37027.63982749111,
+   "risk_usd": 19.86,
+   "notional": 1748.66,
+   "entry_ts": 1798464088,
+   "checked": 1798464088,
+   "reason": "„Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfe“; sentiment DOGE −0,19 (6 zpráv za 24 h); trend: cena 0,0472 $ pod 50h průměrem 0,0480 $; RSI 14: 43",
+   "quality": 86,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.22,
+   "last_price": 0.04722572,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfers - TradingView",
+   "fees": 0.874328,
+   "slippage": 0.349731,
+   "funding": 0.0,
+   "funding_ts": 1798464088,
+   "trailing": true,
+   "atr": 0.0003132453068191308,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.6 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 19.86,
+   "orig": "papir:133"
+  },
+  {
+   "id": 234,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.57,
+   "sl": 5.622894185662591,
+   "sl_initial": 5.622894185662591,
+   "tp1": 5.490658721506115,
+   "tp2": 5.4642116286748195,
+   "tp": 5.4642116286748195,
+   "qty": 163.49957029933483,
+   "qty_open": 163.49957029933483,
+   "risk_usd": 9.93,
+   "notional": 910.69,
+   "entry_ts": 1798464088,
+   "checked": 1798464088,
+   "reason": "„Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low - Kriptofoni“; sentiment AVAX −0,33 (3 zpráv za 24 h); trend: cena 5,570 $ pod 50h průměrem 5,683 $; RSI 14: 41",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.64,
+   "last_price": 5.57,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Warning Signs for Avalanche (AVAX) as DEX Volume Hits 2.5-Year Low - Kriptofoni",
+   "fees": 0.455346,
+   "slippage": 0.182139,
+   "funding": 0.0,
+   "funding_ts": 1798464088,
+   "trailing": true,
+   "atr": 0.03526279044172686,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.93,
+   "orig": "papir:134"
   }
  ],
  "closed": [
@@ -14362,6 +14362,132 @@
    "gross_pnl": 23.07,
    "pnl": 20.81,
    "r": 1.09
+  },
+  {
+   "id": 230,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 48189,
+   "sl": 48655.60570241912,
+   "sl_initial": 48655.60570241912,
+   "tp1": 47489.09144637133,
+   "tp2": 47255.78859516177,
+   "tp": 47255.78859516177,
+   "qty": 0.07622648631905736,
+   "qty_open": 0.0,
+   "risk_usd": 40.74,
+   "notional": 3673.28,
+   "entry_ts": 1798447872,
+   "checked": 1798463474,
+   "reason": "„Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView“; sentiment BTC +0,06 (90 zpráv za 24 h); trend: cena 48 189 $ pod 50h průměrem 49 338 $; RSI 14: 34",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 48339.7,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO - TradingView",
+   "fees": 3.691062,
+   "slippage": 1.476425,
+   "funding": 0.0,
+   "funding_ts": 1798447872,
+   "trailing": true,
+   "atr": 311.07046827940997,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 40.74,
+   "orig": "papir:130",
+   "exit": 48655.60570241912,
+   "exit_ts": 1798464088,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -35.57,
+   "pnl": -40.74,
+   "r": -1.0
+  },
+  {
+   "id": 231,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.12258,
+   "sl": 0.12387874369057444,
+   "sl_initial": 0.12387874369057444,
+   "tp1": 0.12063188446413832,
+   "tp2": 0.1199825126188511,
+   "tp": 0.1199825126188511,
+   "qty": 6921.799476727497,
+   "qty_open": 0.0,
+   "risk_usd": 10.18,
+   "notional": 848.47,
+   "entry_ts": 1798447872,
+   "checked": 1798463474,
+   "reason": "„Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance fu“; sentiment ADA −0,26 (3 zpráv za 24 h); trend: cena 0,1226 $ pod 50h průměrem 0,1253 $; RSI 14: 33",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.1231,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance futures stay heavily tilted long - blockchain.news",
+   "fees": 0.852969,
+   "slippage": 0.341188,
+   "funding": 0.0,
+   "funding_ts": 1798447872,
+   "trailing": true,
+   "atr": 0.0008658291270496326,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.4 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 20.36,
+   "orig": "papir:131",
+   "exit": 0.12387874369057444,
+   "exit_ts": 1798464088,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.99,
+   "pnl": -10.18,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -16799,14 +16925,14 @@
   ],
   [
    1798461672,
-   1701.75
+   1663.94
   ]
  ],
- "next_id": 233,
+ "next_id": 235,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798463474,
-  1701.75
+  1798464088,
+  1663.94
  ]
 }

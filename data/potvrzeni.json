@@ -92,7 +92,12 @@
    "since": 1798456870,
    "until": 1798464070,
    "status": true,
-   "trades": [],
+   "trades": [
+    [
+     "papir",
+     133
+    ]
+   ],
    "confirm_ts": 1798462800,
    "confirm_price": 0.04714
   },
@@ -102,7 +107,12 @@
    "since": 1798461672,
    "until": 1798468872,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     134
+    ]
+   ]
   },
   "XRP-short": {
    "coin": "XRP",
