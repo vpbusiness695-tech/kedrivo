@@ -24428,37 +24428,37 @@
   "406": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 72,
+   "quality": 68,
    "components": {
-    "shoda zpráv a trendu": 30.0,
+    "shoda zpráv a trendu": 22.6,
     "síla sentimentu": 10.0,
-    "RSI": 7.4,
+    "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 10",
-   "entry": 49176,
-   "sl": 49566.937436870045,
-   "tp1": 48589.59384469494,
-   "tp2": 48394.12512625991,
-   "tp": 48394.12512625991,
-   "sl_dist": 390.9374368700428,
-   "qty": 0.08390907784570133,
-   "notional": 4126.312812140209,
-   "risk_usd": 38.603,
-   "profit_tp1": 28.95225,
-   "profit_full": 67.55525,
+   "why": "shoda zpráv a trendu 23, síla sentimentu 10",
+   "entry": 49347,
+   "sl": 49749.665332252785,
+   "tp1": 48743.00200162082,
+   "tp2": 48541.66933549443,
+   "tp": 48541.66933549443,
+   "sl_dist": 402.66533225278386,
+   "qty": 0.04089014980388836,
+   "notional": 2017.806222372479,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
     "sentiment BTC +0,08 (66 zpráv za 24 h)",
-    "trend: cena 49 198 $ pod 50h průměrem 49 600 $ (−0,81 %)",
-    "RSI 14: 36",
-    "ATR 14 h: 257,80 $ (0,52 %)",
-    "riziko trhu: 🟢 Nízké (25/100)"
+    "trend: cena 49 347 $ pod 50h průměrem 49 600 $ (−0,51 %)",
+    "RSI 14: 42",
+    "ATR 14 h: 268,44 $ (0,54 %)",
+    "riziko trhu: 🟢 Nízké (26/100)"
    ],
-   "reason_short": "„Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bl“; sentiment BTC +0,08 (66 zpráv za 24 h); trend: cena 49 198 $ pod 50h průměrem 49 600 $; RSI 14: 36",
+   "reason_short": "„Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bl“; sentiment BTC +0,08 (66 zpráv za 24 h); trend: cena 49 347 $ pod 50h průměrem 49 600 $; RSI 14: 42",
    "news": [
     {
      "title": "Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bloomingbit",
@@ -24469,34 +24469,34 @@
     },
     {
      "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb1RWSW42YjRkX3JQcDJLa0xvME1DeVBhM2FidUNLc01iMzZqbTU0VGt1ZzZ3VThGaWlHMDBBVUMzZ1paMWgxQmhiUTZtSTVIVFVTY2doZ2JDREdmRWVhSG9wUUl4UTRMNGszMTZUN1p4amU3WW5SQWNBemp5T3lSRFczQm9DbEpYV2loalVET2dpRlhSMFd5UjNvYVYybldibUpLU2U5dFQwRURkZ0JEQ2tMQXk4Rjl5c1dr?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcHM3T0NWS1Jtalk5UDkxaGs4ZngyVS1jN3RoNi1aWDY3ZlZudzZicjBhQmNUbjhISmRrLWVvTWVUZkFib0tvcXZuT2ZPMnljTjU2WEtvZEMyaktrMUF2aFhfd1VSVlhfa1o3aTVMY2RTZXF1eE5HYV9CODhIUEdqWU96UjZtZEhIYzM1bnIwZ2J2Z1ZHdnk5REgybG9TODJEWEVTbTk1Z0RBalVWengtbzhaaDZxUWVvYjBv?oc=5",
      "source": "Google News: ethereum",
      "score": -0.947,
-     "count": 5
+     "count": 4
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 49 567 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 601 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 49 750 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 600 $.",
    "ts": 1798417270,
-   "valid_until": 1798426903,
+   "valid_until": 1798427485,
    "paper": true,
    "trend_ok": true,
-   "sma50": 49600.778,
-   "rsi": 34.359959587239445,
+   "sma50": 49600.066,
+   "rsi": 41.811664402937474,
    "signal_type": "zpravy",
-   "atr": 260.62495791336187,
+   "atr": 268.4435548351892,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
-   "quality_factor": 1.0,
+   "quality_factor": 0.5,
    "sizing": {
-    "factor": 1.0,
+    "factor": 0.5,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 57,
-    "winrate": 40.4,
-    "winrate_low": 30.3,
-    "kelly": -0.3024,
-    "why": "pásmo vráceno do fáze A (ztrátové 820× po sobě)",
+    "bucket": "60–69",
+    "n": 24,
+    "winrate": 29.2,
+    "winrate_low": 16.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 24/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -24521,11 +24521,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 1.0,
+    "factor": 0.5,
     "notes": [],
-    "risk_after_pct": 2.0,
+    "risk_after_pct": 1.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4166.27
+    "notional_after": 2017.81
    },
    "id": "406",
    "status": "novy",
@@ -24533,8 +24533,9 @@
    "messages": [
     6927
    ],
-   "checked_ts": 1798419703,
-   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>49 176 $</b>\nStop-loss: <b>49 567 $</b> (1,5 × ATR)\nCíl 1: <b>48 590 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 394 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 57/50 obchodů)</b>\nPozice: 0,08391 BTC ≈ 4 126,31 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BYm1mdUtQUEpTeDkzWV9kQy04Vk4yeElrZm5ZRjVOVDI4Q1NPUkI2Z0Frck1yN2xBNmExTU1Va0xEZWROU1Iya2x1cmY0MXF5SnRXSw?oc=5\">Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bloomingbit</a> (Google News: bitcoin, −0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb1RWSW42YjRkX3JQcDJLa0xvME1DeVBhM2FidUNLc01iMzZqbTU0VGt1ZzZ3VThGaWlHMDBBVUMzZ1paMWgxQmhiUTZtSTVIVFVTY2doZ2JDREdmRWVhSG9wUUl4UTRMNGszMTZUN1p4amU3WW5SQWNBemp5T3lSRFczQm9DbEpYV2loalVET2dpRlhSMFd5UjNvYVYybldibUpLU2U5dFQwRURkZ0JEQ2tMQXk4Rjl5c1dr?oc=5\">Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun</a> (Google News: ethereum, −0,95, 5× zdroje)\n• sentiment BTC +0,09 (66 zpráv za 24 h)\n• trend: cena 49 176 $ pod 50h průměrem 49 601 $ (−0,86 %)\n• RSI 14: 34\n• ATR 14 h: 260,62 $ (0,53 %)\n• riziko trhu: 🟢 Nízké (27/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 567 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 601 $.\n⏳ Platí do 03:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 27×, úspěšnost 48 %, průměr +0,13R\n🥈 Druhý nejlepší: DOGE short se skóre 93\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1798420285,
+   "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>49 176 $</b>\nStop-loss: <b>49 567 $</b> (1,5 × ATR)\nCíl 1: <b>48 590 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 394 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 57/50 obchodů)</b>\nPozice: 0,08391 BTC ≈ 4 126,31 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BYm1mdUtQUEpTeDkzWV9kQy04Vk4yeElrZm5ZRjVOVDI4Q1NPUkI2Z0Frck1yN2xBNmExTU1Va0xEZWROU1Iya2x1cmY0MXF5SnRXSw?oc=5\">Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bloomingbit</a> (Google News: bitcoin, −0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb1RWSW42YjRkX3JQcDJLa0xvME1DeVBhM2FidUNLc01iMzZqbTU0VGt1ZzZ3VThGaWlHMDBBVUMzZ1paMWgxQmhiUTZtSTVIVFVTY2doZ2JDREdmRWVhSG9wUUl4UTRMNGszMTZUN1p4amU3WW5SQWNBemp5T3lSRFczQm9DbEpYV2loalVET2dpRlhSMFd5UjNvYVYybldibUpLU2U5dFQwRURkZ0JEQ2tMQXk4Rjl5c1dr?oc=5\">Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun</a> (Google News: ethereum, −0,95, 5× zdroje)\n• sentiment BTC +0,09 (66 zpráv za 24 h)\n• trend: cena 49 176 $ pod 50h průměrem 49 601 $ (−0,86 %)\n• RSI 14: 34\n• ATR 14 h: 260,62 $ (0,53 %)\n• riziko trhu: 🟢 Nízké (27/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 567 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 601 $.\n⏳ Platí do 03:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 27×, úspěšnost 48 %, průměr +0,13R\n🥈 Druhý nejlepší: DOGE short se skóre 93\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1798420285
   }
  }
 }
