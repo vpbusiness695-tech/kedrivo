@@ -1,24 +1,5 @@
 {
  "articles": {
-  "362af30ae6663fc5": {
-   "title": "US Ether ETFs Shed 58% of Assets in 2026 as $1.74 Billion Exits - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TR3Jzc2RFSzZLVFJsTGtTbkcyNkNqenRRUGk5Y1g2VEdLZ0laT0ZudzVJWHE1MThLN0NIYm5jeXB5T3RnWjFadmNwczZoNE56bHdtVk1fakx0dzFTSmFJN2M5MkFQLXFfOUU2YUJkbHMwbmdCYkE?oc=5",
-   "summary": "US Ether ETFs Shed 58% of Assets in 2026 as $1.74 Billion Exits BigGo Finance",
-   "published": 1798260900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798261870,
-   "id": "362af30ae6663fc5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f0ae8c7e49dfd706": {
    "title": "Dogecoin price on Dec 26, 2026 at 1am EST Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTFiN2YxcE9RTzJHRGcxc0RvcHpTLTgxeUhsUmFWUDc3X2k1Tmp5RWtycTRMbHdFNzhtT3ZXblVFRHZQX3dVSUFBQ3h0Q0hTdWRXSktpRUFOV1RWaU4tdURYZU1JLVRVOW4xSE9QUlVRQVdWS21PLW5Ob05LblljbHp5Q2NBSXoyb3pNdDN3TnpoZWFNa1JvWTFCWE5jYU9SeFRlcHUxOXJDNWEzSEhQUC1Td2Y?oc=5",
@@ -217,25 +198,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "69fba67078a00cc0": {
-   "title": "1 SOLN to EUR - Solana Nexus to Euro Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16NGRTWEdfSU9TeUJFSzNDWEFiZzRQQnU1cE1ENUZVOGdkdXRiWVU2SThEeU5kOEt4YnY1eDROSzU4U0Joc0JyYjdwOG1xOHViaGdyM3paaExnY25N?oc=5",
-   "summary": "1 SOLN to EUR - Solana Nexus to Euro Live Exchange Rate Bleap",
-   "published": 1798260674,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798264282,
-   "id": "69fba67078a00cc0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -956,25 +918,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 46
-  },
-  "9cfd9bd73eaddf0c": {
-   "title": "Ethereum price on 26 Dec at 12:00 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92aWk4MHlPQ1NtYzczUFNoR1l5S2tnWm9Kcmh3a251eXBkY0NQeUVSbWI1bFdQS0JGN0wtMWxicDRVeVRnY2d6b0w1V3lhQ0tlblJOMnlkWElDUDlnaUQwT2VDNkRiY0FCRDVVZ3YtRHRMR2hXd0Vz?oc=5",
-   "summary": "Ethereum price on 26 Dec at 12:00 am ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798261200,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798272092,
-   "id": "9cfd9bd73eaddf0c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 50
   },
   "c1350e694781969d": {
    "title": "Cardano price Today at 4:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -5062,23 +5005,6 @@
    "kind": "krypto",
    "first_seen": 1798289466,
    "id": "deabfa33390880e1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c85e27e41aec8085": {
-   "title": "Lido Launchnodes Incident: What Happens to stETH Rewards? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzRDREEtbUk1cFhDUllHS01XRTVCbkl0M0VOaWZ3VXFrZkNNSmVaTWpCaVVqbUYwMHVHN2FlbHlTNnl6TkVFa1VyR0dkbm9IN1FZcUpfYVBpME1TWjRmMWFlSzJHSEZIM1pmY0ctbXhicGpHc3NlVVlORGlIeFJ5dS1jaFBjYXBTUm85NQ?oc=5",
-   "summary": "Lido Launchnodes Incident: What Happens to stETH Rewards? CoinGabbar",
-   "published": 1798261200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798289466,
-   "id": "c85e27e41aec8085",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -18118,7 +18044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8ca6b22f9da5ee4f": {
    "title": "Solana price on 26 Dec at 8:20 pm ET Prediction & Odds - Solana - OG Prediction Markets",
@@ -25504,7 +25430,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "38a564ea74c96535": {
    "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land. - AOL.ca",
@@ -25521,7 +25447,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "fc4c9f9cca0804df": {
    "title": "Solana Traders Swapped $8.08 Billion in a Week. SOL Still Struggles to Hold $60",
@@ -26282,7 +26208,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8c43930a8fa10aab": {
    "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - AOL.co.uk",
@@ -41393,7 +41319,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "2e41c59ab6febf46": {
    "title": "Gold slips as Fed rate-hike bets dampen appeal - TradingView",
@@ -42148,6 +42074,236 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "f2af3c48c746ee0a": {
+   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+   "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
+   "published": 1798433419,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798434110,
+   "id": "f2af3c48c746ee0a",
+   "score": 0.716,
+   "words": [
+    "record high"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "eff95efa3173796e": {
+   "title": "Bitcoin Price Prediction For January 2027 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xb25TaUFhaW9zemZ6cllSZW1XdlRYeXdJa2h4MXdsNnlwSExmeXM0QVVCT3lYTXpmLWZ6eXNCR1FmenNsYUxJd1MxUFppWWZzc1VvNm10YWlFc1Rkc0FCVmVkeEVja0dXdzg4OHYxc1RhT0xvSDgwZ9IBfkFVX3lxTE9WWGItdkpBTWhkTUQ0c0xmVC1wQkhMdVNfa0dGRjBEcmY0ajkwODRDbk45amZXN3ZFSGN3anZyUmxHdUl5XzJfRjU1OE1IcDczSFpWRllXOXZBcHdDVHlZeDN4b3VsMF9pWjBDdXkyZ3BZRGRzdUZDd1ltWk1FUQ?oc=5",
+   "summary": "Bitcoin Price Prediction For January 2027 Coinpedia",
+   "published": 1798432694,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798434110,
+   "id": "eff95efa3173796e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c24e044968fac8ae": {
+   "title": "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa3plejZUbDVfTzVVYk55bVk5VHY5QTUwR2JuQW5OTFpvUGFzQkJod2lIZDl3ZklWTUpKemlaenE4Yi1XcExOZFFKalFJSmNhdHpPOXRIRnI1REpuNEdPbnhXbVN6Z2xYakhPZW1mbDVadm95cjA1QXdHTVJHTU5zUXZwaGk4M0FzdzhtRTd3d1NTUHhPeVJsUWpSU0ViWk5Rd0JncFRGQmtiOW9jY21qanZrTHZ0NkRobFk3dWFIcjZrNUh6WUt3ZnFjVVdQd1hfN1JzQ3FkenVoR3pXcXkzNlFUVjdYenlOWmxvMQ?oc=5",
+   "summary": "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade TradingView",
+   "published": 1798432860,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798434110,
+   "id": "c24e044968fac8ae",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c69f437abb952ff8": {
+   "title": "Bitcoin Has 40%-50% Chance of Already Bottoming, Variational's Justin Bram Says - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVzdMalBrMFpRZndPVEtyZ0tUcThYbV8yeExYSjFaZFA0SGppR3hTckx1aU9tVlRBMHMxWjd4bTZ1ajZEbWRNQWJYUmdQc3NkSXVTYg?oc=5",
+   "summary": "Bitcoin Has 40%-50% Chance of Already Bottoming, Variational's Justin Bram Says bloomingbit",
+   "published": 1798433221,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798434110,
+   "id": "c69f437abb952ff8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f818ecdde2fc5b6": {
+   "title": "ASST Short Interest Nearly Doubled In December – Then The Bitcoin Stock Rallied 47% - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSS1mdFA1MDVBREFzNExVazR6X1FnS05IcDZDS0RaMm1VVmgtZDVNR3lEYWhhbGRtZHlPeDdqT1UtcUdueU1oR2ZtYS1kbmdOcE1heHllS2c4ZXdvQ1pXcnlTaXpIcGVDa21IOWhKcU5NR0ZsNUNQdVZfZk9JNjJNNTllZHRZUU1JdzhOYjExMlV1TFJzTW1vMXI0UHdPWUVZbXY4TVByZDljM0pnd0RNR1V1RWpOcGg3bWsxYURqOA?oc=5",
+   "summary": "ASST Short Interest Nearly Doubled In December – Then The Bitcoin Stock Rallied 47% Stocktwits",
+   "published": 1798433006,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798434110,
+   "id": "1f818ecdde2fc5b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e37c9f44b97fb4b9": {
+   "title": "Chainlink vs XRP Ledger | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxSmU5NWFyYzVyOTJnMW5jeXhxZllYUVZLejVtaEZ6Vk9aTFZILVViT1QyRk1IUmRFYzRZcjBhRzI5QlNQLVJBOTlfN1VXaDkxR0dpY1luNk5fZEl0eUpFb2F6TDg5Nm9qTVE?oc=5",
+   "summary": "Chainlink vs XRP Ledger | Blockworks Intel Blockworks",
+   "published": 1798421074,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798434110,
+   "id": "e37c9f44b97fb4b9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fd72a62fbbffb49": {
+   "title": "24 Hour Crypto Recap: Here’s What Happened in the Market - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOal9rM3czYVd0Q19fLTY0cHd4UkdRMll3M1dUU2pxMDVPTWpLTjdSYjFCZVE2UEU2QUdrXzF5THFXcmwxNGJ3SXF6allTYVhNMWlyV1JJNHdsWVFaNWJ4Q19LWlYxTmdPSXAxM2dKY3lEeW14S2hJVXFQU2RvSE9HSEp1bkVlSmxhVUZZ?oc=5",
+   "summary": "24 Hour Crypto Recap: Here’s What Happened in the Market Coin Edition",
+   "published": 1798433674,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798434110,
+   "id": "7fd72a62fbbffb49",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d7b75e13d4f9541": {
+   "title": "Trump Calls the Fed America's Most Dangerous Enemy as More Hikes Loom - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0NqbnJjVFFmZ2xsa1dzWUxvUlU4VjRlYkp0enJKZlpRYmpwNmZOcVFfX3d0dlBaak1SUm4ySDZVRHk1NlRwYTBfTGdKOHVSb1cwUFo1dTdvbExFb01ESFlaVlVHVHFFMWV2bnlOMjBVS0Iwbm5jYUY1TzctOGc5UU84cHQ0ektuRERQM29EX1c4TVNIZUJvR2RhdV8?oc=5",
+   "summary": "Trump Calls the Fed America's Most Dangerous Enemy as More Hikes Loom Startup Fortune",
+   "published": 1798433699,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798434110,
+   "id": "7d7b75e13d4f9541",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9def1d9017d73dcd": {
+   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
+   "summary": "Federal Reserve raises interest rates, citing persistent inflation Mahomet Daily",
+   "published": 1798387172,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798434110,
+   "id": "9def1d9017d73dcd",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36629eb3cd627104": {
+   "title": "Gold prices drop over 1% as Fed rate-hike bets and dollar weigh - https://www.businesstimes-bd.com/",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14SUNMNDBuUzg2anhZSE45U0ZLVTFpamZfVlJEWmRIaVU0b2VROW5TbkJwclVyanJlLUE5VW5SdlotTEdXZUtneEM5RTNIYllwV0FYclpJYkZsWUdpOEIteVFrMTV2dWdRR2s1UjBzYw?oc=5",
+   "summary": "Gold prices drop over 1% as Fed rate-hike bets and dollar weigh https://www.businesstimes-bd.com/",
+   "published": 1798433814,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798434110,
+   "id": "36629eb3cd627104",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51c6e1bcf651ddee": {
+   "title": "Gold Prices Rise As Dollar Rally Stalls, Fed Rate Hike Outlook Limits Gains By Kedia Advisory - Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFBvSEx4QnVfcm9xclV5SUJfbldqWndTWk5UcURyV3hPMTZUTW5VUGw0OUZMY3hBdXlDYnNxMXJHN0NFTXQ3ZlVULUQzc0p0WThtUUFUMjZHVTlaeEJOOXJvRVhDb1ExOXdFSUdaZ3lJNjNtYUtMTU0zMGQ3YV9GcDE1N3FDSnNUZEgxdTEtS1Vkb1BLMW91M2tIWndueHVqNW9WbklTTGlJbEhLUXBMZDJ1Q09QWHhuZGdqWHBhYWFoNm5zU3BuZw?oc=5",
+   "summary": "Gold Prices Rise As Dollar Rally Stalls, Fed Rate Hike Outlook Limits Gains By Kedia Advisory Investing.com India",
+   "published": 1798433822,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798434110,
+   "id": "51c6e1bcf651ddee",
+   "score": 0.716,
+   "words": [
+    "gains",
+    "rally",
+    "rate hike",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "75c5b9e8b250201b": {
+   "title": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh - MyJoyOnline",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeC10YS1sN3VCdmd1WV9wT0FvNlZob004OXhEeXJxaWRRaVFYUm5XS29xU05GZVFSYlJiV3NaellWei1CYl9SLWRHV2FpRTNvY2UwdWtVSkdHcHNBRFU4Rkk5bU9YSG9lV2g4Qk0tR0M5dzJGNVhHWXJCRm03SXpHbUVudS1HeEpDR0tXOEhDSQ?oc=5",
+   "summary": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh MyJoyOnline",
+   "published": 1798427700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798434110,
+   "id": "75c5b9e8b250201b",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
