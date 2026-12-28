@@ -15,13 +15,15 @@
    "direction": "short",
    "since": 1798417270,
    "until": 1798424470,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      128
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-long": {
    "coin": "ADA",
@@ -128,13 +130,15 @@
    "direction": "short",
    "since": 1798425103,
    "until": 1798432303,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      129
     ]
-   ]
+   ],
+   "confirm_ts": 1798426800,
+   "confirm_price": 0.04756
   },
   "AVAX-short": {
    "coin": "AVAX",
