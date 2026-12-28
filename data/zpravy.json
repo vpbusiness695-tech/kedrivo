@@ -1,64 +1,5 @@
 {
  "articles": {
-  "b0b01c8316969a0a": {
-   "title": "Robinhood Markets Introduces 2027 Roadmap to Shield Bitcoin and Crypto Holdings Against Quantum Computing Threats - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcWc1WUFfRDgybFcwT1FRZkk1N0stbkt0d2xJRS1XVGx3c0w4dmI5T0hqcDRxd2FBMGxYVE5ZMHZLNGxpODBKRGsxRzZLNU1vdHhzdjR5dE9zWk90OW1kQ3BFWW5oakI5YnNKbldOOVF1NlM3MkJ4M1doMlMwMTVvNU5FcUVPVGhTMFJWZFNMN3JraE1xOXkzYWhzT1ZKVVowZzdXZ0RSYjk1MDBaLTlDMFZRZ0Nocmw3UjJpbnZPMlQ0cXNqTHlsVjMzRGhnVTRET1p1WTVBREZsNEhoZ3VLTmxlMk5pRFJ1U0FKN1UyVC1faUFo?oc=5",
-   "summary": "Robinhood Markets Introduces 2027 Roadmap to Shield Bitcoin and Crypto Holdings Against Quantum Computing Threats Crowdfund Insider",
-   "published": 1798294783,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798295491,
-   "id": "b0b01c8316969a0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dad412fad005c9c0": {
-   "title": "Bitcoin ETFs Attract $281.7 Million on Christmas Eve but December Outflows Remain Near $1.7 Billion - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdnlNZVRZYzRLT1NSWm5Pa05fSW95Q2FlVy1GcVpjcm5lNTQ3YkZxVk5mV1RIaDVTdVd5ZGM1alRaQkhzandUdEs0eW0xQ01zX0M1enlzeUw4Y2pQTnU5dnZ2WmhmbnJnY0VfckcyYXJFMFRPZDdhUzRjOFllQ0hKMFZiTENhNVM3N1lYNmxWSUNrNXhLUUNuYlJ1VmNsVkV2S3M5TWQ4LVBPVlZ2a0ducGpNaDk5c2V0bU9WS25DS3U?oc=5",
-   "summary": "Bitcoin ETFs Attract $281.7 Million on Christmas Eve but December Outflows Remain Near $1.7 Billion FinanceFeeds",
-   "published": 1798294570,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798295491,
-   "id": "dad412fad005c9c0",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e08ad8379096c379": {
-   "title": "North Korean Hackers Infiltrated the Computers of At Least 5 Binance Employees - Bitcoin Sistemi",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkN6SXFPQTBySFl6T2dEMDRIR2ZFOGM1MXY5Z0hYQ0tNTS1BM2FUM29sbnBoal9UQkF1UVhOWTRxNWFZVWpEQ1hyeEUtbFRobmNUODJyNWRaR2JVMFNqbjBwZ2ttcFFLNDNxZzZuNGZCZzRzMlFSZVE0WjY4V3Njc3ppVVYtc2x5WjQ4MzdmZTktdTRWM3d1cDVsNVVoWk9ObGZScjFRanc2T3Nfb0E?oc=5",
-   "summary": "North Korean Hackers Infiltrated the Computers of At Least 5 Binance Employees Bitcoin Sistemi",
-   "published": 1798294630,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798295491,
-   "id": "e08ad8379096c379",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "9d17e0fe800aad42": {
    "title": "Hugging Face and Mozilla lobby Congress against TRACE Act’s AI registration rules - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tUzJfWE9pNS0yaTU0WTJDZm0tZTBzYmpScjgwYm1IOFliRXVYbFphQUZGZFg5cG9qUVA1Sk5hb0R0SmVGMjBqWjZsSGd5ZkJ2LWJIMkJXX3JUV2VN?oc=5",
@@ -91,26 +32,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d27f18b0f887b2a6": {
-   "title": "Ripple Partner SBI Brings $201 Million Yen Stablecoin to Ethereum Instead of XRP Ledger - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4td1hRbnVWeHN0Wm44VF8wWnc4bVlBbDNFaHBMSHhFVmlNZkZXZW1YV3NDcmJpazl0dE4yVXFNeWZULUZzdk5Pbm9LQ0puNW5Eem9jclJCaWJmblhmb3NlOGlXU2JHUnFqXzluZXQ5Nl9qQ1lqQ3ZZV2FITnM?oc=5",
-   "summary": "Ripple Partner SBI Brings $201 Million Yen Stablecoin to Ethereum Instead of XRP Ledger Kriptofoni",
-   "published": 1798294620,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798297303,
-   "id": "d27f18b0f887b2a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -765,27 +686,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1169ae10f2129df4": {
-   "title": "Bitcoin Holds Christmas Rally: Glassnode Says $51,000 Is Key Level for Bulls - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1ctcng2N2hRZXlxcEhxaTZjVm1wSXBsVkZWeGk1YkJIb29XYXozQ18zb0xUTDZ3S1Jmd2VHUFFEbTZBamlBODFuc3lRUnZmMUJjd25OMnVzNXF3SmZNRU5rdnlOaFJCelc4ajZZS2hLaU5Ca2ptaVNSMkxTWVpWVkRaZnU2NVFHNld3SFUxZW1LMWk3cjdzLTEtNHM5TUhMRi1yV1hJRk5HMDF5WnphOHN3?oc=5",
-   "summary": "Bitcoin Holds Christmas Rally: Glassnode Says $51,000 Is Key Level for Bulls Koin Bülteni",
-   "published": 1798294480,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798300207,
-   "id": "1169ae10f2129df4",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -2265,23 +2165,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "c1a8b42178c83320": {
-   "title": "Gold Could Stage A Comeback In 2027 Despite Two Fed Rate Hikes, Says Standard Chartered’s Suki Cooper - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQWl1MGZGSXpPNGxpVkZ4dVVFZ2tDd2ZVeGZBSDlMMjRTeFUzVGtHb1FUSzNYSkp5dHdOY1BTRjUySElaSFRTYk44NEN3aUtSa2VxYzk5X0tzNVRrd0tGX05QUEVLTVBPcDh0ck52dGNPR2lLR2dvc3dYRVNqelVqWmRjNkJNTEg3cWRaZ0F0RTJDNngzSHdURXVldWhxTGRWTW43bGhsNDFxenZoUWVlYlJwbmJabjlqNmoxcmx3Nk4wTjUzRzFWeWlmUDh2Z2hWSkQybTNKTU95NEVIRlIyZzJRWm9MclRwUHlLbEhLUHBHYTE3WTBr?oc=5",
-   "summary": "Gold Could Stage A Comeback In 2027 Despite Two Fed Rate Hikes, Says Standard Chartered’s Suki Cooper Stocktwits",
-   "published": 1798294397,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798305673,
-   "id": "c1a8b42178c83320",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "e065cb5ce60a91b5": {
    "title": "What Would Another Fed Rate Hike Mean for Crypto & Stocks? - Coinpaper",
@@ -18498,25 +18381,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3cdab6807b1ac48b": {
-   "title": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX1FWcTN1NERRbVhkTFI1RTFxQy1tcVFxMFJpTFdzeksxS0pSbnJUMVhJQmE1WmNDMG1HSTc1UGk5OXlySXFmaHo1ek5JMFNub3lDYjRWNXRlYVZ6VVhfVWlJSDhrWFVOUnZkdU0tRWFxMERaNHVEZ2tkX2szYjVKSXM2WE5jVGtzMUFJbUJYSnZZeHdrNkY3ZkQ4Nl9VWE5PNHJuY1l6UnYxZWZFYXB6TnhUN3lSMlk2Unc4RjJrVXM2dHFvLVVzTEVFN1BoNUZTZ1JiUU1hY1FldTFyREYxY2d3?oc=5",
-   "summary": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine. The Globe and Mail",
-   "published": 1798294732,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798380671,
-   "id": "3cdab6807b1ac48b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -41399,7 +41263,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4c51a76eed34e93e": {
    "title": "XRPL Lending Network Introduces Credit Market Infrastructure Amid Growing Institutional Activity on the XRP Ledger - CryptoPotato",
@@ -42885,7 +42749,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ea06051a946ef6f5": {
    "title": "$1.66 Billion Bitcoin Transfer Tied to Mt. Gox Shows No Sign of a Sale So Far - unchainedcrypto.com",
@@ -44150,7 +44014,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f67bfa3d6f952ffe": {
    "title": "Coinbase’s Christmas Hack Rekindles Bitcoin’s Security Fears - Barron's",
@@ -45617,7 +45481,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "aeea644d8b404726": {
    "title": "Will Bitcoin Price Wait Until The 2030s For $300K? - Coinpedia",
@@ -46063,7 +45927,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "11b7164335a882ec": {
    "title": "Bitmine Continues Stock Buybacks After Ending Ether Purchases, Spends $27 Million Last Week - bloomingbit",
@@ -46490,7 +46354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "34e98d2562415173": {
    "title": "Lido Is Moving $397 Million in ETH Off One Operator After a Security Incident - unchainedcrypto.com",
@@ -46676,7 +46540,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "41463fe5b171bc97": {
    "title": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - BeInCrypto",
@@ -46780,6 +46644,270 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e4a8f3ea33cc6b2a": {
+   "title": "Pentagon Decides to Drop CXMT From Chinese Military List",
+   "link": "https://thedefiant.io/frontier/regulation/pentagon-decides-to-drop-cxmt-from-chinese-military-list",
+   "summary": "The delisting will lift a Pentagon procurement barrier once it takes effect. It does not change Commerce export controls or a separate law that restricts certain federal purchases involving CXMT chips starting in December 2027.",
+   "published": 1798467231,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798467673,
+   "id": "e4a8f3ea33cc6b2a",
+   "score": -0.691,
+   "words": [
+    "delisting",
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4718b098506672bb": {
+   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "published": 1798467300,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798467673,
+   "id": "4718b098506672bb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3b6381846fc5547": {
+   "title": "Was 2026 the year that bitcoin ran out of hype? - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRzlkTndaT2RoLUhJNWk5cUZhTGVRR2FhNnVGREpiYWo3eUlSMTFXc2NUVklIeXNKVVMzMkJpQVNPTk0tOFl0NkpaTDUwdEE0MHB2RjUxdGN2c3BpcllCTDBRb1hWWE9DekFMUkxmNGhVUU1jQjdjcnVzaHo3RTZ3U2FaUnNuZFVIQi1VVDEtR1F6TjRVVEl2aG5ZSmxaNFBRZUFuWHpyMHI1TzdxZHpGX2JlWElxamV2LUlFa1ZR?oc=5",
+   "summary": "Was 2026 the year that bitcoin ran out of hype? The Guardian",
+   "published": 1798467300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798467673,
+   "id": "a3b6381846fc5547",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0cb23d15b76151a2": {
+   "title": "Strategy buys $243M of Stretch preferred, adds no bitcoin in past week (MSTR) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWswSG5DZXpOVHNQZzZBTEFLRzU3LUJQZ0FpVG05V1YybUI3ckFqMXV6NHJRcDZJUVFlREJUQXBhSzBSVVhROTNOZDdvV09kVEUwRW5lZ0ZDblBsOWNZUnFsUHVNS3pWZXdNTlVTZnViLVU2S21IcHBueTRjaktXamh2RDNuMWJrbTY0ZEUzQ0hmTl9LV1B1QjlnTVFWaGxZS1hsMTdiZGsyRHNpajdGZQ?oc=5",
+   "summary": "Strategy buys $243M of Stretch preferred, adds no bitcoin in past week (MSTR) Seeking Alpha",
+   "published": 1798467027,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798467673,
+   "id": "0cb23d15b76151a2",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7928eba2d3613137": {
+   "title": "Down 45% for the Year, Is Bitcoin a Buy Right Now? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdkJiQU1ic0d4S2hsQjVNeVRIaDFEbEphWFFNNFRieGlIeTFjWjhkUHd4aHZITVY3M3FhMUE5SEtGUWpqbG80LUl4ck44OUUtLWcyVXhEcUZ3UXlLVzVrSzhjXzQtQW9RVVRnMVpWTzVmMDdYYWNTLWozazM4MzFsTjRpeVpkd0Yta3dpRExqNXVGWlZ5cTk1TWZlZ0VuMUxkTkt4b295dDVfVzhpZGVGTEd1bnNDMUxkY2FvWWcxbjE3TzFObHJlRi1wS2xESkk?oc=5",
+   "summary": "Down 45% for the Year, Is Bitcoin a Buy Right Now? The Globe and Mail",
+   "published": 1798457802,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798467673,
+   "id": "7928eba2d3613137",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "656a05235c6b6f6e": {
+   "title": "Is Bitmine Done Buying Ethereum? Holiday Pause or the End of the Bid - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrSmUtN0RBRk4wTFlPQlZLbFRSNW9PNWFSajBlZXJ2THlYWk9ZWVhqODFwaEFDUlM5N2diNjZJSGhyWHJqRExXaVpraWRkTnBtcFlVaXFUMkNtVWVoZ3doamJXM2hGQQ?oc=5",
+   "summary": "Is Bitmine Done Buying Ethereum? Holiday Pause or the End of the Bid BeInCrypto",
+   "published": 1798448686,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798467673,
+   "id": "656a05235c6b6f6e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a59c70793d8dfb4c": {
+   "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPUWUxU0ZQeEIyaU1RcTVMWmVsQklDMWhPY0N1bFdhR2dRRXBlRUxILWNGTGdxZGlzQkRwbXhsMWRIOEFiOUIxQXFpOFRRQWl2cHc2QjQyMThqT1ZjdGtseFJVaWtPSzMyR0RpUWdfTHJYdE9rVFdvbUkyTC1WdjM0cTRfMUNRdHB0Smk3bmMwQjR5dV9mVHc5Z21lSmM1Mk40Ti1XbTdHN3VBWG53bEVzTlBwRzRjOG8wMk5ZSGswNFEzSzdFSWZ4ZnoyRWd4NDZ5LVU2Zmx4TTRRel9uVWRXS0NFQUpOcXRDYlVCUnU1R1k3TzZqOFdCYUFkMHB2ZUZBNTM5Y04tdk9qa0FKYkE3UmpNVWZQV0E5VEVMVHF0QTBtNlFyLUhnRmtaMVhyNFZoRVN2MWZzUFRYbmpJWUN0czdXdF9abm8?oc=5",
+   "summary": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion TradingView",
+   "published": 1798465586,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798467673,
+   "id": "a59c70793d8dfb4c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "15395f47a722533e": {
+   "title": "Scam Sniffer Flags Suspected Ultron Bridge Withdrawals - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5dTZzNnpuYmdCTWxjSUpBSGJWTE1ZTGJ2d1hiSWpVbmtEN0g2TFRlWE5kV1Z4S2doNTFfbkNJeUc4RUx0T3ljUW9oNUQtMFRQWG5ZNW5HM0pxdw?oc=5",
+   "summary": "Scam Sniffer Flags Suspected Ultron Bridge Withdrawals Cryptonews.net",
+   "published": 1798467595,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798467673,
+   "id": "15395f47a722533e",
+   "score": -0.874,
+   "words": [
+    "scam"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "186277298146312c": {
+   "title": "XRP's Wild 2026: Early Rally, US Commodity Status, Then a Slide Below $1 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QZG5vRmZYWUhlRUhLTlRRdE9EMlZWbnBDdzBVVlBVNFVSek1LSVBIN0lEeHRiaHFyblNIWUR3MXZWNHVqWmp3NWpoS0FtN2hNMmw0dlM0YTltREU?oc=5",
+   "summary": "XRP's Wild 2026: Early Rally, US Commodity Status, Then a Slide Below $1 Cryptonews.net",
+   "published": 1798467605,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798467673,
+   "id": "186277298146312c",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3f4bd3cbfa1a2442": {
+   "title": "Nomura agrees to sell full Laser Digital stake to Marex - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11NExjWkpBcDNqTjk0ekVNaC02QWZvaXluaUhWekxfZU0wRXdQNWF1YmdRMy1lMHRsUmd4bUl6OVN1TmhsMndrX2RhbEZKZ2M3OG8ydHU3a3FvbVFmeV9qYkZHX3N5NG1DSU5CUzJiMlpDSzg?oc=5",
+   "summary": "Nomura agrees to sell full Laser Digital stake to Marex The Cryptonomist",
+   "published": 1798466823,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798467673,
+   "id": "3f4bd3cbfa1a2442",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2971104b0f7de9c4": {
+   "title": "7 Things Nvidia Stock Investors Should Look Forward To in 2027 - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTXFGRFQ1X2Y5Y002QnNRNGdNMmJ0dFRQUWdOS1pQcGdLbVZxV3JNZDdJTDBzZU94dFBkTzMwbVprSllaUVBfbWVUZnozNFJSZjJ3RmxsN2lieTNpZjBqcVQ0RndpMVhFR0Nuc1ZKOWtuaTFaaWQ4dHpUTkYtVnVYSGR2WE9jM0UyZWZYRkJ6ck1kdw?oc=5",
+   "summary": "7 Things Nvidia Stock Investors Should Look Forward To in 2027 Nasdaq",
+   "published": 1798466820,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798467673,
+   "id": "2971104b0f7de9c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2f9dc9ee03fb5824": {
+   "title": "Here is What to Know Beyond Why NVIDIA Corporation (NVDA) is a Trending Stock - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOWVHdEVRV1dIeGg2T09vejkyY1VsdTRxTVdHMmV4M3RXdDFnMTd3X3BLb1NaMmhzRlJ4bnFqNVpmbUlHbnkyVExfUS1QTDk5WTRabEdJeGhpUUVFc3ZfMkJDTXI5NU9LV3U5Ym8xLUhfWDVTdzlSckxGaW9YNUo0Nk1ERzR5dDllcU90OWVNWXVHWDZJYmxsVGlFSXBDUURS?oc=5",
+   "summary": "Here is What to Know Beyond Why NVIDIA Corporation (NVDA) is a Trending Stock Yahoo Finance",
+   "published": 1798462810,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798467673,
+   "id": "2f9dc9ee03fb5824",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee58a17e56a187c1": {
+   "title": "Nvidia slides as Trump clears way for China chip curbs; rare earth stocks rally - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOTVkZU56WFgtcndwc0x1a1ZEc0NaNXA1OGJweEk0cnh1Y194YWQ1cXdfOWNFQzlrX3FRRVdNcU5PMG1qSDB5cl8xVENDb29JS3pCekF1cExPSDdmWkVLSDFLNGp0RUVGeGsweGhhamRjbUFTdXBzWXByLVpRYmhqMlBtaUpRR2doSVQ5dWN1aEdYZnplZERCamRERkxYdkpDUzNDZ1hnZTM?oc=5",
+   "summary": "Nvidia slides as Trump clears way for China chip curbs; rare earth stocks rally PrimeXBT",
+   "published": 1798466589,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798467673,
+   "id": "ee58a17e56a187c1",
+   "score": 0.422,
+   "words": [
+    "rally",
+    "slides"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1f996cb9ba78af7": {
+   "title": "Michael Burry Sees Broadcom Winning From a Weaker Nvidia - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUXVaZ095dFRIalJlT28zQWNtQk1UaTU2Y1FYUWZ2T0x3NVpvSHpzSGhGbmhsQnlHc2RvYVZiRnZfUnhicmJ0M3dNSkpVQlYxQlRybmVQMWZDd1VfaUhLRW9SdjFmQWFrTWZGNl81Y3ZOM3BpSTJWdl9wM0RCdDVlUjRHaHJZSkNEbHJHcE5DUFNfcmNIU19uN04wT1FwRzYxdW5zbHE4R3M1NUQ4TkpJR0tBbmJhSGc?oc=5",
+   "summary": "Michael Burry Sees Broadcom Winning From a Weaker Nvidia TradingView",
+   "published": 1798463921,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798467673,
+   "id": "e1f996cb9ba78af7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
