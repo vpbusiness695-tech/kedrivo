@@ -1,118 +1,6 @@
 {
- "next_id": 408,
+ "next_id": 409,
  "items": {
-  "201": {
-   "coin": "DOGE",
-   "direction": "long",
-   "quality": 69,
-   "components": {
-    "shoda zpráv a trendu": 13.0,
-    "síla sentimentu": 20.9,
-    "RSI": 10.0,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 10.0,
-    "volatilita": 10.0
-   },
-   "why": "síla sentimentu 21, shoda zpráv a trendu 13",
-   "entry": 0.04823118,
-   "sl": 0.04778372822864161,
-   "tp1": 0.048902357657037585,
-   "tp2": 0.049126083542716775,
-   "tp": 0.049126083542716775,
-   "sl_dist": 0.00044745177135838994,
-   "qty": 37503.239470541135,
-   "notional": 1808.8254934867741,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
-   "rr": 2.0,
-   "size_factor": 1.0,
-   "reasons": [
-    "sentiment DOGE +0,36 (7 zpráv za 24 h)",
-    "trend: cena 0,0482 $ nad 50h průměrem 0,0482 $ (+0,14 %)",
-    "RSI 14: 56",
-    "ATR 14 h: 0,0003 $ (0,62 %)",
-    "riziko trhu: 🟢 Nízké (34/100)"
-   ],
-   "reason_short": "„XRP, Monero and Dogecoin rebound but three headwinds weigh on gains - 디지털투데이“; sentiment DOGE +0,36 (7 zpráv za 24 h); trend: cena 0,0482 $ nad 50h průměrem 0,0482 $; RSI 14: 56",
-   "news": [
-    {
-     "title": "XRP, Monero and Dogecoin rebound but three headwinds weigh on gains - 디지털투데이",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXowbWVfVUZ0UEFTSGctQkRvMFlyRGk4ZnoxNDZkd29iQm5TcEdqTG9yYkRtTnNKMFYwQmgzU29xUkVjRHdaamNuNmNSWlNNeVpPc1U5bWtOeWQ5ckhTRGhnRnUzclZJRTh4V3o5dWlISVlNc3JYVmFud3lXQk9DOU14dG1xN1VzOGNsOFkwUWgzeUk?oc=5",
-     "source": "Google News: dogecoin",
-     "score": 0.874,
-     "count": 1
-    },
-    {
-     "title": "Dogecoin’s Historical Bullish Pattern Returns as Analyst Highlights 2027 - Kriptofoni",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa3NRenZKZHljNWFiV1poVGM5d21TdWZSRVZ2VzBoZmw5MzY1WURMMmxpcDVwSlA0d3hBVE9PMk5HNF9vbW1MUFdzaUtGeHVpWVBTQk1WeW1pckRfZkFleXk5TG9OSU9GbS1qTVNVb0dFTjhuOE5MQWg1eWozaHZWd09B?oc=5",
-     "source": "Google News: dogecoin",
-     "score": 0.716,
-     "count": 1
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,0478 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,0482 $.",
-   "ts": 1797220258,
-   "valid_until": 1797227458,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 0.0481633416,
-   "rsi": 55.70142885563719,
-   "signal_type": "zpravy",
-   "atr": 0.0002983011809055933,
-   "base_risk_usd": 38.603,
-   "normal_risk_usd": 38.603,
-   "market_factor": 1.0,
-   "quality_factor": 0.5,
-   "sizing": {
-    "factor": 0.5,
-    "phase": "A",
-    "bucket": "60–69",
-    "n": 13,
-    "winrate": 38.5,
-    "winrate_low": 20.2,
-    "kelly": null,
-    "why": "zatím neověřeno – 13/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: dogecoin",
-   "news_title": "XRP, Monero and Dogecoin rebound but three headwinds weigh on gains - 디지털투데이",
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.8 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 0.5,
-    "notes": [],
-    "risk_after_pct": 1.0,
-    "risk_limit_pct": 4.0,
-    "notional_after": 1808.83
-   },
-   "id": "201",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [],
-   "checked_ts": 1797220258,
-   "invalid_reason": "cena je pod 50h průměrem, skóre kvality 56 < 60",
-   "closed_ts": 1797220889,
-   "tracked": true,
-   "trade_id": 190
-  },
   "202": {
    "coin": "LTC",
    "direction": "long",
@@ -23615,6 +23503,114 @@
    "closed_ts": 1798425675,
    "tracked": true,
    "trade_id": 399
+  },
+  "408": {
+   "coin": "DOGE",
+   "direction": "short",
+   "quality": 78,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 21.9,
+    "RSI": 1.3,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 22",
+   "entry": 0.04775351,
+   "sl": 0.04824379488479046,
+   "tp1": 0.0470180826728143,
+   "tp2": 0.046772940230419065,
+   "tp": 0.046772940230419065,
+   "sl_dist": 0.0004902848847904663,
+   "qty": 69245.1610613445,
+   "notional": 3306.699491194525,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment DOGE −0,38 (6 zpráv za 24 h)",
+    "trend: cena 0,0478 $ pod 50h průměrem 0,0485 $ (−1,63 %)",
+    "RSI 14: 30",
+    "ATR 14 h: 0,0003 $ (0,68 %)",
+    "riziko trhu: 🟢 Nízké (27/100)"
+   ],
+   "reason_short": "„Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net“; sentiment DOGE −0,38 (6 zpráv za 24 h); trend: cena 0,0478 $ pod 50h průměrem 0,0485 $; RSI 14: 30",
+   "news": [
+    {
+     "title": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00ZUVwOU5KbjJRY3k4NUN5WlhOQ2JTSnpsaDVnYUVlamxkeVlGUF9ySThGZ1R5VjZOU3dQTF93V21acjUwcEZhb0taMXppU0R4N3Y1eWs5TkF4QQ?oc=5",
+     "source": "Google News: dogecoin",
+     "score": -0.981,
+     "count": 1
+    },
+    {
+     "title": "Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC - Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0VMenJIeEZVd1lzNkw2U2dRTTQwelc5TG5iTE13alRQRmZzdmNwc3dRWllUNUhRSm10M1hFTjl4ZnJhTWNXbFdYYWRFZDhIZ0JiQWduV1AxRmJYdVlLNVFjOVFrZUFDdkdmMWxrN2QtT0NncTNnRkJ1T243cktEbzE4aHoxdXV5Wlp6M3NxVDJDaTB5akJYS2ZVbzE1ZHZxX0hMeXFIMkhfcHl6?oc=5",
+     "source": "Google News: bitcoin",
+     "score": -0.678,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0482 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0485 $.",
+   "ts": 1798429874,
+   "valid_until": 1798437074,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.0485467082,
+   "rsi": 30.08276707067506,
+   "signal_type": "zpravy",
+   "atr": 0.0003268565898603108,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 57,
+    "winrate": 40.4,
+    "winrate_low": 30.3,
+    "kelly": -0.3024,
+    "why": "pásmo vráceno do fáze A (ztrátové 837× po sobě)",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.2",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.0 ATR"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3306.7
+   },
+   "id": "408",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798429874
   }
  }
 }
