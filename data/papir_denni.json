@@ -16,15 +16,15 @@
    "risk_usd": 11.26,
    "notional": 144.33,
    "entry_ts": 1798156918,
-   "checked": 1798488671,
+   "checked": 1798489273,
    "reason": "sentiment; sentiment BNB +0,00 (0 zpráv za 24 h); trend: cena 463,96 $ pod 50h průměrem 534,30 $; RSI 14: 45",
    "quality": 100,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.9,
-   "last_price": 460.18,
+   "unrealized": 0.75,
+   "last_price": 460.65,
    "sign": -1,
    "kind": "papir_denni",
    "signal_type": "graf",
@@ -2352,6 +2352,10 @@
   [
    1798485073,
    2063.3
+  ],
+  [
+   1798489273,
+   2063.15
   ]
  ],
  "next_id": 8,
