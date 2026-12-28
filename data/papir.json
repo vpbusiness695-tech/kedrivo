@@ -16,15 +16,15 @@
    "risk_usd": 19.02,
    "notional": 1687.79,
    "entry_ts": 1798425103,
-   "checked": 1798436461,
+   "checked": 1798437070,
    "reason": "„Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net“; sentiment DOGE −0,38 (6 zpráv za 24 h); trend: cena 0,0478 $ pod 50h průměrem 0,0486 $; RSI 14: 30",
    "quality": 78,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.61,
-   "last_price": 0.04755,
+   "unrealized": 2.72,
+   "last_price": 0.04766,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -10386,14 +10386,14 @@
   ],
   [
    1798434668,
-   2016.59
+   2012.7
   ]
  ],
  "next_id": 130,
  "streak_reset": 1798330500,
  "pause_until": 1798416900,
  "equity_last": [
-  1798436461,
-  2016.59
+  1798437070,
+  2012.7
  ]
 }
