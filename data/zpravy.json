@@ -3376,25 +3376,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "765925912b3a8fab": {
-   "title": "Convert 0.01 DOGE (Dogecoin) to EUR (EUR) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5VDBDUm9xUDQ3T1lWMjBUVjY4Z1BkRGNIV1d0eXVDckxwd3AyeFc1NnNQS0pHenk2WXljTE5vMGRlRmNOTFA2NDhacEhPVjBoczgyT0I4WHlMbWgzSnlz?oc=5",
-   "summary": "Convert 0.01 DOGE (Dogecoin) to EUR (EUR) Bybit",
-   "published": 1798256100,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798279864,
-   "id": "765925912b3a8fab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0399b22bf2ab6adf": {
    "title": "$604K in Coinbase Attacker-Linked USDC Sent to Bybit; Teams Work to Freeze Funds - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV0ZEVlNKZnp5QnZ6NU1wVFJ6RXpKXzB4YXRwTndld3RlNlJZNE45SnhFZjZ5NDIzODJOVUw2RmlJc3ItXzFfZTF3MDJXSDF1c3hKNTljTjFzbUo4NTZ2ejlLRTRUWlYyaExaMW1YSDhVRlZWRG5fV1U5bHZmRHZGQzBXbC1aZFlpeUdjQlI3NzVLQ2s1dUxtUFhiZlZDc1VBZjQ0c1psZE0tVGRwaXVRd1hGUjJmQXpi?oc=5",
@@ -26629,7 +26610,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0dd004dc2a60c276": {
    "title": "Convert 0.001 DOGE (Dogecoin) to PHP (Philippine Peso) - Bybit",
@@ -35052,7 +35033,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8dfcaf521641e4a1": {
    "title": "Understand how emerging technologies like AI and quantum computing could impact Bitcoin’s cryptographic security, what retail investors should know about these risks, and how the global crypto ecosystem is preparing for the future, with insights from Pratyush Shah, Head of Investments, BlackLane Cap",
@@ -37380,7 +37361,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "15b21abc0357edb3": {
    "title": "What Would Happen to XRP If Ripple Processed $1 Trillion in Payments? - CryptoRank",
@@ -38274,7 +38255,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "cbcec3b05061de37": {
    "title": "MercadoLibre Tokenized bStocks Price Today | Live MELIB to USD Price, Chart & Market Data - Binance",
@@ -38291,7 +38272,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "010ad16552297475": {
    "title": "STONK (stonkfun.xyz) Price Today | Live STONK Price, Chart & Market Data - Binance",
@@ -40097,7 +40078,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5235f9c2d39cb64d": {
    "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com Canada",
@@ -41104,7 +41085,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2e987a5e6d1f9453": {
    "title": "Ethereum price on 27 Dec at 9:30 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -41180,7 +41161,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "49216fe61c105175": {
    "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com India",
@@ -41658,6 +41639,118 @@
    "words": [
     "war"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29fa278b605824f4": {
+   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+   "published": 1798428504,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798429278,
+   "id": "29fa278b605824f4",
+   "score": 0.291,
+   "words": [
+    "loses",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a7e8522779056806": {
+   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaERnZW9HSVZXNV9EUE5yVDJKX1Bta0x1bFJuTVl1VEdTWUZSUVhuMTBxVEhzQTduWDlsT1RNX0hHRjh1X3l1blhtUGlEMHp5MXhuTzNPQV9DWWw3UkYtNmVLREhSRXY4V2cyMTRadkJqbWtiMzcxZ1QwZy1sNldkLV9aWUFJV0pZbUt2OVc3UnlHNTNjM0Nxblg4Ri1UTUt0OXk0ZkpIa01NRTc3VHVHd0ttNXdONXBxM3NRbkZjZmw?oc=5",
+   "summary": "Bitcoin slips to $48.5K as Christmas rally loses steam again TradingView",
+   "published": 1798428480,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798429278,
+   "id": "a7e8522779056806",
+   "score": 0.422,
+   "words": [
+    "loses",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dd7cbdbc9988de67": {
+   "title": "79 jurisdictions commit to sharing crypto tax data, with first exchanges scheduled for 2027 - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wNHkzdjNOOHltbGlWandVNE5GVlFYbGg4OWV3QjNmWmJiQmJNRUR6QnlUZHZtREhCZ1RJZnJtMW1lSFl1ZnN4WXRBelFpenZQMG5WRkZVLS1CMXJ0MHJOZG8xSTk0VHlmTTR6MHRlWVlVX0k3QW9CR2ZQSEp6QQ?oc=5",
+   "summary": "79 jurisdictions commit to sharing crypto tax data, with first exchanges scheduled for 2027 Crypto Briefing",
+   "published": 1798372442,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798429278,
+   "id": "dd7cbdbc9988de67",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a371fd411f5bad21": {
+   "title": "Trump says US should have world’s lowest interest rate, brands Fed country’s ‘most dangerous enemy’ - Malay Mail",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdVJWcld4dTh6V1RaNUpxMmgxSnFUUmRmWlpOTnROaTVfTDg3REJLbkhfeEZuLXJUdE9JdEVhSEZUTzktaVF4R1JvaDliZy1BQ2NqTmxmQ293Q3JkTmpka0pWUUswR3dvSE41VnFJaWZwamU3LVlTOVdRSHpGTWp3SnJ3OVhyOEVSckxDSndsbWg4NjB6WHVzYUo5cXlueVJ4LU1ZbVhOWFBkaTNuc2owdk00RlQ0eUROR2dYTk5GaktVZGppUFFDX3V3a2toNzlNdXFLVC14OWRvajhVMlkwTFFlY9IB6AFBVV95cUxOdGtFWENPdEJoSlpiMWo0R09vQ3JPcDdoY3lLbE5VV3NXUU0yM0RMU0JTTzlVbnNOTzJ4OU5tVEhHTlNwNEc4R2UyTmg5Y1pHTmJneGVlNTFPOE96WldPQUlzTVNmUGRiOHN2YW1hejRTYWJJbWdnUVNndVl3XzctVHlnQjlzQ0huMTgtRkRDSVZQRzdIU3pBdXBZMGd3VkFaakVua1RUOWdPMU95bkJIMlF6aWlIXzEtUmg1dVdIc1R2UzBXVTYwaW5kQW5FODRneFRLemNkNkhMYTdIOGZYR1Vwcm51NkFu?oc=5",
+   "summary": "Trump says US should have world’s lowest interest rate, brands Fed country’s ‘most dangerous enemy’ Malay Mail",
+   "published": 1798421264,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798429278,
+   "id": "a371fd411f5bad21",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "730359bc1cb5593f": {
+   "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVGdBMDNNN09EWmdnMFRFZVM2Ty05QVc3ejZsbzdzTkdTNnA2NHlOakRLTmpRYjdQNVo5RXd4YlN6aVFYaFZqOG5KTVREUGowZWhfTzJyV0hJMXFiNGdtZGE1SzFPcDBEVWZzQzZKZGRuOU5oeHQtUDd2N1NNc1pENmhDUTJ1YmZtbXc3UC1rMGM4clZ50gFWQVVfeXFMTzZVTVB3LXlWSUY0SGhEdml5Z3lPR0k3RzZkOUY4OS1PUEdvczA5RXh1WldoVUR0cGR4RkpOeFBnNDJodFhyVktuSHRrUHFKa3pxUmgyaUE?oc=5",
+   "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh Business Recorder",
+   "published": 1798428615,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798429278,
+   "id": "730359bc1cb5593f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c9e7a5d294ff9998": {
+   "title": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears - BW Businessworld",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2ZjVGpITlltbHk4RjFVOWtmaHZwRldZbGp2N3FmdjFQbGdMVGdOUDJJWW5meXNldEpSellGN3hhSi1KOUhNTXNobm9oaE5MRFFuSkFNWG92eHhxZnBfRFUyYmN3Rmc4UEtsVWJ4YzFaNE8yeV9lU21aaElIdE9ob25aY0tBbjNBQ3NzazlRdHh0UG9iWGg2RkVmSzZWb09kWEVJYTBBaEc?oc=5",
+   "summary": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears BW Businessworld",
+   "published": 1798404944,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798429278,
+   "id": "c9e7a5d294ff9998",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
