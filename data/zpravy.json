@@ -1,22 +1,5 @@
 {
  "articles": {
-  "d092c71cc96fad03": {
-   "title": "Bank of Ghana says crypto licensing will be a 2027 priority - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QR29pdDJ2VU4tZ1UzWVpxUjRFcV9sb0V1RE1PY1FKcW00UkIyZjAtNl92VmlieVNtUTlhbnEzZ0FISThYSEpjZG8zclBwNGw3ZU5TaTZtb0Rhek1NdDZQdzNvckJORzBEY3ctS0xBc3g?oc=5",
-   "summary": "Bank of Ghana says crypto licensing will be a 2027 priority Crypto Briefing",
-   "published": 1798328130,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798328471,
-   "id": "d092c71cc96fad03",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b81ae21652ba4b25": {
    "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaHpCTDlEOWlOVkJqbW9jTzE1SkJIdDNWWm9YWEE1N1BULWQ2MjBkamVuSkFad1g2NkVwQmJONnI5c01wZDE5V2JnajFhUGxhV1NLNHFDQXRJLW5ST3RaVWI0RmdnR1M3OWR6Ym0yY3lXd2tmQU42T3ZndmJPR25WTm00M1Y5RGd6c3NmSG1FbGJzN1F2RHFQQkJjSjIxX1c4VUVNWGh1MnNWRFhBNkRuS01NblhfbDE3MFZmYUZJOUswMXpmTXZtTkhtNVlSa1pYVTR2bVQxNFFCdw?oc=5",
@@ -24463,7 +24446,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b11a448bee687a06": {
    "title": "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade - Yahoo Finance",
@@ -25420,7 +25403,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b4139f621ec225d6": {
    "title": "LOOKSMAX Market Cap Briefly Tops $1.49 Million on Solana - TradingView",
@@ -26684,7 +26667,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e7798518e66c4374": {
    "title": "Bitcoin Gives Back Christmas Gains -- Market Talk - Moomoo",
@@ -26841,7 +26824,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0b4b96a79ba7446e": {
    "title": "Coinbase’s ‘small’ $80 million Christmas hack tops an entire quarter’s profits - CoinDesk",
@@ -48904,7 +48887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3e124c249d9b5061": {
    "title": "Bitcoin extortion payments near $100M as ZachXBT names alleged hacker HZ - Crypto News",
@@ -49959,6 +49942,27 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
+  },
+  "219e038a8f050e6d": {
+   "title": "Ethereum L2 HPP to shut down its mainnet and move to Base - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uX0l3MF9Bcjd1cllRMjlZZzdid0k4QmxlWUk3bHVPbFlvNVpjLW5yaklLVHB3YzNHOEJwYnpIVlFlNHVDakgxODBOdE1CeUNPcnVyUi1ZM2E0dw?oc=5",
+   "summary": "Ethereum L2 HPP to shut down its mainnet and move to Base Cryptonews.net",
+   "published": 1798500250,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798501268,
+   "id": "219e038a8f050e6d",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
