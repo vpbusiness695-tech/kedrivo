@@ -1,237 +1,6 @@
 {
  "next_id": 407,
  "items": {
-  "192": {
-   "coin": "BNB",
-   "direction": "short",
-   "quality": 69,
-   "components": {
-    "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 10.7,
-    "RSI": 8.0,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 5.0,
-    "volatilita": 10.0
-   },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 11",
-   "entry": 448.32,
-   "sl": 450.9316123886323,
-   "tp1": 444.4025814170515,
-   "tp2": 443.0967752227354,
-   "tp": 443.0967752227354,
-   "sl_dist": 2.6116123886323033,
-   "qty": 2.977626173575375,
-   "notional": 1334.929366137312,
-   "risk_usd": 9.65075,
-   "profit_tp1": 7.2380625,
-   "profit_full": 16.8888125,
-   "rr": 2.0,
-   "size_factor": 0.5,
-   "reasons": [
-    "sentiment BNB −0,31 (3 zpráv za 24 h)",
-    "trend: cena 448,32 $ pod 50h průměrem 451,55 $ (−0,71 %)",
-    "RSI 14: 36",
-    "ATR 14 h: 1,741 $ (0,39 %)",
-    "riziko trhu: 🟡 Střední (35/100)"
-   ],
-   "reason_short": "„Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com“; sentiment BNB −0,31 (3 zpráv za 24 h); trend: cena 448,32 $ pod 50h průměrem 451,55 $; RSI 14: 36",
-   "news": [
-    {
-     "title": "Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoQVM3SUVKUTY3dHN0ZndhUlRfQWVIYUl2QlIwWVE5NFhfZmdZS0hOSlZHaVhfSDUtTlM2WFZLSzRrZUR0RFJrQ2F2QVctMFd3N0k5RnhuakVKdw?oc=5",
-     "source": "Google News: BNB",
-     "score": -0.422,
-     "count": 1
-    },
-    {
-     "title": "1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95TnlWWlFRdTZQRDAxMF9pczdMN1dUY2dwdzg2TWxfRzY4OWRzUzZZYjhsRXFCc3cxVHFDM19Ed0FkdGlTSVNWZGNqLW9yWDBnbHMtWFh1NTFncWhQMTRiOHZSeFd1NDc1MFZsVXRha1IzU2M?oc=5",
-     "source": "Google News: BNB",
-     "score": -0.202,
-     "count": 4
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 450,93 $ nebo se hodinová svíčka uzavře nad 50h průměrem 451,55 $.",
-   "ts": 1797213066,
-   "valid_until": 1797220266,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 451.5464,
-   "rsi": 36.16806775206055,
-   "signal_type": "zpravy",
-   "atr": 1.741074925754869,
-   "base_risk_usd": 19.3015,
-   "normal_risk_usd": 38.603,
-   "market_factor": 0.5,
-   "quality_factor": 0.5,
-   "sizing": {
-    "factor": 0.5,
-    "phase": "A",
-    "bucket": "60–69",
-    "n": 13,
-    "winrate": 38.5,
-    "winrate_low": 20.2,
-    "kelly": null,
-    "why": "zatím neověřeno – 13/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: BNB",
-   "news_title": "Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com",
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.2 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 0.25,
-    "notes": [],
-    "risk_after_pct": 0.5,
-    "risk_limit_pct": 4.0,
-    "notional_after": 1334.93
-   },
-   "id": "192",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [
-    3524
-   ],
-   "checked_ts": 1797213066,
-   "text": "🎯 <b>Nový návrh: BNB SHORT 📉</b> · skóre <b>69</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 11\n\nVstup: <b>448,32 $</b>\nStop-loss: <b>450,93 $</b> (1,5 × ATR)\nCíl 1: <b>444,40 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>443,10 $</b> (2R)\nVelikost: <b>25 % (skóre 60–69, zatím neověřeno – 13/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 2,97763 BNB ≈ 1 334,93 $\nRiziko: <b>9,65 $</b> · zisk při cíli 1: 7,24 $ · při cíli 2 celkem: <b>16,89 $</b>\nCelkové riziko po vstupu: <b>0,5 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoQVM3SUVKUTY3dHN0ZndhUlRfQWVIYUl2QlIwWVE5NFhfZmdZS0hOSlZHaVhfSDUtTlM2WFZLSzRrZUR0RFJrQ2F2QVctMFd3N0k5RnhuakVKdw?oc=5\">Binance Coin (BNB) Trades Below $450 as 24-Hour Loss Remains Below 1% - www.tokenpost.com</a> (Google News: BNB, −0,42)\n📰 <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE95TnlWWlFRdTZQRDAxMF9pczdMN1dUY2dwdzg2TWxfRzY4OWRzUzZZYjhsRXFCc3cxVHFDM19Ed0FkdGlTSVNWZGNqLW9yWDBnbHMtWFh1NTFncWhQMTRiOHZSeFd1NDc1MFZsVXRha1IzU2M?oc=5\">1 QPANIC to BNB - Quantum Panic to Binance Coin Live Exchange Rate - Bleap</a> (Google News: BNB, −0,20, 4× zdroje)\n• sentiment BNB −0,31 (3 zpráv za 24 h)\n• trend: cena 448,32 $ pod 50h průměrem 451,55 $ (−0,71 %)\n• RSI 14: 36\n• ATR 14 h: 1,741 $ (0,39 %)\n• riziko trhu: 🟡 Střední (35/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 450,93 $ nebo se hodinová svíčka uzavře nad 50h průměrem 451,55 $.\n⏳ Platí do 04:51 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 39×, úspěšnost 44 %, průměr +0,07R\n🥈 Druhý nejlepší: BTC short se skóre 71\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "invalid_reason": "RSI 29 je přeprodané",
-   "closed_ts": 1797213692,
-   "tracked": true,
-   "trade_id": 184
-  },
-  "193": {
-   "coin": "LINK",
-   "direction": "short",
-   "quality": 63,
-   "components": {
-    "shoda zpráv a trendu": 22.7,
-    "síla sentimentu": 10.3,
-    "RSI": 10.0,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 5.0,
-    "volatilita": 10.0
-   },
-   "why": "shoda zpráv a trendu 23, síla sentimentu 10",
-   "entry": 7.19,
-   "sl": 7.243805347812151,
-   "tp1": 7.109291978281775,
-   "tp2": 7.0823893043757,
-   "tp": 7.0823893043757,
-   "sl_dist": 0.05380534781215028,
-   "qty": 151.0076554947362,
-   "notional": 1085.7450430071535,
-   "risk_usd": 9.65075,
-   "profit_tp1": 7.2380625,
-   "profit_full": 16.8888125,
-   "rr": 2.0,
-   "size_factor": 0.5,
-   "reasons": [
-    "sentiment LINK −0,44 (2 zpráv za 24 h)",
-    "trend: cena 7,190 $ pod 50h průměrem 7,224 $ (−0,47 %)",
-    "RSI 14: 42",
-    "ATR 14 h: 0,0359 $ (0,50 %)",
-    "riziko trhu: 🟡 Střední (36/100)"
-   ],
-   "reason_short": "„Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls“; sentiment LINK −0,44 (2 zpráv za 24 h); trend: cena 7,190 $ pod 50h průměrem 7,224 $; RSI 14: 42",
-   "news": [
-    {
-     "title": "Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls - CryptoDaily",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVV4djNZQTkxa1ZWRUJaMk1NcVJSNW9iWUNaU1lPRmVPVW9FYUtxNUIxRVRjamFDcFp1SUJiYm9KYnppMWRZaTlVdFJnbC1Ib2FDMGtvUmx1TGYzMGxjTVFTQnM2a2kxNzl3aWpxTl9IdV9HTW5BU1JNNU9GYXI2dV9IMVJmMTFnQ0UwNk5hZ3JfTmtRbHZRNUw0VHRlaFZQdmFGZnNfMXhKclJKMUFkRDRBUEYtY3RscUVoSmZwNA?oc=5",
-     "source": "Google News: chainlink",
-     "score": -0.537,
-     "count": 1
-    },
-    {
-     "title": "Chainlink traded at $7.25, down 0.26% in 24 hou... - Pluang",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNME5MSXVlazBTeWY0S2lIZVVvUVJmV2hjemc3TktSR0lEMnBrVXFfeFpkYl9MZlRnNkttYTc0cWZsWkRxNEVUbGN3Y3lfSHhFNDRXSERISGNjUW5JZ0FRc2tQVUdQcmJ1Z0g4VFZQZ2MwXy1DQTdadUltOHd6SDctREhHQ3RIV2dvT3FxOEZrRnJneXFj?oc=5",
-     "source": "Google News: chainlink",
-     "score": -0.221,
-     "count": 1
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 7,244 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,224 $.",
-   "ts": 1797213066,
-   "valid_until": 1797221459,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 7.224225000000001,
-   "rsi": 42.12562476244081,
-   "signal_type": "zpravy",
-   "atr": 0.03587023187476685,
-   "base_risk_usd": 19.3015,
-   "normal_risk_usd": 38.603,
-   "market_factor": 0.5,
-   "quality_factor": 0.5,
-   "sizing": {
-    "factor": 0.5,
-    "phase": "A",
-    "bucket": "60–69",
-    "n": 13,
-    "winrate": 38.5,
-    "winrate_low": 20.2,
-    "kelly": null,
-    "why": "zatím neověřeno – 13/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: chainlink",
-   "news_title": "Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls - CryptoDaily",
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.2 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 0.25,
-    "notes": [],
-    "risk_after_pct": 0.5,
-    "risk_limit_pct": 4.0,
-    "notional_after": 1085.75
-   },
-   "id": "193",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [
-    3528
-   ],
-   "checked_ts": 1797214259,
-   "updated_ts": 1797214259,
-   "text": "🎯 <b>Nový návrh: LINK SHORT 📉</b> · skóre <b>70</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>7,170 $</b>\nStop-loss: <b>7,223 $</b> (1,5 × ATR)\nCíl 1: <b>7,091 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>7,065 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 29/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 307,73229 LINK ≈ 2 206,44 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVV4djNZQTkxa1ZWRUJaMk1NcVJSNW9iWUNaU1lPRmVPVW9FYUtxNUIxRVRjamFDcFp1SUJiYm9KYnppMWRZaTlVdFJnbC1Ib2FDMGtvUmx1TGYzMGxjTVFTQnM2a2kxNzl3aWpxTl9IdV9HTW5BU1JNNU9GYXI2dV9IMVJmMTFnQ0UwNk5hZ3JfTmtRbHZRNUw0VHRlaFZQdmFGZnNfMXhKclJKMUFkRDRBUEYtY3RscUVoSmZwNA?oc=5\">Chainlink Price Prediction: 2 Key Levels Could Decide LINK's Next Move as CCIP Value Falls - CryptoDaily</a> (Google News: chainlink, −0,54)\n📰 <a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNME5MSXVlazBTeWY0S2lIZVVvUVJmV2hjemc3TktSR0lEMnBrVXFfeFpkYl9MZlRnNkttYTc0cWZsWkRxNEVUbGN3Y3lfSHhFNDRXSERISGNjUW5JZ0FRc2tQVUdQcmJ1Z0g4VFZQZ2MwXy1DQTdadUltOHd6SDctREhHQ3RIV2dvT3FxOEZrRnJneXFj?oc=5\">Chainlink traded at $7.25, down 0.26% in 24 hou... - Pluang</a> (Google News: chainlink, −0,22)\n• sentiment LINK −0,44 (2 zpráv za 24 h)\n• trend: cena 7,170 $ pod 50h průměrem 7,222 $ (−0,72 %)\n• RSI 14: 39\n• ATR 14 h: 0,0351 $ (0,49 %)\n• riziko trhu: 🟡 Střední (37/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 7,223 $ nebo se hodinová svíčka uzavře nad 50h průměrem 7,222 $.\n⏳ Platí do 05:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 39×, úspěšnost 44 %, průměr +0,07R\n🥈 Druhý nejlepší: BTC short se skóre 66 – RSI 28 je přeprodané\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "invalid_reason": "cena je nad 50h průměrem, skóre kvality 36 < 60, jen 2 zpráv za 24 h (plná váha od 5)",
-   "closed_ts": 1797214852,
-   "tracked": true,
-   "trade_id": 185
-  },
   "194": {
    "coin": "ADA",
    "direction": "long",
@@ -24528,14 +24297,18 @@
     "notional_after": 1899.72
    },
    "id": "406",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     6927
    ],
    "checked_ts": 1798422074,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>49 176 $</b>\nStop-loss: <b>49 567 $</b> (1,5 × ATR)\nCíl 1: <b>48 590 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 394 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 57/50 obchodů)</b>\nPozice: 0,08391 BTC ≈ 4 126,31 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BYm1mdUtQUEpTeDkzWV9kQy04Vk4yeElrZm5ZRjVOVDI4Q1NPUkI2Z0Frck1yN2xBNmExTU1Va0xEZWROU1Iya2x1cmY0MXF5SnRXSw?oc=5\">Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bloomingbit</a> (Google News: bitcoin, −0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb1RWSW42YjRkX3JQcDJLa0xvME1DeVBhM2FidUNLc01iMzZqbTU0VGt1ZzZ3VThGaWlHMDBBVUMzZ1paMWgxQmhiUTZtSTVIVFVTY2doZ2JDREdmRWVhSG9wUUl4UTRMNGszMTZUN1p4amU3WW5SQWNBemp5T3lSRFczQm9DbEpYV2loalVET2dpRlhSMFd5UjNvYVYybldibUpLU2U5dFQwRURkZ0JEQ2tMQXk4Rjl5c1dr?oc=5\">Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun</a> (Google News: ethereum, −0,95, 5× zdroje)\n• sentiment BTC +0,09 (66 zpráv za 24 h)\n• trend: cena 49 176 $ pod 50h průměrem 49 601 $ (−0,86 %)\n• RSI 14: 34\n• ATR 14 h: 260,62 $ (0,53 %)\n• riziko trhu: 🟢 Nízké (27/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 567 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 601 $.\n⏳ Platí do 03:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 27×, úspěšnost 48 %, průměr +0,13R\n🥈 Druhý nejlepší: DOGE short se skóre 93\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1798421490
+   "updated_ts": 1798421490,
+   "invalid_reason": "RSI 30 je přeprodané",
+   "closed_ts": 1798422670,
+   "tracked": true,
+   "trade_id": 398
   }
  }
 }
