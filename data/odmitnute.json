@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3373.26,
    "entry_ts": 1798449677,
-   "checked": 1798494073,
+   "checked": 1798494674,
    "reason": "„Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance fu“; sentiment ADA −0,38 (2 zpráv za 24 h); trend: cena 0,1230 $ pod 50h průměrem 0,1245 $; RSI 14: 43",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "412",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 6.54,
-   "last_price": 0.1227,
+   "unrealized": 12.03,
+   "last_price": 0.1225,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 3457.15,
    "entry_ts": 1798456870,
-   "checked": 1798494073,
+   "checked": 1798494674,
    "reason": "„Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfe“; sentiment DOGE −0,19 (6 zpráv za 24 h); trend: cena 0,0472 $ pod 50h průměrem 0,0480 $; RSI 14: 43",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": "417",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.92,
-   "last_price": 0.04705,
+   "unrealized": 11.25,
+   "last_price": 0.04695,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -28941,14 +28941,14 @@
   ],
   [
    1798493481,
-   -136.12
+   -123.3
   ]
  ],
  "next_id": 415,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798494073,
-  -136.12
+  1798494674,
+  -123.3
  ]
 }
