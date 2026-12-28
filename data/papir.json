@@ -1,6 +1,63 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 128,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 49176,
+   "sl": 49566.937436870045,
+   "sl_initial": 49566.937436870045,
+   "tp1": 48589.59384469494,
+   "tp2": 48394.12512625991,
+   "tp": 48394.12512625991,
+   "qty": 0.08510153750184596,
+   "qty_open": 0.08510153750184596,
+   "risk_usd": 39.15,
+   "notional": 4184.95,
+   "entry_ts": 1798417270,
+   "checked": 1798417270,
+   "reason": "„Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bl“; sentiment BTC +0,09 (66 zpráv za 24 h); trend: cena 49 176 $ pod 50h průměrem 49 601 $; RSI 14: 34",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.93,
+   "last_price": 49176,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bloomingbit",
+   "fees": 2.092477,
+   "slippage": 0.836991,
+   "funding": 0.0,
+   "funding_ts": 1798417270,
+   "trailing": false,
+   "atr": 260.62495791336187,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 39.15
+  }
+ ],
  "closed": [
   {
    "id": 3,
@@ -10246,14 +10303,14 @@
   ],
   [
    1798414869,
-   1957.58
+   1954.65
   ]
  ],
- "next_id": 128,
+ "next_id": 129,
  "streak_reset": 1798330500,
  "pause_until": 1798416900,
  "equity_last": [
-  1798416464,
-  1957.58
+  1798417270,
+  1954.65
  ]
 }
