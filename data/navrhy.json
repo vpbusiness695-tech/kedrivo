@@ -1,346 +1,6 @@
 {
  "next_id": 407,
  "items": {
-  "189": {
-   "coin": "XRP",
-   "direction": "long",
-   "quality": 75,
-   "components": {
-    "shoda zpráv a trendu": 19.4,
-    "síla sentimentu": 20.5,
-    "RSI": 10.0,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 10.0,
-    "volatilita": 10.0
-   },
-   "why": "síla sentimentu 20, shoda zpráv a trendu 19",
-   "entry": 0.788295,
-   "sl": 0.7831174534247701,
-   "tp1": 0.7960613198628448,
-   "tp2": 0.7986500931504597,
-   "tp": 0.7986500931504597,
-   "sl_dist": 0.0051775465752298515,
-   "qty": 6149.387968449709,
-   "notional": 4847.531788589063,
-   "risk_usd": 38.603,
-   "profit_tp1": 28.95225,
-   "profit_full": 67.55525,
-   "rr": 2.0,
-   "size_factor": 1.0,
-   "reasons": [
-    "sentiment XRP +0,35 (18 zpráv za 24 h)",
-    "trend: cena 0,7881 $ nad 50h průměrem 0,7858 $ (+0,29 %)",
-    "RSI 14: 53",
-    "ATR 14 h: 0,0033 $ (0,41 %)",
-    "riziko trhu: 🟢 Nízké (29/100)"
-   ],
-   "reason_short": "„1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap“; sentiment XRP +0,35 (18 zpráv za 24 h); trend: cena 0,7881 $ nad 50h průměrem 0,7858 $; RSI 14: 53",
-   "news": [
-    {
-     "title": "1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fbmUzWk16eDVyTk9UVEZ3T1VNQkJVbUFYQ19aU3VvMFU0OG1FT3NSbmpFdmhmMWRaTjFHMXVHblFYT29YQy1QOEZhZmFpdmt4emtkdjZKY003Tm1OZ0dscERTRmRlbl9mNjhlYUFaYTUzZkpSTG4zbFRFY3JWdw?oc=5",
-     "source": "Google News: XRP",
-     "score": 0.557,
-     "count": 5
-    },
-    {
-     "title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPVnRqVFNzSzZWWDRNdlBNdEVvcTRvM3JPYnN3aG1HTXNEdjBUUGtaUFBkYUVXUGJGUGZQdGZlWF94cWZhbUpyRy1aMWI5bThCZ1M2c0t3TE9ldV9rZ20zVjZDSG5URDd4YkkxQXBpWlhXWUVJcncxS0dLVVJkNVZIb1UwZ3JkQUhGeVMyYkplZVctanF6NFdnNEYwellwSXRDb2s4SjBEQVhXSnFWbEtwTnAtdHBqUnFIb1hDRmZQWjd4Vnd5aDEyRVQzYTZrMEs1YXU3alJScGlyeWdMakkxQVBkb0NxZVlQckRFbUdrTF9qUTJ6ck94bTVyem94RHAyb3k5UTN6NVJBb2pjcGZITkU4bDZucmYxemJETEx1TWM5bkVLTWxQMzBNSFlDTzJvN2p2VUo2QlVNQQ?oc=5",
-     "source": "Google News: XRP",
-     "score": 0.809,
-     "count": 1
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7831 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7855 $.",
-   "ts": 1797208285,
-   "valid_until": 1797217871,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 0.78553632,
-   "rsi": 54.641356588195606,
-   "signal_type": "zpravy",
-   "atr": 0.003451697716819901,
-   "base_risk_usd": 38.603,
-   "normal_risk_usd": 38.603,
-   "market_factor": 1.0,
-   "quality_factor": 1.0,
-   "sizing": {
-    "factor": 1.0,
-    "phase": "A",
-    "bucket": "70–79",
-    "n": 28,
-    "winrate": 35.7,
-    "winrate_low": 22.7,
-    "kelly": null,
-    "why": "zatím neověřeno – 28/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: XRP",
-   "news_title": "1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap",
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.4 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 1.0,
-    "notes": [],
-    "risk_after_pct": 2.0,
-    "risk_limit_pct": 4.0,
-    "notional_after": 5085.46
-   },
-   "id": "189",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [
-    3507
-   ],
-   "checked_ts": 1797210671,
-   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>78</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 18\n\nVstup: <b>0,7909 $</b>\nStop-loss: <b>0,7857 $</b> (1,5 × ATR)\nCíl 1: <b>0,7987 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,8012 $</b> (2R)\nVelikost: <b>50 % (skóre 70–79, zatím neověřeno – 28/50 obchodů; střední riziko trhu ×0,5)</b>\nPozice: 3 072,91833 XRP ≈ 2 430,33 $\nRiziko: <b>19,30 $</b> · zisk při cíli 1: 14,48 $ · při cíli 2 celkem: <b>33,78 $</b>\nCelkové riziko po vstupu: <b>1,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1fbmUzWk16eDVyTk9UVEZ3T1VNQkJVbUFYQ19aU3VvMFU0OG1FT3NSbmpFdmhmMWRaTjFHMXVHblFYT29YQy1QOEZhZmFpdmt4emtkdjZKY003Tm1OZ0dscERTRmRlbl9mNjhlYUFaYTUzZkpSTG4zbFRFY3JWdw?oc=5\">1 SOAR to XRP - Strategic Oil American Reserve to Ripple Live Exchange Rate - Bleap</a> (Google News: XRP, +0,62, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxPVnRqVFNzSzZWWDRNdlBNdEVvcTRvM3JPYnN3aG1HTXNEdjBUUGtaUFBkYUVXUGJGUGZQdGZlWF94cWZhbUpyRy1aMWI5bThCZ1M2c0t3TE9ldV9rZ20zVjZDSG5URDd4YkkxQXBpWlhXWUVJcncxS0dLVVJkNVZIb1UwZ3JkQUhGeVMyYkplZVctanF6NFdnNEYwellwSXRDb2s4SjBEQVhXSnFWbEtwTnAtdHBqUnFIb1hDRmZQWjd4Vnd5aDEyRVQzYTZrMEs1YXU3alJScGlyeWdMakkxQVBkb0NxZVlQckRFbUdrTF9qUTJ6ck94bTVyem94RHAyb3k5UTN6NVJBb2pjcGZITkU4bDZucmYxemJETEx1TWM5bkVLTWxQMzBNSFlDTzJvN2p2VUo2QlVNQQ?oc=5\">Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Ca</a> (Google News: XRP, +0,81)\n• sentiment XRP +0,32 (17 zpráv za 24 h)\n• trend: cena 0,7909 $ nad 50h průměrem 0,7856 $ (+0,67 %)\n• RSI 14: 60\n• ATR 14 h: 0,0035 $ (0,44 %)\n• riziko trhu: 🟡 Střední (36/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7857 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7856 $.\n⏳ Platí do 03:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové long obchody: 18×, úspěšnost 39 %, průměr −0,24R\n🥈 Druhý nejlepší: DOGE long se skóre 74\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1797208870,
-   "invalid_reason": "cena je pod 50h průměrem, skóre kvality 52 < 60",
-   "closed_ts": 1797211251,
-   "tracked": true,
-   "trade_id": 182
-  },
-  "190": {
-   "coin": "DOGE",
-   "direction": "long",
-   "quality": 74,
-   "components": {
-    "shoda zpráv a trendu": 15.4,
-    "síla sentimentu": 28.3,
-    "RSI": 10.0,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 5.0,
-    "volatilita": 10.0
-   },
-   "why": "síla sentimentu 28, shoda zpráv a trendu 15",
-   "entry": 0.04823774,
-   "sl": 0.04785048701398754,
-   "tp1": 0.0488186194790187,
-   "tp2": 0.049012245972024936,
-   "tp": 0.049012245972024936,
-   "sl_dist": 0.0003872529860124666,
-   "qty": 42466.169064111506,
-   "notional": 2048.472022110654,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
-   "rr": 2.0,
-   "size_factor": 0.5,
-   "reasons": [
-    "sentiment DOGE +0,48 (5 zpráv za 24 h)",
-    "trend: cena 0,0482 $ nad 50h průměrem 0,0481 $ (+0,22 %)",
-    "RSI 14: 57",
-    "ATR 14 h: 0,0003 $ (0,54 %)",
-    "riziko trhu: 🟡 Střední (36/100)"
-   ],
-   "reason_short": "„Dogecoin’s Historical Bullish Pattern Returns as Analyst Highlights 2027 - Kriptofoni“; sentiment DOGE +0,48 (5 zpráv za 24 h); trend: cena 0,0482 $ nad 50h průměrem 0,0481 $; RSI 14: 57",
-   "news": [
-    {
-     "title": "Dogecoin’s Historical Bullish Pattern Returns as Analyst Highlights 2027 - Kriptofoni",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa3NRenZKZHljNWFiV1poVGM5d21TdWZSRVZ2VzBoZmw5MzY1WURMMmxpcDVwSlA0d3hBVE9PMk5HNF9vbW1MUFdzaUtGeHVpWVBTQk1WeW1pckRfZkFleXk5TG9OSU9GbS1qTVNVb0dFTjhuOE5MQWg1eWozaHZWd09B?oc=5",
-     "source": "Google News: dogecoin",
-     "score": 0.716,
-     "count": 1
-    },
-    {
-     "title": "XRP, Monero and Dogecoin Attempt Modest Rebounds After Volatility - www.tokenpost.com",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tOG0wNmtsTldxRGcwRDBTN1VWdnBlMXItWkxzVUV3dldOc2hReERNU0RfMXJ5ZG44S3R5UWZ5YmNlYnFRcHY0THQ0ZldqaEVhdWJrNHpRRVdfZw?oc=5",
-     "source": "Google News: dogecoin",
-     "score": 0.635,
-     "count": 1
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,0479 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,0481 $.",
-   "ts": 1797208285,
-   "valid_until": 1797215485,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 0.048133304800000005,
-   "rsi": 56.80846318386801,
-   "signal_type": "zpravy",
-   "atr": 0.0002581686573416444,
-   "base_risk_usd": 19.3015,
-   "normal_risk_usd": 38.603,
-   "market_factor": 0.5,
-   "quality_factor": 1.0,
-   "sizing": {
-    "factor": 1.0,
-    "phase": "A",
-    "bucket": "70–79",
-    "n": 28,
-    "winrate": 35.7,
-    "winrate_low": 22.7,
-    "kelly": null,
-    "why": "zatím neověřeno – 28/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: dogecoin",
-   "news_title": "Dogecoin’s Historical Bullish Pattern Returns as Analyst Highlights 2027 - Kriptofoni",
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.4 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 0.5,
-    "notes": [],
-    "risk_after_pct": 1.0,
-    "risk_limit_pct": 4.0,
-    "notional_after": 2048.47
-   },
-   "id": "190",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [],
-   "checked_ts": 1797208285,
-   "invalid_reason": "cena je pod 50h průměrem",
-   "closed_ts": 1797208870,
-   "tracked": true,
-   "trade_id": 180
-  },
-  "191": {
-   "coin": "ADA",
-   "direction": "long",
-   "quality": 65,
-   "components": {
-    "shoda zpráv a trendu": 14.0,
-    "síla sentimentu": 21.0,
-    "RSI": 10.0,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 5.0,
-    "volatilita": 10.0
-   },
-   "why": "síla sentimentu 21, shoda zpráv a trendu 14",
-   "entry": 0.124373,
-   "sl": 0.1233905382654344,
-   "tp1": 0.1258466926018484,
-   "tp2": 0.1263379234691312,
-   "tp": 0.1263379234691312,
-   "sl_dist": 0.000982461734565593,
-   "qty": 8349.149262040564,
-   "notional": 1038.408741167771,
-   "risk_usd": 9.65075,
-   "profit_tp1": 7.2380625,
-   "profit_full": 16.8888125,
-   "rr": 2.0,
-   "size_factor": 0.5,
-   "reasons": [
-    "sentiment ADA +0,63 (3 zpráv za 24 h)",
-    "trend: cena 0,1244 $ nad 50h průměrem 0,1242 $ (+0,16 %)",
-    "RSI 14: 54",
-    "ATR 14 h: 0,0007 $ (0,53 %)",
-    "riziko trhu: 🟡 Střední (36/100)"
-   ],
-   "reason_short": "„Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers“; sentiment ADA +0,63 (3 zpráv za 24 h); trend: cena 0,1244 $ nad 50h průměrem 0,1242 $; RSI 14: 54",
-   "news": [
-    {
-     "title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPVnRqVFNzSzZWWDRNdlBNdEVvcTRvM3JPYnN3aG1HTXNEdjBUUGtaUFBkYUVXUGJGUGZQdGZlWF94cWZhbUpyRy1aMWI5bThCZ1M2c0t3TE9ldV9rZ20zVjZDSG5URDd4YkkxQXBpWlhXWUVJcncxS0dLVVJkNVZIb1UwZ3JkQUhGeVMyYkplZVctanF6NFdnNEYwellwSXRDb2s4SjBEQVhXSnFWbEtwTnAtdHBqUnFIb1hDRmZQWjd4Vnd5aDEyRVQzYTZrMEs1YXU3alJScGlyeWdMakkxQVBkb0NxZVlQckRFbUdrTF9qUTJ6ck94bTVyem94RHAyb3k5UTN6NVJBb2pjcGZITkU4bDZucmYxemJETEx1TWM5bkVLTWxQMzBNSFlDTzJvN2p2VUo2QlVNQQ?oc=5",
-     "source": "Google News: XRP",
-     "score": 0.809,
-     "count": 1
-    },
-    {
-     "title": "Cardano Price Prediction: ADA Could Rally Nearly 50% if… - CaptainAltcoin",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYmItaWxlcDFrZmRLX2w2Vks0WUt5MzBpTXVVcXRwZDRKQTZGYnJyOUMwODZsV0VJZE9TdlZsU2NuSWhVY2RxaWpRZW56TW9ZTWN3M0lJMnNDR1gwSU5YSkVidXE2aTVma2JlQTlxQVpDUXJBQUU2X3JNNVQ4Z1FyZG5TanVLUEZr?oc=5",
-     "source": "Google News: cardano",
-     "score": 0.782,
-     "count": 1
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1234 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1242 $.",
-   "ts": 1797208285,
-   "valid_until": 1797215485,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 0.1241768,
-   "rsi": 54.15413538526086,
-   "signal_type": "zpravy",
-   "atr": 0.0006549744897103954,
-   "base_risk_usd": 19.3015,
-   "normal_risk_usd": 38.603,
-   "market_factor": 0.5,
-   "quality_factor": 0.5,
-   "sizing": {
-    "factor": 0.5,
-    "phase": "A",
-    "bucket": "60–69",
-    "n": 13,
-    "winrate": 38.5,
-    "winrate_low": 20.2,
-    "kelly": null,
-    "why": "zatím neověřeno – 13/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: XRP",
-   "news_title": "Top Weekly Crypto News: Uphold Introduces XRP-Backed RLUSD Loans, Ripple Names Key Drivers of Institutional Adoption, Cardano Activates ADA Payments on Mainnet - TradingView",
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.4 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 0.25,
-    "notes": [],
-    "risk_after_pct": 0.5,
-    "risk_limit_pct": 4.0,
-    "notional_after": 1038.41
-   },
-   "id": "191",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [],
-   "checked_ts": 1797208285,
-   "invalid_reason": "cena je pod 50h průměrem, skóre kvality 52 < 60, jen 3 zpráv za 24 h (plná váha od 5)",
-   "closed_ts": 1797208870,
-   "tracked": true,
-   "trade_id": 181
-  },
   "192": {
    "coin": "BNB",
    "direction": "short",
@@ -24793,12 +24453,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BTC +0,09 (66 zpráv za 24 h)",
-    "trend: cena 49 167 $ pod 50h průměrem 49 601 $ (−0,87 %)",
+    "trend: cena 49 125 $ pod 50h průměrem 49 599 $ (−0,96 %)",
     "RSI 14: 34",
-    "ATR 14 h: 260,62 $ (0,53 %)",
-    "riziko trhu: 🟢 Nízké (27/100)"
+    "ATR 14 h: 267,40 $ (0,54 %)",
+    "riziko trhu: 🟢 Nízké (25/100)"
    ],
-   "reason_short": "„Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bl“; sentiment BTC +0,09 (66 zpráv za 24 h); trend: cena 49 167 $ pod 50h průměrem 49 601 $; RSI 14: 34",
+   "reason_short": "„Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bl“; sentiment BTC +0,09 (66 zpráv za 24 h); trend: cena 49 125 $ pod 50h průměrem 49 599 $; RSI 14: 34",
    "news": [
     {
      "title": "Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bloomingbit",
@@ -24817,7 +24477,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 49 567 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 601 $.",
    "ts": 1798417270,
-   "valid_until": 1798425080,
+   "valid_until": 1798425668,
    "paper": true,
    "trend_ok": true,
    "sma50": 49600.778,
@@ -24836,7 +24496,7 @@
     "winrate": 40.4,
     "winrate_low": 30.3,
     "kelly": -0.3024,
-    "why": "pásmo vráceno do fáze A (ztrátové 817× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 818× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -24865,7 +24525,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4125.67
+    "notional_after": 4033.49
    },
    "id": "406",
    "status": "novy",
@@ -24873,7 +24533,7 @@
    "messages": [
     6927
    ],
-   "checked_ts": 1798417880,
+   "checked_ts": 1798418468,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>49 176 $</b>\nStop-loss: <b>49 567 $</b> (1,5 × ATR)\nCíl 1: <b>48 590 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>48 394 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 57/50 obchodů)</b>\nPozice: 0,08391 BTC ≈ 4 126,31 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BYm1mdUtQUEpTeDkzWV9kQy04Vk4yeElrZm5ZRjVOVDI4Q1NPUkI2Z0Frck1yN2xBNmExTU1Va0xEZWROU1Iya2x1cmY0MXF5SnRXSw?oc=5\">Bitcoin Needs to Top $50,625 for Major Short Liquidations; $50,000 Alone Isn’t Enough - bloomingbit</a> (Google News: bitcoin, −0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb1RWSW42YjRkX3JQcDJLa0xvME1DeVBhM2FidUNLc01iMzZqbTU0VGt1ZzZ3VThGaWlHMDBBVUMzZ1paMWgxQmhiUTZtSTVIVFVTY2doZ2JDREdmRWVhSG9wUUl4UTRMNGszMTZUN1p4amU3WW5SQWNBemp5T3lSRFczQm9DbEpYV2loalVET2dpRlhSMFd5UjNvYVYybldibUpLU2U5dFQwRURkZ0JEQ2tMQXk4Rjl5c1dr?oc=5\">Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun</a> (Google News: ethereum, −0,95, 5× zdroje)\n• sentiment BTC +0,09 (66 zpráv za 24 h)\n• trend: cena 49 176 $ pod 50h průměrem 49 601 $ (−0,86 %)\n• RSI 14: 34\n• ATR 14 h: 260,62 $ (0,53 %)\n• riziko trhu: 🟢 Nízké (27/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 49 567 $ nebo se hodinová svíčka uzavře nad 50h průměrem 49 601 $.\n⏳ Platí do 03:21 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 27×, úspěšnost 48 %, průměr +0,13R\n🥈 Druhý nejlepší: DOGE short se skóre 93\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
