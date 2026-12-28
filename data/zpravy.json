@@ -23344,7 +23344,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2c479f90a3c55d72": {
    "title": "The Week Ahead: Nvidia's Regulatory Overhang and a Two-Day Data Slate - Longbridge",
@@ -24974,7 +24974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f3f28b69f99cea8d": {
    "title": "XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - Coinpedia",
@@ -29509,7 +29509,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "8a704a300dfafc91": {
    "title": "XRP January 2027 Forecast: Three Catalysts That Could Drive XRP Higher - CryptoRank",
@@ -49809,6 +49809,23 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "b4236a94a5f20eac": {
+   "title": "Zcash faces tighter privacy coin rules worldwide - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYkNsNFNpZmZBTWdtNzNqQms2LS04ZlRFekR2N1A3ckhpSzZlTFNsX294SjlLN0R4NWJMN1pGc2RFQmYzTWZKUi1QNGJobmxGRFVNLTNQcnFrREVZTWEtRUlWRnU1OVRteW5WUGdob1BZbVFRTHl0RTlnVDRhV0xrSGdQYktBeXJM?oc=5",
+   "summary": "Zcash faces tighter privacy coin rules worldwide grafa.com",
+   "published": 1798430585,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798500065,
+   "id": "b4236a94a5f20eac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
