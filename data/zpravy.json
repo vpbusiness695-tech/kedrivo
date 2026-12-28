@@ -1,26 +1,5 @@
 {
  "articles": {
-  "c0137f1325ccfdbd": {
-   "title": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb1VEcGd0N0dVbzF0MU1jMkRYV0lGQzd0aU15TFpVRkREZnB4S1lZOXpwWWdHamRoLXBFek00ZEh6eUptZnl3TmEtYVFxT19Mc3RiM2JpWjQwNl9YNm1uWS1wMG9zZlhVNFFDNl9yT1htSVQzMHlBalo5QkZjS1RDazNjYmE1VzEteXgwVVd0LXpZeV9wQVlzcWVHVFd2aVZ1UGZsRnVSR3BVODJzQlZMUmp5Wjc?oc=5",
-   "summary": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days CryptoPotato",
-   "published": 1798259700,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798260665,
-   "id": "c0137f1325ccfdbd",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "cad71afee5f7d1a1": {
    "title": "SBI Will Let Its JPYSC Yen Stablecoin Move on Ethereum From January 6 - Startup Fortune",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc0RmMDZ0Skx4aXFtb1lPT3R2SVdKQUlIY1k4UHlibGpHYWh0Y29NWTBjUWVnX2M0SFpaRmRNZkY5QjlDMkFvb3VHY2ZtZVVXWVlSV0lIUkYycm4wWWItbFlYTjNPTk5IOEYxejFSRFhuYkhidDZKNzY3N1dXVkFhYlNvMzVuUkg4NkpNNEJIdzZFQmt4d1VtUG5qeTd6QQ?oc=5",
@@ -340,23 +319,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 52
-  },
-  "6b5fc17f77d5f730": {
-   "title": "When Is the zkLink Nova Network Shutdown and What Should Users Do? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kVUVsUEdvOFNYcHVuWUNEYnhVWVpsTVNPQVl4WVdKb1RZMjJLS0dYZzFmaFlEMTdaSDJnWm5OZV9fVlBMWlhDR1A4WGxIQlBVdUxoYWdNQjg1M042SWV4WG0yeHlKNFZrTVRHME00RFpIejdCM1JOZjNOMA?oc=5",
-   "summary": "When Is the zkLink Nova Network Shutdown and What Should Users Do? CoinGabbar",
-   "published": 1798260000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798265478,
-   "id": "6b5fc17f77d5f730",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "db6baedc76ebd23b": {
    "title": "STRATO Token Claim Is Open: Turn Points and CATA Into Coins 1:1 - CoinGabbar",
@@ -4375,25 +4337,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9def1d9017d73dcd": {
-   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-   "summary": "Federal Reserve raises interest rates, citing persistent inflation Mahomet Daily",
-   "published": 1798259523,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798285867,
-   "id": "9def1d9017d73dcd",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -16419,23 +16362,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "699d8e4f1c201fab": {
-   "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - www.stonex.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN21Gb1pldFhHcDFQdi1nZTlraml5dEZBSzlpQzl5RlNPOThfV0pZWllycDVRalpiLTIzTkJlcjhmRVNDTFpfbmdVU3JtMnh4V0VZQ25rM3lDclF2Z0w5dUJ6Y2puRENiMU9uZHl0dU9vVTZZRC00dVlpVlM4eXE0Q1d4S3N5M01YMVRpM3F1X0d2MUh5SHZlTGJ3SWJwdl9JZ2YycTNQUG1mZFE?oc=5",
-   "summary": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? www.stonex.com",
-   "published": 1798260025,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798335083,
-   "id": "699d8e4f1c201fab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bb08a9d7a2e735b7": {
    "title": "Bitcoin green days week of December 21? - Decrypt",
@@ -37247,7 +37173,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "29b2c2e95a14f1ba": {
    "title": "CZ Explains How Bitcoin Can Survive the Quantum and AI Threat - CryptoPotato",
@@ -38225,7 +38151,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a84f35ba83c4feea": {
    "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
@@ -41015,7 +40941,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a7e8522779056806": {
    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again - TradingView",
@@ -41037,7 +40963,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "dd7cbdbc9988de67": {
    "title": "79 jurisdictions commit to sharing crypto tax data, with first exchanges scheduled for 2027 - Crypto Briefing",
@@ -41127,7 +41053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "dacb1033cdd326ad": {
    "title": "Rising Legal Risks to Digital Custodianship Push Bitcoin into the Spotlight - Briefs Finance",
@@ -41444,7 +41370,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c98c5b762e50a607": {
    "title": "Where are Bitcoin, Ethereum and XRP price headed? - FXStreet",
@@ -41713,7 +41639,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d9240c0acd558f42": {
    "title": "U.S. Government Is Both the Largest Bitcoin Holder and the Biggest Wild Card — Sell-Off Fears Are Shaking Prices - BigGo Finance",
@@ -42092,6 +42018,173 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "93df59f772e4b605": {
+   "title": "Bitcoin Under $48,500 as Trump Clears China Chip Curbs - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVZJSXZvT0FvVE9YZU9sb0Z5UUN0ZGJyeTdGT2t5dGlTOGtPd2RnaFE4d0V2UENGTEFBQS1kaTNqMkxKbUVDS1RtVkFUX1JNbVltampyWE9DX0JaWURSX3RZTTdUaU9jaHhRekVacVU1dmFiNzZhRlV2aUNFR1pXanFaaDctRkVRMjJRenZ4REQ3bzlwNFE?oc=5",
+   "summary": "Bitcoin Under $48,500 as Trump Clears China Chip Curbs shattered.io",
+   "published": 1798432433,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798432890,
+   "id": "93df59f772e4b605",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bca403860019498e": {
+   "title": "Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXp4aUxoaFp4RHlyY2pXNHJVeFk5aTh1RmZQMWlXLUFKSzdzYmNlTDQ1bG9ocF8xUUFVZTI4YTk0SWNnTl9TamZ0Qnl3SDhwS3ZoMUtVQ3U1VnFMWFlfQTg3UWVwMm1wSHZvSVF5Sk1zSmZIMXVKSFRJYXY2X04tTEV4dGNoUmFaYnlnbXVVX1o3c3lRZkxya1VsSzd0eXhjX1l0Q29RZw?oc=5",
+   "summary": "Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked Yahoo Finance",
+   "published": 1798430760,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798432890,
+   "id": "bca403860019498e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f35ef7adb714f1bd": {
+   "title": "Bitcoin slips below $50K as Christmas rally loses steam - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93MWFwOHBpVC1XaWQ1X3B3azhkdmlZcXhVeTU0Q1dyMTVnZS1oZHIyWFNRMTNyNTRTT0ZnV1BUbWdhbU5SRmVTV2plRDdJUjZDWFR4cmY4Zw?oc=5",
+   "summary": "Bitcoin slips below $50K as Christmas rally loses steam Cryptonews.net",
+   "published": 1798432464,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798432890,
+   "id": "f35ef7adb714f1bd",
+   "score": 0.422,
+   "words": [
+    "loses",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "424cd7cd70b94e1c": {
+   "title": "MEXC On-Chain Daily Report: Tokenized RWA Market Surpasses $42.9 Billion, Growing Nearly 89% in One Year - MEXC",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHFRWnZHYUdwYzRORWJjWVJEYkxFUThnYk5TTUQ5bWRfTEF3WHdiVjNYLVJQTUJpOGx0OEJsZmlfSUNFWVFLX1RTdS1pZXUzUk5aN24tZUdfVVNGckNyeDItSDdUb3hjcmdEYW1RbTNwal9HZERpdGduY0wtNXpGRlUzbkVEM0s0WDdwa0dqbzhELWJNV3FvVXYtdw?oc=5",
+   "summary": "MEXC On-Chain Daily Report: Tokenized RWA Market Surpasses $42.9 Billion, Growing Nearly 89% in One Year MEXC",
+   "published": 1798414702,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798432890,
+   "id": "424cd7cd70b94e1c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c19e5ba70e13b8b8": {
+   "title": "Trump Refuses to Sign Chip Bill That Doubles Penalties - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04WG4yaW9YUk1jUVViM3NJMWg1N3ZqS2VTOTJYZE9uZzVvZzVZdE8xcklJZ2FtdVVxa014LWExZDRTcmFDY1RiM0pNYU9MUWR5XzhzQ2oxXzdUZXh0ZXZPcGNZMHRMcnp0b3V6SmtlY3RzcVF0?oc=5",
+   "summary": "Trump Refuses to Sign Chip Bill That Doubles Penalties Altcoin Buzz",
+   "published": 1798432472,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798432890,
+   "id": "c19e5ba70e13b8b8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "60410e9a70f78264": {
+   "title": "Why Is Trump Calling the Fed America’s Biggest Enemy? Interest Rates Are the Fight - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSjJRS3BVUzBjLVMzOTRTR29BN3ViUWZBSk91bVZNMkFCV3pkWmcyN2RuLUhJa01mWWdEczV5dmxfekR3OXd3WUw5ZHhSSzhMRm9Qc3hBS2E4SnRNREhiWmRMdzBybDFHeUFocU1vZUJOTllKT3BMNHNwODdMZ2N0WkE5WVFqcVB3TV8tTkFuLXpUaFZER3FtRmNDMjZaNG5JZkNsVUhBcVRNUWdJd2EyZXZLWVFFdw?oc=5",
+   "summary": "Why Is Trump Calling the Fed America’s Biggest Enemy? Interest Rates Are the Fight Around Prague",
+   "published": 1798429178,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798432890,
+   "id": "60410e9a70f78264",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "84c0d0c73bbb16ff": {
+   "title": "Trump Calls Federal Reserve US’s Most Dangerous Enemy, Demands Rate Cuts: 21 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ2c2YUZ6bzUtazRuLUw2QmhTTHlLcjQ4dnhYQlpMQjlDWUtoYUtOelRvckdsbzZON1Ntcnp3Qm5DaGREVk85NWUzTUo3ZjhlWXN0NV9STDRZNFVfS0pfRjZiVHlnY0IydkYzVlRsNVhfSTJ0b0JDLTNUajR5UHNtVXU3TEZEeTRUY1p5c010bjRCU1dXeEtEUnlNN0toRGlIcHBYSzh5ZVdFdEdSMkdxcW9PZEoyeHk2MmRZTEdnbjhzdw?oc=5",
+   "summary": "Trump Calls Federal Reserve US’s Most Dangerous Enemy, Demands Rate Cuts: 21 outlets compared NewsCord",
+   "published": 1798431636,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798432890,
+   "id": "84c0d0c73bbb16ff",
+   "score": 0.929,
+   "words": [
+    "rate cuts",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bec48ce6147c77e7": {
+   "title": "Trump Slams Fed as Traders See 85% Chance of January Rate Hike - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxY3hFNlFDbzAxUVFUWlpuYi1HVlpVaWxyNlFqNFphM0VpV2hwUnAyUWVsc2x3RVBtSjVmWGwzUUdBcGVLVmVOV09wRy1MYWVqWnNQSDhBSzcwMVp2dHlxZk14Sk1nZEJZTTlBamFGTGhmQ1NSYUpReHRlNmI3QQ?oc=5",
+   "summary": "Trump Slams Fed as Traders See 85% Chance of January Rate Hike Cryptopolitan",
+   "published": 1798432400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798432890,
+   "id": "bec48ce6147c77e7",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "49f0726d5e5908be": {
+   "title": "Atkinson lifts England as second Test hangs in the balance - Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0FGVmhaRzhHa2VheVFfMTg0ZzVlRXB0OVJybEdJMEVMY2QzTW5wVGNEUHRyUmR5Q3RlMWY0Z1A5dFR5SkExZlREbDZZYWFXN0o1WDZaWmpOajJxcUxrTXNYM1NPWGlOWC15bUV6S3h6Wjc2RGdzdnhldU1CV2tnV1FNbUJJa2liaWtDOFdOOUVESTBVWGduOXZ4MzNtMlXSAVZBVV95cUxOb3VsaE5kZ19GVVA3cFJzWGpoUkppOE94U0IxalBjbXFrSjkycXEyOWhKdTFXblZkT05QVS02RjdLQU16anFLTl9LTzJ4ZkZnb2xRUlJ5QQ?oc=5",
+   "summary": "Atkinson lifts England as second Test hangs in the balance Business Recorder",
+   "published": 1798432441,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798432890,
+   "id": "49f0726d5e5908be",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
