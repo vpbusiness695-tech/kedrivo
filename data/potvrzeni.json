@@ -166,6 +166,14 @@
      131
     ]
    ]
+  },
+  "LTC-short": {
+   "coin": "LTC",
+   "direction": "short",
+   "since": 1798451473,
+   "until": 1798458673,
+   "status": null,
+   "trades": []
   }
  }
 }
