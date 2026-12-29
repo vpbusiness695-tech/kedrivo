@@ -1,64 +1,5 @@
 {
  "articles": {
-  "2d14aebab434437c": {
-   "title": "Bitcoin needs to close above $87,509 on New Year's eve to finish 2026 higher. Here's your year-end scoreca - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPSVdGaWhEZGJDQmRnYzRkNDN4TDdncXEtZE80dENvMlFPVWlPOVZBZ0pjOF83MUVHVUtZYzNjWnp5QUkyeU1rLXZlVVlKY3RidExqLXdtdTBvWGd3bjQ2OTRlZjBWWnZ6Sl9lMVNTWkF1dlJVeHJfZFdzcHl6YlB2MFBkSjU3UGpnMnpNTWZMZ1NnbHpaZnNycVdsbkxJb2VQWlIzckVEeWpIb3JSMHg3ZS1sUjM4eTZSeVNRbnFLRFdnOFlOVEctXzQ0cVA5WlIwSXNTamd0d3lqMHBFWWlKT3JJQTNzNk1UcjkxSTFRY2xYcG0yazd3SmVUdlJJcHRHWm8yUHhTdkp5SlFPQ0lCckwxQWZaZ1p0VVVNODZ4UkhpWVdCSWNZQkI5cDVwSnRHdkR5S3M4V3FoRkpo0gHCAkFVX3lxTFBmZWxQYlVnQjZCVHJkQXFFMDB1TlhPNERhY0ZMZUNkSFdHZzBBeGJSS3NiUm1fWkFRQkVfVmp1RWNHUnVpTGpuUE4tcG1KODc4bkFrdHlERzExd0wxOXhMRFFxYjFJNnJaTHc1akRCT2J4WEF1bV9hQWlHWHRTRXFsdEtkcE1jQ1R3SWVnLTItbDhock0ySUMxeC1QMWM1eVotRUZuSlhVQXhNV2VmNDhwRjVsWmMtaHdlZzI5VzJmUzBLTlZhdl8xXy1TN05qQndhdW01LXEzX0tTeVpDNXhESHZCNnVZRUhmOTBENWVLRTFTVEdUbWw0OXhDaV84RDlTZ3dHb2JNaEk1ZGhYWUNsaDlSTTR6dmR2RlZjNl84N3NPMW90YjJReHZYbk9paWxaTUUtYjBLMVFKWWJZcERyZXc?oc=5",
-   "summary": "Bitcoin needs to close above $87,509 on New Year's eve to finish 2026 higher. Here's your year-end scoreca The Economic Times",
-   "published": 1798385490,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798386065,
-   "id": "2d14aebab434437c",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6ba981011cbfce39": {
-   "title": "How Much XRP Has Been Lost Forever? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ISllwa1dxVGpJRkc4ZEpueVhuUk1UaGFPSFpidjJ2X1ZDVGEtUDNOcHR3ci1DQkNlRm9zTm1QXzRCTGdMci13bWlVRENHRkp3MmZkblRtWnZBYVVQWTRDVFQzV0VGZWJuS1ZtMWNDMA?oc=5",
-   "summary": "How Much XRP Has Been Lost Forever? Coinpaper",
-   "published": 1798386022,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798386065,
-   "id": "6ba981011cbfce39",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "932e84d8ee6dc235": {
-   "title": "Ireland taps Ripple, BlackRock and Kraken executives for new digital assets advisory group - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPck1tdXpEZWRReWpSUmJuMmdTY2hIb1h6TldCVENCeTlvenRZV1JuNmlEdnAwVHZQclZJN2tucXQ5ZmVBTUVBQjNTMDFHSHAtZURkeVlWcUtXaWM1U2NjV0tFdUdIeGtTcWVYbFM1SEY4NGE3TEJUeHdkakN4dUdLMjFZaFpmczdnZEpYbXRtMmdKOXc?oc=5",
-   "summary": "Ireland taps Ripple, BlackRock and Kraken executives for new digital assets advisory group Crypto Briefing",
-   "published": 1798385509,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798386065,
-   "id": "932e84d8ee6dc235",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3a012d193262fa53": {
    "title": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week? - CryptoPotato",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGYxb0tiajFSTFFMYkVRRXNkVDNNY3p1WGtRU1Q2dHpSdUFOdFBkNHBPOW9tSU0tTHlTanJoWWlZQ3lHUzlhYm50WjJsVzZLdkp2N01uSGFENzRqWV92Y1NBS1pfX2Y2dUdfYm9menJVZGJsNVFWVWxDUjhITlhWUUNmMUtIN3l2RHhxZkFwSWc4VmR0U1I5b3h0RQ?oc=5",
@@ -438,28 +379,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d5de087e7546e96": {
-   "title": "Crypto ETFs: While Bitcoin and Ethereum Shed $9.27 Billion, XRP and Solana Hold Firm - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOHU3Z3RVaklPdGVFZGFWWjdESzdGLV8ycDFtWGtyalBwdFBtWkJfZlZSQ2lFOUtWUmhEelVDMWJBYmtWaVVjcUw2STFiazRGM1pkZm5qTnZNUXE3Yk1tT3J4ckpTdU9MUzJGbEloanp2QmppZW52R2IxY1ZURTMyTThqb1AzMGtNTTMtd2lkWXlBNTlaRFc2VktONjNJNTA0NzlDYm84VUVJTEtfdzVLR1VQR0xQSi1aMkRNejhtQlhISUlFMkJDd1RzU1RrU2d4Sk5meg?oc=5",
-   "summary": "Crypto ETFs: While Bitcoin and Ethereum Shed $9.27 Billion, XRP and Solana Hold Firm WEEX",
-   "published": 1798386013,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798389087,
-   "id": "7d5de087e7546e96",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -5300,25 +5219,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 37
-  },
-  "79e49296cd88739c": {
-   "title": "Solana price on 27 Dec at 10:35 am ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hanUtZWFoWC1rTFc1TV81MzZPSW9FQkMwUTlUSHFfckpYUWtxaFU4NUFVNmV0UnRxOUtaREw5Yk1DUGpTQkJiY3pPZUJOTUdMNC1mSElhaHpvRVdLbGJ0RV9JSGNmLWtWTXpfX1J0N1hZUGpj?oc=5",
-   "summary": "Solana price on 27 Dec at 10:35 am ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798385700,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798414245,
-   "id": "79e49296cd88739c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 53
   },
   "e01199e51a7d2562": {
    "title": "Dogecoin price on 27 Dec at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -30820,7 +30720,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "5871cdd0841b86ca": {
    "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With - The Globe and Mail",
@@ -32870,7 +32770,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "119d10dfa916b10d": {
    "title": "DOGECOIN CASH INC (DOGP) Stock Price and Data - Business Insider",
@@ -35716,7 +35616,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "7ae5bc2d74f34cf8": {
    "title": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -36229,7 +36129,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "bf11d2c8f8ee1a4a": {
    "title": "29 of the Top 50 Altcoins Trade Over 80% Below Record Highs - Crypto Adventure",
@@ -40204,7 +40104,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "aa7ed7c0968b54f2": {
    "title": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On? - Yahoo Finance",
@@ -40542,7 +40442,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4daebddf165978a2": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 stalls as Binance buying weakens and futures flow turns defensive - Blockchain News",
@@ -42967,7 +42867,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "cbf7b6ba6b00a796": {
    "title": "Cardano price Today at 3:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -44238,7 +44138,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "7992399b52a6065a": {
    "title": "KuCoin EU Sanctions: Why Are Crypto Users Facing AML Flags? - CoinGabbar",
@@ -44825,7 +44725,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c2d80703fc4f56b2": {
    "title": "Securitize Pays Apple Dividend in USDC on Solana, Traced to 20 Wallets - KuCoin",
@@ -46091,7 +45991,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 7
   },
   "3a475cb004d71f4f": {
    "title": "Tesla Tokenized bStocks Price (TSLAB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -48608,7 +48508,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8c09610f7b25d525": {
    "title": "nxtAssets Ethereum direct ETP (NXTE.SW) options chain - Yahoo Finance UK",
@@ -52094,7 +51994,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "11dfe09b3a626b5b": {
    "title": "Pi Network Offers 20 Million PI in App Incentives. Will It Help the Recovery?",
@@ -52440,6 +52340,232 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "095b8829951a86eb": {
+   "title": "Italy Drops Bid for EU-Backed AI Data Center: Bloomberg",
+   "link": "https://thedefiant.io/frontier/infrastructure/italy-drops-bid-for-eu-backed-ai-data-center-bloomberg",
+   "summary": "The Italian consortium was pursuing a large gigafactory project under an EU program designed to buy AI computing time with public funds.",
+   "published": 1798558427,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798558874,
+   "id": "095b8829951a86eb",
+   "score": -0.38,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "edfb276a2917e0df": {
+   "title": "Binance Sets Two Midnight Deadlines for 13 bStocks. Who Gets Paid?",
+   "link": "https://bitcoinist.com/binance-bstocks-year-end-distributions/",
+   "summary": "Trading stays open when transfers pause. For SPYB holders, one extra letter on a fund calendar can put the expected payment date 24 days off.",
+   "published": 1798558282,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798558874,
+   "id": "edfb276a2917e0df",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b233648beac6f43c": {
+   "title": "Ethereum Could Pull Off a New Year’s Eve Breakout at Just $1,600 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjM2OFdmY0x4eU00NkNuU1NNT1VYTWhaYzd6NDNtcFRWem5Jamp2Q3BQVTNHWWpNc2tSRUt2MVFrRFJDOWdIOHpRalI4T2c5VkVxQjJhc2EySUFMWEFPZERNdU1nWE55VzJ4bXlfbDZlUVFRVnJIdzBiMTVsU1RRaW5TWHl5bEF1NWhqOURHOHVMWDZuZkhRTkRlQUtrUEF5ZE43cVhUS1ItenVOd3FYdFc5Q0REckpvamZTWEtn?oc=5",
+   "summary": "Ethereum Could Pull Off a New Year’s Eve Breakout at Just $1,600 TradingView",
+   "published": 1798557632,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798558874,
+   "id": "b233648beac6f43c",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "40b28f93f83857c4": {
+   "title": "💥BREAKING: Ethereum Foundation expects to introduce quantum-resistant signatures for validators in Q1 2027. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPR0Vhb29CMFFsOUNoQldKWTZ3b3VDWFpSdlZXWWN5dXJ0dk5lRXJXdTVmbXpzYmFXTFFVYWxCRFNpeHZuby0yYnpPbDZtTy1Db21rcW8wV0k0Nmt6UGFGWXBNdDFIVmNlNkFFY2xBWWVoVVJBdjBfdzlTc3FkSzUxeUJqSXpBYU5qb3dhZG9rRU5RcnA3b3BpQzdlNW9wSElCdFJrSFByUHN3cXFQV05xczRGTEN1b0ZCWFRjNWlDNHh0NllvdEpkWDk2UE0wMUtDRUotS2g3YkEwblJlVEFDYXV2OGliQl9mbkRTRE5zZHQ3ZnQ5QWN3RGE3cUFoZURfRGdmOG15VGdaR09EY3lXdUF5bjgtVkxlYnRmYzBDdFRWZkJzd1pYV3NpMDctQkRlUEJQRHNQNzFDS2RjTlNaZUFPQmt0bmltRGo5U20wTk0yZWw0QVpMbUk5QnIzbVkxTDg3VTFXeFNNSFk2MWxDWnlDcXJuWFNuM2lNTll1R1lqYzRYeHdZa0dVVndPaUJyRTUyR0VfZWdTZEtLbFVtUTJDQ2tUWXRneVphYmhNYk1XamM?oc=5",
+   "summary": "💥BREAKING: Ethereum Foundation expects to introduce quantum-resistant signatures for validators in Q1 2027. Moomoo",
+   "published": 1798551702,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798558874,
+   "id": "40b28f93f83857c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6696fada1413fe5": {
+   "title": "Ethereum changes its security rules over AI fears - Observatorio Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWhsMVJOWG15M3lJaS1zQm05Ny0wX3JVa3Vrby1PQ0NxMWY5Xy1KZDNBTHRzUjJsRGNsbTNWT05Ld0VuVVNMYkxOUUJqMmNwcEIzTFI0NXdxbVM5Y0I5aFhDcG5UMEw4aWFPUFVVamFpbUxQM3liM1VWeFg1Q2dIeEN6OS1RdVA5ZGJWbnI4aVpoclNZQ1FlcDVtRTd2aVBOZTg3aEpQWTg?oc=5",
+   "summary": "Ethereum changes its security rules over AI fears Observatorio Blockchain",
+   "published": 1798556437,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798558874,
+   "id": "d6696fada1413fe5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b7c9664791749429": {
+   "title": "Lido DAO to vote on quantum-safe keys for Ethereum validators - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tZUNrOGgyMjVxV2ZmamFVbHQ5Q1oyYl9vY2pCT1Q3OEcwakhpZ0ktMnlEdER2SVhvMWV0M3hCREd1NTc4MTFDbnpVSXdVcHlVMFRucEFRSzVmVnpTdDZfbEl2anFaZEd6UGJ5Wk5UTjJfU3MtdGdtVQ?oc=5",
+   "summary": "Lido DAO to vote on quantum-safe keys for Ethereum validators Cryptopolitan",
+   "published": 1798558316,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798558874,
+   "id": "b7c9664791749429",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3d35739b43c4af54": {
+   "title": "Ethereum surges over 2% to $1,574 but unconfirmed that bear market has ended - Siam Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVF5UkV6bTJVOElxSmFrUDNqR0tLTVRxZjZPU3BGcUxySFFfa21TYVMycEwtOEFhTXV0VzJJZG50V1Fta0ptaWl6WkZmVkpmb3hCUzlSbW8tQkhwVWVPcEtXYTFFdXp6TG9JM1Rna3RWQjJjRmFQc3JRRVZ4b3hGN3ZBNmtNdUF5VU0wOU5mRQ?oc=5",
+   "summary": "Ethereum surges over 2% to $1,574 but unconfirmed that bear market has ended Siam Blockchain",
+   "published": 1798554016,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798558874,
+   "id": "3d35739b43c4af54",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03ae14457d22c965": {
+   "title": "Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT25ET2hReVJMSEVibFkxeXdDUTlzUXZ4T0Y0WGc3MVQwYTNiTzJOMzBDOXFlM0RjNHZZa1dKb3huR29qLW5HVzR3eTdscTFiZll1NXQ1ZmM5SXJDNHVpS0JBaU1NT0xPdjRVZERQSHVwWGJYelM2YTVqN0NuYVA0c3l6UGV2Y3I1dm9iU2JvakJ4NkdrRURKUEpkdTN4T2gyYW04MlVn?oc=5",
+   "summary": "Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings CoinGape",
+   "published": 1798557296,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798558874,
+   "id": "03ae14457d22c965",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f61738502c5b1b2c": {
+   "title": "BNB Chain | BNB Chain Brings Quantum-Resistant Signatures to BSC Testnet; No Mainnet Date Set - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HUEN6bFhDeW8zRUtHTmV0X216d1l3MlZtbnpxY3hiM2w5anhONi1fd2ZZZFVhWk9BUE9xQ2lpSEM5QkhFZGhpOGpEbi1UUFZEQ250LVNsWUNHUnVZdXJxQkZ5QlY?oc=5",
+   "summary": "BNB Chain | BNB Chain Brings Quantum-Resistant Signatures to BSC Testnet; No Mainnet Date Set Binance",
+   "published": 1798558202,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798558874,
+   "id": "f61738502c5b1b2c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b36cc5f4bc6e2de": {
+   "title": "Binance to support potential year-end distributions for 13 ETF-linked bStocks - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ldnpheXdVeWFtY1Zkem5raHlWSm9BRXczNzJxYmJLZzRBTEJ1UWR4bVdsWUZpZnpfOFA0Z1BOdHBWVkoxWlZLemtLY0d5dlIzUXY5VTFnOURPR09XdHNDejE3dWFadEVUU1RCQzlBY0tjV1ZnT0pyWE9B?oc=5",
+   "summary": "Binance to support potential year-end distributions for 13 ETF-linked bStocks Crypto Briefing",
+   "published": 1798557771,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798558874,
+   "id": "6b36cc5f4bc6e2de",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9caf9493724b42bc": {
+   "title": "Crypto Predictions for 2027: Seven Rules Investors Can’t Afford to Ignore - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0Z0Y093Y1oxV0M0SmFOdGpuVkUyT256UkRTcmgzRlNNelJEUFpuZ0J4VVAwUXBUYzR0eXhMdE1QOUVaQ1E2VlJZUk9kMVpxRTEwM2Q0MkRsZ3IzS3N4Q1Fpa3NYcDR4eXpPVU1CLWxpdXBHY1BldFh6YlNaNkZNSDBqVGJKYnEzMHJiVTFXY0FDTHFrcXpVaWoxVmxZNkRy0gGmAUFVX3lxTE1SQjI2Q0d2VUhoWnBEVklHdS1LMnJqMHp6SmZSdWp5eTRtcWtRSVRwa0N3Z0xuMGlIRURfMmZqUWdKNVllVERMcVh4cVpNUkktVDZJOE5oN3hZdkJRdFZHSlJCcmstZUppWUswOUlfN3M2Q3g5aGNNZ0lDOWVNZnZMQ2lRQW1rLXJKY2RkVENtQ3JfemtZTklEV0tQYmhYU2xRb2pHaUE?oc=5",
+   "summary": "Crypto Predictions for 2027: Seven Rules Investors Can’t Afford to Ignore Coinpedia",
+   "published": 1798557915,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798558874,
+   "id": "9caf9493724b42bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d161149e7cb7668e": {
+   "title": "India Says It Has No Plan for a Full Crypto Exchange Rulebook - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU9PcGZJUHV4VlBVVEdNYzluUWtCQ25ONE9FeFJEQ2ZmM2loTmFJSGstMGlCM0d4bHQ5aVNFTXRzQ0FUclhPTmUwV091dWxnMVB4WV9aRG9JdmR3ZHFQRk5FeWpBNTVrckhpRUsxV3hOUzVHVWdmelNteWFNdEJEaVJSTjdFUmpSZ3B3c212MHdRWEs3ekYzVDFva3YxZ0Z5?oc=5",
+   "summary": "India Says It Has No Plan for a Full Crypto Exchange Rulebook The Defiant",
+   "published": 1798558545,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798558874,
+   "id": "d161149e7cb7668e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 2
   }
