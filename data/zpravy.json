@@ -1,26 +1,5 @@
 {
  "articles": {
-  "bfbb981c429e8458": {
-   "title": "XRP Ledger Sees More RLUSD Payments. Where Did $193 Million in Volume Go?",
-   "link": "https://bitcoinist.com/xrp-ledger-rlusd-payments-value/",
-   "summary": "Payment counts jumped 159% in a week. The total value sent on the ledger fell slightly, with Saturday’s average down to $257.",
-   "published": 1798400566,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798401069,
-   "id": "bfbb981c429e8458",
-   "score": -0.075,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "aa282dcd7763bc02": {
    "title": "XRP Ledger RLUSD Payments Rise 159% as Weekly Value Declines - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05UXB5SjVCUGd6QXJtM3pGWWVxSkktQ3BmNlBublo2bnhYMEZyYXZsaGU2UTZycDlzQXZuQk9yZ1RMcmQ0WW9vRTdldmU3MTJoMlhHM0x1MmFoZw?oc=5",
@@ -447,25 +426,6 @@
    ],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e06d3414695b9fb4": {
-   "title": "XRP Ledger Sees More RLUSD Payments. Where Did $193 Million in Volume Go? | Bitcoinist.com - Bitcoinist.com",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWT3JnSnBlak1CTHR4ZDJ5a0R6Ylo4OXI2WnVfSHMyUm8xaTMtODhMN204c0s1RmRsRm5SdlJxcVgtY2dyMFlLYk1FX0xvMDRYZkwzbWRXbmdVZk5tNXZobGRqR1RCd9IBa0FVX3lxTE1NUk80Qk1OckFXYnRhbVJjX0N3MmZ4QV9lVzNXOWxsMGFLeFZsbDVsUkN5bGlPMWV1X3NQdjRNRnRVekhwYWtqNy1jMXY5NF9NWGFOS0NMaDFyM25NcjZUTklDTGJldXNHeFFB?oc=5",
-   "summary": "XRP Ledger Sees More RLUSD Payments. Where Did $193 Million in Volume Go? | Bitcoinist.com Bitcoinist.com",
-   "published": 1798400566,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798404666,
-   "id": "e06d3414695b9fb4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -1012,25 +972,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "a991397560d63d97": {
-   "title": "Ripple’s Formerly Announced Banking Partner Axis Bank Reports Cybersecurity Incident - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5cU02dEFsMGFpd2lHcjNkdVB1UGdCZUN1Tm9XVVVhdXB3TTdVeEtfTkZoaE5DZ28zVmZscGxDODQxUlU1VGsyMWZSamZYSnNkS2wwVTgtX1MwYjEtUEJvNUlmZWEzNU9PLWE4Ry05VzJHRDRLMEVsTTV3?oc=5",
-   "summary": "Ripple’s Formerly Announced Banking Partner Axis Bank Reports Cybersecurity Incident Kriptofoni",
-   "published": 1798400680,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798407086,
-   "id": "a991397560d63d97",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "06468202ae75e22b": {
    "title": "Litecoin price on 27 Dec at 1:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -30765,7 +30706,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5ebf5d3a965a6871": {
    "title": "Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt - unchainedcrypto.com",
@@ -32369,7 +32310,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "bf11d2c8f8ee1a4a": {
    "title": "29 of the Top 50 Altcoins Trade Over 80% Below Record Highs - Crypto Adventure",
@@ -33319,7 +33260,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ddb2aa07d4949523": {
    "title": "Mt. Gox Moved $1.66B. What 10 Past Moves Did to Bitcoin for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView",
@@ -39449,7 +39390,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "6f25e2a5c3476dfe": {
    "title": "Dogecoin price on 28 Dec at 5:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -40378,7 +40319,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7992399b52a6065a": {
    "title": "KuCoin EU Sanctions: Why Are Crypto Users Facing AML Flags? - CoinGabbar",
@@ -42001,7 +41942,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fa453fa6abe4defd": {
    "title": "Binance Alpha Trading Competition: Trade UnifAI Network (UAI) and Share $200K Worth of Rewards (2026-12-29) - Binance",
@@ -42231,7 +42172,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3a475cb004d71f4f": {
    "title": "Tesla Tokenized bStocks Price (TSLAB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42248,7 +42189,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d829f971945c2514": {
    "title": "Brasil Bitcoin Linked to $4M in Unexplained Transfers - DailyCoin",
@@ -45946,7 +45887,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "773f038c0eb5a183": {
    "title": "Is AVAX the Same as Avalanche? Avalanche Network vs AVAX Token Explained - OneBullEx",
@@ -46687,7 +46628,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "32c6003e5079ec43": {
    "title": "CLARITY Act stalls as US regulators set crypto rules for 2027 - PrimeXBT",
@@ -49680,7 +49621,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "07391c4384cf9997": {
    "title": "Dogecoin price Today at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -52091,7 +52032,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "683f29ae755f7892": {
    "title": "Dogecoin price: Open Core proposal targets mutated block handling - AD HOC NEWS",
@@ -53120,7 +53061,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8ffbcd974c48c148": {
    "title": "XRP Price Forecast — XRP-USD ($0.7526) $0.83 Upside Target Needs $0.7934 Break Before 1B Token Escrow Unlock - TradingNEWS",
@@ -54211,7 +54152,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "9795b2cde1e41948": {
    "title": "Convert 100 JPY (Japanese Yen) to AVAX (Avalanche) - Bybit",
@@ -54438,7 +54379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4800eeba5d2c3a00": {
    "title": "TRUMP vs. Dogecoin: Which Meme Coin Holds On to Its Gains Longer? - 24/7 Wall St.",
@@ -54887,7 +54828,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "a4d5b295455ca64f": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -55373,6 +55314,182 @@
    "id": "c31ff25a7fce9c0b",
    "score": -0.834,
    "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2f542e758e6c442f": {
+   "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
+   "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+   "summary": "Bitcoin Magazine Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks Judge Lorna G. Schofield gave the Commodity Futures Trading Commission seven days to comply, suspending approvals for contracts with daily trading volume above $1 billion. This post Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks f",
+   "published": 1798573435,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1798573640,
+   "id": "2f542e758e6c442f",
+   "score": -0.885,
+   "words": [
+    "halts"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39663d5b101b6f03": {
+   "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
+   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+   "published": 1798573260,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798573640,
+   "id": "39663d5b101b6f03",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e3ef7805358f97c1": {
+   "title": "Ethereum Price Forecast: Whales accumulate 537K ETH as US demand remains weak - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNajRBaWp6b2p6Q0h4RkMxU3JGWXFhMTF5ZVp6OWhvNG93VHhSM2k4Y0hVaGNlUUhTSzlXb00tYWx1dkFuSTl1T29YMGQ3UnhOR29lQllxOWdoZjhfRFNXLTVzNkhIa1NxU3VxczdTSjMtcGxET1VrU1hxX05KMURZTk5Gd21kYnhHXzJhdW5fY1J3MHdFc3dMMnA4eUl0Uk82NGNCNGFQQjB6dk90RFVxWEhLTmk0Zm5mUTZ4NUhsSU5QSm9kelJrb3VHME1DWlA1V3c?oc=5",
+   "summary": "Ethereum Price Forecast: Whales accumulate 537K ETH as US demand remains weak FXStreet",
+   "published": 1798570505,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798573640,
+   "id": "e3ef7805358f97c1",
+   "score": 0.149,
+   "words": [
+    "accumulate",
+    "weak"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5dd59031588e796": {
+   "title": "ETH price range on Dec 29, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDhSeFZBbF9lVVFvSHlDaTcwTkp2VUNWOFlVV1FyOXlhSlRENmlMU0s0cUZDM0F5WElUbGsxMTVudTlZQTR6NmgydjNLNjBPajBaQnpyZTRtZmExME8yd01xR0tsWDRaWDhLYmlGTkMxS1dYMm9EbXRuWVRaZzZ1ZXd0a2ZRR2pjWndndVpILVhCSGpTcGlSRXRta2NVc3dKT2ZYSVJjM3k0WlQtMXFtc3VZT19jZw?oc=5",
+   "summary": "ETH price range on Dec 29, 2026 at 2pm EST Crypto Prediction Market Robinhood",
+   "published": 1798567390,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798573640,
+   "id": "d5dd59031588e796",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3825224dcf5dfed1": {
+   "title": "Anthropic’s ANT Contracts See 78% Volume Surge as Binance Traders Bet on a Decline - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcThwOTZnODE2WU5NMGMzVnV3WGZISnJRZ2FhaWowenFNck85czlCM0NvLVhscFBTMVhtTEZBR1p0SjVhWV9MTXh3YU9lSWR3MFRZbnhQbF8xQ0drOWo5R2doRnZrSUNCN0JNTl9WelY2T3pHazlVc2hzalJHRExhZW1yVUhjbWc1RmRyV01sekxJZ09RYWh6czJLV2hHMDhZdkJBbXNpblVUZWFNNWxOb1NkR2k3Ykx0WWE0?oc=5",
+   "summary": "Anthropic’s ANT Contracts See 78% Volume Surge as Binance Traders Bet on a Decline Koin Bülteni",
+   "published": 1798548041,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798573640,
+   "id": "3825224dcf5dfed1",
+   "score": 0.588,
+   "words": [
+    "decline",
+    "surge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a21d6984b309d27f": {
+   "title": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 - LiteFinance",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGg5Tm1tMGZtbUZZV3BmVmFfRDc5M3RUZWI0SncwUDBDSlR3R3VIVkJPYmFlZFZyWTVIU2lURGU3d3R1X3NqMjFoVV9aNHdpYkVzVjFKcUhsU0VZcnYxR29BcTExSG5rUTFFdzd0eVhRLTZEb0JuelRMNmJidnJHVXoxYW4?oc=5",
+   "summary": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 LiteFinance",
+   "published": 1798569719,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798573640,
+   "id": "a21d6984b309d27f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "49b539de5aeb14d9": {
+   "title": "Save to Shut Down on Solana: When Must Users Repay Their Loans? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHV5N041ZElYTWdzMFF6a2JNX3Zjakd6RHFBQm5OcllxOEw5OGdGbmtMUERSYzRyRW9BWGxRN2RDMlM2bThuNWxQT0JZWDRXX3JTN0hoUWh5aHp1TU52WDByN2tsWUlHU3RqLWU4TFpVaGI0WDdlQldJY0FfWHo1N2VHUWQzbFl4WXRMelFmUDJOWGNnM25SVE5QR0c1SUhDaWc?oc=5",
+   "summary": "Save to Shut Down on Solana: When Must Users Repay Their Loans? Koin Bülteni",
+   "published": 1798566272,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798573640,
+   "id": "49b539de5aeb14d9",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b71efe9fd6104227": {
+   "title": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTVRcF80TkNMVEdSamdUUmNOS1Q0WF9HRlotSFU1UlV3SG1BaDlMc1RHZ01mYmFzVFQxa3BEOURrdmVuVGpqSzdLeE9YcXZGQjhxUVJaZjRIdHZSd0ZvRFhLNTJ5YmJjMEQxTnpCSEtTSTNZX1poWF9VT0N3RllIZXFUaDBsM2ZfSG9USDd0SEZnU3o1SERReW40MzFaLWNYVC1Dc243UkJkdFJNMG5uR3pR?oc=5",
+   "summary": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals? The Motley Fool",
+   "published": 1798573142,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798573640,
+   "id": "b71efe9fd6104227",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41ad23d88840f2f0": {
+   "title": "US stocks slide as AI regulation fears, Google Gemini code breach and Fed rate hike bets weigh on tech... - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM1lidWxxcXFlTzJZcjVqR1NVZkdrQXhyUlk1dWhrT1N3elB4SDBhbWtfdFptTnBheXNYaWVlNHVuNHpGd2t3dWtUNk9HVWl0Wl9TLWozaHB2UXhOb1dVWTJ1VUIyTHlWYnNVNkdHbFZmMXhPWkNuNUZkQnBJUXhqZFNpY1JsemxSMUxnclB1RTBWLWJXc0ZyTS1WaG9odkhBQ1B0S05EOVQ3RVliR3RtRXJYbTFXUTJQYWJ6ek5lRVM3bFFQTEJ2NG5Ma2NwcTBaLXFyY0pDSmo0ZXQ5UHlpSmU3cnJjVFk5eVBIb25RdmVMdU11QXpHMdIB_gFBVV95cUxPZ1JpT0wxWU5zaHB1S1BKOWxpLTZ4S3UydXU0bWVzdHVNMFR0ajJORlBJaVNCWjRyV1N2NVdWWDZqaFZ2WnpTd1hTbjFOaE92WkluSXMtYW5VbkppMUVaTVZNTWxSLWZYRThxeXNBTDZaZlJZM3pEZkZhTUtjSC11Sy0xUU1sd1FNYjExVl9hRTZ6SDV5RFpEeFczVHVoOG1jdDVxVjBqQUE0VjVFREVIUGktaDA2bVYwNFFjSEl0aWUydEtyc3hGUGdIN1ZCRVZhdk5JYU5xV2JtS0k2a0o2bWxVOXNiZUJISzZOVFFJR1pkZXdHZ2FVRkxxdkxidw?oc=5",
+   "summary": "US stocks slide as AI regulation fears, Google Gemini code breach and Fed rate hike bets weigh on tech... Moneycontrol.com",
+   "published": 1798572981,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798573640,
+   "id": "41ad23d88840f2f0",
+   "score": -0.988,
+   "words": [
+    "breach",
     "rate hike"
    ],
    "coins": [],
