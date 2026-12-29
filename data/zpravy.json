@@ -1,83 +1,5 @@
 {
  "articles": {
-  "ededc1eeec77c6e5": {
-   "title": "ChatGPT arrived after young workers had already lost ground in AI-exposed jobs",
-   "link": "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/",
-   "summary": "A study of 294 US occupations found the gap widened slightly through 2025, but the change was statistically inconclusive. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798405212,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798405297,
-   "id": "ededc1eeec77c6e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed87dc35d92a797e": {
-   "title": "Austin Griffith Reports Clawd Wallet Drain, Flags GitHub Risk",
-   "link": "https://thedefiant.io/news/hacks/austin-griffith-reports-clawd-wallet-drain-flags-github-risk",
-   "summary": "The Ethereum developer said attackers reached his AI agent setup and warned users not to trust any token launch that appears to come from him.",
-   "published": 1798404750,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798405297,
-   "id": "ed87dc35d92a797e",
-   "score": 0.124,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "489196abfcfde277": {
-   "title": "10x Research Sees Bitcoin Recovery Signs but Keeps December Downside Target - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WNW9LRmJDbVFZOVRGRmZjT21zci0xblZqa2RrdXBxN0s2MjltN0c5UkltbzdYSFJTSEYyNHM0ZW9FRmJ5ZGpOeVkyQzlZWjBVa3JnYnRtbE5IZDV2UjMzczNWSGp4WnNXTEh6eDV1ZWgwMVJZVnc?oc=5",
-   "summary": "10x Research Sees Bitcoin Recovery Signs but Keeps December Downside Target BigGo Finance",
-   "published": 1798404900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798405297,
-   "id": "489196abfcfde277",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2d8504a9ad1c935c": {
-   "title": "Ripple plans a January 2027 quantum-security ro... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUGVmdVpURV9KcTlqQ0xzTjFKOXFTUnB1cTQ1MFFLT2JLNnpRcllKbFgxWnBmaFRPS0IzZWpVNF94RTJDQmVQeWpQVTUyZ1FMX3NZRC00S3cyXzFKX3hkb1pWQzFWeHZLUzRCamk4NjF6V3h6OHNERDNUY2FHVjNwSG5EanM4Zno5a0E?oc=5",
-   "summary": "Ripple plans a January 2027 quantum-security ro... Pluang",
-   "published": 1798405110,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798405297,
-   "id": "2d8504a9ad1c935c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6fb83df8fcaad5e2": {
    "title": "Ethereum Open Interest on Binance Reached About $7.18 Billion in Two Contracts - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkQ2dG1ud2I4Nk11WUp2dTd2a2dkMFkxZjV6UU5TREpwbWNVSHRNaDVHUk8teE4wN1lULWNiS2JQVnp4MGx1S25YWEp6UVFHNDBRMHI0YmN0N0htc094QTY3Mm9xUDcxcnloMV8tYXJxcEF3ejZ2OG9ySDY0YW0xanBOZmdTUHZfODlZZEJmUmVNRDlaY3ZGaVNIeEdKY3lWX20weHJvbw?oc=5",
@@ -170,63 +92,6 @@
    "words": [
     "rally"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3b703be153736cbb": {
-   "title": "5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLXB5c283QWtPc09oa3Vucmo4LUJ1bjN3bDRzekNRb2xoSUN6U0YwRHdKYkxGd1dnVTJYeWpQV1ZXSjVqeXBLTHVvalNQX29PRHBCcl8wNmZKOVlNc0JsUHlHOVpqSVAwdnhmaTI4WWh0TmlsU3BwQi1iRXBGQVM3akt2a3hURHpRc0JKVlFZSGhId3F5Wkln?oc=5",
-   "summary": "5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026 Yahoo Finance",
-   "published": 1798405200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798406470,
-   "id": "3b703be153736cbb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e8112fe6bb31d70d": {
-   "title": "One market, two strategies: Why Bitcoin treasuries are moving in opposite directions - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcElDX25ac28tblYyaDRHeFltdXBKZXpBYTIyc1U2SGVNblFUQVJNQXRfZ2J2czROTEFVTGFfMkF2cl8yeUE4emFuM2ZvdWk0Q1RXM1RzOE1VUVNvelBYMFA3RzEyLXVrbWRSS0pvQTZDeUJRMkk5dG1vSTVTa0ZGY0c4cTk5NnBqbTdlMUE5MkJzNUpOSkQxU1JqNm9oX1VTbmdXYnRxY2k?oc=5",
-   "summary": "One market, two strategies: Why Bitcoin treasuries are moving in opposite directions AMBCrypto",
-   "published": 1798405246,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798406470,
-   "id": "e8112fe6bb31d70d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7dd87f974c0f3164": {
-   "title": "MARA & IREN Stock Forecast: Can AI Offset Falling Bitcoin Mining Revenue? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkx1VVZrMTRiUkNac1FiSmtvZkFUMmI3RkJTVFM3cmVILUxSbWtJbnhRZzg4VkpzSzlrQVA2SEFINGFwVGZlOUlxS3NkS3ZXOW13bmZpR21Sb19PME5tUFhaU1hXMHdRbFBwSDV3NTdQbU9JWV80MHNHQWE1RUpzeW5USl9NdFAwM3hqaS14aDAxdzI1VWtNdmdlZV9yalA5Nldv?oc=5",
-   "summary": "MARA & IREN Stock Forecast: Can AI Offset Falling Bitcoin Mining Revenue? Coinpaper",
-   "published": 1798405183,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798406470,
-   "id": "7dd87f974c0f3164",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -668,28 +533,6 @@
    "big": false,
    "cluster_size": 30
   },
-  "a6e284bf212329f7": {
-   "title": "XRP ETF Outflows Hit a Record in December: Are Investors Leaving? - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1TRTlSMGoxV3lYdWVrLVZIU1hlRlJfYnpHekJrd2NBOFNCbElWVUpHQzRyUzdKVnVya3N3?oc=5",
-   "summary": "XRP ETF Outflows Hit a Record in December: Are Investors Leaving? Howl.link",
-   "published": 1798404853,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798409474,
-   "id": "a6e284bf212329f7",
-   "score": -0.422,
-   "words": [
-    "outflows",
-    "record"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "8c21142ab7c3d0e7": {
    "title": "Ripple received final approval for a national t... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOal9XbmthZjNMWWk1UzhuNURDUjlRN3czU1lTZUVFdVUwVWRoNFRiS3JrVkxtLVhGdEtUOGc1WmtvRUVYeENiYkludGtMRkdoQmM1NnZmNDRaYTZCZGplakdwTlozeEFzQnRfWjhBZlU0ek1EczJ1SzhCbWZXdWxiQg?oc=5",
@@ -995,23 +838,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 61
-  },
-  "8bb218ea3867db83": {
-   "title": "Are memecoins going through a capitulation phase? - Western Queens Gazette",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnVKSUpwMEM5c1k1N2RsSXlSNkxfMk9sMzFDTTVpN2JYV3EtMVJnSnJVSUctVGllbDhmRUs5Ykl2R2FBa2RJVi1JRnlXZF9qYVZQNlBkRkZEOVJjbUxmZm9QZU9VU1lZbTJpaEJaQ05RVmdvNFpxcHZvS2EwNGRsNWZsQ1hUV05tRVpB?oc=5",
-   "summary": "Are memecoins going through a capitulation phase? Western Queens Gazette",
-   "published": 1798404989,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798411281,
-   "id": "8bb218ea3867db83",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "ae7435d23c19d9ab": {
    "title": "Binance’s Economic Model Insights Spark Interest in Crypto Markets - Coinfomania",
@@ -4071,23 +3897,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "c9e7a5d294ff9998": {
-   "title": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears - BW Businessworld",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2ZjVGpITlltbHk4RjFVOWtmaHZwRldZbGp2N3FmdjFQbGdMVGdOUDJJWW5meXNldEpSellGN3hhSi1KOUhNTXNobm9oaE5MRFFuSkFNWG92eHhxZnBfRFUyYmN3Rmc4UEtsVWJ4YzFaNE8yeV9lU21aaElIdE9ob25aY0tBbjNBQ3NzazlRdHh0UG9iWGg2RkVmSzZWb09kWEVJYTBBaEc?oc=5",
-   "summary": "Sensex Sheds 755 Points, Nifty Slips Below 25,300 on Fed Fears BW Businessworld",
-   "published": 1798404944,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798429278,
-   "id": "c9e7a5d294ff9998",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7fcf54eb993bd83f": {
    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qYlJJTHBrTUstQ3VaRjh0NzB4UTFKWnFtN2N3dHd3dXB6OUhiZmt6YkZ2di1Wa1RMV2pmUzRKQWRtZUlpaDkzU3AxZUE4NXk0THI2Vmo1X1g?oc=5",
@@ -4598,25 +4407,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "71d2a2c50dece5fd": {
-   "title": "Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NeDVIQy1QeThPUHkzLWExcWNOd0JOWGJPT3czZXZwOTNEMXJDZVZHdDJ0M3ZVNmJHR0FQUGdkYTJoOW9iY3Z1eGtKMXdwRHFSdExtS252TjNwemlXWmlPSUdrbkRSamVCQVJDNDZfMk1jNG8?oc=5",
-   "summary": "Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked BeInCrypto",
-   "published": 1798405200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798431667,
-   "id": "71d2a2c50dece5fd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d9240c0acd558f42": {
    "title": "U.S. Government Is Both the Largest Bitcoin Holder and the Biggest Wild Card — Sell-Off Fears Are Shaking Prices - BigGo Finance",
@@ -29116,7 +28906,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "0ff0f75053bcfcc8": {
    "title": "XRP price at Dec 28, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
@@ -34092,7 +33882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8c278711a3361b63": {
    "title": "Ethereum (ETHUSD) Regains Its Recovery – Analysis –29-12-2026 - Economies.com",
@@ -39361,7 +39151,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1d93cea87e327004": {
    "title": "Scam Sniffer Flags Suspected Theft at Brasil Bitcoin - The Defiant",
@@ -40180,7 +39970,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "28d2a9f5e5226e0e": {
    "title": "Buterin backs an earlier quantum-resistant switch for Ethereum’s consensus layer - PrimeXBT",
@@ -40487,7 +40277,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "602dc0261b3f54fb": {
    "title": "Metaplanet announces Japan credit card that pays rewards in Bitcoin - Cryptonews.net",
@@ -46742,7 +46532,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "634d050649b64d53": {
    "title": "Initia is shutting down its Layer 1 blockchain and moving INIT to Ethereum after three exploits - Crypto Briefing",
@@ -49587,7 +49377,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "c0de9d586a0186ad": {
    "title": "Mortgage rates today: 30-year, 15-year fixed interest rates rise ahead of New Year holiday - The Economic Times",
@@ -51000,7 +50790,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6b867c951f0e5817": {
    "title": "Brasil Bitcoin Crypto Exchange Suspected Of Being Hacked For $6.7M - Incrypted",
@@ -55429,7 +55219,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "d5208e5f261bdff8": {
    "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year - Yahoo Finance",
@@ -56054,7 +55844,115 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
+  },
+  "c40acc1211716fe3": {
+   "title": "Winter is Here Again, Especially for Crypto - Carson Group",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbUFzUXl6a3o2N2p6cTdHMXBYbG1NeW5oa0J3NDZFaTRJd29jRWNkalc4aWRzRDB6dmtLeTgyVnB2dkRxdF9GWXc2MEVDdmpYaUR5S1FIU0hZVUk3dVA1RENqeU80LUVmTW1VOERmT1h3QkN1MGR1clk4ZVdUeW5peVJTX3BYQTM1bFE1TTJ3?oc=5",
+   "summary": "Winter is Here Again, Especially for Crypto Carson Group",
+   "published": 1798575782,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798578098,
+   "id": "c40acc1211716fe3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "35088f1d6f823f18": {
+   "title": "Bitcoin (BTC) - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNeGJMYlBjakpWLWx2TVE3R0owY1lfMkw3TEdfWm91SllRNUhTQlpfRmJhUUh1VUNfQXg3dXQwek1MQVZub25lWlkxcm1Db1R2Wi12RlB6WUxpQnZpT0FJX0JMWGNEZXpiZjY2UEhlX0pNTjQ5NDYzeC1JSFdNRkxHenVTZlRwSlA3MFdhQmZWOU9KcFZZbFllSW9zalRzVjJfNWZrWnNUMUhwNTlDZU1UOGVralptVWt1UW9CX2M5b29Kc1VsUEQ3VDVQTEpheGd5SXZZbnZkdDNNdG9MaWo5UE82aHRlSnFRRnkxbzFUbU40QmVYUmVkR0VmUFU1cE5FcmZvSVV0VmIzOTFIUlpxdUNmTWFRSTNn?oc=5",
+   "summary": "Bitcoin (BTC) Moomoo",
+   "published": 1798562475,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798578098,
+   "id": "35088f1d6f823f18",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "6da11765c9e0604d": {
+   "title": "What Would $1,000 Invested in XRP at the Start of Every Year Be Worth Today? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOG8wZnBISGIwbDBqdnlKaXVaZU5YWTN2a3dnWlo2TWpIZTcwQzZkdWh6T19hckdSN1Q5SGJfODl1cFlLbXZrRjhGVG9aZXdZUW9TOWpRY19Kb3BlM1FCZUk3YXI3clVTbFQzODZIcVNScjNROVNxNGxjTEY5LTVLekNQX3RodGxSUXFFQ2ttdkw1b2lyUHFmTFJmVXFGSVEtb0QyUHIzNm83amZTQWhqQ2h6YjgwaE1wYU1Femp4S2pKelBqRExNQVRWWFY?oc=5",
+   "summary": "What Would $1,000 Invested in XRP at the Start of Every Year Be Worth Today? 24/7 Wall St.",
+   "published": 1798577820,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798578098,
+   "id": "6da11765c9e0604d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "712f862fe8d0c359": {
+   "title": "X Money is testing select cryptocurrencies; its bank partner integrated RLUSD, not XRP, into core banking. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTTdndlR3TjA0SWNBMFp6UElndUpKRm9nODNIUU1IYTRibXFZVUtpV2ZfLWYzNlc5YjI1UTJwcWJnQ1dMUWlsRkFHdl9STTFVYVlwYktKaVhqQzMwdUVoalgzazBReGpldDZyd19saXhGY1M1bVotVFZIRmNpU1pXNlZHaw?oc=5",
+   "summary": "X Money is testing select cryptocurrencies; its bank partner integrated RLUSD, not XRP, into core banking. Pluang",
+   "published": 1798577613,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798578098,
+   "id": "712f862fe8d0c359",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1c057f432a8e4ec": {
+   "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUIzY0RuWnF0eE94bWdTT3gxazJjRS1EV3Y2NUVoRnpYVHBGYWQtWmNWRzlxTjVTMmJEMHF4Xy1rcURTTExaZ0NzekhGTW1UWU1Od2dXTlpIT044WWhqc1RPdV9TSFQtV0U3R1Exel84Y2dXdWk0MEg4M0E1MDJGOG1pQ0c4U1hwVVM4LVpyTzNHTDBLRnlOb2l6Zw?oc=5",
+   "summary": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? Yahoo Finance",
+   "published": 1798576561,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798578098,
+   "id": "c1c057f432a8e4ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "5db8ebc60cdeb8c5": {
+   "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdDF0Y2ZtNDVZb1N3Q04xYktYc3lZbGZMdWtieUw4TXJ2S3F5SUdCbVRrektQcGtEZTZDLWhhV0dOUUJkX3RKQUpaMXQ5cUtqdXVPRmdoSHBSSVFsX1RNeXlmdE1CZy01SWdKbkIyQTFtdTRLUHo5RFBQTWNycV8yNmJjODM5N2w1eU1pT1FBakRKSG9waGZKcWdEN2NpcWs3ZExRN2xoNHBlc1ZUbWVDVkJOYjk0RnRuQ09ONlg0ZlB1ZnI2NVY4aVNvS2RDQ3hQd2poMkkxLV9aNkZyQVhfZTZWeVQydHhMaXhr?oc=5",
+   "summary": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? The Globe and Mail",
+   "published": 1798577236,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798578098,
+   "id": "5db8ebc60cdeb8c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
