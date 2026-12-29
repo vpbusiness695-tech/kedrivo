@@ -51,12 +51,10 @@
   "BTC-long": {
    "coin": "BTC",
    "direction": "long",
-   "since": 1798515097,
-   "until": 1798522297,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798526484,
+   "until": 1798533684,
+   "status": null,
+   "trades": []
   },
   "XRP-long": {
    "coin": "XRP",

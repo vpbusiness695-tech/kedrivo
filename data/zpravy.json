@@ -1,153 +1,5 @@
 {
  "articles": {
-  "d90cec517de67188": {
-   "title": "Paribu Links $13.6 Million Theft to Security Tool Flaw",
-   "link": "https://thedefiant.io/news/hacks/paribu-links-13-6-million-theft-to-security-tool-flaw",
-   "summary": "The exchange says its custody system blocked 214 more withdrawal requests. CEO Yasin Oral said the findings pointed to AI use, but the report did not identify a specific tool.",
-   "published": 1798353185,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798353672,
-   "id": "d90cec517de67188",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d1c88cc0335d6a9": {
-   "title": "Ethereum price Today at 1:40 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jQkpiQXJabkU2dVNCM1JxVE15NXduNXl3eFFUOFB0Y3FDSXhKbFEwUm1tVmt5Z2ZHXzlWZ2swMGEyMGpNaXRpU3oyUjQteEtvbEpMQ1VUQlVjWUxnWjAzZW1HVzFjakNHRWZieTZCRGs2NEMwT3c?oc=5",
-   "summary": "Ethereum price Today at 1:40 am ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798353485,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798353672,
-   "id": "7d1c88cc0335d6a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 40
-  },
-  "847b74f4728381f2": {
-   "title": "Ethereum price on 26 Dec at 3:30 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2QXYwd1o2b1hCdUc2NXRmbmFxb3hGZ2NDMkdFYngtam96ZmwyTzFQU1FtNXU1aVdCckI0Uk5XY19xRTAxZXpuYWZlSFhLYk5KY0JRN3VTcHhBakdhN1JBejlqN29hMENRQUs4Tk1obUU5MUZXdnc?oc=5",
-   "summary": "Ethereum price on 26 Dec at 3:30 pm ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798353484,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798353672,
-   "id": "847b74f4728381f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 40
-  },
-  "1ef5b7c1a8ed996e": {
-   "title": "Cardano price Today at 1:45 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aUHU3R0I2clNwaDJsRzUyVEVDRlJUMUpZTUxnSmpqdVVTeExjSUoyMzQ0cXZrWXRzTzR0b0JYWFYtVXhRcVVLdVJORjBBRUtMTDVyUjFoSHViWlFHSEVkX3JINk1Kd2J0aHJfeDJlcmRXeW5o?oc=5",
-   "summary": "Cardano price Today at 1:45 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798353485,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798353672,
-   "id": "1ef5b7c1a8ed996e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 40
-  },
-  "708160362391c6d5": {
-   "title": "Litecoin price on 26 Dec at 3:30 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VTXA2YTJhcktfT2owbGcwS1NiUEtkVkdrUkJBUGcyYVRFVGZNWXRiQ0FYZVlWVTlZQjNfOW1hNFlSS19KM3YzX0FCWm4yX2J0YmhFcXFBb2ZvTDVhQjFoMy1RaWtJU3UzbVlvcHBGUTA3alFZZEE?oc=5",
-   "summary": "Litecoin price on 26 Dec at 3:30 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798353484,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798353672,
-   "id": "708160362391c6d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 40
-  },
-  "c675f108d82b41b8": {
-   "title": "China plans 2027 capacity controls with no targets or deadlines - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55dnlwc1VsNjBIUmRkVjdhTk5yUTUwQUdCWUpjTVU1eFhFTGJtbmtwbzlpOHUwbE0yX3E0dGxSSjBMY3JLTlAwRmhvNGFjUE56aWdzYjVtOHoyVjlhMUFZMlBGQWp5ck52YWZIT0F0NA?oc=5",
-   "summary": "China plans 2027 capacity controls with no targets or deadlines The Cryptonomist",
-   "published": 1798353323,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798353672,
-   "id": "c675f108d82b41b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ca98bc560833aa59": {
-   "title": "Nvidia posts $107.6 billion in quarterly data center revenue, up 110% - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54UmtlMUdJS1lUb2QwcHdfaEhxaS1PVzQzS2NNbzE3T3dkeDg0eHRueHpweFhYNXFnV2J5NEdCS2U5UGtzS2NsSW5TMm41ZjN6R3dMMWkyb3VPempZMWNyTUFXOEV3R1dVNkR0cDEwYUR6aTVt?oc=5",
-   "summary": "Nvidia posts $107.6 billion in quarterly data center revenue, up 110% Crypto Briefing",
-   "published": 1798353295,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798353672,
-   "id": "ca98bc560833aa59",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "79efc1567178a3e0": {
-   "title": "Dragonfly partner admits $150K Bitcoin blunder despite 75% prediction hit rate - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zOGxtZ0Z0N1JjVXJKdXRadkYzWXk5S3RlbVFMQlV1M2g2TGJOYTExbG80MlpYUHZXM0NYZ214OThpaUdnZHozXzUtMUhZbHZJY2lCUVlrdV9Ra05zZEt6aFFMbzZwMjBZSTJwa1hHNFZRMVd2UmVxOWZoYWdTc2s?oc=5",
-   "summary": "Dragonfly partner admits $150K Bitcoin blunder despite 75% prediction hit rate Crypto News",
-   "published": 1798353480,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798354268,
-   "id": "79efc1567178a3e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3c5b58d05d608d20": {
    "title": "Bitcoin struggles to reclaim $50,000 as Fed rate fears and extreme market anxiety weigh on crypto - Business Upturn",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTGVGTXZ5QVo4WXpuLWxTXy1iTHlPNE1PVm9FWDI4Y28zb1EzdzJicExYMmI1Nld5ZlhrbEZQellDTW94NTNVMzZGdWhhMTRoZGdEVy03aXlZN2RSX3pUVk5mQS1STnlnc2lkYVktUE5URW5yYTNLb2ExLWhKN0FGLXhRa3Z0Mk9ENlFuMTFRcVQ0TnpZeGZUa0pNdFpzZ0VudWR2dWotU3dhMldCNjA4T1B0OEJ6SWdvY3RjdlVJMjFpb1pJQlA0NWtEV000c2thdjNDTWU0TkJlTTRERF95RC1WWGFqNjAz?oc=5",
@@ -185,27 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d8b90393e951503d": {
-   "title": "BNB Price Recovery Faces 3 Key Levels on Daily Chart - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQazc4Rkp0c2JfbU5SVGQzX3M2akJtZzhBQzlJMjlIVzF4R19odVBEay1DUlR3N0NGRUFYcUJadGlJYXVXa2c0VlA1NFFqdzB5ZHlCQVl1cjFvMm9WOWRIRXdYSU5lWTRidjJhZTJoWlFtd2U1ZG1CcFBBamFmenJOcVlTak9GSEs2OGRDTDdNWTBkeEl3SW1fbA?oc=5",
-   "summary": "BNB Price Recovery Faces 3 Key Levels on Daily Chart The Cryptonomist",
-   "published": 1798353548,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798354904,
-   "id": "d8b90393e951503d",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ce159facac986af1": {
    "title": "Bitcoin mining difficulty falls 5.94% in second straight cut for miners - PrimeXBT",
@@ -284,25 +115,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "56efe87736e955a4": {
-   "title": "Solana price on 26 Dec at 11:30 pm ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nc2VmdzNLVkxtZUNQdmxHN1RBSzFhNXVJV3BKQVd3d3lOcENHN0xDM0pZYXQtcm9PdU5FQU5Od21YSl8wNDdxX190MHJzTUxpVWhjRzMzT2tTbkpBejQ1N1hTNDl4TEV3bVpvVU1TaktRWkZK?oc=5",
-   "summary": "Solana price on 26 Dec at 11:30 pm ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798353242,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798356078,
-   "id": "56efe87736e955a4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 40
   },
   "f28d2ac0fad49413": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning leans long, but spot momentum stays flat - Blockchain News",
@@ -602,25 +414,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a32ca7887553aab3": {
-   "title": "Ethereum price on 26 Dec at 11:20 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PU0kyaTgzd3VCazNFN0l6VG41bDRVVHZHbWkyZWZCeXNjY1FMbXFEVzlvdFZ4MjRLVFIwUlN5dUlVZDU2SmhJU3hGN3JrQ2ZOVUR1T3Q4STZ2Qkp1STJMSE1INVJSMnBiMEtCUloxeWhvcnZGa3J3?oc=5",
-   "summary": "Ethereum price on 26 Dec at 11:20 pm ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798353244,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798357280,
-   "id": "a32ca7887553aab3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 40
   },
   "fcdb9d0eed16753b": {
    "title": "Ethereum price on 26 Dec at 4:20 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -1240,25 +1033,6 @@
    "big": false,
    "cluster_size": 12
   },
-  "a573e90aff057e15": {
-   "title": "Solana price Today at 1:40 am ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EQ0piZkNXZ3RCcWJ2ZlJfVmdyQ1VfQTZBcE1aSjhhNUhrQTljV3cyS2JJVGN6UE1yYnZ2M2gwRk55UnBQVnpjSjBsTEJ1c0FyRnlQbUMyY0tKTElDXzRqelpieGZ5elhPWVdoNmpVV0kwSG8?oc=5",
-   "summary": "Solana price Today at 1:40 am ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798353485,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798360870,
-   "id": "a573e90aff057e15",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 40
-  },
   "7104c710ff3f0a72": {
    "title": "Ukraine Signs New Crypto Rules For Tax & Licensing - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GdWJTRk1KRG1iRmNlaDIxVnJJSERuclNOcjFqT3UySDQ5WE5LWWhfYkdFSHdkR0QwdUwzZXY0S3NIbHFEUzkyMXRoYVpfekpyNzNSNTNqd0hpQ0NBdEcxUDktQ2hLbTRtOVg3dkk1V0VyYWlDS0M1a2NBVQ?oc=5",
@@ -1481,25 +1255,6 @@
    "words": [
     "drops"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe885f221bbd1737": {
-   "title": "Satoshi's $50 Billion in Bitcoin: Will Quantum Computers Move the Market? Odds of Movement Double - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4bTZNYUVrM1pqa2xKVUVsU2xVZkN3NmdwR0lHNHJzaWs4UFcyWWFVWVpZcW1aN0g2c3k2NTloQWF3X1VNQWMxX1k3YTlhVnVSVmRCZUotM1pTMm9MY0xXUkF6T3oxdXZkUHNaQlFqakQtOXRsbGc?oc=5",
-   "summary": "Satoshi's $50 Billion in Bitcoin: Will Quantum Computers Move the Market? Odds of Movement Double BigGo Finance",
-   "published": 1798353300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798362686,
-   "id": "fe885f221bbd1737",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -1993,25 +1748,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 48
-  },
-  "6b41db63fed76958": {
-   "title": "Solana price on 26 Dec at 3:30 pm ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0ydE5SUmJfMlF2M3E2b3RzcjMxS2FINGhaa3czNzl5a2JfdGt4NmR6R1JQZFhjdFYwT0oyS1pXZXpDRF9GeHgxMUZyaGkxLUpsU1dSNUNSQWx1SGdtMmsySWEweExGanF6SDZJU1RkcUh4dFE?oc=5",
-   "summary": "Solana price on 26 Dec at 3:30 pm ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798353483,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798364464,
-   "id": "6b41db63fed76958",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 40
   },
   "ffd70c92ff55ae2f": {
    "title": "XRP Ends 2026 Down 56% Near $0.81; Can ETF Demand Fuel a 50% Rebound in 2027? - finance.biggo.com",
@@ -4633,23 +4369,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 61
-  },
-  "672729a2426ef3f8": {
-   "title": "Paribu Publishes Preliminary Report on $13.6 Million Attack: Were Customer Accounts Accessed? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHlkZzdScDhhVXBuVkVlRHZreVhmdDI1UXV1UWx0Vm4yZ0xJYkhJR3ptbXlpREJvbm42XzRYUG53VGhGUWsySzNwQlVoTDdTUG0wMHU4eG9kOUNXQjZGQ1NQNkRjdmhrdzNuVUgtUEdVZGY0Wk56U20yekRrNURkb0stZlNCWkhjeDJha1RjMjhrclJvUjBXdDVfTnM0ZXRfdTdzbXdCRTJuM0d3Q2VGY0ZyYzh2VXpGMEx2d05aeW9yWTRpbkw0RQ?oc=5",
-   "summary": "Paribu Publishes Preliminary Report on $13.6 Million Attack: Were Customer Accounts Accessed? Koin Bülteni",
-   "published": 1798353524,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798374688,
-   "id": "672729a2426ef3f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "56092c73b812f79d": {
    "title": "[Op-Ed] South Korea Must Establish Trust Rules for Digital Asset Market - 매일경제",
@@ -22315,7 +22034,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "4b0979e4efde0832": {
    "title": "Pound to Dollar Week Ahead Forecast: Fed Minutes Pose Downside Risk - CurrencyNews.co.uk",
@@ -24212,7 +23931,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6ea51190c021fe31": {
    "title": "Ripple (XRP) Price Today | Quotes & News - Moomoo",
@@ -46928,7 +46647,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 5
   },
   "ddb2aa07d4949523": {
    "title": "Mt. Gox Moved $1.66B. What 10 Past Moves Did to Bitcoin for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView",
