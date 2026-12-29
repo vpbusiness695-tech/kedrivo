@@ -5,16 +5,20 @@
    "direction": "short",
    "since": 1798553497,
    "until": 1798560697,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798560000,
+   "confirm_price": 1544.27
   },
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
    "since": 1798553497,
    "until": 1798560697,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798560000,
+   "confirm_price": 48271.0
   },
   "ADA-long": {
    "coin": "ADA",
@@ -71,8 +75,10 @@
    "direction": "short",
    "since": 1798554687,
    "until": 1798561887,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798560000,
+   "confirm_price": 0.04613
   },
   "AVAX-short": {
    "coin": "AVAX",
@@ -89,16 +95,20 @@
    "direction": "short",
    "since": 1798554687,
    "until": 1798561887,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798560000,
+   "confirm_price": 0.7496
   },
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
    "since": 1798553497,
    "until": 1798560697,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798560000,
+   "confirm_price": 0.1227
   },
   "LTC-short": {
    "coin": "LTC",
