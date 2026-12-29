@@ -1,24 +1,5 @@
 {
  "articles": {
-  "0118f5548cf44d5a": {
-   "title": "What happens if Satoshi moves his bitcoin? - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLa25jSDF5Z2lTRjEzb1RuaVV0WEt0T3pDbkp2WlZGOXhMbWRiLUh0MWE5MHQwbVFnbS1obUU5X1hudExfUWktOThWejFNazQxVFQ0Q3ZySDFROUtWWW9GMTRYZThkbnJxUEE?oc=5",
-   "summary": "What happens if Satoshi moves his bitcoin? CryptoTicker.io",
-   "published": 1798373667,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798374067,
-   "id": "0118f5548cf44d5a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "fc4c9f9cca0804df": {
    "title": "Solana Traders Swapped $8.08 Billion in a Week. SOL Still Struggles to Hold $60",
    "link": "https://bitcoinist.com/solana-price-dex-volume-60/",
@@ -116,23 +97,6 @@
    "big": false,
    "cluster_size": 61
   },
-  "de67998d03c6d921": {
-   "title": "Gold, Silver Volatility Expected Amid Fed Minutes, Holidays - Rediff MoneyWiz",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkJnOHlHb29tTFFGc0VnVlVneGx4LXlfb3V3dGpfT2xwRUdYNHQ1QXg1VkhWNFB1UDhucGwxb3BDSU90RldjVUpJU2E4Zm5IWTB1X3o0d0NISVByM3FKMWJLWmdnUG1IbVRTRTFhTTdMOU1fWGFNLUJtTkFKM2VVZTdvb2d5QzFOYUZZRTFwNmNrV0tCUFVZMXFxd1pBNVJoTC1ETmNNcHZJSk5KNmfSAbMBQVVfeXFMT05zTnl5U2x2dFcxMHRWWUdud1UwTU5FbjZJUjZrVHJTamdPc0kxakpLQ3A5Z1Y5UnJIVWl6TUxPSVg2dDBsMlpRNmIydVpVRU1uRWlnMVZIakJJV0FOUnZLcktSN0tlb19XRUhXV1hCa3ZQNU1SVm9UdTFfbHRoTkF2b2UzWnNoRG9wZER2TmdJY2FINEgzUXE3ZlRiMGdtRWU0YncxU2p4YkRhNFUwYVFrbWM?oc=5",
-   "summary": "Gold, Silver Volatility Expected Amid Fed Minutes, Holidays Rediff MoneyWiz",
-   "published": 1798374043,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798374688,
-   "id": "de67998d03c6d921",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "fc08587280430b50": {
    "title": "Russian Senate Backs VAT Break for Eligible USDT Sales",
    "link": "https://thedefiant.io/converge/regulation/russian-senate-backs-vat-break-for-eligible-usdt-sales",
@@ -229,23 +193,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9c1c1ae1bf5c8138": {
-   "title": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVUNtTHM0ck5lTGhqc25tQVdKOW1FRUoxV3dEcEhfbFhHLWRyMERzNkoza3VYUEFDdjJNQkpwOHUtSXNmendFckRuc2lBVmRwWlltWkpmVWl0X2JpdVJFNUxaRzhKdmVMLUNFeGhxTkdMZUVwRC0tZXY1RW5ZQnJmem1MOVM3VXNtVC1FOV9oNVZCTENqSGdpUXVBQUJ4NVBKdnZLMzQzcngwa1hWeGFDZ0xFUllzVTU4SXY3LVRZMWR0QQ?oc=5",
-   "summary": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 The Motley Fool",
-   "published": 1798374062,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798375866,
-   "id": "9c1c1ae1bf5c8138",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 8
   },
   "994b41b1c36a2d02": {
    "title": "Nvidia Stock Heads for First Losing Year Since 2022 as New Forecast Sees $190 a Share by the End of 2029 - International Business Times Australia",
@@ -564,25 +511,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "347f80acc7a75353": {
-   "title": "$Bitcoin (BTC.CC)$ whale moves… - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM3paWTF3VWozaG9aSlZqQzVPRlFmM19ya29CcU8tZWRpMjZ2T19GN2kzbDNWUUFuQnphSGJ3cjgyb1o1ck16Nzh4ODhaTlQ0clg2WjVZX1pTSEJxcGN0NTN0djN4V0NMYzNuZEFiQ29aaWEzbndLdm9VOHkwOUpTcEJyLTV2N1k?oc=5",
-   "summary": "$Bitcoin (BTC.CC)$ whale moves… Moomoo",
-   "published": 1798373510,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798378283,
-   "id": "347f80acc7a75353",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "accbe41f3d317344": {
    "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share - WEEX",
@@ -6896,25 +6824,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "fc487b1a94449773": {
-   "title": "Ethereum (ETH) Exit Queue at 1.2M Is Nearly 10x the Line to Stake - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GYzFNdmtKNkdIUS1LN2M0ZXZyTmpVMkU2bnUxTkVxN1c3dlQ5azBJRk9zT1Q2V281ZEg0SEw4VXFlRDF0RWJwZldKOGtOYlloS0hmdDQ5UHJMUQ?oc=5",
-   "summary": "Ethereum (ETH) Exit Queue at 1.2M Is Nearly 10x the Line to Stake Cryptonews.net",
-   "published": 1798373940,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798407664,
-   "id": "fc487b1a94449773",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "058788450be7cd7c": {
    "title": "Bitcoin jumps 7% in one hour to $50,127, analyst Maartunn reports - Crypto Briefing",
@@ -23429,7 +23338,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1339ea838695fabb": {
    "title": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps - Investing.com",
@@ -27600,7 +27509,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "837b5b6c9968c493": {
    "title": "Russell 2000 Today: What Small-Cap Investors Need to Know at the Opening Bell - 24/7 Wall St.",
@@ -28010,7 +27919,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6b2390659addbac1": {
    "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook. - MarketWatch",
@@ -28779,7 +28688,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "969598d1bb2928b8": {
    "title": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
@@ -30089,7 +29998,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6f0a70447f710882": {
    "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
@@ -30657,7 +30566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "5dcacd1740d687d4": {
    "title": "Midday Need to Know: Bitcoin falls below $50K, travel stocks retreat & more (SPY) - Seeking Alpha",
@@ -31726,7 +31635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "5c87b46461228b0c": {
    "title": "Do You Already Own $42,000 Of Nvidia And Anthropic? - Yahoo Finance",
@@ -35928,7 +35837,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "3eeafaadb96d436e": {
    "title": "Is this bitcoin's Santa Claus rally? - Yahoo Finance UK",
@@ -46454,7 +46363,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "173fdd4dfa030f07": {
    "title": "Pareto Urges Users to Revoke Old Idle Finance Approvals",
@@ -49382,7 +49291,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "12438df0eeb9d957": {
    "title": "Crypto Regulation: South Korea Plans to Let Banks Test Blockchain - The Market Periodical",
@@ -50053,6 +49962,340 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5572cd493abafaf5": {
+   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+   "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+   "published": 1798546314,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798546874,
+   "id": "5572cd493abafaf5",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "212d9508b718d541": {
+   "title": "Kasplex to End Layer 2 Services, Urges KAS Withdrawals",
+   "link": "https://thedefiant.io/news/blockchains/kasplex-to-end-layer-2-services-urges-kas-withdrawals",
+   "summary": "The KAS bridge will stop operating when Kasplex ends public services in March 2027. The team did not give an exact cutoff date.",
+   "published": 1798546320,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798546874,
+   "id": "212d9508b718d541",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5cb88998d786fece": {
+   "title": "Bitcoin Treasuries Pass US Spot ETFs in SoSoValue Tally - LCX Exchange",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWkdaa1BJX3RGWF9SVjAtU2ZtbWJzN18yQUd2S0FhUTJEYTFsUmdrbUZVLS1iMFZCU2xZMWdnZkdmSG56YjlGUmJpVDRSX0YyZ29EdmNQS3pQRTBQZmpNTlNtclJZRGI5YjR1bzExYks2a0V5TVVQZEljZ1RCeGZGcWo5b1dUeFRoRWZiUXln?oc=5",
+   "summary": "Bitcoin Treasuries Pass US Spot ETFs in SoSoValue Tally LCX Exchange",
+   "published": 1798541938,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798546874,
+   "id": "5cb88998d786fece",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fa764b19b60db534": {
+   "title": "From Distant Threat to Market Crisis: How Quantum Fears Reshaped Crypto in 2026 - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0ZKMktQWHZUZlVLc3ctdmxrbXM1XzdfZGhfOURLRndrdGRqYnNnZVY2STFBcXpuQkhmMFRFTFB3ZGVQQ0ZDbHdXQThrMlBTZUdrcUc0V0NlZlB6Y0QzdHhRWkRLWnVsN2lDeTFwSGtCZFFEN1ZwMlZTbE5kOXZqTzFxZXNOdU9uN1E4X1dGeFRXV19jQ18ydy0xYkdDV0pueUNrSzdNeU9Zams?oc=5",
+   "summary": "From Distant Threat to Market Crisis: How Quantum Fears Reshaped Crypto in 2026 Bitcoin News",
+   "published": 1798543930,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798546874,
+   "id": "fa764b19b60db534",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7314933511f4394f": {
+   "title": "Ethereum Weekly Forecast: Oversold Weekly RSI Sets Stage for a Strong Rebound - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONlFLcGV3TEVQcXY0MHF5VVFieFpQcmZPbUxNbnkwZm83TjVUWE5IWnBOYjFmSk5CYm5qemZUOHhxeXZWQVFxb1hIWnBEbE1NVEpoTjQzdTJVUm0yRzQycy1sODVkbllkUmpCQUlhRVZ4RHVZRC1BT1Y1REc0WWk5bktNUFFmYTYwS3V6bGxKVjhkZG02ZFQxdHNobnRIaFQ5eUwxeHZQb3N4ZUVNVG9JYkdVcFB0YmFfeXZ1bGQ2T2tmckRGVlE?oc=5",
+   "summary": "Ethereum Weekly Forecast: Oversold Weekly RSI Sets Stage for a Strong Rebound FXEmpire",
+   "published": 1798546287,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798546874,
+   "id": "7314933511f4394f",
+   "score": 0.809,
+   "words": [
+    "rebound",
+    "strong"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0517a0ee87577a95": {
+   "title": "Binance Wallet Drops Cyber Chain Support: Move Assets by Jan 11 - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSjBEajYydUcwajYwYmxNZ1NpWUJIenBxOXFDUWdNb2xrMGRBSWpsY1p6QTR2aHRrUkpxd210WE9yaTVCbTRnTlZRWHUtcGpGcU1IeTNXLVA0Sjdwd1lQLXN5cFhsVDA5TDNUeEFuRXdlaWdJaTdBbVJyRUxnWS1Id3lyQ0hSN1ZJNlVodnBuNA?oc=5",
+   "summary": "Binance Wallet Drops Cyber Chain Support: Move Assets by Jan 11 CoinGabbar",
+   "published": 1798542840,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798546874,
+   "id": "0517a0ee87577a95",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "29fd777e10aefbca": {
+   "title": "Cardano price: Iagon starts preserving Cardano NFT files - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcUJmSEJEWk1fN0xhODh3cEthNDdpSDViQnp6TUJDTjI0bUR0VXZJenZLLTYxTlBGWjk3T01JQWNRYVBDV1VpOTl4ZVpUSU82bjFRVWJxUUFDVGVWNy03Z21sdjFCVmVPU0xFQWUyQWNrajMzc0kwNjFFMzhucnotbFM1WWpoMHBCOUtGRlI1S3NYXzZZNEw4NUJYNkR0SXUwRGQ2Zl9CX1BlYnFSR1QxdnNRY0tVY0xa?oc=5",
+   "summary": "Cardano price: Iagon starts preserving Cardano NFT files AD HOC NEWS",
+   "published": 1798546066,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798546874,
+   "id": "29fd777e10aefbca",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fbc3235d0d65b0c": {
+   "title": "Bitcoin Miners Face Fresh Challenges as Mining Difficulty Is Projected to Rise 8.52% - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ORG9tb2RUakVvbUVKV25QVl9qOG0xUHQ3WnNFaWJGQlA5ekRFVFNMTGhBb1FEeXpBM25xOEkyZHBuSnhqVmxYTzVWa0pEb0RLMlFvY3lsVHN1YlRqdEt2NnRfWHcwVEthS0hyemJiX3dFVXJzaDJkOUYwcTR1VDA?oc=5",
+   "summary": "Bitcoin Miners Face Fresh Challenges as Mining Difficulty Is Projected to Rise 8.52% Kriptofoni",
+   "published": 1798546500,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798546874,
+   "id": "1fbc3235d0d65b0c",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6b150586d6aba19": {
+   "title": "India Not Ready for Comprehensive Crypto Regulation: Parliamentary Panel - Deccan Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0pvSGlEc3lCbmh6cjF3ZjBKZ18waGZqeDMwRTZGNWl3dVVCZDFiMDUySmRTZk41RnNzZVhLZnoyeVN2emVSRXhRWXc0ZktYQ0s2QXpZaHNURzZ2MjdfZDhUSEdUb0Q3TVhPMm9GUjRPakdVeWJQbVczZnhCRUhqZWstM3hGcWFuYXdCTWRsTmR2TGdnT18tR3QyY3pIMWlsRWE5cU1McVotQjBuUjd4LUo5ckFCWmRFNlHSAb8BQVVfeXFMTzl3RXZIRXZGRUVBRVI5QmZOVXZjS1NRRXdpSEE0V09EQkxxT2dLT1NyRjNESUhkU1NBUVlLa19qRVZTelpITGExSUFXTnZ4cWl3cTEyTUgwTmlLem90S1JzVXVGX2FhTWtNaUVnVU1qRGNXUTN3OGtpREZiUmNJZWdqdFVVZ1VqMjRZOHcxMFRwT01tcnI0bW1hS0dhdTVBYkxCUHJIUjY1dGd4R0s0N3BZeGVrR3hxQXBuLWpSV2c?oc=5",
+   "summary": "India Not Ready for Comprehensive Crypto Regulation: Parliamentary Panel Deccan Chronicle",
+   "published": 1798546507,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798546874,
+   "id": "c6b150586d6aba19",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9ced1992009a4948": {
+   "title": "India not ready for comprehensive crypto regulation, says parliamentary panel - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdmppMERLWTU0U1A4NHFKREFERlV2a1J1c3pYOFVkOWNvNndMbTlxdVhwZzkwMnRpX0N3R1ZfSDNNYmFqc2duUWNEQVN0akloa3BOV1FRQkp2QXZyMlV5ZXE3QUFtOEFsTnV2elhKUDczaDhXUXR3ZnhPcDBwbGNOaWd5WGJuLU1EQXBMX3RSNmdLeGtXSlJ0b3lONjBReXF3ZE1vZ3VOYmlwcmVjNDFla0RDR3VBOU1iMHlFMjgxdGZNNzdVbms5dWdTaWZvVjVjd3ZzR2xUcS1SWWxuRnRUWXBCbVQ3U01NcEZJ0gHrAUFVX3lxTE12amkwREtZNTRTUDg0cUpEQURGVXZrUnVzelg4VWQ5Y282d0xtOXF1WHBnOTAydGlfQ3dHVl9IM01iYWpzZ25RY0RBU3RqSWhrcE5XUVFCSnZBdnIyVXllcTdBQW04QWxOdXZ6WEpQNzNoOFdRdHdmeE9wMHBsY05pZ3lYYm4tTURBcExfdFI2Z0t4a1dKUnRveU42MFF5cXdkTW9ndU5iaXByZWM0MWVrRENHdUE5TWIweUUyODF0Zk03N1Vuazl1Z1NpZm9WNWN3dnNHbFRxLVJZbG5GdFRZcEJtVDdTTU1wRkk?oc=5",
+   "summary": "India not ready for comprehensive crypto regulation, says parliamentary panel The Economic Times",
+   "published": 1798546140,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798546874,
+   "id": "9ced1992009a4948",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bb6734536fae128e": {
+   "title": "MiCA: the ESMA registry accumulates errors - Bit2Me News",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSW56OWkzcXNaazV4SEJ4aWU2R3NWaWVrLUQzUHhLNnFrM0tXZnh6TndKaGk5b2paV2dfVjhQb04wNkVqaXU2Z0l6Z3l4T3FZNmotLWJJLVUwRTFyMnZfdzhlTU5UcnBmUGlYX3lxUkc?oc=5",
+   "summary": "MiCA: the ESMA registry accumulates errors Bit2Me News",
+   "published": 1798538419,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798546874,
+   "id": "bb6734536fae128e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4bf006aab5cd8a79": {
+   "title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkRiUG92T1R0MzhrR3JhUjVJS1lJZjkwRWIzdFBFX05PN0ZyNFdCdHEzN1Axa1RlTVNZak5BZmZaMUNsT2pheHVZZzBxMzhRclZ4Y2tFTVl3MWhGNm9jMHpzam40a3lFa19VNG1yenUyb0pmTThSLUE5WUZBUXdsZno5M2lNNDhGUFVHS05La2U4c1VTaUNCTllBeVBFS0RheGZwNkF4dXljUQ?oc=5",
+   "summary": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. The Motley Fool",
+   "published": 1798546501,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798546874,
+   "id": "4bf006aab5cd8a79",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4fa1f114d8f8c96c": {
+   "title": "Breakfast News: Nvidia’s Road Ahead - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aeGRhMGlZXzVuRVhGbE42bXM3dXpfMVZ5SmpSdFkxN0F0MWRoREtteHQwOUFaa3lOUHd6ZEl3eUtlVXE2WV9TazBORF8tNTJOdUlDdlEwN3FlWVFhQS02WTc5UWZpZlRzTWVHSHg4UWtfaU5ZRWFfVnZXcGs?oc=5",
+   "summary": "Breakfast News: Nvidia’s Road Ahead The Motley Fool",
+   "published": 1798546501,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798546874,
+   "id": "4fa1f114d8f8c96c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46d147da2c2cabaf": {
+   "title": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92SlY1YjM5LXpGb1VncGkwbjdMTDlaTjNibDA5cnp5clYwRHdxeU1scGl3Sml2NDh2c2pYQzB2bE5LekloTTlaZXlSSHEtRWFUWTI3ZUkyU1cyYmRpdVFwbG1Jb3ZXWHE4VGNsczhrNA?oc=5",
+   "summary": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch BeInCrypto",
+   "published": 1798516800,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798546874,
+   "id": "46d147da2c2cabaf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c9d29e8943389f06": {
+   "title": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWV1WVNua0RqSkdHdDgtTlg2RS1HMHZWLUVKZnhMT0VnN0hxcXp2NHFRR3lhX0JNb0Z4clowem4yVF9oTW5mRHRrTzNMYUlwZ1NlN0k5UlhoVnAzTXVDU1FfRDd6N2dsaFFtWUJvSWdEZXI3dGdzV1hZMHB0cVVKd2JBS09McnNNZW5udllxODIyUU15eURXbA?oc=5",
+   "summary": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right Yahoo Finance",
+   "published": 1798543226,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798546874,
+   "id": "c9d29e8943389f06",
+   "score": -0.905,
+   "words": [
+    "loses",
+    "war"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50ff17abf27b3c2f": {
+   "title": "NVIDIA Tokenized Stock (Reality) USD (RNVDA-USD) cryptocurrency profile and facts - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jaEk4ZVFRSnFULW1sOVhMYW9aYWdCcU1NMGd0X3hnUzh6WmI0ZUVQUWNDUXFORjNhRmRIbEo5QnhyWVdnT2hURzRGSzdfemxkT1RadE9Tc2tpVmhjMnhkVDBaMA?oc=5",
+   "summary": "NVIDIA Tokenized Stock (Reality) USD (RNVDA-USD) cryptocurrency profile and facts Yahoo Finance UK",
+   "published": 1798535939,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798546874,
+   "id": "50ff17abf27b3c2f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8802ecd93058bfe0": {
+   "title": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWVTcmJJMXRkOVN1akx0NWFtZE5PMXJGcTBhS1huRTFrbEZYMm5YdEtucU50Wl9hNGRyUEZzcnZMMXhjTGVha0k3bW5ueUoxYXBIMy0tV25jbmpUS1Z1QjEzNW94WUJGaEhjNDMtSWczdVVCM3E0WUdKM2xRQWFlLU9KRTF1OEVfc29qOEVqQnRWa01RcHllMlYxeFRhMjJ4YXRyeWROOWdxakdBdEphU1ZmbGFqOXc?oc=5",
+   "summary": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow Forex.com",
+   "published": 1798541672,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798546874,
+   "id": "8802ecd93058bfe0",
+   "score": 0.635,
+   "words": [
+    "rebounds"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0706df787f8f8fd4": {
+   "title": "US Treasury yields rise as 10-year tops 5.09% ahead of $44 billion auction, Fed minutes | Hindustan Times - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUGxRVVZ0bGVqNWJlT0Q2b2VkUVlla25tRVd6UmRhRUZFVGpGZi1NcGgyOFpRa3gwWU9vbFJrZ1hMN3NOaklCMnhlMHV0eGgtQWRtc3hCUTdBTHVqZDFGV1NOV3VZVENBZE9OUlFzSGhydDlkcW9XeWozNXBRVDlKWjhSOFNnTW9DN25Vc2FNX0xaSHhCc2ItZ1lkdmM0NlpKTnlGNE5Hd0wzdGJRNThyVl8wNzZMRDZMcjZpMlpMRFV0RzVIOElDYWtPTVlWa29KSnoyUXVjSWNnVkZLa1VyZlBvTzV5MHdEMGFv0gHwAUFVX3lxTE5LRkc0bk1XTG41R190UzRtMUdPMHdLZGxGRUY5MTdxSnZaNEcyYlpZS2kzMWdnY29VQ2J1bHpHelJaelk3cGpFbnZjczk3d0RZcmI1LTZWcDVwQXlfRExzSVNmXzdCOVROSTZ1NzRTTFVGTXdHYUkxMEt6bHg0VzBjdGRtc1NScTNLc0FHWFdneDRqcTJwdEtCa0t5bFdFOU9oYVhLek5Wb0k2TjBNSVdBWElVV3lnX09mRVN5WjhwelBKdjFxSEZIZlVVamR0UHNsZkZtbk02MV9OREVDT3pBXzN5VnQ4a1hjVHdXT2lpeQ?oc=5",
+   "summary": "US Treasury yields rise as 10-year tops 5.09% ahead of $44 billion auction, Fed minutes | Hindustan Times Hindustan Times",
+   "published": 1798546102,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798546874,
+   "id": "0706df787f8f8fd4",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
