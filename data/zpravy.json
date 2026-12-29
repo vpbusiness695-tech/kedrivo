@@ -23,23 +23,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "99daef1f23d85b05": {
-   "title": "Reading vs Peterborough United: Spread - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ydldpb18tQWE3UmhhMFBxSktxN0VPVndUdnNEUTBnbk1zSzdEZThuUU96aUhWbXcyT250Rmp2ZmVXWGVobG9SRUJpM2sxRUFPYVRNMkYyN2pQQ0VKdy1BQzdyanVGNm9odjd4ZlhWLXdkcGU4cC1lNi1n?oc=5",
-   "summary": "Reading vs Peterborough United: Spread Coinbase",
-   "published": 1798397614,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798398006,
-   "id": "99daef1f23d85b05",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "20d714b89b5262d7": {
    "title": "One OpenAI agent wrote a love letter to check its math and another proposed marriage",
    "link": "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/",
@@ -96,47 +79,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "223cfe31cd7fca7b": {
-   "title": "US National Debt Surges to Record $40.87 Trillion: Implications for Bitcoin, Stock Markets, a Fed Pivot, and the 2027 Outlook - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdnpFVXJnaEVoSGFKcmdWdTlVbVdzd0ZUUlFDZE9KZjdvMHdLSTh4R2J5ZV9ydVAweUNYalpVZE10eWRWWHpJSFpmT25sWWtlM3RzLTBhUVNUR2pHVGFEdFhMdVMtQTlwM2hRelRZZmlYZlFsYjdTLXVmM3FjZUt1Q1FOY0M5aXFpb050SEF6cDYtSUJwRUx6eDFRWUNqV3ZCbkFuQzIzdUhHQTVWVkl6ay1pekl2dzBhWGhWVUMzdXZWT2NXcldILWJKNENVSENwV0RaNlRXVDNsR3M2aUg0NTUzMEFhNU1rUFNqdHJQa1V1N2hEUHBsTnBrbklJUQ?oc=5",
-   "summary": "US National Debt Surges to Record $40.87 Trillion: Implications for Bitcoin, Stock Markets, a Fed Pivot, and the 2027 Outlook Crowdfund Insider",
-   "published": 1798397786,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798398674,
-   "id": "223cfe31cd7fca7b",
-   "score": 0.929,
-   "words": [
-    "record",
-    "surges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "67529f4259da4749": {
-   "title": "Bitcoin’s Monetary Policy Remains Steady as 2026 Ends - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUl0LTBYa3dwZnA5elVSQUh3NHplWVhWMlp0Y0x5ZjZJM1Z4STJfSlhVbm0yNzJDSmdreE5tOGVvaExWeklULVMxS180X3ZLZWtSWk5FRldCLThtTHNNbTU1RVFJTmtfWVV2REc0ZDZFOG9oZ0FzT1pjVnlGZkRkdjl3MA?oc=5",
-   "summary": "Bitcoin’s Monetary Policy Remains Steady as 2026 Ends Coinfomania",
-   "published": 1798397716,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798398674,
-   "id": "67529f4259da4749",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8c09fa4997dc7806": {
    "title": "AI Stocks 2027 Outlook: Nvidia, Microsoft and Alphabet Face New Test - FXEmpire",
@@ -29895,7 +29837,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2478120de4ae2636": {
    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum - TradingView",
@@ -31358,7 +31300,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "5ebf5d3a965a6871": {
    "title": "Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt - unchainedcrypto.com",
@@ -40971,7 +40913,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7992399b52a6065a": {
    "title": "KuCoin EU Sanctions: Why Are Crypto Users Facing AML Flags? - CoinGabbar",
@@ -41391,7 +41333,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "080ef156e1673af0": {
    "title": "Lite Strategy Receives Nasdaq Deficiency Notice over Sub-$1 Shares - index.vn",
@@ -42118,7 +42060,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "12be2d5fb4aa8f7f": {
    "title": "Binance Coin (BNB) Price Prediction 2026, 2027 – 2030: Will BNB Price Hit $2000? - Coinpedia",
@@ -46539,7 +46481,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "773f038c0eb5a183": {
    "title": "Is AVAX the Same as Avalanche? Avalanche Network vs AVAX Token Explained - OneBullEx",
@@ -50256,7 +50198,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8d62be3850951035": {
    "title": "Nexora Price Today | Live NEX Price, Chart & Market Data - Binance",
@@ -50273,7 +50215,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "07391c4384cf9997": {
    "title": "Dogecoin price Today at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -52460,7 +52402,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3628845b57317d19": {
    "title": "The SEC's Proposed Crypto Regulations Cite a \"Study\" by Two Nonexistent Authors With Fraudulent Academic Credentials - Futurism",
@@ -54701,6 +54643,200 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b52ac6c50c0c7169": {
+   "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+   "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+   "summary": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
+   "published": 1798570466,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798570731,
+   "id": "b52ac6c50c0c7169",
+   "score": -0.519,
+   "words": [
+    "approval",
+    "halts",
+    "sued"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20a2966b50d79a23": {
+   "title": "Kazakhstan Adds Locally Mined Bitcoin to Reserve - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPME5Bd04wNGNxWm1QMW1hYzlTdWZLM0tjbEtCdkxJT0J6eGhQV0lQbEJBQ0gwaEx4cXZJbVN0M21VVHFMTDdhX1B3bVpmT3N3VWh3M3pZdTJ3QTlRVDBEdmtCZ3k3TGkwbnNET0U1UlRscmRMT1FWaE1YQ2ZmSm96XzZhUURQMFlXRlZVd0diZkU3Zw?oc=5",
+   "summary": "Kazakhstan Adds Locally Mined Bitcoin to Reserve Briefs Finance",
+   "published": 1798570320,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798570731,
+   "id": "20a2966b50d79a23",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb8c1a7f08b8e328": {
+   "title": "United States dollar - Solana (USD - SOL) price chart - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Qd1drQmloZml3d25NTGp1Vldnd2w2eEZBd3gxSlJHaWZPaFoweUdPS3RJWXNJVUQtaFdDNmtIMDZfb0M1NmtHb3N5MmFNVktyV3JJWUlydk5rSEZDOS1wOFNqM0w?oc=5",
+   "summary": "United States dollar - Solana (USD - SOL) price chart Business Insider",
+   "published": 1798541725,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798570731,
+   "id": "eb8c1a7f08b8e328",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7c60c33045cbc645": {
+   "title": "Ripple secured final OCC approval for a nationa... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX290M0ZGaFVWeC1yZTd4MXY3b0RkYll0NWl2MkVjSjM4bW5CVnNQc2pLM0xxdlBBWWEzTTF0d3BBZDh6UTFJWE5sX0pSLUVGNWFvLXc4Y0FDdXRfV21DM1QtT1AwS0c3NHpRNmVCbE1rcVNBcVhWOGpHRVVuejVQQm9MTkdhTjVPcDZoNnZXWGQwNnBvd1YwNS1Dbw?oc=5",
+   "summary": "Ripple secured final OCC approval for a nationa... Pluang",
+   "published": 1798570450,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798570731,
+   "id": "7c60c33045cbc645",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e86d53d23ee4dd4": {
+   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UMVJUSk1fWEF3NGFZLUUyT0NETWtvNlktaGtrSGdCSlktOUJ3NFVrN3dDVURyTG9BeHhlVWZIZEY3SDJCVDUwU2ZlOGczVHY0YlFGWkJB?oc=5",
+   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
+   "published": 1798549740,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798570731,
+   "id": "9e86d53d23ee4dd4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "9795b2cde1e41948": {
+   "title": "Convert 100 JPY (Japanese Yen) to AVAX (Avalanche) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EeWU1cnhEdm9rNWtHT29fc3BKMkUtaGp0c3h4Z1oxelZNVnZEQ2hYQWFuRExJRUxBV3Z5NmV4SFJ0VTExTFFKaTdzXzRnZHFnZFBxbkx4eDRHYXdBNkE?oc=5",
+   "summary": "Convert 100 JPY (Japanese Yen) to AVAX (Avalanche) Bybit",
+   "published": 1798502400,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798570731,
+   "id": "9795b2cde1e41948",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "da621b616e72a38c": {
+   "title": "Why is Nvidia stock struggling to rally? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNFBrSWZFblBNNTVnNVd1Y2RvWWVhR3Y5akR4RmtBNmNsZHR4R1p2U3gxWmZsejgzZGxaVzR5eU1OeTh1cXZSYmdJdldWUUs3YVBnQU5RaXNnOEE4Z0NsZkM0dVpMX0hQSmhqWnhtdWpUclZfNmZJZ3EtaEVMTTFvdHFiRTQ?oc=5",
+   "summary": "Why is Nvidia stock struggling to rally? Invezz",
+   "published": 1798570405,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798570731,
+   "id": "da621b616e72a38c",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9def1d9017d73dcd": {
+   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
+   "summary": "Federal Reserve raises interest rates, citing persistent inflation Mahomet Daily",
+   "published": 1798566399,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798570731,
+   "id": "9def1d9017d73dcd",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b4870e0640e55392": {
+   "title": "Homebuyers are cringing at a 7% interest rate, and their parents can’t relate. Why it’s so hard to afford a home now - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSHEzLVJjVGc2Q0EybnI4bXctaWo1LXF1bHJOWElBd3BTSDg3VnU3RGtlalVZdlE3WHJvU1lWdENnSDFSOHU1Q2EtUlRZWHRPVThMaWFGRzJZd2ZRLTlsNG80MzlXazh1aVczblJhR1RUVHNPZ1dzckQ1YTA5MDVvb1pFdF83T0ZGSVBLQkRxYlpsLVliS1E2amJiT194Zw?oc=5",
+   "summary": "Homebuyers are cringing at a 7% interest rate, and their parents can’t relate. Why it’s so hard to afford a home now Yahoo Finance",
+   "published": 1798542900,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798570731,
+   "id": "b4870e0640e55392",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4dceb214ac000b39": {
+   "title": "US 30-year mortgage rate falls to 7.46% as home loan rates are expected to stay above 7% in 2027 | Hindustan Times - Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOWxhWEoyazhhWnhDX1oxSTc2NVo3RFJtWGFfSndQMUZRU2RYRkVsRXFxNGZJSVhIcXJ2Nk00Qk9vN3kzWnkxZldPZlpUNl9GUEdNeEtkT0lFNDZHSkF4dVBWUWZlZXJWOXVwVHJDNHl4OTZpSEdpb1NtUHowTEFEaHZYMHNfWVJ6R1d1cFBOcUwyZWNaWV9IZ1F5V0M0Wk8taDVHUl9RN2xZeENydnU2OHpnVEpnNHBnNG1Ub0M4WThmVkNqVGxCS3hQbndGSURhY05PZXlhMVNNNl9qQ0tFZEZ2QmtoYTZfcEJIbFFmNkFST2NHQ1RzeUVTcEhGd9IB_gFBVV95cUxOOWxhWEoyazhhWnhDX1oxSTc2NVo3RFJtWGFfSndQMUZRU2RYRkVsRXFxNGZJSVhIcXJ2Nk00Qk9vN3kzWnkxZldPZlpUNl9GUEdNeEtkT0lFNDZHSkF4dVBWUWZlZXJWOXVwVHJDNHl4OTZpSEdpb1NtUHowTEFEaHZYMHNfWVJ6R1d1cFBOcUwyZWNaWV9IZ1F5V0M0Wk8taDVHUl9RN2xZeENydnU2OHpnVEpnNHBnNG1Ub0M4WThmVkNqVGxCS3hQbndGSURhY05PZXlhMVNNNl9qQ0tFZEZ2QmtoYTZfcEJIbFFmNkFST2NHQ1RzeUVTcEhGdw?oc=5",
+   "summary": "US 30-year mortgage rate falls to 7.46% as home loan rates are expected to stay above 7% in 2027 | Hindustan Times Hindustan Times",
+   "published": 1798567622,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798570731,
+   "id": "4dceb214ac000b39",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
