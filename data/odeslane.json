@@ -6,7 +6,7 @@
  "navrh-LTC-short": 1798459304,
  "navrh-BNB-long": 1798327262,
  "navrh-AVAX-long": 1798133481,
- "navrh-ADA-short": 1798449677,
+ "navrh-ADA-short": 1798552269,
  "navrh-DOGE-long": 1798018874,
  "navrh-LINK-long": 1798237278,
  "navrh-ETH-long": 1798330274,
@@ -17,8 +17,6 @@
  "navrh-XRP-long": 1798310470,
  "navrh-LTC-long": 1798128097,
  "navrh-ADA-long": 1798248702,
- "zpravy-6a8b5a727ec6d5f9": 1796737860,
- "zprava-6a8b5a727ec6d5f9": 1796737860,
  "zpravy-b25d5410367f7352": 1796738488,
  "zprava-b25d5410367f7352": 1796738488,
  "zpravy-2bc6a66b87fc6014": 1796739038,
@@ -4226,5 +4224,10 @@
  "zprava-0c616da84581e162": 1798550430,
  "zpravy-9b13cf1bb08aef87": 1798551086,
  "zprava-9b13cf1bb08aef87": 1798551086,
- "zprava-742ad280d7905cb8": 1798551086
+ "zprava-742ad280d7905cb8": 1798551086,
+ "zpravy-72b6b3694b5d8999": 1798552269,
+ "zprava-72b6b3694b5d8999": 1798552269,
+ "zprava-95f323397a96906e": 1798552269,
+ "zprava-3d299ad0e66fdc15": 1798552269,
+ "zprava-82dcbab099f7dfb3": 1798552269
 }
