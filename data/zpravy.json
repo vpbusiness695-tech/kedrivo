@@ -1,117 +1,5 @@
 {
  "articles": {
-  "0204dbf25f5ec637": {
-   "title": "Ethereum Researcher Proposes Quantum-Resistant Crypto Wallets With Enhanced Privacy - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG45RmNMMlpYTDJSS2ZaVnRUV2RJMG90eXl3M1ROR3Q5TndBRzA1Q2RJSEdWenZPVlk1VmdnZmNOQ19rTzRyYkRJclJ1Uk4tdGpIREpCWEtIMllZZmwxLTBjekNMQWdJM1lNQUczbHpuTnhfN2tkdjJCX19zb05RZU1OZDhzMnRHMEdUSzY0M3BXZFhfV3VVdnhfaE1DNkxLWnRKOTBGdUM?oc=5",
-   "summary": "Ethereum Researcher Proposes Quantum-Resistant Crypto Wallets With Enhanced Privacy CoinGape",
-   "published": 1798391492,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798392077,
-   "id": "0204dbf25f5ec637",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b0da107766d6757a": {
-   "title": "Ethereum price Today at 12:20 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82ZFVwaDV6YWc1aWYxalBnSGdVS2xXRlB0YS1oWVpzNXRGb1dKWENSZnpmRGl4cjRYdkZ3RVhKT3dGLU80NlB1U0UwOXdGdS1NRHY0X3l2VnBaVjQzci1VTFZrTXN0ZDhzT0tIald1RHhxTF9BLTU4?oc=5",
-   "summary": "Ethereum price Today at 12:20 pm ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798391855,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798392077,
-   "id": "b0da107766d6757a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 55
-  },
-  "f6484f4510aa85ae": {
-   "title": "Ethereum price Today at 12:30 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcjl3OXdEOXpWVjNtak5CMTBOT2ltS0NkQktfQmxpUjFoYWowVWVrVzdGQTZmOVZTRFVHWGlqTmYxcU1mS3BSVzRvcHJueXlTa0oxdlpmNXJBcEcxcERZSnRYNWxJQU5kYXV3WFNjdEdndFd4TC1F?oc=5",
-   "summary": "Ethereum price Today at 12:30 pm ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798391855,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798392077,
-   "id": "f6484f4510aa85ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 55
-  },
-  "669d43adc2e71a79": {
-   "title": "Cardano price Today at 12:30 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLZmRqcUl0eHNsdUFYWGZra0U3YkFmNG43VjhCUlA1bllFVW81WTB5S1NweS1ielNPdDM0NjY5RjU0OUZLVmlHUmFsUHdFd3VHY3Zfc1RMZ0dOcWkxVnE1b3gtOUF0TVlSVmF6bjNGZWpMTlJhSnc?oc=5",
-   "summary": "Cardano price Today at 12:30 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798391855,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798392077,
-   "id": "669d43adc2e71a79",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 55
-  },
-  "319dcd5c73f96aa8": {
-   "title": "Litecoin price Today at 12:30 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94Wk0tRW5kV0M4N2FsdW03eDFxWlgybXdmU0s3QmJmN2FOUDhUYk8ya0MxNVpHY01VZy1nMUhVM3lKeG9iclNnS05JanB5Q1ZRc0F1WnA4bWR1Q2hQLTlmaUJFU2xDNktFV0RERzhLWXFXRGhmRTdR?oc=5",
-   "summary": "Litecoin price Today at 12:30 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798391854,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798392077,
-   "id": "319dcd5c73f96aa8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 55
-  },
-  "7d58fb1dfd30c296": {
-   "title": "“It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia? - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVRzb0NYVjhoTG0ybGRGcFpuVTBhVmJSR3J3MEFYbXlGSk05OWlTcTlPQk16YU41d1FrQzFyVjRZS2FQQmZMemFMZVMxTVpGSDdjN0ZNSHdtZmRiaW95NzNEQzV0VjU4andVOEpaLUlfSkpTcExBbkxoQzJ6Y0pPSGdjc3FpR1c0Vkt0V2t2bFdLUGtLWGlPVlJubFRYZk1wUTJudmQ3dVhUalhKWm53bnY2REVtdlBIOElF?oc=5",
-   "summary": "“It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia? TIKR.com",
-   "published": 1798391686,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798392077,
-   "id": "7d58fb1dfd30c296",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "81789dcc09a88d02": {
    "title": "Zcash Holders Face a $5.87 Million Decision. Four Projects Want Half",
    "link": "https://bitcoinist.com/zcash-grants-vote-december-quorum/",
@@ -372,25 +260,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b3e7b5eee48fd701": {
-   "title": "ETH price range on Dec 27, 2026 at 1pm EST Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2cyODR0RklfWHVGYThpOHprd2Q5NWotTFZRaTloMW5QbHQwWWw0WHo4SWN4S3k3SzNzSkhuaXdMRGtWM2M2Z2dUWU5TYUdwMFFSa1BjOV9qZzl2X1dfN0V1LVUwUktIQjNBYzJNQk84cUpEdWt2b3hsT1BfTXg2UHRMbUc4NXZKNi03T2RfMjFRTl9ZYVl3UjVSM0hfM3pmdUhfaVgxNXNFc2dfaEFfTVUwOHJqdw?oc=5",
-   "summary": "ETH price range on Dec 27, 2026 at 1pm EST Prediction Market Robinhood",
-   "published": 1798391771,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798395688,
-   "id": "b3e7b5eee48fd701",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 37
   },
   "dfc83b6e1041854f": {
    "title": "Ethereum price on 27 Dec at 2:50 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -1132,25 +1001,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "d2a066f97d0da0e6": {
-   "title": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - www.stonex.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUpSeTZEYzUtQ3dzODY3bXVtNnNPMkRfXzR3azlJVGlWRkhoS0lNNFZCdDQ1M25CMGhaZmJjc1VUZEdzTUl0bnZ6MWJwYTFTVkRWQzRJRGV1bFRBMlV0eW5OQkEzMHNLYmxZbzRUWnF5ZVhSLTZuWjVLekJUY2dzdERjOTRvanpLeENWMDJ0cFJLa19jMHhCY0NfcUczdVgwVi1zdzdFZFYzcVJmdy1XcGI0YlRnaGJj?oc=5",
-   "summary": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? www.stonex.com",
-   "published": 1798391995,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798401069,
-   "id": "d2a066f97d0da0e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bba443eefcf2268f": {
    "title": "Bitcoin Update: Is BTC Stalling Near $45,000? - www.stonex.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcktveGtkdl90bG10YXFyV3Y2YklxQ2wwbmlyZm5GT3l2THF3ZWtYNG5VSGJ1Yll1aFpMNEg1NG5LNHJDUmhoRXVlZ3ZueUhIZkVfeTJaSWVmTWplXzlqSUdEdjlJQ1FBc0hPRzZQV3E5STYtbUFXTkR5cElsbUFMMk1wQ1pHYmJpMU4tRTlKT1NNQjdw?oc=5",
@@ -1341,25 +1191,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3caa377cc020d09a": {
-   "title": "Solana price Today at 12:20 pm ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fQlpPME1ua2NGa2NuQ0NPVktJYXZzUloxcU1kUDQ5a04wWWZsVnliYlVtUWlzSXhnU0JvQy1MZldtME9fV3RXWW5EdFdPTlctS3V3aVEwbmVmRUQ5akRiMzZpanZNSXpWS3Ywbnc4SjA5NExD?oc=5",
-   "summary": "Solana price Today at 12:20 pm ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798391856,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798402868,
-   "id": "3caa377cc020d09a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 55
   },
   "1c22ac38e9624760": {
    "title": "XRP price at Dec 27, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
@@ -1581,23 +1412,6 @@
    "kind": "krypto",
    "first_seen": 1798404043,
    "id": "7fd6133b63b162b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0e2b3b866f696082": {
-   "title": "Zcash (ZEC) Ecosystem Eyes New Wallet Privacy and Security Research Project - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WaW1CYkd6a0hzUmVka1NvRllwTnA3Y0wtVFhjbnA2VmdVT2U3THVYM01WSVBxeV84VG9sblZTbW51WEllX0tmSldZa1B5cU1EYUlBblpIN0FaYng2RFVCTlpIWVRtOUVHX2h2RGZBSGlCUy1YTDZmUFV1OVE?oc=5",
-   "summary": "Zcash (ZEC) Ecosystem Eyes New Wallet Privacy and Security Research Project Kriptofoni",
-   "published": 1798391490,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798404043,
-   "id": "0e2b3b866f696082",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -5318,25 +5132,6 @@
    "big": false,
    "cluster_size": 27
   },
-  "0ebb457411fa180e": {
-   "title": "Dogecoin price on 27 Dec at 12:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBISjFHSHVReFppelp3SU1rcE5OazZsdTlqTW1MSF9fRmJFMG93TDhVemNES01HcTZXQ2JkRG03MU94dGxEb2J0SFlCOUJVdzBhMnZXV3AwMmhBVFk5SFRCSVRrSE42ODVMOFVGM2s3cDIyQnRiRzRr?oc=5",
-   "summary": "Dogecoin price on 27 Dec at 12:15 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798391700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798424474,
-   "id": "0ebb457411fa180e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 55
-  },
   "7d8b45489fa722ae": {
    "title": "The $10B question: Where is crypto safe after 2026? - TradingView",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQlNjLWZ4dC1tdlpqY3dQRTBjRUhQWXhEZmdPUVpLaU9CbmxHUnViU3V4ZkZUWnpFUy1pX2ozR0RyQlRHNlBkZ3l1SjllRjY0WktENEJVZmlsXzN5OUUxV2o2ZEdSUnBKT2tPUFV0SzZKNWRTeDY1Tk9idkRhVVpFZTFKYXBLZkNIXzRIWGF0dWFsY2JKbVJ2enNncjY2NTNjVXpKRkczOUFfVnEwd05FWl9n?oc=5",
@@ -5795,25 +5590,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "51a23802ad2222d5": {
-   "title": "Litecoin price on 27 Dec at 12:15 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FR1EtWkFEVzlnRHp6OGtKVzl3ZkxHVjR3WFYwMlVIYlJBYlYwTDhLUTE1NktMZXBfWGsyOHJ6c3J3bDRkMGlheE16OWFqbld2ZEFMMnVRcF96NFFqc0M1NjNjSFZvS1hlZFBiTVRGbG0wQTFNMndB?oc=5",
-   "summary": "Litecoin price on 27 Dec at 12:15 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798391700,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798426271,
-   "id": "51a23802ad2222d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 55
   },
   "6e9d6cd1043bf7db": {
    "title": "China submits draft AI law to top legislature for review - Crypto Briefing",
@@ -9978,23 +9754,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "220b49488f8a4247": {
-   "title": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNjRGWVpYSnJKUV9fNGpFZWUwT1lTYmhlODZpMEhWVEgxZFJYbWZJWndmeEl0X2hIU19lUFpzVmxUTjlmaHc4LUR0TENURi1SYzE2aURxRnhzYkV6dHVkekFNZzRRUHVHRkNSUGNpRm9fUFJ1ZEx5a2JtM3pYWWVXTVdObTQwRFhtd2Q4WXFJVXlhekJFYVF1QXFRcm1LUmF5VkFNdGZIY0tDYjRyMkZTSHZCaHdRSTh1LUt4bTZ5eFJjNmVmd01GU2dIVENjenRpc24yZkdCS0g?oc=5",
-   "summary": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival TIKR.com",
-   "published": 1798391536,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798441296,
-   "id": "220b49488f8a4247",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -17605,26 +17364,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "c18982af0b690bd3": {
-   "title": "Crypto Security Under Pressure: WalletConnect Data Breach and Paribu’s $13.6 Million Hack Expose Growing Threats - Tekedia",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLW1HbGlhdnV6emhQcEdmd253eUY4cEU3eDBVdU93UW0wWEtzaUVvRmpXS0RnMWlVREU0LURnREJhUHZkSElKeU5oODBFOFFUUzhrRkNna3ZKTXNkT1czcUJoWnRSOEVTeDhYNWYwSVMtakxiYWx5V09fZFRoYV82ckQzUzk1TUVuYjVTUEpTcm5TSTlhSFVZX2pBcmZIb19jNURNWUZ0b0tKMUJjUzRLSlBxSVlCWWFBVm1FbU5wUDlTX0tib19CQllQNkNMbU0?oc=5",
-   "summary": "Crypto Security Under Pressure: WalletConnect Data Breach and Paribu’s $13.6 Million Hack Expose Growing Threats Tekedia",
-   "published": 1798391984,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798460490,
-   "id": "c18982af0b690bd3",
-   "score": -0.997,
-   "words": [
-    "breach",
-    "hack"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "8164b3bb56cee265": {
@@ -30738,7 +30477,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "119d10dfa916b10d": {
    "title": "DOGECOIN CASH INC (DOGP) Stock Price and Data - Business Insider",
@@ -32493,7 +32232,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "5ebf5d3a965a6871": {
    "title": "Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt - unchainedcrypto.com",
@@ -34097,7 +33836,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "bf11d2c8f8ee1a4a": {
    "title": "29 of the Top 50 Altcoins Trade Over 80% Below Record Highs - Crypto Adventure",
@@ -35047,7 +34786,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ddb2aa07d4949523": {
    "title": "Mt. Gox Moved $1.66B. What 10 Past Moves Did to Bitcoin for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView",
@@ -40835,7 +40574,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "cbf7b6ba6b00a796": {
    "title": "Cardano price Today at 3:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -41712,7 +41451,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a4c25a99be0c1480": {
    "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit - Yahoo Finance",
@@ -42106,7 +41845,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "7992399b52a6065a": {
    "title": "KuCoin EU Sanctions: Why Are Crypto Users Facing AML Flags? - CoinGabbar",
@@ -43234,7 +42973,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8caf95ab067d9249": {
    "title": "Convert 100 MDL (Moldovan Leu) to SOL (Solana) - Bybit",
@@ -43729,7 +43468,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "fa453fa6abe4defd": {
    "title": "Binance Alpha Trading Competition: Trade UnifAI Network (UAI) and Share $200K Worth of Rewards (2026-12-29) - Binance",
@@ -43959,7 +43698,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "3a475cb004d71f4f": {
    "title": "Tesla Tokenized bStocks Price (TSLAB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43976,7 +43715,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d829f971945c2514": {
    "title": "Brasil Bitcoin Linked to $4M in Unexplained Transfers - DailyCoin",
@@ -47674,7 +47413,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "773f038c0eb5a183": {
    "title": "Is AVAX the Same as Avalanche? Avalanche Network vs AVAX Token Explained - OneBullEx",
@@ -48398,7 +48137,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "a6dcd4487a76130c": {
    "title": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -48645,7 +48384,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "773becde6a271092": {
    "title": "Can the US have both a strong dollar and strong manufacturing? - Aposto",
@@ -50882,7 +50621,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "62e09ad195536678": {
    "title": "Michael Burry Spots a Big Problem With Nvidia Stock - GuruFocus",
@@ -51408,7 +51147,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "07391c4384cf9997": {
    "title": "Dogecoin price Today at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -51855,7 +51594,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "cc2e4868ff7cea20": {
    "title": "Convert 1 BNB (Binance Coin) to CLP (Chilean Peso) - Bybit",
@@ -52750,7 +52489,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f64be31b3b7cdb57": {
    "title": "Burry Says AI Bubble Is Busted, Capex Peaks in 1 Year - shattered.io",
@@ -53050,6 +52789,337 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "eee0ff109b629166": {
+   "title": "Solana captures over 90% of stablecoin borrowing as 30-day volume hits record $21.87 billion - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PUV9JekNtMi1SWU5mRjI0S3VOYzc3ZWdGalBlTmpoMHFaT0lrMktpMmNfdDNOY1FxNGV1eVVMMU9meVJ5VnZpQVllbWhqNEJIVXZvcUxWeWROUm5ycW5CM0xlTmpVdUdSbGZneURjdEFSV2VUZjFfYQ?oc=5",
+   "summary": "Solana captures over 90% of stablecoin borrowing as 30-day volume hits record $21.87 billion Crypto Briefing",
+   "published": 1798535317,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798564871,
+   "id": "eee0ff109b629166",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "11fe28543a6611b6": {
+   "title": "GTFS Stock Price vs GTFS Crypto Price: Which Global Trust Fund System Quote Are Investors Searching For? - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ3VFdU9wb3hSUUJkaE5vMzhzSHl5d0lxZDc5YmRUSkNYMEJicUZ6RkMzNWw3VmZTQ0xrMkpTVnFfdGpuUU1neFFBOTdsbzNzc1VkdzVtSVZQWEpTdkM4a0hQTlE1enNaRUpZdnJ0MUdHSWExNFhGNEExekVMbHg3MzFUZDVxTW8wZFhMR2hkMlBYSW40eXVqNGlFeXQ?oc=5",
+   "summary": "GTFS Stock Price vs GTFS Crypto Price: Which Global Trust Fund System Quote Are Investors Searching For? OneBullEx",
+   "published": 1798561534,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798564871,
+   "id": "11fe28543a6611b6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dcdbf4f197235dfb": {
+   "title": "Binance Smart Chain crosses 100M stablecoin holders as tokenized equities reach $4B in 2026 - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUJCb3lBeWhxX2k3QkJiODdsZk1qZmVtbHhPRjlLbHhRMW5wQTRBQ090Y2RVek00TTRsOHF5cFh0VkxpX0F1U3RSNEJPZWNFM2hTTzlWemRZSU1vekdYZmp3MV9Wa0x3MVZfN3AxWVk5VGM0ZUhMZW9ZQThwUFZrQmRqNm9HVE9QUzZyZmk4eTNUSmI5UWtiSERBX0FqSkZ4ZnpxTlI4THZzVEJON3ZsdWdSWQ?oc=5",
+   "summary": "Binance Smart Chain crosses 100M stablecoin holders as tokenized equities reach $4B in 2026 AMBCrypto",
+   "published": 1798563625,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798564871,
+   "id": "dcdbf4f197235dfb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8de03eb422ca979b": {
+   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xVzZBNlBjUHJndUFsNW5qZmlVSkp4amZzMnpGM2F3cWF6ZDV3ZE1IaEFtcm5UZDBTT3lQdTJBSzVSNVUzSUc1MllKRDE0QnpjcmkzUnRGYVRCVlpwTDBfWjczUQ?oc=5",
+   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798481040,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798564871,
+   "id": "8de03eb422ca979b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "826082fa44b2bf07": {
+   "title": "Binance Records $580 Million in Net Inflows as Four Major Rivals Face Outflows - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zY1hRazhWZGVvdHpWRnhVM0E5bFdwSlRpQ0NyODRESnhGT0NzSHpDVGhYY1VNOFpHQmkxbUtxckdIZF9GMFRMc3pqNWx2Ymp0ZTdDM2VkMFFLRndLZTIyaUw4UHBYZ1JfM21yaU8teGl1VnR6SzJZ?oc=5",
+   "summary": "Binance Records $580 Million in Net Inflows as Four Major Rivals Face Outflows Kriptofoni",
+   "published": 1798561140,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798564871,
+   "id": "826082fa44b2bf07",
+   "score": 0.0,
+   "words": [
+    "inflows",
+    "outflows"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14fb9d69371e3c19": {
+   "title": "CZ Buys a $3 BNB Stock He Once Paid $10 For - Coindoo",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90QTB0V0ktb2J2ekpKWnVCSGtyUEdRSlFtY2JLM2E2VTJab21HckJKWFV2R3FFYkVQeTJrSFRyU29uaUFZLXBXdFFkZFpXeXROYnlCWUdjTzFLbVlFWTI4NkNIUHdDRzJETWU3Si1Kdw?oc=5",
+   "summary": "CZ Buys a $3 BNB Stock He Once Paid $10 For Coindoo",
+   "published": 1798563858,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798564871,
+   "id": "14fb9d69371e3c19",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fbce98722b669d1e": {
+   "title": "Kazakhstan Crypto Mining Project Sends Bitcoin to State Reserve - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TZUNBbEw5UlJuRTYzdWpJTWFaS3l2bGVNYmNIclc4UEhDaVlrV1lFQUEzZ01jRndkX1k2emhhZThza3RNTng5cXFhZDR4WFBubzg4d2tnNFVud1otdHpMbnpYMHBVaTZoNXNsZFhEZTZWOUJGNXNXaHc1bjU?oc=5",
+   "summary": "Kazakhstan Crypto Mining Project Sends Bitcoin to State Reserve CoinGabbar",
+   "published": 1798542240,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798564871,
+   "id": "fbce98722b669d1e",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4fbb66af642e577d": {
+   "title": "Convert 100 AED (UAE Dirham) to ADA (Cardano) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1McXRLWFNIcHJiOWk2YzhzaFpWYkZFRmJhSGk1NkFCcjF1Z28yMDNWeGpkM1FZakIzdDVrWmd0d01CY0VWTkFCNTRnN1ZraGp0clBOeC16NGdmSFVl?oc=5",
+   "summary": "Convert 100 AED (UAE Dirham) to ADA (Cardano) Bybit",
+   "published": 1798502400,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798564871,
+   "id": "4fbb66af642e577d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5ad8f47abd1e966": {
+   "title": "Convert 0.001 LTC (Litecoin) to GEL (Georgian Lari) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16RFBBTk5IUmpzeWZ6ZWc5YW1tUkd2dTVWank1R1FvSHppR3hfY3JhZFVhRmFVS0JQbGNMUTktbzdqME5lMGk4RzJ3b2pOYVJFVkZwa1J4RlRMXzJrc25z?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to GEL (Georgian Lari) Bybit",
+   "published": 1798502400,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798564871,
+   "id": "b5ad8f47abd1e966",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "596b4b892d281b00": {
+   "title": "India Finance Ministry Says No Separate Crypto Rules Planned, Existing Tax Regime to Stay - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fNHJ1TWtPVjAyNWJwaGFpemk4YkFkanQyTEo2TElPd1NSMjh6TnJuZTR4SUZiWUhTTDZFSDRHMlBVaGl3UXVZcDdTSDNwZG9EWkpzNA?oc=5",
+   "summary": "India Finance Ministry Says No Separate Crypto Rules Planned, Existing Tax Regime to Stay bloomingbit",
+   "published": 1798549240,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798564871,
+   "id": "596b4b892d281b00",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a802dda396eac22c": {
+   "title": "4 Reasons Nvidia’s Biggest Fan on Wall Street Cut His Stock Target - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
+   "summary": "4 Reasons Nvidia’s Biggest Fan on Wall Street Cut His Stock Target Barron's",
+   "published": 1798558160,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798564871,
+   "id": "a802dda396eac22c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3323296569d60b6b": {
+   "title": "Nvidia Stock's 24% Annual Loss: What History Reveals - NVIDIA (NASDAQ:NVDA) - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYW5GNjg2dXFTdG4yZ1BNYVVwVFZfT2dwLTZZRzdmMi1yZTZqU0FqZWgyU21LT0VfcUZ6Y2luLVNmZXpiaXFvT1F3dUFEY3J1bGFhcEZiNU9UZWJXeFlIV2dTTi1PcTllaEpIYXdyZV82RmR4MndQU20taGl1ZUJzYWVrdjhfSUVzTEZrREpSWFROeThodXFQTkhjNjEwdkRUMTYtd3BkbTVaci14ZjJCRXJndlVqQUU?oc=5",
+   "summary": "Nvidia Stock's 24% Annual Loss: What History Reveals - NVIDIA (NASDAQ:NVDA) Benzinga",
+   "published": 1798563220,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798564871,
+   "id": "3323296569d60b6b",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4ed23c1896ab7ee7": {
+   "title": "‘Everyone Has a Tax Loss,’ Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here’s What It Means for a 65-Year-Old With $200,000 in NVDA - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd1Z1UVFvMTZhSG5WdzgxaHZEQ2dMYzdKNzM0M3RKdTJoUExXQjladFNRZUFmSzhwcjVyN0JTNkJLZkRoQ1MybGI1alp3NmUyWTZhY2VGU25IbTVMdHFaeERVT2paeWdDYkFIRmhvcXl4UG1hOG9fSEM4OTd0RjhOZnRpYWZoUU0wMTkyb0FrNUJaZEN1UGc?oc=5",
+   "summary": "‘Everyone Has a Tax Loss,’ Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here’s What It Means for a 65-Year-Old With $200,000 in NVDA Yahoo Finance",
+   "published": 1798563749,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798564871,
+   "id": "4ed23c1896ab7ee7",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5626e4dea62333d9": {
+   "title": "Nvidia Bull vs. Bear: What Has to Go Right (or Wrong) for the Stock in 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa3Fhemk5U2JIdXFjRktSTThiUjN0ckNlb1RzOTRTaWRsbndwYUFLODN0eE5sT3cwX2IwSVVzdHFkWXJ1MWJZa1BnWUl0eTJyUDdYUk5rZHpFaXhWWWZOdDBTRXRjU19MR0VrZjVLUTA1bENIbkMzRkZSbm5IS2lwZ1haZ2g5OUdVblJNRmtsN1RCWWNOeHdtdndWWlB5d2V1YVhubU9aX29sbTlJZDhMTVBYUUs?oc=5",
+   "summary": "Nvidia Bull vs. Bear: What Has to Go Right (or Wrong) for the Stock in 2027 The Motley Fool",
+   "published": 1798564021,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798564871,
+   "id": "5626e4dea62333d9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "21cda2cce522fbe8": {
+   "title": "'Everyone Has a Tax Loss,' Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here's What It Means for a 65-Year-Old With $200,000 in NVDA - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNSUlkWGZmcHBRa1B3THNFa0cyNk9rQm5yeDE1WURmMFlwTGlRczBnN0hDVWFXMG1lQ2poS0VjVmVRWnpycUx0WEJyMTdneGNZbWdWMEZlUTlFLV9WeWVsaWRnSWktcHRrSFFoTHZrSWk2eWVNWmdrd1JsM2NaSWU3SXNWUWY2cWo2aG1LZHhJQUpDUVdxYzEyNUlQeHNsb0M3U2h5elRDeFV1XzlmYk12MURZeUJvbU9VanQ1akxnYlpJb2lFTldVSXYxSmdKNVFsUXQzNnpSMjlnUEc3ZnFMbnRBaDY4NHJ5dE5pemVtVHRQV2MxZWhPNFZWMlVpZUY3UU5ncjgxQnMxdUUxRVhSTnRzNEU?oc=5",
+   "summary": "'Everyone Has a Tax Loss,' Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here's What It Means for a 65-Year-Old With $200,000 in NVDA 24/7 Wall St.",
+   "published": 1798563720,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798564871,
+   "id": "21cda2cce522fbe8",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "df474c7d773ed07f": {
+   "title": "BNS: Bank of Nova Scotia notes tied to Microsoft and NVIDIA stocks - Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbEJPeENsUEl4d2NOQ0VvbUxBUFkzLWktRjdOZnl0T0dRNWhoaVJXYzJGUkFpOWd5ZnNLb2NZMnBSdEJUUUJlcTFNdk5hUUZmUnp5Vlc5cWRzUXpOc2xRSFlFMmZJdW95MVNZWjdabjFOWFNtWm1hRGhXZ0dONE1TQ2Ztb1p4XzN1TW5WN1ZTSThMRnlIeDBVMw?oc=5",
+   "summary": "BNS: Bank of Nova Scotia notes tied to Microsoft and NVIDIA stocks Quantisnow",
+   "published": 1798563888,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798564871,
+   "id": "df474c7d773ed07f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5b35a8561c0f7f6": {
+   "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTmhabTR1aThKMExibE1Xb2pHV0F6b3RtMjl0UVNfYXo3RmxRU25pQWdPYV9BTUEyY0duQmNlN2tORkE4RDdKWTVSRXdCeUREdU50Vml6VnQxbnVRTWNTX1FrLWg2Qzk5cnFKYVpiOFdoTExxMVZ6UGtaS0pmX0xDTUk5T2lBc0pLMGJVWEZlSXI2cG1mVmdGdnlmYkZvMDlkSmh1M1p2UDQ1OVdSOThpSll6UGhnNG1YeHF6bUl0eC1LVjdXX0hGT2V4R0VxVHc1S1BfaXV0TTVWak5vcGh5WmpuaUZFRi1Bc1lMdnpVM0xvZVBZM3E1OTE5eVNUSldJ?oc=5",
+   "summary": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? The Globe and Mail",
+   "published": 1798539305,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798564871,
+   "id": "a5b35a8561c0f7f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e17c844140dd00e2": {
+   "title": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOVBzZnJNQ0RBMEtLWUgzc3ZHN2FQWmhQdFlLVmw1U0hrWnRDMlNha2NKVGt2eEV3bVJzTFRWWEJLNjBreGhfQno4MkJiMm9QTF9teTNNLXNXZWlIaHdZUDdDUGZ6LTQwV1pCbVM4V3lwNmdCZ0E1ZGFxSWZnVktGQm1ka2FkdE5NN1FTVll0d1R5RGVMU3E4U1pVZTZKY0FCTDEwTTgtc3dld2RfVldsUWQtWk8ySmV6LWxyd3ZXdzZjQ2tvUUdlT1B6bWJ1bWRmMFR2MG51TWdpTW5P?oc=5",
+   "summary": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now? The Globe and Mail",
+   "published": 1798559140,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798564871,
+   "id": "e17c844140dd00e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
