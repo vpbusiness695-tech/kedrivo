@@ -5,8 +5,10 @@
    "direction": "short",
    "since": 1798542686,
    "until": 1798549886,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-short": {
    "coin": "BTC",
@@ -88,8 +90,10 @@
    "direction": "short",
    "since": 1798542114,
    "until": 1798549314,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "XRP-short": {
    "coin": "XRP",
@@ -106,13 +110,15 @@
    "direction": "short",
    "since": 1798542686,
    "until": 1798549886,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      136
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-short": {
    "coin": "LTC",
