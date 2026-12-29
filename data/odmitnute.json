@@ -6,25 +6,25 @@
    "coin": "AVAX",
    "direction": "short",
    "entry": 5.57,
-   "sl": 5.616369314629104,
+   "sl": 5.57,
    "sl_initial": 5.616369314629104,
    "tp1": 5.500446028056345,
    "tp2": 5.477261370741793,
    "tp": 5.477261370741793,
    "qty": 356.1177266704786,
-   "qty_open": 356.1177266704786,
+   "qty_open": 178.0588633352393,
    "risk_usd": 19.3,
    "notional": 1983.58,
    "entry_ts": 1798551675,
-   "checked": 1798568468,
+   "checked": 1798569088,
    "reason": "„Avalanche (AVAX) Price Prediction: $5.62 price action tests support as ETF outflows and we“; sentiment AVAX −0,77 (2 zpráv za 24 h); trend: cena 5,570 $ pod 50h průměrem 5,589 $; RSI 14: 42",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "426",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 20.18,
-   "last_price": 5.51,
+   "tp1_hit": true,
+   "partial_pnl": 12.38,
+   "unrealized": 22.61,
+   "last_price": 5.502,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -35,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: avalanche",
    "news_title": "Avalanche (AVAX) Price Prediction: $5.62 price action tests support as ETF outflows and weak taker flow offset a modest bounce - blockchain.news",
-   "fees": 0.991788,
-   "slippage": 0.396715,
+   "fees": 1.48149,
+   "slippage": 0.592596,
    "funding": -0.197895,
    "funding_ts": 1798560000,
    "trailing": false,
@@ -57,7 +57,8 @@
    },
    "base_risk_usd": 38.6,
    "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1798568580
   }
  ],
  "closed": [
@@ -29279,14 +29280,14 @@
   ],
   [
    1798567772,
-   -318.73
+   -316.3
   ]
  ],
  "next_id": 419,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798568468,
-  -318.73
+  1798569088,
+  -316.3
  ]
 }
