@@ -42,23 +42,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dd98a7189b0a1e40": {
-   "title": "Colombia Establishes 5% Tax Option for Unreported Crypto Holdings - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVcmh0bHVndzRXRXVRdkVJcUtRREZ2b2hpTDh4US1ZcFRqcWFNY0JvdTN5N09BRkhmZFFGd0tWYnEzU3Z1SWxOcDhhX29pY0c0aElJN1FFcGdVZzQ?oc=5",
-   "summary": "Colombia Establishes 5% Tax Option for Unreported Crypto Holdings TOKENPOST",
-   "published": 1798354392,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798355474,
-   "id": "dd98a7189b0a1e40",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f28d2ac0fad49413": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning leans long, but spot momentum stays flat - Blockchain News",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHEwc3JKdUFNQ1hvS0pZTHN0cE9ILThUaEdUcHJHamdHUW1xS2ZwS0lWWVFseXJBUTl5VFJDbjRTZXdaOHRWQU9BdXc4U2pJRlZzYVBQQnRFOGVpM096elJtcDZTTWpMX3FHU1E1c3AyRk4xWHZkeFdQV2dVQ3lRX1pxcm1iQWlQc2pGeW5LalkxQ1F0STllUkFZU0VtVzg?oc=5",
@@ -260,23 +243,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "273efd70f944c571": {
-   "title": "Nvidia in 2026: AI chip breakthroughs, growing competition and what lies ahead in 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcjNmRW9FLWxneFRmUGl1dGFjWlhqX3Z0RS00eHlmLTB2TzZJdnlmaHRhZk9nVVgwUWpnUndRSmlpTTdQbm5nMWVHN1c5Z0hUMHVoM2pGMl9Oa3ozcHVlQTBiZ0UzcEUzYnVuY2ZVU0VuV0hOc0hHdzRLT04zbDIyMWV1eC1RUlBTeVhKZjlSUm40SzZ6eUVVcE1iQmRNUQ?oc=5",
-   "summary": "Nvidia in 2026: AI chip breakthroughs, growing competition and what lies ahead in 2027 Yahoo Finance",
-   "published": 1798354800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798356606,
-   "id": "273efd70f944c571",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d8ceb449768a3c17": {
    "title": "Nvidia's rebound in 2027 may depend on a shift in market sentiment toward AI, the article argues. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcl9kQk5nRzlvT0U4YU96dDZPYkIzNDR5NVc3ckZkbEs2ZUt5MWs4VjlWSl9xMk1yenB1c1NMMEFDNVFYYmt1YTVUTXEtZG5IcXNmRDFxOWF0WW1JSG5Uc2c2cnNsTlRPamRWM1c3WVhhQmpmQS1mZE5iejVYWlo1Y2dLQS1yUGRRT25tY2lacw?oc=5",
@@ -317,27 +283,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a9644eb3fb362fc0": {
-   "title": "Ethereum Faces Third-Worst Year in History as ETH Falls 47% in 2026 - Hokanews - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1LRjZsVkxQbFVvWTA1dGFuN0EwTHEwWk1NNklVb3lzUjVjVkVIRVRaUmJzTUROTk1ub2Iw?oc=5",
-   "summary": "Ethereum Faces Third-Worst Year in History as ETH Falls 47% in 2026 - Hokanews Howl.link",
-   "published": 1798354740,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798357280,
-   "id": "a9644eb3fb362fc0",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "fcdb9d0eed16753b": {
    "title": "Ethereum price on 26 Dec at 4:20 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -1037,27 +982,6 @@
    "id": "83fe459472943146",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9d796e4437c09d7c": {
-   "title": "Bitcoin Mining Difficulty Falls 5.94%. Who Can Afford to Switch Back On? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRVZxT3ZmUmlxOFU3Rnd2ejR3YUJQbng4RXRGVTZwTDZ0UzE2a1ZneWJGWno0eXkxV0xZSnd3QlJubjlmR1U2WVJCY0NFeVctaDIzM3VtNUI0ZFc1OGlHcHpRYjJ6NVdCZlhWblBFeHppMm9tUi1tUjJLenBidFdta2VXOW84dFVkNlVUdXh1Q080Rjl3c0tqWC1XMGhtbUtibXVyNnNUam52LU9tNmJOOFhSQW5KZlM4U1A0bEhQTVBuYmloU1E?oc=5",
-   "summary": "Bitcoin Mining Difficulty Falls 5.94%. Who Can Afford to Switch Back On? TradingView",
-   "published": 1798354680,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798362686,
-   "id": "9d796e4437c09d7c",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
    "coins": [
     "BTC"
    ],
@@ -5491,26 +5415,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "8b738473a9764452": {
-   "title": "Sui Price: Rebound Faces Bearish Daily Trend in 2026 - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZWw1cFhkVGVJMndrdTN5OEpUUGlaZGlIMTJHQ2dQZGFVYVpreEY5Q1N6cXRiZ0VGakp0NlVFLWZPV3FzUEhMVWVtZzd4ZlAtZkNyZy1jdTlpT0tzeTI2S184V3NxWkhqSUp0NlBPTU1NVF9URXNfSGVIWTV4MWRIWVNpdXppbVdNQW9ublUtcFc5dVlPSDJV?oc=5",
-   "summary": "Sui Price: Rebound Faces Bearish Daily Trend in 2026 The Cryptonomist",
-   "published": 1798354637,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798379469,
-   "id": "8b738473a9764452",
-   "score": -0.149,
-   "words": [
-    "bearish",
-    "rebound"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6caf5b7f780a0798": {
    "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - AOL.co.uk",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaDQ0U2ZIenNsM2ZaTzF3b1dLUm91RjNsbGZ6QkFCRGh6clJaRDh5M2FaVVprczdWd3BxYkJvbFBuX3IxaHJ2bGtFM1FzbnNiNG5aSlpqXy0tcjdRZ2xlZmdBdjVoRmRCY0hYeTFpVWpZTTZNVXFIeDYxZUdBUjZ0M3BPWHowdw?oc=5",
@@ -6638,25 +6542,6 @@
    "score": -0.221,
    "words": [
     "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f89089af47af298": {
-   "title": "Curve Price: 3.36% Weekly Gain Leaves Daily Trend Bearish - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFpET2Mtc2Z5ZzAydGRWTXlVOGxNclRfRjVUSXVWQTVqaHFSMFR6R0NabmxyMHdVYnp1ZGZoSHdJdm5WaVNUaGFOMjJJOFpsX2lsZ3NNUTB6VHFDcUJqeFBCdVh5bFNtTkZ4VDFSTGFaQzJVN0piR1NzUzh5eHlTLXNhX0FwWFY2bGFULTJFQloyZ0VFRlgtLVp3?oc=5",
-   "summary": "Curve Price: 3.36% Weekly Gain Leaves Daily Trend Bearish The Cryptonomist",
-   "published": 1798354468,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798384266,
-   "id": "1f89089af47af298",
-   "score": -0.716,
-   "words": [
-    "bearish"
    ],
    "coins": [],
    "macro": false,
@@ -9575,27 +9460,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 34
-  },
-  "939226d67b37f115": {
-   "title": "TokenPost: Tokenized Assets Drop 56.97% As RWA Falls 43.41% And AI Gains - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUhOWTB5RTYxNHFMY3o0Z3lib0pmWktMZHRfeEU5SXdFeFNnbGlfTmVyZ1I4eGlpTE54eEk4TEJtMzZ5ZWtqeG8za2JwNGpUakxTMllZS2g1V1BVZXRmaEVqOVdvUC15aVpEYm1OWkxKcFdWRFBYakg1c29CYUhqaUpCdlhqU2gtMTNXZjh4OWNxb0RVaEdPc21qbElIY1lkUnhNVXFhWThFcl9teFE?oc=5",
-   "summary": "TokenPost: Tokenized Assets Drop 56.97% As RWA Falls 43.41% And AI Gains OneBullEx",
-   "published": 1798354730,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798395688,
-   "id": "939226d67b37f115",
-   "score": -0.537,
-   "words": [
-    "drop",
-    "falls",
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "1195dbebdbc3479e": {
    "title": "2027 crypto outlook: Tighter AI regulation and modest Ethereum gains - TOKENPOST",
@@ -21805,7 +21669,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "4b0979e4efde0832": {
    "title": "Pound to Dollar Week Ahead Forecast: Fed Minutes Pose Downside Risk - CurrencyNews.co.uk",
@@ -22904,7 +22768,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "425ccd75d68b9872": {
    "title": "Strategy could burn through 94% of its flexible cash in a single debt repayment",
@@ -33093,7 +32957,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38054,7 +37918,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "da3ba7d8f0aa9246": {
    "title": "Cardano price: CABOL Compiler Experiment Brings PureDOOM Into UPLC - AD HOC NEWS",
@@ -40476,7 +40340,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f43809ec798bf7dc": {
    "title": "LlamaRisk Proposes Unwinding osETH and rsETH Loops on Aave",
@@ -40793,7 +40657,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6405b44fa18c59df": {
    "title": "HPP to shut down its Ethereum layer-2 network in February 2027 and move to Base - PrimeXBT",
@@ -43864,7 +43728,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 2
   },
   "5ebf5d3a965a6871": {
    "title": "Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt - unchainedcrypto.com",
@@ -46401,7 +46265,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a68e251a4b491963": {
    "title": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -46418,7 +46282,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "ddb2aa07d4949523": {
    "title": "Mt. Gox Moved $1.66B. What 10 Past Moves Did to Bitcoin for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView",
@@ -47320,7 +47184,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "68fe32d399d11ee4": {
    "title": "Ethereum Price Slips Below $1,550: Can ETH Hold the $1,500 Floor? - CoinGabbar",
@@ -49395,6 +49259,65 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "be65b5470a79f9c9": {
+   "title": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWUdOSmR4ZzJwYWhvQmdOQ3JtT1huZnJveFliTUhjREt2UUNPb1ZUa0lORlFJUXVLekV1QURjN3BJc3I3aENFaGlLRno2UE4xWmFSd1JuWUE2SGQzdGhiMnk1V1Ztc0l1WWVrRy14aVQ5cVk4M3FscGRaWjUxWFkzdnZlRW1sRXY3VzdjbFZaSmZyVW9yLW5SY2hvR0pEQ2gtWmZFWHBwbU4yX3ZtdjlnU0dCaE4wY0tLQ0dfYk96YUQyNGI0NTYyQllvNnZmcEc3dkZlMzZ6TmJpVllKZUVJU1dkOA?oc=5",
+   "summary": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On? TradingView",
+   "published": 1798526460,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798527703,
+   "id": "be65b5470a79f9c9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "06453cfe90422cbb": {
+   "title": "Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON0lwNHpiT0U0ekhQZHpkQWtlZDVCd1ZDNGIwbzF3Zi0xRjU1ZlMwaXh2MVNwTG9fb2NQVHNiU0RENFJQMjZSMzdxNmpzTGVVZUJkek1Zcng5OEVvd3duNlJpNkVLWDVCaGJfWk5GUlJ5NHYxdGlnVGdDOU96OHJ2VjVacV9OcDd0R0lLNHVxVGkzUXdPT3lPRFZMeVRLbkdFNFFBaERwUWtPbFB3SmpJV3FsMkZjWUhmU1Y1UjJLMNIBxAFBVV95cUxPeHhlNGVRa09COVFCT2MwVlVmNXNhVnp1c1VYeWthQ09WdTlwVVhyNHNXckh0VDBacE1EbnV3bHlKVHJOakg2T0RSRzdjbnVMR0V1cUdmc0NMVF9nSzBCbHI0ZnVyUjBVLW81Wm5YY2d1VlVmeGEtdTFfSWpwdkNXQ0JHckR6YVFjZFJpOGRWWHQxWDk1MEV6OGRmNnlJZjVZcEdHakJGQW9fODA4aGJFZE56VVJLUGJHSXZxNDZ2S3lseE1M?oc=5",
+   "summary": "Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes Coinpedia",
+   "published": 1798523854,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798527703,
+   "id": "06453cfe90422cbb",
+   "score": 0.991,
+   "words": [
+    "breakout",
+    "bullish",
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "61eb6ba97be69d6b": {
+   "title": "Ritual Price (RITUAL/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WcFFXZURta3hHRThOa0l5ODFXSnVVd1UtOFQ4ZlpIZnZGXzNoaFVuNnF1MGNlelg3dEwtTXhYMVoySlBEVklRUXVkbkkyTE9R?oc=5",
+   "summary": "Ritual Price (RITUAL/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798477620,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798527703,
+   "id": "61eb6ba97be69d6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
