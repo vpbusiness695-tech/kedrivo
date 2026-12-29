@@ -1,27 +1,5 @@
 {
  "articles": {
-  "aa282dcd7763bc02": {
-   "title": "XRP Ledger RLUSD Payments Rise 159% as Weekly Value Declines - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05UXB5SjVCUGd6QXJtM3pGWWVxSkktQ3BmNlBublo2bnhYMEZyYXZsaGU2UTZycDlzQXZuQk9yZ1RMcmQ0WW9vRTdldmU3MTJoMlhHM0x1MmFoZw?oc=5",
-   "summary": "XRP Ledger RLUSD Payments Rise 159% as Weekly Value Declines www.tokenpost.com",
-   "published": 1798400922,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798401699,
-   "id": "aa282dcd7763bc02",
-   "score": -0.075,
-   "words": [
-    "declines",
-    "rise"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "65a13b4d1ee6fe14": {
    "title": "Nine major altcoins rallied during Christmas week but Bitcoin beat seven of them",
    "link": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
@@ -158,25 +136,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ad2125741660da87": {
-   "title": "Cardano price on 27 Dec at 3:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNNTZzblpmaUJyamZlcDdNNXE3M25TeENKbHhaSmZvM0VYc2xHNTRPUmVJUFd5bUIwOTdCd0dROXZRMjlQN2d1MXJXQVRLcXh4dHlrcmxZeTAyNmZtLXRYcmx0eDRwcnZ1cGhoM2F6SG9LRjAw?oc=5",
-   "summary": "Cardano price on 27 Dec at 3:00 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798401600,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798402868,
-   "id": "ad2125741660da87",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 37
   },
   "320d3496d9c0b43c": {
    "title": "Chainlink says LINK reached more institutions this year through ETFs, brokerages and futures - Cryptonews.net",
@@ -546,23 +505,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0a1ef4ec16cd65af": {
-   "title": "Today’s Refinance Mortgage Rates | Rates Chart - NerdWallet",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-   "summary": "Today’s Refinance Mortgage Rates | Rates Chart NerdWallet",
-   "published": 1798401324,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798405297,
-   "id": "0a1ef4ec16cd65af",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "542ecc24956d904a": {
    "title": "Ethereum Users Lost Money to a “Hi” They Say They Never Sent - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFZZc2FoZzBMOWpjM3JZYkRBcGxGcUlKR1c3TWZLXzhUb3ItVmVDOVFzWWpoWmNud1lYLTk4NFc0N1UyX3otNUZ0LW1FdTctNzlqc0s1UXI1VHFNSEFEWVh1TWVDS3FBeUF0MjBzU3FOMnpGWWlYcGlqblZ4Y1R0NzJ5ZVdHWDVBUTM1WURqQWdfZ3REeTk2Sw?oc=5",
@@ -619,25 +561,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "00b3f8e6a9c7933c": {
-   "title": "Ethereum price on 27 Dec at 1:00 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50ZUpONm56OFh3bm83aEs4UGQxSjVZdDgzSWRJcDRlZFM0bU9ULWdFVGo1MVNLMHVRNTVaYkZGQzNwTEhjYS1jTmJVMy14UWxDbjJDRHJSMGRzQ0RhZDRiWm1XZHJKeXZ6Z1owYlZCX0RUR2VySmc?oc=5",
-   "summary": "Ethereum price on 27 Dec at 1:00 pm ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798401295,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798405867,
-   "id": "00b3f8e6a9c7933c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 37
   },
   "7af192cf04047574": {
    "title": "Ethereum price on 27 Dec at 2:55 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -1972,27 +1895,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9a9ab8137b821c5b": {
-   "title": "XRP Deposits on Binance Jump From 5 to Over 11,000. Can You Trust the Count? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbUZLRmpZd0NlckRJaExwa25xY1hxQjRRTXp2czJKQUlzQ3FSaDJDVnlMVWYxTkdVQ0YtR0xZWFBDVFlYR0lYdnV1MmE5cjEzM0JnLWVQcWdIVnVodi1aQ1ZGRUk0aTQtVXJHbkNwUkxoQUV0QjVaUHAxV2YzXzZuYnlwMXdJeEt5VXJUNkt0NG5qR1EyTjJUWHFuRHlISnc2MlIzU0JKaVYzZVV4NEl6Vk1ybjhiN0h3ZHFYSXZVRFhaalV2V3BTWUt5ZHU?oc=5",
-   "summary": "XRP Deposits on Binance Jump From 5 to Over 11,000. Can You Trust the Count? TradingView",
-   "published": 1798401424,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798413066,
-   "id": "9a9ab8137b821c5b",
-   "score": 0.635,
-   "words": [
-    "jump"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b27127c39f8e0118": {
    "title": "How Much Would PEPE Be Worth If It Matched Dogecoin's Market Cap? - Coinpaper",
@@ -5225,27 +5127,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0c950117e226349c": {
-   "title": "XRP Deposits on Binance Jump From 5 to Over 11,000. Can You Trust the Count? - NewsBTC",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjMmlxZUZfYld2eEhSb0RxRERqSzF5SDE3UXV6WGZqTkZxUGlhQU1BNjRWY2s2ZWtEUlpnZzhUT3BwZExDME52X2VYM083anZ1cWRETXpRcE50TF9ZM2p0YnZ5V2JldFFkVWtTZjVHa1g2NFdyVFZfMGN30gF_QVVfeXFMT1VUZVRBak81ajRvR2RqLXlMSWM0ZExaX0xwbkttaHhzbG5GVmw4VU83RUNTZzd4Nk0tTS1OWUJvOFM4NzZ6T2lONUoyTnZfNlpFX1JTT0FLZ2hnLTM3Z205eHJGUEhGQzdTQVViZFFzNmdwNUNBU3p6Q0o1ZVd1WQ?oc=5",
-   "summary": "XRP Deposits on Binance Jump From 5 to Over 11,000. Can You Trust the Count? NewsBTC",
-   "published": 1798401424,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798431063,
-   "id": "0c950117e226349c",
-   "score": 0.635,
-   "words": [
-    "jump"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "b000934276001128": {
    "title": "Zcash faces tighter privacy coin rules worldwide - grafa.com",
@@ -23324,23 +23205,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b0987cc8a19f547a": {
-   "title": "Licensing of Crypto Companies in Ghana to Become a Central Bank Priority in 2027 - CoinSpot.io",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRVZnUTBEVFVLb2w2OWVrNGMzeVdSQUNDZVhfeTh0REZDdlc3LWxlTlZqUm85M1RydlNmaXVwX1JFVnZjbGhfWWNPSEVBSlBqOC0xdkFTaFlYWDBKSzkxdUJrdXc1RGN4bE11bWg4YXJpODkxd0hyeWJZV3MzbG1PUmNSVjFQdWhDc2hmS3k0bS1TelBkcWdVV1FJVzkxV3YyOWYtNExpTEwyZW03WXFtSkxpZnJGQQ?oc=5",
-   "summary": "Licensing of Crypto Companies in Ghana to Become a Central Bank Priority in 2027 CoinSpot.io",
-   "published": 1798401656,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798476075,
-   "id": "b0987cc8a19f547a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "631927e202efd065": {
    "title": "South Korea plans quantum crypto rules for listings in late 2027 - The Cryptonomist",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KS3l1T2M3Q0tVTFdSaXBqRm94TF9IaC1odVFjaU9XWGhMbWkwbUlzcUJpUmlEWDlQRjBEdDZsOVZVY0hUYi1FSXJCQXdESFh0YTd4ODV1ZF82dWtUX0tZWjdnOHY0TWY4eEpz?oc=5",
@@ -25535,25 +25399,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a64a02e07828d049": {
-   "title": "Avalanche price on 27 Dec at 3:00 pm ET Prediction & Odds - Avalanche - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MaEMxWnIzYzZGX29GQkVpZUtwaWhJWUc5YVRBM1pKMHpoUGdPWUt2TGFuamVCS1gxV25wekV5bThvTVJBVlNOUFF6NE1tM01GcmhuSHNRQU43Y0w1Mmx1NnlhTlV2RGRsX0lGQl9Xc2VnZDI5WTY0?oc=5",
-   "summary": "Avalanche price on 27 Dec at 3:00 pm ET Prediction & Odds - Avalanche OG Prediction Markets",
-   "published": 1798401600,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798482067,
-   "id": "a64a02e07828d049",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 37
   },
   "b9dc9c5b6e3a2a85": {
    "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - Forex.com",
@@ -29951,7 +29796,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ddbd68b554106c85": {
    "title": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth? - Yahoo Finance",
@@ -30706,7 +30551,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "5ebf5d3a965a6871": {
    "title": "Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt - unchainedcrypto.com",
@@ -33260,7 +33105,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 2
   },
   "ddb2aa07d4949523": {
    "title": "Mt. Gox Moved $1.66B. What 10 Past Moves Did to Bitcoin for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView",
@@ -39502,7 +39347,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c5fdba58acba097d": {
    "title": "Bitcoin Dominance at a Turning Point: Will Altcoins Like SOL Rally? - CryptoRank",
@@ -40319,7 +40164,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "7992399b52a6065a": {
    "title": "KuCoin EU Sanctions: Why Are Crypto Users Facing AML Flags? - CoinGabbar",
@@ -41942,7 +41787,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fa453fa6abe4defd": {
    "title": "Binance Alpha Trading Competition: Trade UnifAI Network (UAI) and Share $200K Worth of Rewards (2026-12-29) - Binance",
@@ -44181,7 +44026,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3920488a1be3c0db": {
    "title": "Gold and Silver break out, joining Copper and Bitcoin - FXStreet",
@@ -54152,7 +53997,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "9795b2cde1e41948": {
    "title": "Convert 100 JPY (Japanese Yen) to AVAX (Avalanche) - Bybit",
@@ -54828,7 +54673,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "a4d5b295455ca64f": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -55147,7 +54992,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "67328b1a7221bf09": {
    "title": "Ethereum has just 8 days before it pauses a key penalty - roundtable.io",
@@ -55497,6 +55342,216 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "ec376308a9ba23df": {
+   "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+   "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
+   "summary": "Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Finance presented its report on virtual digital assets to Parliament on Tuesday and asked the tax board to assess the 30% tax and 1% TDS. This post India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehe",
+   "published": 1798573817,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1798574502,
+   "id": "ec376308a9ba23df",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1644b28a2192ce63": {
+   "title": "Lean Code for Langlands Claim Passes Initial Checks",
+   "link": "https://thedefiant.io/frontier/ai/lean-code-for-langlands-claim-passes-initial-checks",
+   "summary": "An independent check found that the exported proofs matched the anonymous author’s formal statements. It did not establish that those statements capture the original conjectures.",
+   "published": 1798574434,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798574502,
+   "id": "1644b28a2192ce63",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2a3769e72a9305d": {
+   "title": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection",
+   "link": "https://thedefiant.io/news/regulation/uae-targets-jan-1-start-for-crypto-tax-data-collection",
+   "summary": "Covered exchanges and brokers are expected to ask new customers about their tax residency. The UAE plans to start sharing 2027 records with foreign tax authorities in 2028.",
+   "published": 1798573739,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798574502,
+   "id": "b2a3769e72a9305d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9421f2fde57c59c1": {
+   "title": "Bitcoin Supply Aged 6 to 12 Months Fell by 585,000 BTC. Was It Sold?",
+   "link": "https://bitcoinist.com/bitcoin-supply-585000-btc/",
+   "summary": "The supply of bitcoin last moved six to 12 months ago fell 28.5%. On December 28, wallets still moved twice as much from that group as they did a month earlier.",
+   "published": 1798573918,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798574502,
+   "id": "9421f2fde57c59c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b0a0ecfd317348e": {
+   "title": "Bitcoin Price Rebound Looks Strong, but History Puts the Real Rally Months Away - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZl9mbkZHZ1psVjlXdlhYZ1FvTVZaWTRhQU5HemNmQmR2SkpROHh5TVR3MWphYlRCZ2o3ZUNvRFNDNnd3aHllV1JCT00zNmFqNXBBLVpza0lwTENzTkIwRFM5UFFuZExBMURSUG90dWM5QTJFYUZwOTNZTVBPS0dvVmw2dnBrVDNkbWdTeXFOb1ZMTkxvZ2E2ODEzR0xzcGM4?oc=5",
+   "summary": "Bitcoin Price Rebound Looks Strong, but History Puts the Real Rally Months Away Yahoo Finance",
+   "published": 1798550838,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798574502,
+   "id": "0b0a0ecfd317348e",
+   "score": 0.975,
+   "words": [
+    "rally",
+    "rebound",
+    "strong"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c0076a96395bb2cb": {
+   "title": "Kazakhstan Starts Adding Locally Mined Bitcoin to State Crypto Reserve - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlA2UHEyQTZFUGNQVWdmLU1ma0VyVTd3Nk5EVk5VeXM3dzNxb2ktSEZEX0dScDNqV2Z5S2Q1elQ5U3BVcFBDbDVNTzRIeVJPRWU5SHBCSnNGMVVkZVN6cHFuNmpMQlp1UXVyZnFWd1RnSUZ1SjMyVGRvWkhvWTZrRHlKTC10dkdsY3Nxby10U2VWS3V0eWZFM2RYWTM2UFNKeUM5LVln?oc=5",
+   "summary": "Kazakhstan Starts Adding Locally Mined Bitcoin to State Crypto Reserve Yahoo Finance",
+   "published": 1798569300,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798574502,
+   "id": "c0076a96395bb2cb",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "54511236a4d14ad7": {
+   "title": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVDlJdlZwRVM0enRoSWcwTkMwVGptbnhreFlXQkhOZ09LajZ2VmtibG01cWhrc3A3VFVvU2RZWUd4TzEwMlJjRmZDTGlOTXotVWN1eHZrNlNDdXdJU0pQYWRUSGtVRU5rVTZqMDRSOGtfUWlhcmxDaE90dUhGZFBKOUNhakxzSWc0blNVc3hLaWlwaXFjc21NZWo0VQ?oc=5",
+   "summary": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin Yahoo Finance",
+   "published": 1798572761,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798574502,
+   "id": "54511236a4d14ad7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3e71928c41db82c3": {
+   "title": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMnZPdW1WQWRCZDRkWk5tNF9xSG9vcGIxWXJEckNfMmFIWWxNR0tNdUl5TEU0elVVbDhIOGduZzNKdXVQanJrX0NTREhTT2IzbHNfckJ0OTJEbWR4UnpKVW9lb1czMzFmckdsaUVYRUx5V2FtUXQ5YUFUMkcweENpeklQUEE4NGpZaHU5VjYzcXVsalRlWUlhSzZkaWRNaWZ3bEpjbkNkNzNuOXNMdlFBczN0dlBWVEJwcG5DdmsxYkFBV1YzcXc?oc=5",
+   "summary": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? 24/7 Wall St.",
+   "published": 1798572060,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798574502,
+   "id": "3e71928c41db82c3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "631c4072a1108065": {
+   "title": "XRP Price Stumbles! Can Remittix Become PayFi’s Biggest Player? - TechBullion",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFVMVWpsbW9KQ2puYlNYbm5QZnM4em03REFjQzRtQjdhbnFtRW0yRW1iQUhDcTJvLXRaQjJDeFNCVlI1QW9rOHM5Y2xmTHR1Y0VFQlN4R2RNRmRiRWVISWpwZXd2ODdZbUZEcmJ3cjhwS3hyU1p5MVhveElkZndhOTdQVHVQU2lpUG1UWkxn?oc=5",
+   "summary": "XRP Price Stumbles! Can Remittix Become PayFi’s Biggest Player? TechBullion",
+   "published": 1798573504,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798574502,
+   "id": "631c4072a1108065",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c41d41cb59561ace": {
+   "title": "India Panel Says Country Not Ready For Crypto Regulation - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZkJOWFBjNXREc202VTJ0MlZiMFdDNjVneF85elhMSmlKWm9uZTBFUzF1eEM2ZnBpbTg3Z3ZPbEttYXg0ck9hLXVlRk9kcjlaTXhCMFpYS1ZNMnNHUFNPdE1uX1R4RDlDTE9zSXQtUHQzY2lobEpKNkhHOUFBM2pvUjZ3bU1mWnlodmQ1RzlRVjdPcG40MXNnZjZnaUFxOFBfVU53cGJfRTlWWmVBc1hZS2dSQ3pSVkpLNmhoX0Vodk5qQmJXR3NFckJSUnRmWHIteEw3akdUM1FoOWxFUWtoYlU1SUN0alltSUh1dg?oc=5",
+   "summary": "India Panel Says Country Not Ready For Crypto Regulation Bitcoin Magazine",
+   "published": 1798574139,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798574502,
+   "id": "c41d41cb59561ace",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca52f2fdc8e7e175": {
+   "title": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOTk1cFZpRzVZWVRGb1B1bnoxYU1rNHNSMXRkcjlYMmItQTU4cXFFV0VGejVCdUpHVVFUWkpGLXpQcGtEYmpjb0k3S3dmaVE5a3ctdVFZX2U2UHdCbjRta3VKdHZJTGF3YjhZUHd5R3ZMSWV5VWdnbWxlaHlJd3d0dDlISVFGSDlfbXFwTnNFYThfZ0VXUXpn?oc=5",
+   "summary": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection The Defiant",
+   "published": 1798574252,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798574502,
+   "id": "ca52f2fdc8e7e175",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
