@@ -1,64 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 236,
-   "coin": "ADA",
-   "direction": "short",
-   "entry": 0.122821,
-   "sl": 0.1239203881259348,
-   "sl_initial": 0.1239203881259348,
-   "tp1": 0.12117191781109782,
-   "tp2": 0.12062222374813042,
-   "tp": 0.12062222374813042,
-   "qty": 11551.094791328705,
-   "qty_open": 11551.094791328705,
-   "risk_usd": 14.69,
-   "notional": 1418.72,
-   "entry_ts": 1798551675,
-   "checked": 1798554687,
-   "reason": "„Litecoin Price Tests $40.19 as Bearish Daily Trend Holds - The Cryptonomist“; sentiment ADA −0,29 (8 zpráv za 24 h); trend: cena 0,1228 $ pod 50h průměrem 0,1232 $; RSI 14: 41",
-   "quality": 70,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -9.99,
-   "last_price": 0.1236,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: litecoin",
-   "news_title": "Litecoin Price Tests $40.19 as Bearish Daily Trend Holds - The Cryptonomist",
-   "fees": 0.709359,
-   "slippage": 0.283743,
-   "funding": 0.0,
-   "funding_ts": 1798551675,
-   "trailing": true,
-   "atr": 0.0007329254172898607,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -2.0 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 14.69,
-   "orig": "papir:136"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 1,
@@ -14626,6 +14568,69 @@
    "gross_pnl": -32.71,
    "pnl": -38.92,
    "r": -1.0
+  },
+  {
+   "id": 236,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.122821,
+   "sl": 0.1239203881259348,
+   "sl_initial": 0.1239203881259348,
+   "tp1": 0.12117191781109782,
+   "tp2": 0.12062222374813042,
+   "tp": 0.12062222374813042,
+   "qty": 11551.094791328705,
+   "qty_open": 0.0,
+   "risk_usd": 14.69,
+   "notional": 1418.72,
+   "entry_ts": 1798551675,
+   "checked": 1798554687,
+   "reason": "„Litecoin Price Tests $40.19 as Bearish Daily Trend Holds - The Cryptonomist“; sentiment ADA −0,29 (8 zpráv za 24 h); trend: cena 0,1228 $ pod 50h průměrem 0,1232 $; RSI 14: 41",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.1236,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Price Tests $40.19 as Bearish Daily Trend Holds - The Cryptonomist",
+   "fees": 1.425067,
+   "slippage": 0.570026,
+   "funding": 0.0,
+   "funding_ts": 1798551675,
+   "trailing": true,
+   "atr": 0.0007329254172898607,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 14.69,
+   "orig": "papir:136",
+   "exit": 0.1239203881259348,
+   "exit_ts": 1798554840,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -12.7,
+   "pnl": -14.7,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -17156,6 +17161,10 @@
   [
    1798551675,
    1581.46
+  ],
+  [
+   1798555275,
+   1576.75
   ]
  ],
  "next_id": 237,
