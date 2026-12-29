@@ -41379,7 +41379,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "bff1249c9730f2e9": {
    "title": "How Much XRP Do the 100 Largest Wallets Control? - CryptoRank",
@@ -43844,7 +43844,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "7889a682b91c5364": {
    "title": "Convert 100 DOGE (Dogecoin) to ZAR (South African Rand) - Bybit",
@@ -44371,7 +44371,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "168e5eb84653891a": {
    "title": "XRP's Binance Deposit Collapse Was a Data Gap, Not an Exodus - Benzinga",
@@ -44967,7 +44967,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "bc0fdfa0a0c398da": {
    "title": "YZi Labs buys more BNB Standard stock near $3, far below its $10.10 PIPE - MLQ.ai",
@@ -45972,7 +45972,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "5b5b3cc35a3e50af": {
    "title": "Trump-Era Crypto Rules Face Democrat Reckoning As 2027 Arrives | ZeroHedge - Howl.Link",
@@ -46146,7 +46146,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "c2bc7df10a72437c": {
    "title": "XRP Price Prediction: Confirmed Liquidity Sweep Sets Stage for a Drop to $0.70 - Yahoo Finance",
@@ -47309,7 +47309,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "3457bedb00cb3f88": {
    "title": "Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance? - NewsBTC",
@@ -47802,7 +47802,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "3942a878a1502993": {
    "title": "What Would Buying $100 of Dogecoin Every Month Since Its 2021 Peak Have Produced? - 24/7 Wall St.",
@@ -48080,7 +48080,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "69477574c453d359": {
    "title": "Ripple Is Expanding Its Global Payments Business. Could XRP’s Price Benefit if the Network Handles Trillions in Payments? - The Globe and Mail",
@@ -48635,7 +48635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "581e7929f5605158": {
    "title": "Litecoin Treasury Firm Has Until June 21 to Lift Stock to $1 - CoinMarketCap",
@@ -49259,7 +49259,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "c4fbdc4db9f7a251": {
    "title": "Prediction: What Could 1,000 Avalanche or 10,000 Sui Be Worth by 2030? - 24/7 Wall St.",
@@ -49394,7 +49394,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 13
   },
   "70fb33bd387147f5": {
    "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool",
@@ -49676,6 +49676,78 @@
    "id": "f2c7d43ddb5584af",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef2ef37f021fff00": {
+   "title": "XRP price at Dec 28, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNnFKTHB6cC1vcEEwQ0RQX3cyY01DTUJ0dzI3R1U5UF9JZGtuS3MyS21ObjNOdkJNeGx5VGNUQ1hLM3NGaUx0VnU4Zk5CTG9kN1FBa1VaaTdDWkpRd21TTnlZbWJiVEpnbXZ5bWRCbzdnVEtvNXE1QzRQSGVtQ1lsd0Rqdm5yd0VlaEo0Zm1xcVBENm9LbUhBYU1pNHRpaE5Iek92c2FQeE1XU3VSbkE?oc=5",
+   "summary": "XRP price at Dec 28, 2026 at 2pm EST Crypto Prediction Market Robinhood",
+   "published": 1798481107,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798508465,
+   "id": "ef2ef37f021fff00",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 13
+  },
+  "e46569c33cee7a9c": {
+   "title": "GOPAX restores crypto services after 52-day suspension - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSzdlaF9kNTlfYkNBRy1xbTczWk5NbG81YlJTQjVYVG16NUtxeWkzUlljNThHbEp6MVVKUnp5dDZ2RnhkdmRFMUM3YWRVd3pJRC1rZWowbWoySFlkVU5Wa0tDemNxblN5bGtDVzhBbE4waXhxVXY5MlNlQVV1THB6YVJmMkY5bDl1Y25aZFBXclJXYzdOcVk3VmJNbWFCaWpNSktOdFZFMmhiMjFqakFmcG9vOVlPT0RJTHc?oc=5",
+   "summary": "GOPAX restores crypto services after 52-day suspension grafa.com",
+   "published": 1798504322,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798508465,
+   "id": "e46569c33cee7a9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd6d9ac1fcd177fe": {
+   "title": "Jacksonville vs Dallas: Spread - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WNWgzb1lvMjFVM3RtaFN5bDZhVGFUSkUxNm5yd3hwSjZCeWJ5bXZyMFFFTDEweXlwVzJRRjd4Z0NoeUJFNXdQaE1Yam1QSUMwWXY0ZHRRM0RZQVk1YWRic1h6ZnlMVk9ISHZIUTI5akY4T1JzbklF?oc=5",
+   "summary": "Jacksonville vs Dallas: Spread Coinbase",
+   "published": 1798432740,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798508465,
+   "id": "cd6d9ac1fcd177fe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23603ede373c5534": {
+   "title": "Week Ahead | Hong Kong’s New Crypto Asset Reporting Rules Take Effect; DefiTuna, Velocity and Other Projects Shut Down—Withdraw Your Assets - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQU0dteEFSTU9PODF3TDJVTDZ1bWNaWnNrWkliZkVkTm9GZ3ZoTllwdU5teURBR3NxWlNYclRaYTVET2VOSEhOZV8zZkVNaUZzUHFVYlVQem9oSDR2QnF3MmkzS19sV2JJbjduc2VKVlFPVnJCWWRvNTRlNFJURGwtbDJaVFNwZTVxcVdOcXh4OWt1aXNzcjA4NnVySk50SUwzWjgzS19ycWp4czBRcVpXMVZ5SVg3ZHUtN2NEQTU5X293Mm1FUmZ6QUNXYnBZZC1uUC03VW9zRkIzYmpXOFpUSjRVR25iQ0xjbUx6eE5Pek5yN3Z3NDhLWEVnc2tBT0Y2bjVFVGRudVJWdFJzM2d5eEw0MWJwSkFNWW5rTGVlbw?oc=5",
+   "summary": "Week Ahead | Hong Kong’s New Crypto Asset Reporting Rules Take Effect; DefiTuna, Velocity and Other Projects Shut Down—Withdraw Your Assets WEEX",
+   "published": 1798432260,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798508465,
+   "id": "23603ede373c5534",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
    "coins": [],
    "macro": false,
    "crypto": true,
