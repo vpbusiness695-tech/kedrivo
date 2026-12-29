@@ -1,87 +1,5 @@
 {
  "articles": {
-  "9d0a831a4521a825": {
-   "title": "Trump calls the Fed America's 'biggest and most dangerous enemy' - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUWJBM3g5ZVpHRTNQMnhYd2xrQmtDRDJIVGFpMTV5T2lNUFI2QUdkVVpxNXVvRlRMZHlOZjNxSExHTG9SOWxCbmkxek9FNVIwWUUya2NONk1JSkROUHdORzAtRHB5X1lFSnBKNTZhaU1NVDJIMGdFbURZaThLT1gwSFh1SDdzS0RRMm1qQWNUczR4dDMtQUctSmRDMDlBdjRD?oc=5",
-   "summary": "Trump calls the Fed America's 'biggest and most dangerous enemy' Seeking Alpha",
-   "published": 1798414342,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798414869,
-   "id": "9d0a831a4521a825",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e813e03d8c10690e": {
-   "title": "What Would Happen to Bitcoin if the U.S. Entered a Recession? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNU1Rdnl5Y3E4eTFBY3ZXY2lraHZTMy1HYWM5MjhLX0NueFgzRXRGb0hmZEZYTXNGNWdFa3NBS3pQRFY0RHRadGp6Z0ZndEgzQXVyd3N0a01aeWJaNk02Y2ZsaG1jbkFrY1FadWZKSlNYbUc4UGZialgxWXBWSGtJVVpRTC0tdjZ5MFB4R0M1WlVOeDZ1Q1QtSk93cWd3VVdfLXUwMDE0LTRfazNsVVdCUXdmNFBObHZxbEE?oc=5",
-   "summary": "What Would Happen to Bitcoin if the U.S. Entered a Recession? 24/7 Wall St.",
-   "published": 1798414620,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798415479,
-   "id": "e813e03d8c10690e",
-   "score": -0.809,
-   "words": [
-    "recession"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "5cbb608e6e178658": {
-   "title": "What Would Happen to Bitcoin if the U.S. Entered a Recession? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRDRZOW1jMnVVcklLaC1EbXE1X0RiT0ZYdGhCVXJNZ0FGUzJaODlPTXo1RklZVHBHWloyaTBhRUl3Tmp0LUtSUUlFTmtvR3d4allhaU5BQzRaNVRxZWstSG1ja3Y0UGRjaDJyb3lpNmJETi1kbkNGa0NzbDY0STFYLUsxSEM?oc=5",
-   "summary": "What Would Happen to Bitcoin if the U.S. Entered a Recession? AOL.com",
-   "published": 1798414646,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798415479,
-   "id": "5cbb608e6e178658",
-   "score": -0.809,
-   "words": [
-    "recession"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d024fbcb21c66fc7": {
-   "title": "Bitcoin Mining Difficulty Falls 5.94%, Poised for First Annual Decline Since 2009 Launch - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96Vk1sNXlIOTNXekxYUV84LW5pT3pTc09oejVZNkN5cnBKTzFnMjEzYU9EeFVGRXl6aGpaU3JlUWxoUF9SMmlMenZCWUlYSVRwNjF6Yw?oc=5",
-   "summary": "Bitcoin Mining Difficulty Falls 5.94%, Poised for First Annual Decline Since 2009 Launch bloomingbit",
-   "published": 1798414722,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798415479,
-   "id": "d024fbcb21c66fc7",
-   "score": -0.635,
-   "words": [
-    "decline",
-    "falls",
-    "launch"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "32c7f793f7d8fb19": {
    "title": "Nvidia Stock Forecast: Could NVDA Become a $5T Company Again? - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3J3MFVLeVJQblU1Z2tDTFgtTW5LYzJHV21lQkotT0NuUlJsSDNGWFc5ejFGVmxkNWVpNmhoQm1ZX0xyWXZZTW9CRnRpem1LWi04N0lrbUl2XzJVTnNpWmplSmRRMHd6cFM4ZUhMM1l3aXpZMnVLSThsQ0ZKa09IMUJoTkNkTDVwbHdsQll2NDY?oc=5",
@@ -98,40 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "e8966b0d3b158934": {
-   "title": "Trump calls the Fed America's 'biggest and most dangerous enemy' - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSVdWc0JYbTFxZXVqLXNSVmxNUjFCbVRxay1VTEMxdzJzdy1Kb2djM09JMG10eXFsY3l3MEliZnJ1Vkt4ZWxNdkxsSEVSLU9QUi01RGNBN1Y0RmU5ZG9MUVg0T3dfTkRuWkFOenhmQUs4MW1jTGF0NjA3NlF1YVRpSTJQRzlQeEpnbExGMlhXVmxSNU5ZQnNqMWVIZC1uRjBQdTlmbGM5Z2Z4YVpMRGtBcktUenlORllMMTRrR2VpRzVPY3c?oc=5",
-   "summary": "Trump calls the Fed America's 'biggest and most dangerous enemy' TradingView",
-   "published": 1798414342,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798415479,
-   "id": "e8966b0d3b158934",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2b478f39d1624416": {
-   "title": "Trump Criticizes Fed as He Calls for Lowest US Interest Rates - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45LWozY1ZaNTRNMnM4RGxpbk1GdUtsR09sUXhBcFBqdTlDWkk4amI1bFllNWtuVExURXc0Z0NQTWtLSEQ4dXM4QnZCc0JwLWdqNVdhWGtaVmUyeWM?oc=5",
-   "summary": "Trump Criticizes Fed as He Calls for Lowest US Interest Rates TOKENPOST",
-   "published": 1798414565,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798415479,
-   "id": "2b478f39d1624416",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c3745b3a993c96f7": {
    "title": "Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdown, XRP Ledger Foundation Announces Major Quantum Upgrade - Cryptonews.net",
@@ -210,23 +94,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 38
-  },
-  "77096e7b597fbdb9": {
-   "title": "Crypto industry prepares for next phase - Bangkok Post",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnhDdUR6ZU5CXzFHMXRvblV0cS1OQkgxbXVDVjktU0lIQkNFTkthbkc1aVN5Y050M1hMSXZ2bDZ0NWV5OWs3emUwN1AwU0lqR0oxYXhrYVc3aDl6cnhXbDQ5dHlfbm5OME5mVXRmYXdvOE41b1R5TjZOZ2hUWlZsWndiX1hwZlZxMlFaWXF5SnlLT2hMVV9J?oc=5",
-   "summary": "Crypto industry prepares for next phase Bangkok Post",
-   "published": 1798414440,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798416464,
-   "id": "77096e7b597fbdb9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "49961b7a50774cf5": {
    "title": "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
@@ -1031,25 +898,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8bffba9b328e20c0": {
-   "title": "Bitcoin's 425-Day Bear Market Is the Longest Ever, Stalling at the $50,000 Threshold on High Rates and Quantum Fears - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZU1hDWjZVQ25SWWVVMFRBRXpJMFd1d3BpNmZHeFZndFpyOGRuT296Y0dGcEVWYWxSUy1NWUNORU5tNDYwNDY3TUZsaVZWVFpZVzV3dENEUzJNV2IyZmNWVHY0N3R0NllhRlNQZmpORnJjNnlibUE?oc=5",
-   "summary": "Bitcoin's 425-Day Bear Market Is the Longest Ever, Stalling at the $50,000 Threshold on High Rates and Quantum Fears BigGo Finance",
-   "published": 1798414500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798423870,
-   "id": "8bffba9b328e20c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "92a4ce2b63a60ab9": {
    "title": "The \"Username\" Left in the Bitcoin Whitepaper: Coinbase Executive's Reproduced Analysis Closes the Trail - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11TE9LdVpRTDVUd1hZcjd6S1E0aW5qRlFmSUhZekl0M3RpaEs3ZE9hbHhnZ2IyZURJOGhwWDZsZjlycW1QMXFjZHkzemttTWJjckF4clBsclVick5XWWtpQUVtQ1ZrSjU4cVFpazJCTEJZR3piV3c?oc=5",
@@ -1668,27 +1516,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 5
-  },
-  "be1339008a3b54f7": {
-   "title": "What Would Happen to Bitcoin if the U.S. Entered a Recession? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZFJ6bWpBelZCQ01Za0lOcGN1a2VTYnVxYlBqWGpJQUtESjhVbU9zTFNhVmptVENBV1p5WVl4NHpTSlRVX08zaDljWUpRV1Rjc0ZLT0RtdXJ2a0tFM1JIU0xIaVF5VnpkZzNrSDJoUTRPd0VWcmU4NVNuMGhBdVcxVDFCQVgxWTBiMDRxb3hial9OZjBoc0w4aXBWVEZOLWdY?oc=5",
-   "summary": "What Would Happen to Bitcoin if the U.S. Entered a Recession? Yahoo Finance",
-   "published": 1798414646,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798427322,
-   "id": "be1339008a3b54f7",
-   "score": -0.809,
-   "words": [
-    "recession"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "e5c9143255d1c39e": {
    "title": "Bitcoin Is Nearly Back At The Average Price Holders Paid — Can The Rebound Last? - Stocktwits",
@@ -3049,23 +2876,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "424cd7cd70b94e1c": {
-   "title": "MEXC On-Chain Daily Report: Tokenized RWA Market Surpasses $42.9 Billion, Growing Nearly 89% in One Year - MEXC",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHFRWnZHYUdwYzRORWJjWVJEYkxFUThnYk5TTUQ5bWRfTEF3WHdiVjNYLVJQTUJpOGx0OEJsZmlfSUNFWVFLX1RTdS1pZXUzUk5aN24tZUdfVVNGckNyeDItSDdUb3hjcmdEYW1RbTNwal9HZERpdGduY0wtNXpGRlUzbkVEM0s0WDdwa0dqbzhELWJNV3FvVXYtdw?oc=5",
-   "summary": "MEXC On-Chain Daily Report: Tokenized RWA Market Surpasses $42.9 Billion, Growing Nearly 89% in One Year MEXC",
-   "published": 1798414702,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798432890,
-   "id": "424cd7cd70b94e1c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c19e5ba70e13b8b8": {
    "title": "Trump Refuses to Sign Chip Bill That Doubles Penalties - Altcoin Buzz",
@@ -30143,7 +29953,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "c3807223f64df470": {
    "title": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks - Latin Times",
@@ -30234,7 +30044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "3a4495f17c0ed08a": {
    "title": "Cardano price on 27 Dec at 8:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -30253,7 +30063,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "83fd339289307970": {
    "title": "Hoskinson Describes Layoffs and Reduced Cardano Role in Year-End Message - TOKENPOST",
@@ -30441,7 +30251,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "6dd3449b40c0f35b": {
    "title": "Dear Nvidia Stock Fans, Mark Your Calendars for January 1 - Yahoo Finance",
@@ -32126,7 +31936,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "3045612b7684f473": {
    "title": "Azerbaijan Crypto Law Bans Bitcoin (BTC) Payments After Final Vote - Cryptonews.net",
@@ -32278,7 +32088,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "1b4b5ad543bcc7b4": {
    "title": "eCash Urges Users to Move Funds After Cashtab Breach",
@@ -32457,7 +32267,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "837e574dfdcdd9a4": {
    "title": "Brooklyn vs Portland: 2nd Quarter Winner - Coinbase",
@@ -33131,7 +32941,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "6a2297aad858a6b4": {
    "title": "Putin Signs Russia Crypto Mining Law With Up to 5 Years in Prison - CoinGabbar",
@@ -34364,7 +34174,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "510be52206f98d6e": {
    "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -34383,7 +34193,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "1b4c324538217578": {
    "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027 - The Motley Fool",
@@ -34555,7 +34365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "1405b753f15dcb88": {
    "title": "Litecoin's Privacy Protocol Records Six Days of Growth, Surpassing 491,000 LTC - Kriptofoni",
@@ -35523,7 +35333,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "65b3d05b037bcf5c": {
    "title": "Dogecoin Faces First 3-Year December Losing Streak Since 2013: What’s Behind the Decline? - Analytics Insight",
@@ -35618,7 +35428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "b5d8daf821d2a145": {
    "title": "Coinbase Attack Investigation Reveals Hacker Also Probed Kraken and KuCoin - Kriptofoni",
@@ -35783,7 +35593,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "4bf28e2fe68bc221": {
    "title": "TRON (TRX) Token Burns Fall Behind Issuance as Supply Increases by 9.8 Million in One Week - Kriptofoni",
@@ -41091,7 +40901,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "33e74620a6ff0bca": {
    "title": "Putin Signs Law: Illegal Crypto Mining in Russia Punishable by Up to 5 Years in Prison - Koin Bülteni",
@@ -42859,7 +42669,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "11fcc4fba74ee780": {
    "title": "How to Check the Live AVAX Price Chart and Buy AVAX Safely - OneBullEx",
@@ -43232,7 +43042,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "b766b741e6e45538": {
    "title": "XRP price at Dec 29, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -43822,7 +43632,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "db39c1a21933346c": {
    "title": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - Nasdaq",
@@ -44122,7 +43932,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "6567948534623485": {
    "title": "Pundit Predicts XRP Repricing Ahead of This January 4 FedNow Update: Guest Post by Times Tabloid - CoinMarketCap",
@@ -44160,7 +43970,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "4aaa35613587915b": {
    "title": "Convert 50 USD (United States Dollar) to LTC (Litecoin) - Bybit",
@@ -44536,7 +44346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "9429dd6ac80e13c7": {
    "title": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story - TradingView",
@@ -45981,7 +45791,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "13eb83854b81e169": {
    "title": "Ripple Price Today, Historical Data & Market Cap - Bleap",
@@ -46019,7 +45829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "e0de163196ac5158": {
    "title": "The Last Time Nvidia Stock Was the Magnificent Seven's Worst, It Gained 76% the Next Year - 24/7 Wall St.",
@@ -46356,7 +46166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "039b644916a8e6fd": {
    "title": "Fed Rate Hikes in 2027: What They Could Mean for Crypto and Bitcoin - CoinGabbar",
@@ -47047,7 +46857,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "8f325d85ccbe5500": {
    "title": "India's Lawmakers Say the Country Isn't Ready to Fully Regulate Crypto - Startup Fortune",
@@ -47641,7 +47451,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "f5fde3291e53b514": {
    "title": "Chainlink Price Prediction: Can $85 Billion in CCIP Value Support LINK? - index.vn",
@@ -48805,7 +48615,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "286c15856aa6704f": {
    "title": "Lite Strategy faces Nasdaq minimum price deadline - grafa.com",
@@ -49096,7 +48906,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "1298aa988f68cea4": {
    "title": "Cardano price on 29 Dec at 12:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -49115,7 +48925,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "0f6063c3c968147f": {
    "title": "Litecoin price on 29 Dec at 12:45 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -49134,7 +48944,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "0ccea9439b760b73": {
    "title": "India not ready to regulate cryptocurrencies, lawmakers’ panel says - 104.1 WIKY",
@@ -49859,7 +49669,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "7f3a7be09ca1160b": {
    "title": "Chainlink price on 28 Dec at 7:15 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -49878,7 +49688,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "e9c59df873db59f1": {
    "title": "$10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030? - 24/7 Wall St.",
@@ -50712,7 +50522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "ab50cf81f9a442aa": {
    "title": "Convert 0.01 ADA (Cardano) to DKK (Danish Krone) - Bybit",
@@ -50868,7 +50678,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "9795b2cde1e41948": {
    "title": "Convert 100 JPY (Japanese Yen) to AVAX (Avalanche) - Bybit",
@@ -51544,7 +51354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "a4d5b295455ca64f": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -52620,7 +52430,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "cc38a5ddd9764420": {
    "title": "BNB Chain Targets January for Post-Quantum Signatures on Mainnet - CoinMarketCap",
@@ -53620,7 +53430,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "82e8f9ba091089db": {
    "title": "Cardano price on 29 Dec at 10:45 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -53639,7 +53449,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 19
+   "cluster_size": 20
   },
   "e0950087e3799851": {
    "title": "Parliamentary panel flags gaps in India's approach to crypto regulation - The Hans India",
@@ -54379,7 +54189,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "c00d6c774095951f": {
    "title": "Litecoin or Dogecoin: Which Has Historically Recovered Faster From Major Crashes? - 24/7 Wall St.",
@@ -54738,7 +54548,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 18
+   "cluster_size": 19
   },
   "fcceb46e18353122": {
    "title": "Nvidia Stock May Have Bottomed, But I’m Still Not Buying It Here - Barchart.com",
@@ -55812,7 +55622,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "344a36c32e0171c1": {
    "title": "Plenum Network: Mining Process, PLN Rewards and Safety Explained - CoinGabbar",
@@ -56586,7 +56396,136 @@
    "macro": false,
    "crypto": true,
    "big": false,
+   "cluster_size": 20
+  },
+  "62707ad03c4904b6": {
+   "title": "Bitcoin Eyes $45K as Yields Push Higher - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnp0Z2NRME9UV2d6VUJVQUFHZjkyc0FFV2dpdnlTUGtydTRTOU1PWEpEZzh0bHdhOGlJakUtYzhjd1IxZ0gzVGg3MnM0M2FaeDcwOWVlVDI0TlhfLUxsWkNGQ0dwRUpVSGxGOVRPZzF1c0xOSzc1bDFlSU5VZWFPd0VpTU5wOVNEdklHaHdDRW9Qdw?oc=5",
+   "summary": "Bitcoin Eyes $45K as Yields Push Higher Briefs Finance",
+   "published": 1798586520,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798587640,
+   "id": "62707ad03c4904b6",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "31967a86bbc31903": {
+   "title": "apM Fashion Price (APM/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZZjEzMU83WFBOX0NGOHZtYkZKU3VhXzlPS1k1SkR5TGsyTUJETkpaN3Q4UTlqWkxUYVQzcml0Z1YtaklZWnNqU2FwdkRLTzlrT2dCenRiVQ?oc=5",
+   "summary": "apM Fashion Price (APM/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798532220,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798587640,
+   "id": "31967a86bbc31903",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "a414907fe9f4ffc6": {
+   "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BVjBSOHFkX2ZHX0ZFTFNtdW4zZmhsT3lDYWVoQkwtcm41NjU3RUV2VnM3cEhaNEt4ZVBLejdvUHpMRUFFeU1ENHNfME52VjhzQVdzMFcxdw?oc=5",
+   "summary": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798511100,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798587640,
+   "id": "a414907fe9f4ffc6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "38ea4fd63c17c277": {
+   "title": "Tencent Holdings (Derivatives) Price Today | Live 0700 Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvY2J5LVBzZGZrMmMyc3FLSHhtcUt2NzVXSG04NTRPV2tVRG4xZW9BQkJTR3h1ckMwRi1CUXFrRjNMSXNXTDJFWFFnN2cwYV96eTAwZFFrRnhQdUtSWWJEVVZYQTlJcjFyanBZcnZUdmJLQQ?oc=5",
+   "summary": "Tencent Holdings (Derivatives) Price Today | Live 0700 Price, Chart & Market Data Binance",
+   "published": 1798582260,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798587640,
+   "id": "38ea4fd63c17c277",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d60a7d7e21e0cc07": {
+   "title": "Cardano price Today at 4:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wcV9CZU5VTDh6Uk5DeDBqRGt5NE5SSzhmbFZNRmR5V2pYVzMtcUVyNUo5ejVrSXdXSDJEM05ZQmMxNWtWX3ZQRFZ1eXVreFlxTVNVS2drOGZaNmw4a0pzODBJUmQ2MFJDWGhQUHFlMF9rb0FC?oc=5",
+   "summary": "Cardano price Today at 4:45 pm ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1798580378,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798587640,
+   "id": "d60a7d7e21e0cc07",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 20
+  },
+  "111f786e2758c5e2": {
+   "title": "Litecoin price Today at 8:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HRWQyVUM1WHI1T1BmUzJjMGViUnJkYXlPYkp6Tm5RUW4zX0JuUEdmMVJXYmRsVjlqcUFTOHY2MzZwSGRWaG1VOUJGYk85NGZRZ3N5OVlxemZZOFNZd2k3ZktvNmdtS0hsSkI4NHpjMnlPYXN1WFE?oc=5",
+   "summary": "Litecoin price Today at 8:00 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
+   "published": 1798584919,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798587640,
+   "id": "111f786e2758c5e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 19
+  },
+  "aed9ae3b89edd306": {
+   "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC7 Los Angeles",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONGFYd2J4b1BzdXo5cnpzOHRuQ2E4aGFTN2VORFBiLUphd0RodVRsVnQ5RXh5Ul8yRFhXSHBGTEx4M3hrQS0yRXpHRnVtMzluR053M0FYbElIMFhHWVRHc2xHVDhMYU0tQTJtT1d3b2hRNnN1SlN3Ti1vTlg3MnpXT1hNcksxSkxhV1Z3M1lySGRwYXNZa2MwSDVn?oc=5",
+   "summary": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US ABC7 Los Angeles",
+   "published": 1798562467,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798587640,
+   "id": "aed9ae3b89edd306",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
