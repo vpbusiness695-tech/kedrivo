@@ -45,8 +45,10 @@
    "direction": "long",
    "since": 1798500065,
    "until": 1798507265,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-long": {
    "coin": "BTC",
@@ -111,8 +113,10 @@
    "direction": "short",
    "since": 1798501875,
    "until": 1798509075,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
