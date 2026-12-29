@@ -19,66 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "98659d8aad07447a": {
-   "title": "Bitcoin Has 176,000 Transactions Waiting. Why Does Priority Cost Just 18 Cents?",
-   "link": "https://bitcoinist.com/bitcoin-transaction-fees-mempool-backlog/",
-   "summary": "One Bitcoin node had 41 blocks of work waiting. A small transfer could still get ahead of much of the queue for pennies.",
-   "published": 1798396663,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798397463,
-   "id": "98659d8aad07447a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b019c8673adbdc14": {
-   "title": "BlackRock Bitcoin ETF Short Interest Surges To All-Time High Of 79.4 Million Shares - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeTh0ck13MXA1aTFpX3dUX0xFcGlvTkR5T1drVU1vRkRhVDZpWWJJVkVXQTRjVUVxNzVUc245OFhOQ2hWSV9kWHNHVm04ckluMXNFWGF1MDB1VDBrM1BZRF9aY2FDRHFzbE1iYTNGdWZscUViN3dUYUlTSTd3dkUyUW5VOTlCaG0xaHFyR205dHJCZ1BESHI1aTRpQkM5S3JHWmRIZElpOHI3NHpfU3JicUo4UGdLSVZDYng4SmN4NU8zQWlYaVFZODM2OG0?oc=5",
-   "summary": "BlackRock Bitcoin ETF Short Interest Surges To All-Time High Of 79.4 Million Shares Crowdfund Insider",
-   "published": 1798396367,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798397463,
-   "id": "b019c8673adbdc14",
-   "score": 0.991,
-   "words": [
-    "all-time high",
-    "surges"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "b7d37e79e5a71c02": {
-   "title": "Bitcoin Price Prediction: Investor Sees BTC Falling to $25,000 in 2027 - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS0VsMGVKNjI5Z29Kdlkxczdia0xmYnJUNC10cTBVbnptR1VUWmprU01XMjBBOG90R1pXV2gtSkQxTVBDSmpGRVZzUXJCOFBiVDV2di1QRU01blpVdjlreGZIRzJoNDJEVXBBa1pOMW5SVlhvVzBraWNCdTZRWVhudTZkRGlCS1h3cjRoTHItbFNJMEZXRUMyek9WMWw?oc=5",
-   "summary": "Bitcoin Price Prediction: Investor Sees BTC Falling to $25,000 in 2027 Coinpaper",
-   "published": 1798396480,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798397463,
-   "id": "b7d37e79e5a71c02",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7d6759f269e3c192": {
    "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
    "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
@@ -115,46 +55,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "caa3a5e5f109a44e": {
-   "title": "Ethereum Price Prediction: Could ETH Fall to $1,000 Before Hitting $3,000? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZVQ4UFdHLURzYTBQR1Uxc0ZEcE5MQ0NkNTFEY05nRi0xTmVfc3ZXeFMwMTBzN0FjNUtBeXVSYk90bVpoOWFHSUxzUThWMVltaTRNWWVSM0NXTFVrMTZoZzRObVVlYVJuUEdVZUFKTExqSWdKSmdUQ1UydXhzWkMwT1J0eGp6WFFvalJnNUJJTllTM0V1Q0NKR3NtVlZKbUE?oc=5",
-   "summary": "Ethereum Price Prediction: Could ETH Fall to $1,000 Before Hitting $3,000? Coinpaper",
-   "published": 1798396780,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798398006,
-   "id": "caa3a5e5f109a44e",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cce4e762454f7352": {
-   "title": "EthBench Benchmark : Ethereum Foundation Evaluates AI Coding Models on Potential Protocol Upgrades - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeklzbm93VzN5RWFMSndtb3NNWTdEWlZXVXJLTTdPSnU1TlVaREFiT1FRU19HYTNkM2MwUndpa0lFVU5QUk5keU1tM3JBOGdLeVQ1bzg0cV9mbnRRZk9Xd2xNM3VpZ2xWZ3NPd294NGwwcmM5MV9GZVdYeDhHZUJvRVFzNDNqbF8xZTNBYzlOOEVSVW5OblFqWHM1blpXVzMwZzhVY29TeE9weVR4TUVBdlpJa2hLaHFSN2YwQUJoY1o0UTBjSllJc1FOaEx3NVNYenE2WkpDeHlHNTNTc0E?oc=5",
-   "summary": "EthBench Benchmark : Ethereum Foundation Evaluates AI Coding Models on Potential Protocol Upgrades Crowdfund Insider",
-   "published": 1798396605,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798398006,
-   "id": "cce4e762454f7352",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -1073,25 +973,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b8382dd0e2a813c7": {
-   "title": "Cardano ADA (ADA-GBP) Live Price, News, Chart and Price History - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUanJ1ZUVBRmg1ZVJwUnBOOW0ybFJreElwX01xQjFqSXJ6b2lLWkhnZ1ZJZ3lYZVBGMi1zVndkUl8wejEzZWVUS084YngwVDV5R3pzWjBn?oc=5",
-   "summary": "Cardano ADA (ADA-GBP) Live Price, News, Chart and Price History Yahoo Finance UK",
-   "published": 1798396730,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798404666,
-   "id": "b8382dd0e2a813c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f6b4e8de7dc9372f": {
    "title": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI - Yahoo Finance",
@@ -4091,27 +3972,6 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "0d876d0dbd85e7bc": {
-   "title": "Solana Co-Founder Shares 2027 Predictions: No Fed Rate Cuts and $1 Trillion for Stablecoins - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOHRLWmRTRkdPSUtFZkVTNGpVMkNGMGRQcElRTUNXM3ZYdlY4SzZrZ0puWVctWEc2ZHRkY01CYWRlS2hFU3J0MEFRZkNMWXZUWk1hbW9sU2xXeFhUXzdHLVppaFRnUzBiVXlXZWlnS3pYeHEyWm5JQklnZnZnRC05SlZFVnRwakpwNEtpdzBKelFoZjB2Szc4dWpUWWZrNElJYkNoTGxBTDjSAa4BQVVfeXFMTWlyTVd1TlZyTjNMZm9BaVV4V003QTZHdVJ3cDVYM3J1TTFRc2NpNHg0aGtMOTFTVVBla09rMk9FNDBFWG5MME9hcnNQOHg4bDlxNXBicXVJYXBKUHFVUDl2ZXBEZ0Y3RzFxTVNnMlBJdFc4MHdTVXpsTzJ6eU1EYjNaV2llc2pVbnhBUV9sZkhKSlAzQS1lR2xnbm9ZandkQ0pDZW9qUlZqMllPU25R?oc=5",
-   "summary": "Solana Co-Founder Shares 2027 Predictions: No Fed Rate Cuts and $1 Trillion for Stablecoins U.Today",
-   "published": 1798396337,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798422074,
-   "id": "0d876d0dbd85e7bc",
-   "score": -0.686,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "38781698eb3c0eb7": {
@@ -28277,7 +28137,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "9a4228e78aff62b3": {
    "title": "Michael Saylor's Strategy Skipped Bitcoin Buying Last Week to Repurchase $243 Million of Preferred Stock. Today It's Sliding 4% as Bitcoin Weakens - 24/7 Wall St.",
@@ -30632,7 +30492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2051bb8f73f2bc0a": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -35916,7 +35776,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "8c278711a3361b63": {
    "title": "Ethereum (ETHUSD) Regains Its Recovery – Analysis –29-12-2026 - Economies.com",
@@ -38588,7 +38448,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "bccff5fb397062ce": {
    "title": "Nvidia stock faces a New Year’s Day test after Trump’s latest China decision - Invezz",
@@ -39859,7 +39719,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "554de2a6f91ba429": {
    "title": "Cuba tensions, higher oil prices and Fed rate bets - what’s moving markets - Investing.com",
@@ -41185,7 +41045,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1d93cea87e327004": {
    "title": "Scam Sniffer Flags Suspected Theft at Brasil Bitcoin - The Defiant",
@@ -41660,7 +41520,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "eeec03f975f2b598": {
    "title": "Crypto India: Government Has No Plans for New Regulatory Framework - Coinpedia",
@@ -42004,7 +41864,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "28d2a9f5e5226e0e": {
    "title": "Buterin backs an earlier quantum-resistant switch for Ethereum’s consensus layer - PrimeXBT",
@@ -42311,7 +42171,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "602dc0261b3f54fb": {
    "title": "Metaplanet announces Japan credit card that pays rewards in Bitcoin - Cryptonews.net",
@@ -43492,7 +43352,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2812456e354e74d9": {
    "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
@@ -48187,7 +48047,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "778cea940d37fa03": {
    "title": "Musk pushes back on report of special treatment from Nvidia - Yahoo! Finance Canada",
@@ -49237,7 +49097,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "62d22e7e746a0a46": {
    "title": "South Korea opens blockchain to banks as crypto firms face money laundering fines - Cryptopolitan",
@@ -49305,7 +49165,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6ba6e23da1e9aec3": {
    "title": "Parliamentary panel says India not prepared for full-scale crypto regulations - FlipItMoney",
@@ -49982,7 +49842,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "869ffeb0d15a8bfe": {
    "title": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now? - 24/7 Wall St.",
@@ -51303,7 +51163,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "cbaa8decbcc372ce": {
    "title": "The Last Time Nvidia Stock Was the Magnificent Seven’s Worst, It Gained 76% the Next Year - Yahoo Finance",
@@ -51729,7 +51589,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e894b959c4742492": {
    "title": "Ripple Price Analysis: Can XRP Hold Its Rising Trendline or Is Another Leg Lower Coming? - CryptoPotato",
@@ -52130,7 +51990,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "310a2211c70b0bb3": {
    "title": "Why a Rare January Fed Rate Hike Seems Likely - Barron's",
@@ -52824,7 +52684,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6b867c951f0e5817": {
    "title": "Brasil Bitcoin Crypto Exchange Suspected Of Being Hacked For $6.7M - Incrypted",
@@ -54243,7 +54103,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9af67706f482c04f": {
    "title": "Bitcoin ETFs Rally $449M After Holidays - Briefs Finance",
@@ -54673,6 +54533,174 @@
    "id": "d9b4561501b8ecc5",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a96c8617dc297738": {
+   "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+   "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+   "summary": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.",
+   "published": 1798569062,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1798569671,
+   "id": "a96c8617dc297738",
+   "score": -0.173,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "175fbde4333a7f99": {
+   "title": "Judge Suspends CFTC Approvals for Single-Stock Perps",
+   "link": "https://thedefiant.io/converge/regulation/judge-suspends-cftc-approvals-for-single-stock-perps",
+   "summary": "The CFTC and its chair have seven days to comply. The judge found that the contracts at Kalshi, Coinbase and Bitnomial likely fall under SEC swap rules.",
+   "published": 1798569274,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798569671,
+   "id": "175fbde4333a7f99",
+   "score": -0.716,
+   "words": [
+    "fall",
+    "suspends"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73eb259d0cb50886": {
+   "title": "We Asked ChatGPT Whether 1 Billion Pepe Could Ever Be Worth More Than a Bitcoin - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUEMzOHh6Y2U2MjRLZk43aEpzNjFlUlFtWWNTZ0FrX3RXX0phc1doeTlYSE80VWxuaG5jZDluZU95ejlVTUxRSEtZS0JsX2kzRGtqYUhKbDYwSTUxNXBiZ0Yzb1VQemRKbnN2dUhfdFRURlhRQzNadzhXbm9aQnBPamZnNHlQRVJTRnRGUzA0bzh0S2xJZHpkeFRVTmc?oc=5",
+   "summary": "We Asked ChatGPT Whether 1 Billion Pepe Could Ever Be Worth More Than a Bitcoin Yahoo Finance",
+   "published": 1798568034,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798569671,
+   "id": "73eb259d0cb50886",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b1e4afe5a47fa120": {
+   "title": "Can Solana Maintain Its Growth Without Meme Coin Trading? We Asked ChatGPT - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM3k1Q3dqNVlZUkVDQUV4M0ZiZ1ZUOE51RDNaX25oMFBSZW53OV9pQzNlXzZ4WGtFSFo2dUdxay12eWMtNkpadUd2Qlp0Zm5IcVl4eUZUNnl2dG1JRlpnNkJxR01vbTVtaTV3dGpTY1M3MEdVVXg1V1A0ZnluZERYX2xjTWZmdHlNS0F3RzR4OElZUmZ2YXBEd3ozdUtwRExKWXpvMDFIVTZzY2VBR3psbklRTGIwWjhOLXYyVHBQbURBOHpfa2xjZC14Nmc?oc=5",
+   "summary": "Can Solana Maintain Its Growth Without Meme Coin Trading? We Asked ChatGPT 24/7 Wall St.",
+   "published": 1798569420,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798569671,
+   "id": "b1e4afe5a47fa120",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c513c643c0d489a": {
+   "title": "Analyst: XRP’s $15 Bid Hinges On These Conditions - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WN0hrRXNqb1pudk9jLTdqeVJiNko3eUQ2WThUWGV0MXlUS0d1X21meHFUVXM0bnM2VVFqYWhMQllpYUNJY0dPOFJZOUtUTV81OS1FM2RHZzlhZTl1SzIzeEpLR0YyZkNEQVZBQXJBa0pqcU5IODZRSQ?oc=5",
+   "summary": "Analyst: XRP’s $15 Bid Hinges On These Conditions DailyCoin",
+   "published": 1798568940,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798569671,
+   "id": "2c513c643c0d489a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "71ae85fe9ecc2cbb": {
+   "title": "BNB Chain vs Kraken | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeVFvX3lXTWdzd2RDX0RkMDZZRGFhakRXOEJtT0hncTIzejNTMUtPUnhleWdkR3NOWnNJN2ZrN24xTnBSSUM2OVlZU09xOXVZUW1FREdNbUdqb3psa3RVRVdR?oc=5",
+   "summary": "BNB Chain vs Kraken | Blockworks Intel Blockworks",
+   "published": 1798507698,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798569671,
+   "id": "71ae85fe9ecc2cbb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb0cb096851223fa": {
+   "title": "India not ready to regulate cryptocurrencies, lawmakers' panel says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSWJxT0tBbFdFaC1qVVo3SG42d2NiMEJ6eUNCTVVmMWcxQ050UmkzV3c1TnFtVVVIRlFQU1dBTF95Z1NfR2liWEFvdkQwSUpGSDdvMThzTFgwbm10ejZnNUE4Z2tiejYzRGQyaVFsU0tVYUdyS2xYZG9vMWE2emdESTduNk5nNW81bC10SVNEd0Jrc1lTZlFsS3d6aVpaeF9OWnRpTDJ5QllFX284V1RpSlZScXBRZw?oc=5",
+   "summary": "India not ready to regulate cryptocurrencies, lawmakers' panel says Reuters",
+   "published": 1798560189,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798569671,
+   "id": "bb0cb096851223fa",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "31f013e4ae108978": {
+   "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0lQQ243WlZYeXAtOGRYYmlOM2tyZXVwQnFRZ1V3TW1neUJodVgtemVqeXhsV2tnSEVXaVFvOGh3YzNSMDJGdTRjeGVYVEJWS3A3aERiQk9YZTlSVFF5S1JpeV92bGFaUXNNOXc2bWxoaF8xQjNvZ0RGLUcxbzNyN1Z4NUlaa21VWkhQQTJIMGpDS2pnVHhCaHZjdnlySXJYd0VRb0xaMTItczBDemZicGlzV1RDbUg4?oc=5",
+   "summary": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027 The Motley Fool",
+   "published": 1798569411,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798569671,
+   "id": "31f013e4ae108978",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "c9f5edd7b95c7824": {
+   "title": "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTF81UE5wbGNLSkhYZDl0Z0xERlpCdkZBcTdBV042NFB3TFFITkFQVEVpc09KU25HdTVGWDY1N0xLUWtuNXVpZDF3bWtwRFI4SVlFQjFwLXR0S09jLXpweFZZeC1YWFozVWlRblpPTWhJQ3BQQzFTTmtGT1lfVERqRGdDLTRlNE9IZHJ6QWg5SmVicGktUG9hS3I2ei1vU1hyTWNiZlZTc1VqQVU?oc=5",
+   "summary": "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% FinanceFeeds",
+   "published": 1798568940,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798569671,
+   "id": "c9f5edd7b95c7824",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
