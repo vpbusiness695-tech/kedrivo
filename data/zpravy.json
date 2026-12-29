@@ -1,25 +1,5 @@
 {
  "articles": {
-  "cc6370bae809e76c": {
-   "title": "Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VRmZxMHYzUkJpS3dEVWY5aWxBN1hXdzdqdENldmRMQUVZYU1aR1NMWWJzU29GbXllX3BwYWdjN3IyUFFBck1MbXNManIzb1JLYjNOR0tVMWFSZ3lJbFlqZWwwSU1zQjJpaWlPQVY4bXlaZVNVUHc?oc=5",
-   "summary": "Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul BigGo Finance",
-   "published": 1798367700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798368660,
-   "id": "cc6370bae809e76c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b1629eb39d02570d": {
    "title": "Coinbase Bitcoin Premium Index Posts Negative Readings for 95 Consecutive Days, Now at -0.08% - WEEX",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeW9QZjcyQl9BSGZPMVh2MmJjM3N4YmFoSWlEQVVta2JJUDRFOXBhekU4NWdrYl94S3owcG0zcFZNWmFwd3h2WGpjVUY4M0dMTmNuZUc2T3lacWlsY3RURE1Na2lHNVJ1aDUxRHVrazBzLVVZUnBtZy02dUk2R2lITm5ZOG82c1RnQk80ZHkwSVJjYVpsUFpOUVNBWS00R3VIQXhzTS1VdUJsVUhPckI5dXV4TFlLaHVkMndVRi1NUUVrM2pjcjRIZno3OExvLTdIdl9RRHQzaXZ1aHVkTURDUg?oc=5",
@@ -59,42 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f7b7c72b2417b52d": {
-   "title": "Solana's Yakovenko Sees No Fed Pivot in 2027, Keeps $1T Stablecoin Call - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYdHdPdXktcjE3cFFUZlBhNXFpQU5QaG9zeURWQVgzc2c3NWp5c3IydnI5RTdxUVlmVXlpLWlDYkNOYTJqektIcVYtMmNGdWNrR0lKNThWSnJ5OGIwZTZPenFfTHVlMmRmTDY3R3NkMkhTQm5RRVE?oc=5",
-   "summary": "Solana's Yakovenko Sees No Fed Pivot in 2027, Keeps $1T Stablecoin Call BigGo Finance",
-   "published": 1798367700,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798368660,
-   "id": "f7b7c72b2417b52d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "291ff3ed8b52f467": {
-   "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzlaWU1NSWttOU83SEJDYUY0UzR4WE01ZHl4dGlZcklfS3FDTm5PNFJWWE4weTNQZy1pNmc5S0tkSkswSzZKNlRkNlFfa0dBY1FUazFiS3R6akpxQnRhcWdCSWRDOHRsUE1GMXJ1MThENDVGWnVMcG80WThydGRKSmdXTjBIb3ZrWERWcGdoZ3A3UW1sUVlCcDlwYnZaMHA3VUlqamt6ZUJ0TEUyMTljeHp4el9yUEE?oc=5",
-   "summary": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 The Motley Fool",
-   "published": 1798368062,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798368660,
-   "id": "291ff3ed8b52f467",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "d01c44fc4f37fc67": {
    "title": "Eric Balchunas Says Bitcoin Survived Seven 50% Crashes In 17 Years — And ETFs Fixed Its Biggest Weakness - Stocktwits",
@@ -769,27 +713,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8717c0f076bee180": {
-   "title": "Bitcoin Must Hold Above $51,000 to Confirm a Bullish Turn, Glassnode Says - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FUENpX2FNeU1EaHd6blFBNk9KdzM2SS1oUDNUQ0pIMF8yX1NCM0hMZmNubndaUTBkWEZmcEtmREU5X3ZReXIxRm56Unh4ZzNOWDhGeVZlNVFMSEYtTWRuUVAzcDYyTFl2YzRIOXBqaWFDcUNrY1E?oc=5",
-   "summary": "Bitcoin Must Hold Above $51,000 to Confirm a Bullish Turn, Glassnode Says BigGo Finance",
-   "published": 1798367700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798371007,
-   "id": "8717c0f076bee180",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f1037e3a4a745492": {
    "title": "Ethereum founder calls for slowing down AI development | 'Balance of power hard to restore once lost' | Inshorts - Inshorts",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWUlQZkY4ZlZsRHllRXJTaldfbF9TcndqT1U1UEdzU00xRXlmSXlCUnF1XzJSbnpkdTMweUVZUElLVVItNjB3SUlLYTBwY0hlQ1g5RmNzY0hSTnZSLWdJWmdvNmFmanlHMEpnYjg1NTduM0daeHc2cFk2M1prMzcwdjJDRnVjMEY5WVJKb2x5N2pNZldwa1F1RW9vbXZ2d9IBowFBVV95cUxPblFETGJaRFZoUERJci1SY09GQVZoS1BYS0pSbHAwZ1RkUDcwbkRKRi00T1hsbnNkOVZnenU5dmJJaUVqMDR0dUstNF81Q2l4Um9ESzFreHVzRjVMU0VzTE90LTJUVFRUdTRUQW1mWUw4LWJrM1VwR2dncTZYZDlISTFQS0ZMR2V0dFVjSVJUM0FWTGhpbEFQV09fNzI3TVkzZWZr?oc=5",
@@ -1356,27 +1279,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3296b222b086ceba": {
-   "title": "Solana Co-Founder Shares 2027 Predictions: No Fed Rate Cuts and $1 Trillion for Stablecoins - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU2FjY0lMZHgtQk5lQkxKYm4zVnI0LUFUZDhMOEhCVzZQa0pQUkVmald3TzRRZHBPaW95Vjl6X2Y5YzdBOVVWVGRzaElva3JNM3NLZ3VENWdSeDljaVRmUExBS1lMcVJTcDFFejlKYTV2dHB6aU15d0tqUnVvWFV6OUhCeWJuN3Z1am9uVTdPXzI1WWlVb09pcHJybDJicW9EdFlRSU1tSXNsOEF2Mnp4MFp0WjlBdDZPcC13TC0yU3VscmYyNW9iZHo4N1VkTTQ5UTkxSXRwRW1oQWhUVF9jMA?oc=5",
-   "summary": "Solana Co-Founder Shares 2027 Predictions: No Fed Rate Cuts and $1 Trillion for Stablecoins TradingView",
-   "published": 1798367835,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798374067,
-   "id": "3296b222b086ceba",
-   "score": -0.686,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "000bf471c78ee807": {
    "title": "Key facts: Solana users may face transfer delays; Norby sets $25B stablecoin goal for 2027 - TradingView",
@@ -24276,7 +24178,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3f54e376199e3e73": {
    "title": "Pumpfun App Referral Code \"BEST100\" – What Are the Main Features of… - Steady",
@@ -31191,7 +31093,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "969598d1bb2928b8": {
    "title": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
@@ -32501,7 +32403,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "6f0a70447f710882": {
    "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
@@ -34989,7 +34891,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "9fe20767263b9af3": {
    "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
@@ -35247,7 +35149,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 1
   },
   "df7988290aa2dd37": {
    "title": "Bitcoin Above $55k Before the End of 2026? Manifold Traders Price It at 4% - shattered.io",
@@ -37549,7 +37451,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "5ca0c0e79f515fe9": {
    "title": "Trump calls Fed ‘most dangerous enemy’ of the US - American Banker",
@@ -39962,7 +39864,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "beb683943078e75d": {
    "title": "Coinbase Reports Three Solana Deposit, Withdrawal Delays Over Christmas Holiday - bloomingbit",
@@ -40060,7 +39962,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "a20ce9e2a8d33ab7": {
    "title": "Michael Saylor’s Strategy Pauses Bitcoin Buying - The Information",
@@ -40659,7 +40561,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f1d7f0f91e45f4a2": {
    "title": "XRP XRP (XRP-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -43648,16 +43550,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 3
-  },
-  "59217771910df841": {
-   "title": "Bitcoin ticks up near $50,000, but sentiment remains subdued",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
-   "summary": "",
-   "published": 1798367960,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1798516913,
-   "id": "59217771910df841"
   },
   "e241553187845bf9": {
    "title": "Bitcoin ETFs Hold Over 1M BTC as Exchange Reserves Drop - Briefs Finance",
@@ -48209,7 +48101,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "901ebaba5192d0f3": {
    "title": "XRP price at Dec 29, 2026 at 5am EST Crypto Prediction Market - Robinhood",
@@ -48723,7 +48615,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "1746380c7b56cba6": {
    "title": "Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger - Cryptonews.net",
@@ -48742,7 +48634,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "72ba011678887dc1": {
    "title": "Chainlink price on 20 Oct at 9:00 pm ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -49377,7 +49269,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "88cfe9a5b8829b39": {
    "title": "XRP price at Dec 29, 2026 at 6am EST Crypto Prediction Market - Robinhood",
@@ -49634,7 +49526,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0e0073878e213a89": {
    "title": "How close are quantum computers to becoming a real threat to crypto? - Crypto News",
@@ -50011,6 +49903,234 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "41009aaca50abc33": {
+   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+   "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
+   "published": 1798540556,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "41009aaca50abc33",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19115fa1190b0a6c": {
+   "title": "What a prolonged US conflict with Cuba could mean for Bitcoin in 2027 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjF1ejZJaG5RcHY1X01KX3p0U0ppcnNpUHl0Qy1sLVotbHVnUE81MUhiQndDcEZCUll2WkxHWGZlWENXanRMWTN4ZGZRZmlxOFBmM1JIRHZNZFlSWlozdEozUHFuRTNjNkRFbFlyWTVlOGU3UUNuOHFNVVJ0bVVMYmEtczBySEZrWXVLQXpkREctXzhS?oc=5",
+   "summary": "What a prolonged US conflict with Cuba could mean for Bitcoin in 2027 Crypto News",
+   "published": 1798540277,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "19115fa1190b0a6c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b257055e5e25c78": {
+   "title": "Early Bitcoin addresses move 119.5 BTC after more than 15 years dormant - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PWG9ZQUt6MzZpZGI4S185eHFLUzBqSXVWWUxCQmVrelNWWGxUNGpfMEtTc0djbnJaN3VDNkk3RVFFQzRIUzFmQ250UU5GT0pfRzh4VDcxN2s?oc=5",
+   "summary": "Early Bitcoin addresses move 119.5 BTC after more than 15 years dormant Cryptonews.net",
+   "published": 1798532490,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "0b257055e5e25c78",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5128b7c242c01bc": {
+   "title": "Ethereum's AI Threat: Developers Are Speeding Up 2027 Security Upgrades - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iZUItR04waEV2T0NRWkRLWGw1U1Y0UlhpUnl5QmljdDFKTjlOQU5XemozbnpVZVZTZE92TUhPcU1qX3FBYmdoWDZfTF9fNm55MGdoWldpRlZCdw?oc=5",
+   "summary": "Ethereum's AI Threat: Developers Are Speeding Up 2027 Security Upgrades Cryptonews.net",
+   "published": 1798510429,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "b5128b7c242c01bc",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c2200458e297730f": {
+   "title": "nxtAssets Ethereum direct ETP (NXTE.SW) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlVy1lQVl2QVUyWktQRVVzOHhwMUpBYzdHZFZkM0pGUkNhdHVPdVNBdFhKV21iTi1fS3ZOUERsWjBYMGZHX1pZVlE2eUI2OXhPN1VueHFUN3pSUXZMZnBaUFNVY1l4QQ?oc=5",
+   "summary": "nxtAssets Ethereum direct ETP (NXTE.SW) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
+   "published": 1798522447,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "c2200458e297730f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "845faf6870ce35fd": {
+   "title": "Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBndVVyelhPb3pQaDRrUC1LS01ScGhtZkhBOU45OFVMV0ZyR0Y0Q2lzbXJ2XzliM3pndV9LSGs2UWx0TktZOUdXQ0pTMXJmU0s2Sk5idGRNTUlnU1VYXzVUaUFiTnJ3WTJteTlyQ3JDLTVOa24wTnc?oc=5",
+   "summary": "Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade BigGo Finance",
+   "published": 1798539900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "845faf6870ce35fd",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fdecba4eb28382f2": {
+   "title": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkVxU3kwVXh1em9oRmRqM0FkcnF4QmNVdnJYQjJMMTFDVWNoOFpEQmFWdjlWN2N3d01Oa2E0c3RZcGgzUnVJdE56cU5pX0c3VXRDeldHVEp6N3lfUTBiSW4tY2ROdUpSODF1di1IdXdWMXFGUWNnZm1iSnJJZlgtMkNOblVGYVc3RTh5WkV4STRnRkNLamM5YUxoWkc0X1VCZ2RJ?oc=5",
+   "summary": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now? Nasdaq",
+   "published": 1798537800,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "fdecba4eb28382f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "25391e047f790bf8": {
+   "title": "How Dogecoin Grew From an Internet Joke Into a Working Blockchain - Journal & Courier",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYXh3bTFvM2U0SnpaclAxb0I3aFh6UGl6QjJjaVRLbFh0a2VrXzczLVR1RjVIZW5JaEtZU09ZcG5TdGhGOXB5Q1ZSbnpvUDdkSjRZd3V4UDJJR21KRVlobWNIczh4S0ltR0FvME1GVXJCY2Y2N0pyeW0tQWNGelRRdFV6c3NmS3BKM0wwTDFpVUQxcVVNZ3RibDdFSDUzbUNwZjRxN0hyXzZnYi1nbHBvbU9hVmlGbmV1aUowY2dKLXV4djFuWEZIZHB1eDRNdHp6ZmQ2V1czWF82SER0ME5UQlp3?oc=5",
+   "summary": "How Dogecoin Grew From an Internet Joke Into a Working Blockchain Journal & Courier",
+   "published": 1798519740,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "25391e047f790bf8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5025fc2ab9329775": {
+   "title": "Sam Altman’s ChatGPT Predicts a Wild $0.15 Reversal for Dogecoin: Could It Happen? - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95Rm5YWFZUZHMxaUhON1p4dlViNlhvNDFNSWJTa1UwYTNaTVAyTGtwdFNqQjJOOU02a3FfOFViNkJCb3BwZURCNVljVHBCRUxDUm42Qlh6RzhSaUpRM1ZpZ0JUYzRWYlBTWnlsb0JhalNFZDEtTGZ5Tl90YnNRZw?oc=5",
+   "summary": "Sam Altman’s ChatGPT Predicts a Wild $0.15 Reversal for Dogecoin: Could It Happen? Cryptonews",
+   "published": 1798540357,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "5025fc2ab9329775",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cfe6fc93d33e07af": {
+   "title": "Crypto news Dec 29: The Market Looks Calm, but Not Everything Is - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWnFHYkhWOXRGaS1rOXl6ZFU0ZEVkMTF4Ym5PY1IzaTVWRExWYjNxb09mcnE1X1BCa0p5UGZQd0IzUFVENHFxQjltNzNWUlppdV9PcmoyUzY5aUgyeGxZMlNCaHB5R0FVUVQ3ZG9NTTl5VnpKUUhuYnJTaER0V0VnTDBEMkpiTFczOXpscnJvX3Q2MmhBYnc?oc=5",
+   "summary": "Crypto news Dec 29: The Market Looks Calm, but Not Everything Is CoinGabbar",
+   "published": 1798519800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "cfe6fc93d33e07af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e99b3cfe46fd3396": {
+   "title": "Cardano ADA $0.241 Surge Faces Critical $0.11 Test Today - TronWeekly",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcW00cGF4TzBWX29fWlRiSHUwdnZELV9INnVhRW1ZWkxkWmJrU3l3blQxOHc3cGljWVgtbThXaUJzd2ItOFBYZWdwSXhuQUpqcW12Wm1mYW1JeHl3MDUxZnd3amNNZW9nb3luRDl2NGVVOHh3XzBKSUZ4YnFSZjR2Qi1nMnJfMmhOVHc?oc=5",
+   "summary": "Cardano ADA $0.241 Surge Faces Critical $0.11 Test Today TronWeekly",
+   "published": 1798511400,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "e99b3cfe46fd3396",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a19ed5a77337fbe": {
+   "title": "Vietnam’s first licensed crypto exchange unveils 16 assets for planned trading - Báo VietNamNet",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2lsMVRrSGFIWURnMVhUZ1ZheXVEN3FnaFpaWlVYdk9OQjZHemwyM25GNmlfRmRIb1J1U0h1RFpQSDVYSDhZZDBKR25QeUhnaWpkNUxSWUl3ZXpkSmN6MmZpUFFab2R4Vmo5N2VjUDM5ZnRLWXhyNVZkUzZRVUtFYUpzRmNLMEREM0ZvQWJPcGx4SXpmbjRqMHJGcVhXbmtXU3BSVTZXajFnX1ViTkUzREJGd194NW8?oc=5",
+   "summary": "Vietnam’s first licensed crypto exchange unveils 16 assets for planned trading Báo VietNamNet",
+   "published": 1798540260,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798540864,
+   "id": "2a19ed5a77337fbe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
