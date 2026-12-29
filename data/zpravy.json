@@ -1,98 +1,5 @@
 {
  "articles": {
-  "434af3ad00022a7c": {
-   "title": "Bank of Korea Sets February for Bigger Deposit Token Trial",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial",
-   "summary": "The second Project Hangang trial would allow up to 500,000 participants, five times the cap for the first test, and add transfers between digital wallets.",
-   "published": 1798388073,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798388465,
-   "id": "434af3ad00022a7c",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1c4c21e900c3d59f": {
-   "title": "Narrative of the Year 2026: The Crypto Ideas That Grabbed Investors and Markets - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdGFsS09Ed25fTEtEaUJiSHhFMFFzQWJ0VFBUN2RNYkM2dE9IenhKZmFmQmwyeEdXTFpiTk9PMEJVUzRFZTNBM0x4RVMtOVh6dFBTSWFmWDU1b2pmQklLU2QxMFJQaGVMZU9YS0U5TjItd0lWQnBYMHVsUllfQlFiaGVqWkp1OW9jekFjbG9GWnhhR3paLUgxTGpTVkZZdlF0QUE?oc=5",
-   "summary": "Narrative of the Year 2026: The Crypto Ideas That Grabbed Investors and Markets Bitcoin News",
-   "published": 1798388032,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798388465,
-   "id": "1c4c21e900c3d59f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c923533c0c7addfc": {
-   "title": "Ripple’s David Schwartz Built His Own XRP Ledger Server, Now It Handles 32,000 Messages a Second - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zQzJjTnVqVE1fb01FNmhxOXdYOXBqUmNKc2hYTmhCVjNIRV83eDR1bGdDQ0pFc0ZIRlVYUGh4MzlHTHJ6MFhHYWpYYWhvUjFhQ05SZm85MGdSUQ?oc=5",
-   "summary": "Ripple’s David Schwartz Built His Own XRP Ledger Server, Now It Handles 32,000 Messages a Second Cryptonews.net",
-   "published": 1798388344,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798388465,
-   "id": "c923533c0c7addfc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6aa4b0f82f2b67b3": {
-   "title": "How RLUSD became Ripple’s main product in 2026 as XRP faded - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YTEhSUnQ5WUlnSzNuYnd4ekJNemQ4TU14c0VqX1JjOGpQS3dXT2YwTlEzV3hTZE5zZGdCNGhzelNtZExjVkxPM0NkbG5JcWJwQng0Y3EtbGdlUQ?oc=5",
-   "summary": "How RLUSD became Ripple’s main product in 2026 as XRP faded Cryptonews.net",
-   "published": 1798388103,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798388465,
-   "id": "6aa4b0f82f2b67b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "28b9f97ed265c485": {
-   "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGphYWlldkhSVHdfTi1DcVZFd21ua0V6SnB2aWxZamZVMlVLWHlQU0xrQlNSQXg3VnZvbUJYNHRtZkMzQUI4aDN3Ymw3ajVoNDdsbXhGV1kxWmN6UTFDWmg5MWZkUm1PWmRnVV8xMjF6czdVTEs4MWU1TkdxcWFwNXNYMTA1LXU2WjJwZ0NwUDM1R3c0eFVHZzFBRjZDN0xlMlh0SjR3?oc=5",
-   "summary": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. The Motley Fool",
-   "published": 1798388281,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798388465,
-   "id": "28b9f97ed265c485",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 8
-  },
   "6d8f48c8eb996dfc": {
    "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
    "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
@@ -429,27 +336,6 @@
    "big": false,
    "cluster_size": 38
   },
-  "0244b428e8bd7b70": {
-   "title": "Crypto Billionaires Ranked: CZ, Ripple's Brad Garlinghouse and Chris Larsen, XRP ETF Inflows - YouTube - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UQUUwc2R2R0NTNDNEWjFyNmpoN29NdDVKMkdvdWdIWlFESV9zREFtMHgxQjI3cDlURGkw?oc=5",
-   "summary": "Crypto Billionaires Ranked: CZ, Ripple's Brad Garlinghouse and Chris Larsen, XRP ETF Inflows - YouTube Howl.link",
-   "published": 1798387893,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798391433,
-   "id": "0244b428e8bd7b70",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "064da84a52f1076f": {
    "title": "Open-weight AI and crypto could converge as regulation tightens in 2027 - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XSHowTHVyQTFsVV9VOXpJaDlqcnJjd1hsb05MU3BRdjFhMGRoSXBQZGlkYTk1dUR4bmowRC0zVXBVSVVIOEVIVXhMZmhOYmQ5TE5nZGMzMEE?oc=5",
@@ -729,23 +615,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ae81f2930eae671a": {
-   "title": "Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Than Its First AI Boom - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOXBCOEhfNUZYTkdNdTFraUQzVVlNMXdTWWRCN2dENDZUeG9ZWm1TWHdtU1hRdWxiMjJ3cng1bWhXMUVwNVMyalFjREJ4OF9TZHJKTXA3anJjbExTSnozcFlmQjRBUFpMUzRXQ0FVTVlfZjBoUHhibnZaeGVDMV9MaFBiVmJRVVVORDVQYUFmbW1nMDlEdkdQQ1lRWXg3eEpkTVdnWlE2TEV4eDNiaGY3enBlQkxncHZJaFUwMi1zUFZpQndCR3hOMTZEYW5kSERlSHFFYjQ3djMxUklGdmZNaWxGcGhTcnBBd2xyWXdsYTFPUzJl?oc=5",
-   "summary": "Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Than Its First AI Boom The Globe and Mail",
-   "published": 1798388229,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798392684,
-   "id": "ae81f2930eae671a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "81789dcc09a88d02": {
    "title": "Zcash Holders Face a $5.87 Million Decision. Four Projects Want Half",
    "link": "https://bitcoinist.com/zcash-grants-vote-december-quorum/",
@@ -852,25 +721,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1691d35a0a3e6915": {
-   "title": "ETH price range on Dec 27, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjRpQlNOeE53cnNZVTVnMkdLaks5bzhYYmFoNTFCdGlMRlZmbndEQ3NPU3Jfa3gyWHRJX1pYNGNHbURUejdDbmxqUDBtMmEyc3kxdUdzUXVzTWp0a2ZSMGh2OFVEOWdtT2loUVFDclZEeFhqOGpZVWVQN25qLVVHbzNQUDdOd0xjcEpqS3JGWTZXdTdSZ3pmclpDbzllZFg3Q2lmcUE4ZXB2T2lQQlJBNS00eC1ENmM?oc=5",
-   "summary": "ETH price range on Dec 27, 2026 at 12pm EST Crypto Prediction Market Robinhood",
-   "published": 1798388265,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798394518,
-   "id": "1691d35a0a3e6915",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 30
   },
   "771d39861734b3e8": {
    "title": "Japan Cabinet Backs Excluding Crypto ETFs From NISA Growth Allowance - TOKENPOST",
@@ -1604,25 +1454,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "dfb265d195bc4d76": {
-   "title": "Ethereum price on 26 Dec at 1:15 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UUFppUHZaMVhJZjZud2E2c3hjRjlMWTU0WkRVeHNKU0diWm1iVzFyMklmUDFVTW5KWGNlRjZidVdLSllqQTNoaEtXTEYtam9hMzNGQzdyUEZHM1pWc0hFNzdHTDNob3AzUkphMnM3MVNLT08taGc?oc=5",
-   "summary": "Ethereum price on 26 Dec at 1:15 pm ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798388368,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798398006,
-   "id": "dfb265d195bc4d76",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 56
   },
   "6c9af1c80a436a3f": {
    "title": "XRP Ledger's fixCleanup3_5_0 Upgrade Could Go Live December 31: What It Changes for XRP Holders - FinanceFeeds",
@@ -20705,25 +20536,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b3809040c8e440fd": {
-   "title": "$25 Billion XRP Burn Proposal Draws Skepticism - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96LXpwblhhV3RkTVEyRVpJQk80cFg0TG95ZUNsUnY5cWhPRnpsckZ3b1lJOTByaTUyb2wyZWFWLUtOVEpfR19RTk9UUDBmcldaYlVoa1UyLWhZdw?oc=5",
-   "summary": "$25 Billion XRP Burn Proposal Draws Skepticism Cryptonews.net",
-   "published": 1798388343,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798464700,
-   "id": "b3809040c8e440fd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6dd5c3b370a44a81": {
    "title": "Cardano Retreats After Reaching $0.155 on Binance on Dec. 22 - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qSUx1ejFmdWRQWkplX2pNM2RUemwzUUMzZVhtNE1zc3Q0d3Y0NUlXTUtiTlhtbUx2ZU12bzl3WmtVLUVJVzdla1I2a09ITGNQcWR4ZmVnazdEUQ?oc=5",
@@ -27680,7 +27492,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "b8514d67e9875c05": {
    "title": "Vietnam Grants First Crypto Exchange Licence, Giving Traders Six Months to Move Onshore - Finance Magnates",
@@ -28154,7 +27966,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "1c10d61e13dd7c28": {
    "title": "3 Things To Watch This Week: A $5,600 Nvidia Tax Break, Taiwan And The Fed - Trefis",
@@ -28828,7 +28640,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "4ff0ce3adda1cc13": {
    "title": "Wall Street sees 2027 stock gains but warns of AI, rate risks - The Journal Record",
@@ -30152,7 +29964,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "19779b1afa28db8e": {
    "title": "Lite Strategy Gets Nasdaq Warning as LITS Shares Stay Below $1 - BigGo Finance",
@@ -32472,7 +32284,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "39e668b1d646e37b": {
    "title": "Litecoin Quantum Security Alert: Public Keys of 36.94 Million LTC Are Exposed - Kriptofoni",
@@ -32869,7 +32681,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "675494e5ed1a2f75": {
    "title": "Prediction: Could Chainlink Reach $20 Before Hedera Reclaims 15 Cents? - 24/7 Wall St.",
@@ -33448,7 +33260,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "a3b6f984c81bb7e7": {
    "title": "Cardano price on 26 Dec at 11:30 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -34024,7 +33836,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "631b395948e5ecd9": {
    "title": "Litecoin price Today at 7:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -34043,7 +33855,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "219e038a8f050e6d": {
    "title": "Ethereum L2 HPP to shut down its mainnet and move to Base - Cryptonews.net",
@@ -34414,7 +34226,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "7cf4ee53f0b3c8cc": {
    "title": "BitTorrent Price Today: Live BTT Price in USD and EUR - CryptoTicker.io",
@@ -35934,7 +35746,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "80a6158e1f457c96": {
    "title": "Gold inches higher as investors await Fed minutes for rate clues - The Economic Times",
@@ -36422,7 +36234,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "c3807223f64df470": {
    "title": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks - Latin Times",
@@ -36513,7 +36325,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "3a4495f17c0ed08a": {
    "title": "Cardano price on 27 Dec at 8:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -37358,7 +37170,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "570dd6106febd791": {
    "title": "Altcoin spot ETFs: ZEC alone draws inflows as others hold steady - TOKENPOST",
@@ -38405,7 +38217,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "3045612b7684f473": {
    "title": "Azerbaijan Crypto Law Bans Bitcoin (BTC) Payments After Final Vote - Cryptonews.net",
@@ -39410,7 +39222,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "6a2297aad858a6b4": {
    "title": "Putin Signs Russia Crypto Mining Law With Up to 5 Years in Prison - CoinGabbar",
@@ -40643,7 +40455,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "510be52206f98d6e": {
    "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -40662,7 +40474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "1b4c324538217578": {
    "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027 - The Motley Fool",
@@ -41802,7 +41614,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "65b3d05b037bcf5c": {
    "title": "Dogecoin Faces First 3-Year December Losing Streak Since 2013: What’s Behind the Decline? - Analytics Insight",
@@ -41897,7 +41709,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "b5d8daf821d2a145": {
    "title": "Coinbase Attack Investigation Reveals Hacker Also Probed Kraken and KuCoin - Kriptofoni",
@@ -45546,7 +45358,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0d348b4a6c461d1c": {
    "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030. - The Globe and Mail",
@@ -49138,7 +48950,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "11fcc4fba74ee780": {
    "title": "How to Check the Live AVAX Price Chart and Buy AVAX Safely - OneBullEx",
@@ -49511,7 +49323,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "b766b741e6e45538": {
    "title": "XRP price at Dec 29, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -50401,7 +50213,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "6567948534623485": {
    "title": "Pundit Predicts XRP Repricing Ahead of This January 4 FedNow Update: Guest Post by Times Tabloid - CoinMarketCap",
@@ -50439,7 +50251,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "4aaa35613587915b": {
    "title": "Convert 50 USD (United States Dollar) to LTC (Litecoin) - Bybit",
@@ -50815,7 +50627,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "9429dd6ac80e13c7": {
    "title": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story - TradingView",
@@ -52260,7 +52072,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "13eb83854b81e169": {
    "title": "Ripple Price Today, Historical Data & Market Cap - Bleap",
@@ -52635,7 +52447,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 28
+   "cluster_size": 25
   },
   "039b644916a8e6fd": {
    "title": "Fed Rate Hikes in 2027: What They Could Mean for Crypto and Bitcoin - CoinGabbar",
@@ -52701,6 +52513,85 @@
    "kind": "trhy",
    "first_seen": 1798560674,
    "id": "26c5b745d6bc2d3a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1cadd0c50e57c5af": {
+   "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+   "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+   "published": 1798561078,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798561278,
+   "id": "1cadd0c50e57c5af",
+   "score": -0.075,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "677f271b7c565024": {
+   "title": "US Crypto Fee Tax Break Has Yet to Pass the House",
+   "link": "https://thedefiant.io/news/regulation/us-crypto-fee-tax-break-has-yet-to-pass-the-house",
+   "summary": "A House panel voted 38–5 in September to exclude gains and losses on crypto used to pay qualifying fees of $10 or less. Neither chamber has passed the bill.",
+   "published": 1798561254,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798561278,
+   "id": "677f271b7c565024",
+   "score": 0.025,
+   "words": [
+    "gains",
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67a59dbf710422a2": {
+   "title": "ZachXBT Links About $100M in Bitcoin to Extortion",
+   "link": "https://thedefiant.io/news/security/zachxbt-links-about-100m-in-bitcoin-to-extortion",
+   "summary": "The blockchain investigator says he helped freeze about $1 million across several crypto services, including a 14 BTC order.",
+   "published": 1798561135,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798561278,
+   "id": "67a59dbf710422a2",
+   "score": -0.291,
+   "words": [
+    "freeze"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2039b11b50acc28a": {
+   "title": "Physical Intelligence Raises $1.5 Billion for Robot AI: Reports",
+   "link": "https://thedefiant.io/frontier/technology/physical-intelligence-raises-1-5-billion-for-robot-ai-reports",
+   "summary": "Avenir and Lux Capital co-led the round, which reportedly valued the startup at $20.6 billion as it unveiled a model trained on real robot movements.",
+   "published": 1798561026,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798561278,
+   "id": "2039b11b50acc28a",
    "score": 0.0,
    "words": [],
    "coins": [],
