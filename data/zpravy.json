@@ -1,25 +1,5 @@
 {
  "articles": {
-  "46951a832dfe62f4": {
-   "title": "Whale Swaps Bitcoin (BTC) for Ethereum (ETH), Stakes 95,440 ETH - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OWlBHRThSVTJHODVIdDk5OVNZSnVhX21UX0xVME03d2V0SjIxRm1hRElDamtkSVhPSnVLNjJUWkFCMGxnTjZUNDNscWZCczZDaDV2SkRlbVIxUQ?oc=5",
-   "summary": "Whale Swaps Bitcoin (BTC) for Ethereum (ETH), Stakes 95,440 ETH Cryptonews.net",
-   "published": 1798409876,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798410075,
-   "id": "46951a832dfe62f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b50ef4bd35ee996f": {
    "title": "Bitcoin’s Monetary Policy Remains Steady as 2026 Ends - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhSUQ0WkZvdHZEVkF0Y181WnNwM1ZKQ1lOZVZ0QmhqSzFrNV9ybWVpSXd3VkFTUF9lWVhrTG01Zm1VS3VVQWx0OGxYenJzTGlLV2FCRG54anQ?oc=5",
@@ -363,23 +343,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 40
-  },
-  "a598cf2b9f451228": {
-   "title": "Regulators Demand Clarity on Asset Control, Says Stellar - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3ZJbEIyVXlEdmI3TVhxUkFULW5XS3R2Um5TS3ZsX0tJX3UyNHhzUVg4TDNsZnRIU1F6Y1VCLThXUjF2SWIwUWVuRnB2Wm03eUQxQV9INTdqYTE3am92Sld2TEU0MHllVktnMmdZZENMRDYzdWQ5bE1uaGRtMG1GU3JnbnM0Z1k?oc=5",
-   "summary": "Regulators Demand Clarity on Asset Control, Says Stellar Coinfomania",
-   "published": 1798409776,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798413066,
-   "id": "a598cf2b9f451228",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "984fe09e5839b406": {
    "title": "Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? - Cryptonews.net",
@@ -1992,23 +1955,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "eeacab8c757832d0": {
-   "title": "Memory Prices Stick Because “Demand Running Ahead of Supply,” per Nick Timiraos. The Fed’s Hikes Aim at Micron’s Margins - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN3NfNW1EMWE1ZFNqRzROWjVHNDZPbUNiTEtKUndWTC1VRVZocUd1R3ZBem9YUmZXbnFRd0FwOUVKWnp6NWpqcG15NWdkOUdtTWthVTBDSU5KQ29HdE9sYUt4Y01wcm8wMTBmTWRSX3V6dXBWeGt3VjJVRFBNOVBXZzM2OHRTTmVtUlotZ0l1Ry1sa2dDOWlCQ0ZLdFJJMkh3cWY1dk9LcWd4bENtMlpTZXRzNlRBTTBYQm4wT1BXMWtPX1EwS3JkenJxdmF0Y2hadmZLekltRQ?oc=5",
-   "summary": "Memory Prices Stick Because “Demand Running Ahead of Supply,” per Nick Timiraos. The Fed’s Hikes Aim at Micron’s Margins TIKR.com",
-   "published": 1798409925,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798424474,
-   "id": "eeacab8c757832d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4555dd2b60591033": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC - Benzinga",
@@ -13337,28 +13283,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "8bfe9a5bc504198e": {
-   "title": "Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mTjVjVEdBeFJlUUdLQzNsNDlIdUFwdmdUSlZmV0lSOVZMMmpxbzE3b3YxajV3aXlUVjJiVm1sSFNtLUVMVVBMRUlMQmp5Q0ZMcTRmelZ3dVllVVk?oc=5",
-   "summary": "Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000? Cryptonews.net",
-   "published": 1798409876,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798459871,
-   "id": "8bfe9a5bc504198e",
-   "score": 0.537,
-   "words": [
-    "beats"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "545685cdc541c27d": {
@@ -39868,7 +39792,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "3a475cb004d71f4f": {
    "title": "Tesla Tokenized bStocks Price (TSLAB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43583,7 +43507,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "773f038c0eb5a183": {
    "title": "Is AVAX the Same as Avalanche? Avalanche Network vs AVAX Token Explained - OneBullEx",
@@ -44324,7 +44248,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "32c6003e5079ec43": {
    "title": "CLARITY Act stalls as US regulators set crypto rules for 2027 - PrimeXBT",
@@ -45852,7 +45776,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "220a4f8bb9bc6cd5": {
    "title": "India Says It Has No Plan for a Full Crypto Exchange Rulebook",
@@ -47262,7 +47186,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "108dbeaf570ab512": {
    "title": "XRP price at Dec 29, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
@@ -47317,7 +47241,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "07391c4384cf9997": {
    "title": "Dogecoin price Today at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -49728,7 +49652,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "683f29ae755f7892": {
    "title": "Dogecoin price: Open Core proposal targets mutated block handling - AD HOC NEWS",
@@ -51848,7 +51772,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "9795b2cde1e41948": {
    "title": "Convert 100 JPY (Japanese Yen) to AVAX (Avalanche) - Bybit",
@@ -52524,7 +52448,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a4d5b295455ca64f": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -53600,7 +53524,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "cc38a5ddd9764420": {
    "title": "BNB Chain Targets January for Post-Quantum Signatures on Mainnet - CoinMarketCap",
@@ -54388,7 +54312,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3c8ff5ea222395ea": {
    "title": "Convert 100 DOGE (Dogecoin) to USD (United States Dollar) - Bybit",
@@ -55359,7 +55283,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 1
   },
   "c00d6c774095951f": {
    "title": "Litecoin or Dogecoin: Which Has Historically Recovered Faster From Major Crashes? - 24/7 Wall St.",
@@ -56115,7 +56039,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "11ed01c02b0ee4ea": {
    "title": "Banks Top Hedge Funds in Bitcoin ETFs, But Will They Stay? - ETF Database",
@@ -56336,6 +56260,129 @@
    "id": "73e03eb5d70e8ebe",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8a734873fe38ba1": {
+   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+   "published": 1798582363,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798582864,
+   "id": "b8a734873fe38ba1",
+   "score": -0.291,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f6a6e179b6fe270": {
+   "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+   "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
+   "published": 1798582194,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798582864,
+   "id": "4f6a6e179b6fe270",
+   "score": 0.149,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "53c1d5754fd30faa": {
+   "title": "21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZdWlQMDUyel9ncUNqNkZmVVBiV0hseDhVSC1xeHpDelhteWtvXzltZ0lPM21hMDdYZkhzZDR2VlJoNnFJR2xUa0Y1ODQ0bE1MNnRVY3NoYlNibGVURGMzejRuSlhZZDE1SnZXYzQzZUxsUHVTY2RWOQ?oc=5",
+   "summary": "21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US Crypto Briefing",
+   "published": 1798582202,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798582864,
+   "id": "53c1d5754fd30faa",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7fbadd78dac11c3": {
+   "title": "How Many Years Until Ethereum Hits $4,000 Again?RTX Eyes Q1 Launch Date As 36M Hardcap Looms - TechBullion",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkMxR2w3VWhnSVFJOXEyN1c0cldqaXQ5dDJZdHFSenloVlpSbF9LZHY3VElJdzJvTzJpcGNWQWNhT0pmQnI4OHpldWdnVERhbHBuSTJhVFFLaDZXdHZwSmw5Y1pTMEM2R2dWMEpwWDhIeEdxYzF1VXQwcWRtc3BLTUJmYWJHRXdXSW10d0ZBYnJ3cktqa1JGQ0JMZ1FDT1BjT0xCWlZNN19pY2xUQWRxX2RJSTdMUQ?oc=5",
+   "summary": "How Many Years Until Ethereum Hits $4,000 Again?RTX Eyes Q1 Launch Date As 36M Hardcap Looms TechBullion",
+   "published": 1798582502,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798582864,
+   "id": "f7fbadd78dac11c3",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e8ac15ec1c418be": {
+   "title": "Solana lender Save to shut down after exploit, citing AI security risks - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUlZejZkcDItSFVrNXoyakJlenJveDhFZG0wMXZBUlNWalhqRkY0YVk3RlVvOFo1UktaV29VZ0RMOWV2d0RfT2YtSzVYSG9sc2hVaktlbER0TGlxYkRUb3ZDOTlJQXpnUU5RaE9hbUhjLXI0djh2UzdhNEEwVEtkZVRFRGxWY3RkSVp6dDR3ak4wSy1OWm1pUDRjWlBlRW9uWmRVOWptRGU4TmVLcThma1BwWlJoUzJrRlJDVURGMG1EU0MtN3A3NTNNNjFqLVk?oc=5",
+   "summary": "Solana lender Save to shut down after exploit, citing AI security risks TradingView",
+   "published": 1798581585,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798582864,
+   "id": "3e8ac15ec1c418be",
+   "score": -0.97,
+   "words": [
+    "down",
+    "exploit"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 4
+  },
+  "537e56d634630ea7": {
+   "title": "Gold price forecast 2027: Could gold rebound more than 25%? - Chase Bank",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlZqMmNLQl9hUzJEN3c3U2FlV25WSElVaXlzQTQyN1VTRndiaGs2dk5BYVpadF80SDBReHd3WlVZVUl5UnBGQVE4S2sybTFmbnJjVTNwYks4YmRpMlhsRHlBOHpBVmNPcDN0TUNUaUdfSmxHTmlVU2FhWGhzY1o5U1lxV1YwWldJNnZ6YWVnTjRabUk4MVNHRlkxVGl3dw?oc=5",
+   "summary": "Gold price forecast 2027: Could gold rebound more than 25%? Chase Bank",
+   "published": 1798565877,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798582864,
+   "id": "537e56d634630ea7",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
