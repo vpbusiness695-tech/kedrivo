@@ -1113,23 +1113,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "6722a94c7edad82d": {
-   "title": "Nvidia Stock Could Double as Vera Rubin Drives Growth - Peradaban.id",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFeUhGY2NkeGx3V3ZxMzFLMkdqSmpIZTRGRVMxM2J2d0N6bURISHg0bWJXeDNNbC1Fam1jOHo4S3ZxUlNYamdYSWx1X18wOElUVV9qa1FBbV9lVi1mbUozbGxCdGQ?oc=5",
-   "summary": "Nvidia Stock Could Double as Vera Rubin Drives Growth Peradaban.id",
-   "published": 1798366299,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798372894,
-   "id": "6722a94c7edad82d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "81f2ad03218a363f": {
    "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -9329,23 +9312,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "7a2d0b35c62b5641": {
-   "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RbzFjVm5DbndjTlh1SDYzWWtLUExOSklpUVZPSnY0YjdTVU5peUxQazZOQVFfb0JIdjVTLTVmcFo0V0NPNnJGY3BGX0d3bWk5?oc=5",
-   "summary": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798366500,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798408268,
-   "id": "7a2d0b35c62b5641",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "344e1fa6ba0e3d43": {
    "title": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
    "link": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/",
@@ -10532,25 +10498,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fdee56bd405111c8": {
-   "title": "Prototype Models a Post-Quantum Spend From an Ethereum Stealth Address - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wWHB5TFVDdmp3TWRQY0M1VTlSSDkwdUMtcFhrRWtwQl9sUkp0ekhkb2dRVzh5ZEtCeUhoMjFXdzZVUUt4eGkzZ0RUS0NLUmp2STgzd3JBZ3BsUQ?oc=5",
-   "summary": "Prototype Models a Post-Quantum Spend From an Ethereum Stealth Address Cryptonews.net",
-   "published": 1798366800,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798414245,
-   "id": "fdee56bd405111c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -22562,7 +22509,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "58cb6b5667f611fb": {
    "title": "Bitcoin - United States dollar (BTC/USD) Stock Price, Quote, News & History - Benzinga",
@@ -23668,7 +23615,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "458e1cb2492f6dd2": {
    "title": "Pumpfun Referral Code \"join100\" – Step-by-Step Guide to Creating a… - Steady",
@@ -23726,7 +23673,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "98c1e5043361b635": {
    "title": "Dogecoin price at ten-day low: three longs per short - CryptoTicker.io",
@@ -28510,7 +28457,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "d1c378fdfc93c944": {
    "title": "XRP price at Dec 28, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -30744,7 +30691,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "e86044c54977fc2f": {
    "title": "When Will Binance Finish Burning 100 Million BNB? - Coinpaper",
@@ -38785,7 +38732,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cf5fb8e424f2fdf2": {
    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
@@ -42831,7 +42778,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c40950a803feb27e": {
    "title": "Affordability Could Be Trump’s ‘Achilles’ Heel’ In 2027, Says Steve Hanke — Dallas Fed Warning, Rising Rate Hike Bets Fuel Concerns - TradingView",
@@ -48398,7 +48345,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "901ebaba5192d0f3": {
    "title": "XRP price at Dec 29, 2026 at 5am EST Crypto Prediction Market - Robinhood",
@@ -49780,6 +49727,197 @@
    "id": "c82de111855f67c7",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c6d471338faf7e9a": {
+   "title": "Bitcoin’s latest AI security fears rest on findings independent researchers cannot verify",
+   "link": "https://cryptoslate.com/bitcoins-latest-ai-security-fears-rest-on-findings-independent-researchers-cannot-verify/",
+   "summary": "The labs put a date on their own security upgrades. An X post predicting trouble for Bitcoin and Ethereum remains unverified. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798539038,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798539672,
+   "id": "c6d471338faf7e9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "795b414b51eff444": {
+   "title": "nxtAssets Ethereum direct ETP (NXTE.SW) Seasonal returns chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nckp6NWh4MjhXTks4LWpKRlZRWHBJY0VUamI0U2FHcUw4Zm85MVBUbW02MVB4RGZ6WGxNd3l6WGxXeU9PLW9iNW9KWDRiY2lNWXEwSm85blpIamVKOHJpUFlQajBrZw?oc=5",
+   "summary": "nxtAssets Ethereum direct ETP (NXTE.SW) Seasonal returns chart Yahoo Finance UK",
+   "published": 1798527762,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798539672,
+   "id": "795b414b51eff444",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0e0073878e213a89": {
+   "title": "How close are quantum computers to becoming a real threat to crypto? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdFhxNkRQVWZJQkNXWFRpaGxvLXVQa1FGV2VmT1JaUzFPc29xYzl0RmthUXY4cFQ4cXZZTThRc3pHaVdaMGlDY09RbzZMdmtCRmYyOERzbnU2ejhjVV9YZ05QbWZhdXhiX2JEa3E5SGhNbWh3aWtLR2lTX2F1cmJqYnFDUnZlODJTenpERHJfWjAzUQ?oc=5",
+   "summary": "How close are quantum computers to becoming a real threat to crypto? Crypto News",
+   "published": 1798539323,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798539672,
+   "id": "0e0073878e213a89",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25a58426878900a4": {
+   "title": "Kazakhstan’s Miners to Send Bitcoin to State Reserve: How Much Will the State Get? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRDU1LTI3a1JYSGR6Qk9KX1Z3MUtoRHJCeGNwU2xpLWNWNWMxRnlfY09aLURpYWdMSTZWcVVjcjJ2SFFuT1U2US0zM3dRQ29JR1hCdm9JUk1wMDlhbFpLc1E1ZFdkS1l6ZXJoV2ROMGZUMEZRTVAteV9ZNENSdXBha3dRa0pBNVZROWM3bGkzTU41T1hXeHRoZ0U0S2dEdjMwOE9HUkJ6MjY2Q0VJRndleE1vOXFmbXQxOVE?oc=5",
+   "summary": "Kazakhstan’s Miners to Send Bitcoin to State Reserve: How Much Will the State Get? Koin Bülteni",
+   "published": 1798535325,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798539672,
+   "id": "25a58426878900a4",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "65b75075c4964efc": {
+   "title": "STRC Buyback: Why Is Strategy Prioritising It Over Bitcoin? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmgweWliVndzMVd0YkNvUmpZQlJzRXJCS0tUQmlSczJPdExlN21Gd1U1WWFhbWd2WFV2Y2N4UDFkSnFlQllCbXhJY1AzaXZWMnk3SDUxUFN5RFM3TnlNLVA5SUMzT0xQeWV6b0djUjc0WDJuYkRQbTRucF9kTnlLMXkzeXR0eFVZ?oc=5",
+   "summary": "STRC Buyback: Why Is Strategy Prioritising It Over Bitcoin? CoinGabbar",
+   "published": 1798528980,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798539672,
+   "id": "65b75075c4964efc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bb4da1ce9e9b2b69": {
+   "title": "Aave’s New Proposal Seeks to Speed Up the Closure of $477 Million in Leveraged Ethereum Positions - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWC1xUDdKeUI3WWFFWXFiR0x3SldqZmVvR203YzBvREd4WlFVQ1Nadk50ZndYSHVZUHlzNHU0aGdJd2h2alI3R214SGppOWNhVnNGWkVHYl8xU29RTEpnME8yOVh1eGpfOUM1X3lwQ0RfdkNXaWZEQTgtT19NaU9OUWVLSGRxbDBkWWp1YzJseWxFblhVNW52M043bFotN3gzMExSQTR5RDdCSG1iQXJ4bUdkOTdpTGVJS0k1aUYzSFI5ZktiT0YwdmotNEtPWmtPSnpvdzRSWWJjaTlMZC1tM05IeGhXdEZM?oc=5",
+   "summary": "Aave’s New Proposal Seeks to Speed Up the Closure of $477 Million in Leveraged Ethereum Positions WEEX",
+   "published": 1798533627,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798539672,
+   "id": "bb4da1ce9e9b2b69",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb486e98ee1390f2": {
+   "title": "Govt has no plans for comprehensive crypto regulatory framework, says Finance Ministry - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRU5VZFZyeEVUQjBvTC14QlpaV25NSGZMS1BYMWN5eTBaZ1BzTVlWNXBfTkd4ZU0wUENfUW9LelhnVXZBdW5VS2F4UkNpbVpoenVPcDQzOUhEZ0NIS3VYVzlvOThiQ2hJalZ1aTlERmZrSkdxb05jN0ZSQS11MUR3MVc0UjdsV1N1bTB4SVpQVUpUYlFENjg2TzhGeUVCMlg0QlNkbExMTG1WbFpBb1hCbWtSMkxtbWltdDZ3RHlreGNKcjg3RTBqLXFiNU02VmhNRHNpNWs3eXE3bVlmLW1Samc4MlMyOEd6MHNuUU12ZzdjWENRODM3a29KSGgtV09uUnlvMnhR0gGLAkFVX3lxTE1yc3dYWWpYNW9GM2pwTjlIY0wzc2hjamlvMnMxaWdiVERHMkRTRWVXRXJnTW1JR0k5N2xFUkU5aDdaVXZvUlZPa3o5SXVNdHpBX0RkS19oTWh0QjBLRTBVamFGbUUyT1JXNUxXblNPTDNSVk5feVVNRFl1bGtfRVNzcERqbUNMSzBsa0tnUGE1RTdUa09oQ2F6aUU1OHdacFR3UmhEMzhmenVvQmdzX0lYMFVvRFhvejFmS1AzRURSSzF2YTdmU1dEVHdBSUd1ZzJoWGJFUUFRTFg4RWhZanQwSEQ2Q3NPWU10N3Rlb3d3TVhqNm12VDBJcU9kdks2NzVMd05qX3ljYUJGWQ?oc=5",
+   "summary": "Govt has no plans for comprehensive crypto regulatory framework, says Finance Ministry The Economic Times",
+   "published": 1798538620,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798539672,
+   "id": "cb486e98ee1390f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c22778830feeaac9": {
+   "title": "Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buying More. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEN1d2RleWI0YVRmRFgtTVFJQWo3NWFhNExualA5allVU3h6bEJWaHdST2tpMlhJa2ZVaDFpVUFuNVR5WW5vbWFENG5tdGRzQ0pZMU4zTDFRQUtGYjhGelk5OUdRcDZfWkROVnpRd1RrZ0xHR0tsSVgwZmRPcW1RZlRJbTlSN2NzNXQ0OWYyTW9NZTNJ?oc=5",
+   "summary": "Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buying More. Yahoo Finance",
+   "published": 1798492921,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798539672,
+   "id": "c22778830feeaac9",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c8abaa25a95e5463": {
+   "title": "After crashing 41%, is a V-shaped recovery on the horizon for Nvidia stock? - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObFFxRFZ0TUZZS2RWVlpaSFNVOUVaZkV3cEJETGhxQnMyTzNnZXpxdWlLQVQ4ZUlYblNPU0p3QjhRUXZETnh5bDUwZEdUbExsX0pqZVNDWlRhdGsxakhJT3BtV0QwZExoWC12VzU5Z0VrekZQbkNvajRuNGRXbG1QZGFMWlM?oc=5",
+   "summary": "After crashing 41%, is a V-shaped recovery on the horizon for Nvidia stock? Yahoo Finance UK",
+   "published": 1798538132,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798539672,
+   "id": "c8abaa25a95e5463",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5b5f063db8570f07": {
+   "title": "Trump Calls Fed \"Biggest and Most Dangerous Enemy,\" Renews Pressure for Rate Cuts - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YT1FBcGw0LVZjTUtXbV9WM1c1U28zQlM2ejdqTUtlMGxpQzRleFdnWENzdHRJR1UtdUxoYnY3NkRiajdVemVzaVdjX21MeWRuVjNCOGxvQ0VXYkFfdXVZX09KOTFlZjRkbzcyd3dqRWdhcUdYcUE?oc=5",
+   "summary": "Trump Calls Fed \"Biggest and Most Dangerous Enemy,\" Renews Pressure for Rate Cuts BigGo Finance",
+   "published": 1798523700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798539672,
+   "id": "5b5f063db8570f07",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
