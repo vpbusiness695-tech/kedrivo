@@ -1,99 +1,5 @@
 {
  "articles": {
-  "cd576ba723ac5d67": {
-   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-   "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-   "published": 1798412160,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798412381,
-   "id": "cd576ba723ac5d67",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fc148300b1b463d9": {
-   "title": "How Much XRP Would You Need to Retire by 2030? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxcVAzYUdha1VYRkJHTXNscF9lU0o3cnZtN1NhMWdDLXc3S1NMV25DdkJwNzFMU2I4UFkxY3VXS253c3kwYm42dnFGbm1XbGJKSDBMRTFzMzhpeXpvNEFtX0VSM2tDMy1BdGViMjZYejNLN0pHaVAya1VzWXlzdw?oc=5",
-   "summary": "How Much XRP Would You Need to Retire by 2030? Coinpaper",
-   "published": 1798412085,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798412381,
-   "id": "fc148300b1b463d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e31684a9fec03f6f": {
-   "title": "Trump renews attack on Federal Reserve over interest rates - NewsBytes",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbk9Gcnl4VjVPNXl6aDdWUDdCQ2lqZk82LVlhX0hQUjk1bWxJTG1GVmVuUTl5SnJnaGNVbGZYVTA4cGZtOUthUExNV2tnQ0ZYeU16em1zQXRiS29CRzZaVGNlYWcyWERKWE9HSDJ4MWpMY3ZrQ3NSYVBPQUhIbnR6b3ZkR1RUM3RsZGt0d1Q4QzlVekVoaTBKdDZLMVc2TGJKeVV5cnJn?oc=5",
-   "summary": "Trump renews attack on Federal Reserve over interest rates NewsBytes",
-   "published": 1798412165,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798412381,
-   "id": "e31684a9fec03f6f",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f55cedef70c83459": {
-   "title": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
-   "link": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
-   "summary": "Coinbase found that each dollar moved more often on average. A single swap shows why the increase is hard to translate into payments. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798412418,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798413066,
-   "id": "f55cedef70c83459",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "18b48cb572311279": {
-   "title": "Is Bitcoin’s 1.48M BTC ‘sell-off’ actually just a massive security upgrade? - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWVyN3ZxSl96MEFhQmd0OFNtZnN5ZnF3TURmT2xldTM4NjM2ZGhidVU0NUlvSXJqZ05mcnA1SV80TUlONmJzRTUxR0dUQjhIcG5XWVB3b21xbXNEMVhVYUx4c21oWEc5TzNFdUlEM0ZzSzZLS2swR2FWQkNlc1Z2ZkQ0OEM2TFVwLVhqQTlNdE16LWpmaHU3LUhB?oc=5",
-   "summary": "Is Bitcoin’s 1.48M BTC ‘sell-off’ actually just a massive security upgrade? AMBCrypto",
-   "published": 1798412434,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798413066,
-   "id": "18b48cb572311279",
-   "score": -0.482,
-   "words": [
-    "sell-off",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "30bcf1527bf91ebc": {
    "title": "Coinbase Executive Analyzes 3 Early Bitcoin White Papers, Finds No Clues to Satoshi Identity - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfdUdoTDJabnZ5b016WndtSGotbEttNzlsbjJhXy14b0p0U0E4Si14c3NOREUwZ1VHOFdIS2JjRXBZeGNOUURrV1NEcnFuTGwxRTk1OA?oc=5",
@@ -416,23 +322,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "862a592e19891e41": {
-   "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027 - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53WmltUk82d2o0ZTRWbFB5RnlsUktUVG5WTUhfQXF4aDNvYll2Vmd1bzhWX3BmMkM5ZWxKMk9kX1AxUGNHYTVlSlc1NVJINTZDM3pEU2FJbzhJMlRiRkhCOGhheVlhbUVt?oc=5",
-   "summary": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027 BeInCrypto",
-   "published": 1798412400,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798415479,
-   "id": "862a592e19891e41",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -25995,23 +25884,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "da49cb91e8cca2df": {
-   "title": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ibzYxNWMwd3Z5V2dqUk8wRU4zQ2tlRlJSOTduVVNadFAxMTk3ZTZwNEw1Z25jYlJzbnVjMWhCNVJLN2NMMlpMUWh5Q1FFWE1LNnNsRGhyUG5vUlFqYnVVTDQzY0V1UXJFZEtFSA?oc=5",
-   "summary": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798412220,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798491704,
-   "id": "da49cb91e8cca2df",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "317bb08785c37d24": {
    "title": "Dogecoin price on Dec 28, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHdJXzh5SUt5T1JWNGluSFk5TTRtMTIwLTNpdFQ3UV9DWlBSamp3azRQeVNPY3g0SHcxYmJ6MksxV190eWhaZk10cUFBTng1TndLYlNzZElOUU9xQnU1VDM0QXRadEZpNGZWUjNleUdSbDRFdFRyUTBqLUpGcHRCNEZnUmY5cmEzb3pUU1NzSEVyUVR2SmV2cTg3MVFqclNJX05KeWU3Sl9pM0dNRkgxLUZUd1I?oc=5",
@@ -28437,7 +28309,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b8babb9e2036b63f": {
    "title": "Nvidia Stock (NVDA): $104B Gone by 4:40 a.m., Back by 3 p.m. - FourWeekMBA - Howl.Link",
@@ -36249,7 +36121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dd77ae86e855b406": {
    "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027 - Nasdaq",
@@ -37272,7 +37144,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0bbd2e3a2517158c": {
    "title": "Is It a Good Time to Buy Nvidia Stock Now? Shares Look Cheap, but a CEO Probe and Chip Rules Cloud 2027 - International Business Times Australia",
@@ -43198,7 +43070,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "773f038c0eb5a183": {
    "title": "Is AVAX the Same as Avalanche? Avalanche Network vs AVAX Token Explained - OneBullEx",
@@ -46932,7 +46804,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "07391c4384cf9997": {
    "title": "Dogecoin price Today at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -49343,7 +49215,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "683f29ae755f7892": {
    "title": "Dogecoin price: Open Core proposal targets mutated block handling - AD HOC NEWS",
@@ -51463,7 +51335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "9795b2cde1e41948": {
    "title": "Convert 100 JPY (Japanese Yen) to AVAX (Avalanche) - Bybit",
@@ -52139,7 +52011,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "a4d5b295455ca64f": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -53215,7 +53087,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "cc38a5ddd9764420": {
    "title": "BNB Chain Targets January for Post-Quantum Signatures on Mainnet - CoinMarketCap",
@@ -56621,6 +56493,78 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e4681a5a095a0ab": {
+   "title": "White House Calls for Security Missions Near the Moon",
+   "link": "https://thedefiant.io/frontier/technology/white-house-calls-for-security-missions-near-the-moon",
+   "summary": "The strategy calls for offensive and defensive space operations, an AI-enabled military network and more capacity at US spaceports.",
+   "published": 1798584700,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798585256,
+   "id": "1e4681a5a095a0ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "459269c79be687d1": {
+   "title": "21shares to close its Dogecoin, Solana staking and Ether staking ETFs - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzNvZFBlQTJYYU8yU3d3RUc4UXBUZF9vcHV2VlJVTzNYVXE1cXpzZThEaXFaQWZoT1ZrXzMzaDhHaGpCMkFVTEZmX3lLUDh0V2hkTmxTNjVlWVJHdlc5V2IyZWc2b3NJZG83WTFkZkVQcFpoOXp2TlpEdXVvdnBUdVNBWkM5UFBkTDBCTVVnZlNQN2M?oc=5",
+   "summary": "21shares to close its Dogecoin, Solana staking and Ether staking ETFs MLQ.ai",
+   "published": 1798584647,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798585256,
+   "id": "459269c79be687d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c275305a0a13f9e1": {
+   "title": "SEC Rounds Out Crypto Custody Rule Push with Broker-Dealer Proposal - JD Supra",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1k4dkNIUlpnbmlGdk84NTBKZVBNTFhUaFRkMWZQNHU1T18yeHM0bW0wMDZ4TjE4VXNUNEFfOW1XcmRPekt0cEFOYnYzbGhMbDNvR3QwUFNMeHFUZWFESEZwNW54d3Q2Wll0VnFqS0Y1Y1hCRFFYLWZPY2FhTmdhOExhOVZibXM0eGc?oc=5",
+   "summary": "SEC Rounds Out Crypto Custody Rule Push with Broker-Dealer Proposal JD Supra",
+   "published": 1798585146,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798585256,
+   "id": "c275305a0a13f9e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2866bbea596ea438": {
+   "title": "Opinion: Renting Chips Is “Actually Positive for the Nvidia Model,” per Dan Ives. CoreWeave Holders Should Hope He’s Wrong - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX3ppS2FaQWpzaVRhOVNrTnJ6b2dUNVFXUkRRY3hfelZfLXdsZHVPU3k0ZUZNR3JoNjNjNy02WHN1MGJHcE1EalczdjJ3ekZMQWYtbnhyQm9VMGE2b2V0a29ZMHBadmRrcGxYdFdteVp1VWM5TDJBdnNhMFpVSldOWGZmMmpHWnFUMVZpNzV6c0h0QTdERmRHTVpZdmtrQlNaMHZ3bGpPZw?oc=5",
+   "summary": "Opinion: Renting Chips Is “Actually Positive for the Nvidia Model,” per Dan Ives. CoreWeave Holders Should Hope He’s Wrong Yahoo Finance",
+   "published": 1798581251,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798585256,
+   "id": "2866bbea596ea438",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1

@@ -7,8 +7,8 @@
    "weight": 1.0
   },
   "Google News: litecoin": {
-   "n": 12,
-   "avg_r": -0.046,
+   "n": 13,
+   "avg_r": -0.119,
    "target": 1.0,
    "weight": 1.0
   },
@@ -19,16 +19,16 @@
    "weight": 0.931
   },
   "Google News: avalanche": {
-   "n": 4,
-   "avg_r": -0.388,
+   "n": 5,
+   "avg_r": -0.512,
    "target": 1.0,
    "weight": 1.0
   },
   "Google News: dogecoin": {
-   "n": 14,
-   "avg_r": -0.085,
-   "target": 1.0,
-   "weight": 1.0
+   "n": 15,
+   "avg_r": -0.145,
+   "target": 0.927,
+   "weight": 0.927
   },
   "Google News: BNB": {
    "n": 4,
@@ -37,8 +37,8 @@
    "weight": 1.0
   },
   "Google News: XRP": {
-   "n": 10,
-   "avg_r": -0.125,
+   "n": 11,
+   "avg_r": -0.205,
    "target": 1.0,
    "weight": 1.0
   },
@@ -85,5 +85,5 @@
    "weight": 1.0
   }
  },
- "day": "2026-12-29"
+ "day": "2026-12-30"
 }

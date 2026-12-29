@@ -15,8 +15,10 @@
    "direction": "short",
    "since": 1798576137,
    "until": 1798583337,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-long": {
    "coin": "ADA",
@@ -103,8 +105,10 @@
    "direction": "short",
    "since": 1798576137,
    "until": 1798583337,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-short": {
    "coin": "LTC",
