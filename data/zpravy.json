@@ -1,58 +1,5 @@
 {
  "articles": {
-  "ba745ba78ed81e00": {
-   "title": "FSL Pledges Jan. 4 Payouts After MOOAR Cyberattack",
-   "link": "https://thedefiant.io/news/hacks/fsl-pledges-jan-4-payouts-after-mooar-cyberattack",
-   "summary": "The company behind STEPN says affected users don’t need to file a claim and warns against links asking them to connect a wallet.",
-   "published": 1798359710,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798360286,
-   "id": "ba745ba78ed81e00",
-   "score": -0.173,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d7c0f5de057c2a2c": {
-   "title": "Binance Co-CEO He Yi Says Most Permanently Suspended Accounts Were Linked to High-Risk Addresses, Activity - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HaDQwVldaUG1fT05CMVR4QkQtNXpVbGg2Qk9FSk51N0dxaDdkMndlczZva1FZZDREQURtQjJtRVd0NVMxUmZmanVyZ2pzSlQxbDBaOQ?oc=5",
-   "summary": "Binance Co-CEO He Yi Says Most Permanently Suspended Accounts Were Linked to High-Risk Addresses, Activity bloomingbit",
-   "published": 1798359978,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798360286,
-   "id": "d7c0f5de057c2a2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7c137dc14af301f4": {
-   "title": "Ed Yardeni Sees A Rocky Start To 2027, But Still Expects S&P 500 To Hit 8,500 — 'Worry But Be Happy' - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR3YzQ2t6aTVXVEpjZ01hS2h5R2QxZGFZMHBGYmtUOUZHMVBLQjRKUlRHTUlBbzhRZ1ZoLTRSUEVfN2lRODdYOFcwTFlxbnVhV2hfRDB2Ynh0N1d3OGNsY09wZ2YzT0xCeWdvclY1c21tT21FaTdNbUpiSmktUkIzRW9wb05zWjh3NTlYX2ZEdTVOeGJsWFZjSjdkdTFtTmFDSkVCQzB3NDBhQ2NTNHBOSkd1eFVCOHM0bU9xZzZscGU2Znhjd1I2cVlDczJSLUtJM1prVUdCckdoR1k0bFlFT2VPUVBCOXFnNm5vTA?oc=5",
-   "summary": "Ed Yardeni Sees A Rocky Start To 2027, But Still Expects S&P 500 To Hit 8,500 — 'Worry But Be Happy' TradingView",
-   "published": 1798359749,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798360286,
-   "id": "7c137dc14af301f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "488cab694981f312": {
    "title": "Changpeng Zhao: Bitcoin Will Fall to Quantum and AI Unless the Network Keeps Upgrading - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sWHpzSmNOQVFEWVl4aUh4YXpJbzF3OFRwejc0cU1saUNXVmc1bU5JSXloZFNBdWY5SGMxS21JRFpfbkZWLURlRnZVY1o0bUtWdUFqQnl0RTkwaHJJS0VVM2VvMURwZTZyOU01TDNrRGtMblExY1E?oc=5",
@@ -92,26 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 43
-  },
-  "66833162ee58e3c5": {
-   "title": "Crypto Wallets Drained on Nine Chains as Traced Losses Pass $1.43 Million - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTjN5OWQxLUNZUVV2VFR4MmkwTTNsWEdDOE5wY2dSXzNGV0dtYXl5WDgyZEVsOTMyVzlSY1VTbTJuZzBfVFhxNFRQZm9XXzVRT3VWTmpsbVk4VW13cFZCeDFIOGxBUVRfbktZMVFkZEZCUDVjRGNxZlpZd2RDR2JjTDcwT2I1V18zRlVEc1BCYm1TMjdIM2M5UElnZk9JSW1N?oc=5",
-   "summary": "Crypto Wallets Drained on Nine Chains as Traced Losses Pass $1.43 Million Startup Fortune",
-   "published": 1798359746,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798360870,
-   "id": "66833162ee58e3c5",
-   "score": -0.975,
-   "words": [
-    "drained",
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7104c710ff3f0a72": {
    "title": "Ukraine Signs New Crypto Rules For Tax & Licensing - DailyCoin",
