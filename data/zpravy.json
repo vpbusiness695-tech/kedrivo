@@ -1,41 +1,5 @@
 {
  "articles": {
-  "344e1fa6ba0e3d43": {
-   "title": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
-   "link": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/",
-   "summary": "Former users who disconnected their wallets from the defunct marketplace may still have active permissions on the blockchain. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798408834,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798408891,
-   "id": "344e1fa6ba0e3d43",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a01ba04cccb38730": {
-   "title": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObkRiRVhyY0tIVXY4V2pYQXNKTDhYaVV0LXFQc3NPcnpKd3ROME1KbkVwYk43d0JNblJXaFdHbFl5STVMT04xaWpmTFVOUFRkMkpmNjI5ZUdDUVRkeFNIWTBpc1F2SVh6YUxtdUFNSTVNcTdIcEdhMmJVR0FDV1pUT0NjYUZaeXNEaDVZVlNiUHBKWGFwXzJPOXliUFdWWDBmbVcxQXhadVhoempFemVLV0d0U2hKb3kwLVJ6SFdpMmpHclhkSHZRaWJR?oc=5",
-   "summary": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? 24/7 Wall St.",
-   "published": 1798408620,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798408891,
-   "id": "a01ba04cccb38730",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "cf8497d2fa811eee": {
    "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZGZGVGt3MW9UZXlQVUNnRU9DMVdwbUIzNEVWbFNiNjJyT0xqZm5oZWZ5TnV4WjVwUHpqVlhOZ1U0Y2NqVk8tUG1ISWNZVm83cEEyUW92Tm8?oc=5",
@@ -175,23 +139,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "eb371b397ed04d90": {
-   "title": "S’pore investors, home owners can look to upcoming Fed minutes for clues on further rate hikes - The Straits Times",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQy14eG9UMUoxVjJEWjFZeTlrOF9rOUNFZXAyeXNjV2NIN2l2VHRTZmNIaWhEYXZ4VXVIX1E4RE56X1FQTlJZcFpMZ1B4RkZxQl8yN2JwM2FSVWkydFpzV2xMSlVIYnB2NEhuSkZpOExmSXhmMUVPUy1rSDVvU25KdTlNbVdIaW1CbkYxNTV0c3FUOEx1NWl1ODZxREY5d1NGb3VFYURSbTNrLTFvbUtYYWRKeFZLMUpuWHZ2cl9KWVlrLTFIWGM3Y3k3bGN5NERXX1gwV25SOXdGTkU?oc=5",
-   "summary": "S’pore investors, home owners can look to upcoming Fed minutes for clues on further rate hikes The Straits Times",
-   "published": 1798408800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798409474,
-   "id": "eb371b397ed04d90",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d785659a1d6ac134": {
    "title": "Bitcoin treasury firms split as Strategy buys more and others sell - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0ljYVFwaERrM3BKNjZaandETm5zV3gtNWFDbkRZZ1E5YWVyZTJwU0JNbDVvdDFBLUt0X29qYUJoTGtsdmFCZE9aQlVURlh2Y0NxZVBlM2llZFRsWk1GZ2Y1VVNQRmtkRHRaM2taWkNTZDRtQ2ZvSUJsRFVJemFjRUo1TXJydGJ0bUhETlQyWHFmLVFCLXdKSQ?oc=5",
@@ -272,25 +219,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "911a5bac8103ff0f": {
-   "title": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkx2VUF1U1Y1bGs5U1ZwSGY4WC1SWnRVdEh5VHo2eXdwRURGclZKTEUtaHZ0VFdRNFNZVGkzRlFSX1VYWVIwbzdYSXVtQlh6bWxZSWk2N1doNDdmZVhkN3JQdDRVQ25KVldoanRRR1QySVNEMHJjR1lReHlrNnBrLTFlM2U0RUJvSEdPeU5oU2txLXctTkNjSENMRnlhQQ?oc=5",
-   "summary": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? Yahoo Finance",
-   "published": 1798408623,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798410690,
-   "id": "911a5bac8103ff0f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "b50ef4bd35ee996f": {
    "title": "Bitcoin’s Monetary Policy Remains Steady as 2026 Ends - Cryptonews.net",
@@ -2325,25 +2253,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "c6f0e2e66bca25e2": {
-   "title": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMk44YXVwQk0yRmx6UXhfZk5hdnRVZGpxOFVpWkN3Q1gtbnU3N0NtSGpOUTdkRTRLRklSYTJ5NnpvSVJFZ0tfUWVBOF9haVhTM0RaYnYtQkVvWmlBZ1BGRXpNNmp1M2JVaHJJZ1doeklEbkhrVVlmS2kyRDFvNFFCQ3R3?oc=5",
-   "summary": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? AOL.com",
-   "published": 1798408623,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798425103,
-   "id": "c6f0e2e66bca25e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "ad9b724c1833177c": {
    "title": "Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum? - 24/7 Wall St.",
@@ -4826,25 +4735,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "b7bcc03e1785a22b": {
-   "title": "US Fed Shifts to Rate Hikes for First Time in Two Years; Falling Oil Prices and Housing Slowdown Key to Easing in 2027 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xenJWRmgtTnZTNmlWMWdLY1Z4ZEtRTWN5X3E4eFZZUFhEdDZrMjliQnlfZ2dTM1Fyakt1Mk9JMnJTY1FOeHFHWlJDZmhtd1dSbTNOZXRycGNiY0htQWllcU9QX29Rd1UybEV3NXlnempwX0JSNmc?oc=5",
-   "summary": "US Fed Shifts to Rate Hikes for First Time in Two Years; Falling Oil Prices and Housing Slowdown Key to Easing in 2027 BigGo Finance",
-   "published": 1798408500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798435264,
-   "id": "b7bcc03e1785a22b",
-   "score": 0.537,
-   "words": [
-    "easing"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "998877697e7fd245": {
    "title": "Trump Calls Federal Reserve America's 'Biggest and Most Dangerous Enemy' in Fresh Attack - International Business Times UK",
@@ -10131,25 +10021,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "bc6af30139126f73": {
-   "title": "Cardano price on 27 Dec at 5:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90RnVYMnRZbTdJb05hUG1CMUFmMHFweTNLQTliVFpyZXhvZTFEbkIyYzktZ1lMNmQ4YWhCczI2VVBMYWs3OGJsV2xmTkxnUFVaSzVtaHlnZ0FtY2VHWk1tZld6TFAxTk4tRll6eVJndWcyZlRv?oc=5",
-   "summary": "Cardano price on 27 Dec at 5:00 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798408800,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798451473,
-   "id": "bc6af30139126f73",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 41
   },
   "7595ca979f2af61d": {
    "title": "Nvidia Stock (NVDA) Rises 0.7% to $141.83 (Dec 24) - Gotrade",
@@ -25968,23 +25839,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "36b57a0b614462b8": {
-   "title": "BoxAxis Price Today | Live BAXS to USD Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aT3MwOVdJNDIwbTV5eHk3dVdBa1lncXNnSkxjTk1Uazlvb0ZYbDhhM3JERTRPS0UyZzVfNjE0M1lDZGFvNEp5MV9GTXBOenZ6MzhVMHd3?oc=5",
-   "summary": "BoxAxis Price Today | Live BAXS to USD Price, Chart & Market Data Binance",
-   "published": 1798408620,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798489273,
-   "id": "36b57a0b614462b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "afd41ce993831eb6": {
    "title": "Crypto Loko Bonus: 505% Match, 30x Wagering, 13x Cashout Cap - FinanceFeeds",
@@ -56417,6 +56271,101 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fea3eaf49f71d4c": {
+   "title": "Bitcoin Drops Back Below $48,000 After U.S. Stocks Slide -- 2nd Update - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkVuX0VMRVZGU2Nic1BDM0tENU9laFdnMUNkWUJpc250b1ZVLXdXVmdTSHM5T2FZQlNrYTNVdjNUU1FGQ0JqanFkYkdkdUlaOWEzTXE2N29VTFBJR2RTY0hndy1qZnBFX3VYVDZFNUkzSXNvbDEzZlJVb1R5alFpdFdYMEgzRmVrLTVvRThzRkhoakd2TkFydDY5M0xFVzhDMUE?oc=5",
+   "summary": "Bitcoin Drops Back Below $48,000 After U.S. Stocks Slide -- 2nd Update Moomoo",
+   "published": 1798576616,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798581693,
+   "id": "7fea3eaf49f71d4c",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca5f27b6d4d1f037": {
+   "title": "[Crypto Radar] \"It's Not Enough for Just My System to Be Secure\"... On-Chain 'Quantum Defense' Race Accelerates - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45MkVKeGlGRDJzMW1HMGRsU21lRUNmQlBjUVktdjQtMWRZVGpBT3o2YjlsUWw1dVQwX1BDaWthUkZ2ZGNZbGdUR28yU3FwWDNoWWtHT1Z5ZGdyQkdxYkUydkxOYkg?oc=5",
+   "summary": "[Crypto Radar] \"It's Not Enough for Just My System to Be Secure\"... On-Chain 'Quantum Defense' Race Accelerates 아시아경제",
+   "published": 1798581000,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798581693,
+   "id": "ca5f27b6d4d1f037",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb0f008500104209": {
+   "title": "Solana lending protocol Save is winding down, w... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUXN1dXNrMXhuT1dDQ3V0aHhlNnZDOC15RklBRzcxbU1pbDhPOW16QlVNb3dkTTBJTlZYMVpHWFEwU0MtZ1p6Vnc2QXZoYzNidVJSQmtCTWpvZEl0R1Z6MTlrazFDUkZJeE5BUVUya1lzQnhLdGJtR1c2ekZOUHAyQmVOM3RGY0xCRkdIai1USkVOdmlZcE9rbmtR?oc=5",
+   "summary": "Solana lending protocol Save is winding down, w... Pluang",
+   "published": 1798575177,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798581693,
+   "id": "eb0f008500104209",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9900e5179d5bb82": {
+   "title": "XRP Ledger EscrowBurn Proposal (30.8B XRP): Governance & Technical Reality - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZjE1elVBZnlTaXhvNV9lcmRJQzF2MEVjTTd3c21Pc05QeGMtLWNRZTFfVVc1ZVlQaGx4ZTN1LUFnT2tqb0RIX25paldRN3NTTmxrcG15LThsR045UWFWeVBVV0tCS25ZMEhOSFV2UThSZ0ZqV3lIVnZkZ2kzaUYxcjVOcw?oc=5",
+   "summary": "XRP Ledger EscrowBurn Proposal (30.8B XRP): Governance & Technical Reality Phemex",
+   "published": 1798515417,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798581693,
+   "id": "d9900e5179d5bb82",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd458511492e8138": {
+   "title": "Behind the Blockchain: How Accounting Mechanics Move Money - Houma Today",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSm9kMHZYc0hiY0FRLXd6NFREVkZTMnhLZWt5VEFscUxIRkZ2aGFLcTVVYXJxZVFWVXJmZl9vdkc0aFB1N3FBNlUxdHphVGhIUHliTFBGNUxiNG1BV1U2Ny1Jb2NDbWliLXRQM3UxWjVCSU1POWRIS1JhbzB5dlAtMkdCakhubWlIZldURW9qVDFMQVI3TVVOXzBlZjdJNkM4RUpubzFsWS1jU25zTzhyWUNIOVJ2NWhJZnJvakktNVRlY2JuNVpScU54NkJ4Nl9KVWoxd3YtNTFSUQ?oc=5",
+   "summary": "Behind the Blockchain: How Accounting Mechanics Move Money Houma Today",
+   "published": 1798579200,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798581693,
+   "id": "dd458511492e8138",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
