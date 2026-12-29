@@ -1,60 +1,5 @@
 {
  "articles": {
-  "974a0d4b65bd6fa2": {
-   "title": "Selling Bitcoin at a Loss Won’t Reduce Your Tax. How Does the Tax Office Calculate It? - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd3dsUzBDUG1xSGdCWGZOWmNsTk9Ea0VFemZlLTExa1BhckI2azI0eHRpdE5jdXZqcVlLU3M4bE9PYmwzRTVJZGpqSDhCZ0VONFNfSDhDQzctOFRpTTJsN1RfNG5nTjhFakNocXczUmc3ZjgzXzBnY01PcEFNenJyWU9ybU9GOE9GTnZHYjhfeFl1eTY3czV3N0RKUDZIdE4tMUZkSm5JSzNVNEs5dDVlUWFvRVJBTERENkxzRXFoYTVablQ5a1FDYnpqZzVHNnU4dVhCM2RzNnM?oc=5",
-   "summary": "Selling Bitcoin at a Loss Won’t Reduce Your Tax. How Does the Tax Office Calculate It? WEEX",
-   "published": 1798389333,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798389672,
-   "id": "974a0d4b65bd6fa2",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cad51559271e4aa9": {
-   "title": "CoinDesk flags 36-day countdown to Hong Kong’s crypto hub claim - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaa095RGJUdUNIUVFNZmRkY3czeXRoSUVxVU5wWHBLbjdUcEJTaS1UY05CRTJ3bE9qeE5Xa0xDTGxTQkMyRTJJX2JzOVJKNENBMy1JeThwX0tCMmlfLUZmbi1Jd1hVbTdwYnVDRDhvbXRpVHhKYkE?oc=5",
-   "summary": "CoinDesk flags 36-day countdown to Hong Kong’s crypto hub claim Crypto Briefing",
-   "published": 1798389224,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798389672,
-   "id": "cad51559271e4aa9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0333378d7a151471": {
-   "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0FhcXZJMS1NOEJjVHpvZ2JlSldEd1YzdmhQNFBfUEZENUt1NzdhYkZERk56aVc4OWZvVWltSy1tUWZ4N3RjZ1AtSjdCUGhnY1NZd3RTMjNLTzZ1U2lwUmxKNko5QUlmeWpaT0ZGZU8wdUplS3JmNkdUV0dfY0Npczh2RzBmX083WkgtS3FxU0JxdFJ2bUxyd0d5ejRMZnQ5T1o4UUNxWU4?oc=5",
-   "summary": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner 24/7 Wall St.",
-   "published": 1798389180,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798389672,
-   "id": "0333378d7a151471",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "9a8b624de1995f2a": {
    "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
@@ -483,25 +428,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "bfd8f6d7797b1cc3": {
-   "title": "5 Crypto Narratives of 2026: Stablecoins Fall to $285B - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0dnMDRjbmpGNWNVQlJnaFczMnQzZTRhdmszQXpVdnBLZGc0UmNITFo1S1NDMDdsekpKQy1hV0Q5UzF3ZThDeFEybVZmbVIydE9kQ3JUTkJ3Y0NNeGJZZnB2X2lVTVA3a1JXdHFtN1NYbkwwMWt2enB4MlVSSWhkX0ZaVUhHWUt5cVJjS2poa2pKYjQ5dm90MG53?oc=5",
-   "summary": "5 Crypto Narratives of 2026: Stablecoins Fall to $285B shattered.io",
-   "published": 1798389531,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798392684,
-   "id": "bfd8f6d7797b1cc3",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "81789dcc09a88d02": {
    "title": "Zcash Holders Face a $5.87 Million Decision. Four Projects Want Half",
    "link": "https://bitcoinist.com/zcash-grants-vote-december-quorum/",
@@ -535,23 +461,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "d7d917b42d581a86": {
-   "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORzl5T0ZXaXR1TXpoYmZPMmRsRVVIS051enZBeUVqTHZHdDFTOHpuaUdkTlh4QjlZM09hNnp6Rkx6TTY2VENSMUwxbzZUbEFFamotVXd1ZzV4a2N2Y2pxb19EeEtBNzFpRWNwTnJ3QmVic2JxUEhJdjMwX2NEYkNURU1Dc3FyVEo2SG0wcWpB?oc=5",
-   "summary": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. Nasdaq",
-   "published": 1798389480,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798393872,
-   "id": "d7d917b42d581a86",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "c86c3aa7b694ae95": {
    "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - The Globe and Mail",
@@ -625,23 +534,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a97dc092edaef63e": {
-   "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYlpSbzFRUzVRdTZDbmtYX1BVZUs3azFJa05fQ0NSTjZnamIxQUpLRFpmV3lKU1ZhcGZLSzk1ZnkxZzZLZjFBYnJ5cEZGVGZWcmFsOGp1SFZVOVBRSVRzeHFwWWt5T2w4TTZwMnRCelF4VTlVc2V0UndTTFJXM09VYXdGMG9zZjNrRE41NWgtbzFqSkFBaVV3MzUybXV1dGdVWURSTmhNWnNmbS1qX0licFNvYjJMZm1CX2JSTXJ0SHJ4MTBJYUxtUWhQRkQtYjFOUWlWZHF4Q0FXQ043?oc=5",
-   "summary": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. The Globe and Mail",
-   "published": 1798389499,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798394518,
-   "id": "a97dc092edaef63e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "09aa1b92134d5282": {
    "title": "The $10B question: Where is crypto safe after 2026?",
@@ -1025,40 +917,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "d917d800a0c7d9aa": {
-   "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUE5HX1pjQ0c2bTVVa3ZKSEtUQ3RMTzN0UTJFX2pKbjNNRzZLY3o1UHphUjdPYURoZHE0TjFLY1l1c21ObXZiWHVBa2dHajBZMTNsRFBhRHFMM1l1RWdTb2prMktBOVhYejhpaDJOZHdKM2lUS2JhdnFNcmg4OXlFSG5teTRLelZoa3pEZlR2aExyTk0yaVE?oc=5",
-   "summary": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner Yahoo Finance",
-   "published": 1798389192,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798396864,
-   "id": "d917d800a0c7d9aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
-  "6884703139b23458": {
-   "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdTRIeExXWmdYTXpoN0JOTmpBcmNocjB4UEZsTVFNaWxEdFMwMjhMdUxMRHM2azcwOFh1TXhIcXFSQzZxenRoMGZTSTBvUzJCYzRET3VWUTRfbXR1Qjh5bEZrR1VpNnJGQS1kaER5RnVfV2h0Z3h2N0wyWjNTR3VkVDhGeHEzLVlqS1c0NktFX0kzVHRTMjUwSTlEMTFYYlpGc1VXQ0NoR1pkaWlINUNXS19MeEdxbjZabnB5NEJIemtvaXN1S2c0NFRFbm9VSHE0VDVkYTlrdw?oc=5",
-   "summary": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner 24/7 Wall St.",
-   "published": 1798389180,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798396864,
-   "id": "6884703139b23458",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "b095ba1c9062a91f": {
    "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - The Globe and Mail",
@@ -3258,23 +3116,6 @@
    "kind": "krypto",
    "first_seen": 1798408891,
    "id": "c3539e46dfc76c07",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "08b2cb452520e4a0": {
-   "title": "OxPay ships 25 MIT plugins for non-custodial crypto checkout with strict HMAC-SHA256 webhooks - news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzdqbk1oRk9qTHRGSndpNVNCbnVGTVY4aWlLaUY5R2dPTGJFdEpnYmFEbU9vWVVLcUoxbmFOQWZOYnZyeU81SFZRRDZPN3NhR1J4VktkaWxKcGk3UWFDYU9kNUtXLW1WaDZra2FSMHA5dGVOejBZYldsb2NNUnNfc0ZmMjlJMnhzTnQyQ3VlUS16eV9SYW9nNE5oSXBtak5FN2dRN0ZIYTNiV1VYYjBhS1NCV25YYzVGdjNoNGloOA?oc=5",
-   "summary": "OxPay ships 25 MIT plugins for non-custodial crypto checkout with strict HMAC-SHA256 webhooks news.lavx.hu",
-   "published": 1798389258,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798408891,
-   "id": "08b2cb452520e4a0",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -5877,23 +5718,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fcefea0911bdca38": {
-   "title": "“It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ2owQ0VZM0xHNzBkbURlMWJzbHRTUmIxRURRcG1ka3Z5RXFXVnY4ZFVlMDJScWdkeC1WdllKNUVqXzVoOEZvSW9faWQ3bWRkNmxsWUdXcVVGaDR5Mk1OUVh3ek1sZU5tMTRVZ2pKTFJTZUt2TG9IcWtxR1V1bFFBV19lMzVNU0hzRDRoQzJRcVRCUnJhWHZJ?oc=5",
-   "summary": "“It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia? Yahoo Finance",
-   "published": 1798389404,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798423870,
-   "id": "fcefea0911bdca38",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "e2011dd09fa9c9b5": {
    "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com",
@@ -19593,23 +19417,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a24accd25506a4ed": {
-   "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQnFYNkRFelo1ZGNnUnNNb3RrWXljdUFfb0hiaWxkOHRlTWtzSFBRcnkwZ1RqaHBlWHBtTlZqTC15Nmw0X2dxZHRJUzZrcVQweVJITElxWFRtXzBYcFhvRHVTSDloNXRud1h0WHBBZzVQa1V4R2VfTHJ6T01meV9ZZlhJQjF5Si1McVAzYVlBRFBIbG8?oc=5",
-   "summary": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. Yahoo Finance",
-   "published": 1798389481,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798462911,
-   "id": "a24accd25506a4ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
-  },
   "c2ca74ddf49e8ed0": {
    "title": "Trump strikes Cuba, but says Warsh's Fed threatens US more than Russia, China - Fortune",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRWgyVHpkbmNHYW9JU1dYdkR5YVpxbFlMc1Bpc1AyTU1hZjB1X3pMTG1IUXVTakFtaXJrZWdoTVBkQWY3a3JkS1FZRHBJZUEwLUdjTFZBT2hQcllmekM4eV82cXdwSzlBdktNcTh6SEVuWEVXQ2RHcG1wMjZ3eHJaMzJmU004MjMxVlctWFdjcFI1UWN4OVBQV0R3Zw?oc=5",
@@ -28436,7 +28243,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4ff0ce3adda1cc13": {
    "title": "Wall Street sees 2027 stock gains but warns of AI, rate risks - The Journal Record",
@@ -31249,7 +31056,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5d60d6897a45c26a": {
    "title": "Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com",
@@ -39980,7 +39787,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "46669f0135acd41c": {
    "title": "OKX’s X Layer Tops 10 Million Daily Transactions",
@@ -43262,7 +43069,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c0134d9be5af1b09": {
    "title": "Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News",
@@ -49886,7 +49693,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "778cea940d37fa03": {
    "title": "Musk pushes back on report of special treatment from Nvidia - Yahoo! Finance Canada",
@@ -50936,7 +50743,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "62d22e7e746a0a46": {
    "title": "South Korea opens blockchain to banks as crypto firms face money laundering fines - Cryptopolitan",
@@ -51004,7 +50811,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6ba6e23da1e9aec3": {
    "title": "Parliamentary panel says India not prepared for full-scale crypto regulations - FlipItMoney",
@@ -51923,7 +51730,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2ce7d87db556cf88": {
    "title": "Nvidia stock forecast 2027: Can AI chip demand drive a 47% NVDA rally and restore its $5 trillion market cap? What investors need to know - The Economic Times",
@@ -52475,7 +52282,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a642a70c9a8b6eda": {
    "title": "Bitcoin Bounces, but Benjamin Cowen Still Sees $30,000s as a Risk - TradingView",
@@ -52768,6 +52575,368 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "f7a1407be044377f": {
+   "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+   "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+   "summary": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
+   "published": 1798562077,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1798562394,
+   "id": "f7a1407be044377f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8a7e9ccbbf3ad016": {
+   "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "summary": "“I have a $700,000 investment account.”",
+   "published": 1798562100,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798562394,
+   "id": "8a7e9ccbbf3ad016",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d39489c21c41005": {
+   "title": "ChatGPT Examines Which Crypto Could Outperform Bitcoin Over the Next 5 Years - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWpnUTZTYWhQS2k2dDdpbmxDcVluY19jZzE3Y0hZMVFjeVUyYnJWS3Z2Tko4TmxlanBQTDZaTl9qSHRGUHRNYWtGZnZ3TkF1VlFzMzFISTFVLVBlbUpadUM3cmVjb2t5ZmdzT1l1YzhKNzg3bkk0ZnNGMWFhMVRrTjJCNWJHNEZWSlVYRw?oc=5",
+   "summary": "ChatGPT Examines Which Crypto Could Outperform Bitcoin Over the Next 5 Years AOL.com",
+   "published": 1798561177,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798562394,
+   "id": "6d39489c21c41005",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "52b649f56dbbd43e": {
+   "title": "How a $647 Christmas Profit on 10,000 XRP Turned Into a Loss - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNel9yeXpRMXFWVEpsbkJjdFJJbzg2Q0lraFZ0UDM4eVZ4MjBKNVhuV09aUkEtbkRJRTlnSTBGamVHc0ZHSWVwWU55dTVlNlFpRVJ3RDNkZ1F5c09yVGhKTXlIdzNleDFEWmVVNEVFWndBZjFWT3NVRFl6OExfVTRoZGNBYllLUkhQM2pfSExaU0NGdklLV0VvTWpfcjRmdGlvSUZBQmw5NG1sS0k5WmVwNFEtNFBSR3Z3?oc=5",
+   "summary": "How a $647 Christmas Profit on 10,000 XRP Turned Into a Loss TradingView",
+   "published": 1798561662,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798562394,
+   "id": "52b649f56dbbd43e",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d306b09bbcb0b07": {
+   "title": "XRP Ledger 2027 Roadmap: What's Planned and What Has a Date? - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1hbWp5ZE9ndjM1Z0lVQzlBOXoyY3RuT2tSX3FzMUJZR1hfVXVzaElXYU9YRWNDZmFSTmdJ?oc=5",
+   "summary": "XRP Ledger 2027 Roadmap: What's Planned and What Has a Date? Howl.Link",
+   "published": 1798520040,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798562394,
+   "id": "6d306b09bbcb0b07",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "256bf056743f0e26": {
+   "title": "Best XRP Wallets: Which One Fits How You Hold XRP? - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9UeE8ydHIxTzVhR29UWjhaYmlZZzBiTlI1dm9qdW9uNXBqY1BjYjQ4dXl2Q0U2aXo3ZXZF?oc=5",
+   "summary": "Best XRP Wallets: Which One Fits How You Hold XRP? Howl.Link",
+   "published": 1798525376,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798562394,
+   "id": "256bf056743f0e26",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "deb2c1db0663881c": {
+   "title": "Binance vs Bit2Me: Which exchange is better? - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMk5OSm5XeGtCSDliTEtDeXpMRGpUSjNoTk5HdEZ3S21QZ0hZQUVRbUEyQTBRekVaRFRpbnY1WDNzRmY2NlQ0Vzd5VFdyR01PVWxzODlxVC1INkR5TlFzMXFhNTZhYjVUNG9sQldfZE1yemY4aEZ2TzJZS0I0QjV3YjF4VUFCRmJjNnRiMGZaeVVOaHI4WE82dno1NE1yeFl3N3c?oc=5",
+   "summary": "Binance vs Bit2Me: Which exchange is better? WEEX",
+   "published": 1798558538,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798562394,
+   "id": "deb2c1db0663881c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef8a82080e6aa0a4": {
+   "title": "Vietnam's first licensed crypto exchange announces 16 digital assets for planned trading - Vietnam+ (VietnamPlus)",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTjdQZGNETVlqemRmcU5sNUtHaHhqV3F5N29WOUlzRXY2QTczREYtNnJYVURlT2N5RFhJYUxHMXptX05FX1E5M3JoZGhiVVY2ZjNXbXNNVzJpRkQ0bkF3RFA5YjAtcG5GOHotczkxcEVqQmRHYkRHRjZyQ1FHQzNwWWsxeUxvN3MxREZWaFczS2ItR0htUFJvZTB0ck45SE5yanRfNXBxNGRKaHV0RzZ0VVozTzlqQThaTGpmYTNFd3JZQnVJandn?oc=5",
+   "summary": "Vietnam's first licensed crypto exchange announces 16 digital assets for planned trading Vietnam+ (VietnamPlus)",
+   "published": 1798530702,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798562394,
+   "id": "ef8a82080e6aa0a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "758c53566e3217c1": {
+   "title": "Litecoin price Today at 12:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91TUF5a3VkZ09abklIZ01LeG9VcXJyTkVPOHpRd0RCX3ZRLWpGNV9ndFFfQjFZZUszZHpqZFc5MHJ3QlRMTFhxeWJScUEyVi1Kd3lYTTJ3WWF1OExNUWpzOE95YllYY19DdzRfRWl1WmEyRjVjb3ZN?oc=5",
+   "summary": "Litecoin price Today at 12:00 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
+   "published": 1798556137,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798562394,
+   "id": "758c53566e3217c1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 25
+  },
+  "8f325d85ccbe5500": {
+   "title": "India's Lawmakers Say the Country Isn't Ready to Fully Regulate Crypto - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVG5SazZ2TDBpNU5IdHJMR2xtZk0yanpoRktOamp4c3VuSGFnM2p3QUxZNTVqaE9FSTk3R1dyNGZnSWJ2YjIyZVZkOTNNSkNzMmxILWZ4bktpcHhjTUVwdXozY0ZmQmhjMW1YaVNPREdONC00UGkzNGR4R1Z0enQyZGNpTERIZzdTckpfLW1wc0JWZFZEMXh0SmRPNk4?oc=5",
+   "summary": "India's Lawmakers Say the Country Isn't Ready to Fully Regulate Crypto Startup Fortune",
+   "published": 1798560990,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798562394,
+   "id": "8f325d85ccbe5500",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "24ff6329b1410a8a": {
+   "title": "Why India is holding back on comprehensive crypto regulation - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa3Z4UExGdF9qUG1sTVZWMW8yTTV1bnRISm5xUFlCYmV2LU9MTlYwNnZYQW5LbERHZ244UWJXWVNaV3lQcnRKa0JoMzdZWWY1WDlCQVRHNDBWYS1XNG1NWlZSb2RtbkNYUDV5YjFpSDBVXzJfR2JqeGFfRjlQd0lnOVpGanFtQWN3?oc=5",
+   "summary": "Why India is holding back on comprehensive crypto regulation Latest news from Azerbaijan",
+   "published": 1798559825,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798562394,
+   "id": "24ff6329b1410a8a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c964fb6dbe7f4ab": {
+   "title": "South Korean Financial Firms Could Connect to Blockchains Under Planned Rule Exemption - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWZVTl9Ub0k5cVdXVDRTX2hzR19oZjdydnJKaGozNUM1M0VnbmdEWlZYUGR4LW9iSVg0Uk5iSHpHQTVhdmhVMjVkazNUYkRUNng4RnBpOGxsUWtGWEF3M0U1cHFiZVpjZmlKYWhKWlpSOHp6TFQ4NG50b2lTdW1tQ2h1Wm9WTVFiRnBCRVpzUnR5eVpqU2k0RFhoQkN0eXBRNExRM183VVVsS1FCR2lta0QydGRBZw?oc=5",
+   "summary": "South Korean Financial Firms Could Connect to Blockchains Under Planned Rule Exemption unchainedcrypto.com",
+   "published": 1798557300,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798562394,
+   "id": "0c964fb6dbe7f4ab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e6b25f1bcbf7cab": {
+   "title": "India not ready to regulate cryptocurrencies, lawmakers' panel says - Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Zc2VNMmlRVlF0T1ZEQkcxX3Fsa3UzeG9VOFJJVkdFbFNacXN3dkV4cGtjRWtlYVJXeWVycGd6Ui1DR3pVR0NjVjRlRUpRanM3SmthTVlB0gFWQVVfeXFMTllzZU0yaVFWUXRPVkRCRzFfcWxrdTN4b1U4UklWR0VsU1pxc3d2RXhwa2NFa2VhUld5ZXJwZ3pSLUNHelVHQ2NWNGVFSlFqczdKa2FNWUE?oc=5",
+   "summary": "India not ready to regulate cryptocurrencies, lawmakers' panel says Business Recorder",
+   "published": 1798556055,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798562394,
+   "id": "9e6b25f1bcbf7cab",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "cbaa8decbcc372ce": {
+   "title": "The Last Time Nvidia Stock Was the Magnificent Seven’s Worst, It Gained 76% the Next Year - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXgxWGsyd3VJV0M4WmF3a2x2RWpiQk0zQl91ZG5nWkpZQzN0aEtNNmM0SzdZUS1DQ2Zmd0U4aUdkeEpZWURDR1NGMmZMejh1MUhnejZqQXJrWTY0Q3M5aUFISHJXU0ZiWDFkNjFkekpJQndBNnJMNWloVnd6YmduZGx6blNVSFk?oc=5",
+   "summary": "The Last Time Nvidia Stock Was the Magnificent Seven’s Worst, It Gained 76% the Next Year Yahoo Finance",
+   "published": 1798559621,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798562394,
+   "id": "cbaa8decbcc372ce",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "320e25d4d7409bc0": {
+   "title": "Stock of the Day: Is This the Top for Nvidia? - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOall4VHhKdlcxV3VzZnRPWVZIWHVzanNOOU5IMzg0aHFONG5CemhzNVJKcjA2SGZwdzJUdHVGRTRBaGtFSU1Lc1p4X1ZYODBuZ1FaZ2ZPLWhWLWhDcUlyeUZMWEMzZnN3dUpBRnpBQmMxTUptNGFrSTBidjN2aEdrNnFFYjc3aVJCNUF5YWpsVm0yUGZjdzQ4dTNtaUY0SVpuNXdfazFfaWw4eDct?oc=5",
+   "summary": "Stock of the Day: Is This the Top for Nvidia? Benzinga",
+   "published": 1798561147,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798562394,
+   "id": "320e25d4d7409bc0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "029eec6b013d00b4": {
+   "title": "Nvidia: 4 Big Risks Looming Over 2027 (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSHBxelpFYnZXT0cySEdURjNRQWpwekk1RXFIRVhQRXRtWFhKcGhkWnNzN0Fvc1JYb1h0Mkx6Umg1WE1maU9jZFhmc0RpRFRBZF8yYzdzeThEZFFPQzRyQy1ZZ3c1aV9RSUVsdDdnUmo5Q2Z5WFhscFdMRmhyVlZITFp1RzdfWTdDUGhZdVBrWkNQempSYkY4?oc=5",
+   "summary": "Nvidia: 4 Big Risks Looming Over 2027 (Rating Upgrade) (NASDAQ:NVDA) Seeking Alpha",
+   "published": 1798560420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798562394,
+   "id": "029eec6b013d00b4",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0dbc9a45774309bd": {
+   "title": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5",
+   "summary": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open NDTV Profit",
+   "published": 1798555178,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798562394,
+   "id": "0dbc9a45774309bd",
+   "score": -0.809,
+   "words": [
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c61d5ca45e73ffe4": {
+   "title": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjNDZGNRcl80allBam1yaWNxNkVUMWNCSnZGdmlncDgyb2NfSS1fd3M5QVpGZGg5c1k4aHFEcFRqdkVyWEhCS3FTR0E0YWZIY1lSNWdnUDRkb0YtRkV2cXJuc3hSYWRRZFNyb3VQelhUU2J3d1M4b0RQeXo1c2x4TDVob2FUNzJOTFI1TzlJT21KdUNsSzdZRE85TFpLZGctaUV4M21BUWN1VDZJbU5VQnlOdERWZUNVUTZpUA?oc=5",
+   "summary": "3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 The Motley Fool",
+   "published": 1798539002,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798562394,
+   "id": "c61d5ca45e73ffe4",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9cd0557a307ecb29": {
+   "title": "Trump Calls the Fed America's Biggest Enemy. Here's Why - and Why He Can't Stop Rate Hikes - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXZ1alVnMHMzZTVZRng2N1ozZXd4bWI5MG9Yd1Z2MUI3THVGMGJYajJxdzFXVUg5VkxER2tIbHNkOHhESFpPRTJPU2p2clloN2Q2TFNNcmhITVZIam1iZ2VsZGN1a05oY2ZmdFlzRTRoUzlwZ201OXlYdHZHb1RFZTFZSnVRWXNhWFZDUDNMTUs2MHF5MFc4cjR3?oc=5",
+   "summary": "Trump Calls the Fed America's Biggest Enemy. Here's Why - and Why He Can't Stop Rate Hikes Moomoo",
+   "published": 1798538308,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798562394,
+   "id": "9cd0557a307ecb29",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c0de9d586a0186ad": {
+   "title": "Mortgage rates today: 30-year, 15-year fixed interest rates rise ahead of New Year holiday - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbTFWanBXaUtzUEhsVUxObTVNaXI1Qi15Uzc1c2swSU04OTJERURrUzYxV1lRUElwRkNDYlM5NG1vNllKTkdVa3c2Y3dHZTR2cHl3ZmhoNVhFZ1AyUUhWVDhrdUVnNjN1TnM1aHJzVEJ4RXdIUldFMjNWZm5qMHJIcXhZXzdmMnJNWWIybHp3WmJmYVNTT2dyRlFYYUdYTkdoRXIyWm9CNUpFeXcteElHOU4yRlgyZW1zNDE1bC1PVkI0a1pTa3M4RjNMZUllQmV1WDRTUzNEbjdLQWZNeHk0Tk9jNml4R2FuSklVOU930gHzAUFVX3lxTE1VNmdEam1jWUU1U3ZNZmg2V3NGQTBXUkNycUM0enJieUw1LTctOWZTcEV1Sk5ZTjNqY1VYSFRWTUJvRk5UUkl4LUZjUUo4YjVxWGxQMDhMYjZLeldrT2VUTl9tTDBmNmFXSmFKVDhyZU5HQWgxZjFlOXpUMUxUQjVUZGx1ZFpEb1JSZDVQTWYxY2dabnJkUE15aE84RVB1bXpremVOdFZhSXNJSlV0a2hwUGJ2SUhUSXFwSklSblEtNERVOTJjMkxEWkRCV2tPUFVSLUlQM2M1QlhKeGRSMVJNTURNV212TXczdmw1bUVyMlFiUQ?oc=5",
+   "summary": "Mortgage rates today: 30-year, 15-year fixed interest rates rise ahead of New Year holiday The Economic Times",
+   "published": 1798556402,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798562394,
+   "id": "c0de9d586a0186ad",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
