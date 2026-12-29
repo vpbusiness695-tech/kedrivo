@@ -69,12 +69,10 @@
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
-   "since": 1798554687,
-   "until": 1798561887,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1798560000,
-   "confirm_price": 0.04613
+   "since": 1798566069,
+   "until": 1798573269,
+   "status": null,
+   "trades": []
   },
   "AVAX-short": {
    "coin": "AVAX",
@@ -89,12 +87,10 @@
   "XRP-short": {
    "coin": "XRP",
    "direction": "short",
-   "since": 1798554687,
-   "until": 1798561887,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1798560000,
-   "confirm_price": 0.7496
+   "since": 1798566069,
+   "until": 1798573269,
+   "status": null,
+   "trades": []
   },
   "ADA-short": {
    "coin": "ADA",
