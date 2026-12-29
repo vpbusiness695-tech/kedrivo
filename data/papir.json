@@ -1,6 +1,119 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 135,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 48172,
+   "sl": 48528.55080341049,
+   "sl_initial": 48528.55080341049,
+   "tp1": 47637.173794884264,
+   "tp2": 47458.89839317901,
+   "tp": 47458.89839317901,
+   "qty": 0.09174215284053427,
+   "qty_open": 0.09174215284053427,
+   "risk_usd": 38.92,
+   "notional": 4419.4,
+   "entry_ts": 1798551675,
+   "checked": 1798551675,
+   "reason": "„XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT“; sentiment BTC +0,00 (116 zpráv za 24 h); trend: cena 48 172 $ pod 50h průměrem 48 670 $; RSI 14: 33",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -3.09,
+   "last_price": 48172,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT",
+   "fees": 2.209701,
+   "slippage": 0.883881,
+   "funding": 0.0,
+   "funding_ts": 1798551675,
+   "trailing": false,
+   "atr": 237.70053560699498,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 38.92
+  },
+  {
+   "id": 136,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.122821,
+   "sl": 0.1239203881259348,
+   "sl_initial": 0.1239203881259348,
+   "tp1": 0.12117191781109782,
+   "tp2": 0.12062222374813042,
+   "tp": 0.12062222374813042,
+   "qty": 11551.094791328705,
+   "qty_open": 11551.094791328705,
+   "risk_usd": 14.69,
+   "notional": 1418.72,
+   "entry_ts": 1798551675,
+   "checked": 1798551675,
+   "reason": "„Litecoin Price Tests $40.19 as Bearish Daily Trend Holds - The Cryptonomist“; sentiment ADA −0,29 (8 zpráv za 24 h); trend: cena 0,1228 $ pod 50h průměrem 0,1232 $; RSI 14: 41",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.99,
+   "last_price": 0.122821,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Price Tests $40.19 as Bearish Daily Trend Holds - The Cryptonomist",
+   "fees": 0.709359,
+   "slippage": 0.283743,
+   "funding": 0.0,
+   "funding_ts": 1798551675,
+   "trailing": false,
+   "atr": 0.0007329254172898607,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 14.69
+  }
+ ],
  "closed": [
   {
    "id": 3,
@@ -10819,9 +10932,13 @@
   [
    1798547500,
    1946.04
+  ],
+  [
+   1798551675,
+   1941.96
   ]
  ],
- "next_id": 135,
+ "next_id": 137,
  "streak_reset": 1798465080,
  "pause_until": 1798551480,
  "equity_last": [

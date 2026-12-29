@@ -14,7 +14,12 @@
    "since": 1798542114,
    "until": 1798549314,
    "status": true,
-   "trades": [],
+   "trades": [
+    [
+     "papir",
+     135
+    ]
+   ],
    "confirm_ts": 1798545600,
    "confirm_price": 48281.8
   },
@@ -102,7 +107,12 @@
    "since": 1798542686,
    "until": 1798549886,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     136
+    ]
+   ]
   },
   "LTC-short": {
    "coin": "LTC",
