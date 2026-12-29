@@ -13,12 +13,10 @@
   "BTC-short": {
    "coin": "BTC",
    "direction": "short",
-   "since": 1798497086,
-   "until": 1798504286,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798531297,
+   "until": 1798538497,
+   "status": null,
+   "trades": []
   },
   "ADA-long": {
    "coin": "ADA",
@@ -45,8 +43,10 @@
    "direction": "long",
    "since": 1798522300,
    "until": 1798529500,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BTC-long": {
    "coin": "BTC",
@@ -79,12 +79,10 @@
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
-   "since": 1798494674,
-   "until": 1798501874,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798531297,
+   "until": 1798538497,
+   "status": null,
+   "trades": []
   },
   "XRP-short": {
    "coin": "XRP",
