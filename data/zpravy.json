@@ -1,43 +1,5 @@
 {
  "articles": {
-  "0938b96f3673ecab": {
-   "title": "Avalanche (AVAX) Price Prediction: $5.76 tests support as Binance spot volume stays thin and futures buyers lean in - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLVdvbmV1eHlFYmJxZEJtU2Y5MDNIbUdWYm53a0Y0RDNpSmZ5RU9xOHhKNzRvejlkclMxejk0dUpoeXJ5MVJVOEgyd2VVQ0pMRE1Mc3p4azJvSzNpT3FpbVc3dFpfQUxlbWZxUUVTclp1THJFVVhQUEpMbmRIY1VoYVpNaXgxYXFUVlpodjY5c2ZucXdraU5LRQ?oc=5",
-   "summary": "Avalanche (AVAX) Price Prediction: $5.76 tests support as Binance spot volume stays thin and futures buyers lean in Blockchain News",
-   "published": 1798355520,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798356078,
-   "id": "0938b96f3673ecab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a964e9dc7264fb60": {
-   "title": "Nvidia faces tighter scrutiny as record revenue meets export-control push - dukagjini.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZEJpRlpsVmNyN3BNLThPNkllbmhWNy12cnR1ZFU0S1Q0X0NnVTZUSGJOZXhibFZ4a3AxTUY3Y0c5QWJLU2FTNlk0bGloaFpSU2x5QkpuRUR1eVM5SmZWSTNYdFVkZEpRaUNBc1VZRVczaV83ZnNPWjRINHdwOGh6Rm5OYTM3VTJXSzR2VVdVQjMwb1lWanVmdGppdWVjbEtzcGtiaQ?oc=5",
-   "summary": "Nvidia faces tighter scrutiny as record revenue meets export-control push dukagjini.com",
-   "published": 1798355656,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798356078,
-   "id": "a964e9dc7264fb60",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d2feed2503c4439d": {
    "title": "6 Best Mobile Crypto Wallets 2026 - FinanceFeeds",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GWWlXWTZjTzlHQnVmQlRqSXNMSXJWSG4xQjBJSUQ4SG1lXzh1VTZwaXpGVmxOakVFX3RRMGRTMUphLXlzMFN1cWVUNDJIZ1p0Ynhwc195UXgyVU9JMGQwcTl5bWNuUEdjQ3dn?oc=5",
@@ -69,25 +31,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1996d3d6080114d2": {
-   "title": "Shiba Inu (SHIB) Price Prediction: Virtune ETP inclusion and a weak Binance trend keep December range in focus - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanU0RFREZXB3SWRxa3hiQmFPb0RvZDFUQVY3U0tkd3ozc05PbnlTUXJMYUE0SElFZmxTYkdLczNlZ01qc09sazFuWm8xSjBjLWFxRkd5SlBCTDhWVXAxR0g1OGdpMnB5dlFPd1l5cnM0amdKVkstNUpmQm9ndEc0QmpyX2R1NUpBR3JoWlFxbnFJMTUtNlFz?oc=5",
-   "summary": "Shiba Inu (SHIB) Price Prediction: Virtune ETP inclusion and a weak Binance trend keep December range in focus Blockchain News",
-   "published": 1798355915,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798356606,
-   "id": "1996d3d6080114d2",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -669,44 +612,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b908d7a715f2ae0b": {
-   "title": "1 FCR to USD1 - Federal Crypto Reserve to USD1 Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VYk5qRzRzYlhvV1lFckNNWGJwbG1kVEpyX3V3SUFzd1JHOFNHMUhJLTMtaHNQLVNjbmwzNks2U2NZTWtBamIzdHFMQ2JxTTZYY2cxUXIyS0NQZU9UYzJsWmRwS3ktTklKejdRVlRTdGs?oc=5",
-   "summary": "1 FCR to USD1 - Federal Crypto Reserve to USD1 Live Exchange Rate Bleap",
-   "published": 1798355907,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798360870,
-   "id": "b908d7a715f2ae0b",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 12
-  },
-  "5dca73b9eefd6297": {
-   "title": "1 QNT to FCR - Quant to Federal Crypto Reserve Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UcjI5c25Nb1NBNDZjLW1VcDFXcXRDRE1WMS1tbVJRcExvMDNCNFpESnVjb0dyWnFQdGt2VjdkRUQtNWE3Mk1QbG5Rd05SQy1jRlFjdElsZWtpdVByVExXcTFjRm54NENnTmNpakhkMA?oc=5",
-   "summary": "1 QNT to FCR - Quant to Federal Crypto Reserve Live Exchange Rate Bleap",
-   "published": 1798355907,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798360870,
-   "id": "5dca73b9eefd6297",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 12
-  },
   "7104c710ff3f0a72": {
    "title": "Ukraine Signs New Crypto Rules For Tax & Licensing - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GdWJTRk1KRG1iRmNlaDIxVnJJSERuclNOcjFqT3UySDQ5WE5LWWhfYkdFSHdkR0QwdUwzZXY0S3NIbHFEUzkyMXRoYVpfekpyNzNSNTNqd0hpQ0NBdEcxUDktQ2hLbTRtOVg3dkk1V0VyYWlDS0M1a2NBVQ?oc=5",
@@ -723,25 +628,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6718246d6245622b": {
-   "title": "1 U to FCR - United Stables to Federal Crypto Reserve Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlVVZTVtclpDckNCZGNCdUR6aEc1U3VxbVpUQ0M4VFFraWluQW5lYmM5X3plT3E1ZDRYYTQwc2d4NVdnNTdlWnlDY2E5bGJnTGZhcmtTaGwwbDlDQ09UM2tLcGpDR3lMZEJBMDZ2MXBBcmtvdE1oWEtzZVVmMVFZU2JHbFo?oc=5",
-   "summary": "1 U to FCR - United Stables to Federal Crypto Reserve Live Exchange Rate Bleap",
-   "published": 1798355907,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798361475,
-   "id": "6718246d6245622b",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 12
   },
   "0096af82a8f24ad8": {
    "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Motley Fool",
@@ -800,27 +686,6 @@
    "big": false,
    "cluster_size": 43
   },
-  "3f48f0ff7e49eeac": {
-   "title": "1 FCR to DOGE - Federal Crypto Reserve to Dogecoin Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80c094UGswS3lkQk5iNU1wU2pzZVVMLUI3QmpDTklaWmVVcVROZVhBMnZ3QUZOZ0hyNzZUVUlnTkFRRFI0cG1lb1EyQUVmTFNfOHNleG1kQVBnd25KNzhxYWtLemRzS1lYS0pfR3gtb2M?oc=5",
-   "summary": "1 FCR to DOGE - Federal Crypto Reserve to Dogecoin Live Exchange Rate Bleap",
-   "published": 1798355908,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798361993,
-   "id": "3f48f0ff7e49eeac",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 12
-  },
   "b3cb8ac5781d2839": {
    "title": "Nvidia, Apple, and Tesla Give Way to Amazon, MS, Alphabet, and Meta Platforms - 파이낸셜뉴스",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JMF9seWJrekpPdWI2ODB2Rmd4QmtKVlB6dWRqTGlZRkFlUUxtUEZpY0wwWjNhc3NaYXJySGpDNjd3Ykd4eVdITUUydnJNM3dGblpyV0VFd3Q?oc=5",
@@ -835,25 +700,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "83fe459472943146": {
-   "title": "Binance Bitcoin Spot Activity Hits Weakest Level Against Futures Since October 2025 - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNEp4TXA2azNBdTZXSWhPaGF3SmdCU05tdVl0bTgxZnZHdUhDSlhvUjB5VkpocFNVeEdfT3ZGY016NUJKTndUa3BCUGI3UHFGUUFtaWdlckp2RWZMdGh3UUJNNmJVTGRwR0luVjZVYUhiV3dkaDc4bVFJQTIwUk15SmZqUTNCZXM0OHZvZS12RlA1Y2ZyZU84eFZUdnFGbG9oZHhMNGRtQnFMcFNVVWx5WGJ0RjZ2TnZpSVI1dXNfdFA1cTBIZzB3elYzeUxiMDZ0S3FuU00xdzU2QW44YXRDSXhB?oc=5",
-   "summary": "Binance Bitcoin Spot Activity Hits Weakest Level Against Futures Since October 2025 CryptoQuant",
-   "published": 1798356064,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798362686,
-   "id": "83fe459472943146",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -10858,27 +10704,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f5745c0ddbb0cdd6": {
-   "title": "Ethereum Tests $1,564: Can The Holiday Rally Hold? - Mena FN",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbk96RW5jY2g0UVNFQkNUYm8tQ1BMWFFDVG1KaWlGc0dfcEs3R3hUOVZIOGVkb2NEQmhKNGdrTURXUEQtcnUzUlEtU1VKck5kY3VEY1lUM1pmWXlOZmdULWR0TEhuLWV0aFE1bi1qa1dJemJLVjBNUm5HNUtON1V3ZGh3?oc=5",
-   "summary": "Ethereum Tests $1,564: Can The Holiday Rally Hold? Mena FN",
-   "published": 1798355513,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798403486,
-   "id": "f5745c0ddbb0cdd6",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -35521,7 +35346,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0a839492e4e6010c": {
    "title": "Trump Coin Price Today, Historical Data & Market Cap - Bleap",
@@ -41219,7 +41044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6e9aefec6176016c": {
    "title": "How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk",
@@ -41457,7 +41282,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "da49cb91e8cca2df": {
    "title": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -41992,7 +41817,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b50d5a11026338fb": {
    "title": "Bitcoin Could Lag 'Slightly More Bullish' ETH in 2027, Analyst Predicts - Benzinga",
@@ -49164,7 +48989,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2de4403cc7bc4870": {
    "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says - www.marketscreener.com",
@@ -49292,6 +49117,81 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "6c3c2585942ff4b4": {
+   "title": "Crypto Mining Malware Targets Claude Code and Cursor Logins",
+   "link": "https://thedefiant.io/frontier/ai/crypto-mining-malware-targets-claude-code-and-cursor-logins",
+   "summary": "Palo Alto Networks researchers identified more than 100 lookalike domains impersonating about 40 software utilities.",
+   "published": 1798528668,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798528877,
+   "id": "6c3c2585942ff4b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "12bb1e2793ec4db9": {
+   "title": "Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZmE0cGNTZ3o5aEU1c3BRMWpySm90T0lGLXdBc2VCeG5KZXFmNGpCalg3cmlMN0NpanVtTnE0YUtRQUZWMzNtYktvQnJHWEk1ckxqRFJDdVpCVmd3UzJiemNZNTZPbzVlQ0xKOTBZMzRpU1lvQ1BCUWN3Mi1La1M4alhUOVIwNVp4bllrNHVLb1VWU1czenEw?oc=5",
+   "summary": "Bitcoin Forecast: BTC Struggles to Hold $50,000 Forex.com",
+   "published": 1798491232,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798528877,
+   "id": "12bb1e2793ec4db9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "3239459e87887823": {
+   "title": "BNB Price Prediction: Jenner hardfork, neutral funding, and a $462.30 spot price keep traders focused on confirmation - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWW1mMHBDNjViTEpVZXRQUk44NWlLV1ZKcHAyWVA3cnFUTjhSM1hucEM0WW53NHNpV28wM3NnN3pTcW85Y1hCU2ExNml6UndiYlphYVZsc1JjSlFMWlJSOUlKUXVkaU14QW9hQlRYbzZGa002bklRaFg4MHZpb1NGd3JhUUNPZVE1MDA5T2JXOUl2R3d6Zjg1azRaUWlHR2hfdnN2dA?oc=5",
+   "summary": "BNB Price Prediction: Jenner hardfork, neutral funding, and a $462.30 spot price keep traders focused on confirmation Blockchain News",
+   "published": 1798528080,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798528877,
+   "id": "3239459e87887823",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45fba28092c32897": {
+   "title": "COMMENTARY: Fed wins war of independence, but brickbats keep coming - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWRnMWFPVVFubm56WFdEM1Fvc1lrTWRvalpiMjdXV2NSRkNWYlgzRUF5ZG9DNGpYT0N3NDNBaDlIQ2p0bHVaQ1Y4TDlXUVFualBvWl9GMVY2dWNIWVJuZ2MyOXNWdHozenZOSUdJSGFPZUhKTElwVE5DNTV2aEtfeVdXcGxtVURubGdTOXg0cmpYQ3dUUkx5OUNJRHQ2aERpMWZzV0FOM25QbUlYMEFneTM0MmxrZDF6SWZEYk9fdXhpMS0xU0E?oc=5",
+   "summary": "COMMENTARY: Fed wins war of independence, but brickbats keep coming Reuters",
+   "published": 1798528167,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798528877,
+   "id": "45fba28092c32897",
+   "score": -0.149,
+   "words": [
+    "war",
+    "wins"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
