@@ -1,135 +1,5 @@
 {
  "articles": {
-  "9a8b624de1995f2a": {
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "published": 1798389900,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798390266,
-   "id": "9a8b624de1995f2a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d317cd19a27a7034": {
-   "title": "Solana Price Climbs To $60.65 As Broad Crypto Market Rally - MarketForces Africa",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEdQOG5tX3ZYdkxhZUgwMzBYQjM3Q1VUOWwxbzMzQWJ6c0liYUJiUXZPVE1HOHdrUkxXTk1zTlNmbllsU3FzOE82UHlSYWpOeTlJcDVCRXZ6NnMzVjdkTHVDaU5qZDA2TjBIYU1wVS1tYVBWOGx2WjBFOGZteDVWampKaE9TTHhTZzIxQQ?oc=5",
-   "summary": "Solana Price Climbs To $60.65 As Broad Crypto Market Rally MarketForces Africa",
-   "published": 1798390011,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798390266,
-   "id": "d317cd19a27a7034",
-   "score": 0.947,
-   "words": [
-    "climbs",
-    "rally"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "268e34c76f713d74": {
-   "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX2pianRTYnlGLVMwYWxFcU5pZXo4U2ZIV0xzUlRJTzRIZWhVRjV4eFlfTXBNVDc0bTNVSUljeFVxOXBPYjlSMjNzcTc1V0FpRHZFUWxndFdYYmtUcGQ1THE5bjljOFlZaHBWZC1JUlVod0JLWEc1T3BfZXBFMmFMVm8xUkk3TGVjdG13Wl94RjF1T1U0LWtxb2RjalNFeHhjVm1na1oxOTE3ZVVPalFCQ1hrclpWY0tQX0NLUTVtNks4TzR0M3U2MU1nY3JKN0F6R3FRZXJLREFJeUlK?oc=5",
-   "summary": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. The Globe and Mail",
-   "published": 1798389813,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798390266,
-   "id": "268e34c76f713d74",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "17154231e1b0adb5": {
-   "title": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival - TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeHhmNUlDSDdTY09Bc3l1dEJ5d2lUSFVNeER6NGpBb0NJVHdXYVFFMnpfampoZ3hlRXV3V2RnUkVLd2hSd3VKbWdQVXlORUxNX1Y1SUdsRHZiTjlGdHlfZzJEMF9WZDc4YWtsODc4aEZhTkZRak42eF9VQXpBUnZjdm5rSV9xSmwtSmlQeFowTXRKN193bzNXOS1xSnJpMTNfbURBRjlTY19nM1FIbVhEaVFyOG5adnhCUTlQWHk5M1lSZm5nQU9leVlsclZZeGVlclR5YTBnTG91N1dWa055SmFTSi1TMUFPRjd0eGF3ZHZXakRnSkpnREFlbm9MWE51VWpEb2NPczhQNkpvYm9r?oc=5",
-   "summary": "Jensen Huang: Nvidia Is Going to Be a “Frontier AI Model Company.” Its Reported Biggest Customer, SpaceX, Becomes a Rival TIKR.com",
-   "published": 1798389758,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798390266,
-   "id": "17154231e1b0adb5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f3f3e15d7f78681a": {
-   "title": "Ethereum Price Tests $1,600: Can Bulls Defend This Key Support? - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSTROa0doMml6bHhCRmc1Y0VjOXBtOUpLYTFhVVBBZGp3bnZub2xIaXZIbU5kank2ZjV6b3JHdWFpTTdzWUM3X2JzaWVwR3BWbGZDQ1plRlZWZXptVTdhekNSek9TSE42SExOb3NHMzNxWXhFMHpIVnpKQkRIX3V6bkZVSElEbkhfMzA5MnBINFVzdmc?oc=5",
-   "summary": "Ethereum Price Tests $1,600: Can Bulls Defend This Key Support? CoinGape",
-   "published": 1798390249,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798390908,
-   "id": "f3f3e15d7f78681a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9bf97743b886caf7": {
-   "title": "Sustained spot ETF outflows may deepen macro demand concerns for Ethereum - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXBfR3JKbWdvM1ZCLWxmSzloRE1Fbl9aWUV2UXF0SFFTZU96Tm9kZEJEY3pQTV8tMk9pLTNFNkE5MmJxeFUtTHFkWjVDZTFUYmhWbG5IWUlPTWVZSGtPVW9lRlk4TlRRUVN6RkJGSUtkT3AtQmxWTVkzMWEycURGRGw1T1pqT3lVaFBSS2Fzbko?oc=5",
-   "summary": "Sustained spot ETF outflows may deepen macro demand concerns for Ethereum Traders Union",
-   "published": 1798389806,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798390908,
-   "id": "9bf97743b886caf7",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "a163c12ba9cfb58b": {
-   "title": "Crypto Tax Data Sharing Expands to 79 Jurisdictions; US Starts in 2029, India Yet to Commit - The Crypto Times",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2FGZVozN3p4UFVsVkd3NE03QXRBbC14WTRTR1Q2cktBdFM2aF9fWmpDSHU2b3FSUDkyVmp3am1KbU9kTnVCRWpNbVR6NnNiX29nTGdkbk9Na2Z5REZ4VFB2TXVXN1ZsSjZUTF9Jc2pKTjMxUUowZjdGeU9fSDJKSHljWENTMTFvODZ3Nm50TnNyZ2hDYmpHZEl4aHlkRjFJamlKd0dMejJiYUVudmFzUTZHMGctWmlGa0cxRnRXVzZseGdzNGFR?oc=5",
-   "summary": "Crypto Tax Data Sharing Expands to 79 Jurisdictions; US Starts in 2029, India Yet to Commit The Crypto Times",
-   "published": 1798389836,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798390908,
-   "id": "a163c12ba9cfb58b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6f019e78c1949e5e": {
    "title": "Ethereum presses $1,600 resistance after Christmas Day rejection - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0d4eFNvU2czNFBGeUNEOVI4RHNzeVdRS01kZ29ZQnk5NDc5N3pJSjA2b2JfRVNNWmk1OFNnb01URmZDVUVsQXB3bThEODVsdVBNMF8xazl1RmFoYU1lUURPZEZYSV9BYnNuVXpSaGxvcklJcWZ4OVNFUjRRU1UwdmpsMEZRNzJiQkc4eXBzanVvTGM?oc=5",
@@ -184,23 +54,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "f23497b3cac7e16a": {
-   "title": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQODlJSEpjSURka3hNREV5S2hhM3FsYmhOSWYtTDgwVnNhVW54N1JjWkJoTTRFWUdTbml4QXcycmJoeDJzMWprd3QtYzRVdzF3a3oyOXRNbURCTG5zZDFCeTN6dHJCWEtycmNxOUZZM1Z1MDl1Q2RoTDQ5STRqZWo4a19aSUxyYUhSaDBVdHYyUHA3cWJ6aEpJRlB3?oc=5",
-   "summary": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street Yahoo Finance",
-   "published": 1798390081,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798391433,
-   "id": "f23497b3cac7e16a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "47c679444ae0ac5f": {
    "title": "Nvidia (NVDA) CFO Gets $35M of Stay-Put Stock: $47,880 a Day - FourWeekMBA",
@@ -394,23 +247,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4f7a7584d199ebda": {
-   "title": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWp0Ny1FTkx2VS1tZEFEdTRHbzRSeVNzNU4tNW9BYjdmR0hrOVNmOF9SZTZhOGdwdUV5MjhTN0E4Z1Z2dHRNT3kxa2tYNUVsYVAzVzBQLU54em5IQXMwTlFzbzZrc3habkJQSklzOW5aTV9TUk9nbFBHOGQ0TS0zSWVlUUdGMlVFd3hmVHRtdUJzS0o1cHFWMDM5cjN0amRTUEUwYkdKZHNhNWxpbEp3V1VJNElGd2ZjZ1FNeFkwVQ?oc=5",
-   "summary": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street Nasdaq",
-   "published": 1798390080,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798392077,
-   "id": "4f7a7584d199ebda",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "7d58fb1dfd30c296": {
    "title": "“It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia? - TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVRzb0NYVjhoTG0ybGRGcFpuVTBhVmJSR3J3MEFYbXlGSk05OWlTcTlPQk16YU41d1FrQzFyVjRZS2FQQmZMemFMZVMxTVpGSDdjN0ZNSHdtZmRiaW95NzNEQzV0VjU4andVOEpaLUlfSkpTcExBbkxoQzJ6Y0pPSGdjc3FpR1c0Vkt0V2t2bFdLUGtLWGlPVlJubFRYZk1wUTJudmQ3dVhUalhKWm53bnY2REVtdlBIOElF?oc=5",
@@ -461,40 +297,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "c86c3aa7b694ae95": {
-   "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNGdndFN1d0l3cVRBeDZqREZlWG9YM3p4d1hHam9xQUJLM2t2VnZpaXl5c3pQQ0F5aGVkR1dxbUNyUVhPcDhELUx1cThQamhNNTI3NmN2WDNnejNkSW9YZUY4RDRPTGpGMU9GcnFPbWRGZVZjQ0RXU0J1UGFYZ1Y0LUtTd0RrMU43d1hlc0hranhnQ2cxWVY0TmIxXzd3X2EtaDE4b2pvNHF6M0Z5VXE2Sm9GZTBwQmtrX1Y5Q3VWX3ZpVllhcFNNZlVCQlhaZGNqeEEzcFB5WnVoTjdhbS1z?oc=5",
-   "summary": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner The Globe and Mail",
-   "published": 1798390266,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798393872,
-   "id": "c86c3aa7b694ae95",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "c25c09bbe756bd83": {
-   "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlFUYnBsRFRRM1U5SkNVeDJMZlZnUGxvQUJYRUpSSFVxQVB3Y2plenUwVVZPaTI1bDJMSTE0Z0ZnVWhrRlZyMzhvYWhhQ2NydFFxZmtBb2ZjajBtU2sxY05iMmFLZnRZUWZBZmxkM2J4cEhnUWQ3dy1HSTFKTHh5UVdfSE92TXBMTXJWMXhPT3JLM0VLVmhhWi02WWJRaDhYVzR6QW51RWFGOExGQzNZUUFhMkxKV0ZWQVpoUnY0MFZwaXp6Vkt6V2hlM0d1NWZ2MmVnQ2tJUFBIUVJpQkJTYQ?oc=5",
-   "summary": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. The Globe and Mail",
-   "published": 1798389815,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798393872,
-   "id": "c25c09bbe756bd83",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "22ba2314ff7d39e1": {
    "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
@@ -704,23 +506,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "604378a088a5e824": {
-   "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdFMwTGZ5akF1QXUwRThhVThkY2sxdVZrMWd4engtdm1MdWw4TFAtUjJ1bGdFeXNPeml4UFJqeHV4LWc5MElGSUdLR3RhaUtzWUxNdjFKNHg4dGRLUmVsNTVvWXlUWWRSb1JKSGc0U1dibmV2QkJQbjMzYjVzZmNEcFRZbmpfTGhvb0tnU1NjWDRuRHRFX2Fia2lQNVJuNnFZM2s0azFadmJ6LTQtOFpPbmJQM1hrZng3d3ZHcW5ZS0lobG1Od0prZkdacy02djJuX3lTanNvRFZHNzQ?oc=5",
-   "summary": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. The Globe and Mail",
-   "published": 1798389924,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798395067,
-   "id": "604378a088a5e824",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "d5abbd32be28584d": {
    "title": "Three red Bitcoin days in a row: is green due? 211 cases for COINBASE:BTCUSD by viprasol - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ0llbGY2ZGtGdnUwUms4eDhNMnFTbXM2QkZrTW9HVWVBRHNiTEVaczh2WFhDNVpjRnNDVEFRSzhGaGFOd0Y4OHZVZVc4YXVVZmxkSnZfS0tUM2tSUkFRYlB5TWdVYjRuWnpQc3VwNk1tRU1iRUR2QTF0MGdyT3pUS1RzcVE1ajdrdEV2NWFiQmdFZGN6cEEtOGxtVmZvMUYzeF9LNG1hZFg?oc=5",
@@ -777,27 +562,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 38
-  },
-  "4822c4a26e4efbf8": {
-   "title": "Solana Price Reclaims $60. Longs Still Take 70% of Liquidations - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXFxSzNNbUtNWVE5elRqNjNaTDN2TGRzSGVfZVNScFA5bEN2cDNoanBSOFpDVFFHWWYtb1l6VDRyYzBaOEMzTE1pbmx6cnZSZUFqR1RPcG8yb3dtenZodDc4VGRrdlBwVzM4LWR5TlJIbExSN2d1Y0Z0ek80bzRTUmNUcWZRQWF3V3Y0VHVac0R6REtTU3E5TGlvNTdVS2l1YVBOZ3RZMTc2NV81MVZrYThMUndDVjRraXc?oc=5",
-   "summary": "Solana Price Reclaims $60. Longs Still Take 70% of Liquidations TradingView",
-   "published": 1798390185,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798395688,
-   "id": "4822c4a26e4efbf8",
-   "score": -0.782,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "b0ccf90b6e0ea7eb": {
    "title": "Dogecoin price on Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
@@ -918,23 +682,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b095ba1c9062a91f": {
-   "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTTF1d3NaZl9zcXREV2N6ckRmOGRKZzktTnM5cTdnZnk5cHlyN01XT3FZejVpMHlfRXJYQ3FVNDFzeUJ3TEg4dG9YNTZwU1A0allOZmE5aDYxcXBZUUY1OW1HdVRZUnhXWDl3MzVITWt3T09PcTJpTlJ5MXZHenR3eVFQZWctTWs0OUFkRVJhdkxtMHNndk5EMmI0dmZEbkN0eUtfZWtRY1pWNENpMnFiaUlpRjlIY0FSeXBsTnIwY3hKc281bGZuVXNTQXliSmM5cHZOSElCSmlnTlQzNmdF?oc=5",
-   "summary": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner The Globe and Mail",
-   "published": 1798390174,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798396864,
-   "id": "b095ba1c9062a91f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "fad425ca0cb420dc": {
    "title": "Fannie Mae Mortgage Rates Forecast for 2027 - Norada Real Estate Investments",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY3hXamowbmdiTU5zNEpsaUJTVHh1ZmpvVFFTaEVaWm1tTHBzWFgtZjVfeVVKVVk2U3VISmcxV2w1MG1YaEk2UVg0eV9wV3lkYXA0dmhvRHBfOTR0T21FYWZGYWJoVWl3S3VWSWp1MUpXR28ySmw0RmNoYmd0Wkh1NHEzODI?oc=5",
@@ -1047,40 +794,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ee38a716cd2e3e08": {
-   "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdS14bjNBWW9mTTRyQWVBdmlqM3FmUTU0amxnZnZjOVR5SFA2U245N3k3OGlPQkJCSkV0SHhqLXFkdmQ2Vi1EYzhHX0xUYUR3VVF6Skh1WEstN0hiYkJBWk5TalZEb3VHR2xSZGMwUHBzOTdPZlJoRzRXN0ZBajVwLXd6Y280QVpfeDg3WUU2UUNtSkdRYVpQeVlPM3l5Y3dnTFV4UG94T3pUNmtVSkhHLWpuc0VHODA0aTlvc05KdzY5bkpTQU9ialI1WV9Fci11TXZXbU5hbVgwSUxwSW5B?oc=5",
-   "summary": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. The Globe and Mail",
-   "published": 1798389816,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798397463,
-   "id": "ee38a716cd2e3e08",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "ed3f9b2ff5294693": {
-   "title": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street - AOL.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU3JOdHlpaW42ODY3VjlIMUgzNWYxTlAyNnNaSWVkQU5ndlp1a01RdERwcTRBS3dSQUQ2N2o2a3FGSFZjVGZvU3lDV2p1d2d1OTdneHRaYkYzcV9wRzg0ZXdNdmltRlpGanRWWWZEMTV3VFFZSDY2MEtfb3Fua3BzUg?oc=5",
-   "summary": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street AOL.co.uk",
-   "published": 1798390081,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798397463,
-   "id": "ed3f9b2ff5294693",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "7d6759f269e3c192": {
    "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
@@ -2713,23 +2426,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a65d5131c8faad3d": {
-   "title": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street - AOL.ca",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YNjFRdS02aVd5Yk95bk03a0JfWFh5ck1qQ3VZOFhQY0RXRC1ZbWRaVjN0bkJOWXlISkM1dDJjb1cxRC10aEptM3hRa1hCbzBkVmdYNmppeVM5TjdzaHlvQmhPYXc3bUxGcU5pUkVwSFJZYXpaTlVNRWFmQW4?oc=5",
-   "summary": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street AOL.ca",
-   "published": 1798390081,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798406470,
-   "id": "a65d5131c8faad3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "ba8dc207d2d185e9": {
    "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever - The Block",
@@ -5223,25 +4919,6 @@
    "big": false,
    "cluster_size": 56
   },
-  "905256ddabd388b3": {
-   "title": "Solana price on 27 Dec at 11:40 am ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vVlJLc2tURnNadGxYd0dfZC1JQnN1dzdUUmZjTnV2Ym9FNTB5SGhzX0NnajhoMzZoenhpRDhHQUJuNVUxWHhvbFVLZWdnUjVxREtDX0RIcXN1V0Q1TzNrRXNDWV9qbnVVbTdvQXg1N18ySFBk?oc=5",
-   "summary": "Solana price on 27 Dec at 11:40 am ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798389600,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798421490,
-   "id": "905256ddabd388b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 55
-  },
   "f3604289c1b83c7e": {
    "title": "Gambling Regulation Roundup: UK Sponsorship Ban, Colombia VAT and More - Casino News Daily",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQl9NZHhoWkpvWF9sdlVQc25qcEFzV29LNTBhZ0Z6cXo2RVdPRzF5a0twM0w1eDZkb3RZek9JdmU4VEFwXzhUODhnQWtOTGV0M2tPSEdIOUEzc1hHeXg3aURvMVVpNElNeHpFNUZRX0JpbHhNRGxyY0VNczJPblhORl9RdllyaG9Sd3pucjZtbHRBZw?oc=5",
@@ -6887,23 +6564,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "683cc1746fc24929": {
-   "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdURIVEpVT1VJSTZVMFRqX2xIdDJ0MXJHSmU1S2pXSlVEd29oYzY0azRIQ3JCdTBIWEE5Rk9UVnNyRm02UGdFVm1INk9sOERzWE9PbllYSW9GcTlmeU9qX0NNc0RiMHRDY21MR2hkUTliZ1kxUTdpdXVjaUtXdFI2NmJzNW9GVlN1Sl9oR1VlYUwyMzBqZHJQb2h2YmVzVjZEVVQ0UjNPeF9YY3A0RmprWXBYRjlJWVdIYmpSRENrZzJEeElnd3JIOVZYRk1QZjZiZ29RQzRNdmtxcXRaejhN?oc=5",
-   "summary": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner The Globe and Mail",
-   "published": 1798390117,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798428691,
-   "id": "683cc1746fc24929",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "1415be1a335b4c9f": {
    "title": "US-Japan Rate Gap Stuck at 2.75 Points; Yen Breaches 162, Five-Month Low - BigGo Finance",
@@ -10205,23 +9865,6 @@
    "words": [
     "listing"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a57020c858865eaf": {
-   "title": "Bank of Cyprus outage pauses Web Banking after suspicious activity - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xZGtPVEV5UENPVTE0NFJqRG8wMGdMUVI5Tld0UjRMaFZCTUkyUko5Z1dUbXhtdHlWa0RVWEs5Vms2S0Q2dXpSZGRTOFVwQjg4NW5oZkV5SG5TbXVoV0J1cy1oSXRBZzE5N195cA?oc=5",
-   "summary": "Bank of Cyprus outage pauses Web Banking after suspicious activity The Cryptonomist",
-   "published": 1798390218,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798440084,
-   "id": "a57020c858865eaf",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -23455,23 +23098,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8384ef1dea939600": {
-   "title": "Crypto Exchange BingX Announces New Rules for ZEC, HMSTR and MEW - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13WkxXekFuVTJpVms4TjBxazczRHlJb3ZDYlp3Q01HNVJmSFllWTdjLVhMUVdBTHppSUJhbXZubFAwdTUyYU1IbkFLOVB1QTVFWHhUcE13RE5jdjRKeTFzOFFwNmRQeTRwSEFITnhkN21VT01XRU1ub2tn?oc=5",
-   "summary": "Crypto Exchange BingX Announces New Rules for ZEC, HMSTR and MEW Kriptofoni",
-   "published": 1798389731,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798471265,
-   "id": "8384ef1dea939600",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6eeae3c36acebece": {
    "title": "These 2 ETFs Offer Very Different Ways to Play Nvidia in 2027 - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdERudnV3dzFUUVBnbTB5Ql9xQlAxWUprcElDblRTVXJ1ekVxY1ljaVRJOFcxLUltdzBiU1FOSzFoNUhKZnZ5NEk3VUszcDVaS0huNG9aR3Q1OXRYeWt2XzFSSWpFUUdlVm1ncmRfZkFhY1lneHU2T0ZhcVJQTmtQN2pQbkhGTDhvZEM2MW1UZVl4clA5bzhSM3VIbV9nNmljaFIwcHlkMnBZaG9LN0E?oc=5",
@@ -30445,7 +30071,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7b2d7154ad5e9ddb": {
    "title": "Crypto market outlook: Can Bitcoin reclaim $50K by year-end? - Crypto News",
@@ -40020,7 +39646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "c75693f6f58708a1": {
    "title": "XRP price at Dec 29, 2026 at 4am EST Crypto Prediction Market - Robinhood",
@@ -52932,6 +52558,40 @@
    "words": [
     "rise"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "729a36be00a2d175": {
+   "title": "Trade[XYZ] Adds Six Private-Company Bets on Hyperliquid",
+   "link": "https://thedefiant.io/news/defi/trade-xyz-adds-six-private-company-bets-on-hyperliquid",
+   "summary": "The rollout brings the total to 13 markets since Dec. 24. Cognition’s contract hit a morning high about 72% above its first trade.",
+   "published": 1798562934,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798563083,
+   "id": "729a36be00a2d175",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b06ca9aecf1b3b7a": {
+   "title": "Massachusetts Judge Lets All Eight Kalshi Claims Proceed",
+   "link": "https://thedefiant.io/news/regulation/massachusetts-judge-lets-all-eight-kalshi-claims-proceed",
+   "summary": "The Dec. 22 ruling keeps the state’s misleading-marketing allegations in play alongside its unlicensed sports-betting claim. It does not decide liability.",
+   "published": 1798562899,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798563083,
+   "id": "b06ca9aecf1b3b7a",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
