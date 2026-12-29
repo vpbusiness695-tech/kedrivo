@@ -16,15 +16,15 @@
    "risk_usd": 19.86,
    "notional": 1748.66,
    "entry_ts": 1798464088,
-   "checked": 1798513304,
+   "checked": 1798514471,
    "reason": "„Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfe“; sentiment DOGE −0,19 (6 zpráv za 24 h); trend: cena 0,0472 $ pod 50h průměrem 0,0480 $; RSI 14: 43",
    "quality": 86,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.47,
-   "last_price": 0.04751,
+   "unrealized": -14.8,
+   "last_price": 0.0476,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -10777,14 +10777,14 @@
   ],
   [
    1798512084,
-   1954.15
+   1950.82
   ]
  ],
  "next_id": 135,
  "streak_reset": 1798465080,
  "pause_until": 1798551480,
  "equity_last": [
-  1798513304,
-  1954.15
+  1798514471,
+  1950.82
  ]
 }
