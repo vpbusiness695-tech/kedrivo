@@ -1,6 +1,239 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 415,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 48172,
+   "sl": 48528.55080341049,
+   "sl_initial": 48528.55080341049,
+   "tp1": 47637.173794884264,
+   "tp2": 47458.89839317901,
+   "tp": 47458.89839317901,
+   "qty": 0.09099305065936839,
+   "qty_open": 0.09099305065936839,
+   "risk_usd": 38.6,
+   "notional": 4383.32,
+   "entry_ts": 1798551675,
+   "checked": 1798551675,
+   "reason": "„7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Ma“; sentiment BTC −0,01 (119 zpráv za 24 h); trend: cena 48 200 $ pod 50h průměrem 48 668 $; RSI 14: 35",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": "423",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -3.07,
+   "last_price": 48172,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT",
+   "fees": 2.191659,
+   "slippage": 0.876663,
+   "funding": 0.0,
+   "funding_ts": 1798551675,
+   "trailing": false,
+   "atr": 237.70053560699498,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+  },
+  {
+   "id": 416,
+   "coin": "ADA",
+   "direction": "short",
+   "entry": 0.122821,
+   "sl": 0.1239203881259348,
+   "sl_initial": 0.1239203881259348,
+   "tp1": 0.12117191781109782,
+   "tp2": 0.12062222374813042,
+   "tp": 0.12062222374813042,
+   "qty": 30345.715444975696,
+   "qty_open": 30345.715444975696,
+   "risk_usd": 38.6,
+   "notional": 3727.09,
+   "entry_ts": 1798551675,
+   "checked": 1798551675,
+   "reason": "„Litecoin Price Tests $40.19 as Bearish Daily Trend Holds - The Cryptonomist“; sentiment ADA −0,29 (8 zpráv za 24 h); trend: cena 0,1227 $ pod 50h průměrem 0,1232 $; RSI 14: 40",
+   "quality": 73,
+   "trend_ok": true,
+   "suggestion_id": "424",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.61,
+   "last_price": 0.122821,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Litecoin Price Tests $40.19 as Bearish Daily Trend Holds - The Cryptonomist",
+   "fees": 1.863546,
+   "slippage": 0.745418,
+   "funding": 0.0,
+   "funding_ts": 1798551675,
+   "trailing": false,
+   "atr": 0.0007329254172898607,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+  },
+  {
+   "id": 417,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1546.64,
+   "sl": 1558.923100591825,
+   "sl_initial": 1558.923100591825,
+   "tp1": 1528.2153491122626,
+   "tp2": 1522.07379881635,
+   "tp": 1522.07379881635,
+   "qty": 2.6701953369194515,
+   "qty_open": 2.6701953369194515,
+   "risk_usd": 38.6,
+   "notional": 4129.83,
+   "entry_ts": 1798551675,
+   "checked": 1798551675,
+   "reason": "„Bitcoin to $190K, Ethereum to $8,200 and XRP to $15.61? Analyst Who Warned of Crash Maps N“; sentiment ETH +0,19 (45 zpráv za 24 h); trend: cena 1 546 $ pod 50h průměrem 1 557 $; RSI 14: 35",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": "425",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.89,
+   "last_price": 1546.64,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum Price Is Back Within $50 of Where a $327 Crash Began - TradingView",
+   "fees": 2.064915,
+   "slippage": 0.825966,
+   "funding": 0.0,
+   "funding_ts": 1798551675,
+   "trailing": false,
+   "atr": 8.188733727883339,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+  },
+  {
+   "id": 418,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.57,
+   "sl": 5.616369314629104,
+   "sl_initial": 5.616369314629104,
+   "tp1": 5.500446028056345,
+   "tp2": 5.477261370741793,
+   "tp": 5.477261370741793,
+   "qty": 356.1177266704786,
+   "qty_open": 356.1177266704786,
+   "risk_usd": 19.3,
+   "notional": 1983.58,
+   "entry_ts": 1798551675,
+   "checked": 1798551675,
+   "reason": "„Avalanche (AVAX) Price Prediction: $5.62 price action tests support as ETF outflows and we“; sentiment AVAX −0,77 (2 zpráv za 24 h); trend: cena 5,570 $ pod 50h průměrem 5,589 $; RSI 14: 42",
+   "quality": 67,
+   "trend_ok": true,
+   "suggestion_id": "426",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.39,
+   "last_price": 5.57,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Avalanche (AVAX) Price Prediction: $5.62 price action tests support as ETF outflows and weak taker flow offset a modest bounce - blockchain.news",
+   "fees": 0.991788,
+   "slippage": 0.396715,
+   "funding": 0.0,
+   "funding_ts": 1798551675,
+   "trailing": false,
+   "atr": 0.03091287641940236,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -2.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -29015,11 +29248,11 @@
    -223.11
   ]
  ],
- "next_id": 415,
+ "next_id": 419,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798554073,
+  1798554687,
   -223.11
  ]
 }

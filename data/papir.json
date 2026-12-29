@@ -2,62 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 135,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 48172,
-   "sl": 48528.55080341049,
-   "sl_initial": 48528.55080341049,
-   "tp1": 47637.173794884264,
-   "tp2": 47458.89839317901,
-   "tp": 47458.89839317901,
-   "qty": 0.09174215284053427,
-   "qty_open": 0.09174215284053427,
-   "risk_usd": 38.92,
-   "notional": 4419.4,
-   "entry_ts": 1798551675,
-   "checked": 1798554073,
-   "reason": "„XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT“; sentiment BTC +0,00 (116 zpráv za 24 h); trend: cena 48 172 $ pod 50h průměrem 48 670 $; RSI 14: 33",
-   "quality": 70,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -10.25,
-   "last_price": 48250.0,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT",
-   "fees": 2.209701,
-   "slippage": 0.883881,
-   "funding": 0.0,
-   "funding_ts": 1798551675,
-   "trailing": false,
-   "atr": 237.70053560699498,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "base_risk_usd": 38.92
-  },
-  {
    "id": 136,
    "coin": "ADA",
    "direction": "short",
@@ -72,15 +16,15 @@
    "risk_usd": 14.69,
    "notional": 1418.72,
    "entry_ts": 1798551675,
-   "checked": 1798554073,
+   "checked": 1798554687,
    "reason": "„Litecoin Price Tests $40.19 as Bearish Daily Trend Holds - The Cryptonomist“; sentiment ADA −0,29 (8 zpráv za 24 h); trend: cena 0,1228 $ pod 50h průměrem 0,1232 $; RSI 14: 41",
    "quality": 70,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.4,
-   "last_price": 0.1227,
+   "unrealized": -9.99,
+   "last_price": 0.1236,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -8374,6 +8318,68 @@
    "gross_pnl": -17.4,
    "pnl": -19.58,
    "r": -0.99
+  },
+  {
+   "id": 135,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 48172,
+   "sl": 48528.55080341049,
+   "sl_initial": 48528.55080341049,
+   "tp1": 47637.173794884264,
+   "tp2": 47458.89839317901,
+   "tp": 47458.89839317901,
+   "qty": 0.09174215284053427,
+   "qty_open": 0.0,
+   "risk_usd": 38.92,
+   "notional": 4419.4,
+   "entry_ts": 1798551675,
+   "checked": 1798554073,
+   "reason": "„XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT“; sentiment BTC +0,00 (116 zpráv za 24 h); trend: cena 48 172 $ pod 50h průměrem 48 670 $; RSI 14: 33",
+   "quality": 70,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 48250.0,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT",
+   "fees": 4.435758,
+   "slippage": 1.774304,
+   "funding": 0.0,
+   "funding_ts": 1798551675,
+   "trailing": false,
+   "atr": 237.70053560699498,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": true,
+     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
+    }
+   },
+   "base_risk_usd": 38.92,
+   "exit": 48528.55080341049,
+   "exit_ts": 1798554687,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -32.71,
+   "pnl": -38.92,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -10935,14 +10941,14 @@
   ],
   [
    1798551675,
-   1936.19
+   1897.13
   ]
  ],
  "next_id": 137,
- "streak_reset": 1798465080,
- "pause_until": 1798551480,
+ "streak_reset": 1798554687,
+ "pause_until": 1798641087,
  "equity_last": [
-  1798554073,
-  1936.19
+  1798554687,
+  1897.13
  ]
 }
