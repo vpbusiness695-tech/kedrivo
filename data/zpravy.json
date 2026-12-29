@@ -21,25 +21,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "6f088dd92296da29": {
-   "title": "How 3.4 Seconds Could Cut Annual Dogecoin Supply Growth by 280 Million DOGE",
-   "link": "https://bitcoinist.com/dogecoin-supply-annual-issuance-block-time/",
-   "summary": "A fixed reward makes the supply math look easy. A year of real block times puts miners on pace for about 4.98 billion new DOGE.",
-   "published": 1798400376,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798401069,
-   "id": "6f088dd92296da29",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "aa282dcd7763bc02": {
    "title": "XRP Ledger RLUSD Payments Rise 159% as Weekly Value Declines - www.tokenpost.com",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05UXB5SjVCUGd6QXJtM3pGWWVxSkktQ3BmNlBublo2bnhYMEZyYXZsaGU2UTZycDlzQXZuQk9yZ1RMcmQ0WW9vRTdldmU3MTJoMlhHM0x1MmFoZw?oc=5",
@@ -316,25 +297,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "138d6c17f2f77011": {
-   "title": "How 3.4 Seconds Could Cut Annual Dogecoin Supply Growth by 280 Million DOGE | Bitcoinist.com - Bitcoinist.com",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ibEI4R2U4M2pOSU02LVpycWxmUU9CY2NQNTFYZGs4TDFnUnM0X3A1VkQ5RjN5SGNpRnU5Qk13ZEEyNV9iYUVDNzVSU2VQV292eEt4RXViNngza3RybTlGS1hQOEE2cWF4dkxDM0hfUDVQNkN10gF6QVVfeXFMUG1CTEtTMXJrSEVpcDIyUDhCREp2bTJjSFZaS0h1WVZSeWZQMzZTcHFBX2ZrVnRRRmFDcUVFZEZoVDZ3b3NLaWlRcXpyUGw5NGJZdk1VT3Zfd0RqTXZwVG5haWxsWVF2TjB3SDJjWFdDM0NxN0lxVUpZRGc?oc=5",
-   "summary": "How 3.4 Seconds Could Cut Annual Dogecoin Supply Growth by 280 Million DOGE | Bitcoinist.com Bitcoinist.com",
-   "published": 1798400376,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798404043,
-   "id": "138d6c17f2f77011",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "5be65886862b8d2e": {
    "title": "Netflix vs. Coca-Cola Stock: Which Can Better Withstand Fed Rate Hikes? - Coinpaper",
@@ -28762,7 +28724,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "da49cb91e8cca2df": {
    "title": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -29971,7 +29933,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "675494e5ed1a2f75": {
    "title": "Prediction: Could Chainlink Reach $20 Before Hedera Reclaims 15 Cents? - 24/7 Wall St.",
@@ -30550,7 +30512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "a3b6f984c81bb7e7": {
    "title": "Cardano price on 26 Dec at 11:30 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -31126,7 +31088,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "631b395948e5ecd9": {
    "title": "Litecoin price Today at 7:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -31145,7 +31107,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "219e038a8f050e6d": {
    "title": "Ethereum L2 HPP to shut down its mainnet and move to Base - Cryptonews.net",
@@ -31166,7 +31128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "e587acf2160df771": {
    "title": "Ethereum's AI Threat: Developers Are Speeding Up 2027 Security Upgrades - TradingView",
@@ -31516,7 +31478,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "7cf4ee53f0b3c8cc": {
    "title": "BitTorrent Price Today: Live BTT Price in USD and EUR - CryptoTicker.io",
@@ -33036,7 +32998,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "80a6158e1f457c96": {
    "title": "Gold inches higher as investors await Fed minutes for rate clues - The Economic Times",
@@ -33524,7 +33486,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "c3807223f64df470": {
    "title": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks - Latin Times",
@@ -33634,7 +33596,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "83fd339289307970": {
    "title": "Hoskinson Describes Layoffs and Reduced Cardano Role in Year-End Message - TOKENPOST",
@@ -34460,7 +34422,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "570dd6106febd791": {
    "title": "Altcoin spot ETFs: ZEC alone draws inflows as others hold steady - TOKENPOST",
@@ -35507,7 +35469,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "3045612b7684f473": {
    "title": "Azerbaijan Crypto Law Bans Bitcoin (BTC) Payments After Final Vote - Cryptonews.net",
@@ -35659,7 +35621,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "1b4b5ad543bcc7b4": {
    "title": "eCash Urges Users to Move Funds After Cashtab Breach",
@@ -36512,7 +36474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "6a2297aad858a6b4": {
    "title": "Putin Signs Russia Crypto Mining Law With Up to 5 Years in Prison - CoinGabbar",
@@ -36623,7 +36585,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "3239459e87887823": {
    "title": "BNB Price Prediction: Jenner hardfork, neutral funding, and a $462.30 spot price keep traders focused on confirmation - Blockchain News",
@@ -37745,7 +37707,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "510be52206f98d6e": {
    "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -37764,7 +37726,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "1b4c324538217578": {
    "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027 - The Motley Fool",
@@ -38999,7 +38961,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "b5d8daf821d2a145": {
    "title": "Coinbase Attack Investigation Reveals Hacker Also Probed Kraken and KuCoin - Kriptofoni",
@@ -39164,7 +39126,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "4bf28e2fe68bc221": {
    "title": "TRON (TRX) Token Burns Fall Behind Issuance as Supply Increases by 9.8 Million in One Week - Kriptofoni",
@@ -44419,7 +44381,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f335e32ebac86f8f": {
    "title": "Artemis Crypto Shutdown: Token Terminal Takes Over Services - CoinGabbar",
@@ -44472,7 +44434,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "33e74620a6ff0bca": {
    "title": "Putin Signs Law: Illegal Crypto Mining in Russia Punishable by Up to 5 Years in Prison - Koin Bülteni",
@@ -46240,7 +46202,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "11fcc4fba74ee780": {
    "title": "How to Check the Live AVAX Price Chart and Buy AVAX Safely - OneBullEx",
@@ -46613,7 +46575,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "b766b741e6e45538": {
    "title": "XRP price at Dec 29, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -47203,7 +47165,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "db39c1a21933346c": {
    "title": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - Nasdaq",
@@ -47380,7 +47342,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "778cea940d37fa03": {
    "title": "Musk pushes back on report of special treatment from Nvidia - Yahoo! Finance Canada",
@@ -47503,7 +47465,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "6567948534623485": {
    "title": "Pundit Predicts XRP Repricing Ahead of This January 4 FedNow Update: Guest Post by Times Tabloid - CoinMarketCap",
@@ -47541,7 +47503,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "4aaa35613587915b": {
    "title": "Convert 50 USD (United States Dollar) to LTC (Litecoin) - Bybit",
@@ -47917,7 +47879,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "9429dd6ac80e13c7": {
    "title": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story - TradingView",
@@ -48430,7 +48392,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "62d22e7e746a0a46": {
    "title": "South Korea opens blockchain to banks as crypto firms face money laundering fines - Cryptopolitan",
@@ -48498,7 +48460,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6ba6e23da1e9aec3": {
    "title": "Parliamentary panel says India not prepared for full-scale crypto regulations - FlipItMoney",
@@ -49362,7 +49324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "13eb83854b81e169": {
    "title": "Ripple Price Today, Historical Data & Market Cap - Bleap",
@@ -49400,7 +49362,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "e0de163196ac5158": {
    "title": "The Last Time Nvidia Stock Was the Magnificent Seven's Worst, It Gained 76% the Next Year - 24/7 Wall St.",
@@ -49737,7 +49699,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "039b644916a8e6fd": {
    "title": "Fed Rate Hikes in 2027: What They Could Mean for Crypto and Bitcoin - CoinGabbar",
@@ -50428,7 +50390,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "8f325d85ccbe5500": {
    "title": "India's Lawmakers Say the Country Isn't Ready to Fully Regulate Crypto - Startup Fortune",
@@ -50496,7 +50458,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "cbaa8decbcc372ce": {
    "title": "The Last Time Nvidia Stock Was the Magnificent Seven’s Worst, It Gained 76% the Next Year - Yahoo Finance",
@@ -51022,7 +50984,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "f5fde3291e53b514": {
    "title": "Chainlink Price Prediction: Can $85 Billion in CCIP Value Support LINK? - index.vn",
@@ -51323,7 +51285,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "310a2211c70b0bb3": {
    "title": "Why a Rare January Fed Rate Hike Seems Likely - Barron's",
@@ -52515,7 +52477,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "0ccea9439b760b73": {
    "title": "India not ready to regulate cryptocurrencies, lawmakers’ panel says - 104.1 WIKY",
@@ -53240,7 +53202,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 31
+   "cluster_size": 30
   },
   "7f3a7be09ca1160b": {
    "title": "Chainlink price on 28 Dec at 7:15 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -54002,7 +53964,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "31f013e4ae108978": {
    "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027 - The Motley Fool",
@@ -54688,7 +54650,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c42a63641e81c023": {
    "title": "One French bank breach accounts for 92% of $254 million in tracked bank thefts",
@@ -54885,7 +54847,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e14ced3eb59c24a1": {
    "title": "What Is UGR Crypto? Gold-Revaluation Pitch Draws Warning - Bitcoin Foundation",
@@ -54948,7 +54910,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8d277eb68193b96a": {
    "title": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy? - Yahoo Finance",
@@ -55027,7 +54989,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ae01bcd29ec81424": {
    "title": "Why Bitcoin Missed the AI Rally in 2026 But Kept the Pain - Coinpedia",
@@ -55164,6 +55126,259 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "7b847f3c06148df7": {
+   "title": "CEX.IO Halts Withdrawals After Detecting Unusual Activity",
+   "link": "https://thedefiant.io/news/cefi/cex-io-halts-withdrawals-after-detecting-unusual-activity",
+   "summary": "The crypto exchange says deposits will remain pending until processing resumes. Its status page still lists account logins and trading as operational.",
+   "published": 1798572852,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798573273,
+   "id": "7b847f3c06148df7",
+   "score": -0.501,
+   "words": [
+    "halts",
+    "lists"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "117ded9b96694791": {
+   "title": "Bitcoin Price Prediction: Rally Hits Exhaustion Phase as BTC Rejects Move Above $50K - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLXIwMk9TWHJCaHFYVmdiRkRKUnFIUUJpQ2tWbWVwLWJfSk43SWZhN1JUMUpBdWw5R2Z4VjE4MFVwQ1MyZFdZSnRvUDFuQ3d6RG5YcmhnVFVlZGk0VVhGa1FacVVSRjVSNUdoUEwwMTRuUThSaElGV1h5bnQ1SENUNVZjQWdvc0U2MjJpbXBXUEVIV2liQ2xZVFo1cmlIbWF3R0xWU01XWDc3TzhXTXJFajU0OGhGcFE0dWdfanEtZFN3LXVJc0xKc0xtaGpYQQ?oc=5",
+   "summary": "Bitcoin Price Prediction: Rally Hits Exhaustion Phase as BTC Rejects Move Above $50K FXEmpire",
+   "published": 1798573223,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798573273,
+   "id": "117ded9b96694791",
+   "score": 0.149,
+   "words": [
+    "rally",
+    "rejects"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb952f36a5e3243d": {
+   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaDNoa0RfVzFyUnZUdS1Pb0lzNXpuWGptNmNiUmw3dDlBeXFyWDd1QWlpWjBxVlBlYlg1LVhPOGZHNHdBbzFZTWI5d3RtRGJUZldITU9pd3g4dXhtdjJNWnBodVdVN1pySm1rUHdvdXY4ckRFbDhLcE9MRFFEcTVEQk5jSV8ydUhRUWNpZ1E5MVpIVFplekhkaUdn?oc=5",
+   "summary": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State Yahoo Finance",
+   "published": 1798571763,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798573273,
+   "id": "cb952f36a5e3243d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f6f0ed1f2339b480": {
+   "title": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU29WcTBGNE9mTHBPeVlITjlPY3oxMEh0UEVLR0xzMnI4SjB0ZkZKc3RDM0gzSzBGaGtyZW1BSFlJUU1NcFNvMTdhc2thbnhTWXBoWFBxYVM1OVVDOXAxNy1zME5rMUEyZC1qSzlwNkFuVnJtc0pnRW9nVnEwRWl5c1RxVlNwVVVoVnF1ZUZMUTVmaUNSaE0yc2dTc3VfckcyY2lhZGp2UkdkVldQc3gyeTgtcHkxbmUwWVlrWktEbGVrbDNsLXFR?oc=5",
+   "summary": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin 24/7 Wall St.",
+   "published": 1798572720,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798573273,
+   "id": "f6f0ed1f2339b480",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67328b1a7221bf09": {
+   "title": "Ethereum has just 8 days before it pauses a key penalty - roundtable.io",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNWhWWXl3WkUyWkdlc1FkRVRhTkY3NTVmQXNLanhjcG5lRDZnakpxc1cwSnhRV0VVUlowSmhQLUVQVjlCa2w5WWswazFuTnNvN2pGRWhBaVBVNDFZS2p4VGJ1VlRBbkZFdFpjU05qNnBtRFQ1UEV5OFVDa0VqVUZqQ3lBa1cxSmR0M0E?oc=5",
+   "summary": "Ethereum has just 8 days before it pauses a key penalty roundtable.io",
+   "published": 1798572812,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798573273,
+   "id": "67328b1a7221bf09",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2d4ecae0d9351285": {
+   "title": "Starknet to leave Ethereum settlement and court other layer-2 networks - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kT19lSFBuMVlwWDlpVHJNVzhQVkRrVWdNVGZpS3RKdkhSdDFjdVJId1JKMGxvdGJ2VEI0dlhDdEpQQVU3cHI4VC1lLWh5Y2ZuVWE2MmFIaFF6Y0hyMUo0UDl3Qi01N0lTV294ZXp1aU9oYjhYRXNncklXODI?oc=5",
+   "summary": "Starknet to leave Ethereum settlement and court other layer-2 networks Cryptopolitan",
+   "published": 1798558500,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798573273,
+   "id": "2d4ecae0d9351285",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc9ec04d2e96f3db": {
+   "title": "Why Is Solana Price Up Today? SOL Reclaims $60 as Stablecoin Loans Hit $21.87B - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbnhucDdqLVRvM1Z3OFNPSEdSdU9jY2lwU2twNWhMMVM2d1lqTkRhZXp2T2RPc1RTdU5sQmZrdERRdmxUNFRpc3o0V0hWMzJSaVgtaDcxT1ZYdDdtZ3ZjRnZGUE0tV21YRlAtWUViS05VbWM2S2VBZnk0U00zMUwwU2MyWGVNUEtFNF9WbTI4NVI0UDQ4SkV4d0N2dHZPdGg3a2RqdGtUcXU0X0J2aG1ZMmlR?oc=5",
+   "summary": "Why Is Solana Price Up Today? SOL Reclaims $60 as Stablecoin Loans Hit $21.87B CryptoRank",
+   "published": 1798564582,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798573273,
+   "id": "bc9ec04d2e96f3db",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1924978a9db9145": {
+   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeFBFV3ZFa050Zm05VHl3ZEtCYkxmSWE0d044RTBaNHl0YXVJR09vR2VtVWdYZ1N4NFBZd3hIN1B5c3pqVF9rYTlQeEpXaU9heGNrVDkwXy1MYzlnTFl5YTBDelhIcFVHYzB0eFM2NkpyN2Z4TTdLSm5lb1RlZml2VzNpc1JvQUlQZTRHRlVJRHBlUmkzOG4zQlF1eEtGejVZSHlUdQ?oc=5",
+   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
+   "published": 1798563780,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798573273,
+   "id": "c1924978a9db9145",
+   "score": 0.291,
+   "words": [
+    "crash",
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "382e438f4ec8bd5c": {
+   "title": "Finance panel seeks crypto taxonomy, warns against sweeping regulation - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR2RpaTk1Q1NXeVV0cFEybE9EaTlNMThUMnlsdlBSbjlFb1BqQXVDckVfa2FwcURaVmhEWXAyeXVNWTlHN3Utems4dUpWRE9BUDhYUXVzYjM1VXQ0M0dnRFBkZzlHUmctT1VjVWF1RW4tQzQ1cGRvVHd4MUltUy1JSjIxWmtnU3lqcC16Wm55M3dhUGdMaVBaMEdNUy1NbkVQUDJNZGw2TmI0dEU1RHNmS2xHWXpRYU1wa3NibDZMYTc2NGJxVEVUTTZ0YmpmSWJHUGNfSWM4ZHdWa0U10gHiAUFVX3lxTE5vQ2RIWEVFQWRfNTBZWXdjNFU1Q0F4S1VDNVVPUERhSWdqYXp0dHBkUTNfZmtMaVBoSXdnZXFobmlLcFdjM3E3UU42MmJpcUdHRUNyd1BIeUpyWlpra2RneGplUWtJYnZLLXFtNmNuUnhVZmNhYTN2dlJOVUdBTHJEZk51S1ZhSENNU09vc2RzR2EwSTBBVGlna0Y4aDNZLXlNaG0wVE5tVkp4cUJHdXE0QXFXMWRaZGdwVjZadkp6VUdVV2pJbWFvOEUzX0lqQ0U0ZWNXT3l0aVlPNGZUU0tPdkE?oc=5",
+   "summary": "Finance panel seeks crypto taxonomy, warns against sweeping regulation The Economic Times",
+   "published": 1798572414,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798573273,
+   "id": "382e438f4ec8bd5c",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "01e2434550d0a481": {
+   "title": "India shuts door on crypto framework as finance ministry and lawmakers align - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kRmpSOERQQTI2RDF5QTZmQnpVanB6OFJlWUNzS3BEbVN4b0pEUnBzUk1mb3JjZVdKTW5IWmtZRVpVb1ZadXRXWlRyc2JmRDJpbWlUcW13ZkVXVXI5R3QxREoySmFWdDdxeUVJam1BalU0SG5LTUE?oc=5",
+   "summary": "India shuts door on crypto framework as finance ministry and lawmakers align Cryptopolitan",
+   "published": 1798572645,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798573273,
+   "id": "01e2434550d0a481",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "147a9b431ac9848e": {
+   "title": "Crypto platforms must obtain permanent ID to report transactions to I-T Department - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ0p1ZE1BVmlBUEh3Zk5MaVJUYkIzZ0F0Ql9Pb0UzemktSzBGeUZleUN3M0U5UExVVFNsT1JpbjVVdlFaZXJ1VWVDQVBSWXBuTVFhNTVXTWlhOTZ1YlJQamRycUF1M19PWVVPQlp1bV9XMFRtZW51M0dtd3V1TVVkRVZYNXZlVW9ES0d4MGQ3SDZPMDE4OGJKekdIQTFwV2lVRlBtazJ5eU5IZW0yVGpMTzlzMDJzRW56SWVpYU1CMmwzVVZkYnVVUEhLMnRVdTAzYzNiZnJaMmMwUXZ2ejY2WUpTbWd4NS1EcGlPZGxB0gHzAUFVX3lxTE5YdmlQRlJkZlVKRkJxQjdaOENIOVRXblFrTHUxaXVkVnozMVFxV1dhNGRwaFg1eWppa1c4Z2MxTExMczZobkFteTM4d2dyRXJCbVNiVjJfQTBEczE2dGhhbFdBRmRRTFN2ZmNyR1UycVVCRVdZVGdYa3Btb0NWWHhIb2szNndfc3BpY1ZoYThDeGVCV0ZaVGF0NjFuWVZhRlVLd040SEd0WTNuVy1LdnRaV2ItOElZaFphQ3dGblJxMUJFRTR2ZF9keGZobjI4TGhHUVc3dHBWQ2Q5dzZhTjQ2enBOLTFPVVVib3lRY1hpYjVhZw?oc=5",
+   "summary": "Crypto platforms must obtain permanent ID to report transactions to I-T Department The Economic Times",
+   "published": 1798572583,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798573273,
+   "id": "147a9b431ac9848e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8d0ee72481e1ae7": {
+   "title": "India not ready to regulate cryptocurrencies, lawmakers' panel says - CNA",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcHQ1RGgwMEt1RW1yOWhzV1N3ZUxuMEhaOVVQa3FJNmpzYjlkUmM1ZGZCZ2xNbTZYem9xczB1VlNITGFyeFNlb0pia3V1YS1BdHpwV3Zad1p6UzN4dTJMTXpIblJXR01WSm53Qy1SYk1jZmU3S0ZCa0x0MkJkR1RNMVZYTEt6aUE1ZkFPR21fZjR3bWZNbzY0ajBIWm9VWlNiYk5Xa0R6UjZ3a0pLekUxOQ?oc=5",
+   "summary": "India not ready to regulate cryptocurrencies, lawmakers' panel says CNA",
+   "published": 1798555269,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798573273,
+   "id": "d8d0ee72481e1ae7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "c31ff25a7fce9c0b": {
+   "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemxQVE1mdEUzUVVuMnFqQk1GdnN2dGNhOVpMNDVXdHlTdUxkY3gxcmpLQjhIRjNCTXJEdzNSTFRHbC0yd1htTlVZVW83YVVWWmVoQ0JuU1U3Smp6UXFiN0JqaFBjMHlGSUVCaW1ySHFzemQ0THM5ZnB2Y190aU1HRA?oc=5",
+   "summary": "Fed Minutes Will Offer Clues on Possible January Rate Hike Barron's",
+   "published": 1798572840,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798573273,
+   "id": "c31ff25a7fce9c0b",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
