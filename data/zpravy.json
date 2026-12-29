@@ -95,25 +95,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "8ad9df3ffe793cad": {
-   "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 - The Business Times",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
-   "summary": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 The Business Times",
-   "published": 1798361880,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798362686,
-   "id": "8ad9df3ffe793cad",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "9dbeeabf08767376": {
    "title": "Bitcoin lost 2026 to a bowl of rice - www.thestreet.com",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa3JlUXBjem51ekFObW1YZ2lBbWNsRjl6aU9FSkpSOEQ3M2s4TUZyM25ISW8zaTU5MU9INEl0REc2enNqcmRWQUp5THpOdFBUTGFmTVBlZTdRanhVSGI1ck1BY0pqNVVqUG5abEJpTm40TnJtUEVwTzVJemp1MnM1Qmpn?oc=5",
@@ -130,26 +111,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ccaa184baa05cd0a": {
-   "title": "Wallets drained across nine chains in overnight sweep as traced losses pass $1.43m - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5mZmZEby15elZJTVk0R3J1LU00elk2V05xVlBkVGYtU2JIenE2QjBNWTJENlU5M2Juclo4?oc=5",
-   "summary": "Wallets drained across nine chains in overnight sweep as traced losses pass $1.43m Howl.link",
-   "published": 1798361864,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798363288,
-   "id": "ccaa184baa05cd0a",
-   "score": -0.975,
-   "words": [
-    "drained",
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -700,25 +661,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "9c028439069e92c9": {
-   "title": "'Exactly What Satoshi Designed': Scaramucci Explains Bitcoin's Built-In Shock Absorber - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeDlNWjZYWGtNano5bUMzMnZoWW5XUGNRVUJsOUhSdXRsSEdhNm1oMkZ3eGtYaXczMmlvQlBSdkczRGthLVBrRVlzOHJGTTREa2pxdldfdUZudUt6dUwydUZVZmxta3U4WGZ5T3BKSWt4aThaZzBtLW0zX2JGb1hKelFGOGZIVUxQZ1R5Q3UxdFE3S2QwWXItTDJXakl5Z19HOTFtR2lMUVdlX2xtVWlQb2pqa3VmTms1dTBPSHBvbkZBZnJxNHdfNVFkaXpYekZnRGJ3WUx3Smk?oc=5",
-   "summary": "'Exactly What Satoshi Designed': Scaramucci Explains Bitcoin's Built-In Shock Absorber TradingView",
-   "published": 1798361719,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798366873,
-   "id": "9c028439069e92c9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2632efbed756f38b": {
    "title": "STABLECOINS | Over 1/3 of Solana's Stablecoin Supply in 2026 Sits Outside USDC and USDT, Up From Just 4% a Year Ago - BitKE",
@@ -3627,23 +3569,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3b21657223526d14": {
-   "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmVJQmFWSDBzc29Fb2ZLSEdzejNmNkRPbHNrMmpWRFRTVUFiSXRuYmFSN19nMHQ5UXRCSnpTTzkxNVBvTlhheGJjYS16N282ak9lWXNOdi1ZZE5hUW8yNUhsUXBtcEJjeENWWi1nZXdNWUZVSDBoamY5NFdpMXJwVjI3YWRVZzh4RW1vaXZyUVFoeS16eXdzbjBNUFotMnM?oc=5",
-   "summary": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. Yahoo Finance",
-   "published": 1798361822,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798377669,
-   "id": "3b21657223526d14",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
-  },
   "c570ce88372ace41": {
    "title": "Nvidia stock price prediction: China, Donald Trump hold key for Jensen Huang-led company - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT3FKdFZBaGJVODZfakY3aXpiVGgwR0hhX3hYa3JUaHlNRjZ5OGk5RDY0ZG5LU0pXYVZhdjVlY2lEYWtMRlFZZllvVkNPa2puSllXTlBnQUk0M1VlMHQ4R3lOb3pIc0JqREtLWnVEWGVZb0JRVTloa2hJV2FhcVRpNThhY2REdWlab0FBMDhPa1hvQ1J3Vk9XdjVHSTJOWk9zN2dBWnBValBHQS1Jd2hTc1kzWTlhM1BGbzBxN203dTFvcnpzQ2l3VldpZUV3QS1WS1RyUVJORU92NUxYbFM5VGNiaWtTV2FJbWRR0gHwAUFVX3lxTFBsVmRZNmpRaldVYkVna2s5X2FRZ2FiMUx6QlVFSGk0VlZWOTFvNTdZYlVsOU5kbklsbnBPbDVoa3VHUm5FTUNLUGMyN1dCQ1JOWTdhV0FvaFBZNGczM0x1XzhyemZhaVI1MVpUMmhsRF9SbHhEZmdOY1g4VXE1c29yTVVJY0VqOElOWmJXbXdJczdKM011SXVvNEFWbmx0dndXcGdjbTl1Zm5oWmJMSHRfQUNMOGlKOUxoVnRwTExzY1duZ0x3SzBqWUFRVmdzeEZDc1hSM211Ny1Wb1dBa1NQLTlzZl9XX3g4S2VlMERTVw?oc=5",
@@ -4013,23 +3938,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6caf5b7f780a0798": {
-   "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - AOL.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaDQ0U2ZIenNsM2ZaTzF3b1dLUm91RjNsbGZ6QkFCRGh6clJaRDh5M2FaVVprczdWd3BxYkJvbFBuX3IxaHJ2bGtFM1FzbnNiNG5aSlpqXy0tcjdRZ2xlZmdBdjVoRmRCY0hYeTFpVWpZTTZNVXFIeDYxZUdBUjZ0M3BPWHowdw?oc=5",
-   "summary": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. AOL.co.uk",
-   "published": 1798361822,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798379469,
-   "id": "6caf5b7f780a0798",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "0ccd9acfe54bdb99": {
    "title": "Market Currents: Truce Be Told - TipRanks",
@@ -4807,23 +4715,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8b5171aac2a70545": {
-   "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3FvUlU0dHp1M1dwRm1sR2xQRTVQTi1fUm92NGxyNTg4MGpnYWx0c25aVGtOSTZrZV9uMVlkeXg4S01WTFhWNV9XTlgxV3dhSDY3V1R5MDJmUk9CT3Y2bVF5dUVvZElTT2M2bm9PdDJuVnUyam1IOVktTEZKeWVOZ1lBYkZiR2NlbENhNGRWN0s0aG93TUFTcU9DVkR6UDlwenp3UnFiYmxLamc?oc=5",
-   "summary": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. Nasdaq",
-   "published": 1798361820,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798383066,
-   "id": "8b5171aac2a70545",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "d6d261933189fbc5": {
    "title": "Wall Street Says Nvidia Will Be Worth $5.1 Trillion by the End of 2027. Here’s Why That Prediction Could Be Too Low. - Yahoo Finance",
@@ -6647,25 +6538,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c1373663f0f7fe2d": {
-   "title": "Ripple XRP Patent: What Does the New Filing Actually Cover? - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpYy1rdTZ5Q21nLWsxSGFYMlowREQ4akltQjJ6ZnhnMFR4cmZHU2NXTk5JcldNNW5LU01r?oc=5",
-   "summary": "Ripple XRP Patent: What Does the New Filing Actually Cover? Howl.link",
-   "published": 1798361626,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798390266,
-   "id": "c1373663f0f7fe2d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5f6b1f08e59a8106": {
    "title": "Euro - Litecoin (EUR - LTC) price chart - Business Insider",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16TnVNV01PZmZnWDM4emwyZXlhMXV3UFRzb3ZnM0pxbkp5eDc5Vkc3cVdXWGhpSUVTR1owQ3JaemlVM1NIUlJDNVk1V3VRNEJQTjI4M0lJd3I2T0RBN2psc3JDdkw?oc=5",
@@ -8170,23 +8042,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "372c677c3931e7ce": {
-   "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - AOL.ca",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeGFEb3M1OTVTMk5XeExLWk1zM3ZmN3VBa3ZtcjU4YnU0RWtRQnFDaW44eVdQRXZwSVY2Y3BMc0hXLVBvQlZvbEVLUXVlZ2tDaV9kR29JeW8wTWxPNnlJRFV6TkI5dXFycWRKaFN3TWhrdEl5dXpzM2lEdjZDRDgwOF9n?oc=5",
-   "summary": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. AOL.ca",
-   "published": 1798361822,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798396864,
-   "id": "372c677c3931e7ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "fad425ca0cb420dc": {
    "title": "Fannie Mae Mortgage Rates Forecast for 2027 - Norada Real Estate Investments",
@@ -22435,7 +22290,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "d3ded6edc744e6ee": {
    "title": "Bitcoin price falls below $48K: key events to watch before 2027 - Crypto News",
@@ -22972,7 +22827,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0646b8bf0fe39576": {
    "title": "2026 refuses to end quietly: US strikes on Cuba smash Bitcoin’s thin-volume bounce to $50,422 - FXStreet",
@@ -23479,7 +23334,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "54f74077d42a73c2": {
    "title": "Bitcoin (BTC) Has No 'Historic' Support Levels Left - TradingView",
@@ -47559,7 +47414,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "61eb6ba97be69d6b": {
    "title": "Ritual Price (RITUAL/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -49468,7 +49323,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8f9bf7a19881bb9d": {
    "title": "Chinese Police Warn of AI Attacks on Business Payments",
@@ -49695,6 +49550,108 @@
    "kind": "regulace",
    "first_seen": 1798534272,
    "id": "3fec16ca3b283dce",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e205d43645e0df00": {
+   "title": "Scam Sniffer Flags Suspected Theft at Brasil Bitcoin",
+   "link": "https://thedefiant.io/news/hacks/scam-sniffer-flags-suspected-theft-at-brasil-bitcoin",
+   "summary": "The crypto scam tracker reported more than $4 million in outflows across 15 blockchains. The exchange has not publicly confirmed a breach.",
+   "published": 1798534436,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798534710,
+   "id": "e205d43645e0df00",
+   "score": -0.97,
+   "words": [
+    "breach",
+    "outflows",
+    "scam"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d9c687d3244e8fab": {
+   "title": "CertiK Links Swerve Exploit Wallet to About a Dozen Hacks",
+   "link": "https://thedefiant.io/news/hacks/certik-links-swerve-exploit-wallet-to-about-a-dozen-hacks",
+   "summary": "Two of the incidents involved losses above $1 million. The wallet sent what GoPlus identified as the first transaction in Monday’s Swerve Finance exploit.",
+   "published": 1798534428,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798534710,
+   "id": "d9c687d3244e8fab",
+   "score": -0.967,
+   "words": [
+    "exploit",
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "d3577c18ac47cad0": {
+   "title": "Strategy boosts net Bitcoin per share by 77 sats without buying any BTC - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNmQtRVZxZUJVd0RUNzA3dDZ1a0JTX2NsMllNeDFLUkt2WVlJZ2tvT3FuaG8xT0wwcVktU2dRZ1g1a0J4LWdNOEMtOFg3QXZKcHYxcFQ0VXFTbjlyZVB0cUotaXZoU2xGNEZSWmdMYTRTR1NYckxhbFU4MEpncnphN0VCeVMwVFZnVzJjc3hpSFJqem9YbHkyYWV4Y1o?oc=5",
+   "summary": "Strategy boosts net Bitcoin per share by 77 sats without buying any BTC CryptoSlate",
+   "published": 1798534215,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798534710,
+   "id": "d3577c18ac47cad0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f98cbc898109f077": {
+   "title": "Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEZzV3NmbFZOYWNMSTUxYjlJY2I2aG5YLVN6YXAyZ04wRlBoTUdpWFNtUFY0X3hTN1VNei1ENUNOWDJwVXh3SXlEMlpkN213TFpMSTFqdHBld0ZXVWMzR3h4dFpjcFB5Q2ZSN1NsRm4yZUNHM0tnbmRid0YyWklvSk9VZkcxTHMtR1ZZY195ZEFhRGtvZ0VLTGxRMkljVnpIRW1FQXVtTHotOGdod01nSDRPamRGcWJDd2l1T0ZCbw?oc=5",
+   "summary": "Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes CryptoRank",
+   "published": 1798529832,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798534710,
+   "id": "f98cbc898109f077",
+   "score": 0.991,
+   "words": [
+    "breakout",
+    "bullish",
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "86475bc47f243165": {
+   "title": "A Bill Regulating The Cryptoasset Market Has Been Passed In Azerbaijan - Incrypted",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcl84SXlfQmo3MktCZ0dVQWxyZTVtT1VUQmFsQWdneWpjU2Npcjk4eFJnNHhkb0NWX0RLTmVabmI5Q2NvckxEQUY2NGxPYUZBVEw2RVRrQ0NfamVmTE5hUXVYdUluUktLXzFFanB0QjlPVmlhbEhadllsaXNfNFdPYm92ZklvNTNRUjBDTkNMUUM1SVJxc2xlMUp1U3M?oc=5",
+   "summary": "A Bill Regulating The Cryptoasset Market Has Been Passed In Azerbaijan Incrypted",
+   "published": 1798530106,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798534710,
+   "id": "86475bc47f243165",
    "score": 0.0,
    "words": [],
    "coins": [],
