@@ -1,46 +1,5 @@
 {
  "articles": {
-  "94b35783499502e3": {
-   "title": "5 Altcoins That Could Deliver Significant Gains Despite Bitcoin’s Market Dominance - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOalJQRXRJdThiOFNpLTQxREFtNk1UQ0lub2RZd2RnUjJ6NFloeVJLVXU5VDAwV3VUSll0S1BZS3Axal85SFplV0FkZElvSHpGTVcyRHEzcnNNMFdFX3NiekxTTENobFNLRS04a2JhWHhNRzdwQVNRdEdwYWpGdHlBTGhsYl9laXdmU3hBWWVoR04wYXQtbUpEdGZMa1RQRHEwSkFLekwwQjRRUHNpSG1hMjRYVmdTdEtMSkxDMy0wenJvcFR4cnNoWHU1VHlyd3pPNk9OR2Nrcw?oc=5",
-   "summary": "5 Altcoins That Could Deliver Significant Gains Despite Bitcoin’s Market Dominance 24/7 Wall St.",
-   "published": 1798402920,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798403486,
-   "id": "94b35783499502e3",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4fe2c20216dcc478": {
-   "title": "Meta AI Predicts Chainlink Will Crush XRP by 2027 - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtRDdDbTVpYXdHc0s5ZGQ2OWNDbmhYNkRibTR4MzgyNTNIR2lYQ3lpNUJ3X1FXVEFUeUNGcVF2VEgxOE1HWThIUEN1MkFrMElwTHBUZUdFVkFGU0NUT1JQVUNJV3p1eklrVno2Mzh4amJkamhla3Blc1RB?oc=5",
-   "summary": "Meta AI Predicts Chainlink Will Crush XRP by 2027 Cryptonews",
-   "published": 1798402924,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798403486,
-   "id": "4fe2c20216dcc478",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "433c27ca077ae2b3": {
    "title": "Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbjU1TFhUNG5kcjdHc1lkVVM3NWJQMHlJV3FQZTFCV0lET1RVZkVOUHZsNlUxaUJGNmloVnJqOW9YbmRQTzJqSmVHNDF4R1ZVN2t2bkpva1QtblotT3ZXMHpnRDZKMXlETldMOEF4Z2l1UFNqRXkwNmxXVkFacmhCV0hXNFVWaGR2TEFKN0Z0cldySThfc1JaTXlxT09sUEZoMWo2WUFpMVRTb2I1N3drY1ptUGhpY0xWQnBpbmdB?oc=5",
@@ -1388,28 +1347,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "75e6ea5b98632cd7": {
-   "title": "Antarctic Wallet plans reopening within 24 hours after hack drained about 1,565 ETH - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcE90ZXRiV0dyYTNpd1Z1RWV2MnpZendVd3BZcEN4VUh4Njl1Wi1FLS1vUWl6Rjl6V255MWZaajFESHE4aFp6OHR0d1FWSXdfRzVyS2xOckJ2OWdUQnBrMzRET0JXQXVBVGQ5UEg0WVJ5TVhXWElMOGgtaTRGOEN2OFh3bUlhT0QzcnFTY05OTld0aFN5bjFLSXhkQndNdHVWeHpFSl8wbUJmSjl4c1k0cG9MUFBRbUJZd2VwVjV0aDBTT1ZRTE1KNV9hUnNxVF9uSUIweUhBa2lKdW5P?oc=5",
-   "summary": "Antarctic Wallet plans reopening within 24 hours after hack drained about 1,565 ETH TradingView",
-   "published": 1798403298,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798412381,
-   "id": "75e6ea5b98632cd7",
-   "score": -0.998,
-   "words": [
-    "drained",
-    "hack"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "fc148300b1b463d9": {
@@ -3280,26 +3217,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "e347f8918ecabd10": {
-   "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTZ4UjZ3Y2pLSUwwRDUzYTYyaDg5Wmg4LVFPUFgtNE12VUdzNHBjdG9rcUFjc0ZZY2RVZUp2eXk1YnFRc3JOTFd1ZFNGbEllSmcwRGxDOUt6WW80UEN3TVB5dEJwbDBwZnM5SVI0d1l3VXZuUWQxLUtkekN6YlNNOW0tTDhNMU1BWlB2UXdMNlJfaGVXOGtjTFJ3US1GelhaZXQwX3Nn?oc=5",
-   "summary": "US dollar forecast: Fed set to deliver a dovish rate hike? Forex.com",
-   "published": 1798403049,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798423870,
-   "id": "e347f8918ecabd10",
-   "score": -0.291,
-   "words": [
-    "dovish",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "56fc81b6beee7b0c": {
    "title": "Nomad's Plan B: Bitcoin, Self-Custody & Mobility - Briefs Finance",
@@ -9996,25 +9913,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "93b1c930825871d0": {
-   "title": "Bybit froze 604,095 USDC tied to Coinbase exploit, investigator says - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iTnphWE5KZS03SDVsb3RSblZtX0NQTnJpTVJTbXlkYkdXeXVObTlMdjBmaHYyRk91N0J6VDl6UjNaRFBZVWFXMkx1WFd0RXVWQUJmOXFibm56NDJvZzVCd2xrRDB0elpXcmpnbldjbXJxQQ?oc=5",
-   "summary": "Bybit froze 604,095 USDC tied to Coinbase exploit, investigator says Cryptonews",
-   "published": 1798403027,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798446691,
-   "id": "93b1c930825871d0",
-   "score": -0.954,
-   "words": [
-    "exploit"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "ef58ba657b50ad1a": {
@@ -36121,7 +36019,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bdb2b616193b6dc9": {
    "title": "MAGMA’s 73% Rally Preceded Upbit’s Listing Notice",
@@ -55015,7 +54913,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "41ad23d88840f2f0": {
    "title": "US stocks slide as AI regulation fears, Google Gemini code breach and Fed rate hike bets weigh on tech... - Moneycontrol.com",
@@ -55496,7 +55394,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b40ce4d8ed6177dd": {
    "title": "Opinion: “Nvidia Is the US Economy.” Then Washington’s Chip Curbs Hit Every Portfolio - Yahoo Finance",
@@ -55775,6 +55673,223 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbbcb64499935ae6": {
+   "title": "When Will Bitcoin Price Hit $100,000 Again? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oODBERHVMOTB6WF9COUMzYUgyMG5Cc1phcXhWRGRBUGFyeVRLQW9aY1I4OC1NZ3FHQ1lzMW1weG1BRXRDeWVIZHJGbkFzc09kTDFpanFaLUNYMVR3WURLWlNIYV9LeGg5ajhpemQyMHFVRWNDR29BM2Nn0gGMAUFVX3lxTE5XaThiVjU4SWZSbHJkOEs5VjJfT3V3UFRLMlRVTnh5dkw0YmtFVm5qTy1FdU1iQ3Vya0I3QlhuV2hLbldvTGRJWXQtRXRhQkZRemlaOHBxM1JPT0w1ZkpHMVByNUVIM3dQWFVZMmJ4bU1vV1BKa01CUXN3WGlHWHhpSjAydHNIQjFCR2hF?oc=5",
+   "summary": "When Will Bitcoin Price Hit $100,000 Again? Coinpedia",
+   "published": 1798573900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798576137,
+   "id": "cbbcb64499935ae6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1a836d274753052": {
+   "title": "Bitcoin mining fees swallow $96,500 in 30 seconds - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ENC1IV2E1UTA4NC1SOFRXUEFUVG9oWWhSdDFsTTdPUVNabDVsRnhnVEJjS0tPWTZoNWlWaXpIUXdsTUZiRW5hYlJPNS1lY2c5YnBOanJWa1hKcUIzbV9GZ0dNN1I3cnlJTVFv?oc=5",
+   "summary": "Bitcoin mining fees swallow $96,500 in 30 seconds Crypto News",
+   "published": 1798574536,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798576137,
+   "id": "e1a836d274753052",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d33af69770c4cbfd": {
+   "title": "Musk’s Secret XRP Agenda? Researcher Drops Truth - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jVkNNSGlkamxSVjF1S3BscWZFN2ZLdENHWmVieU0xTmw4SlhLeWluWWNrUlJFSDBHTkhwVU1lM3N5U29aVC1DalpHMnVwdmktMGtqRjhlZmRQb1MySDhEaHpaQlFFaFdzeVRycENqZ0ZDRXpwbkZBcA?oc=5",
+   "summary": "Musk’s Secret XRP Agenda? Researcher Drops Truth DailyCoin",
+   "published": 1798575900,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798576137,
+   "id": "d33af69770c4cbfd",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee558462351e1564": {
+   "title": "Hyperliquid Opens 13 Futures Markets; Cognition’s Implied Valuation Rises 72% - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzY5Y0VhbVFVSFBleTF0c0hjSzE4cUdnc3lVUHM2UlBOMmpjNjZMczMyUzhmcWNPNUY3MmpjdW9sVTBIMzFsczhrREhEQld4ZkZxRVpieDZRUW85cUwwV0phRlpITzFhSER1SkVvNlY4dmhvX3JFbDd4Q1pSM3VBMmM2NEN4Qi01aEEzeDNXUU1ISjF5dkllYkRITnhNSmZoc1QzUjFZTjVoMEMxZjNWanU2dw?oc=5",
+   "summary": "Hyperliquid Opens 13 Futures Markets; Cognition’s Implied Valuation Rises 72% Koin Bülteni",
+   "published": 1798564473,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798576137,
+   "id": "ee558462351e1564",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de6da44998a73135": {
+   "title": "Vietnam gives crypto investors six months before unlicensed trading could trigger fines - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd3NLWVJneE9PTlI3QUtBaVFLTGNkcDRMQ1ZwdVdLc0VyVFZ1cTBkQXpENjZhZVE3b1FOUGEzcm1scTZ0bVJseXo3Z3p1VzRvX2dwSFVqQjF6WExtNGo3SGw3N0dTZ0tyOWJVMHhFaExEUkJhRm1LekxIYWVRVWo1ekxFZVE0THlfdHYwbDVXQ21TUjhIdDM2TDVFVzNoa05zRDhtQ3ZQRC1aTDQ1OWVpbDVR?oc=5",
+   "summary": "Vietnam gives crypto investors six months before unlicensed trading could trigger fines CryptoSlate",
+   "published": 1798529400,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798576137,
+   "id": "de6da44998a73135",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1c695af6a4ba527a": {
+   "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDBKT3pZWFVKZldTZXkyY3QwcEo1Z2d1RWozRkFRU3lHazd6bXdmT3dSbVZCdkN2emVteEx6OU1MNTNrdFM0bkV0WlJJOEhFak80cERzWmtkVkNobk0yX3J1UFNBYU9rMFF4MVA2dlEzZzB3VHpjV2QwRGhYakNGZTlaU0plNnVMcTB6cDQ2RG1uaEZoUlpDY1U1YkxRV1l0VEVRS0lLcFZ4Z2FfZUJTc3BOZ29KZy1yMkNkQzBuaw?oc=5",
+   "summary": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? The Motley Fool",
+   "published": 1798575361,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798576137,
+   "id": "1c695af6a4ba527a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d5208e5f261bdff8": {
+   "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVR6M2QyTVljOVRvMkZxMWdCSnRvdXJQYmdBWm05UTM1SzJHeTJQdWYzS2dJUUdqYmVTWUpiQTNTd01nTWlQWllaMlN1d2FLdmhJbHJ0bjhpdmg5R2daZGVDVTIwdzFkVHJ1VTlVSVZvR2Jad3ROa1N0ZVJxbGdkc0k4MHlMN01QbURfOU9VUDdmVU8xMG1kQ0RBeHVVUHk4OGRJZWFlRQ?oc=5",
+   "summary": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year Yahoo Finance",
+   "published": 1798574144,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798576137,
+   "id": "d5208e5f261bdff8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a19652cb34c06c79": {
+   "title": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXpuLW5WVkp1TzFmcDl4Z0E1NU5KS2JLaVRETWtBUkczNHdEMHBkS3cybXdDdUwyM2J0c2Z5OE9CUVdGUTZpdko4dmwwNEhGcDhVNVkyd1RlQ0FRSkFXYXQ3MkRZdTBNUGZvbU92VDc3aUpZMUExOTk0MVBlbXpuVTJlck5rYVZacV82SjVmd3ZVWm0wRk9GUnRMRHp2ZUlRMU03ME12cW40dw?oc=5",
+   "summary": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals? Yahoo Finance",
+   "published": 1798574342,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798576137,
+   "id": "a19652cb34c06c79",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d524bfe774c709ca": {
+   "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHRKTkV3VTdLcDB4WUg0ZDA3eGtaQXh6aTdhTUJxMTRlX2xhNWVvZ2lYZFN6dzlXYlpYRlBadFF4VGxzZlhDdm9nUDBJSGlMYkxXLXE1YWc2QldLU1VsRmZrbTFUUU1yMThOVF9YUjBmZlhuaWZtTFl1SDE4ZTNYb1NkT3ZTNk1UTU5XMEJJOFFfVldzUDc0bkZXWllXOVU?oc=5",
+   "summary": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge TheStreet",
+   "published": 1798574820,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798576137,
+   "id": "d524bfe774c709ca",
+   "score": -0.537,
+   "words": [
+    "plunge",
+    "rebounds"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0129a277d33d234c": {
+   "title": "What Is Behind the 89% Odds of a Fed Rate Increase in January? - kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVEpKYThqM3lVc2R2elhhZ3EzQlFYWTd0cnM5RlU5NHd3U3RnRThoZ2V0dHdpX29XREtBNkp4U3pVamdud0lHX0xtTlpvQ0hVOTRUTmRWTUN1c2R1WlZKeV9vY1U3RXY3RFJFbjhqMTdRWUdMZzZPLXJzV09FWjVtWUUyZ0N4NXVKN3habFFORFNBbmFBNXRTc211VHpObkE?oc=5",
+   "summary": "What Is Behind the 89% Odds of a Fed Rate Increase in January? kalkine.ca",
+   "published": 1798568400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798576137,
+   "id": "0129a277d33d234c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "49c1fe2b827c4c40": {
+   "title": "Fed's December Minutes Due Wednesday; Market Bets on at Least Two More Rate Hikes Next Year - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05TnBjTVlsdnFUWFZVb29Rc0FzZ1k4czhjY1BXbVA1anhpUWViRG1LRy1xdUluTU9LbUViMFVIXzJBWnYyRkt0a0hVVmU0aUdJU0VWNFlSRkZRcjduVXhpeHR3YkRzOGdWYUZWZ09OcTFJeG54VFE?oc=5",
+   "summary": "Fed's December Minutes Due Wednesday; Market Bets on at Least Two More Rate Hikes Next Year BigGo Finance",
+   "published": 1798556700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798576137,
+   "id": "49c1fe2b827c4c40",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "718e88fb7b542a6f": {
+   "title": "Canadian Dollar slips amid falling Oil prices and Fed-BoC policy divergence - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1hZdmRzUjlMUF9NZHZ0b0dfN0x5anFINktVRkk0cF9qN0d5aWtnMy1fTW54eGVBMzlaSS0xQVN2bUNpNDRWaUY2RTc2b1hkLUJQQTFNa1dmbzhSbGNybkpmQTF4T2sxWk4tMDd4RXBsa2NKWm03Vl9pLXZtNDJZM3huNURlclhsV244RDF6VGktcThqZG0zX2g3RnZkS282bk5XcVJUVk00aWIwc2JVM0kwcmc3Y2xZWFE?oc=5",
+   "summary": "Canadian Dollar slips amid falling Oil prices and Fed-BoC policy divergence FXStreet",
+   "published": 1798553006,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798576137,
+   "id": "718e88fb7b542a6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
