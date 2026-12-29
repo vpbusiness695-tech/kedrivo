@@ -1,82 +1,5 @@
 {
  "articles": {
-  "22ba2314ff7d39e1": {
-   "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
-   "link": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
-   "summary": "A 5% decline from $49,815 would expose $24.9 million more in leveraged positions than a rally of the same size across five venues. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798393874,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798394518,
-   "id": "22ba2314ff7d39e1",
-   "score": 0.173,
-   "words": [
-    "decline",
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "09aa1b92134d5282": {
-   "title": "The $10B question: Where is crypto safe after 2026?",
-   "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
-   "published": 1798394400,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798395067,
-   "id": "09aa1b92134d5282",
-   "score": 0.149,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "92c30cc686e58464": {
-   "title": "The Year in Gaming 2026: AI Changes the Game",
-   "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-   "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't.",
-   "published": 1798394463,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798395067,
-   "id": "92c30cc686e58464",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "84ad9d7ddd6f2221": {
-   "title": "Venice Token: Why This Crypto Surged 2,215% in 2026 as Bitcoin Slumped - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOczFkOVNVVkxTWjBvVzM0cVlOUlFSUU51c2tNM0FfVFRndlFfNkEtWW94ckthVnhZc0hiNVY2Y1RmTVEwdVJXNGdPNmtjQmk1RFBnWFlLU21lQW9iMWhyMFFLVVBCOG13SUJuNElqZFZWSklrNWJCSmlRMnFMbUZZbjJzV3JISENqZTFRRVRoZGVHTFUxX1p3RlJRNzBTaXR5X0kzWjBRSDlTMG1JT0UydW1JYTY?oc=5",
-   "summary": "Venice Token: Why This Crypto Surged 2,215% in 2026 as Bitcoin Slumped Benzinga",
-   "published": 1798394405,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798395067,
-   "id": "84ad9d7ddd6f2221",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4b93ca6c8225b8df": {
    "title": "Bitcoin’s biggest nearby short cluster sat at $50,625, above $50,000 - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHY4SmFScHNMZ2Raem8tQ1FRTVJvTnBuYV9pcFc5aEpXX1p6c0FwYmtsZ3hqWXo5WHhMRV93czlyUS1TWl9rZDdHWTZKcEwyUzZwVW4tOUdzZU4zcDU1dW9XWkFtN1NQZjJjX21lMjFOajcyaDBBNUVvODRETVJmbDNhM0R6c09URVY0am9XMF9Qc1U?oc=5",
@@ -113,25 +36,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "17a30a78ec28e18b": {
-   "title": "Satoshi Moving Bitcoin in 2026? Polymarket Says Under 1% - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOclBNSHprTjBMUWVhTmZpMXkzSFRsbzZkdUpTazdRSkFHTVRqeERMZWdObWg2bzVLSExoSGI5V1lfQ0QtVnZLMk9mcHZ3R2xHcE9vQ2tFLUEyVVRVZm42MGM5VjhsaTBhLV9Md2RJU3JoMUpTb3F1Q054aUoxOXpfTGlCN05pVEp5NzN0MlhMSkxteXlnX1dnVHpiSjREZ09EUlZyNVhnVVAzUVp1ZXRXNlBxRVpRNlJLc1lDam9UYk1wZDZSMUtUbg?oc=5",
-   "summary": "Satoshi Moving Bitcoin in 2026? Polymarket Says Under 1% FinanceFeeds",
-   "published": 1798394452,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798395067,
-   "id": "17a30a78ec28e18b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -231,27 +135,6 @@
    "big": false,
    "cluster_size": 34
   },
-  "1195dbebdbc3479e": {
-   "title": "2027 crypto outlook: Tighter AI regulation and modest Ethereum gains - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wTUlIZkRmempnOUNEMHlZUlpNWFJBemttY01wdXRGdlU1bHlReDRRRFU5VzliZDNiUkFkeWR5MlBzMFFVV3Y4NjFidGg3X1RrTkVYanFERFA?oc=5",
-   "summary": "2027 crypto outlook: Tighter AI regulation and modest Ethereum gains TOKENPOST",
-   "published": 1798394428,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798395688,
-   "id": "1195dbebdbc3479e",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "175dc93e7dc2becd": {
    "title": "Cramer Dumps 30% of Nvidia Stake, Pitches SpaceX as the Better AI Bet - finance.biggo.com",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBib0hXYWZuYjlQVjRvNHAzWHpyUG1DeE1GWVdYcjZ2WUVwNm5NWnNwYTVyYzZvUkdrRGg1WmJJRkh0Z3dkTGtxSzhfTGlVWTZaRGJGQVZVZ2lFQ0k0WnQ1WkxOTm5PNGFJYlhkSkdHU0hCY0hlb1E?oc=5",
@@ -266,28 +149,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9efc9dd9e8684217": {
-   "title": "USDC Market Share on Solana Falls Below 50% as Supply Declines Nearly 40% - Hokanews - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tSUtmckhTeGJoWG1CNkwzdTZSN05WV3cxZmtUWFlyekhuWVB4S0pyMHlxQXdPTFZTenNz?oc=5",
-   "summary": "USDC Market Share on Solana Falls Below 50% as Supply Declines Nearly 40% - Hokanews Howl.link",
-   "published": 1798393980,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798396287,
-   "id": "9efc9dd9e8684217",
-   "score": -0.809,
-   "words": [
-    "declines",
-    "falls"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -384,23 +245,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8315f64409b5729e": {
-   "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXhBenFTOTJZTFFKTk1VV05ib0ZacjJQTmlreGI4LXpiX0FRRXM2Wk5wS2t1TS1lTUNSbDZtbEpoSzFqeGpVcmg2QTJJMmdmVlR1b2JuLWN6UXBOOEx4TXpyNzRfUnM1RTYxVzZmOTczdjlPLW9yanV1VmRNZkpQYmVsWXg2NzdLRkdBQ0UwNVdvb2liazVfRHJhQkhTeXlPSHA3Mk5KSTJ4dw?oc=5",
-   "summary": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? Forex.com",
-   "published": 1798394435,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798397463,
-   "id": "8315f64409b5729e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -4925,23 +4769,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "7d8b45489fa722ae": {
-   "title": "The $10B question: Where is crypto safe after 2026? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQlNjLWZ4dC1tdlpqY3dQRTBjRUhQWXhEZmdPUVpLaU9CbmxHUnViU3V4ZkZUWnpFUy1pX2ozR0RyQlRHNlBkZ3l1SjllRjY0WktENEJVZmlsXzN5OUUxV2o2ZEdSUnBKT2tPUFV0SzZKNWRTeDY1Tk9idkRhVVpFZTFKYXBLZkNIXzRIWGF0dWFsY2JKbVJ2enNncjY2NTNjVXpKRkczOUFfVnEwd05FWl9n?oc=5",
-   "summary": "The $10B question: Where is crypto safe after 2026? TradingView",
-   "published": 1798394400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798424474,
-   "id": "7d8b45489fa722ae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "47ffe6391e638a17": {
    "title": "Trump Says Fed, Not China or Russia, Is America's Biggest Enemy: Wants World's Lowest Rates - 파이낸셜뉴스",
@@ -30055,7 +29882,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ad700811f1544df0": {
    "title": "Firm dollar and Fed rate hike bets pressure gold - Kitco",
@@ -30311,7 +30138,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d0a4318242f766f7": {
    "title": "Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buying More. - The Motley Fool",
@@ -36273,7 +36100,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "1c52a6c02a5bb7ca": {
    "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks - CoinDesk",
@@ -36613,7 +36440,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c5f1ac18f47ad11e": {
    "title": "Bitcoin Futures Bets Surge But Weak Network Activity Raises Questions About The Recovery - Stocktwits",
@@ -41698,7 +41525,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "cb89f709c14b2412": {
    "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit - The Globe and Mail",
@@ -48766,7 +48593,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fd9af10aff289fbc": {
    "title": "USDT Supply Falls as Market Share Hits Record: How Strong Is Bitcoin’s Recovery? - Koin Bülteni",
@@ -53448,7 +53275,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "88a0a11ff883e018": {
    "title": "Ethereum Splits Hegotá to Speed Up Validator Key Switch",
@@ -53861,6 +53688,215 @@
    "crypto": false,
    "big": true,
    "cluster_size": 2
+  },
+  "28d25b5b29201cdc": {
+   "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+   "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+   "summary": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
+   "published": 1798566720,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798567300,
+   "id": "28d25b5b29201cdc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2a7c26a765ff880": {
+   "title": "Paying with Bitcoin in El Salvador, from a beach town to the capital - Thomasville Times-Enterprise",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRlJuM3dmQ21wQ1BVRm01ZUZrbUcxZ3YyUXRJQUhZWmlIU1J0LWhJM000RjR6aGVLWkVDdmNpQUYxTXowdE5lRV9ydXFlNlA2WmdWWnFjQmVWZ3pyaldEQllKV3VtSWdCZE9fTDdQZVc1SVY1VjFkWjloeWd4d1k0WDY3NTJIbVFtRmx4Q3BjaEwwcW5ya3VHRlJvSGxaTEhaMkdRenRreTlIUU5WWll2aFFPcw?oc=5",
+   "summary": "Paying with Bitcoin in El Salvador, from a beach town to the capital Thomasville Times-Enterprise",
+   "published": 1798566765,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798567300,
+   "id": "b2a7c26a765ff880",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6581c63d0f4b2d88": {
+   "title": "Bitcoin In Sturdy Spot While Waiting for Return of New Buyers -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQzk4Y2gtRnhIc0NaREtaS2JMS1VIMlZuQV9VZmhnNnJxSm1JNVFmODlMa010MkRFenFPR3RKZmNOOFFUN0llYnRfbzJUcEtORjdpeXVFUkx2TFVGTnNNaFMtRno4V1NlY0lldnV6QXdoZVNxZVZ2RktFQ1k1QUJQLVlGMnZmOGZQSEZ2RWV2OEJSUDVfSjk1dlhFY29iaE0?oc=5",
+   "summary": "Bitcoin In Sturdy Spot While Waiting for Return of New Buyers -- Market Talk Moomoo",
+   "published": 1798561106,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798567300,
+   "id": "6581c63d0f4b2d88",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d8a0bd0f3cd8d47": {
+   "title": "Bitcoin slips just below the average price paid on Binance since December 22 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmFmU1A4Z0ZsNjlsR2NtZzlkV2poNTBfLUdnX0drUnE3UEdSWGhWVGhqUFc3SjFRQ3dGLW0tMWx6emphN2FRaDh3WGFnem5aVGZqMGw0Q21sVmtnRWh3WHJkUjF3ckJfNUxvQmRDZzNSa2o4LW9QcU9fbHZibGhDWWRWZU1TVmV4VEo0VkdFZVZHUkNNb3hMYVdUOEZzLWtyUDJEb3lR?oc=5",
+   "summary": "Bitcoin slips just below the average price paid on Binance since December 22 PrimeXBT",
+   "published": 1798556533,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798567300,
+   "id": "9d8a0bd0f3cd8d47",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d3e5ff6dc20485f": {
+   "title": "What Would Cardano Have to Reach to Make 25,000 ADA Worth $50,000? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkxCNHAtSVJobko5YnpaYVNCU0F2SDY4OGl0dHNCWmhQRUsyV2RPbVhkYUt2ZVV6MUJpQVo5YWZ6bEU2eFBZMjcyUW5iekk3UTNlcWlEMWJSckpOd093LW5QUEFzbDQ4UWZaYUFOZFNQRGQ1SDZ6RzdCNm5CTFh2U2Zmek9Cc1BsRWw2Sm1DOEo1Rl9JM2lSWHVPRENQQTVZX3JVRzFVMG1Ka2ZydjZjV2p2Qjh0dVJmTHhFcGp3?oc=5",
+   "summary": "What Would Cardano Have to Reach to Make 25,000 ADA Worth $50,000? 24/7 Wall St.",
+   "published": 1798566540,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798567300,
+   "id": "9d3e5ff6dc20485f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "726699c6f4e6f418": {
+   "title": "Brazilian crypto exchange Brasil Bitcoin halts operations after suspected $6.7 million hack - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mRWJFMVJERzVwYnBfWnd5Sk1jT25OUktnNWdzNEU0Q3hQV2EtQmppbzN3N01rT0sxQ3RVZHRXSXEwQzdMX08yVGJRb0ZLV05ZNnBBZUtDUjI0eXhlenJQS0NmeEJRWlBHam9rNWtGSVZVa2ZWUTZmMjB0dXgybWs?oc=5",
+   "summary": "Brazilian crypto exchange Brasil Bitcoin halts operations after suspected $6.7 million hack Crypto Briefing",
+   "published": 1798566682,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798567300,
+   "id": "726699c6f4e6f418",
+   "score": -0.994,
+   "words": [
+    "hack",
+    "halts"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "e9ebdc5ef9e71e4a": {
+   "title": "Analyst sees Bitcoin hitting $80K in 2027 but there's a catch - roundtable.io",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVhSX21QSXZ3bzJfaWdzbmZLSndfZllEOHBzckxfMkN5ZExSLTlHcDBaTm1YQUwydFBSMUxaWGY3LUxBVENraHk0R0w5dC1zOTJUQkkyaWpIMmE2ZW80V2xXUzJtTEFPNW1mU0lrWTNxZ0xrZXZsZDVKenNROWNBTnpqbmkxVy1rWjNRU0pObw?oc=5",
+   "summary": "Analyst sees Bitcoin hitting $80K in 2027 but there's a catch roundtable.io",
+   "published": 1798566912,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798567300,
+   "id": "e9ebdc5ef9e71e4a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a3541a92b6892aa4": {
+   "title": "Veteran Solana Lending Protocol Save Announces Shutdown; Borrowers Must Repay Loans by January 12, 2027 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHaVpKOGQtRThwUHk2OUZkZ3FrTGVVSXFJNGVGVjRMdlJ2NEw2dVp2Z1g5c1dLZFRtRlQtYTJrLWlTWUxpMXB5aUVjOWNRdTN0Um10TEtQOGhBaF9BQ2ZkbGNaSEM1SlNyVkh0ODJXUV85QUwwUFE?oc=5",
+   "summary": "Veteran Solana Lending Protocol Save Announces Shutdown; Borrowers Must Repay Loans by January 12, 2027 BigGo Finance",
+   "published": 1798556277,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798567300,
+   "id": "a3541a92b6892aa4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "48ec14c793e553e6": {
+   "title": "Convert 1 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rQjdWRlczVXpBUFRoSU5VM3NuN25CMk5rVVFsTURBRXZNY1hqNG1hb1ZFdGhIWHZ1Z0paMzFfcXlrMGRxcEQ5UlVFN2pucGF1cC1Nc2J1LW9UUQ?oc=5",
+   "summary": "Convert 1 USD (United States Dollar) to BNB (Binance Coin) Bybit",
+   "published": 1798502400,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798567300,
+   "id": "48ec14c793e553e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1902da4eb53a891f": {
+   "title": "Nvidia: Why I'm Finally Leaning Bullish - With Reservations (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0xlX196MGx1MGdaMVEzSFcyVTJkVzBTWTVvNjhGb3h5VXlRUFBPV2MwUVdzdEdvWUVSOXZYYXBsN3RJRXQ0aERzX1VuM01aeXJaR1VvX2pCMnI1UFlVdGtXWDNIU1VxcFB1Y25hNzNTZXNlZXgwaXV2UHliZzZ4QmhDOE5pLXpqRGN3bWZGcWswRzFYbWhxMGFnRTlkdUVsVVJTYUxZOGJQd0plaWRjSw?oc=5",
+   "summary": "Nvidia: Why I'm Finally Leaning Bullish - With Reservations (Rating Upgrade) (NASDAQ:NVDA) Seeking Alpha",
+   "published": 1798566376,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798567300,
+   "id": "1902da4eb53a891f",
+   "score": 0.905,
+   "words": [
+    "bullish",
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "94e4fe322c6758ec": {
+   "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbzkyVGlMa0V1cTdWSUJmUjdUalcyclJ5UXk2aGp4T0dwMDZzeGg3ajk4VGtISzh1MmdjUmpZRGZjNmxMYmxPaXJkU1phQmZudFZxS1lFT256UjVhTWtrWWFmV2ptV2gxN29kNlphWko4bmRVWXhRSzNzb0kxclRYeFZEZVdweHJ5a3A2QXlSSnRqUkwyb0VsNElWNXlBNFBZaEhNSkZWRTA4cWZQd1ROOG9LYmNSREpZelhjSzkwRmNGNElWOWlzb3oxRDlnYUxqeU5ZbWd3Y29TQzl2bl9lM3ctTWo0MVlON0tLUlFB?oc=5",
+   "summary": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In? 24/7 Wall St.",
+   "published": 1798566720,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798567300,
+   "id": "94e4fe322c6758ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
