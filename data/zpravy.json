@@ -1,61 +1,5 @@
 {
  "articles": {
-  "5aaabab3ea7facae": {
-   "title": "SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/sbi-to-open-ethereum-transfers-for-yen-stablecoin-jpysc",
-   "summary": "Starting Jan. 6, individuals and companies with SBI VC Trade accounts will be able to move JPYSC to and from external wallets. The exchange will screen every withdrawal.",
-   "published": 1798350066,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798350076,
-   "id": "5aaabab3ea7facae",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "adb3e1ab9fdc0245": {
-   "title": "China Draft Would Count Making Rigs as Crypto Mining",
-   "link": "https://thedefiant.io/news/regulation/china-draft-would-count-making-rigs-as-crypto-mining",
-   "summary": "China already bars rig makers from selling the machines domestically. The proposal would also count making, storing and repairing them as mining.",
-   "published": 1798349697,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798350076,
-   "id": "adb3e1ab9fdc0245",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a621c33e69099612": {
-   "title": "Starknet Opens Poll on Proposed Layer 1 Security Design",
-   "link": "https://thedefiant.io/news/blockchains/starknet-opens-poll-on-proposed-layer-1-security-design",
-   "summary": "The non-binding poll covers Bitcoin merge mining and block finality. Starknet’s live Layer 2 still settles on Ethereum.",
-   "published": 1798349581,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798350076,
-   "id": "a621c33e69099612",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d477fdb9a49cd2df": {
    "title": "New York’s DEC Permit Pause Reaches 20 MW Data Centers",
    "link": "https://thedefiant.io/frontier/regulation/new-york-s-dec-permit-pause-reaches-20-mw-data-centers",
@@ -171,25 +115,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "fb4e295996fa41c2": {
-   "title": "Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamQzSWZCMHFGRjhSWmhhNnJuMmJ3cnVzR1JvTTNJbDhOcjV5ZjdOVU95bWlTSU8xUE9lMjk5RFVmZ19DUlJqdmI1eGZhN2hiMTNGdnR3WURFZ2dyWHVlZWhGT09fUFo0T3A1bVJLbUZfOWd2eWRHM3BLTXVmT0tvS0hINWdUUnR2ZUhHbjhPLXZrRldwbVpjaGVjSHNGVWJhMzk3VXRlMGJ0NjVBNlhncm00S053eTNCOS01MWM4OEctcjNmM0xtMGlreW83U2c?oc=5",
-   "summary": "Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months TradingView",
-   "published": 1798350060,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798351305,
-   "id": "fb4e295996fa41c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "eb27f9ef4012f124": {
    "title": "Solana Co-Founder Yakovenko Says Fed Unlikely to Pivot Next Year - bloomingbit",
@@ -2076,25 +2001,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f363888d54e2db4e": {
-   "title": "South Korea's Overseas Stock Tax: Earn ₩10 Million from Nvidia and Owe ₩1.65 Million — How Year-End Loss Harvesting Cuts the Bill - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HLVJPVDNVQmZoaVNkSkx5eUttb1ZWdENnM3VleWdMVUExT2l4WUlZc0p5eU5aeThJdXREQnBZaGRtRDNVTmx2dmVfeG1yN2RlS2dpLU1aZ1JhbGdBZ1dNUkxQZjZ1WDU2Z3JCOUVfYWZ5R0JqZnc?oc=5",
-   "summary": "South Korea's Overseas Stock Tax: Earn ₩10 Million from Nvidia and Owe ₩1.65 Million — How Year-End Loss Harvesting Cuts the Bill BigGo Finance",
-   "published": 1798349700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798360870,
-   "id": "f363888d54e2db4e",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -12486,23 +12392,6 @@
    "big": false,
    "cluster_size": 33
   },
-  "f6676a72191a27ce": {
-   "title": "iShares MSCI Brazil ETF Tokenized bStocks Price Today | Live EWZB Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRjRvS0UwOFFoZHJzZEVycGV0NUh6MDBIejY4c2Y4OUlUWklPTHpkT0dXams5S3RRSmw4TzQ0R0RnMU1BLWFXWHZWZlEtRGFZWXJjMGFicUVZWlhiT2s5UmNoZzc5SXdKQkdpYURJNFk1bGloS0JvRmQtSUZ1SlpYUEdZRQ?oc=5",
-   "summary": "iShares MSCI Brazil ETF Tokenized bStocks Price Today | Live EWZB Price, Chart & Market Data Binance",
-   "published": 1798349700,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798402868,
-   "id": "f6676a72191a27ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "8dfcaf521641e4a1": {
    "title": "Understand how emerging technologies like AI and quantum computing could impact Bitcoin’s cryptographic security, what retail investors should know about these risks, and how the global crypto ecosystem is preparing for the future, with insights from Pratyush Shah, Head of Investments, BlackLane Cap",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeWdLZloxMWxqTnF2SFVLZ3JFRWxnX1dzMWR0SFFqbTJIV25lZXVGMWNFdG9JNFgtZ2pSQjRFMmZldWpoOHc2VTFrY2FqMVFVWTY3a2tVZi1TSEpNZjAxRE5wMXBLbWEwdnRHdkM2VVY4TjF1MnlDbkdFclpsN3FNZjFGdk9uSVhZSG1YRENJZFZxSFJ5YU9vMkJOS3JKeWhOZjFYdndNWGhXYXNDMlpmNTZvSDJ2dUJaYmNLdUlVb3VJSHhyRUNhSUw5TnU2NmpreXc1eHd6cWVJX3hjQWRvXw?oc=5",
@@ -13867,25 +13756,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "9a28dce509cac9b5": {
-   "title": "LEO Token Outranks Dogecoin by $505 Million on Just $763K in Trades - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOYmYwMWd0bEtrWEdUbVZqWUptS3JSR0JPUG1UbkpBeEwxdElwUmZ4ZE9oMHN0Vi1TZDRkeEc4b0VUeWw1S29DY0dndW5NVzdTY1pRbzN0ME9hQ2s?oc=5",
-   "summary": "LEO Token Outranks Dogecoin by $505 Million on Just $763K in Trades Cryptonews.net",
-   "published": 1798349520,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798407664,
-   "id": "9a28dce509cac9b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "760c08492f1c7acb": {
    "title": "Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000? - CryptoRank",
@@ -22642,7 +22512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "cbe72b5429cdbc06": {
    "title": "Bitcoin’s Biggest Corporate Holders in 2026: Who Bought, Who Sold and Who Held On - Bitcoin News",
@@ -22836,7 +22706,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1c609a59dc790403": {
    "title": "Nvidia Stock and the Chip Export Bill Trump Won’t Sign - FinanceFeeds",
@@ -23555,7 +23425,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e0cf8a145724a28f": {
    "title": "Kyobo Life completed security tests for stablec... - Pluang",
@@ -31537,7 +31407,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8398f50c1867939b": {
    "title": "Could 2027 be a good time to start buying shares? - Yahoo Finance UK",
@@ -32257,7 +32127,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2d48c1ffe511f37b": {
    "title": "XRP price at Dec 28, 2026 at 9am EST Crypto Prediction Market - Robinhood",
@@ -34214,7 +34084,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ef678b529036072e": {
    "title": "7 Things Nvidia Stock Investors Should Look Forward To in 2027 - Yahoo Finance",
@@ -34704,7 +34574,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -39665,7 +39535,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "da3ba7d8f0aa9246": {
    "title": "Cardano price: CABOL Compiler Experiment Brings PureDOOM Into UPLC - AD HOC NEWS",
@@ -44392,7 +44262,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "22ee4932c9fb0273": {
    "title": "XRP Price Prediction: Confirmed Liquidity Sweep Sets Stage for a Drop to $0.70 - Yahoo Finance UK",
@@ -48029,7 +47899,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ddb2aa07d4949523": {
    "title": "Mt. Gox Moved $1.66B. What 10 Past Moves Did to Bitcoin for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView",
@@ -48931,7 +48801,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "68fe32d399d11ee4": {
    "title": "Ethereum Price Slips Below $1,550: Can ETH Hold the $1,500 Floor? - CoinGabbar",
@@ -49439,7 +49309,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7fa2dccc55168add": {
    "title": "Nvidia Rental Plan Could Lift Valuation Past Chip Controls - NVIDIA (NASDAQ:NVDA) - Benzinga",
@@ -50090,6 +49960,46 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "c5f1ac18f47ad11e": {
+   "title": "Bitcoin Futures Bets Surge But Weak Network Activity Raises Questions About The Recovery - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZ2ZGeUxOUTcxQzdIV3FZc0ZvTmlSbWJaSUNGay03ZDJfTVZzUHdrWWFLa3VwbkhuXzNWMGJnZWtNdUpENkE2ak5kT1l3UDdUSkF6QnRZakJUM05wdjdQcVVpOVJJMWc2MjRRcEN2emZTSENqem9la25SWXhYQ1p2NzRESEZHaXF6by0tdzNwb1A5ZHY3ZDdENEc4a2RCbmFUNkZReVRxX2ZlSENFMWNqZmxrUnpHTUVlckFlQlNfWV8zSWJqQkJuYkkwbVRhSXM5bkZ2bV81OGZJbVZ1M25fUlpYRWVKME91Y09STFVyZHVxNndiZHFROVFBY05STkpHVDIw?oc=5",
+   "summary": "Bitcoin Futures Bets Surge But Weak Network Activity Raises Questions About The Recovery Stocktwits",
+   "published": 1798513080,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798522880,
+   "id": "c5f1ac18f47ad11e",
+   "score": 0.874,
+   "words": [
+    "recovery",
+    "surge",
+    "weak"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ca2df0c5257350a": {
+   "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEZNWXpwR0lwUm1XeDBnb0FmaWlWSktIZ1lCZ2MwRXZWMC1ESlVhd0s4ZDNLVlFHS184NG5TdVdEQ0Z3UWdxVlRmbTFKLVE2cHV5b2pUNXliQk9oRklVZjluTWRNRTF2UUYtZmNOdW1EcUhodlVtdnVqY1lQMFVJb1ljcDZDQkZZLVZ6SmphMzFyN2JGSUR0VA?oc=5",
+   "summary": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It Yahoo Finance",
+   "published": 1798463101,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798522880,
+   "id": "8ca2df0c5257350a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
