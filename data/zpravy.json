@@ -1,24 +1,5 @@
 {
  "articles": {
-  "19eed17135cfc383": {
-   "title": "What price will Bitcoin hit on December 26? - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDlvX19iNHYxbzFRcTRHTUtPVVBFYjRybkJvd0hDUE5ZYkI4cW9yRjZuZWVQSTBhV2FQRmxQWHVxVVJBdnlkbUxWZFJPeXVESVRaRmZaZFo3Vk5PMWRFejdkSXRqU2xQZ3M3Q2Y1c096S1FjOTBqY0o1SElUekROTmxB?oc=5",
-   "summary": "What price will Bitcoin hit on December 26? Decrypt",
-   "published": 1798342348,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798342873,
-   "id": "19eed17135cfc383",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e3b8c3a8c3996b52": {
    "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVklVUWhVYk5vbUpJTUtReXZKdVVDRDBGSDV3dDh2SF8wNUt5YlBJNjNVcG5GYVhxbU5CbkZ6M1ZiWGRJVFoxbFN2NFQ2UG40UmpIaDNybzVlbkZRckVjbW0zRmhybk1sZ25ZOWtKNml5dmNaLWdPcDJ1WUw1cHQtSWsxSzNYNnJnVzl2b3NTZXRoNnlfTzNCVkdMMjRldlk1bjIzOTJOam9vY0FUQVJuMTRjc1VObFRCZUZESHRIVV9SZw?oc=5",
@@ -18044,23 +18025,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3c936d5b56173a85": {
-   "title": "Namecoin Price Today | Live NMC Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iUmZKcGhBaGxVc1l6OG0zX3lKQ1FGQ20ydUZxR2owanhweDhseTBfc2lVbTREQlgtRF9NMmxXUWdTY0toNk1TQ1R4eUZURWp0SXJXODJmdw?oc=5",
-   "summary": "Namecoin Price Today | Live NMC Price, Chart & Market Data Binance",
-   "published": 1798342620,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798419090,
-   "id": "3c936d5b56173a85",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "6437cee595b82dcf": {
    "title": "Dogecoin price on Dec 27, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYVdFbWt4a3hvWkxMQndZRHMzNEdoczM2ZXAwOEJPX28yMjdTWUFrc0hNQU54Rk5Dc0tOd05qbl9wWTFlaG9ac1NMTWY2aHdOOUdXblB2Vmp1d0xNUjRoeU5NalQ3ai1EQnQzSmhXN2JrRGJYLVlhc0lpZGZWRm8tX0RNNzRtTzltRGtib1Q5c2ZBS29rdnNWRFM0bzRDaGJjMVpaaWNVRnBhLUlxQ1hWMk51MnA?oc=5",
@@ -23536,7 +23500,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0e12d303416e1c19": {
    "title": "Bitcoin Could Be Near Its Bear-Market Bottom, But History Warns Of Another Possible Dip, Says Analyst Ben Cowen - TradingView",
@@ -26292,7 +26256,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0e90ab7c91881038": {
    "title": "Bitcoin and Altcoins: Market Overview (December 28, 2026) - Koin Bülteni",
@@ -32395,7 +32359,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ee36a0424285463e": {
    "title": "Why Is NVIDIA Stock Falling Monday? - TradingView",
@@ -33997,7 +33961,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8bd6a9c3f2a40e04": {
    "title": "a16z’s Miles Jennings: Why We’re Still Bullish on Crypto Policy! - YouTube",
@@ -50209,6 +50173,156 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c28c2dee69922afe": {
+   "title": "Buying Bitcoin in 2026? Here's how five major crypto platforms compare on fees, wallets, payments and regulation - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTWduek5FbVF0dHc3RGlLX0lMT28xYUFyUkpFNF96M0duRW8yX2FCWktOSmN2MFpzbXBEVnVWV0NVaEhwbmMyVkpjTzlXa211aUsycEZsYk9mbWkwbjVRd0lhX25FWmZwNEJIOElJWkdNTFl6MWdmZ3VKU0N6MWVNQV94VG0?oc=5",
+   "summary": "Buying Bitcoin in 2026? Here's how five major crypto platforms compare on fees, wallets, payments and regulation International Business Times",
+   "published": 1798515200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798515644,
+   "id": "c28c2dee69922afe",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7ccd301fb664173c": {
+   "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbE5fTmViN2dnMGRyRWdZRVE5QjZBNEFrUlNTYm9XdWw1alFUSTk3UGkyZXFVZ3RBek54a05WMEdQaHpWQWVxQTlxZ0w1NmlCSmJPWFJhS05CTFNCOENxc2lldzJlUC16dnpadzVwRzhNZThnWEZEckFTdFpMR2RmMDUxOU9xa2ZmLVNCeWhCSlpwQUdsYlFnRnJrY0lFQXBGZ3R6N1hEZEdqUncyMUow?oc=5",
+   "summary": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? Forex.com",
+   "published": 1798509046,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798515644,
+   "id": "7ccd301fb664173c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e8ee01b18c015180": {
+   "title": "Coinbase exploiter probed Kraken and KuCoin before December attack, with no breaches found - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56LWh5Vl90RFFnelFGbG1kZ3F3VFBUMkg3c2U4TE9fSk1LbWV0V1Vpek5UeXFpbzNnVEdza2wzRHVfWjNmbDdvQjhLZ2pNcmxjRFp2a1NnV2F1bG5JWVlGMDlSV3AtdHJ1U0JzRWtOMGl6dw?oc=5",
+   "summary": "Coinbase exploiter probed Kraken and KuCoin before December attack, with no breaches found Crypto Briefing",
+   "published": 1798511680,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798515644,
+   "id": "e8ee01b18c015180",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec02585a2206af43": {
+   "title": "LTC Posts a -4.75% Move With Turnover at 0.97x Median in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tUHh2QzdrS3JtUW95dEVoWDVSaHpUWVJjamVaVnpjTVRuQm11NjhxV0ZaMjAwT2VKRV9EOWpITFdXZTRlcEZELTBWOFllcWJDR0xRN19mejJxTnFMZnIwLUk4M1JrcFpDQXJFZTRlX1Q?oc=5",
+   "summary": "LTC Posts a -4.75% Move With Turnover at 0.97x Median in CMC Data CoinMarketCap",
+   "published": 1798506180,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798515644,
+   "id": "ec02585a2206af43",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "d039231ab97e5364": {
+   "title": "Trump Calls Fed America’s Most Dangerous Enemy: Why Bitcoin Bulls Want Rate Cuts - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc2NtNk1wZXQyRTcyZUN5azJneFlqa1dYaEJ2eG10MUxKTUR4eF9zT1h2MlIzQlBUSUtnSTFmOEw3Yk04NmtTa2E3djhyUnhJNzRfNmhPTVlCOHJGS2x4YnBzU3NGNnQxZGRRUGlUU1lYX2hmQmhKaUNEazlWU0QwTC1MNm1hRGVPSExiSngxa19qZ2RYaXRWTmN3UHU4UVp0SFlZTUNFMmZPXzFheVFNSnJqZE9zQVRT?oc=5",
+   "summary": "Trump Calls Fed America’s Most Dangerous Enemy: Why Bitcoin Bulls Want Rate Cuts Koin Bülteni",
+   "published": 1798445146,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798515644,
+   "id": "d039231ab97e5364",
+   "score": 0.834,
+   "words": [
+    "rate cuts"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a211d3089c908529": {
+   "title": "META_TITLE_QUOTE - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+   "summary": "META_TITLE_QUOTE Yahoo Finance",
+   "published": 1798482921,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798515644,
+   "id": "a211d3089c908529",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf7e8ad6ac39c3cf": {
+   "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaFFFaExUSzBtQXg2WHVJeHgxY0lYNkd3N2hnNWVFRzVQcW5admpFSE5qYXVJT1M3enRmeUs3Z0UwRDJ1QmtJV3lEZVNhcDloZ1RkUWE3a1NXTmtXZDhmcGtkZzYwaGloRDhtZF9rbldERVNmc21qODJFd0pqQ2REUFFybTlzbzIwcVRTQ0hfTTJFWGlMcXRueGU4MlVzbEhaTXQzYXN3ZWR1ZmZMcnd2YjExTHgxSGJNNVdfRFBCNWlMR3N3S0FSSFVFWkc0TFExejNoSUVuWWVSdHZBWDg1TmxvVUhBQQ?oc=5",
+   "summary": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030. The Motley Fool",
+   "published": 1798515000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798515644,
+   "id": "bf7e8ad6ac39c3cf",
+   "score": 0.0,
+   "words": [
+    "down",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "31a8fa60b937fc65": {
+   "title": "Nvidia is dominating headlines but the Fed poses the bigger overhang on markets - Opening Bell Daily",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWdXSkJYd1NnQUdzTHpaMEJWNmUxVVh0dDc1TDNuVDRuQmtFR3oxNVpVd1ZkYktBSUVoeGZRWW5KOWhRVTJCRWN0QWxtLVRVX0xoNWRfcnVqSlR0M1RYY3RxTHhrcTdjQkpZVG9JTU9YVmwwV3A2UVlaZjNuOVJUQlZBSEdXZWhCcTNGVDFKbU9IalE?oc=5",
+   "summary": "Nvidia is dominating headlines but the Fed poses the bigger overhang on markets Opening Bell Daily",
+   "published": 1798501805,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798515644,
+   "id": "31a8fa60b937fc65",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
