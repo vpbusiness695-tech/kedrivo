@@ -1,60 +1,5 @@
 {
  "articles": {
-  "dfc83b6e1041854f": {
-   "title": "Ethereum price on 27 Dec at 2:50 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94TGNoZXItSy05WjAxdE10Ni1QNG12VG9rbEVJbTFjN1d1eFJOOGZqR19hSFBVVEFTV1pDWnJRZjNkNzlyWktsNHh5aE9HQy1NRE5RLTQyTEhwZ0dsUGdOWjFGUlhUUDExVFV0dFV2YmF6eWdfV2c?oc=5",
-   "summary": "Ethereum price on 27 Dec at 2:50 am ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798395341,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798395688,
-   "id": "dfc83b6e1041854f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 38
-  },
-  "b0ccf90b6e0ea7eb": {
-   "title": "Dogecoin price on Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUtnWVUzSHhFbHRWZExfcVpxZmtiNE12VDJkWWZ2UE9GT1k0czFka1dNNjhNTkh0WVJka09HVFZYUzdBZGxqMzhmcHhfVFVIY01xV1NkMjdmeXRtSTRma1VvcVBhV0w0NjIzMThoQ2JaTWluM0psMXlLQ0kzMEY0dVJhUWZoNDlyb2QwNm5sTTl0a3RwODVNSEtET05sWnVLamtYS0tGUlZtRmtjemtxaEtqWWE?oc=5",
-   "summary": "Dogecoin price on Dec 27, 2026 at 2pm EST Crypto Prediction Market Robinhood",
-   "published": 1798395260,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798395688,
-   "id": "b0ccf90b6e0ea7eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 34
-  },
-  "175dc93e7dc2becd": {
-   "title": "Cramer Dumps 30% of Nvidia Stake, Pitches SpaceX as the Better AI Bet - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBib0hXYWZuYjlQVjRvNHAzWHpyUG1DeE1GWVdYcjZ2WUVwNm5NWnNwYTVyYzZvUkdrRGg1WmJJRkh0Z3dkTGtxSzhfTGlVWTZaRGJGQVZVZ2lFQ0k0WnQ1WkxOTm5PNGFJYlhkSkdHU0hCY0hlb1E?oc=5",
-   "summary": "Cramer Dumps 30% of Nvidia Stake, Pitches SpaceX as the Better AI Bet finance.biggo.com",
-   "published": 1798395300,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798395688,
-   "id": "175dc93e7dc2becd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8017b1d6586c80b8": {
    "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
    "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
@@ -4687,23 +4632,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "09584e5b348bcd44": {
-   "title": "Smarter than the president - MyRGV.com",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSGtuTDlBYmRSNGV5aXVneFRwbkZDdzY0TWF5R1FITXlkYjktODNDOC01alVsR1JPenVTQk13andSRUQ2UHByR0V6U1JFSmUtWlc2RVlBbHl6VWpadE1jbTdMQXFKRi1TemF5SWc2d0ZPS2JzMDByUEt0cUFQeVVsbnVHRjk?oc=5",
-   "summary": "Smarter than the president MyRGV.com",
-   "published": 1798395000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798424474,
-   "id": "09584e5b348bcd44",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "eeacab8c757832d0": {
    "title": "Memory Prices Stick Because “Demand Running Ahead of Supply,” per Nick Timiraos. The Fed’s Hikes Aim at Micron’s Margins - TIKR.com",
@@ -27934,7 +27862,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a04a190e340b3595": {
    "title": "Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts - Briefs Finance",
@@ -28095,7 +28023,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "477a8ba0e33a8c5d": {
    "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
@@ -28387,7 +28315,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9a4228e78aff62b3": {
    "title": "Michael Saylor's Strategy Skipped Bitcoin Buying Last Week to Repurchase $243 Million of Preferred Stock. Today It's Sliding 4% as Bitcoin Weakens - 24/7 Wall St.",
@@ -29161,7 +29089,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "62d26e105e59d272": {
    "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
@@ -33748,7 +33676,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "32900f292a636a03": {
    "title": "Vietnam Issues First Crypto Exchange License to SCEX Under New Pilot Rules - CryptoRank",
@@ -35092,7 +35020,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e241553187845bf9": {
    "title": "Bitcoin ETFs Hold Over 1M BTC as Exchange Reserves Drop - Briefs Finance",
@@ -35984,7 +35912,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "1c52a6c02a5bb7ca": {
    "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks - CoinDesk",
@@ -41409,7 +41337,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "cb89f709c14b2412": {
    "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit - The Globe and Mail",
@@ -54192,6 +54120,84 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b65ba69758b3df0": {
+   "title": "Hadassah Plans to Host a 128-Qubit Quantum Computer",
+   "link": "https://thedefiant.io/frontier/technology/hadassah-plans-to-host-a-128-qubit-quantum-computer",
+   "summary": "The machine is intended for drug discovery research. A Hadassah researcher described the hospital’s 4,000-qubit figure as a later phase.",
+   "published": 1798568381,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798568468,
+   "id": "3b65ba69758b3df0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbfd0e22fdffd4ab": {
+   "title": "Solana Sets $150.8M Monthly Onchain Card Record: Paymentscan",
+   "link": "https://thedefiant.io/news/tradfi-and-fintech/solana-sets-150-8m-monthly-onchain-card-record-paymentscan",
+   "summary": "Paymentscan’s December tally topped Solana’s October high by about 3.6%, though Base still led the chains the tracker covers.",
+   "published": 1798568060,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798568468,
+   "id": "dbfd0e22fdffd4ab",
+   "score": 0.291,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e716c37843213af": {
+   "title": "Robbyant Raises 6 Billion Yuan for a Shared Robot 'Brain'",
+   "link": "https://thedefiant.io/frontier/technology/robbyant-raises-6-billion-yuan-for-a-shared-robot-brain",
+   "summary": "More than 20 investors backed the Series A, which will fund research and help bring Robbyant’s robot-control software to more businesses.",
+   "published": 1798567914,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798568468,
+   "id": "4e716c37843213af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cebbe7801933d915": {
+   "title": "Aave Approves Up to 39,639 ETH for Ethereum Shortfall",
+   "link": "https://thedefiant.io/news/defi/aave-approves-up-to-39-639-eth-for-ethereum-shortfall",
+   "summary": "The DAO’s treasury wallet moved funds to Aave’s recovery wallet, but the Ethereum lending pool still showed a 52,964 WETH shortfall on Dec. 29.",
+   "published": 1798567877,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798568468,
+   "id": "cebbe7801933d915",
+   "score": 0.74,
+   "words": [
+    "approves",
+    "recovery",
+    "up"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
