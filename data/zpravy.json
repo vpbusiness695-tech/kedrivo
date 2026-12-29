@@ -1,87 +1,5 @@
 {
  "articles": {
-  "1147d9811186ed1a": {
-   "title": "Solana Price Prediction: Can SOL Erase Its 2026 Losses Next Year? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWlBQzV5REpqcnR6Tkp4SnVHalBkRnhCbmxTUXdLci1CLVV2Z3c3eW5CbkpFUHh6Slp0cjlZampvTVJqZFlKb1p3Z3FUZVBxSjkxUXRoUFRmOVRJNHhTU2I5N2ppSlFKTUxEdzlaNDFJSE1oekRSMGhiN2dQZl9kZ2FCRDliRFhPZEZsUTVNNVNtQ3hUd051ZW1aR2Z3QXhPRDhF?oc=5",
-   "summary": "Solana Price Prediction: Can SOL Erase Its 2026 Losses Next Year? CryptoRank",
-   "published": 1798338911,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798339270,
-   "id": "1147d9811186ed1a",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "42fb02c4b823d983": {
-   "title": "USDC market cap on Solana falls nearly 40% this year as share slips below 50% - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jMUZ3ZVVVaHhQVFpKZmZwbm5fbXlrT254MTVRTmpucEUzTGpaSnhGV2JzOV94TjhNV1VUVkpMT2RVelFWRGVySE5hdVl2R1h4YndpeHVxSmdTMG4xcEpNWFFpN1JuckZxM2NqbkIzdVRFbTRIQWlQcEpTVQ?oc=5",
-   "summary": "USDC market cap on Solana falls nearly 40% this year as share slips below 50% Crypto Briefing",
-   "published": 1798339176,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798339270,
-   "id": "42fb02c4b823d983",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "09eac83b63b41328": {
-   "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ3ZwWFU3OTA0cjg0QW91ZTZkSEswaU1VWVB1R29QQTRmbmR6MC0wSHRzMXNNSVlfbDViLVEwMXVKZkZPYjAyZDlwdllaYktXbnVSTzZmc0VGdjVZRE5JX1d1OXcyNnJ5blV4YkFWVHVpZ09sakE3REdqTDRFbDhXckRHVW9mbERLbHhDOVVldVZlWFhsd1Jxck1aclpxWGhYaUE3dDVuSVJ6NnNKT1l1b0szbzlFYkRXTnNscmdLT2ZjQVd2V2kwaE56Vy14clhQNFZ4RVhpak5Bdw?oc=5",
-   "summary": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027? The Motley Fool",
-   "published": 1798338720,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798339270,
-   "id": "09eac83b63b41328",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "dd11c5420e83e38f": {
-   "title": "XRP at $0.80 Despite Ripple's Federal Trust Bank Approval — Down 80% From All-Time High - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lQ2NsWW16dVB3bHp0bjBSNjF1OVZkcXFLbUo3S1RDT2hJNDViTVpZcU1BdWJvM3plWUxacmVvTTRjZDVmNUJZOWJtMkkxVUx3aFNGWGdHVEVMaXNEc0RmWktLMHd5ajk1QmlOazJBSGZDOFNmMGc?oc=5",
-   "summary": "XRP at $0.80 Despite Ripple's Federal Trust Bank Approval — Down 80% From All-Time High BigGo Finance",
-   "published": 1798338900,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798339873,
-   "id": "dd11c5420e83e38f",
-   "score": 0.966,
-   "words": [
-    "all-time high",
-    "approval",
-    "down"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "f56cf00d6e711c8a": {
    "title": "Circle's Solana Market Cap Drops $360 Million in a Month, Share Falls Below 50% - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6anl6WTRaYjN0QUdKR2JXS2FoSTdicHpKVlFBN0M5aXdjc09yZlBjOTU4SXNCOXFnSWV0dWt1dnY4U0l6QmxLOGxlUHB0OFVZLV90SQ?oc=5",
@@ -369,25 +287,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 48
-  },
-  "2cd6e6aec4a75b8e": {
-   "title": "The US dollar is on track for its strongest annual gain since 2022 on expectations of a Fed interest rate hike. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFh1R0gtS3BtMUpPeFhwZEt5eFJ6TldfdnZ6cnozbWJGTzRPMUk5cW1TcW1NdGI2ckstZDFkeFZyUzRtNDAyVUF4RDZ5N010WjhmUWVVWlE4a3FkbGlsODEyS0hhdlpvcGR6WkdVMGpCekxZS01RUy1tUWttc3NCTHMyaTNVaG5raUdONkpmRjdDQUplZUEwSTFDZlVLSmRWb3FOaDhqUQ?oc=5",
-   "summary": "The US dollar is on track for its strongest annual gain since 2022 on expectations of a Fed interest rate hike. Vietnam.vn",
-   "published": 1798338927,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798344673,
-   "id": "2cd6e6aec4a75b8e",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "8f3192866c4101d3": {
    "title": "Bitcoin's First Two Red Years in a Row. Is a Bounce Due? for BITSTAMP:BTCUSD by realtrademaster - TradingView",
@@ -711,23 +610,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 62
-  },
-  "5dbe90cb84e1760a": {
-   "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82dWNkLVJBSmYzSkY5SHFtTkV0em56U0xBcVU1dGloMVZ4THBfcy1QQ21OdWVmYm1uR1FpeGRlR01DR0xSeFpxbnYtakgwUFhFMkIyMmt3RFhMZy1VQzBB?oc=5",
-   "summary": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798338849,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798347709,
-   "id": "5dbe90cb84e1760a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "4355f7427f5eff36": {
    "title": "US markets today: NVIDIA, Meta to Tesla — how Magnificent seven stocks performed in 2026 amid AI scrutiny - Livemint",
@@ -36856,7 +36738,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -41817,7 +41699,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "da3ba7d8f0aa9246": {
    "title": "Cardano price: CABOL Compiler Experiment Brings PureDOOM Into UPLC - AD HOC NEWS",
@@ -42210,7 +42092,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "025a46235fcac808": {
    "title": "Bitcoin Recovery Pattern: Schwab Says BTC Moved Before Altcoins - CoinGabbar",
@@ -48735,7 +48617,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "bd0022b5d7fd8d93": {
    "title": "Brazil Central Bank Adds Crypto Topics to Auditor Exam Syllabus - TOKENPOST",
@@ -50034,6 +49916,154 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "8d84fa7307b7fd37": {
+   "title": "South Korea Puts North Korean Crypto Theft at About $7B",
+   "link": "https://thedefiant.io/news/hacks/south-korea-puts-north-korean-crypto-theft-at-about-7b",
+   "summary": "South Korea’s spy agency named Binance in its 2026 tally and warned that North Korea would keep hacking for money in 2027.",
+   "published": 1798512050,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798512084,
+   "id": "8d84fa7307b7fd37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5bc1c1271c62c8a8": {
+   "title": "Hedera Schedules Maintenance, Not a Block Stream Switch",
+   "link": "https://thedefiant.io/news/blockchains/hedera-schedules-maintenance-not-a-block-stream-switch",
+   "summary": "Hedera’s main network already runs v0.79.4. The operator guide puts the switch to a single signed data feed on Jan. 27 with v0.80.",
+   "published": 1798511889,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798512084,
+   "id": "5bc1c1271c62c8a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b53704957f5cb295": {
+   "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "published": 1798511940,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798512084,
+   "id": "b53704957f5cb295",
+   "score": -0.38,
+   "words": [
+    "fear"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "70e02ce20121f7c4": {
+   "title": "An address gets bitcoin twice: do the dollar values match? Plus 3 more findings - Buttondown",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXN4UW5sYzgzYXIxci13bU9aOTVaellTZnF5LWc5d0h5b2k4cldZbkZ6LWpETElLZHRFeExtU2lxell4SV9nZUNoWlRaMjhjSUplOFBkYThFSlJqZXpSU2dXanMyR3NleFNjLUxIVU9Ua2JaVjdxV1JyNDNBSVZsMy1HQVFuUzREX08zdnFnSHlMaXNpWWphM2FtVXFLeUE?oc=5",
+   "summary": "An address gets bitcoin twice: do the dollar values match? Plus 3 more findings Buttondown",
+   "published": 1798511902,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798512084,
+   "id": "70e02ce20121f7c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e590e30ff97cbb0": {
+   "title": "Bitcoin rises 6% weekly to break above $50,000; on-chain activity hits seven-year low - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2hMVUhPdmFpYTU4c0o3TjNTc0hVOEdjbkFfVEZMbnRjNk85Mmo3bDhUZDRFY1NOaXdvcE5RT01kV05DLW5HLThPT29MU3I4VENYMFpmODhEZ1Z0V3ZaakNhNVdzUG5aekVxRW1JMDVyUElNZ19ObkFNeng4b2hYRjNVVVFhRllVdUgwdVlyb3U3dGh2aWtNSU1GRnA?oc=5",
+   "summary": "Bitcoin rises 6% weekly to break above $50,000; on-chain activity hits seven-year low Moomoo",
+   "published": 1798508667,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798512084,
+   "id": "4e590e30ff97cbb0",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "00145f4d3cb003ed": {
+   "title": "Ethereum ETH - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HSldtc1JiNUVmd1pYRWw0Y3NfZTU4Sy1DQjFhUEpXamE0ZnRLMk1wM0t3b09RNWtsM1lPelJYYjI3TzM0MjJaTDItaWhqbUNNc1ZPOWRtZkpNcVF3YXZYaVBLdw?oc=5",
+   "summary": "Ethereum ETH Blockworks",
+   "published": 1798503355,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798512084,
+   "id": "00145f4d3cb003ed",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "492e1e3d15a1fcb0": {
+   "title": "BNB Price Today | Live BNB to USD Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sS3kyS0RHQk9NTkRNbnIybUJYTWhCa25RU0VOdndoN1ZHbHdCenRQVDRjWGliaFZfdWc0SXRqRjBQVmpxdnQ1Qnl6QjNoTHp4?oc=5",
+   "summary": "BNB Price Today | Live BNB to USD Price, Chart & Market Data Binance",
+   "published": 1798447495,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798512084,
+   "id": "492e1e3d15a1fcb0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "a68e251a4b491963": {
+   "title": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hVXNOM1hnZ0JPelk1Vk90OVdrb285N18zYjFla1p3WU1Ma0xCZmNKakdiQm4yRmUwSlBUZGFWODVwTzJGUGhTVmVkNUJ6dllVSWkzTUxOTDNJSFB0VlJXS1hyenVSRlFpMm9ab1BBUzd4N0pBZFhj?oc=5",
+   "summary": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798500488,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798512084,
+   "id": "a68e251a4b491963",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
