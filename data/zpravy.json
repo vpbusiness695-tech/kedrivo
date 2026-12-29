@@ -1,68 +1,5 @@
 {
  "articles": {
-  "d5eed9736cce90ac": {
-   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-   "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
-   "published": 1798406435,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798406470,
-   "id": "d5eed9736cce90ac",
-   "score": -0.501,
-   "words": [
-    "down",
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "0222bb28ddf2dc3f": {
-   "title": "Scroll upgrade: secure SCR and DeFi funds by December 31 - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xZkFHVmNYSVljRFFmaUhiN2dsMUhma2lYckk0RjZHdVl3RTF2TEwtQTJqY01GSS1jd05vZktUbE9NajFjVzhwRldIWWVQMVlScGVHeGxXU2NKUVRZbm9STloyZElTSkJTM29iLWE3UUpiM2h3YU1tZA?oc=5",
-   "summary": "Scroll upgrade: secure SCR and DeFi funds by December 31 CryptoTicker.io",
-   "published": 1798406198,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798406470,
-   "id": "0222bb28ddf2dc3f",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ba8dc207d2d185e9": {
-   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever - The Block",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHNpZTFkRlQwSG5VanpHbENUZkV0RTJvU2hoUldVTm5QN1hNcUpyc3NqSllGOFBRSGR2a1luNmhFMi1Ib3VEZ1FQNWVnUi1VX2FnMHJfY0tGcDJBamt1M2lmWFRrRnJwOFJWcnRpV0xubDJ6d2U1UTFoRTVuSmhQdjdDb3Rfbzdad09HTldTOE5TQmhCb2FzYUFRemRKbXIwc0V3cTJHc1NZeHdTR2FWRFd6dkNEYVdZVjY2WU9iT2dYOHhFdDYyNDNB?oc=5",
-   "summary": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever The Block",
-   "published": 1798406435,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798407086,
-   "id": "ba8dc207d2d185e9",
-   "score": -0.678,
-   "words": [
-    "down",
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "47cca4c3fb8884c8": {
    "title": "Ethereum Price Tests $1,600: Can Bulls Defend This Key Support? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fdG84UUhZaXhMVTJHMXRRaDNCamt3dzl2LUtKd1BIWVVqVlZsZkEtbjNjXzdESElSQzVKbDJ5VjZraEVPTm93TkY0elN1Y2xZRjF1bVlvcS1Ndw?oc=5",
@@ -1631,25 +1568,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "ae63d5e3e55747a1": {
-   "title": "🚨 XRP ITS ALL PLANNED! (OMG ACTUAL PROOF) - YouTube - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9hTk4wWmt5aGVyRWM2WXpTaldJYmNyMzJlbmlfZ0VIMk5MNGJLck8xYWtxeGdQYzFJRDNJ?oc=5",
-   "summary": "🚨 XRP ITS ALL PLANNED! (OMG ACTUAL PROOF) - YouTube Howl.link",
-   "published": 1798406312,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798417270,
-   "id": "ae63d5e3e55747a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "43207f28a82b1dc6": {
    "title": "Dogecoin 5.26 billion new coins yearly - Startup Fortune",
@@ -10300,23 +10218,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6bba37019dc6e471": {
-   "title": "China Threatens Retaliation Over US Curbs on Nvidia and AMD AI Chip Exports - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDZyVG9sb3VQRGJ4RDhodTJhdXg0bmt2WWpiamZXZUR5MjNDTW1sbUtvRzNCMjZHVks1NTlDN2JzektqaHZrV19tQ0N4ck5Nd1hiNWFGMnVMdmNYemV4Vnc4RjlJdElQM0dYSGhxWTJheHBQdmFPVlJkUEFFMVFnZHAyTXJ1SGtleEV5ZnVSS2FsUWhiTldfakhQRlo0OEI3WXNlUXRmYTNGTU1FVW5QblMwbw?oc=5",
-   "summary": "China Threatens Retaliation Over US Curbs on Nvidia and AMD AI Chip Exports CryptoRank",
-   "published": 1798406190,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798449677,
-   "id": "6bba37019dc6e471",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -19219,23 +19120,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3eb32e65532522ad": {
-   "title": "Vanar Price (VANRY/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90VjA3N3ZGNUlyLTRILWxVM1otM3Q3WUxhOUExYW5KR0paSGJuRkZpdWNyWTZwaGRvaWpxNlMzZTVnOEpOaVBBMkRxVXYtRGduSnVj?oc=5",
-   "summary": "Vanar Price (VANRY/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798406100,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798470098,
-   "id": "3eb32e65532522ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "b04ed7618dc86fbe": {
    "title": "Convert 0.01 LTC (Litecoin) to PKR (Pakistani Rupee) - Bybit",
@@ -46751,7 +46635,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1a32f5c25806705d": {
    "title": "3 Altcoins That Could Lead the First Crypto Rally of 2027 - CryptoRank",
@@ -53804,7 +53688,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7b847f3c06148df7": {
    "title": "CEX.IO Halts Withdrawals After Detecting Unusual Activity",
@@ -54503,7 +54387,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0897d801c8f6d900": {
    "title": "Kazakhstan Launches State-Backed Bitcoin Mining Project, Taking 10% of Every BTC Mined - Yahoo Finance",
@@ -54993,7 +54877,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e1a836d274753052": {
    "title": "Bitcoin mining fees swallow $96,500 in 30 seconds - Crypto News",
@@ -55308,7 +55192,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7c3948b8fcebeb70": {
    "title": "Bitcoin Fails at 50,000 as Wave (4) Ends, 45,000 in View – 29 December 2026 - FinanceFeeds",
@@ -55565,7 +55449,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "188e6187e6dfec2e": {
    "title": "How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean",
@@ -56113,6 +55997,142 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "4736ce29d004ca03": {
+   "title": "Oh My Pi Missed Its AI Reviewer's Call for a Human",
+   "link": "https://thedefiant.io/frontier/ai/oh-my-pi-missed-its-ai-reviewer-s-call-for-a-human",
+   "summary": "An authorized test reached the coding agent’s main branch 26 days later. The team patched the flaw and added human approval for npm and Homebrew releases.",
+   "published": 1798578706,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798579266,
+   "id": "4736ce29d004ca03",
+   "score": 0.245,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b63250f4b22b3deb": {
+   "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTmdtSWZaY3RDeng4OThVRzdicFdwV2JvalVJUWVDbDRJSFlTMlVybXJIZm4wOC1WVnRzUi0tNE03RVBPbjdwcFlVZGVyWWhyMF90OThHaHJ3UHh6bDY4ekVkcEhsSWI0YjE3UkdZLTdySHdKdi13UHFZSGxTa2VkWHFVZFFOU2Y5RXhjbkpKYzdQNUNocVVKMjNUOHVrazBQRXQ1QWdMNjJNd21TUEFkdWpPRFNZNDVId3kySw?oc=5",
+   "summary": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? Nasdaq",
+   "published": 1798575600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798579266,
+   "id": "b63250f4b22b3deb",
+   "score": 0.678,
+   "words": [
+    "gains",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "f129c01ce729c457": {
+   "title": "Where to Buy Bitcoin – Pick an Exchange or ETF, and Skip Bitcoin ATMs - Money Crashers",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Rams2QjNVNEoxTnFjT1gyX2p0eVRzcGtYZF9IUmVwb0ozSW0zQnVYTGx5Z3VDQ1JpS3MwdDN3QlZycElPLThibllMUkZ0ejlFZWhGR2taeFdPbFRRQlM5Nw?oc=5",
+   "summary": "Where to Buy Bitcoin – Pick an Exchange or ETF, and Skip Bitcoin ATMs Money Crashers",
+   "published": 1798578000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798579266,
+   "id": "f129c01ce729c457",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9a5c357a8023a74": {
+   "title": "When Will Bitcoin Price Hit $100,000 Again? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CZHdxNzF5VW55Yml1cUl1NWNiMm9NRjQ2ZTR5d3NLc3BqcmFFRFNtZlp6cEdjTUFHVnNBSV9jZTd3c0h1RmdkeGlPOU9sblJvX1VBbFVkbGY?oc=5",
+   "summary": "When Will Bitcoin Price Hit $100,000 Again? Cryptonews.net",
+   "published": 1798578837,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798579266,
+   "id": "f9a5c357a8023a74",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d0aaa1abfd01e662": {
+   "title": "Binance Alerts Ethereum L2 Users Ahead of January 2027 Deadline: Reason - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyYjJ0dEJKZ0xBQ0taNVQxMFNZajIyVzhXM0l5STB1NFpuaHBGZ1VmVzFrODhYS3FXbF9sbFpQYmt5NTE0eFoxVjZ5dGdtbmVWaE15TVh5MGtWQlFR?oc=5",
+   "summary": "Binance Alerts Ethereum L2 Users Ahead of January 2027 Deadline: Reason Cryptonews.net",
+   "published": 1798578835,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798579266,
+   "id": "d0aaa1abfd01e662",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "afba55c1e0937ed9": {
+   "title": "Solana Unveils Roadmap to Introduce Quantum-Resistant Security on Mainnet by February 2027 - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGVTMlJWS2FFdzZBSkpMZ210Nm1vaXVqRzJ1RHJ5MjFEYndFRUZCdVpaY1liR0oxUU84T1VwaExiLWNHS09rSmNCdWZDa2NYNUl2UVdXcW9jMWVrREFoWmozTmhZWmExUFE5WmV4b3ZjZ0NpQU1qckVqZ3ExXzRyM2h3ek5NamZ2UHZNdWMyZ1FfTnhlXzJFdUVodWdWT0dyVEd5aVNlRHI5YzM2aGlhaERhSEVGM3pGMlpwRzJDYm9XZUlBMWVKMkRrVi1mMXdTQk9kZi1nbjlrdDd4ZW9GbXF3?oc=5",
+   "summary": "Solana Unveils Roadmap to Introduce Quantum-Resistant Security on Mainnet by February 2027 WEEX",
+   "published": 1798575383,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798579266,
+   "id": "afba55c1e0937ed9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b25a768377515838": {
+   "title": "The Federal Reserve’s 2027 test: inflation, interest rates and jobs - dukagjini.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUVNiUFBib05zbmQ1UGE1NU9yYTlBNVlrTkRaNkJaYm4wUWtoRFV1NUpHUTVYSVpuc1NsQVlXRk5yQV9zVzJsQW44X3VablZiZ2h2YmhRa2szcUJjOUlCaHpPZmRtcU9ZRWVVVUFZQmVNT3NBM19MUmJ3Wk5LQkRtSTEyek91bU0?oc=5",
+   "summary": "The Federal Reserve’s 2027 test: inflation, interest rates and jobs dukagjini.com",
+   "published": 1798578805,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798579266,
+   "id": "b25a768377515838",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
