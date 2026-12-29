@@ -1,102 +1,5 @@
 {
  "articles": {
-  "fc4c9f9cca0804df": {
-   "title": "Solana Traders Swapped $8.08 Billion in a Week. SOL Still Struggles to Hold $60",
-   "link": "https://bitcoinist.com/solana-price-dex-volume-60/",
-   "summary": "More swaps can boost revenue for trading apps without leaving customers holding more SOL.",
-   "published": 1798374127,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798374688,
-   "id": "fc4c9f9cca0804df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f99b4b42542aba82": {
-   "title": "Ethereum price Today at 7:30 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzb1B6RkM4VC1GMWhmUW9CYlloSTJPRGx5dVRnaW1GOXZ0YTJ5S2dUc21QU050Ul8xamc5d2wweG41aTV4LUpnN3h4cnkwcVVlbEQ0VUZ6aE9wd1Z2MG9vUDk2LVFIVExET3VURDd1NlZqRmZqT1E?oc=5",
-   "summary": "Ethereum price Today at 7:30 am ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798374421,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798374688,
-   "id": "f99b4b42542aba82",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 61
-  },
-  "7f5ad39c0fef89bf": {
-   "title": "Ethereum price on 27 Dec at 7:25 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00QWQtaHpkbTBiaEZITHlWZmlia0EtRWpJbHVOMm5HamNwcDZMYVU2am9scE9feEoteGR6cVdMSHNZb3B6V09YUEpFQktFNDAzaVdWVHBGSmhzSUotUi11czE0N0h5Ym1IOURMOFZKNHJIM1FqclE?oc=5",
-   "summary": "Ethereum price on 27 Dec at 7:25 am ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798374300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798374688,
-   "id": "7f5ad39c0fef89bf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 61
-  },
-  "7d5129d0d75fc7b8": {
-   "title": "XRP could post worst-ever Q4 loss - roundtable.io",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lenlKaGkyYkZWT0ZWYnRkU2I2R1RDNm9LM3N2ZTdzcVNqbjNrNGQ5cC11ck5iOENJOFBYZDRqenRRNXlLYkJrSW11QzdxODJOc01HY1FiSUQwRkVVTFdGbnVuaVcxT3B2dkJvWA?oc=5",
-   "summary": "XRP could post worst-ever Q4 loss roundtable.io",
-   "published": 1798374323,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798374688,
-   "id": "7d5129d0d75fc7b8",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "75d88e75899e37d0": {
-   "title": "Cardano price Today at 7:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZSDFDaTB6S0hrSDVEWUZEaWlLQlJWRDFMalFvakZQZHJRdXRWYXRzUEhHMktjejJjaHMxRURyLS02RFBXa0V2VGtrUzRFUTEwNGxWOWVLc0w0V1EtdXhSZks5TTJVR3lDMDVzclc4SlJrQ0h0?oc=5",
-   "summary": "Cardano price Today at 7:30 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798374421,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798374688,
-   "id": "75d88e75899e37d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 61
-  },
   "fc08587280430b50": {
    "title": "Russian Senate Backs VAT Break for Eligible USDT Sales",
    "link": "https://thedefiant.io/converge/regulation/russian-senate-backs-vat-break-for-eligible-usdt-sales",
@@ -111,84 +14,6 @@
     "lists"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "df237a960c0bd089": {
-   "title": "Ethereum price on 27 Dec at 12:35 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QSGhEOHdYZG5kNVdCQkhseW9Ga21NTDVvUkF5YUljOGR6V2gtR2J1SDZscks3MjZoTHFTNkZoMnhrbzFQNjFBMVRVNWUtejRYdC15TnpkdnVGWV9FbE9odnVVa1FfT19XVXJhMjYtYTFHVnNXWWRZ?oc=5",
-   "summary": "Ethereum price on 27 Dec at 12:35 am ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798374420,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798375866,
-   "id": "df237a960c0bd089",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 61
-  },
-  "04132d42c90c4f44": {
-   "title": "Dogecoin Price Falls Below $0.05. 85% of Payments Moved Under 1 DOGE - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjViejJLTzZQb0lNa216RW9QNzY3endKNG83UzdEQkZwNHRJanNOWjV3Sk5QNHFzbVJncHpOejZuTUxOTnNlaUs3MEF3U3k1LVB0MVdvcTNLY0lBYlcwVDJHU3BoSlBXR2N6dk5ZVEo3em1ER1JxV3kySTM3SzdDeEZab29qVjI4MnNVSFZDYUg3NEcwUVJmdmd2NlBtNTNLZVJiWnhqNWNnVFg3aWZaX2V4aVVPMHVXb0pnOUhRREU?oc=5",
-   "summary": "Dogecoin Price Falls Below $0.05. 85% of Payments Moved Under 1 DOGE TradingView",
-   "published": 1798374366,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798375866,
-   "id": "04132d42c90c4f44",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "02be6b9a493ec63d": {
-   "title": "Dogecoin Price Prediction 2026–2030: Can DOGE Recover? - SunCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGbVJkajJobkN5OElNZVJKblhwNjhDNHNMYWlYQUpyMEJ0R3VNU3NCSV84cFl3S2tUMFRxUHItODQ0RWFNb0FSQmNib3dNNHZRSF9FYzcwTktOMVpxTGl0TTdObzhzNE9xZi1VVXc2ekxHWWEtWE1EZVdn?oc=5",
-   "summary": "Dogecoin Price Prediction 2026–2030: Can DOGE Recover? SunCrypto",
-   "published": 1798374630,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798375866,
-   "id": "02be6b9a493ec63d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c68055879aa3a98f": {
-   "title": "Dogecoin Closes Below $0.05 After Two Days Above That Level - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKbmtjMWx5SVR2b0EzVEoyVy1uQ1NldE4wVm1GRHlidklBY3g5dWRsb1pIczdidGs1cmxXZVVKVDdSTHJUTGp4ZmJOOVRwUS13MHRrQ1NVMVk1QQ?oc=5",
-   "summary": "Dogecoin Closes Below $0.05 After Two Days Above That Level TOKENPOST",
-   "published": 1798374649,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798375866,
-   "id": "c68055879aa3a98f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -8744,27 +8569,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2929e8ece3a4e73d": {
-   "title": "Dogecoin Price Falls Below $0.05. 85% of Payments Moved Under 1 DOGE - NewsBTC",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYcEdWU2c4Mkcyb3lvNldhZnRtalkxVnBzOEpHY3BjbkhJRmVvUk9qQnVHN1pvT3hJMWhCbE5ZZVZMckc0QkdnOVgwSUQtOUt0SUFpb3g4T0llVUZHLXdlTHBjTk9FNWRSRERodTUzOEswdm5aZ2JYYkVDcmFRUdIBgwFBVV95cUxQdGx0ZDNGdDdQbERnVWx2TTQzaEtWdFdMdTY3SU5RX0llZDFneWQ3SW5lcWRadE5FQXVCUHZVZ2pzaEptOTVCbGFTRDgtWEdvYmpJaDcwZ2xLZWhQTzRwdnpyUndpamFQX3cwV3Z2X0Z2RDFYWjZ6SmdRMnQ2VXhQOGFxRQ?oc=5",
-   "summary": "Dogecoin Price Falls Below $0.05. 85% of Payments Moved Under 1 DOGE NewsBTC",
-   "published": 1798374366,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798417270,
-   "id": "2929e8ece3a4e73d",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9c312684ef01cf89": {
    "title": "Cardano price Today at 8:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -22410,25 +22214,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "85c847feb65ecc23": {
-   "title": "XRP Price Closes Above $0.80 Again on 72% Less Spot Volume - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56ajdlRjlndWZtM0tiZ2tMOTZwOGNIUGNuU0NMM1NKYWZCVWdRS2NoS3ZlZnFkRnl5eDFITzViUndFMDhzRzF2cWNFeS01bXk2a1hVNVk2aVFxbTJJaG9GeGpTRHZBdmEwXzYyVHZtN1doaHplRUtr?oc=5",
-   "summary": "XRP Price Closes Above $0.80 Again on 72% Less Spot Volume CryptoRank",
-   "published": 1798374084,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798459871,
-   "id": "85c847feb65ecc23",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3b7fb44b44c13bef": {
    "title": "Key facts: Dogecoin ETF objective ends, Jan. 4 halt expected; GOPAX partly resumes transfers - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOanVISEl1V250MEx1dTVkbGRqT0g0X1kweFctZEd5eVQ4M0FuNVg2WFdPWTVsek5ycm9sX2NKT3ZHaUFtRVMyRzBqdVJxZFZZUHdfeUdMWjExSThTSWZueWUtUEw2WFBoRHpmRTZaaUpHVVF1UFRJSUZfMHpJc1JxNEJJYWJUaTE2bUhQUkxNNGxBbmRLaW40YjJzSE44dXpiUG1zdVZKSjlzcDFEb3ZxdTNnWkJmXzBpaTlGRXA1NWk0VEFHdXpHSVdfTWhXT3d0V3ExTTVDQlNKSDlwZkdiTXo2V2Q?oc=5",
@@ -27182,7 +26967,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "38a3a07584dc931d": {
    "title": "Russell 2000 Today: What Small-Cap Investors Need to Know at the Opening Bell - AOL.com",
@@ -27919,7 +27704,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "6b2390659addbac1": {
    "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook. - MarketWatch",
@@ -28214,7 +27999,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "13d13d0f11d24b07": {
    "title": "LIT Price Jumps 57%. Can Lighter Buy Its Way Back to $3?",
@@ -28688,7 +28473,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "969598d1bb2928b8": {
    "title": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
@@ -29998,7 +29783,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "6f0a70447f710882": {
    "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
@@ -32486,7 +32271,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "9fe20767263b9af3": {
    "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
@@ -35046,7 +34831,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "5ca0c0e79f515fe9": {
    "title": "Trump calls Fed ‘most dangerous enemy’ of the US - American Banker",
@@ -35837,7 +35622,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 5
+   "cluster_size": 7
   },
   "3eeafaadb96d436e": {
    "title": "Is this bitcoin's Santa Claus rally? - Yahoo Finance UK",
@@ -37557,7 +37342,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 7
   },
   "a20ce9e2a8d33ab7": {
    "title": "Michael Saylor’s Strategy Pauses Bitcoin Buying - The Information",
@@ -42228,7 +42013,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d1ab661769e623dc": {
    "title": "Bitcoin Climbs to $49,176 as Crypto Market Value Slips - TOKENPOST",
@@ -43064,7 +42849,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "253b85300af5ca11": {
    "title": "Bitcoin ETFs draw $449.3m in three days as Fidelity recovers $10b milestone - Crypto News",
@@ -49291,7 +49076,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "12438df0eeb9d957": {
    "title": "Crypto Regulation: South Korea Plans to Let Banks Test Blockchain - The Market Periodical",
@@ -49984,7 +49769,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "212d9508b718d541": {
    "title": "Kasplex to End Layer 2 Services, Urges KAS Withdrawals",
@@ -50137,7 +49922,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9ced1992009a4948": {
    "title": "India not ready for comprehensive crypto regulation, says parliamentary panel - The Economic Times",
@@ -50154,7 +49939,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bb6734536fae128e": {
    "title": "MiCA: the ESMA registry accumulates errors - Bit2Me News",
@@ -50297,6 +50082,277 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "6dd1e58c491add7b": {
+   "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
+   "link": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
+   "summary": "Databricks, Lambda AI and Nscale are other potential IPO candidates for 2027.",
+   "published": 1798547400,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798547500,
+   "id": "6dd1e58c491add7b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8511c78ad36c6ba1": {
+   "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
+   "link": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
+   "summary": "With the 10-year Treasury yield above 5%, economist Mark Zandi puts a number on how much more the economy can take. Plus, how Google got Gemini back in the AI race.",
+   "published": 1798547280,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798547500,
+   "id": "8511c78ad36c6ba1",
+   "score": -0.635,
+   "words": [
+    "recession"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39fca0f885ee0fd4": {
+   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMVA1OE1KNnN1VWROMzRaVG9zaG1CY0ZodXJURFRRaWtFY1N6VzNhQ1NDWmNta05NSnh4N1liR2ZtdGs1RjFpY3hLbnhyT0k2RDVYQW15ZGVxRTNZYjRzd1RFbml5MmV2S25YamU5eFZIZkhKbjN3bm5aUDlEVnlicHNzRGVZSVB0UkF1QnMtcGsxQWtleDFXckZUVjlPRG5WTnFYX2NEUGxwT3Q2eWNDV0txbWtLRjA5N0VOZ2hiS051bFE?oc=5",
+   "summary": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says TradingView",
+   "published": 1798546314,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798547500,
+   "id": "39fca0f885ee0fd4",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b8934527044a91e7": {
+   "title": "TAXATION | Moving Bitcoin to Your Own Wallet Can Count Twice in EU Tax Reports - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxZEgwVGs3RmVXdnVyZ0hFUTRCTzlKT3ZBT3hRNm80MzFGX1RSY1RZRUZIVlY4dVQ1Nmd1WElaR3RqYjliX2Y3MzE2X1NFMjVEMF9Lek8xaHFucVBQSGtxbWpHaDk2QUMzdWxlV1dmYVFJd3hrd21odg?oc=5",
+   "summary": "TAXATION | Moving Bitcoin to Your Own Wallet Can Count Twice in EU Tax Reports BitKE",
+   "published": 1798545600,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798547500,
+   "id": "b8934527044a91e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "513ae47d5da53e11": {
+   "title": "U.S. Democrats Signal Tougher Crypto Oversight, Raising Uncertainty Over Next Year’s Market Structure Legislation - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DNGswOFE2NmJHbWVGVEtWNk9TaVFWWWgyTW12RGVOYTFIM1M5d3k4b2ZhMXAwcUhFazNCSFZMczZ3MlVXSHNuNFA1M2J2R0padkgtbQ?oc=5",
+   "summary": "U.S. Democrats Signal Tougher Crypto Oversight, Raising Uncertainty Over Next Year’s Market Structure Legislation bloomingbit",
+   "published": 1798547101,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798547500,
+   "id": "513ae47d5da53e11",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "568b5398a6a69236": {
+   "title": "Bithumb to List This Altcoin: Trading Start Time Announced - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcy1GWEM4UzlVUEFwVWtPLUV3ZGRHSTNjY1daOEsyc3VyUV9tQk1Gb0ZVSFdCTloxdkVYYVdCNm9tRFZoOGdKY0hvRGYtZHgtNnBEbjFtMzdKZkNIdERYZFNBS2tTWUstemcwSW5PVUgwazVKTUZWeFZ1SWp3S2kwSi1SR050aExfdEpfZ05LV2o0RXRmMURxc3hpMjE?oc=5",
+   "summary": "Bithumb to List This Altcoin: Trading Start Time Announced Koin Bülteni",
+   "published": 1798522511,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798547500,
+   "id": "568b5398a6a69236",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a9f8f2877c50de8": {
+   "title": "XRP Ledger Post-Quantum Vote by March: What Holders Should Know - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRldCYlR6WGJRSGhJbUJfTW4yVm95S0tTRHQ0b2hQbEcxREtMSHRhR2NzdFhTNGtsck1tRTFoR214WEtNQUJ2N3NLdG5RY1o1ZmZ4amNEdDg2Wk5hVVhmX0pvZ3dfMk82aHlPLWFPVEUxcHg0S1czRFJheGFubkg1LVhDZjZCTXRVRnhv?oc=5",
+   "summary": "XRP Ledger Post-Quantum Vote by March: What Holders Should Know CoinGabbar",
+   "published": 1798544700,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798547500,
+   "id": "2a9f8f2877c50de8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c8a4451b629a59dc": {
+   "title": "Oraichain Mainnet Upgrade: Will ORAI Liquidity Unite at 1:1? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFRCeU9XYXRNUFhVQlF2Z1F2NnVDa0Z2TFpJRUxCeERHYkd6TzlCZURROTViVlN2N2l1OWYtaWFTQkhya3o1ZkFwemZpQ3RnX0lwTjFfeG1DaFRWc3BwWEU1aTdEUjZJcTJQM3VUZDZ1UVlPQW9kOUpqTjZ2QW5GSw?oc=5",
+   "summary": "Oraichain Mainnet Upgrade: Will ORAI Liquidity Unite at 1:1? CoinGabbar",
+   "published": 1798547100,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798547500,
+   "id": "c8a4451b629a59dc",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5e897c591ff4978a": {
+   "title": "Key facts: Cardano's Dijkstra fork activates on Preview; Node v12.0.1 gets config fixes - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVWxPTE9mLUhsaHU3bXVabW1yQktOYW9acWR5cTdLenVENkw4WTdFWnlBNG5ScVdpTWtZckZyUzhJZW1PcHhoMV9sWU50VHhVUElFUWVkNV85U29PWUU1NDRmdXV0d0gyc3I4RUk5ZDhVUGJDd0RXVTJyMHJ1UXcxaGQ3QXFTcDlpOXVqcmNuOTlUVG5vdEl1MDNOTldOakNkUTd4RWZYOEE3R0h3bWdfRTFCblpYMkt4azFyR0p3VnJhQURTRVRmanZiS2RQbWZLN1B0S1l2bjQyUWpEcV96Uw?oc=5",
+   "summary": "Key facts: Cardano's Dijkstra fork activates on Preview; Node v12.0.1 gets config fixes TradingView",
+   "published": 1798545600,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798547500,
+   "id": "5e897c591ff4978a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99688f3ac153cbce": {
+   "title": "The first Vietnamese cryptocurrency exchange has revealed 16 cryptocurrencies to be selected. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDh5RUUzdmk3NEdvMXpVRUNRWHJWdG0xd2I1bmZSOGJLeFJYcmk3VE1JZDJRbzUwUjJuN3lBOWh4UmxzbWFXZUIzcy1uY3Q0emVObExlSDVOT2tCa1p1QlVaQ1FMLTVXc3I4Ym5IYzh4NExxMUpUNnpyenl3OE5zbFZjVGN1NThMeDlhZnByeTlxREFROEd6bm1zZXpkbG8?oc=5",
+   "summary": "The first Vietnamese cryptocurrency exchange has revealed 16 cryptocurrencies to be selected. Vietnam.vn",
+   "published": 1798538344,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798547500,
+   "id": "99688f3ac153cbce",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e638172c94f3063f": {
+   "title": "India not ready for comprehensive crypto regulation, says parliamentary panel - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTzRUM2o3SjRSU2tzMUdTbG9fZHVxSC1qamdEZlZCOVd1cEhXY3ZLNEdXOGNSNTBKMkFnbzFKeGR5dnVTWllTUDA1WER2N0kwMXhqQXhjWG0yWlNVaUxzMkI0UWU0WlMwenJMazBZaHFVY2hYU0tPVTVqTkhDSnlCVjZOTG5Dd1N2WjU5d3BXVkdKazBkMmI2R2RseThab2JwTmZ5ZEVZel9kLU83eERRWUg5c2JXNElLOHNCT3lld3lLTVRKMlFBb2IxcWVBaVJjc3FWc3FpZ3dEUmY4M3JSenBUWl8zd9IB6wFBVV95cUxNdmppMERLWTU0U1A4NHFKREFERlV2a1J1c3pYOFVkOWNvNndMbTlxdVhwZzkwMnRpX0N3R1ZfSDNNYmFqc2duUWNEQVN0akloa3BOV1FRQkp2QXZyMlV5ZXE3QUFtOEFsTnV2elhKUDczaDhXUXR3ZnhPcDBwbGNOaWd5WGJuLU1EQXBMX3RSNmdLeGtXSlJ0b3lONjBReXF3ZE1vZ3VOYmlwcmVjNDFla0RDR3VBOU1iMHlFMjgxdGZNNzdVbms5dWdTaWZvVjVjd3ZzR2xUcS1SWWxuRnRUWXBCbVQ3U01NcEZJ?oc=5",
+   "summary": "India not ready for comprehensive crypto regulation, says parliamentary panel The Economic Times",
+   "published": 1798546181,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798547500,
+   "id": "e638172c94f3063f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "4b423b6ab6238b85": {
+   "title": "South Korea’s Blockchain Waiver Plan Excludes Stablecoins - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWpmY2xCN2xGX0JMUEEtbmV4VlVpd2duVG5EUWttaFVRSW81Z19YRm1jMjBTNDM4YjZ1UUQzTXRiMEJrNnBRODRITk45NmdOc2hkTEc5MFE0RVlKMGhVQXk3TTgyNkxhUWE2RFVQVnVRaU1DWXRJLS1yTGxSeHZkOXlsSmxneUMxdEZlZjNnS2FtcTZrTkhQLTR3bjgxOXlZ?oc=5",
+   "summary": "South Korea’s Blockchain Waiver Plan Excludes Stablecoins The Defiant",
+   "published": 1798539806,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798547500,
+   "id": "4b423b6ab6238b85",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e814842d32f24a0b": {
+   "title": "Guardarian: Bridging traditional finance and Web3 - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNalhIZVMzYzRONHFESTYwM0NZOGY4VlJkUFVhNWN5ZnlUM3pjNC1pb3hVQ29kVW1QYUVOVy1QYllObDFya0RmOXZaQllmU0lOeTZ2aDNwUmo5SUdKcFdDcVZvdHBMWlhvNjlVbV8zXy1yLXRjRG51akxpQ3VaYnQwSEwtUzk0SXhVOVJfbjdJWFhRbmRi0gGkAUFVX3lxTE80d3BzcWFZR3lxN3p4SFRvZTBmRG90TUt0MmREZ1lpS2hhWVRQR0dOV2pHMHBZT0doMU52M2hrUmhjX1ljV0xOMTh4M0ZiS0xwZXQ4UU9mOTdTQy1MdFZRbkF4RE41ZktqTnkzbW1Da2NpSHBwQkZvc1QtQXJXLXhuYkhJNzVKNmpjcnlNZjBCXzdqY3V5MmhDUDNWQXE4LWNYTFF3?oc=5",
+   "summary": "Guardarian: Bridging traditional finance and Web3 Gulf News",
+   "published": 1798547012,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798547500,
+   "id": "e814842d32f24a0b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9f72ffae4afb8bf": {
+   "title": "Russian law requires crypto exchanges to withhold tax in 2028 - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5paGU3Wi1hZXBLQ3A3eXdKWXZDTEczV3lMa2psUjdpS2YwaXp4aW1CcE9CU2hmMzVrWnNORXJMckgxMEwzcldKX1pLSFVwQ3VwVThNV2VWLVBiTjVYalRLUVNfcDNiN0k?oc=5",
+   "summary": "Russian law requires crypto exchanges to withhold tax in 2028 The Cryptonomist",
+   "published": 1798546761,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798547500,
+   "id": "f9f72ffae4afb8bf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b37a06c58c13cd56": {
+   "title": "Azerbaijan’s proposed crypto payment ban would spare ownership and trading - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jay1fOWhpeE1Pdk95cHdkNlRXbjR6UFNPbWNXY1prYlpPRTl3V3l0N2l3S0o4dTlDcFd0RklPSzExRHFiNERjWmRiTm9Hb1BlMUlGTk1PZUE5c0hrMDZkS0JnYXVZRXVQ?oc=5",
+   "summary": "Azerbaijan’s proposed crypto payment ban would spare ownership and trading The Cryptonomist",
+   "published": 1798547075,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798547500,
+   "id": "b37a06c58c13cd56",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
