@@ -1,24 +1,5 @@
 {
  "articles": {
-  "5f9c16f6884014d5": {
-   "title": "XRP escrow-burn proposal cannot take effect bef... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXlsTEZkRHc3aV80eHNKRnVlZDB0U05tSUhra05USVhhQk1tN1ZGVktQVE1aRERPaVZMVUVBcENhMlZxTGhLM282cWRaR0Y3OVRSeHUzdEd4cHdINWpTLXJKWTBQOEVERnRDSlJXZXdWSEQyQ0VZM1Byb0NqZW56MTQzV25Wd1N5THlRbG9MZms0MnBZXzV4cW1LMA?oc=5",
-   "summary": "XRP escrow-burn proposal cannot take effect bef... Pluang",
-   "published": 1798338290,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798338610,
-   "id": "5f9c16f6884014d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1147d9811186ed1a": {
    "title": "Solana Price Prediction: Can SOL Erase Its 2026 Losses Next Year? - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVWlBQzV5REpqcnR6Tkp4SnVHalBkRnhCbmxTUXdLci1CLVV2Z3c3eW5CbkpFUHh6Slp0cjlZampvTVJqZFlKb1p3Z3FUZVBxSjkxUXRoUFRmOVRJNHhTU2I5N2ppSlFKTUxEdzlaNDFJSE1oekRSMGhiN2dQZl9kZ2FCRDliRFhPZEZsUTVNNVNtQ3hUd051ZW1aR2Z3QXhPRDhF?oc=5",
@@ -3403,25 +3384,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "327fe25eec6fd61b": {
-   "title": "Bitcoin Quantum Fix Could Cost Small Wallets the Most - Memeburn",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XcS1uM0JyTkhLVjlZNXpDOWpBSHEwc3FEdGQySGJlS3Q1V0kwVGRPR0N0YnR4cGR6TXdMbFIzLTBXZWpiRU1hbHJYeGx2bmRfNldGR3AzU0p0Zw?oc=5",
-   "summary": "Bitcoin Quantum Fix Could Cost Small Wallets the Most Memeburn",
-   "published": 1798338314,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798360286,
-   "id": "327fe25eec6fd61b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -6852,23 +6814,6 @@
    "words": [
     "down"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a4cfc6d0c62febaf": {
-   "title": "KOSPI's 'January Effect' Occurred 7 of Last 10 Years…Next Year, US Tightening and Semiconductors Could Hold It Back - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44anl6LUJ2eUt5U0ZwWlNmSWYxbTFwYTRtS3pLSjE2bnJQMVF0NmoyNnNhSl9jUHZYM3pReE5xNjRSQUNTbXhKN1NBU0JXdU5oTl9XYy1OcGtlT093Z0Q1TWRQQlFTU1gyWjBhWXVuZTVMY09obFE?oc=5",
-   "summary": "KOSPI's 'January Effect' Occurred 7 of Last 10 Years…Next Year, US Tightening and Semiconductors Could Hold It Back BigGo Finance",
-   "published": 1798338300,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798373469,
-   "id": "a4cfc6d0c62febaf",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -28561,7 +28506,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "db32103e26b0078b": {
    "title": "Firm dollar, Fed rate hike bets keep gold under pressure - TradingView",
@@ -33327,7 +33272,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "9424cccbac8afe89": {
    "title": "Scam Sniffer Flags Suspected Ultron Bridge Withdrawals",
@@ -46003,7 +45948,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cf5fb8e424f2fdf2": {
    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
@@ -49438,7 +49383,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cd6d9ac1fcd177fe": {
    "title": "Jacksonville vs Dallas: Spread - Coinbase",
@@ -49934,7 +49879,161 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "2fbb9aec92375c67": {
+   "title": "Bitcoin, Ethereum Hold Up, but XRP, Dogecoin Slide After Trump Strikes Cuba: Analyst Says BTC's Next Test - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU1NUU3Rla2g2N2NoTjB0U3FhOWcyZUdnejBBbFdmWHV2U0FlWll3S293ZDdNU0tuQVVNTEVCYXF1ZjlETXV3WUdWNjQ4Zk4zbWhxQlNfM3hwRm1RcnVXcnM0VU02ZzBrMmZaZmZMUFZOdkR4N2pZUjJGVVFHckdVZVg0aU9FRFRHTVVieDJCMzhOczJJZWUzWmh5d2RPMjNGMzhNYXhyWUJkOFkxdGs0Z2lPazBoVXNO?oc=5",
+   "summary": "Bitcoin, Ethereum Hold Up, but XRP, Dogecoin Slide After Trump Strikes Cuba: Analyst Says BTC's Next Test Benzinga",
+   "published": 1798511204,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798511501,
+   "id": "2fbb9aec92375c67",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
+  },
+  "f69ee63fecb6026c": {
+   "title": "HPP Announces Shutdown of Ethereum L2 Mainnet, Full Migration to Base in February 2027 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xeEpGU01jSzFqOUVRMHNXM3ZTNTBMLXlQNHV6ZnE4MmowMUZhT2NRREtpTEpjck9QcnJiOVNVOGVCWkE3cFA5LVRRWVZHZ0psVnl6NjdFYXJBWTFhNE5keUw2UzhyOG9jVjhNTENsa19qZGxYeVE?oc=5",
+   "summary": "HPP Announces Shutdown of Ethereum L2 Mainnet, Full Migration to Base in February 2027 BigGo Finance",
+   "published": 1798509900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798511501,
+   "id": "f69ee63fecb6026c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ae6fa3af224d4e3": {
+   "title": "GOPAX restores crypto services after 52-day suspension - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc0JGUmRVVFJlVGZaaVdDZURseUdJZTUwVDRUSTNwb01ZUEV5OGVGSzNuREh3MU9ZWU13dVJhcTMxaXhoRGNfNHo2LXNpSzltUGlCdkYzcmdheFcxYlg4aGlVSk1vUWhfMHJ3NVdoTFdqSE9tNWlDTkk4Qzk3dElxMkdMeE1RbFhJaXhrOHdhNWY?oc=5",
+   "summary": "GOPAX restores crypto services after 52-day suspension grafa.com",
+   "published": 1798504784,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798511501,
+   "id": "1ae6fa3af224d4e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dc1128e8e51acad0": {
+   "title": "XRP Price Prediction: Will $0.77 Hold as Longs Take 92% of the Hit? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaE9DRTkzem5DOWhMd1lMeFl4V09pRFhUNl9jVTVpQnRGeXNRSHd0LTgyalR1SG1WM19xZTNlS2V6T3U5eDVDbGVJTUdlUDhMajNhUllrLUJRbWd5WV82Y2pDQ0FvQk5lZ2F2ckRzTlBtUGRmT2VnUGVoejEwLTFNdFdyR2FDbllvV3ZaZ2gzYW5YY2UxbU13LQ?oc=5",
+   "summary": "XRP Price Prediction: Will $0.77 Hold as Longs Take 92% of the Hit? CoinGabbar",
+   "published": 1798440000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798511501,
+   "id": "dc1128e8e51acad0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9be20b6d3c897be9": {
+   "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRldsdlVuU3V2T1JjQW51a2VfRDRhQmhQdDBYeUtGblJ1QWF3aXJrSUQ4bjN5akhueE9Pbi1UVVNqU3h0WUltSmZkZ3FVMjhPMnk4dzlmdVk2VWVsRWl2VVpZd2gtVjEzVEhLTXNtU0JoN2ZwUUlXd3ZYVEZnbV9FSjgxaDRWVUJaX1JmZmxVRVFPVlN0NXpSSlN0T2hfc0gwVWpB0gGoAUFVX3lxTE9rME5sSG1qT3NEUWJxelRGNU0yc1ZNNUpVejJtMjI0TzBuMnJmcktmelg3NDdHa3FqWG9PM3hCbUNWQy0wbEZiTElBYUpxeTVRX3k2OEpZUHgyQXJpMVNnVzRyZlRTUHFSOWhzQWc0Ym5JVF9XN3pNdlFtemowdkV3WHI0aDZGRWJqOTI2b3h6dXJiM1FiYUkxZTZjZi1LcEh6VUNJUmI4dg?oc=5",
+   "summary": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it CNBC",
+   "published": 1798477161,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798511501,
+   "id": "9be20b6d3c897be9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39adf351cd036158": {
+   "title": "Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buying More. - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82YndrckdON1h3cjA2eVhiX05QMVdlSFUxMjI5T3RPZ3B6eE9ZZWpNOUxrSnNMc3F6NElVY3lxd0o3OW1MNXRxbVRyMlRZbjFzMFpuUEV0Uzg4MHg2MEdVTGtiZ1dYbVdEZHFVbFdkaDU0R0FDamxTbQ?oc=5",
+   "summary": "Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buying More. AOL.com",
+   "published": 1798492921,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798511501,
+   "id": "39adf351cd036158",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c40950a803feb27e": {
+   "title": "Affordability Could Be Trump’s ‘Achilles’ Heel’ In 2027, Says Steve Hanke — Dallas Fed Warning, Rising Rate Hike Bets Fuel Concerns - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMTg0bzhrWlVCME4zTGV2YjBiSnA2U3JHVUU5NkwyZk5WZEk1S0xvTzBTeXVuZ1NkNm5aTnlkalh1SlpFTUxCN2V4UjNuTlVxQ0c5QmtfRXJzRjhDVEFkNlI2Ni1IT0I4Ry1sdTZSVHBYRGRkem9DdzBnbFR6cFl1WW9zQnpGQnlKMTEtNXFOZ0JhSm02Z0d4Rm9xbWpuYWR0SGtrQmJsZ01qZkxiR1kxQVNZZ29qblI5WUNDZ2I0TzZBT0k0c0hOMUZKbVAxbndkb0pwVXhHa3RDaEdsYzZvc3MzUWVoaDgtZlp0dzZrTzdET01wN3Qzc1JRdHRadzNtaGtzNVZSRmJqdkY2MWFpUnpHRQ?oc=5",
+   "summary": "Affordability Could Be Trump’s ‘Achilles’ Heel’ In 2027, Says Steve Hanke — Dallas Fed Warning, Rising Rate Hike Bets Fuel Concerns TradingView",
+   "published": 1798510440,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798511501,
+   "id": "c40950a803feb27e",
+   "score": -0.929,
+   "words": [
+    "rate hike",
+    "warning"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "215ba2dddf791461": {
+   "title": "Gold inches higher as investors await Fed minutes for rate clues - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcDhIdncxYXN4X1NBcnluWEhLVFM5VVAwTl8yUHVrUkxIZXhsd3pjamN6MXlCa2FBSThLOUVyOEo0cG1VREhnZXRSbktlbkc2VG91bl9uRU53R2pQTUZRZnRucDhGcXNTOGdsYktzbXJkTlpzWWE0T25TMW4yMmdOZW9FdmlJWEpMbk0wYi11aXJwcXJnNUNjM0RuRzNhNW96RXNId3k0TlRjT2tmNFRKb1RHS0NxQmhtQkhHc2F4aU5JeE1TTHJJb0ZRSTlyQW1SV1R1T3VJTUxQMzTSAeABQVVfeXFMT3dMRVZtNnhfVEhFZzFzMVhJUldURlJWLWsyc3dUWWRpRGNldXd4RVplZzFkaF9YNFlCWFEwanRwUkZuM2lFeFdkMFBsalpOVzAyZU1TM2ttYzdLU3otSFVxVlljVEhobDZGWFlvTm9sU2dXUmZjMk9henlqMy1xLVY4b1RGLU5Pcmt6TmZzb0lhSVJRbi03d0kxa3hhcThtOU5wamxsbzJMdTZ5T3BTc05SaXJzdXc3dl9kSGpPbDZSZk5rSm9DX1BMTm0tT3lySVVUMk0wV3F4ckRGa3lsa1I?oc=5",
+   "summary": "Gold inches higher as investors await Fed minutes for rate clues The Economic Times",
+   "published": 1798510352,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798511501,
+   "id": "215ba2dddf791461",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
