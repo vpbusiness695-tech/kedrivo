@@ -16,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 1983.58,
    "entry_ts": 1798551675,
-   "checked": 1798563083,
+   "checked": 1798563703,
    "reason": "„Avalanche (AVAX) Price Prediction: $5.62 price action tests support as ETF outflows and we“; sentiment AVAX −0,77 (2 zpráv za 24 h); trend: cena 5,570 $ pod 50h průměrem 5,589 $; RSI 14: 42",
    "quality": 67,
    "trend_ok": true,
    "suggestion_id": "426",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.22,
-   "last_price": 5.552,
+   "unrealized": 5.58,
+   "last_price": 5.551,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -29272,6 +29272,10 @@
   [
    1798559484,
    -333.69
+  ],
+  [
+   1798563703,
+   -333.33
   ]
  ],
  "next_id": 419,
