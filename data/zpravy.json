@@ -1,43 +1,5 @@
 {
  "articles": {
-  "cbd63b9f3f945a44": {
-   "title": "USDC’s market value on Solana fell $362 million in 30 days, while the network’s stablecoin total rose 0.47%. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWkJmb3dSSzByWk9WamJKLWpudVFVZDJXVnQ2LV9RUUlMZlNZclNpLTdXUVlUd2xWUmc5YjIwNFV6bG9CeHg2UkVkRDV1bVRMaDBqMXlTamk3SXV1ZUJoMDNCS1JfbVdxS016bzNGdU9raWw5NVJqVUZsX0EtZ3pJRXBfODR4dw?oc=5",
-   "summary": "USDC’s market value on Solana fell $362 million in 30 days, while the network’s stablecoin total rose 0.47%. Pluang",
-   "published": 1798345508,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798345893,
-   "id": "cbd63b9f3f945a44",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "62bd64e934cbbb5c": {
-   "title": "Dogecoin fell nearly 70% from its January 2026 ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQlJGNVhkcnJLUHZxeThiUjFPdlFaZGFidlIyNXRXak1XY2JqbHZIa25VS1BCTEhvTURjV0t4QTFJM0lUVW95LWJObWZqclNIRFQ4ZGFOTk5wZlBkdGkyOURXdXFyLTJ2V1JOSVNicVQxWjBUM2hWWUsxYmNKa0dNZmxjZzJwc0ZUaGVKdi1nOA?oc=5",
-   "summary": "Dogecoin fell nearly 70% from its January 2026 ... Pluang",
-   "published": 1798345508,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798345893,
-   "id": "62bd64e934cbbb5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c2b0509582ce7b1b": {
    "title": "Cardano price Today at 11:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNUmJYa0ZicWloRVZnNURKLU1Tc1dPbFlmQVA4N1pfU0pvVHNybVhTb2xWUF9FXzdWVG9rWWNIV0xLbTJ6UkxnZlNra3dtME04QnNzV0lJQ3dKaTA3N1FUOC01bVlrSkp5TDNLd1Nma1pBZU9GOEE?oc=5",
@@ -3283,26 +3245,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "6c2aac72b9cf9b09": {
-   "title": "US Stock Market Weekly: Dow Gains 1.95%, Nasdaq Rises - HDFC Sky",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWpVOHFwZkZnQ3RzU3YwbkRBaFUtbjlsZ2VfaTBwTUcxa2hpWDg0UWVBSHZwRVVEVWl4NUFOLU93ZWtrTXRIYTRXQUVmTjZxSmVzZXg5dE82Ukw0QlVyODh0RjRscE9qTjRQS0R3VHVzTy1aQktLZHRBUWdGYnV0b19NRGNqMUhET2xJRFY1WXE?oc=5",
-   "summary": "US Stock Market Weekly: Dow Gains 1.95%, Nasdaq Rises HDFC Sky",
-   "published": 1798345486,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798362686,
-   "id": "6c2aac72b9cf9b09",
-   "score": 0.809,
-   "words": [
-    "gains",
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9dbeeabf08767376": {
    "title": "Bitcoin lost 2026 to a bowl of rice - www.thestreet.com",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa3JlUXBjem51ekFObW1YZ2lBbWNsRjl6aU9FSkpSOEQ3M2s4TUZyM25ISW8zaTU5MU9INEl0REc2enNqcmRWQUp5THpOdFBUTGFmTVBlZTdRanhVSGI1ck1BY0pqNVVqUG5abEJpTm40TnJtUEVwTzVJemp1MnM1Qmpn?oc=5",
@@ -4310,25 +4252,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 45
-  },
-  "6c28f25bdab5e1a8": {
-   "title": "Litecoin price on 26 Dec at 11:30 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40S09GcDJoRzdsVnBJUHNEQ2cyTnh4UHd0YkpWVDZEaGZycE9YUTFzVEg3RERQZDBNT1MxVEdWb2lSYlhDUFBEdjkzaEhFQ2JPOC1sOWxRNHpUZ1YxX1M4UzBSejNrNERqYm1jektybXBzRjFZS2Nv?oc=5",
-   "summary": "Litecoin price on 26 Dec at 11:30 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798345800,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798368065,
-   "id": "6c28f25bdab5e1a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 62
   },
   "7aafc94af56f5ec6": {
    "title": "Bitcoin Holds Close to $50,000 as PIEVERSE Jumps 13% - PrimeXBT",
@@ -13078,25 +13001,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "beb2cf0394a5dd4b": {
-   "title": "Dogecoin price on 26 Dec at 11:30 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zcnJnTkk1cGk0QW1jYXo3dGhRd2lma1Z3a09MdjN6ZEZuZzhac0NYdXZ0cUVJU3ZpNU9pSHNuUTNPMW9oTGRsbm1fR0lCQzlxeXdtN0x0TG45bXFYcmxuNnVCdFJKWHVFSG4zUGZscjUtZnVpN2pN?oc=5",
-   "summary": "Dogecoin price on 26 Dec at 11:30 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798345800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798400468,
-   "id": "beb2cf0394a5dd4b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 62
-  },
   "65b444ecb0c5ff33": {
    "title": "3 US Bank Stocks Built For Higher For Longer Fed Rates - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbU1lbWp5OFpvbFp6SnZ3R3Bobi13dFBCanBZaU9jYzlRbjFleXB6OFYzNTlPR1Y0UDB2Z3JlLXdILUN2RnRyLTAzWEZrcXJWWFJ1ajhpT1BMVWlkV2E2dkNiQm52RS1rT3hwRVVGZ2NVVmJmSzZXU3BjYUs0V0E5Z3lnRXNNRjhZNUhRVkVRRDc?oc=5",
@@ -21826,7 +21730,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "6c12a6aedf880d22": {
    "title": "Dubai gold prices fall as US rate hike expectations weigh on bullion - Khaleej Times",
@@ -22537,7 +22441,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "150851d77db3ea7f": {
    "title": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh - The Business Times",
@@ -22556,7 +22460,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "57b733cf0591b3a7": {
    "title": "Mt. Gox Bitcoin transfers move $1.66b after nearly 7 months of inactivity - Crypto News",
@@ -23272,7 +23176,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1f4fd8519411e59f": {
    "title": "Robin Brooks Sees Limited Treasury Yield Upside From Fed Pivot, Schwab’s Colin Martin Favors Bonds In 2027 - TradingView",
@@ -24929,7 +24833,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ac0041d131847d45": {
    "title": "Yen Briefly Hits 162.28 per Dollar, Weakest Since July as Fed Rate-Hike Bets and BOJ Caution Weigh - BigGo Finance",
@@ -25401,7 +25305,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "9554b1df884a2d44": {
    "title": "Diverging US-Europe Rate Paths May Hand Euro Its Worst Annual Performance Since 2015; Yen Nears 162 Intervention Line - BigGo Finance",
@@ -35791,7 +35695,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "84bffded9c607f9f": {
    "title": "ShopinX (shopinx.io) Price (SHOPINX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40752,7 +40656,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "da3ba7d8f0aa9246": {
    "title": "Cardano price: CABOL Compiler Experiment Brings PureDOOM Into UPLC - AD HOC NEWS",
@@ -41106,7 +41010,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "09fa42e617b9346f": {
    "title": "XRP Ledger privacy upgrade falls 7 votes short - Crypto News",
@@ -41145,7 +41049,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "025a46235fcac808": {
    "title": "Bitcoin Recovery Pattern: Schwab Says BTC Moved Before Altcoins - CoinGabbar",
@@ -44807,7 +44711,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "119d10dfa916b10d": {
    "title": "DOGECOIN CASH INC (DOGP) Stock Price and Data - Business Insider",
@@ -46562,7 +46466,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5ebf5d3a965a6871": {
    "title": "Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt - unchainedcrypto.com",
@@ -47055,7 +46959,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0150bdcf9f1a9d80": {
    "title": "Artemis Shuts Crypto Data Platform in Token Terminal Handoff",
@@ -47653,7 +47557,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7ae5bc2d74f34cf8": {
    "title": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -47670,7 +47574,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "bd0022b5d7fd8d93": {
    "title": "Brazil Central Bank Adds Crypto Topics to Auditor Exam Syllabus - TOKENPOST",
@@ -48166,7 +48070,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "bf11d2c8f8ee1a4a": {
    "title": "29 of the Top 50 Altcoins Trade Over 80% Below Record Highs - Crypto Adventure",
@@ -49099,7 +49003,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "a68e251a4b491963": {
    "title": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -49116,7 +49020,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "ddb2aa07d4949523": {
    "title": "Mt. Gox Moved $1.66B. What 10 Past Moves Did to Bitcoin for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView",
@@ -49524,7 +49428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "95bf48e9e38919d3": {
    "title": "AltLayer Launches Ethereum Execution Client Built in Anthropic’s Rattle Language - TradingView",
@@ -50018,7 +49922,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "68fe32d399d11ee4": {
    "title": "Ethereum Price Slips Below $1,550: Can ETH Hold the $1,500 Floor? - CoinGabbar",
@@ -50075,7 +49979,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c830acd63f4701b5": {
    "title": "Vitalik’s ETH Chiang Mai Talk: Ethereum’s Post-Quantum Migration - WEEX",
@@ -50280,6 +50184,100 @@
    "id": "bf2108eaf6aafea1",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d18e74a6e6c5f38": {
+   "title": "Ethereum advances scaling and quantum security upgrades - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN19pMTBQR05rclBLal81TGdSRHdvTmR1al9VNWpsbFVnU1V3NlBNckM4Sm00d1VsRkx4ZUw1SGpDUVNEWVdtRWtzYlU3VjQtcG54clhzVXdtbk4zYUQ1UFZqOV93MDZvS0hjdi1ITXVnVWVSckc1SFRhbmxfU3FQUy1RYUMxOWt6SHdWSVlSUGVNb2Q3dDVFWEVEUFRnX3FwdkExS09PZkNHUm9xZTBwOEtHV0dRcVA2OTYzOTdZQmd4a3I2ZGZvRFpqYy0zQnR4MWxTeFZ3?oc=5",
+   "summary": "Ethereum advances scaling and quantum security upgrades grafa.com",
+   "published": 1798514683,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798518696,
+   "id": "7d18e74a6e6c5f38",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "16f5c6b32254dd7c": {
+   "title": "What Consumers Should Know About Paying With Cryptocurrency - DelmarvaNow.com",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUktqSEFnZGhRQ3hRT2kzX2tBc1NUNUQ1Y3JBYUh2U1RKdmVGYjlWcWN3cm5TeXpKSFRRRDJjZkdqWERuUkFCMlhWamFDTE9WaTV2MGZfajMzSXV6UlRrVUZCYThCLUlJMzhSaERWbFN4RFNyV2VLaGRKMV8tTExRRURnLVFEUnlzWmNESWpRUlN6WFNsUC13TUJHc3ZDWDB2MnhSTFdYdU8tVmYxdmFESF9jb0R3NmsySzgwWF8xM1ZWdl9BN0Z1aEdCY1MxU3otazRLZkNReUNqbmdsUmc?oc=5",
+   "summary": "What Consumers Should Know About Paying With Cryptocurrency DelmarvaNow.com",
+   "published": 1798517700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798518696,
+   "id": "16f5c6b32254dd7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d53e3a0c252387d1": {
+   "title": "Salesforce Tokenized bStocks Price (CRMB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkUlVDWFg5cXlkc3R1aTBZNEw5VU5IVllxWXBzMGxOYWJwMTlPNkFRZHg3bHdaVEpyY0tGX2htTVU2YVZnSEJhamU2bllFWlRHMFFiV0hYZnZWXzNZQjdFU2VzTzVVSzVjSGttSWtB?oc=5",
+   "summary": "Salesforce Tokenized bStocks Price (CRMB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798439580,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798518696,
+   "id": "d53e3a0c252387d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "607b671b353a8721": {
+   "title": "Trump Announces Attack on Cuba: Bitcoin Falls 3%, Gold Also Drops - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNXpIX0pLQkRvU2JJWHFuQUFpRFlNamo1aTR2dGU3bUcyOTk3T1dybmhxNHoyazVfcXhZZWRLQ2EyUmkzSVUtMnNSYWJvejg2X2Q4NFk0QklMZEFQd0N1cDhuYmt4Y3JDd0pQLWdVamRnSlFiY1RXU3lBVXhQdWRNQ0NMQzUwTVNKQm5RdVJKZEdGOEYxN3g2MGpydDkwTlI2YW44?oc=5",
+   "summary": "Trump Announces Attack on Cuba: Bitcoin Falls 3%, Gold Also Drops Koin Bülteni",
+   "published": 1798447492,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798518696,
+   "id": "607b671b353a8721",
+   "score": -0.834,
+   "words": [
+    "drops",
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bc4493544c9c6c0c": {
+   "title": "Can gold reignite its bull market in 2027? Experts: Limited room for Federal Reserve rate hikes fuels new upward momentum! - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWTJoNXBwUzBOV0VweHdGUFRUM0p1alRseHNrVC1FT0RfNjNwRkhBQ1E2MnpSYjRoQlhTX190eFA4RzJXSURVSFhSS1RqcXdSTUhhN0FueW96WWRFY1ExdG5XWXZHSHdvQzNoVDZvX0lUSTY1R1ppaWc0VXJfUjNjVDE3SzM3amw0eTk3dXFsXzZjdC1VU3RQT1ljYmxHaHhrVDhn?oc=5",
+   "summary": "Can gold reignite its bull market in 2027? Experts: Limited room for Federal Reserve rate hikes fuels new upward momentum! Moomoo",
+   "published": 1798509754,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798518696,
+   "id": "bc4493544c9c6c0c",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
