@@ -378,23 +378,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fad425ca0cb420dc": {
-   "title": "Fannie Mae Mortgage Rates Forecast for 2027 - Norada Real Estate Investments",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY3hXamowbmdiTU5zNEpsaUJTVHh1ZmpvVFFTaEVaWm1tTHBzWFgtZjVfeVVKVVk2U3VISmcxV2w1MG1YaEk2UVg0eV9wV3lkYXA0dmhvRHBfOTR0T21FYWZGYWJoVWl3S3VWSWp1MUpXR28ySmw0RmNoYmd0Wkh1NHEzODI?oc=5",
-   "summary": "Fannie Mae Mortgage Rates Forecast for 2027 Norada Real Estate Investments",
-   "published": 1798392328,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798396864,
-   "id": "fad425ca0cb420dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0e861d888040f692": {
    "title": "Axios: White House Warns of Taiwan Attack Over Chip Bill",
    "link": "https://thedefiant.io/frontier/regulation/axios-white-house-warns-of-taiwan-attack-over-chip-bill",
@@ -41451,7 +41434,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a4c25a99be0c1480": {
    "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit - Yahoo Finance",
@@ -42265,7 +42248,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "080ef156e1673af0": {
    "title": "Lite Strategy Receives Nasdaq Deficiency Notice over Sub-$1 Shares - index.vn",
@@ -42992,7 +42975,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "12be2d5fb4aa8f7f": {
    "title": "Binance Coin (BNB) Price Prediction 2026, 2027 – 2030: Will BNB Price Hit $2000? - Coinpedia",
@@ -48775,7 +48758,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c188b0cf2e8f4383": {
    "title": "Parliamentary panel flags gaps in India's approach to crypto regulation, urges investor safeguards - The Times of India",
@@ -51035,7 +51018,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "22ab837fdd51a654": {
    "title": "Solana struggles to hold $60 as Binance spot turnover thins - PrimeXBT",
@@ -52312,7 +52295,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2dd7c97f774819a6": {
    "title": "Save shutdown gives Solana borrowers 2 weeks to repay loans as AI risks grow - Crypto News",
@@ -53102,7 +53085,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e17c844140dd00e2": {
    "title": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now? - The Globe and Mail",
@@ -53120,6 +53103,255 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "c22f8fad033f5db9": {
+   "title": "Solana could double from today’s price and still leave a 2025 year-end buyer underwater",
+   "link": "https://cryptoslate.com/solana-could-double-from-todays-price-and-still-leave-a-2025-year-end-buyer-underwater/",
+   "summary": "At Dec. 28 supply, Solana could recapture its $70.09 billion year-end valuation at $117.45 per SOL, below the $124.48 entry price. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798565118,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798565276,
+   "id": "c22f8fad033f5db9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07c3cf8da1277dd2": {
+   "title": "OpenCode Maker Builds WebAssembly Framework for Blood",
+   "link": "https://thedefiant.io/frontier/technology/opencode-maker-builds-webassembly-framework-for-blood",
+   "summary": "Developers can write interactive pages in Blood without writing JavaScript, but the experimental framework still uses JavaScript to update them.",
+   "published": 1798565167,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798565276,
+   "id": "07c3cf8da1277dd2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "465e628d5dbdf6c4": {
+   "title": "Bitcoin Tops One Million Daily Transactions for the First Time - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ0JvVGM3RkF2enNuLWtFYTFmV2U5RzdCZjdpZVJxRk5vNng5RnZ6VHRvYVBfMF9hazNKSUxOTWFmdG12TGdSX1FDYXNDVTZEM2J4blFCcHJFcmU4RFRmYXhfTkZ4YU96RzhMOHFfSFRmbEJKTVY5eUZ3YmItTjB4SmZ6QWl4RFlKeW8zdzF5MDdIeWs?oc=5",
+   "summary": "Bitcoin Tops One Million Daily Transactions for the First Time PrimeXBT",
+   "published": 1798563803,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798565276,
+   "id": "465e628d5dbdf6c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c8d8e6805db09d82": {
+   "title": "Glassnode says US spot buyers are absorbing Bitcoin’s pullback - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUU01aMENaamFia3c0azNvV09CRW1hNm5mZm5oLUNYV3dRZkktY2RhN3dsWEdEQ1Z3djRoUjhkSWh1M1dFdmZiTktvSmY2X3RhVFN2eE9ueVU?oc=5",
+   "summary": "Glassnode says US spot buyers are absorbing Bitcoin’s pullback Cryptonews.net",
+   "published": 1798565078,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798565276,
+   "id": "c8d8e6805db09d82",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8140ccabc644665a": {
+   "title": "Bitcoin faces growing exposure to AI stock volatility and global liquidity risks in 2027: Moon Pursuit Capital - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MS3RKaUFzSEtPNkRrWWdDMEJ6XzBNNmpBR05XMHJqWkRBRXp0dW5OYzQtbWVmaXpHTFBWbEtVZW1weEtxQ253LXVCLXZicXh0N2FtVGZBSlQ?oc=5",
+   "summary": "Bitcoin faces growing exposure to AI stock volatility and global liquidity risks in 2027: Moon Pursuit Capital Cryptonews.net",
+   "published": 1798565076,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798565276,
+   "id": "8140ccabc644665a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c3722865201ef65": {
+   "title": "Bitmine ends 76-week Ethereum buying streak after hitting 5% supply cap - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NcGxCcWc3NkFMTUpJTzg3blRyanI4SlA0SVBQOFQ0TWxQR1ZrM3dET2dLbjRleXlPNkxZLUxCb2lucUhSRUNHdFFqdElyT3NkamdoaHF5SDc5Zw?oc=5",
+   "summary": "Bitmine ends 76-week Ethereum buying streak after hitting 5% supply cap Cryptonews.net",
+   "published": 1798565073,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798565276,
+   "id": "5c3722865201ef65",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1e8543f171e9cd66": {
+   "title": "Starknet Lays Out Plan to Move Settlement Off Ethereum to Its Own Chain - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0p1Z3FMQjFaWDl4YVBhS2psWEVkV2U3eWc4REprdktNdXVseUIxek1za043M1BQNlFGekRhVTBHZWhPSENWSGpoUUVTSVp2eE1YLXBPVHVsQWFZYTdsUjZmVTJ4dlBKT3ZrSmtRdFB5QlRwVlNpQU9BZzBLTGotbGdLVlptNnAwMjdZN29VX1pwRlNHdXExbVo5cGZGeE0?oc=5",
+   "summary": "Starknet Lays Out Plan to Move Settlement Off Ethereum to Its Own Chain PrimeXBT",
+   "published": 1798563801,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798565276,
+   "id": "1e8543f171e9cd66",
+   "score": 0.537,
+   "words": [
+    "settlement"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "390c6ea61347f9a1": {
+   "title": "Ethereum exchange balances fall to 13% of supply as staking, ETFs and DeFi pull coins away - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OQVdNQmJZZmsyWkxLbEx3Rm85ZUxLWjUxZTZTNHRZQkRTclRjV2tTQUZWX1FNWmJfWG92b1NsY0dCWVJERzdsLXEwNDdfal9rWnZ5c0NCWVFvZw?oc=5",
+   "summary": "Ethereum exchange balances fall to 13% of supply as staking, ETFs and DeFi pull coins away Cryptonews.net",
+   "published": 1798565029,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798565276,
+   "id": "390c6ea61347f9a1",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e2c5905243d8b38a": {
+   "title": "Initia shuts down its blockchain after exploits and moves INIT to Ethereum - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTkFtUDQ3d0gxcVd6eWFxeWFuSl9zZHZWaHlMa1E0b2pWYk45QlI4S2FkdWE0bG9nVlUyNW81SDNsSlpaTzZaUENJOURKSzVuTUdvLVZTSjQ4VGF4RzdOd3VSUGg5U2VtMTBDcnVuc0tyLWVqNFBEZjhzVlA1ekVudTFDUEhfNzJmQkdzVHB4SFlZYmhzYjNNN0wwdXFBTnU2UDBv?oc=5",
+   "summary": "Initia shuts down its blockchain after exploits and moves INIT to Ethereum PrimeXBT",
+   "published": 1798563804,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798565276,
+   "id": "e2c5905243d8b38a",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bfcb34c4b08429cc": {
+   "title": "Save paused deposits and new borrowing after a roughly $10,000 exploit across three Solana lending pools. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWVfbWl0MXl3VTNDdWxNaC1YNzVCaFJ2aXRBNmxtZ1BlZnpJaW9mbng2d2tMSmdHVm1nOW4xUm13NmRqeVByX1pDZXdSNzZsOFZiVm9pRk9pNDdDaVp0c2pSSnd0bTZ0djN1WmJILUlybl90OVREZzhKemlBZzZJdWxqMXJBQVF6V2dZMU5iNHVFR1NQVlE?oc=5",
+   "summary": "Save paused deposits and new borrowing after a roughly $10,000 exploit across three Solana lending pools. Pluang",
+   "published": 1798565157,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798565276,
+   "id": "bfcb34c4b08429cc",
+   "score": -0.954,
+   "words": [
+    "exploit"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f0604e5fb90e81d1": {
+   "title": "Convert 100 AVAX (Avalanche) to PLN (Poland Złoty) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xZDVHUnBTV0ZEUE1EdmFORkZUME1uSDBsRC11R1hWeGxCN0tFTU1LR2RjZUZYNUJEV1RTWURZTmJBWHhqN2VHTC1iN1hYeTEydVgwT2VBMHZHVlRrRHc?oc=5",
+   "summary": "Convert 100 AVAX (Avalanche) to PLN (Poland Złoty) Bybit",
+   "published": 1798502400,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798565276,
+   "id": "f0604e5fb90e81d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3628845b57317d19": {
+   "title": "The SEC's Proposed Crypto Regulations Cite a \"Study\" by Two Nonexistent Authors With Fraudulent Academic Credentials - Futurism",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUEZoQ3NjUElWdGJaTUl6bFFmQ3RiSVNBOEpMc0tnVVBnU2hIZUtFdGIzbFJycnNrcXhyV1hpR1RVM0NYUFFyWFNJZ3RZSGQzMTFERERmYzZScWNzYk1EbklxMTNyQkRfMGlLWU1jYURTSmtfOV9pYUNud0Jla1pBQS1GenBkZVRmRVdPSGVSV3hSX09taDNmQS1ReGNYZw?oc=5",
+   "summary": "The SEC's Proposed Crypto Regulations Cite a \"Study\" by Two Nonexistent Authors With Fraudulent Academic Credentials Futurism",
+   "published": 1798564895,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798565276,
+   "id": "3628845b57317d19",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3474220a982e292e": {
+   "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYUpuLURib3lrYzFhdFU2WVl1NDFvcmFmZ3ZldUIzaS1PRUNHQkZReTk4NkttX2RhTVpoTEJIQWNyOFl5Vk1DcVhuUVR3d2tDc0FkWGFaT0hzR0d4ZEswOWRsNHRJRENZb25rdnZZXzRRc0lDdWNmampxdzhfV2NVc3RuTW5RM0dMSkRCcy1vUzRFbmtCNlNsVnJqaWZTbzlVUUJGMy1ha2ZGLWc?oc=5",
+   "summary": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? Nasdaq",
+   "published": 1798539180,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798565276,
+   "id": "3474220a982e292e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
