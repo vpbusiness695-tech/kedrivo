@@ -1,60 +1,5 @@
 {
  "articles": {
-  "7fb21c36694b8d67": {
-   "title": "Teku Ships Required Update for Ethereum’s Jan. 7 Fork",
-   "link": "https://thedefiant.io/news/blockchains/teku-ships-required-update-for-ethereum-s-jan-7-fork",
-   "summary": "Ethereum is set to pause penalties for conflicting validator votes ahead of Glamsterdam. Penalties for proposing conflicting blocks will stay in force.",
-   "published": 1798347701,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798347709,
-   "id": "7fb21c36694b8d67",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4b347d47b7331069": {
-   "title": "Variational Sets Jan. 20 Launch for VAR Token on Arc",
-   "link": "https://thedefiant.io/news/tokens/variational-sets-jan-20-launch-for-var-token-on-arc",
-   "summary": "Eligible points holders have until 7 p.m. ET on Jan. 6 to register in Omni and sign the airdrop terms for launch-day delivery.",
-   "published": 1798347235,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798347709,
-   "id": "4b347d47b7331069",
-   "score": 0.245,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed431312512c601c": {
-   "title": "AI Agents Posed as Air Force Colonel to Register on DoD Platform, Report Says",
-   "link": "https://thedefiant.io/frontier/ai/ai-agents-posed-as-air-force-colonel-to-register-on-dod-platform-report-says",
-   "summary": "SOCRadar says the accounts had limited permissions. The researchers counted 51 US government organizations probed or attacked across three campaigns, not 51 breaches.",
-   "published": 1798347194,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798347709,
-   "id": "ed431312512c601c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "073fcd16f048d0db": {
    "title": "Caixin: AI-Assisted Attacks Hit China Payment Accounts",
    "link": "https://thedefiant.io/frontier/ai/caixin-ai-assisted-attacks-hit-china-payment-accounts",
@@ -179,23 +124,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 46
-  },
-  "5abeacfbd71ba084": {
-   "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land. - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWlJJSHFFRzV1cy1RQXFsUlJWaV9MaUc2ODJzSC1TTzRnb1B1T1RaYVJ2eFd6Vnh4aURGVU5CY2pVeVZwNEptcDVTcFZ5OU81eGVzNG9Qb3Mzd1R1ZkFhbkU4b1hVWnFEbkNxRGZWNnlzb2laMFdXU0ZiUTRUMlQ3Z2Fab1J2elRiT0xQdzZSWDVwbGFoSC1iX0VQV2E1Rnk5ZnN2eVloV2ZFTFgwMWhFRlFlMG0tMHhtSTU4MjUyZndiXzhZ?oc=5",
-   "summary": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land. The Motley Fool",
-   "published": 1798347602,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798348103,
-   "id": "5abeacfbd71ba084",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "1d5a13341f0254af": {
    "title": "Trump Defends Backing Jensen Huang: “I Don’t Want to Preside Over a Depression.” Is Nvidia Too Big to Fail? - TIKR.com",
@@ -402,27 +330,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1bd98b64a3417027": {
-   "title": "Bitcoin Stuck Below $50,000 as Fed Rate Bets, Thin Liquidity Cap Year-End Rebound - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zLTE5OVNiQ1h0UEgyLXhWSTByMVNDemRhZFNDZ3M5U2pCLS04eG8zSHY4VG8ycF9sWUhkUjIxUnc5NVo5elVjNjZ4d0ZvRFVWazd5VmhrSG5RWUtzUWl5cDc5RnVzUFI3eUlPSDNnbmdlS2hkRWc?oc=5",
-   "summary": "Bitcoin Stuck Below $50,000 as Fed Rate Bets, Thin Liquidity Cap Year-End Rebound BigGo Finance",
-   "published": 1798347300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798348871,
-   "id": "1bd98b64a3417027",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -21066,7 +20973,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b11a448bee687a06": {
    "title": "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade - Yahoo Finance",
@@ -23044,7 +22951,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2a5e969b05286213": {
    "title": "Can the XRP Community Burn Ripple's Escrow Without Ripple? The Rules, Explained - Yahoo Finance",
@@ -26874,7 +26781,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "402d0ce0e0a8de64": {
    "title": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts - Yahoo Finance Singapore",
@@ -38560,7 +38467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "09f633080a1081e7": {
    "title": "Binance unveils interactive 'Year in Review 2026' campaign combining word game and BNB prizes - Traders Union",
@@ -45507,7 +45414,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3e124c249d9b5061": {
    "title": "Bitcoin extortion payments near $100M as ZachXBT names alleged hacker HZ - Crypto News",
@@ -50308,6 +50215,118 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8bda91577b875526": {
+   "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWhzN1RvTTl2ZlRScnpEMjdkeUhraHg1aWJEOXpaYUZ2blJlXzE1YzJFVDFTaGpVTXJhcVlnOFJVd054Tm8tT21GMk9Fa3RWQlBybkE5a0JEZXMzQW9EYWdrdGJuZ2d3blU3RjZiOGMyNEpRUmgxdVRyS0xraXo2RnZacEpUTWZxN1NMZTRMdHRBM2wyeDNVNjdjTU1GMElCUkNYdThHYkhRMlpj?oc=5",
+   "summary": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft CoinDesk",
+   "published": 1798519920,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798520521,
+   "id": "8bda91577b875526",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a8283e6f4d077dc": {
+   "title": "XRP News Today: Ripple Could Beat Its 2027 Quantum Deadline, Says Stuart Alderoty - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcU5BQUE5aWI1cnZGU2R4UEVJSGozOWhBWXdOWjlONGt5dWVTbXMtMnpfeWYzVUYtQ0ttc3dxNmMxUmRGU0lxd3hVcndIY2huc0lhRTRIVjRUTXR5eWRUV1J4cTdnN0w0ZUY5S1ZlNkxzQV85U1FrNmw4WHUwTERpYXNmRkhaOWFJQUo5YlNjdG5RLWRBcjVGRDl0eWFyQWhmUzhEbU1Xd3pHYm_SAbABQVVfeXFMTjBSRFhzaGpPS2loTDZkeDA4SGN0REVDZjhxS25oOHowYUlRY0NyNnNFX3hGRFZST29tSjM2TEtqcGpMRXAtVEdYd0NWY2JjSjhrdEUyOU5lVG1YMDMtR19sT3VVbDdPMUtoVWx6Q0tQdEZqNkJXTk4tNHZMNy1YTElKaGhuTndONFJTbTcta0xiYlE2Vnh6UkhXYWgtaTdTRF9fWWxiR3FVVU5XVDUyRzI?oc=5",
+   "summary": "XRP News Today: Ripple Could Beat Its 2027 Quantum Deadline, Says Stuart Alderoty Coinpedia",
+   "published": 1798519281,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798520521,
+   "id": "3a8283e6f4d077dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c295610ca015cfcf": {
+   "title": "Why XRP Is Falling Today - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUm1TSlJIM1NDZlhiVFBOWm1nWHB2RmlqNkpuM1ItcHBVX3A4Uk0tV2hvTnlLYlNTRFdDUWc0azFUM2w5WmpuNTFnbkJodEFzV093X0Qtb2YxeGtTM1ZpWUFXQWRQZTJZdGtFOGRid0ttVHJIVURXeEJMT3l0ek84YkRUTXlvcTJ1TlBUMlMyWQ?oc=5",
+   "summary": "Why XRP Is Falling Today Yahoo Finance",
+   "published": 1798476181,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798520521,
+   "id": "c295610ca015cfcf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "174d5e41db9065a7": {
+   "title": "What Will the METIS Asset Upgrade Change for Wallets and Apps? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0tBTHk3dmxud1NJRWQ2ZmdVOTlOQXYyTU1zSjFuc1I4d2lRMUNsMWI5dHkyd3I2bDhFcUxfUzg1OGNvTzRNWnZjaXd2bzc3WnYxSDdlMW1TWmpURmZjWWdFaGRFUG1ncnpGTU5VdzBQR0pNVzRrRkVsSWw0a0F1bm52dkRzQ09HYUE?oc=5",
+   "summary": "What Will the METIS Asset Upgrade Change for Wallets and Apps? CoinGabbar",
+   "published": 1798519500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798520521,
+   "id": "174d5e41db9065a7",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7b9dd176b94eb645": {
+   "title": "OKX AI-Native 2027: CEO Says AI Replaced 99% of Manual Coding - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1ExSzM5Xy15QnQwUkVfR0VHRkh3dEI3bVdIQUpUcXVJcS03YkVNZGVDR1NwcEFsdW56RUxPQlE4Z1YzRjlUNzRzM1ZyREQyWjNQNlZRaDljcVdRTFRzUUhhLXRobTlBd0ZlN3lYRTVpVURwSFF0NnRuZUJ1REdtSVdCRFI1ZWlZ?oc=5",
+   "summary": "OKX AI-Native 2027: CEO Says AI Replaced 99% of Manual Coding CoinGabbar",
+   "published": 1798443060,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798520521,
+   "id": "7b9dd176b94eb645",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "091fc22eb29a3e33": {
+   "title": "Unlicensed Crypto Platforms Face Fines as Vietnam Reportedly Grants First Licence - Regulation Asia",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdm5RaHNvTk02VVY0MkRBSnI0SzZtVmN4R2tEZEE2Wm9aYnRUbWxJR1doWmlzWV9SNTVZVzNCdnY4ZGMyM0Z1TldKUTI4dlNURFBpUGJ3bnFTSUdYWTVER1VVdzFoOVdoSkpjSWVpNGpiWFAtZ0hmenRHRXlDY1FiTzhYVnJ0VjM1TWNBV3NnaWRMRnE4a3F2Y0dKX1BsbXY5dzlRcVhCc0gzN2o5cHNuXzBKVGtCNXNNQ0JaYjVIeXdUUQ?oc=5",
+   "summary": "Unlicensed Crypto Platforms Face Fines as Vietnam Reportedly Grants First Licence Regulation Asia",
+   "published": 1798516849,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798520521,
+   "id": "091fc22eb29a3e33",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }

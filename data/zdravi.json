@@ -1,15 +1,10 @@
 {
- "last_run": 1798519874,
- "last_ok": 1798519874,
+ "last_run": 1798520521,
+ "last_ok": 1798520521,
  "consecutive_failures": 0,
  "last_error": "Běh selhal mimo program (instalace, síť nebo GitHub). Podrobnosti v záložce Actions.",
  "alerted_down": false,
  "history": [
-  [
-   1798339270,
-   "ok",
-   ""
-  ],
   [
    1798339873,
    "ok",
@@ -1504,6 +1499,11 @@
    1798519874,
    "ok",
    ""
+  ],
+  [
+   1798520521,
+   "ok",
+   ""
   ]
  ],
  "recorded_run": "46460773255",
@@ -1512,7 +1512,7 @@
   "LTC historie: CoinGecko /coins/litecoin/market_chart: 429 Too Many Requests – použita uložená data"
  ],
  "last_warning": [
-  1798519874,
+  1798520521,
   "LINK historie: CoinGecko /coins/chainlink/market_chart: 429 Too Many Requests – použita uložená data; LTC historie: CoinGecko /coins/litecoin/market_chart: 429 Too Many Requests – použita uložená data"
  ]
 }
