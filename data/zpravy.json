@@ -510,23 +510,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "f6b4e8de7dc9372f": {
-   "title": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGZqb2x1OUVRYTFiN0lMU3pSZXRtVXdWWGxDbUF4VXB1eWhhWUlidXotZUV1c2VuNDJOYmpnYTN1dmRNcDJENWwwTTdDTmxIdzZEWllJSXNiNElFTjJjdUFaZ1ZSZEtULWpINjRSZ09TRFhTeXkxTTlJV0dJMkhYVDR4bGw3TnBqZWd6TG9DYUhZNkZpazFjVFpn?oc=5",
-   "summary": "Jensen Huang Maps Nvidia's 2027 Vision With Space Computing Amid 'Personal Failings' in Holiday Memo, Backs 'Open' and Safe AI Yahoo Finance",
-   "published": 1798399805,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798404666,
-   "id": "f6b4e8de7dc9372f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1578ad113afd46b8": {
    "title": "US National Debt Nears $41 Trillion: What Could Higher Interest Rates Cost? - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkZlR3RSeUJzUFp1QXRDLXBjVXY5RmVEUXhJaGJJa24xcFU2ZDJZOVZIZFp6bl9xYldGR3BDOU9RbnZPTzVObHlQYUFEeGtUNlQ1WXB5TkY4SmZDLXJSX2tvWnB1TFQ5U0ZkOFNkYk9TRDh4YVp5T1V5M2lwTUxMTkpEU1FEWHVKZ0RtcUlzTE1KckJlb3BTVkJFc2VJSll3TXc?oc=5",
@@ -1137,27 +1120,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "058788450be7cd7c": {
-   "title": "Bitcoin jumps 7% in one hour to $50,127, analyst Maartunn reports - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCYm82aDBWSHlkbTVseUJRQUZPem1WMTlNSVg2R2V0Wk50XzdyNVZYMThhTVVySWp1dFdvenUtbjFCU2NGZjQ5Q0trb3kxLU5QLU5abHlBNkFaYW92YWdnT2dHXzBuTnU3YUswX2s1RnU0ODhR?oc=5",
-   "summary": "Bitcoin jumps 7% in one hour to $50,127, analyst Maartunn reports Crypto Briefing",
-   "published": 1798399824,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798407664,
-   "id": "058788450be7cd7c",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -10258,23 +10220,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4f3b3d6c7d5cc6e4": {
-   "title": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZbnlWeTRqeE8tc2VsbUlzS29JRlVkYjJkZUw0cHFWUWptNFpFelpWQWhpR2hRb0FJWTdESjFfY1NnSmpwaFBLSC16WHRHQktEX2RleA?oc=5",
-   "summary": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798399380,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798446072,
-   "id": "4f3b3d6c7d5cc6e4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "9162f38ad98a4d07": {
    "title": "Litecoin Price (LTC - EUR) price chart - Business Insider",
@@ -30858,7 +30803,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "5ebf5d3a965a6871": {
    "title": "Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt - unchainedcrypto.com",
@@ -32462,7 +32407,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "bf11d2c8f8ee1a4a": {
    "title": "29 of the Top 50 Altcoins Trade Over 80% Below Record Highs - Crypto Adventure",
@@ -33412,7 +33357,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ddb2aa07d4949523": {
    "title": "Mt. Gox Moved $1.66B. What 10 Past Moves Did to Bitcoin for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView",
@@ -39542,7 +39487,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "6f25e2a5c3476dfe": {
    "title": "Dogecoin price on 28 Dec at 5:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -40471,7 +40416,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "7992399b52a6065a": {
    "title": "KuCoin EU Sanctions: Why Are Crypto Users Facing AML Flags? - CoinGabbar",
@@ -42324,7 +42269,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 5
   },
   "3a475cb004d71f4f": {
    "title": "Tesla Tokenized bStocks Price (TSLAB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -42341,7 +42286,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d829f971945c2514": {
    "title": "Brasil Bitcoin Linked to $4M in Unexplained Transfers - DailyCoin",
@@ -46763,7 +46708,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a6dcd4487a76130c": {
    "title": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -46780,7 +46725,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "32c6003e5079ec43": {
    "title": "CLARITY Act stalls as US regulators set crypto rules for 2027 - PrimeXBT",
@@ -48959,7 +48904,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8e4ccca73565abbb": {
    "title": "Bitcoin bears could predict the selloff correctly and still lose money - CryptoSlate",
@@ -49773,7 +49718,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "07391c4384cf9997": {
    "title": "Dogecoin price Today at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -52184,7 +52129,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "683f29ae755f7892": {
    "title": "Dogecoin price: Open Core proposal targets mutated block handling - AD HOC NEWS",
@@ -54304,7 +54249,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "9795b2cde1e41948": {
    "title": "Convert 100 JPY (Japanese Yen) to AVAX (Avalanche) - Bybit",
@@ -54722,7 +54667,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cdaa93f6ce7347ed": {
    "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
@@ -54743,7 +54688,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c42a63641e81c023": {
    "title": "One French bank breach accounts for 92% of $254 million in tracked bank thefts",
@@ -54980,7 +54925,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a4d5b295455ca64f": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -55040,6 +54985,183 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8e0f96b2d1f63258": {
+   "title": "Crypto Liquidations Hit $258 Million. Two Hours Later, Bulls Had It Worse",
+   "link": "https://bitcoinist.com/crypto-liquidations-258-million-bitcoin-magma/",
+   "summary": "Short sellers took the bigger hit at first. Two hours later, Bitcoin bulls had tipped the balance while MAGMA shorts came within $2.1 million of Bitcoin shorts.",
+   "published": 1798571629,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798572688,
+   "id": "8e0f96b2d1f63258",
+   "score": -0.604,
+   "words": [
+    "liquidations"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "c676b718fb09db99": {
+   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KdFlHTXROTkhSZlplU1R2V2huREVtakNnZVlTRE9hYzl0UmltU3dqT2g1SmxrSTN5YXZFV2doVFliUEhweXFieHU2eDdLdzEzSF9lc0RoWllQdXZFRVRhV3Z3bnM2bGdzR2NIVThKOG12UVR0X0IzNF9uSmY?oc=5",
+   "summary": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State Decrypt",
+   "published": 1798571763,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798572688,
+   "id": "c676b718fb09db99",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ae01bcd29ec81424": {
+   "title": "Why Bitcoin Missed the AI Rally in 2026 But Kept the Pain - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEhPWGJFT3VMUXVHaVcxZC01QXQzNktQa1VyekRKYnh6YXNXTzQ5YTdEVjcxOFBTZFlaR0VjZktJTGNMbTFCUmJmQXY5ZUlOT3hOOWlFbGRRak5Kd21MR3NEamlNNVVMV1NObktnMGtkcmd3SDAwM090ZDJwNEhyekZDX0hXZE5SSXF1bHRB0gHKAUFVX3lxTE5MYkJUaGEwNUdMN2ZiUkxrY3pwcVZPRXNEQXV2czYxY1h3bUREQ1phX1FlNUxhbEVCdnQydkNHUWlaaVV1SDg0LXd3aHFOUmN2UGlEVzR6dEtEOC1lR083RVlrLXJ1RzhUR3pud2dCSlExZlVuNzJPN1p6ZjgyRG5tb0dEOEVqM2pzV0lwMFc3ZGtDbzVhekwwTFhPMURrTGt4TllhLTBpeVNEMWZ2ZmljWlNKVlV6NTdiaGtjM2VzaHlRZWFJT2pmekE?oc=5",
+   "summary": "Why Bitcoin Missed the AI Rally in 2026 But Kept the Pain Coinpedia",
+   "published": 1798549771,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798572688,
+   "id": "ae01bcd29ec81424",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "822cc068f89d81e0": {
+   "title": "December 31, 2026: How high will Ethereum get in 2026? Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdlZUOS0xcXBhNFdaVk0ycC1YbTRuTWlpd3VPZW9SVXdfTVczSE50UXdPQUtSdVM3TTNIdEFiNW5ZSXBEbmRrdktsYzdlMEVNdVFyb05yUWpfdl8zQUNsTXcxX2trbUZOQUpVTTJiY0xyS01mQml1RHp3cTNBRTNTRW1aNDNwN3JXZG9zVjlFWkVtWW9meHdnbzZhLUU0UTlhdzdDajMtNmFUR1pzeDM5NDNCTQ?oc=5",
+   "summary": "December 31, 2026: How high will Ethereum get in 2026? Crypto Prediction Market Robinhood",
+   "published": 1798567257,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798572688,
+   "id": "822cc068f89d81e0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "169c7da566ac4683": {
+   "title": "Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObko4cDZ5TVdYM1ZCMlJDY1l6OUlpMWhjcjNVd3dLT1hSd1V1U250QmpOdVJfdlFhSXdFSlR2UmJ4bzNUNmxxUnRWWXN6c3B2c1BLb3JJMmkxTjVwQk5KbjdDby1jTGFlcUdGdktJUE1HVFNUSHFrMTBvWkx4NEl0T0pNTjZVblJuTzRHT0Y2Z1JZcC13NUxDLTdTekxjdXFnMzg4NjVXejJwQ3Y0OXF4dGt4cTRoYmgzYUFCZzNTTHhmWnpHZEIwU1pCNXBSdV9pVUhuLXJVMU0xVnc?oc=5",
+   "summary": "Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge TradingView",
+   "published": 1798562295,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798572688,
+   "id": "169c7da566ac4683",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1bc3b923b5c13955": {
+   "title": "Argentina rules out crypto payments for citizenship amid economic recession - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZThrVkpMZERwTHBJTDVENHVXZ2w3OGM3bE1zc2lRRDFqUF9QdERmRW5GWGljLWt3bEk1T21sSmQ5NkFsUklSeU9BaTlCaUxmdjFUVHU2emdQWXI1RmV6MW02aDdmcDd2OFNhNXZGQ3dEeWFCNFlvU0R6R1BMcDYxTGRzdDdud0JObE0zeXZISmctOHE0aFRGT0kta3I1ZFVJNy0tUHlQSjdhZE0yUFd1Nkt5ek5mblAtYjFoeTc0RW5BbkF0aXF1Zm5OYjZrdV9kY2FGTEZ3?oc=5",
+   "summary": "Argentina rules out crypto payments for citizenship amid economic recession TradingView",
+   "published": 1798571230,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798572688,
+   "id": "1bc3b923b5c13955",
+   "score": -0.809,
+   "words": [
+    "recession"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3bde3f97160e0111": {
+   "title": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmdIM3p4a2Q3WHRZZ0Zuc0k3eWNRUy1WeUstZERQbTl4YnlramYwV3BZbkYzU3RMcUhTWGNNUHNjbktkU2cxOVhqNjRvSG53UzA0NmxxaEtkU0tsWkk0YVE5UDczeGlCcjR0akI5dzlubVRLMzhjN1Z3bm9aY2IycnR1a2Y2cDk0d0VuRWJpR3FRaTlsQjBXSGpXeVlUQnRfT2x0TUtvSDdycFJFTjRVdEJkODdmLTNTTFpXZkdPUXRoUWM?oc=5",
+   "summary": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors TradingView",
+   "published": 1798569645,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798572688,
+   "id": "3bde3f97160e0111",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "484a7ff0ae453bf7": {
+   "title": "Most-Active S&P 500 Stocks Fall on December 29; NVIDIA Leads Volume - ChartMill",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON2pIOG1LOXJ3SkZFUjBXd2RWcno1SmhYUnVFSHRoaWlhakRsV2NSQVJ6UzFKaDQtaFl3di02U2RtYzMtTnhqcVYwSmI4cmZ5RGJSQlJWdEl6VWhFT2h0NkpJaWZFU01uRGpwbEdEQ0lScjB1a2VtRjdXT0NTbFBxSDF4RndOWWNPWVFUcGRnUE5EOTlRVHdKbzZHM2prRmZIRnE1OGdGdkdoT1MzdGRtZ01DS3RFOEJOV0E?oc=5",
+   "summary": "Most-Active S&P 500 Stocks Fall on December 29; NVIDIA Leads Volume ChartMill",
+   "published": 1798571124,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798572688,
+   "id": "484a7ff0ae453bf7",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1808aa35e3398f93": {
+   "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
+   "summary": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates CBS News",
+   "published": 1798572554,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798572688,
+   "id": "1808aa35e3398f93",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
