@@ -1,99 +1,5 @@
 {
  "articles": {
-  "d2feed2503c4439d": {
-   "title": "6 Best Mobile Crypto Wallets 2026 - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GWWlXWTZjTzlHQnVmQlRqSXNMSXJWSG4xQjBJSUQ4SG1lXzh1VTZwaXpGVmxOakVFX3RRMGRTMUphLXlzMFN1cWVUNDJIZ1p0Ynhwc195UXgyVU9JMGQwcTl5bWNuUEdjQ3dn?oc=5",
-   "summary": "6 Best Mobile Crypto Wallets 2026 FinanceFeeds",
-   "published": 1798356297,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798356606,
-   "id": "d2feed2503c4439d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fb6819c2d9793331": {
-   "title": "Ripple CEO details XRP strategy, cites about $1... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0tscHNFeXhka1VZSjhkNlVpRkNKSUo0N3RJWU5SR2NhdExqdTJkemNPRDFmX3VDN1l4VkdHSUdGajVkcHZmZmtlcDFMRzJhdi1oZUpPRTNIbERKcDhYU1ZVT3R0YVRhQ1JTbUFUYXNzMGJZUGpWbVcwRWJRdmFScnBIelBYSGRMd09LaWlYMVFYX256MGV1TXYwM3M?oc=5",
-   "summary": "Ripple CEO details XRP strategy, cites about $1... Pluang",
-   "published": 1798356331,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798356606,
-   "id": "fb6819c2d9793331",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b178a799a230571c": {
-   "title": "OKX CEO Star Xu says exchange will follow local CRS and CARF rules - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YeWczY2FhemZWbXBBRzVtMW81LVdISDkzRmY0blBzQ1hCTzRLRzRLNnhueHhKeWJZZ3plQzRkU1BnaF8ycG11N3FmVmRnd2tZbktjMVdCT3Zid29pREhZRlJsNFkxY3BaYWI4?oc=5",
-   "summary": "OKX CEO Star Xu says exchange will follow local CRS and CARF rules Crypto Briefing",
-   "published": 1798356185,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798356606,
-   "id": "b178a799a230571c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d8ceb449768a3c17": {
-   "title": "Nvidia's rebound in 2027 may depend on a shift in market sentiment toward AI, the article argues. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcl9kQk5nRzlvT0U4YU96dDZPYkIzNDR5NVc3ckZkbEs2ZUt5MWs4VjlWSl9xMk1yenB1c1NMMEFDNVFYYmt1YTVUTXEtZG5IcXNmRDFxOWF0WW1JSG5Uc2c2cnNsTlRPamRWM1c3WVhhQmpmQS1mZE5iejVYWlo1Y2dLQS1yUGRRT25tY2lacw?oc=5",
-   "summary": "Nvidia's rebound in 2027 may depend on a shift in market sentiment toward AI, the article argues. Pluang",
-   "published": 1798356326,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798356606,
-   "id": "d8ceb449768a3c17",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b492cc456f42008": {
-   "title": "Ethereum Staking Exit Queue Falls 17%. Validators Still Face a 22 Day Wait",
-   "link": "https://bitcoinist.com/ethereum-staking-exit-queue-shrinks/",
-   "summary": "The exit line shrank by a quarter of a million ETH. Only a fraction of that change showed up in the balance staked.",
-   "published": 1798356322,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798357280,
-   "id": "4b492cc456f42008",
-   "score": -0.314,
-   "words": [
-    "falls",
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "fcdb9d0eed16753b": {
    "title": "Ethereum price on 26 Dec at 4:20 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ScDhnRG1GYTBEdllHV2tmMFpuWHZxY0dsYjFLYXNDNEE3R1lBVjNjckMxeEpnaC1HNS1QaDlvc241UWNSYnp1SVNBc3QxaV9vYzczUl9rb01EVWc3V2t0MUZPaWxKTVFrZkJDd2pxMkhwMm81UVE?oc=5",
@@ -131,25 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 52
-  },
-  "4bc919e33b40ae0a": {
-   "title": "XRP Ledger Logs 2.88 Million Transfers, Yet Fee Burn Totals Just $950 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vNXdUdUFCOHZuSDdPRnFGR2llQW9CTDMtTTJlcTQ3QjctLUl0bHRCNXZXX0ppS19Zb3RHZnVXOU1EcG5kU2NhNXJfN3VzYk9KMmk4VDg0RVRsWk1kTVQ1QU5JQjAyYmxIRTJxVWNXYTEwVlYza2c?oc=5",
-   "summary": "XRP Ledger Logs 2.88 Million Transfers, Yet Fee Burn Totals Just $950 BigGo Finance",
-   "published": 1798356300,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798357280,
-   "id": "4bc919e33b40ae0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5e0d166e08f8877e": {
    "title": "Litecoin price on 26 Dec at 4:30 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -330,23 +217,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a141ca9f4cc73142": {
-   "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNEI2c09kelg5YkhQUkJnNXhscVliUE1XRW9NdzlXYlo0WlVjcFd4b0UtajJfajFYaXNNUUY1SEZIWU83Zko2ZmZHU1RfdEZ4Q0FTREVVZ3JfOWZkZTBoRVN3Z1lvM3dpdzg0d2ROQXBqbmFrV0czcTVjaGFtTFUxZmZLQldZQzNCemV3b3g4a3pISkplSlFtTUFrZkR1YTVhTTlZcEk5b0ZjeXFSYkhJLXJrN2Vxb0dOQXJ1V3NXSUF3b01GVDVvUWdBeGtidm5haUl6bzA1aXFlbFZabjBUdTRfSnd4TXhVRkRBRTR4TndWcVZ0NFI0cndreUlDaG5VZjdkOGJpM0loanBKbXdFbTRZeW5fLXdyRmdWTA?oc=5",
-   "summary": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027. The Globe and Mail",
-   "published": 1798356603,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798359071,
-   "id": "a141ca9f4cc73142",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "add795aab2624e0e": {
    "title": "Nvidia Sits Over 40% Below Its High as 2027 Recovery Hinges on AI Sentiment - PrimeXBT",
@@ -686,23 +556,6 @@
    "big": false,
    "cluster_size": 43
   },
-  "b3cb8ac5781d2839": {
-   "title": "Nvidia, Apple, and Tesla Give Way to Amazon, MS, Alphabet, and Meta Platforms - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JMF9seWJrekpPdWI2ODB2Rmd4QmtKVlB6dWRqTGlZRkFlUUxtUEZpY0wwWjNhc3NaYXJySGpDNjd3Ykd4eVdITUUydnJNM3dGblpyV0VFd3Q?oc=5",
-   "summary": "Nvidia, Apple, and Tesla Give Way to Amazon, MS, Alphabet, and Meta Platforms 파이낸셜뉴스",
-   "published": 1798356425,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798361993,
-   "id": "b3cb8ac5781d2839",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c610959b80e66082": {
    "title": "Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win? - Stocktwits",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMURnekdPVF9LQjhDN2ducG1nZHFxOXJsZldrd2p5THNtclgwR2JMYjNMcWxTbEpYTnloWWJ5TG1OV3VnMWg2a0tYbzdYSzRDRGZmbTZCZnVkZm84UTNRV3dNWmRsbkpPYnB0Y0ZITkVFdWs4NWYycExuZUMwM2F2eTNFSUdyNHlzX19kak9wLV9fWGdqR3RXMFgySXIzZl82dHd2S1RIb2NnMDhCdFQ1RHdsakNGTVFnN1M5Y2M1eU1xXzhwM3U5Skh2aEdzXzNPRFRvaW01SzNHS2hwdWNSY2NmNGUxcW9SdTlR?oc=5",
@@ -912,25 +765,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "20f7cc221af22e1f": {
-   "title": "$25 Billion XRP Burn Proposal Draws Skepticism - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGdWTVRnZWJuWE5BQWktdC02NC1aX0R2d2NNWkJZNTBHXzFmUWsxVk9GV1JDcEZvbGtZMmhGS1pDbWVaeGNUbDF5N056RzlLbUF3TkppNXNZVUx5ZURVN0FoM1BpdG9lajJpSndxaUFkMHJtdFBJcHNKQTFnaHBmOXhmRzh5YnRFRWNESFRYb2xwcEE5V2RBUFFDRUx4NkRuTEhTXzVR?oc=5",
-   "summary": "$25 Billion XRP Burn Proposal Draws Skepticism TradingView",
-   "published": 1798356120,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798363288,
-   "id": "20f7cc221af22e1f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "68c6b2e2a7150be3": {
    "title": "Crypto in Germany 2027: what changes on January 1 - CryptoTicker.io",
@@ -22363,7 +22197,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "425ccd75d68b9872": {
    "title": "Strategy could burn through 94% of its flexible cash in a single debt repayment",
@@ -23375,7 +23209,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d4ea4c351a6f2ec0": {
    "title": "XRP price at Dec 28, 2026 at 5am EST Prediction Market - Robinhood",
@@ -43871,7 +43705,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c86781d125e883a4": {
    "title": "Orlando Housing Market Slows as Fed Signals 2027 Rate Hikes - Hoodline",
@@ -49190,6 +49024,279 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4883028981e3e8f2": {
+   "title": "Vietnam gives crypto investors six months before unlicensed trading could trigger fines",
+   "link": "https://cryptoslate.com/vietnam-gives-crypto-investors-six-months-before-unlicensed-trading-could-trigger-fines/",
+   "summary": "The Dec. 24 license puts the six-month mark in June 2027 for potential penalties on trades outside licensed providers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798529422,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798529491,
+   "id": "4883028981e3e8f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bdb2b616193b6dc9": {
+   "title": "MAGMA’s 73% Rally Preceded Upbit’s Listing Notice",
+   "link": "https://thedefiant.io/news/markets/magma-s-73-rally-preceded-upbit-s-listing-notice",
+   "summary": "The South Korean exchange pushed back the start of trading by three hours. It will offer bitcoin and USDT pairs, but no won pair.",
+   "published": 1798528944,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798529491,
+   "id": "bdb2b616193b6dc9",
+   "score": 0.8,
+   "words": [
+    "listing",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0bb8d9591406314": {
+   "title": "Solana (SOL) Price Prediction 2026, 2027-2030: Technical Outlook and Long-Term Forecast - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HSGduZmk0Vzhyc3cyYlAxVGVoZXIwUE4za0d5Sm1mMVpPV0FocDB3QTI4YXJVeFYzaXkwT1pvV0tEWW5TUEQ3Rm1Ya0ZhUWRLQ0h3RDZWUXB2c2wwZkZ4cVpoczZBMFh5VnRtOXhxdk5zMVpUYWfSAXtBVV95cUxQZkYzRUxNNEhLLXBlSVZQRUNMOXVLWUZubTRNRTlOaWRmNDBVUE1oRXVjYW1wREVQTkJxOU1hemhaMl9yNXllS3dMdDAyc1hXNlp2YW5oYlNEYlpjcWMyMUR5VkdHUUR1Qm5qaFFENFdmM3dEam1nYmtlcWs?oc=5",
+   "summary": "Solana (SOL) Price Prediction 2026, 2027-2030: Technical Outlook and Long-Term Forecast Coinpedia",
+   "published": 1798484522,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798529491,
+   "id": "a0bb8d9591406314",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4daebddf165978a2": {
+   "title": "Dogecoin (DOGE) Price Prediction: $0.05 stalls as Binance buying weakens and futures flow turns defensive - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmVIaTQ2bDZkcFFSWXJDS2xZMmYwUFVPLVFINF9yZ3FxVG84REZFaVM1dHhoMzV3RDRkN0dnalB3OUJTcU9mQlhlb1gzQkNKOFA5Yk9LZlpyQXNIeTFrbjByeVJ5WFo2YUtObGRNZjZwZDhYMG1TWFBobWdmNUhvMVJGNTJEenRZdnRMTHllWWkwVEtHVFBMZm1XcGg?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: $0.05 stalls as Binance buying weakens and futures flow turns defensive Blockchain News",
+   "published": 1798528260,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798529491,
+   "id": "4daebddf165978a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7c8c0276779b2d98": {
+   "title": "Lido Post-Quantum Upgrade: One Missed Step Could Cost Validators - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWjNBZ0pnWmV6eXZwNWJtWjN1YkZjQW42VUNzdjE2WkE0YXdZeklOVV90Q2RxaGQyTlBaQmhfYWU2Y2NRZDF1Q2E2cnBkWWhRdEFjVU5xTGN0ZVpfVkQ5dUprRUdsTHZCc3RKQXRvWmJUSlBxcE1uSXpkUEJJaE5oTTFJSlZnQ0hkM0Mwd2pZM3E2QQ?oc=5",
+   "summary": "Lido Post-Quantum Upgrade: One Missed Step Could Cost Validators CoinGabbar",
+   "published": 1798528200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798529491,
+   "id": "7c8c0276779b2d98",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5061049a52adbdff": {
+   "title": "Why Is Hong Kong Stablecoin Circulation Still Under HK$700 Million? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3l5V1RwbERiOWpqNWdVbmoyU3htZm5udVRWMGgwUTcyZUJMMTdRZloxcXBkRTd5WGhvZVNSS0dOazRFQm44ellQUFVGWlVNTnhONW1LaHdEVWZRRWJ6aVNhVXgtR0d5N0Q5Y2o4Y2M3QnRfN2x6Mk9QVWV2NmZGVlhaWU1WWkk?oc=5",
+   "summary": "Why Is Hong Kong Stablecoin Circulation Still Under HK$700 Million? CoinGabbar",
+   "published": 1798528800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798529491,
+   "id": "5061049a52adbdff",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ddec1dabe64f338": {
+   "title": "Sible Network Halving: Complete Six-Era SIB Mining Reward Schedule - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaU0wVlNlUGF1ejdBdElqbWlndlhqdV94QmNwNGU5Q2dhN1BxZUdzQ3UwWE5QdFBJZzQ0bk9Iak9lYVY3enlCQkNoaVh6NUV3TjF4Rmw4WVNCWXR0OHVVbVoxaTBBT0pyNHd5UTkxbnBLaURYY2UzYm5HZkZiSEtDMUNOb21yc1I2dy1Ndjhtaw?oc=5",
+   "summary": "Sible Network Halving: Complete Six-Era SIB Mining Reward Schedule CoinGabbar",
+   "published": 1798525800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798529491,
+   "id": "6ddec1dabe64f338",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36b3f305fb838f19": {
+   "title": "Ultron ULX News: Is Its Price at Risk After Bridge Fund Drain? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBESmk3ZlNhTi1BdGxzakVZMF9CWFdNNjE1VVFOcGFsbnI5bXpwSWR2QU9UektORkp3ZUFZYTdLTnVjdlY2U3QtUVl3LTltMnZ5QlNqeUlLaUM2NjVKazlTNFBBWjAtZkxjcVR3c2VyV1ZQU21XeDdn?oc=5",
+   "summary": "Ultron ULX News: Is Its Price at Risk After Bridge Fund Drain? CoinGabbar",
+   "published": 1798524900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798529491,
+   "id": "36b3f305fb838f19",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ba489ffec28dbe9b": {
+   "title": "Cardano (ADA) Price Prediction: $0.12 holds as Dijkstra upgrade prep meets weak spot demand - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd0lQN3FmNndSUm9qSmhrOXctd3lDLUdVblBVa0EySGdaUU5WQjBfd0JLalhoSngwX19hYmdsWkFHTFJuQkh3WDhhV2NwRkdkQjl1OHRQOVRwV244UlFrSEEzY2ozdzlfeXBiS1dGSV9uU1R1ZzRRVTc1R2s3ZEdMZVNUX0tQSHg3ci1tT0NtZ1dXLW1Kc1lJaQ?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: $0.12 holds as Dijkstra upgrade prep meets weak spot demand Blockchain News",
+   "published": 1798528200,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798529491,
+   "id": "ba489ffec28dbe9b",
+   "score": 0.149,
+   "words": [
+    "upgrade",
+    "weak"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "464fbdb910ce9957": {
+   "title": "Chainlink (LINK) Price Prediction: Binance traders lean long as $7.61 pivots between $7.45 support and $7.97 resistance - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYW5TYXdUSzhDYnpROFJISUx2U19WbTZPeEpqbWU0Z2Q3c2pyd3M0UmdrWFozZlZZZDBDS1cyVWhMNzRFdTNXRlhuUVE2UG5FMVRQM1k2RHdLSGZBbEtxVDU0bFRsTTlwSkxVTlFFQ3RENEFTQ19LMkx4TDFjUDR5VVpycFN3ckphVldrVUF3cUtfOXN3ZEtr?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: Binance traders lean long as $7.61 pivots between $7.45 support and $7.97 resistance blockchain.news",
+   "published": 1798528680,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798529491,
+   "id": "464fbdb910ce9957",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a36e859e336943cb": {
+   "title": "Sui Price Prediction: Price holds $0.56 as futures lean long, but spot flow still points to selling pressure - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbjM3S0F4UllLaEpZaTZseEg4RkpKSWozZEdyczFBajZmSjVkVHZQWC1FTk1zMGx4TjRSTnVnZ0gybjFCbE85Rm9wUnZDdkpXVjNfd0JjUnhfeXVfUWgxZXJ5MXp2cVRNZU90NU9sMVRNOC05ODFKSnF0Z0VaSlBmQXJUQWlWczRQYXQwaHMzUGR2SHotX05takZ5MA?oc=5",
+   "summary": "Sui Price Prediction: Price holds $0.56 as futures lean long, but spot flow still points to selling pressure blockchain.news",
+   "published": 1798528740,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798529491,
+   "id": "a36e859e336943cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf612df55d3a4086": {
+   "title": "MILESTONE | Vietnam Licenses its First Crypto Exchange - It Needed $380 Million in Capital - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iclIyOUkzY210U3lZU2tKX0g3dlNBc3RWbEZ5SU93eHBJd2U2dUh1djVOb3g1UDNGbEQ2NkRyQXJhMjFTQTlaUk5kYXJoQ0FCaTlIaWxGUjFCck5rZ3FleXNhM1VxY1ZwaEJFVlFFM1MwX1ljZEE4?oc=5",
+   "summary": "MILESTONE | Vietnam Licenses its First Crypto Exchange - It Needed $380 Million in Capital BitKE",
+   "published": 1798524000,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798529491,
+   "id": "bf612df55d3a4086",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "296b2c6715b0be82": {
+   "title": "South Korea Considers Allowing Crypto Market-Making Under New Law - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ma1UzTFdHUmdZang0eDhYd2pVX2JGaXhHTUhhMy1vakFVV1pMVWdaSWs3dG9UV1o0TVpLNFdzQ2l3eVY4NVNyeG5jcEFtbXlSMmN1MHN5Q1l6VE0?oc=5",
+   "summary": "South Korea Considers Allowing Crypto Market-Making Under New Law TOKENPOST",
+   "published": 1798527704,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798529491,
+   "id": "296b2c6715b0be82",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd6fdc77591edb72": {
+   "title": "South Korea Plans Market-Making Framework for Digital Assets - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wZFQxWnFkSjFnRzNlRHZtRHNqUmtwVm1Pdl85Mm5vQTc5RDFOMzhSMFZCX3pYRDV1dmtTTnJxWG5IQm1fM0pSSjFJenlYYWQ5MVljdEV0ZHk5blU?oc=5",
+   "summary": "South Korea Plans Market-Making Framework for Digital Assets TOKENPOST",
+   "published": 1798527986,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798529491,
+   "id": "bd6fdc77591edb72",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5d5b0949f4ee6c2": {
+   "title": "Nvidia stock faces a New Year’s Day test after Trump’s latest China decision - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOExHczZ6cDEwWWQ5LWJBMUlwWTRUSnhtQmhYZ3Y3UXJpQV9mZ0xsTVp6dlRnSnotMGRrZ1RDWDV4d1JqTWk5Tk9LUDh5NTVYdXhIclBXSndObE5rZkdaVEs3Ul9ZeUtQWk5nSXJQcThZdmpjcER1eHZXcHQ3ZEVORU5uVkwyWUp4WlNMX3FQaGRadC1mVGV2SllVeE5NbUpoWGxHUzROaU5KSjlNRVFv?oc=5",
+   "summary": "Nvidia stock faces a New Year’s Day test after Trump’s latest China decision Invezz",
+   "published": 1798529129,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798529491,
+   "id": "a5d5b0949f4ee6c2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
