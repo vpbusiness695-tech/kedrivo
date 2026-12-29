@@ -11547,26 +11547,6 @@
    "big": false,
    "cluster_size": 30
   },
-  "e5c7105b0ae611a2": {
-   "title": "Pi Coin Looks Toward a Strong $0.060 Breakout as Bulls Gain Momentum - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUjIzWFp2NFJNN04yS1dBVUV2cnBsMjlpZ2V5bFVXU1FsV2hKc3hqcWJhRWNyVTdkTlNkVjdzd0d2ZDU5cHBtYU1Sc2RQVDBMendvcnpJeVNOQW05cjZiTzN1WkwwN3czYy1EeVJuM0ZWRzN1a29nSy1sUzNaU09Vell5VXVRTjFTMUpTSW45ZnpqZHhyTjJUUnphSmh1SnlaeFdsSGZKNF94Ui05cWI5enZR?oc=5",
-   "summary": "Pi Coin Looks Toward a Strong $0.060 Breakout as Bulls Gain Momentum NewsBreak: Local News & Alerts",
-   "published": 1798346345,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798394518,
-   "id": "e5c7105b0ae611a2",
-   "score": 0.855,
-   "words": [
-    "breakout",
-    "strong"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "771d39861734b3e8": {
    "title": "Japan Cabinet Backs Excluding Crypto ETFs From NISA Growth Allowance - TOKENPOST",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKdkdFS2NHTENPNnRwU3pxLWVnWHR0Rm9LcmphNFZjYXpzUTJEanVDdUZyWlhUd0JSeEstbC04Q1MtR1BBcHNMLWNhT3ZHR2FNU3lqd2VLVlBLV28?oc=5",
@@ -15997,25 +15977,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "29b2c2e95a14f1ba": {
-   "title": "CZ Explains How Bitcoin Can Survive the Quantum and AI Threat - CryptoPotato",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVdJVFlHQmZxWExNTVJIbTFoWkdTX3psdEJ4VHQyVzNlVVd4SG1idlViMERvRkh6WGlZS2RkWlAzRXN4SjlFOFFia0xJLUFCNE96azI5WWttZDlFNk5kVlhHbF9JeXBhVEtDd01pWUc3T1NtNlVkLXdnTjNlcktyZkZGVzRod3pEQ0c5ZkRQRlk?oc=5",
-   "summary": "CZ Explains How Bitcoin Can Survive the Quantum and AI Threat CryptoPotato",
-   "published": 1798346400,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798413066,
-   "id": "29b2c2e95a14f1ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c99abc87a3fc514c": {
    "title": "XCN up +11.26%, BTC +0.51%, Bittensor is The Coin of The Day - Daily Market Update for Dec 27, 2026 - CoinCodex",
@@ -25847,7 +25808,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "03cd4d7661e21797": {
    "title": "Solana Says 30-Day Stablecoin Lending Reached Record $21.87 Billion - bloomingbit",
@@ -27311,7 +27272,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f7a228655678b07d": {
    "title": "Own Nvidia? Watch Export Probes, Not The Chip Law - Trefis",
@@ -34658,7 +34619,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "41463fe5b171bc97": {
    "title": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - BeInCrypto",
@@ -34974,7 +34935,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2f9dc9ee03fb5824": {
    "title": "Here is What to Know Beyond Why NVIDIA Corporation (NVDA) is a Trending Stock - Yahoo Finance",
@@ -35222,7 +35183,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "fe7c0c9599eef766": {
    "title": "Nvidia stock price in 2030: What a $1,000 investment could be worth - Yahoo Finance",
@@ -36184,7 +36145,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "81e472486c1faed6": {
    "title": "Firm dollar and Fed rate hike bets pressure gold - marketscreener.com",
@@ -39494,7 +39455,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "038edb3821cb9a6f": {
    "title": "STEPN Green Satoshi Token on Solana (GST-SOL) - $0.0003524 - Bleap",
@@ -41401,7 +41362,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1f379ea311187106": {
    "title": "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
@@ -50280,6 +50241,222 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b69910fe548ef22": {
+   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+   "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+   "summary": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
+   "published": 1798519012,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798519271,
+   "id": "1b69910fe548ef22",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9a9d735da9992900": {
+   "title": "On the Chain: Bitcoin slips below US$48,000 as year-end uncertainty weighs on crypto - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbGZVR3BMeWdTWWI1Q3NaVHFxd1ZBTVZCVm9MdGVDVmtRakVSYXhlRWZrcl9GZmUzM1FIXzk0MExpcndxcHU1bnNnaEZVU0dkM203TXlQc2RERmlhaGI2VS1ERlFONFhXSnlnUDBnN0NzX214SzhoekF6T1FuZFp1c0JnWUE2UTF6c2U0QVNSaW9YU3FkQ3RhLV85S0hrLTFBSmdoTV9qbEFSMUVBdG9YanpPQlJUWkFKNkZWbFBPQXQ3a3lnUUUwdWc4UWhhbFJFWXhJNUdsNFNHMk1fWmxaV09ReGdyOVZOTkE?oc=5",
+   "summary": "On the Chain: Bitcoin slips below US$48,000 as year-end uncertainty weighs on crypto Proactive financial news",
+   "published": 1798510380,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798519271,
+   "id": "9a9d735da9992900",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec28a67e922c9c62": {
+   "title": "Bitcoin falls below $48,000; Fidelity FBTC absorbs 2,607 BTC in a single day - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLS1yMHVRUm1qV2xjUy14V1AzdnlhcUxEVU56TzV6TU9HVndGYVQ0ZmtwTnRpSzVvZUctN3hnUHhPZEEtOFRIbGcydlZjUUxnb0hlM1lDQk1qb2RWc2FVT2hXSURLMXctT3JvbDZxOXMzejhQOWdWWU5rUWR6bHBVS01xZWFEWnpLQktpcWdhSGhfTDZSc251Z3p5QVZNVmNfc0RnNENn?oc=5",
+   "summary": "Bitcoin falls below $48,000; Fidelity FBTC absorbs 2,607 BTC in a single day Moomoo",
+   "published": 1798514171,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798519271,
+   "id": "ec28a67e922c9c62",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0bd9b9824204d478": {
+   "title": "Why Is $50K So Hard for Bitcoin? 7 of 11 Breaks Failed for BINANCE:BTCUSDT by DomicChaina - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSmlJOE8yelgxVjlGeV9na2k5X0ZvVFZzZktOeWI4SlRCSFFaR2xiZU15dks0dHYybURNMlgzcFNnSi16aHhJODRIMUgzX25lQy1yU2xjRVhCT3NSTjVLZ1Y0VjRWcGhhaUk1aDZhNS1uLS1tMl9Sb3RVZjZyRFY3dHBta2FNa3RvUTItRVJsVDY1ZzQzTGRISDNWbGtMRHpaOThSN0ZuTQ?oc=5",
+   "summary": "Why Is $50K So Hard for Bitcoin? 7 of 11 Breaks Failed for BINANCE:BTCUSDT by DomicChaina TradingView",
+   "published": 1798517411,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798519271,
+   "id": "0bd9b9824204d478",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "805b269f385901a9": {
+   "title": "Nomura to Sell Crypto Subsidiary: Is the Japanese Finance Giant Exiting Crypto? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQck5KMmdFaEU4OWt4MmlRaTFKM094R28zaE5FR2dZMDN3OGhhZzl3UjZUMm5XWjV0MVpjS0FHakZPR1M2ZC1ESk4zSkZ5bktGT0gxYzJNOTN1RjU4MVBhdWpVOFR5Z0lSa2FkeUYyT1Nybl9pa1FuNVliVnRDR0lqYTRKTnByRlNDOTNIZkJBdXlSMjVGbXpRZ3pRWE8tenhMLXZCaTh2VGZueVNHSWRkTy03M01PR0k?oc=5",
+   "summary": "Nomura to Sell Crypto Subsidiary: Is the Japanese Finance Giant Exiting Crypto? Koin Bülteni",
+   "published": 1798452350,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798519271,
+   "id": "805b269f385901a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e6cb8eb42cfc099e": {
+   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining - The Block",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVTRYTGZEbG93bDRKWVVuaFFORkpKUk1rQ25fT1RjcnBRYzlNVkdzMzhYN0g3aV9iem13ZDltRHFiY0JjbmNxVFBFM0xaUDZfNEp5di1wbHNpVjVyMEZhajYzLWV4Qzhrdjh6UWg4SE8zekVicWNRREM1UjJNbk5wV1dKN1g5dUlrdTBjamFKTHNhSkxzdXdGYUp2VQ?oc=5",
+   "summary": "Putin signs law imposing up to five years in prison for illegal crypto mining The Block",
+   "published": 1798519012,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798519271,
+   "id": "e6cb8eb42cfc099e",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5e08ece2657c3abe": {
+   "title": "🥛 7 crypto myths 2026 killed 💀 - Milk Road",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EN3ppM3dIQ2FjYlZTMnBQdkZMSXJBbTNMQ0hsemJydmFOOUNqOHF6U09GRFJPcmJpSDlOSGVlR1NLVUJXbGpHc3BJQ0o0eXluY1pvdXRUSDh5Mkg2dkF0VDNZRQ?oc=5",
+   "summary": "🥛 7 crypto myths 2026 killed 💀 Milk Road",
+   "published": 1798495113,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798519271,
+   "id": "5e08ece2657c3abe",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "866b88d02ab043d1": {
+   "title": "Nvidia Stock (NVDA) Flat at $141.85 (Dec 28) - Gotrade",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQU52c0JqT1RwTnhGUTBEMHJ6aDc3c2ZfaklzdzFQaGNIWFppNFBGX01OS0E5RWlLQUh5aDI0eGRGNEZiTFF5d1A2QmJvTUlGTDZTTVhiVkdKMU1peUpKQWpWbWlnYlJwdDBrYlF4NWhoZnNyeVJQRFpUazdudGMzOA?oc=5",
+   "summary": "Nvidia Stock (NVDA) Flat at $141.85 (Dec 28) Gotrade",
+   "published": 1798513200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798519271,
+   "id": "866b88d02ab043d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7fa2dccc55168add": {
+   "title": "Nvidia Rental Plan Could Lift Valuation Past Chip Controls - NVIDIA (NASDAQ:NVDA) - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMTlaeHdxYi1ZUmlyMUpQS3NBbWRJclg5bU5WUGhDMDV0S3lFcFVqOHVOREY5QzcxQlVEZWU1WEs0clotWlFHTUJVaWV4OHlNSlNseEg4R3lMZVh1bUU1bmljeUdjZGdhYkVSTWdoSFBjVF9pcnVRTmIxaUUtX3RIcG1mUUozS2ZmdmRZWk51cmFSWDNxajI3VC14a2JkSHZHemMweFhTVkdoejNYbFQ3dkM3NlNqT2RYTnFYUjhSZEZobFJSajJkeVY3ZGNCQQ?oc=5",
+   "summary": "Nvidia Rental Plan Could Lift Valuation Past Chip Controls - NVIDIA (NASDAQ:NVDA) Benzinga",
+   "published": 1798518072,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798519271,
+   "id": "7fa2dccc55168add",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "99b54bd16ec3e267": {
+   "title": "7 Things Nvidia Stock Investors Should Look Forward To in 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYnFudXFFZkc0NllBbU1pSGtlWGxNTU11dVJ1YUZMT25BX1hQY2tlb3BaYnlwVEJUSFN5VDFTVUhWc01Dd0drXzhNSEVYVjAtQ200Vlhhcl9Xa0RfTEpvWTJrUzRNWTA0MWEtNk80eUNVRFg0RTl0UnVPcTVOT1EwT004MWRISVNSVGhnbkFaTUV6VW5wNUREeHM2T3MxRW9CQm00UDN6TFFoRE9Od2I2N3JTaXh3b0tsczVpTElKRm5zaW1UNnIwNW9Zc2ZxSzVXN3JRREtyYU0?oc=5",
+   "summary": "7 Things Nvidia Stock Investors Should Look Forward To in 2027 The Globe and Mail",
+   "published": 1798467816,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798519271,
+   "id": "99b54bd16ec3e267",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "32116da53e561a9c": {
+   "title": "Gold Slips As Persistent US Inflation Raises Expectations Of Further Fed Rate Hikes By Kedia Advisory - Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTDA1elhCeHpnQVFyQm02bmxobmc1eVVmTVBfRnFWN1JCZnB1ZUI2RWlQVFhGREZ0NXIxaEZFMmFPekFET1VvSWJ6a0FLSDVvRE01b0JiaFJrMGMyemQ2X3loc1hnaGNCeDFfd2FyRGNuMnNVRlJudXJsNHhIajczUURSQlhyRTBmc05CbXlUUUZQT3EyZDYyR1RHVnltSHRPZ2hRVFJwWUgtbmJYWmJRSHZMOEREMXFOWXZQUmFqQ3JCZTk5cUtzQVk3enc4RHdaUTVOZw?oc=5",
+   "summary": "Gold Slips As Persistent US Inflation Raises Expectations Of Further Fed Rate Hikes By Kedia Advisory Investing.com India",
+   "published": 1798519061,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798519271,
+   "id": "32116da53e561a9c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d534a29986fff85f": {
+   "title": "Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027 - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeTFhczJSMzZ3SU00aDgtUWZHbnUzRTJpeXE4QVBIaHFKUTlHLXN0eVF5UUJxUExVT2hxb3E4UDFZNXA1eXIzbXJfQWdfMzh2Y3hZU0Q4TG1ueDBQdWFwbk1sNTdrU2dLX0RvT0ZhUWJMR3FHSTFKMXpMcUI0X3duYk1ZUm91QdIBiwFBVV95cUxPUi1PaDdJc1dWcXVuTWZ4Sm4yZFpUdDFMYnNZOFdZQ3I3SkltejZKN2V2cHFjYy14YU13TGg3WWticUxjaDdvY2YxblYxZ21tbnN1dzNLSzVOaTh1cXRnVHhpc0psb2pVWGhBSnl5YmR5aXZ3VVdVSW1hYzVGMDRIMWJrb0ZfcURzR3U4?oc=5",
+   "summary": "Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027 Forex Factory",
+   "published": 1798505700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798519271,
+   "id": "d534a29986fff85f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
