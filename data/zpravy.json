@@ -1,56 +1,5 @@
 {
  "articles": {
-  "6e9d6cd1043bf7db": {
-   "title": "China submits draft AI law to top legislature for review - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NWXR4dmxBSjdDLW9Xa3lpNUY4TmJWNnRqbWg5ekp0ZzVmUkRjTVI1WEpIRlc1ODZ0U25vLXZZWnZnNGQ1WTlUcGxRYU9laTlrclZaMHNTa1VMdWtSSU5XaWRUSDl3eEtaRS03SVZnNA?oc=5",
-   "summary": "China submits draft AI law to top legislature for review Crypto Briefing",
-   "published": 1798425933,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798426271,
-   "id": "6e9d6cd1043bf7db",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d0fa5c472e53c444": {
-   "title": "Nvidia Faces a January 1 Chip Deadline After a Messy Holiday Week - Money Morning",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OeGRfZWQwZXdPX1kwdnJCUzdTWlo4U1BGa3pobDh2WDNsdXQ3djBfcmc0M1ZGNVVuZ3RMREZqbVQ3ZjF1aVpPVUtMeVJvcDZjSWFPYUxpdkpIVFhuMFRoQktFSVlWWGozTVJKcDNLcDRFcUdjTy16ekRvalA?oc=5",
-   "summary": "Nvidia Faces a January 1 Chip Deadline After a Messy Holiday Week Money Morning",
-   "published": 1798425988,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798426271,
-   "id": "d0fa5c472e53c444",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "272e58dc44081a8f": {
-   "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYV83MU1HVGFiMjk5ek53NTF4S19hSE9lbFZjYTdyTm5MZk5vbjg1VDUtNE1CeDRRRUJLaW5FQ08yYS0yT1hvQUk1WnFyclJTbWZWWVJ0dmN3UGF2ZDBkREZFMkkycHpsdjl6MmUwbXFVRjNQRng3RWsxUDAwcmdETms1UkNnUlJCaDY2MmotaG1QdklGR2hZbzg4QVlVN2Z1c3p3dXd3?oc=5",
-   "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh marketscreener.com",
-   "published": 1798425876,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798426271,
-   "id": "272e58dc44081a8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
-  },
   "2e987a5e6d1f9453": {
    "title": "Ethereum price on 27 Dec at 9:30 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55dXM5SHo0enhLSkdjVXJ3TTdhRUx6Wk9oZW1sdmtrTmdSZHRjRlNBdjNjLVFzcXpvNm55NGo2WG91OGF5Z0dQVGVhYVNCWDEwSVZJVklWQWYxUEFSTExnLVJKTzU1ZDUwcG9rZWRIb0ZZQk9RT1E?oc=5",
@@ -69,44 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "3cd3f6f6df7b8c85": {
-   "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-   "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh Reuters",
-   "published": 1798426240,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798426903,
-   "id": "3cd3f6f6df7b8c85",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
-  },
-  "e5c9143255d1c39e": {
-   "title": "Bitcoin Is Nearly Back At The Average Price Holders Paid — Can The Rebound Last? - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYmhqc3hZWTA4dzBmUXc4bXIydGFIZEs1MFRlQnJaZWN5OW1ocDNHYVZnVDJfRFlCcXgyYnVuR3JfZ0JLTkMyMVM3VTVMZkQwOG1rRWZ0bFQ0SnlGaFlFUF95aXFObkZpSmRYY3RhUDVvSHMtWHZsc01FbkdkLWV1Z2N0bGpmVW8xV0p1WjVOTTZXYU1IQm5Jcy1XSWRnWFh4SnVnNWhvVTN2RFo1RnY2WUdHM1dNSEZIMW5GYXdYNzdDMDN6ZmlkVFNQVGZEeG9wdFpCeUpTMWItWXBFdlJVWkVzRUJHQW5MeVR4Q3N0NjRKM2ZrMnRfNjhfeXc?oc=5",
-   "summary": "Bitcoin Is Nearly Back At The Average Price Holders Paid — Can The Rebound Last? Stocktwits",
-   "published": 1798426260,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798427322,
-   "id": "e5c9143255d1c39e",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "497420a51545e410": {
    "title": "XRP price at Dec 27, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
@@ -201,25 +112,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "12d070e8c6996be5": {
-   "title": "U.S. CFTC sues California over Kalshi sports prediction markets, putting regulatory authority at issue - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeUp6UlhfeUdTeVpydTNOaXd5RjdxU3U2Q3lsWDhsZHpiQ242VWZsMmIxTFJuU0hFUTF5YWtuZDdPWE5ac0FIRFJ4ZG5yQThEYkJWSktocFMyS2ROZWw0ZV9Na2poOFNJZHNrS3dXck5HUjlvWXBiVlRBNzMyR2NKOGxwV0RfdGxOZVI3aWhMbzdFYnVPRTB4dllhb3hsSjViVUdIT052YURpaHI5ZE8zd0RvRERiV0R0TGFvM190bmVuV1I4ejhUUmxfTjQyU1h3YzhsRTFPcDl0aWkzdFE3UmRmanhTQi1TVkZSWHN3?oc=5",
-   "summary": "U.S. CFTC sues California over Kalshi sports prediction markets, putting regulatory authority at issue WEEX",
-   "published": 1798425719,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798428070,
-   "id": "12d070e8c6996be5",
-   "score": -0.809,
-   "words": [
-    "sues"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "f8efc335839182e7": {
    "title": "Was Lido hacked? What it means for your stETH - CryptoTicker.io",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LVkwtUmpTWWxJWVRfRmN0Z1VVWWxJdkM4NF9WSXlCRnFvRFRQQ1JaNi03UlNrZ0lWQ2x6X1Z5UTh2dDFsbUp5Z0FJN1VlbFdEbHVJU1FlUXpHN2UyREhBZ24zbEVPWThBWkFJ?oc=5",
@@ -293,50 +185,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "7e1ab2ce74decc80": {
-   "title": "Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYmxCSTlBZWU1aGIxendrMmdMeVI5NzN3c0pPV2JuR0tkajJ4MkNwZjkta0xfUVFGRFNxMi15TEJJT0JVNHRMVXFzeW10eDNLN1d6bm9uRXFKZF9yS1U3QXI0anZUeTRzZ2dYSG5vX0g5QlVQWXdMVHZGSDhFUjR1MnJySGY5cFgyOWJ3a2g5TW5BWm1yMkp0bU1QZ01FaWt0dzRncF9lVUp3VG1Cdk5jTFBzX2NibUM2TDBqZDVuT0hnY2hLWmw3YkZES3lLSWgxRzI4cGJVOG4tanJhQmpCLU5tRnVvbS13VE0tUHln?oc=5",
-   "summary": "Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming? TradingView",
-   "published": 1798426260,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798428691,
-   "id": "7e1ab2ce74decc80",
-   "score": 0.855,
-   "words": [
-    "rally",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "681dcf32cb9338e6": {
-   "title": "Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1J1UnZPLTVyaHlaOWNidXJkQ2RBTl81RDV4YkhsM29zYU80X25IWV9ScjRUa1dnRXM0MGstX29DMDVPMVI0QUJSRkduTEo1c081UWJ5VVZOZHRTdV9ERFAtcnotanNvWkJpV2tjeUtfa0swMm4zNmlHNlFjMkxWeFRZa2lQMlV2TUMxOXRkYnVXdnhXWEk0Y3l6a09zTEk?oc=5",
-   "summary": "Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming? Yahoo Finance",
-   "published": 1798426260,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798428691,
-   "id": "681dcf32cb9338e6",
-   "score": 0.855,
-   "words": [
-    "rally",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "fc0957676615bff1": {
    "title": "Bitcoin’s 425-Day Drawdown vs. Prior Cycles (2013–2026 Data) - Phemex",
@@ -1027,23 +875,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d567f27fc1ff6ea1": {
-   "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPWGhFcE50MlE5MTBSal9KWVZOYVU0MS1EamdLc1ozeE9HRFNGdURnM0NJS1FLQ3puUkdRNnJYMnBoZUtrYW5DMm81MkpxOS1mV2lfUmMwRHhxdkozQ3loOXNQYy1uWHVMWGpOaXdtbmlvTlRlb3NCVFB2bDh6UDF5Mk1CVDViTWI4RkJueWt1X053VTZWcDgtcVJfUDF2UjFmZDZQeDZSYzNXMXE0cWRaS2RSMDBuRERoWWNFcndiZXJOUDRtQWVpRG1uSjBUYlBDYUhiMmlKTFdjMWRRRFkwNWpucVRCeTNYbk8wV01PV3ZlZElTZTg2QVdDVUZpQnlmNWs0Uk5QZ2RkWnVsU3JKenk3ZEZBZlBvc09VZVB2TU9xVVZvOEpvbQ?oc=5",
-   "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh www.marketscreener.com",
-   "published": 1798425876,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798432302,
-   "id": "d567f27fc1ff6ea1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
-  },
   "3ec2e834f29518a0": {
    "title": "Gold Heads For Worst Annual Performance Since 2013, Prices Slide 1% - BusinessToday Malaysia",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnRoOXE1RHRaQ2hfenExTVZYelptNWJBOVc4amYzWFpzRUN2M0s3N1JxckxORDJPUHV3WDhJNkhHUkdSaFpaaVltVUxyX0FkS2FYUUYxS1E5dUp1MFI3QW0zY2drNGtqb2RZWmt5ektneUQxSUdMdno2N1F6OW55VmZlZWk1X05NaHBsVU91dk1Db19iN3oxeU9BSDJ2RTNwVUU4NWxCdFk0akszRk1r?oc=5",
@@ -1285,25 +1116,6 @@
     "wins"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "90b25e3508305c44": {
-   "title": "How Cryptocurrency Exchanges Display Ethereum Prices in US Dollars - Oshkosh Northwestern",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVVpnSFNKTFVWR0ZNR2FjcEpaQnp1SG9rbm9OYi1WZ1hVTE03ZGN5MEtsQ0pZeEx1Q2c4LVlsODhOcDVCNzQ3NVZUOXJPMThEM2QzM0p1V2JIS1hGazNCMzFKTWZXLVJTVEZ3dTNkNVktanJDeUpEbGdINjU0anNqNXRoOGFYNDdPaVF1NUZrN3lUYkxEV0ZCMHA1TWszWllIRk1tZF82Q01uQ0UtMHFrTFRTdXdvX2w4cnhCYUJGdENVV3lsT3l6ZzBSVHVDSnFNc0dtTzVFZk5QWlIwTFBqZHowRVpRTXNfb1dRaQ?oc=5",
-   "summary": "How Cryptocurrency Exchanges Display Ethereum Prices in US Dollars Oshkosh Northwestern",
-   "published": 1798426260,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798433467,
-   "id": "90b25e3508305c44",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -2001,23 +1813,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 4
-  },
-  "60d618f7892afed0": {
-   "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUVkQXJzc2xTczR6UDJFdDZPb2pDdW4td2U4OXNoVm1pdmFkbm9fUGFBYzUzV0RpWmhtZ1J5cWFDUjRUWENDRnF1Mm9obDNqVVJYcVB0elRWdE1fY0FkaGVoN1BRWlp0aDFwd1ZsdlhrZmI2VVBMMmVLYUZyT2o1N19GUFVWQkw3X3dmV28wYVh2MVJkQmZRVVRCLUwyNDY2blIxM2UzNnBIYlBwdW5kV0xLbWFmSnEyVUQtXw?oc=5",
-   "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh TradingView",
-   "published": 1798425780,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798436461,
-   "id": "60d618f7892afed0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 10
   },
   "28f649fa6bc84f65": {
    "title": "BOJ December summary signals backing for further rate hikes while urging caution above 1.5% - TradingView",
@@ -56387,6 +56182,23 @@
    "kind": "makro",
    "first_seen": 1798598493,
    "id": "980536eb0063ff29",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a455e45e496380bf": {
+   "title": "United States Dollar Index softens below 107.00, Fed Minutes in focus - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNXFOWFFWcVF4XzZVS2NDeDNtd0NPamZaanNGaE1KRWR4MnNfQUNyM2lsOGNnZ1JEbGQyUUw1ajZKYkZ1TGZOU3ZHa3JSemZ4MHY5MHhvclZZNzMtY09YSUlaTDlSU2hSOXlwcDVHWkpYak5TUnhBS05KTjNRdG9oSkt4OEpSc3BjNDVsUlNidDdrcmhWMzJZUGdfV3J1ZVgyTmpzMnMtOTk3XzlZOTM4?oc=5",
+   "summary": "United States Dollar Index softens below 107.00, Fed Minutes in focus FXStreet",
+   "published": 1798597988,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798599065,
+   "id": "a455e45e496380bf",
    "score": 0.0,
    "words": [],
    "coins": [],
