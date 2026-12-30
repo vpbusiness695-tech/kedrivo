@@ -127,8 +127,10 @@
    "direction": "long",
    "since": 1798627869,
    "until": 1798635069,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   }
  }
 }
