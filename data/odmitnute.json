@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 5447.5,
    "entry_ts": 1798641093,
-   "checked": 1798642905,
+   "checked": 1798643477,
    "reason": "„CZ Buys a $3 BNB Stock He Once Paid $10 For - Coindoo“; sentiment BNB +0,33 (4 zpráv za 24 h); trend: cena 460,24 $ nad 50h průměrem 458,30 $; RSI 14: 56",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "428",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.06,
-   "last_price": 460.99,
+   "unrealized": 8.5,
+   "last_price": 461.28,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,7 +74,7 @@
    "risk_usd": 38.6,
    "notional": 3624.41,
    "entry_ts": 1798641675,
-   "checked": 1798642905,
+   "checked": 1798643477,
    "reason": "„Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Trad“; sentiment ADA +0,37 (3 zpráv za 24 h); trend: cena 0,1254 $ nad 50h průměrem 0,1233 $; RSI 14: 67",
    "quality": 72,
    "trend_ok": true,
@@ -132,15 +132,15 @@
    "risk_usd": 38.6,
    "notional": 4418.28,
    "entry_ts": 1798641093,
-   "checked": 1798641093,
+   "checked": 1798643477,
    "reason": "„Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.co“; sentiment XRP +0,43 (19 zpráv za 24 h); trend: cena 0,7548 $ nad 50h průměrem 0,7518 $; RSI 14: 51",
    "quality": 81,
    "trend_ok": true,
    "suggestion_id": "427",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.09,
-   "last_price": 0.753002,
+   "unrealized": 8.04,
+   "last_price": 0.7549,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -29532,14 +29532,14 @@
   ],
   [
    1798640473,
-   -293.62
+   -282.14
   ]
  ],
  "next_id": 422,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798642905,
-  -293.62
+  1798643477,
+  -282.14
  ]
 }
