@@ -1,39 +1,5 @@
 {
  "articles": {
-  "71f0b0f1949761aa": {
-   "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-   "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-   "summary": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
-   "published": 1798451483,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798452100,
-   "id": "71f0b0f1949761aa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f7985c751db6e90a": {
-   "title": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-   "link": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
-   "summary": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
-   "published": 1798451880,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798452100,
-   "id": "f7985c751db6e90a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0dc631e0199070b4": {
    "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
    "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -67,27 +33,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d6cc3c60a595c680": {
-   "title": "Bitcoin Pares Losses After U.S. Strikes Cuba -- Update - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb05JbDlsLVhHWW9oZ2diV2p4SmpxNzhqZ2ZZQV9sMl80YlBpZ1VLZlVRVWNYeVNmNzJGWS1jNDJqaXhQZW5vanVHVmRvZE9SVEtkU2tKc0ZpdEFuZ3dvSU1ldzVicWtVb1VoUVM1NklHUmUySGdQdXFFcHVLQUlaeHpyaDQ5YzlUbEZUbGRRVUZ3NGFPTF9EN0k3Mldqb1BJVkJnTF9n?oc=5",
-   "summary": "Bitcoin Pares Losses After U.S. Strikes Cuba -- Update marketscreener.com",
-   "published": 1798452014,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798452671,
-   "id": "d6cc3c60a595c680",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -130,25 +75,6 @@
    "big": false,
    "cluster_size": 8
   },
-  "36e9a3ecc49e0399": {
-   "title": "Solana price in 2027 and how much ground SOL could realistically recover - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlpyeDdqS2l0N1B6Q05yZ3Y0dGV1UHFBeUZxQXJuQnFXRE9kdHZUR3RqT1BaNXV1NS1yM0RHLXVxSWwxbDF2cWphNFozb3AtVVNUV2VCYnU3TlRkWTdZcERHYmJReFVKN05WYzVyZmphQmZPbDdUaFRsRHdReTdvNzVRdzRSaUVGS09SZXB6Q2VJODJNNnpKdQ?oc=5",
-   "summary": "Solana price in 2027 and how much ground SOL could realistically recover Crypto News",
-   "published": 1798452048,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798452671,
-   "id": "36e9a3ecc49e0399",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "44e640d91451f246": {
    "title": "XRP price at Dec 28, 2026 at 6am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeTV4cTc3YVI0THJ5Q2l0enlMblNZYW5iYlg2bThWRW14d1dnY2pIbkdGZkhYaTlUcjR6LXJycnZFX19QbGYybEQ4a1RrXzZZX1JFTjVUdUt6bFVvUmREMW50MFFVZnJWZXVvM2hXV0xhdGdudmxaWjdjWjdwMng2TWt6c2Q4MFJzMm1LemNtTnJsRG5Zb09YcnVwWVBkMk56MjMxOU5kTFZWUjEzMkE?oc=5",
@@ -187,23 +113,6 @@
    "big": false,
    "cluster_size": 32
   },
-  "32a65779e0451d56": {
-   "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors - The Block",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFA5WC11Ql81Vmd6WUk1dFlSNmRxU3JYY3FIaWtUdWg2aC1qU2ZOTWwzWGRiSFVOZURsaHNOd2tOZGhERkEzQ3dDTVlsV2F5eE12b2d3SDBWa2tsektUSlp4dEFqaUhhWU5FanpOMlJNb0lEay0wbVNobFRsV3NuQ05uYVBaV0N1YmJQanp0U1p2N1BmUTdQc0Y5eXp2aUZveUNz?oc=5",
-   "summary": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors The Block",
-   "published": 1798451483,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798452671,
-   "id": "32a65779e0451d56",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ba44d50d674705c2": {
    "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcWgxY0FLZnE0SElwMjAyRlNQdUNPQ3dBMTV3ZjBBT1RuR1hkdlF1bWZHWXFucWNkV19RMlA1T2pMZF9uVDhvMl9WdDliOHZaYzJMVW9UQUwtWmt0c1FKcFI3LU55WVpkeTJBTWZxZ0o1dWkzS1FNTGIzb1Q2UG1OY0VTc1UyeGlZOUp4QjRRZ3Q4OEVCNm92WXZTNFNMd2gtdTg3cnNvaWJnbzVyOXpWd2ZoMTBESzB1R3ZQbzlFOFpoSXZZRlMxdjJrSDVzQUhXTmJN?oc=5",
@@ -223,44 +132,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "805c2db9ffb59d5e": {
-   "title": "Azerbaijan adopts law establishing legal framework for crypto-assets - Trend News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iMHRUcGU4S2dBN1RzQTJYZ0haS0otQnloeERlZkktQV9Gd1RndjZqODFsQW1BUGxfaW1QWGVwUU5YbGt0RmprYlhxN0Fra3hNcEtlb3lKOA?oc=5",
-   "summary": "Azerbaijan adopts law establishing legal framework for crypto-assets Trend News Agency",
-   "published": 1798451639,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798452671,
-   "id": "805c2db9ffb59d5e",
-   "score": 0.635,
-   "words": [
-    "adopts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a53425a143021a4d": {
-   "title": "US Charges Five Over XETA Crypto Scheme's 3,000% Returns - Altcoin Buzz",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkNG12SlVtYVg1ZG45Z21FaG1vVUw1VFNkaTZtb0RlWXBLVEpoNU1GSzZQTTdGNzdfZUZfLWtzSmFOeWM4Ni1MZy0xX1VVRmVmUjJfOTlhbnlnNVpEdTIzRkZXdi1JZnNYODFNT184VlU?oc=5",
-   "summary": "US Charges Five Over XETA Crypto Scheme's 3,000% Returns Altcoin Buzz",
-   "published": 1798451555,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798452671,
-   "id": "a53425a143021a4d",
-   "score": -0.716,
-   "words": [
-    "charges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3f8e9b989d620061": {
    "title": "How One Trader Tried to Ride Out the Nvidia Storm - The New York Times",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10ZDI4ZG5PeXppejBMREhNMy1OVk5pUWZWeUlXVnFtV2Z5YXhPTkIyZ1BRdmVpbkZjUFNrVVlvLVFJNERVTncycUNzc1R2elZYNEZCOW9Da3BEYXBJU0xIMkk4U3hHNDRtTjdVZmVIbTlEdV9WVDNkTWlCdlc?oc=5",
@@ -277,23 +148,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "694821ea188fe907": {
-   "title": "A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSG1OM29Jcmg5VEhXVTlSYkQ2Z1JmYVk1OE10TjJsdFd1NFV0MVZ1NWpiX3R1WUxLU2hCajc1bnViSTJQbV9yTDFXbXJlOU0wN3I1MnBacTdpWXlqMG9TVmdGM085UUNWNmcxbXkzaGdVcEdJT0VqSG1NX09KRm5zSWVBa2tFaTE3dTNLQkR1emtCTEc3aVZuZkhrYi1rSXB2dU00UlVpX09hN1JnZFptRFl2T3hoNjY4T0pXUzRYOVhqaG5sVVVaS3REOGxPOEFZVThSZzZ3cG10bkt6Z2lhNWJnU2QtVlRqXzhmUXltNmZHeGxZdHRXbGRmalY2YkNFTktB?oc=5",
-   "summary": "A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027 The Motley Fool",
-   "published": 1798452002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798452671,
-   "id": "694821ea188fe907",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "6f488ccdf20a55f7": {
    "title": "Bitcoin’s Winter Is Getting Old, but the Money That Powered the Boom Might be Moving On - The Dark Side Of The Boom",
@@ -901,23 +755,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "f2b44bd85c04406c": {
-   "title": "Nvidia reshuffles a key organization for testing its AI chips - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0MwbUJORzM1cUNiNVFFMjhad3VUZzA2OG14WTNTWmN4elo2d2QwRWVyRkxOZ3RmTnRZYlJ2d0h5MkdwakZCSW90YjE1OEVrcU9tQXp3bUk2ODhRVWZGakFCZ0tTLVZ4UjNiY2ZsZTl1eS04UDI2YjRHZnF2OC0tLWFqSm96VlplRWtKYTh4Q2tlcXEtYW1ackEydXVYOXdFN1E?oc=5",
-   "summary": "Nvidia reshuffles a key organization for testing its AI chips Business Insider",
-   "published": 1798452000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798455709,
-   "id": "f2b44bd85c04406c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "bfcca8a2ad908a90": {
    "title": "Prices of Credit Default Swaps Tied to Bonds Issued By Nvidia, Other Tech Giants Reach New Highs - www.marketscreener.com",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaHJEcEp4UHhPQVR0YzNOWFg2TFRnTDBBV2NPaE9mX2hmYjE3dm9aNGZKN2NlNWg5T2tZQ3pUOUNhZ1FjM2tNeTY2RnNaR3ZYWEM4aTZCSEo1b3Q5YVdWMXJfeEpJbFJMcmUxUFpBVFBFNW9HQXI1Q1RHdE9TekJlc0VQNmZzN2xLbUppeW5IRm9ZWk01SFBuMHJQMVRoMkZrYjJ0ck5fSUNPR2k3ZExUNm5UQlFacVhEc3RUeVFNOTFoUGtmWG5pb01Fd0xkWUJ5SWVNYTFYM2VUamhMZTd1SUdR?oc=5",
@@ -1473,25 +1310,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9ec4dcf868c0eb13": {
-   "title": "XRP Whales Are Disappearing From Binance - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFo3RVlfOTFpY0k2Rm9TQmRPWnVueVJkRW5CTVJNLTFwTldxck9uUkFiM1kydGdXYXluc25qX3lUVEUydTBnODBfOXN4ZjM4LVgzbGJ3YjBCVHpVNThfTjFjc05NQUxOazJWZkQwQ2dIdGhYbTU1SVJra3Q2UlpLQU0yS2NJVDhiS2htRU1LQ3JKYko3amh1V1E5U094ZVk?oc=5",
-   "summary": "XRP Whales Are Disappearing From Binance TradingView",
-   "published": 1798451550,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798457489,
-   "id": "9ec4dcf868c0eb13",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b8ae176255c24721": {
    "title": "XRP Plunges 73% From Peak Despite US Regulatory, Institutional Advances - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94bjdxRkZsbDFkelJzQTU0QmhqZVpfbmpxV29PRFk5VFNBeVdkSWYzUTRkM1cyeFBkZlZQN2hmVnVkY1pzZUVIS0lNLVZGZ0llRDItTw?oc=5",
@@ -1585,25 +1403,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "309a7bc3daa642bc": {
-   "title": "Nvidia Falls 42% as Valero Doubles: Value Stocks Stage Biggest Comeback Since Dot-Com Era - Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWlpU3Zqd1BzVkxSSjJEaFNtMzlfOGQyWUNCQmJMczdLMWNudFB6cEJOWHc4M1RUa1phUzF0MnNNcTB0eVo4QVAyNVZ1UUg0Qi1WRmlSLUpwWWhOOTVTd0lsT3RtQ1RzVHVNM2hLUVUxUENDZVJCVlJhRXJmQmF6OTNvNm5jajlyTjBwY1pGd2pIMTFSZzFVM3hB?oc=5",
-   "summary": "Nvidia Falls 42% as Valero Doubles: Value Stocks Stage Biggest Comeback Since Dot-Com Era Seoul Economic Daily",
-   "published": 1798451780,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798457489,
-   "id": "309a7bc3daa642bc",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "750ce190372c8668": {
    "title": "Down 45% for the Year, Is Bitcoin a Buy Right Now? - The Motley Fool",
@@ -1866,25 +1665,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e17cc649d36abec0": {
-   "title": "Ethereum explores post-quantum stealth accounts in EIP-8141 - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVNBS0dscGt6dkZPcDROTm1MektidXktRS1EZ28yNXVtbnZrbEZqQjE5bUVVeTV6T25nSjlHWG1Hdk5USS1WVTBpYUt3Ui1EMloxTVpwb0hadWV2NWcyRklkaG5CV2lNMHRjWDlnUExxRUt3ZVZ5TGRCd251VTlFV0tDelNIVEtfOTRXSVFfWmxYaGgyeTJJLW02YUk?oc=5",
-   "summary": "Ethereum explores post-quantum stealth accounts in EIP-8141 Observatorio Blockchain",
-   "published": 1798452000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798458670,
-   "id": "e17cc649d36abec0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ea79a0226e4de36e": {
    "title": "Lido Moves $400 Million in Ether After Contractor Breach Cuts Staking Returns - Moomoo",
@@ -4623,23 +4403,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "51dbd8a1141c0260": {
-   "title": "Ukraine regulates cryptocurrencies and imposes a 23% tax - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nTkxuZUtjSUpvQUpZS1pEV0VRbG5JMU9FZGRvUzJtZWxic09VLWJnVW1kNU1lR2JZRFc3Z1ZmUlBqZVQwVUJrN21RUXI0UmdmVHdDODA0NlNtdk1sZnhGZkZ2clRtQVdBMFFSV05KZ1F1UG8wSm1TT19Gaw?oc=5",
-   "summary": "Ukraine regulates cryptocurrencies and imposes a 23% tax Bit2Me News",
-   "published": 1798452021,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798464700,
-   "id": "51dbd8a1141c0260",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "03b9cbdb5c0c4317": {
    "title": "South Korea Crypto Tax Delay: What Changes in 2027 - CoinGabbar",
@@ -14017,23 +13780,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ffb57616db6f3dca": {
-   "title": "Ukraine regulates cryptocurrencies and imposes a 23% tax - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONkJNX190aFp5VEtBbDVQdlhZWHdEYzhQeGRuR3p4UUhlYTNtSWZmNjFiWkY4MWVNekQ1aE1JWkZHRGNLSkY4dXFzVlBJeUdUeFVPTHFQZjFLd2hjSExMdDVKZmo3T040Tnc0eFotMDdPb2JrWGVMdXQ2SkpCVjk0MkxQRXhlOW8?oc=5",
-   "summary": "Ukraine regulates cryptocurrencies and imposes a 23% tax Bit2Me News",
-   "published": 1798452021,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798489891,
-   "id": "ffb57616db6f3dca",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "841f850409fab68a": {
    "title": "Nvidia's Biggest Threat: When Customers Become Competitors (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkFJUjRsSS10U1lUeEJGdTVCQm9Cb0hNNWwxbk00eXdxQ3dDLVQ1dEd2Sk1RbVNWOGVxRkdZekxtME9mSzVJNDItMlZDRXZ5NEJLZlR3SmhPcG8xMGVDejVRN3RPWGlQSTBFV0djRElHZzFfa3dJX2ZpNmhldHctekp5cXZuckJXRmRZWm1BaVpIMUVRUWtDWU1pSVN2WGU4cEI3eE05bWlKNnB2S214cw?oc=5",
@@ -16188,23 +15934,6 @@
    "words": [],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5e868480e3a23636": {
-   "title": "Coinbase stock dips premarket after Christmas Day cyberattack",
-   "link": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
-   "summary": "",
-   "published": 1798452064,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1798497666,
-   "id": "5e868480e3a23636",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -24195,25 +23924,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b7a646a2bdfcf8d4": {
-   "title": "What Would It Take for Cardano to Get Back to $1? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaXZvaUI4RVB4c1lZWDV4eXllWVRaTnlwM1ZjWklJUnhXZlJ1aXRxeFdpZGxLZmNkN0N5SWtvTm5GWE1wdnZVUFZ1aVllQjVsX25LNEJCV3lSLXRTRU1aMUpXN1prdUw1SzVwMndaYnN2Z2Job0tVRmFyTm5US0h4X2pjVHJaSXgyQVdnSXk5eWQ3MDlieWVnLTFFd0RIV1d4d2VWWmI3aC1VVnllZWZ2V2JTYS1vRVE4YUdYRUZ5dEJhWkJVeGxjZEFiUFJNQUE?oc=5",
-   "summary": "What Would It Take for Cardano to Get Back to $1? The Globe and Mail",
-   "published": 1798451966,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798536076,
-   "id": "b7a646a2bdfcf8d4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "68fa4cd41e99c0fd": {
    "title": "Litecoin price on 28 Dec at 11:45 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -36896,7 +36606,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e17c844140dd00e2": {
    "title": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now? - The Globe and Mail",
@@ -37162,7 +36872,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "9c305eca7fe548e8": {
    "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
@@ -47733,7 +47443,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a455e45e496380bf": {
    "title": "United States Dollar Index softens below 107.00, Fed Minutes in focus - FXStreet",
@@ -47825,7 +47535,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b239590669cf21f8": {
    "title": "Other voices: Credit Fed Chair Warsh for defying Trump’s interest-rate bluster - Pioneer Press",
@@ -53145,7 +52855,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ab7732d852a5903d": {
    "title": "Naira Rises 0.47% to N1,390 Per Dollar in Post-Christmas Trading | - Business Post Nigeria",
@@ -53439,7 +53149,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "de663d2f695b0e3b": {
    "title": "Solana Heads for Worst Quarter on Binance Since FTX Collapse - The Defiant",
@@ -54749,6 +54459,82 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
+  },
+  "9198fed04c9d0320": {
+   "title": "Can Solana clear $60.62 as its daily trend stays bearish? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42VU1JeG1EYUdIeVpsNUdOTzg4cnZlNUFLS3N5N1VmNS1Kb0NNYlRrVERJeVc1UWwzY0ZUbm1mRkhKanN0RTExZk5tUG5kQW1EWE1kcHdEYWVkckE?oc=5",
+   "summary": "Can Solana clear $60.62 as its daily trend stays bearish? Cryptonews.net",
+   "published": 1798624760,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798624908,
+   "id": "9198fed04c9d0320",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ce8b495fd8a9be7": {
+   "title": "Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vWk5DWmZVOWUtdnR4elZEY0hFSXJTbTN4YzJ4RGJ3S3Z6X1hfMzJvY181bG1JRkZ4RUlfdXJQUmUxVU53WGJ3RnNXbHVtZTB0YTRDcG0zTXVNQzQ?oc=5",
+   "summary": "Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern? Cryptonews.net",
+   "published": 1798624730,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798624908,
+   "id": "6ce8b495fd8a9be7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b5a5db5526d2a9a9": {
+   "title": "XRP Ledger (XRP) Proves It Can Hit 10,000 Payments a Second - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYelZ6QzBxVFI2MkdLTDNrSUl1UkotSzlodU85NUFhVmFsdllxalVMcjItdWkyc0RnNHJyOHQ3S1Rmd05zNm1PeGQ1X1l6S0EzU3UxMDhFc19tUQ?oc=5",
+   "summary": "XRP Ledger (XRP) Proves It Can Hit 10,000 Payments a Second Cryptonews.net",
+   "published": 1798624730,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798624908,
+   "id": "b5a5db5526d2a9a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dac5720aa8f6d312": {
+   "title": "Dollar nears 22-month high as yen firms ahead of Fed minutes - سانا",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE03MVdXRFBIMkFWT25DT24ySkg4ZmJ6bVJJS2QyeVlvVmtlckM5c1B6TFl5NlBnMzhWYzhQV0VKeHRaN0J6Vm5hX3BNRHc?oc=5",
+   "summary": "Dollar nears 22-month high as yen firms ahead of Fed minutes سانا",
+   "published": 1798624282,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798624908,
+   "id": "dac5720aa8f6d312",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
