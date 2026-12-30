@@ -1,60 +1,5 @@
 {
  "articles": {
-  "048f58368ee989a7": {
-   "title": "China Submits Comprehensive AI Bill for First Review",
-   "link": "https://thedefiant.io/frontier/regulation/china-submits-comprehensive-ai-bill-for-first-review",
-   "summary": "The 81-article draft would create tiers of oversight and spell out legal liability for failing to meet AI safety obligations.",
-   "published": 1798427604,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798428070,
-   "id": "048f58368ee989a7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aa9596396ad6ed4a": {
-   "title": "Ethereum price on 27 Dec at 2:50 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndkRBaVAwWHZGcUs1WjBlbGJSU3BDMXpFUTV1RThSeUlaak9vLS0wWTRiWWw3U3IzenpGdmZ6aHFGbmNfSFdGeUw1bGNXdDJSWmNwc09jMzJHX2ppQ0piV2hOQ2ZrYWczY0E0UlJJNVNxZjVWb3c?oc=5",
-   "summary": "Ethereum price on 27 Dec at 2:50 pm ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798427801,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798428070,
-   "id": "aa9596396ad6ed4a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 25
-  },
-  "9c618b3e31d30b1c": {
-   "title": "Binance Completes Integration of USDC (USDC) and Tether (USDT) on Monad (MON) Network, Opens Deposits and Withdrawals - 2026-12-28 | Binance Announcements - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaS0wSUpCbUpxcWlBQkxEaGE1aXNtUU0wNklWenBsRkxfZzVTSU5ub3c1aS1kWkpCTmNYWHBXUlJTRWw4SEk0QlVWTGd0WnRyc3Z5d1V4eDdkZkU1VFl2VWhsdWx1R01RRGhZb1lHdHlJNW53aEZ1ekl4aHRveU9yQ1pXaE80U0k?oc=5",
-   "summary": "Binance Completes Integration of USDC (USDC) and Tether (USDT) on Monad (MON) Network, Opens Deposits and Withdrawals - 2026-12-28 | Binance Announcements Binance",
-   "published": 1798427948,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798428070,
-   "id": "9c618b3e31d30b1c",
-   "score": 0.422,
-   "words": [
-    "integration"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "fc0957676615bff1": {
    "title": "Bitcoin’s 425-Day Drawdown vs. Prior Cycles (2013–2026 Data) - Phemex",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2WGRoMDQ4SGpHd2U4YVVwRkxmcS1yR2tfOGpUTWJPbVBjajNhNzR4WUdSLXd0SjQ1M3NwdGZNOUZHZVZuMDdBY21MVDktRmFXOHJBblEwVFNBdWFfMGZKX21NUkhJS2F1Q0t1R0JKNlk0UVRzczIwNQ?oc=5",
@@ -308,23 +253,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "a8d0316c56b7eb73": {
-   "title": "US markets today: Why Nvidia, AMD, Intel and other AI chip stocks will remain in focus amid AI-related cyberattacks buzz - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQUHlWODBWeUdVXzZFSms2Q0RTQkNWeV9pZUs0Z0NyX3l1ZFlUVUJ1VWl5X3QtREQ1cHNPdUZtYmdjd1kxNWhIQ1loU0lmVWJDajJScGdoa1VsTC0ydmZESHcwa3lqdy1WQkFnRXlKZFJfZzljMXhyRTZoMmI2c0FHOTQtNEpfLUNRWnFPVHBweTRQRGJXZ0ZjbWpuVDFsUldac05VNWNsb3BWOHpqMnZHVFJmeTZrbEEtNVRPYWotOGdRbVV6cWdKamxzNVVpVVd3Qi1SUUlhVUFKT1o1MUtYOGI5VVMyekVieVVtZHJWT3FKcTZuTlNEN1Z6alFUNnhCSDI5VDhJZzRBWVZoS0laMXlEZWRBZ9IBmwJBVV95cUxNSWRMb2FUazZINWRFSFN1aWF5cEFiQUQ1RUJLQlFfRTViYUFBS1BQUU5uaG40TWlEeTdtTXpaRHltX0RET1FyeDAtS0VWSkRrclZtMFNBaWNpeFJjNDVhdzkyemVuS2FxSTBVQ0ZBZkhpV2NleE1JNERqUnU1TDYyeUlfRGlQZnNTdmxGemZsVmI1OE4xWUJPc0t5WVYtYkswQ242a3J1TEZvaU92LXBNd3FIXzhSbDFfUGdwSWFnT2E0YVJacHNvelY1NzQ1Q202UHNxZmpvc2xnanc5dWRBeTJVTnhON1M4VDRVSk5xTlJHS2FpWWxtZWpxVWxCSXR3cHc5a3NPWUd1dWI5azF3empqajdCZjdTQmlJ?oc=5",
-   "summary": "US markets today: Why Nvidia, AMD, Intel and other AI chip stocks will remain in focus amid AI-related cyberattacks buzz Livemint",
-   "published": 1798427558,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798430420,
-   "id": "a8d0316c56b7eb73",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "52c182674f1f8b57": {
    "title": "What Signals Will Fed Minutes Send as Markets Bet on Consecutive Rate Hikes in 1Q 2027? - TradingKey",
@@ -1142,25 +1070,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "75c5b9e8b250201b": {
-   "title": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh - MyJoyOnline",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeC10YS1sN3VCdmd1WV9wT0FvNlZob004OXhEeXJxaWRRaVFYUm5XS29xU05GZVFSYlJiV3NaellWei1CYl9SLWRHV2FpRTNvY2UwdWtVSkdHcHNBRFU4Rkk5bU9YSG9lV2g4Qk0tR0M5dzJGNVhHWXJCRm03SXpHbUVudS1HeEpDR0tXOEhDSQ?oc=5",
-   "summary": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh MyJoyOnline",
-   "published": 1798427700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798434110,
-   "id": "75c5b9e8b250201b",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "31f2fa01e2be413a": {
    "title": "Bitcoin's Christmas Surge Fizzles as Price Slides to $48.5K, Slipping Below Key Cost Basis - finance.biggo.com",
@@ -5875,23 +5784,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3d6554b39264dc71": {
-   "title": "Advanced Micro Devices Tokenized bStocks Price (AMDB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EbUhROHRjMS1HLUd3WHRSRzJUQU9jVHlBNGJWYlh5VlZINVBMMVhiOEFvSTZucmQ4THRrTExId2pSM1EzSWQxdjFpRU41RDJlUEVBV1ptTU85cjNtTHFzMnhyc2pzUTFjRDJuTTJ3YkRoNVA4Y19RNVAtTXpYdw?oc=5",
-   "summary": "Advanced Micro Devices Tokenized bStocks Price (AMDB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798427896,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798450863,
-   "id": "3d6554b39264dc71",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -10721,23 +10613,6 @@
     "BTC",
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7749f0af6d59c7d6": {
-   "title": "How Cryptocurrency Wallet Security Differs From Banking Security - www.lenconnect.com",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeTBocHlKQTFWdDNHeVg3Z1hvRFNUNDNxbllOSktiM0VGZVlvZ04tMmZYVEd1bWdLRFg1elNNYW5JdU5ZdElYS3QxcE5Iak9Gd3lFaDZBVmRtbnQtVVozUEdIYTA5Ry1VR3RMMEFJNmJxZTFaQVp0dTBVNTVJMzdjY0gzSGI3dFNkcy1XcDVwaS12cGppcWlOcnBlX2N3blJJTC1qdHRlVkJpVTZUWWVrRzZ4ZGItTzk4Z1ZRWVU3ZmtRMC1nYjZhZFhTN0NWLVlQNjI2cGxRTUo5Sm9LX3JaWTczNA?oc=5",
-   "summary": "How Cryptocurrency Wallet Security Differs From Banking Security www.lenconnect.com",
-   "published": 1798428000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798462268,
-   "id": "7749f0af6d59c7d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -25054,25 +24929,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1cef7275d4f08150": {
-   "title": "Binance Completes Integration of USDC (USDC) and Tether (USDT) on Monad (MON) Network, Opens Deposits and Withdrawals - 2026-12-28 - Binance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelhZQlpkOHNXQXhMa2F2VFlzVkxBVG1lX0huYjlRZWtaSGlRNzV5bUhoakdzdk1NUnE4ZWR2SlZtSXRlX3JFQk1YWi1wVWJxUEhhUkRRY2hDQ1I0X0R3OTlCVHdYbTl4VTlnY002QURlcHBSeHpyYkxmR0U4eHNnSG9GZ1hRVnJOOGdKSW1NMXY?oc=5",
-   "summary": "Binance Completes Integration of USDC (USDC) and Tether (USDT) on Monad (MON) Network, Opens Deposits and Withdrawals - 2026-12-28 Binance",
-   "published": 1798427922,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798503673,
-   "id": "1cef7275d4f08150",
-   "score": 0.422,
-   "words": [
-    "integration"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2fb45dad6003395b": {
    "title": "Litecoin Network Sees Remarkable Activity as Transaction Count Surges 97% - Kriptofoni",
@@ -39411,7 +39267,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "773f038c0eb5a183": {
    "title": "Is AVAX the Same as Avalanche? Avalanche Network vs AVAX Token Explained - OneBullEx",
@@ -48342,7 +48198,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "a4d5b295455ca64f": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -52357,7 +52213,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "3e79c24851c3b701": {
    "title": "Dogecoin on Dexsport: Native DOGE, BNB Chain and Deposit Minimums - Crypto Daily",
@@ -52733,7 +52589,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "32f18df30e272da2": {
    "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - Coin Edition",
@@ -53422,7 +53278,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "a414907fe9f4ffc6": {
    "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -53456,7 +53312,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "d60a7d7e21e0cc07": {
    "title": "Cardano price Today at 4:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -55036,7 +54892,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "2e531565d1ae1b17": {
    "title": "Bitcoin Rose After All 3 Binance Deposit Alerts Covering $239M - NewsBTC",
@@ -56035,6 +55891,27 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e2a6e4c58d3215ae": {
+   "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin",
+   "link": "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/",
+   "summary": "Aave Tracker showed the Ethereum Core market could take about 60,000 more LINK, shared by new depositors and existing borrowers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798600235,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798600866,
+   "id": "e2a6e4c58d3215ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
