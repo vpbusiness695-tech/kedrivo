@@ -25,21 +25,25 @@
    "direction": "long",
    "since": 1798635091,
    "until": 1798642291,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      138
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ETH-long": {
    "coin": "ETH",
    "direction": "long",
    "since": 1798632103,
    "until": 1798639303,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-long": {
    "coin": "BNB",
@@ -66,13 +70,15 @@
    "direction": "long",
    "since": 1798641093,
    "until": 1798648293,
-   "status": null,
+   "status": true,
    "trades": [
     [
      "papir",
      137
     ]
-   ]
+   ],
+   "confirm_ts": 1798642800,
+   "confirm_price": 0.7556
   },
   "DOGE-short": {
    "coin": "DOGE",
@@ -129,8 +135,10 @@
    "direction": "long",
    "since": 1798632668,
    "until": 1798639868,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-long": {
    "coin": "AVAX",

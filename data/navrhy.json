@@ -1,118 +1,6 @@
 {
  "next_id": 430,
  "items": {
-  "259": {
-   "coin": "BTC",
-   "direction": "short",
-   "quality": 73,
-   "components": {
-    "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 21.0,
-    "RSI": 1.7,
-    "zisk : riziko": 5.0,
-    "riziko trhu": 5.0,
-    "volatilita": 10.0
-   },
-   "why": "shoda zpráv a trendu 30, síla sentimentu 21",
-   "entry": 43379,
-   "sl": 43925.834144700115,
-   "tp1": 42558.748782949835,
-   "tp2": 42285.33171059978,
-   "tp": 42285.33171059978,
-   "sl_dist": 546.8341447001112,
-   "qty": 0.031748628116645985,
-   "notional": 1377.2237390719863,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
-   "rr": 2.0,
-   "size_factor": 0.5,
-   "reasons": [
-    "sentiment BTC −0,19 (136 zpráv za 24 h)",
-    "trend: cena 43 379 $ pod 50h průměrem 44 637 $ (−2,82 %)",
-    "RSI 14: 30",
-    "ATR 14 h: 364,56 $ (0,84 %)",
-    "riziko trhu: 🟡 Střední (46/100)"
-   ],
-   "reason_short": "„Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warn“; sentiment BTC −0,19 (136 zpráv za 24 h); trend: cena 43 379 $ pod 50h průměrem 44 637 $; RSI 14: 30",
-   "news": [
-    {
-     "title": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNm1ZTmFUbXVzdTVvOFVkZkIwdlJvazh0Rmw4LXJQYmZtWVNQanJVek03SVRqLVJld1ZzS2UtdWF4R2xvRzhiLWNZeW1ZTzJvRFYtSHNIV1BzWXNGMjFPSGl4TF96cXotNG5QbVpFbE5xWHMwQ3h6NF80cjlLUjJTcU1INER1MXZUTzJ5SHhEYWRXTlh5M014N2JHR3J0XzhCdjdqbEpiUjgwN082VkFObkxmTWFXMmxzMEFIdk80bG9RLVREOGhveDhUTExsN3Z5Tk04OTVkczdfa0E1VXVoVk4xN3dYMS1UMUFadHdpWkhKaUFqRTg5TWx3U1VKdDJxV0lYdHF4TkdJVHY1TGFJN211aw?oc=5",
-     "source": "Google News: bitcoin",
-     "score": -0.998,
-     "count": 2
-    },
-    {
-     "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-     "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "score": -0.791,
-     "count": 2
-    }
-   ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 43 926 $ nebo se hodinová svíčka uzavře nad 50h průměrem 44 637 $.",
-   "ts": 1797433303,
-   "valid_until": 1797440503,
-   "paper": true,
-   "trend_ok": true,
-   "sma50": 44637.202000000005,
-   "rsi": 30.480583743819253,
-   "signal_type": "zpravy",
-   "atr": 364.5560964667408,
-   "base_risk_usd": 19.3015,
-   "normal_risk_usd": 38.603,
-   "market_factor": 0.5,
-   "quality_factor": 1.0,
-   "sizing": {
-    "factor": 1.0,
-    "phase": "A",
-    "bucket": "70–79",
-    "n": 40,
-    "winrate": 40.0,
-    "winrate_low": 28.3,
-    "kelly": null,
-    "why": "zatím neověřeno – 40/50 obchodů",
-    "signal_type": "zpravy",
-    "min_n": 50
-   },
-   "sizing_phase": "A",
-   "capped": false,
-   "config_version": "v6.0",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’ - TradingView",
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": true,
-     "why": "trh reakci potvrdil (průraz svíčky s vyšším objemem)"
-    }
-   },
-   "portfolio": {
-    "same_dir": [],
-    "factor": 0.5,
-    "notes": [],
-    "risk_after_pct": 1.0,
-    "risk_limit_pct": 4.0,
-    "notional_after": 1377.22
-   },
-   "id": "259",
-   "status": "neplatny",
-   "auto": false,
-   "messages": [],
-   "checked_ts": 1797433303,
-   "invalid_reason": "RSI 28 je přeprodané",
-   "closed_ts": 1797433872,
-   "tracked": true,
-   "trade_id": 251
-  },
   "260": {
    "coin": "XRP",
    "direction": "short",
@@ -19244,14 +19132,18 @@
     "notional_after": 4427.08
    },
    "id": "427",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     7533
    ],
    "checked_ts": 1798642265,
    "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>88</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 29, síla sentimentu 24\n\nVstup: <b>0,7569 $</b>\nStop-loss: <b>0,7515 $</b> (1,5 × ATR)\nCíl 1: <b>0,7649 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7676 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 47/50 obchodů)</b>\nPozice: 6 004,39240 XRP ≈ 4 544,54 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbDNRZTZHRlRfXzhwWWZSRjI4cjE3QmdwUmhPTEhKMFU0eFFJRE1GXzVxVFFKMjlpa29GcXFKNUJaSVI5Y21MTk1kaVhtOWtiUll1VFBLX2VadG9URU9lckFSSjE5SC1EeWNDM0xsaUtYZ0tDR0ZwanJEWXE4WHJMVjhKWTU4S2hrOXRHbGRKQlVnMUFrak1zdEpaeDdHT2ZBR0dlMktFT004UnBlQ29Hb0dmOVU2Zld3bGdxSUQ2cG41WktSMlFVbkZXRkRuU1IxdHJR?oc=5\">Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.com</a> (Google News: XRP, +0,95, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNbk02aHZCNjhXM0dvTGJ0TWxCUXJzVG91VWVFNHFVLVRRN3J4VTFZZG01RVkxbk9EM2c0RXFfMlpDdDRYRnFzWWxWQnF1dXBDMm94eEMySk5UTEhzbEVzWnNneFlQaGRsS2NINmNfVnRlQlhBNzF2dzdfQXUtQ2RyR2ZneDk2Y0cxekFZNkp6bjBrSjZtZ2NDa3FOT2x3SFpZMzBHSWxnb0tyR3J1Z1czRjd6MV9PTFN0SkNHWA?oc=5\">205% XRP Ledger Surge: Payments Volume Spikes Toward 600 Million - TradingView</a> (Google News: XRP, +0,83)\n• sentiment XRP +0,41 (19 zpráv za 24 h)\n• trend: cena 0,7569 $ nad 50h průměrem 0,7518 $ (+0,67 %)\n• RSI 14: 56\n• ATR 14 h: 0,0036 $ (0,47 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7515 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7518 $.\n⏳ Platí do 17:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP long): 7×, úspěšnost 43 %, průměr −0,01R\n🥈 Druhý nejlepší: DOGE long se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
-   "updated_ts": 1798641675
+   "updated_ts": 1798641675,
+   "invalid_reason": "ztrátové hodiny (16–20)",
+   "closed_ts": 1798642905,
+   "tracked": true,
+   "trade_id": 421
   },
   "428": {
    "coin": "BNB",
