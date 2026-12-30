@@ -1,24 +1,5 @@
 {
  "articles": {
-  "19a097e7d66d5515": {
-   "title": "SEC Moves to Ease Broker-Dealer Entry Into Digital Assets, Setting Up Competition With Exchanges - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81SjVYeUtXM0MxU2pOZUZvcFluNWExbGZfZF9ERnNOUUxQRVhVSG01XzEtWlQycko2QzVMbDdVWXlhX1lxcVYtaC1mRmszbjJOMFEwRw?oc=5",
-   "summary": "SEC Moves to Ease Broker-Dealer Entry Into Digital Assets, Setting Up Competition With Exchanges bloomingbit",
-   "published": 1798494088,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798494674,
-   "id": "19a097e7d66d5515",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7f7150bcb93d32ad": {
    "title": "Bitwise accounted for 99% of the XRP five ETFs added over Christmas week",
    "link": "https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/",
@@ -37,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3f56ea8428ad09ad": {
-   "title": "Dogecoin price Today at 4:45 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iVzRKN0M2bVFvSDY5Ym9vWThKc0JidXBYSGVZc0JpQkJqby1PMUlKR0VmQ2FiaElGdEdoZEtHZ0hzbGh3QUpXNm5QU0ZiV0hRY0JXUUpaOXFTcE5RQ3VvdmZtX08zQ0ZJZXByN1lFbGlXaGhHaEE?oc=5",
-   "summary": "Dogecoin price Today at 4:45 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798494077,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798495310,
-   "id": "3f56ea8428ad09ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 30
   },
   "675494e5ed1a2f75": {
    "title": "Prediction: Could Chainlink Reach $20 Before Hedera Reclaims 15 Cents? - 24/7 Wall St.",
@@ -96,29 +58,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "03239cc1e7334128": {
-   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjd2ptN2hiV1VHaWZPNG1SOHNVLXltOEVYZVNHQ3FFS3B3alh4YVBuMnhDYXVVYXlLZ2tmMnZWb3VRZDJhZm9uSTJTX3JrYldnbWxVdQ?oc=5",
-   "summary": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum Cryptonews.net",
-   "published": 1798494566,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798495870,
-   "id": "03239cc1e7334128",
-   "score": -0.635,
-   "words": [
-    "approves",
-    "exploit",
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "0ff0f75053bcfcc8": {
@@ -280,23 +219,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "33a4c8dbeee69be4": {
-   "title": "2027 outlook: Fed rate hikes and slow housing ahead - FOX 35 Orlando",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tQnpZUmx5VGhaZU5jY18xckFyZ1JrWnhuM1hrdTRmSG9XdUJHV2Z4cjBvYXVCbXlxNldHeVVuYjk3UWFoSmtldTh0NmNESjdJVU55OWlxcTFlbXFDQl80OURNZmlhUdIBa0FVX3lxTE5yRGV3VFhWWGpuSGVEeUU1YVI1TWRJM3BfOGNVbFFIanRvZDJHNEdPN1Bsdjh3ejNwN1JiY1NTUDdHZ0ZHWFJCV0tfVTJZNUVIVnNtakxHRFl4OFRJVWktM2NwQzJsYS1DcXFj?oc=5",
-   "summary": "2027 outlook: Fed rate hikes and slow housing ahead FOX 35 Orlando",
-   "published": 1798494602,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798497086,
-   "id": "33a4c8dbeee69be4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -26524,7 +26446,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0e2e152758a517e4": {
    "title": "XRP Took a Legislative Punch and Climbed Back Up, But What Comes Next for Crypto's Most Watched Payment Coin? - Foreign Policy Journal",
@@ -28952,7 +28874,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "19cf0871600943eb": {
    "title": "A researcher traced 85.71 billion XRP transferr... - Pluang",
@@ -51311,7 +51233,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9eaf8e7f4cbeb8ac": {
    "title": "Fed minutes show nearly all officials see more rate hikes ahead - Quartz",
@@ -52349,7 +52271,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bb4c4ef3b0fb4883": {
    "title": "Convert 0.01 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
@@ -53054,7 +52976,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "8d34b96c964eec44": {
    "title": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test - 24/7 Wall St.",
@@ -53552,7 +53474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "98c4c8bdfe93f1f0": {
    "title": "XRP Price Prediction: Can XRP Avoid Another Sell-Off as Bond Yields Top 5%? - CryptoRank",
@@ -55069,7 +54991,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1826ad926c6db098": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -55130,7 +55052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "55ef4722140ece4b": {
    "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WBFF",
@@ -55184,6 +55106,370 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "6fddfce7d8a60a93": {
+   "title": "Satoshi Nakamoto may own another $1 billion in Bitcoin and 50 BTC reveal why counting it is so difficult",
+   "link": "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/",
+   "summary": "Coinbase’s Conor Grogan puts Satoshi’s unspent mining rewards 20,800 BTC above a widely used estimate. His case for leaving out one particular 50 BTC reward may matter more. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798666844,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798667471,
+   "id": "6fddfce7d8a60a93",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1a7be11319825a9": {
+   "title": "Riot Extends $573M Data Center Credit at Higher Cost",
+   "link": "https://thedefiant.io/news/markets/riot-extends-573m-data-center-credit-at-higher-cost",
+   "summary": "The bitcoin miner reported $20.8 million outstanding at the end of September. The amendment moves the Rockdale facility’s maturity into 2027 without raising its borrowing limit.",
+   "published": 1798666924,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798667471,
+   "id": "f1a7be11319825a9",
+   "score": 0.149,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f4e1fbc238bd5f5": {
+   "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNREg5U0RicnVCeFl3UXZ2dFFMMjdpZFBzaWlpUXM4QzU5bXlveVpKRkJNMHhzMllZM012NUZRVEJ2YVBfMWJrZ1JRbk4zX2FYb2JxeEY3RS1jTXZYc2ZWcDNvMmNqZjE0emhYQ3NPWFBSSm1nZTcweDFHVUpsQnFpdFFtX2t1QVRlTXVhTXJLS2dQY2ZTWjJxY25HQjRSQVdON2ZtOW5ZQ1pHdDJra3BOeW8yUHc5TEZSUVBuTnRLdktUdWNpdjUyZUlSTGladnc1dDZSLWFn?oc=5",
+   "summary": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal CoinDesk",
+   "published": 1798666983,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798667471,
+   "id": "8f4e1fbc238bd5f5",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a65fd0c3a912a6e9": {
+   "title": "Bitcoin Could Hit $88,000 Before Summer Slump, Analyst Says - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZnhCb1dJYVByT1hYOWM4ejc1bm94MEx6amx0dnVPUDNVNmt6b2hxVmVMUzQtQWRuQ3k2eGhfVVp5U3ZPVlYwa3FLYnhmSER2bzJseElRMHBmSlFXSF9XanAybUhLS0tCanBjblI3bmtLaHZpVXlJNGtqX0tIMlNKMUZnLU1DNDRVZXliNUpfX0JWbzZCRm9tTlhLRVAtOW53ZWhoNUg4aGRmSVZ1ekxyN25Dc3oyRTA?oc=5",
+   "summary": "Bitcoin Could Hit $88,000 Before Summer Slump, Analyst Says TradingView",
+   "published": 1798662605,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798667471,
+   "id": "a65fd0c3a912a6e9",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0a3b37619d9681e8": {
+   "title": "Could Bitcoin Outlast a Total Infrastructure Collapse? - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcTdpNkZDRy1iRzI5UE5DQmlHbGpuOFBzRkEtZFRIVzdFWFJONzJqOGh6MldfNEc3S1Azc0xuQjlKdE8yOEoxWkpaLXNzNkRfX0JEaHVEVVdTWHJCWVk3NnVuaVRKTFZkTnRWTXQ5SnlLakwyb1p0Z0Z3ZUxmVUo1Q1ZqZ0dOVVhT?oc=5",
+   "summary": "Could Bitcoin Outlast a Total Infrastructure Collapse? Briefs Finance",
+   "published": 1798667100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798667471,
+   "id": "0a3b37619d9681e8",
+   "score": -0.929,
+   "words": [
+    "collapse"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ce6e2d5eed33c612": {
+   "title": "1D NetFlow: +1,418 $Bitcoin (BTC.CC)$ (+$68.96M)🟢 7D NetFlow: +9,523 $Bitcoin (BTC.CC)$ (+$462.99M)🟢 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXBBVEYySEJKNjcta1c2RWJrWkxIU01SUmFDXzEyVVhtb3NrZjV0eHZ6dk9oS3VQbjd1Q01nOXVMZThaYURZRFJON2IzekNWYjFZQnJoNC1hN2R2N21JRDYyVjZfU3J1T3c0R3VIM1AwTjNEWGtfaEhMUGFIRUJ0Rkd4QW9UblUtYlZ1RWZqZzBmV28xZEhhLXZ4WmJwb3FyN18zMDhuNko?oc=5",
+   "summary": "1D NetFlow: +1,418 $Bitcoin (BTC.CC)$ (+$68.96M)🟢 7D NetFlow: +9,523 $Bitcoin (BTC.CC)$ (+$462.99M)🟢 Moomoo",
+   "published": 1798639611,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798667471,
+   "id": "ce6e2d5eed33c612",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4621a0a16431a445": {
+   "title": "XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX29ia2RWemVva3E1Q0JlM1NxVl9SU2tWcXBuMlBmRDd2NFhaai1oNGh0VDZFY2E2N21DUkpyVEltMk5ZcXJjNzREc1ZfMW94ME5FMjE4MjdYN19kVTZHRjFTM2VIOW80aHJ1Q2ZmZm5YQ0VNM2k0RmhSNEp1UnRTeFN3Q3A5Ulk2RW10WmpPX1A1bkxZYk80d1BOcDBiNE1ITllxTtIBqgFBVV95cUxPeDRpdDBFWkRtU3UtNTBqNHZrbm1tNHpJNU9RdGZfc1NVbkNXempQV2dZZDFleVRxVHFEbFB0ajllXzBEcWFrQlVsV3l4UldtQllDdllxd044WUdqMXNTX2hjWnlKWXFXRWQ3c0otRHhGVFhYMS15MUZNZU14cDA1OGNEbmFOc0VNcWpsa0Z0czNmV0tTUUlyS2JZMEVIM1NESGFxSHFmc1ZSUQ?oc=5",
+   "summary": "XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows Coinpedia",
+   "published": 1798666313,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798667471,
+   "id": "4621a0a16431a445",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be27d55ca1c03214": {
+   "title": "Ethereum Foundation Researcher Says AI Improved Elliptic-Curve Attack Efficiency, Raising New Wallet Security Risk - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2Nl83R3NxSUJGMjU0NVljY2hBRDFmYzgwaEx4ODNCaG8tclZKUUtiR3FkZkc2VExfUUwzaWUxeElER1Voc0VyRnJTaEo5aGo2ZjA0RQ?oc=5",
+   "summary": "Ethereum Foundation Researcher Says AI Improved Elliptic-Curve Attack Efficiency, Raising New Wallet Security Risk bloomingbit",
+   "published": 1798667061,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798667471,
+   "id": "be27d55ca1c03214",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0765e2be61daa2d8": {
+   "title": "Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMzg0eVl6NHBoQXBpOWFLdU1TOVhjaW56S0gyVms5YjZXaFBoeWlxX25nQkdHWTVLakNGNVJSLUg2TmxaSkFvczBNVHdNUElBOUZhX1U3TkVrMDlKODhlZEMzNTliOVNHUVM1aXh2Z09Yc1pkYkRlNWI2Y2JIUDNXcHB0R2NzM1B5bk1TY0pjcjBWM3lSX1VaNnE5b0Q5Wlo1QnpJZTE1WllkLXlHcEVqOS03QVpHUTMxdnc?oc=5",
+   "summary": "Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? Yahoo Finance",
+   "published": 1798666200,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798667471,
+   "id": "0765e2be61daa2d8",
+   "score": 0.537,
+   "words": [
+    "partnership"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9ccb6d428c469268": {
+   "title": "Convert 100 IDR (Indonesian Rupiah) to BNB (Binance Coin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qbUxyaEZfeVB3YVNob1NIZUYwM2NZUnNZU01aVnJPMDNvcFNFS1Mwek9fc0FKdnBwM1RNVkVwNWxYeHp6Uk81cXdlV18zMC1sUnVtMlhFeENXcmd6?oc=5",
+   "summary": "Convert 100 IDR (Indonesian Rupiah) to BNB (Binance Coin) Bybit",
+   "published": 1798657800,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798667471,
+   "id": "9ccb6d428c469268",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "16bceab1d205a41b": {
+   "title": "Convert 1 AVAX (Avalanche) to ILS (Israeli New Shekel) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NUGhoRzVXV0JhUmNfN1A5eDJIVTVhRm5wQ1Y1RFZuMkhxQk1hMmVQeUY0TmhEX1hQUkdNU1FqVlFzVTNrSE1rYjY5bnlUZ3ZiOFJxT1Q3R19FUjA?oc=5",
+   "summary": "Convert 1 AVAX (Avalanche) to ILS (Israeli New Shekel) Bybit",
+   "published": 1798653060,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798667471,
+   "id": "16bceab1d205a41b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e6adfc11e9441dbc": {
+   "title": "Coinbase Falls 3.2% as US Regulatory Hurdles Raise Concerns Over New Derivatives Business - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZTHdjemhzMGhJSzNvcDZrOUdBOVlOS1pvYjBUVk53Rm95cTdHLTR2Ri1oeWVpb051YjFOWHpmbkZsVm1BdkluYW5VeGY2eHk3Rkw0Xw?oc=5",
+   "summary": "Coinbase Falls 3.2% as US Regulatory Hurdles Raise Concerns Over New Derivatives Business bloomingbit",
+   "published": 1798666625,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798667471,
+   "id": "e6adfc11e9441dbc",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "068286fd969ddc9b": {
+   "title": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdEVHMTFCU1FOcExVa0IwNy1pbVFlR2Nlc3BxRUdHbHEwVHhuMllsR2xYaHpNVVFwMTN2ZmttdTZSWUpsbGs5ajdpY2w3QVk0UDU1TGlqSmw1emZhVldBWmJpZWx6LU1xbGFqS0FuandxUjR5aWFvQTY3U1czYi0tWG5mUnhualdHZUFnakdJbzRjMXkybmZab0htdjdOZTdxY09NT0JQYzFJbFNwcl9oRWtBRTlTMGNJWkZSa2x6WXVVM2RpNFIwVmR1ZDdjdXg3?oc=5",
+   "summary": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027 The Motley Fool",
+   "published": 1798666681,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798667471,
+   "id": "068286fd969ddc9b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "849f7c5d693e211e": {
+   "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNldDRXIwQmhmSEdCaUNKRlJnSHlCSGJtaXByUTBFWG1XUU1acUExbFRpTjB6Y21tZnlNelhwOExNTlh1eGQzM0k3TnhkZkhpOTFsSDA1RWlXMGMzZDNKT0loazgwSm42VWRrTngtSjZ4cWpRa0pwRDNiMVN0QkQ1eFVlS1JkWFVTSFktSDJmTlZ1MUJN?oc=5",
+   "summary": "Elon Musk’s Nvidia post misses a big 2027 stock warning TheStreet",
+   "published": 1798666620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798667471,
+   "id": "849f7c5d693e211e",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4979b259611ec4ed": {
+   "title": "Nvidia: Setting Out My Top Pick For 2027 (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEdwaGpCV0M1T044SHkxLUh6d0pmVTNiNklaLVVOQnA3anhfejJtYUpXVmp6MFU4Q2pjTlV0X3N6Mi03ZlhzWGx0YndnTFEwTHV1Y1VNRDNnMWdCdFhITnZfYTlTczhCd3p0aXpSMUV5ekdSeTMtVUZCOFlwV0dvdkRqYVRCOHZpN3VTdnQyV1hLbVk3X2thMFlwRQ?oc=5",
+   "summary": "Nvidia: Setting Out My Top Pick For 2027 (Rating Upgrade) (NASDAQ:NVDA) Seeking Alpha",
+   "published": 1798666156,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798667471,
+   "id": "4979b259611ec4ed",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "81f6e3fbb8bc9159": {
+   "title": "Should You Forget Anthropic and Buy Nvidia Instead? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbHhFSjJ2WGRmTEg0OGIyRUd1Y3lvSTQ5ZzNLdUxQZnEyLTFaOXZYMjlMNmRmNG95ZXM1Qkg1QzNFUm1GOHJxNkZZa0xDQ1U3TlFjeEhGdXI0Ylp1aUZtOXNPYU1fQmtlZzRfbGp5c1VfVjRUNzFIdFJjcmp0MlJfYVkxRERieUtkNmI2MThlc0dQNGdJWUQtczdSdG1pVWtvQkE?oc=5",
+   "summary": "Should You Forget Anthropic and Buy Nvidia Instead? Yahoo Finance",
+   "published": 1798662842,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798667471,
+   "id": "81f6e3fbb8bc9159",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0deb08d358fe6e92": {
+   "title": "Should You Forget Anthropic and Buy Nvidia Instead? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc2ZoeTB2ZndsbVJpUzFNS0p1QjBLcEIxUWhsY3gtQVVfZThYbDJSNmtKcUdaRlVuSVFReEFaUzdRbnY1U1lLR2NLSWRWdENjVDFEa1liV3dEclJwb3BBVXJkaWlDVlQ3LVdTM1FYQlZFaW9lSVhGRWhKazI5WE5jcFctTmJqdGVEelphQmpqMG9BU3lSc2E2VjVpWEt3LXY5Q2dfSm9QUWtjOE1DUXBNX2gyQ0c0YzJYS1NfMkVTcGFlVGhuSFVtVGhuOE1QNThQRUE?oc=5",
+   "summary": "Should You Forget Anthropic and Buy Nvidia Instead? The Globe and Mail",
+   "published": 1798663142,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798667471,
+   "id": "0deb08d358fe6e92",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "512a4b380a381f66": {
+   "title": "Fed minutes signal more rate hikes in 2027 - New Orleans CityBusiness",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkRkSFp4TkN2X0VoRzlfRXVGaERRampJdTlEWWFUWTlQYTN6eHVzbWRhOVplY2VCT2p3eFBWWUpZOUFxZElIUzZCS2V1b2I3V2NGVHZpSm1LLTZ5alljUTJaXzlOOHU3cUU0ODRaZmh6R25OcXlIdm1JTXdSUEpuc1JldXl2RDBSYUNMVk1tY1Iydw?oc=5",
+   "summary": "Fed minutes signal more rate hikes in 2027 New Orleans CityBusiness",
+   "published": 1798666126,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798667471,
+   "id": "512a4b380a381f66",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fe5d9acd77c9b754": {
+   "title": "The Fed’s Unfinished Inflation Fight Could Define 2027 - Mott Capital Management",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2RhRlJWU1JyVlhqUUI5Wm93VjY1ZDl3UEpVZDZqUkttbzdQOEt3NGJRbXRDc0NMZmFVU001UjgwNEhOU2UtcG9DV29xblFSeExDdkVkTTlTZ2FLc1RYcWRUZ09CTi1weEx1bjUxbDZLUFo0UkhPU3lHU2psbmdFb0l3ZmNnLTlISlhQOTJXQjJ4dw?oc=5",
+   "summary": "The Fed’s Unfinished Inflation Fight Could Define 2027 Mott Capital Management",
+   "published": 1798666950,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798667471,
+   "id": "fe5d9acd77c9b754",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
