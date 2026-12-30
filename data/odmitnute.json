@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 5447.5,
    "entry_ts": 1798641093,
-   "checked": 1798646506,
+   "checked": 1798647068,
    "reason": "„CZ Buys a $3 BNB Stock He Once Paid $10 For - Coindoo“; sentiment BNB +0,33 (4 zpráv za 24 h); trend: cena 460,24 $ nad 50h průměrem 458,30 $; RSI 14: 56",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "428",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.65,
-   "last_price": 459.84,
+   "unrealized": -12.91,
+   "last_price": 459.48,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 3624.41,
    "entry_ts": 1798641675,
-   "checked": 1798646506,
+   "checked": 1798647068,
    "reason": "„Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Trad“; sentiment ADA +0,37 (3 zpráv za 24 h); trend: cena 0,1254 $ nad 50h průměrem 0,1233 $; RSI 14: 67",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": "429",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -12.43,
-   "last_price": 0.1251,
+   "unrealized": -29.77,
+   "last_price": 0.1245,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -116,64 +116,6 @@
    "base_risk_usd": 38.6,
    "source": "neplatny",
    "reject_reason": "RSI 72 je překoupené"
-  },
-  {
-   "id": 421,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.753002,
-   "sl": 0.7474732656384709,
-   "sl_initial": 0.7474732656384709,
-   "tp1": 0.7612951015422934,
-   "tp2": 0.764059468723058,
-   "tp": 0.764059468723058,
-   "qty": 5867.549262141972,
-   "qty_open": 5867.549262141972,
-   "risk_usd": 38.6,
-   "notional": 4418.28,
-   "entry_ts": 1798641093,
-   "checked": 1798646506,
-   "reason": "„Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.co“; sentiment XRP +0,43 (19 zpráv za 24 h); trend: cena 0,7548 $ nad 50h průměrem 0,7518 $; RSI 14: 51",
-   "quality": 81,
-   "trend_ok": true,
-   "suggestion_id": "427",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -25.13,
-   "last_price": 0.7493,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.com",
-   "fees": 2.209138,
-   "slippage": 0.883655,
-   "funding": 0.313901,
-   "funding_ts": 1798646400,
-   "trailing": false,
-   "atr": 0.003685822907686004,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +1.3 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "ztrátové hodiny (16–20)"
   }
  ],
  "closed": [
@@ -26891,6 +26833,70 @@
    "gross_pnl": 28.89,
    "pnl": 26.3,
    "r": 1.36
+  },
+  {
+   "id": 421,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.753002,
+   "sl": 0.7474732656384709,
+   "sl_initial": 0.7474732656384709,
+   "tp1": 0.7612951015422934,
+   "tp2": 0.764059468723058,
+   "tp": 0.764059468723058,
+   "qty": 5867.549262141972,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 4418.28,
+   "entry_ts": 1798641093,
+   "checked": 1798646506,
+   "reason": "„Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.co“; sentiment XRP +0,43 (19 zpráv za 24 h); trend: cena 0,7548 $ nad 50h průměrem 0,7518 $; RSI 14: 51",
+   "quality": 81,
+   "trend_ok": true,
+   "suggestion_id": "427",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.7493,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.com",
+   "fees": 4.402056,
+   "slippage": 1.760822,
+   "funding": 0.313901,
+   "funding_ts": 1798646400,
+   "trailing": false,
+   "atr": 0.003685822907686004,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.3 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "ztrátové hodiny (16–20)",
+   "exit": 0.7474732656384709,
+   "exit_ts": 1798647068,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -32.44,
+   "pnl": -38.92,
+   "r": -1.01
   }
  ],
  "equity": [
@@ -29536,14 +29542,14 @@
   ],
   [
    1798644694,
-   -358.82
+   -394.21
   ]
  ],
  "next_id": 422,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798646506,
-  -358.82
+  1798647068,
+  -394.21
  ]
 }
