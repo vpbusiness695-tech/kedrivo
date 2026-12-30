@@ -1,26 +1,5 @@
 {
  "articles": {
-  "2ca1bbd65364cb67": {
-   "title": "Biconomy introduces NEET token trading following Solana launch - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaHlLNWRObWUwdU8tZXNBZUdTSFFoUFJ6R0x1WUFuQmFTbXFTUnl0cWN3dkMxSmZZWlZIWTl6UVZGWlpEeTF4UTNtRHRITFkxMHU4OGx2Tmh3S3NCODZmck02TEZFWl8yRC1lMXRTU18xbERzRmpOMEp3cE45MUNYakk3bU9YVEV4OHB3bXAwNmtZdmtoTjJQNEZSNA?oc=5",
-   "summary": "Biconomy introduces NEET token trading following Solana launch Traders Union",
-   "published": 1798431801,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798432302,
-   "id": "2ca1bbd65364cb67",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "93df59f772e4b605": {
    "title": "Bitcoin Under $48,500 as Trump Clears China Chip Curbs - shattered.io",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVZJSXZvT0FvVE9YZU9sb0Z5UUN0ZGJyeTdGT2t5dGlTOGtPd2RnaFE4d0V2UENGTEFBQS1kaTNqMkxKbUVDS1RtVkFUX1JNbVltampyWE9DX0JaWURSX3RZTTdUaU9jaHhRekVacVU1dmFiNzZhRlV2aUNFR1pXanFaaDctRkVRMjJRenZ4REQ3bzlwNFE?oc=5",
@@ -870,23 +849,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "b3d631374e9d8367": {
-   "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTVRQTZDcVVjSlVPQ1Y4dXA0T0tlSjV5LUNFeUN6YkZGVi1pZVdqMDB1T2syd0hwVlVYelotd2NSel9ial9MdUNSYjNKVThvR0o1aTIwOTJldGpRdF9NR1ljeFpmM1VaTDVLWEdpYUZkNzluTzNoVzF0WDl6bzAwTk1zQnZZTEtTQzlGSURqNNIBlAFBVV95cUxPZWh1aWpHSldQSFFtRkxzRWRYdTFrS1d5TGRUOEhkS2NTdThMZV8yWTRETUo3WVRibVJrSTBvakxNZWtCdDdPWUJFTDMwUWFMUVctbktSVUtDakhteWpoRXZIZmhYVkJsZVJGNkRPQTdoM0JIUWVLN05kZEJNSDNPa0hWT1dZRzlYcWNxem04V3ktVHhX?oc=5",
-   "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh Forex Factory",
-   "published": 1798431960,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798437695,
-   "id": "b3d631374e9d8367",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "043a2bf5f6f78168": {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1601,25 +1563,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "607384dc88cb596d": {
-   "title": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZTllWXczNzMxVFRtNkR6Y05lWWM0Z1JJdHBEMkRIQU1vX1MyOElhOW82TzVtcEo4ZDJ3LWNqZmFkOEpMRTVPMUNxSU1uT1NjaUs1ZmFtSF8wdXNiTm4yQTkzc3NLX3lGWmRRSnYzY0RHNmd5RFBCUEMwZ0QxTTByWHBzZHd1VDhobXdkRTRtcDg0cW1rZmxFcjFWV2VKOXg4b3l5a1lFaVZpdmJkUHh1eW41UkN1TktfSUVBcDNmQ21zLVZkQWc?oc=5",
-   "summary": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh TradingView",
-   "published": 1798431780,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798440084,
-   "id": "607384dc88cb596d",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "2adf6fc3073f7b16": {
    "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh - Crypto Briefing",
@@ -24799,25 +24742,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "23603ede373c5534": {
-   "title": "Week Ahead | Hong Kong’s New Crypto Asset Reporting Rules Take Effect; DefiTuna, Velocity and Other Projects Shut Down—Withdraw Your Assets - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQU0dteEFSTU9PODF3TDJVTDZ1bWNaWnNrWkliZkVkTm9GZ3ZoTllwdU5teURBR3NxWlNYclRaYTVET2VOSEhOZV8zZkVNaUZzUHFVYlVQem9oSDR2QnF3MmkzS19sV2JJbjduc2VKVlFPVnJCWWRvNTRlNFJURGwtbDJaVFNwZTVxcVdOcXh4OWt1aXNzcjA4NnVySk50SUwzWjgzS19ycWp4czBRcVpXMVZ5SVg3ZHUtN2NEQTU5X293Mm1FUmZ6QUNXYnBZZC1uUC03VW9zRkIzYmpXOFpUSjRVR25iQ0xjbUx6eE5Pek5yN3Z3NDhLWEVnc2tBT0Y2bjVFVGRudVJWdFJzM2d5eEw0MWJwSkFNWW5rTGVlbw?oc=5",
-   "summary": "Week Ahead | Hong Kong’s New Crypto Asset Reporting Rules Take Effect; DefiTuna, Velocity and Other Projects Shut Down—Withdraw Your Assets WEEX",
-   "published": 1798432260,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798508465,
-   "id": "23603ede373c5534",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6cd5feca567ae497": {
    "title": "Gold Flows Rise as Bitcoin ETF Funds Pull Back - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSTh4NE5NOVZLLVl1RUpIM3RPQ29TaVFqc01LLVM3clpzVGFwU0RFX19aXzZQd3VLT0RVNmg3NVBEbFpkYjE5blQ0Z0NMUFg4UVo0RjNPUXJHODVDaUpDWHN0Q1g3VE44ZnJXMTR1UVJFMy0wQjl4RDBmRlJLdnYwOWlPck1DZw?oc=5",
@@ -29606,7 +29530,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "59c76ca460345d95": {
    "title": "Shiba Inu (SHIB) Price Prediction: 24h volume is thin at $1.36M as bearish moving-average alignment leans on fragile support - Blockchain News",
@@ -45316,7 +45240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f32a5e026ec77e45": {
    "title": "What Is Global Trust Fund System (GTFS)? Is It a Stock, Fund, or Crypto Asset? - OneBullEx",
@@ -52479,7 +52403,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5090e69327e28536": {
    "title": "ChatGPT Examines Which Crypto Could Outperform Bitcoin Over the Next 5 Years - AOL.co.uk",
@@ -54632,7 +54556,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "19c3c7c8c4333eac": {
    "title": "Gold holds steady as markets await Fed minutes for rate clues - marketscreener.com",
@@ -55750,6 +55674,118 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
+  },
+  "f5ce64245909b0f3": {
+   "title": "Which US Crypto Rules Can the New Congress Undo in 2027?",
+   "link": "https://bitcoinist.com/us-crypto-rules-2027/",
+   "summary": "A stablecoin issuer can start a bank transfer on time and still leave you waiting. For Kalshi customers, a judge could decide which trades stay on the screen.",
+   "published": 1798604544,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798605087,
+   "id": "f5ce64245909b0f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20047dc6446ad17b": {
+   "title": "Save shuts down after five years of Solana lending - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWTRWX3VxUk9VNG12eHJRSjRjRUd2MFBscVViaU5EVnNWYzBmSEpaQzJaNnN2MG1UNmxaQ3NFdnVLZDE0T0g1dy10alFWaFJKczMwcGd0ZDlPeWU1aTk5Q2NSaFR1d1hMTld5SDVncDdOX3czN01jQjZMb2tuM0pXMDNNMkVHVzNWZlcw?oc=5",
+   "summary": "Save shuts down after five years of Solana lending grafa.com",
+   "published": 1798588297,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798605087,
+   "id": "20047dc6446ad17b",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d63ef8d23074c7e5": {
+   "title": "Can Solana Reclaim $100 in 2027? Remittix Eyes a Q1 PayFi Launch - TechBullion",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3REeXJYbnVyTFkta1ZoNmsyY1BkTVRWeVlSVGREZ2RRWXlJWHZpNlBLNFU2TzA0bFNYdjhVYVFJTWRIYUlDUE9ZZ1R2V3NFV3VmSnN3dlpIczVWZURKN2NHM1diX0p1b3JqZnlLNDhuMU9MN3dMU0dQNGwtNHVBVUpfVUVhaTNRUHhmbnBMMEY?oc=5",
+   "summary": "Can Solana Reclaim $100 in 2027? Remittix Eyes a Q1 PayFi Launch TechBullion",
+   "published": 1798604401,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798605087,
+   "id": "d63ef8d23074c7e5",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a34374e81654a4b8": {
+   "title": "USDC Treasury Mints 250 Million USDC on Solana - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYTlZN1E1c2kzY1o3QVZVZVlwelpGLUpxckFxWEo0eXdLVmo4dkJKck9BeWdvYno3ZmZNc2w0WFkyUTNHd2thLVVDa2JTbE5JTVk5UWcyTlVKWVdFYmZTZDdBVlZRYjI5V2VhZV9uMm5iRGVjaTZLQmZBVGRSMmJkSDBJbXFBdUxCRGh5d2dmT0JfZ2JBZlBIVk1YcmUxeXZqaVlyNTdjRXZ4ZFMzSnc?oc=5",
+   "summary": "USDC Treasury Mints 250 Million USDC on Solana TradingView",
+   "published": 1798554342,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798605087,
+   "id": "a34374e81654a4b8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8fa90b6ac8ad566": {
+   "title": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXJtRlhpc3MtVEpfOVVURnlRRXFXRWNPWXVlTzZfTmIzUjhnRk1oSjBON0VYdE9GaXVFZVNVMXBiTm0zV25mYnNoa0VqcWdiZ3Q5Q2xkeGRQTS03Sy13MkRoQkpfMHlMckpSUm5hQlQ4WGFZTE1yM0hESkZZVXdud0pYWk04dGhDVllVMm1QOHEzZm44eElsRQ?oc=5",
+   "summary": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes Yahoo Finance",
+   "published": 1798597269,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798605087,
+   "id": "a8fa90b6ac8ad566",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3fedc855b7a01a1e": {
+   "title": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:724c852d9094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBeU8zZmNLMFN1Y2lIUElzNzJjcVBscm9JZ09WRFZTZTBITV9xRFlRY05JQjZ6RXpPSzBQaEp1ZFl4R2NqN3hLT2U1TG9PWkdpRzZaRlYtT0lIMGpxM1AtNE5RMDNSaTA?oc=5",
+   "summary": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:724c852d9094b:0 TradingView",
+   "published": 1798602660,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798605087,
+   "id": "3fedc855b7a01a1e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
