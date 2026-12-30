@@ -1,120 +1,5 @@
 {
  "articles": {
-  "0cc7accb512f8135": {
-   "title": "Ripio Users Report Withdrawal Problems During Maintenance",
-   "link": "https://thedefiant.io/news/cefi/ripio-users-report-withdrawal-problems-during-maintenance",
-   "summary": "The crypto exchange listed wallet transfers and its card as under maintenance, with work scheduled to end Tuesday at 12:19 p.m. ET.",
-   "published": 1798500092,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798500687,
-   "id": "0cc7accb512f8135",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3add68de58f328ee": {
-   "title": "Cardano price Today at 7:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YY3J3VWhkVGQ3NXhOcVhXdkFwYWN5eFNfRVptMEpHbDg2MVR2aFZGeDBMZzlnSnBhbms5aW5FSjBFMVVvTXhscHRwYmRybTVDN2pCRFA4OVNnSkhlOHFKSnNNeUtTTXJLY2lTZWtJR0o3Ymtr?oc=5",
-   "summary": "Cardano price Today at 7:00 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798500104,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798500687,
-   "id": "3add68de58f328ee",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 16
-  },
-  "631b395948e5ecd9": {
-   "title": "Litecoin price Today at 7:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiVFJtVWhNOG1SYjVfZUVDQXZsRlpfNEdNSEJqSl9adENvV2FEVWlHTENiMjBQdGIxcmtrMzNabGVSOUhfa2ZtNnJrbnp4ZENiOTgzQUE5SjJXeVBiU1JWVEJhaGRmbHVCdUFPc3YzMmVFUVdiREE?oc=5",
-   "summary": "Litecoin price Today at 7:00 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798500101,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798500687,
-   "id": "631b395948e5ecd9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 16
-  },
-  "219e038a8f050e6d": {
-   "title": "Ethereum L2 HPP to shut down its mainnet and move to Base - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uX0l3MF9Bcjd1cllRMjlZZzdid0k4QmxlWUk3bHVPbFlvNVpjLW5yaklLVHB3YzNHOEJwYnpIVlFlNHVDakgxODBOdE1CeUNPcnVyUi1ZM2E0dw?oc=5",
-   "summary": "Ethereum L2 HPP to shut down its mainnet and move to Base Cryptonews.net",
-   "published": 1798500250,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798501268,
-   "id": "219e038a8f050e6d",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ed4018a48abd65a7": {
-   "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
-   "summary": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US ABC News - Breaking News, Latest News and Videos",
-   "published": 1798500376,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798501875,
-   "id": "ed4018a48abd65a7",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "411123f5758b6f59": {
-   "title": "Gold Falls as Fed Hikes, Strong Dollar Bite - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNUVOTkFmRmo4RW8ycG53YWJXUGdycjUzS1hnRHRyTDBkNXdTOHRkNklEeHBVelZRYnd1V09sNGlXYWhFeHdQRnJfQXRQLWdtMkROdlNKM0RlaUJUZnRFb0hZUVdQdV80LXROTHptbXpWU3k1ODk1S1FKQk5yZ1FkWEcwZ2JHUC1VcnkyTFlrRnE4QQ?oc=5",
-   "summary": "Gold Falls as Fed Hikes, Strong Dollar Bite Briefs Finance",
-   "published": 1798500120,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798501875,
-   "id": "411123f5758b6f59",
-   "score": -0.221,
-   "words": [
-    "falls",
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0150bdcf9f1a9d80": {
    "title": "Artemis Shuts Crypto Data Platform in Token Terminal Handoff",
    "link": "https://thedefiant.io/news/infrastructure/artemis-shuts-crypto-data-platform-in-token-terminal-handoff",
@@ -587,27 +472,6 @@
    "words": [],
    "coins": [
     "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "44a319fc07cba856": {
-   "title": "Solana recorded a 30-day record of $21.87 billi... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRXh4Z3hGZDlXS0Y5RG53cVY2YXdEakhzQVpzVjdTZ3NlUUlEUl9RdFBvOE9TT2pNVTlpQ0UwRkMyVTRWQW51OUFDM1BzTXF4RlFoOE1SXzJmSGtWZ3RWaDVnWU9tdjhFbUtQTmYxcjhBWjNNSmphT2JmaUxBRE55a09vczlMVTdvaHc?oc=5",
-   "summary": "Solana recorded a 30-day record of $21.87 billi... Pluang",
-   "published": 1798500651,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798506674,
-   "id": "44a319fc07cba856",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -1356,23 +1220,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a68e251a4b491963": {
-   "title": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hVXNOM1hnZ0JPelk1Vk90OVdrb285N18zYjFla1p3WU1Ma0xCZmNKakdiQm4yRmUwSlBUZGFWODVwTzJGUGhTVmVkNUJ6dllVSWkzTUxOTDNJSFB0VlJXS1hyenVSRlFpMm9ab1BBUzd4N0pBZFhj?oc=5",
-   "summary": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798500488,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798512084,
-   "id": "a68e251a4b491963",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "ddb2aa07d4949523": {
    "title": "Mt. Gox Moved $1.66B. What 10 Past Moves Did to Bitcoin for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView",
@@ -28983,7 +28830,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6c42e286b52459e1": {
    "title": "Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA) - Seeking Alpha",
@@ -55544,7 +55391,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1165f562323cb058": {
    "title": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day - TradingView",
@@ -55851,7 +55698,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "dc19f93365c08bcb": {
    "title": "NIP Group Bets on Bitcoin for Profit as Price Sits Below Its Mining Cost - The Esports Advocate",
@@ -56002,7 +55849,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8f1dee705e8ebb0d": {
    "title": "BOS vs CHoCH: Bitcoin Flipped Twice in One Day (15M) for BITSTAMP:BTCUSD by officialjackofalltrades - TradingView",
@@ -56141,7 +55988,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7c082f2df0283af8": {
    "title": "Fed minutes point to potential steeper rate hikes in 2027 - Baton Rouge Business Report",
@@ -56195,6 +56042,81 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "481382ea1545e76a": {
+   "title": "AsiaStrategy Opens Door to Merger With Bitcoin Lender SALT - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOem9UR3k5aFAtY05XTmV0SC1ibzBMNndBUjJ1ZHpGZ0FrSFp2NlVvemsxaHF1RndyaDBKbVl1blBpN2xUZ0g1dE1FcWkwbllYX2JGZmhHcmJ5SzhzbzRaN3p6Ql95YzJOczdGTW56X1h0OTIwQjNmTnpEOUo3Rkd1dklQaG5PY3pvSFEzQldZeWJ1a3k2dFkwZTZHamt3ZDkydjBIZTRB?oc=5",
+   "summary": "AsiaStrategy Opens Door to Merger With Bitcoin Lender SALT Yahoo Finance",
+   "published": 1798672020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798673481,
+   "id": "481382ea1545e76a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f22fd7d387343a05": {
+   "title": "How Will the Next Decade of Halvings Affect Bitcoin and Litecoin’s Supply? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeXR5RVBHUVdYcnZJYWZaVmhDRlJYblh6NWRGYjZXb21yOEp4dGJna1hxSmp2UThmcnNJS1YxRmRPRzQ2SkE5U2RPdDlqYy1KVWhQVlpDUlJpV0h5WE9JbGxJSndRcmlQNEMyUDJrdjMtOFhfREhoY2FRZ0R0X2c4LTM3UHl2Z3FtTkduNENyUjRPWVljOEJMczk0Rlgxc3FTamc?oc=5",
+   "summary": "How Will the Next Decade of Halvings Affect Bitcoin and Litecoin’s Supply? Yahoo Finance",
+   "published": 1798672008,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798673481,
+   "id": "f22fd7d387343a05",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "047a474171ca48da": {
+   "title": "How Bitcoin Wallets Work Differently From Traditional Banking Apps - Online Athens",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVmRKeEhuNHRaaUhydERuVXVKUEExem1XZDNrMF9XRDBmdWZQRTRydnY5RHFSRTZyVFE3elFaS056NW1hcmFILURkSUJSUzJPUWdqS2RTeGdoYVBjTWVhS2RFeTNqQVRUWUNVUnlZRzB3dHp3bUdDMmhJSzNPNFpLMHg0NF95QWRHYjA0LVVkUXozaWJjYUFnRVE2ckxoUFNMQ0pTbWpxQXNiZjJuTTlkYnVxbTh1ZkJyUldBRUptUGhHQWdyNUtCUl8tQ3B5bkNodWdiSGVOMlVoTEZmTTE5R21KcG5nNHk5?oc=5",
+   "summary": "How Bitcoin Wallets Work Differently From Traditional Banking Apps Online Athens",
+   "published": 1798651800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798673481,
+   "id": "047a474171ca48da",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ae6d96f5211005e": {
+   "title": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd29raTNBWXE1ZGh3SDZfUTBBUmFHZUNCQTRVWG9PVG9qSWVMSmNyLWZXSHViSE42VGJaT1Rwb1B0ZVFmazdqYlpJaWNoVFBjNjNQV04tc3RFVTJxeExhQWZNYjVwU1dfWXpSc3NDcnh1TDFaVHNNMFRlSkpCamY5WjcxeFZEVzJJTkVBOW8xSzF6d2hLNlQtSWVmRHQzWjg4TXdJNHRqYWpsTE0?oc=5",
+   "summary": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason Nasdaq",
+   "published": 1798671420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798673481,
+   "id": "1ae6d96f5211005e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
