@@ -2,62 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 139,
-   "coin": "BTC",
-   "direction": "long",
-   "entry": 48709,
-   "sl": 48328.980992413126,
-   "sl_initial": 48328.980992413126,
-   "tp1": 49279.02851138031,
-   "tp2": 49469.03801517375,
-   "tp": 49469.03801517375,
-   "qty": 0.041401679660996525,
-   "qty_open": 0.041401679660996525,
-   "risk_usd": 18.55,
-   "notional": 2016.63,
-   "entry_ts": 1798647687,
-   "checked": 1798653697,
-   "reason": "„Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year - Crypt“; sentiment BTC +0,02 (115 zpráv za 24 h); trend: cena 48 709 $ nad 50h průměrem 48 320 $; RSI 14: 54",
-   "quality": 76,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -12.74,
-   "last_price": 48435.4,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: bitcoin",
-   "news_title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year - CryptoSlate",
-   "fees": 1.008317,
-   "slippage": 0.403327,
-   "funding": 0.0,
-   "funding_ts": 1798647687,
-   "trailing": false,
-   "atr": 253.34600505791585,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 18.55
-  },
-  {
    "id": 140,
    "coin": "DOGE",
    "direction": "short",
@@ -72,15 +16,15 @@
    "risk_usd": 18.55,
    "notional": 1622.82,
    "entry_ts": 1798647687,
-   "checked": 1798653697,
+   "checked": 1798654269,
    "reason": "„Chainlink Price: $7.54 Pivot Tests a Bearish Daily Trend - The Cryptonomist“; sentiment DOGE −0,02 (12 zpráv za 24 h); trend: cena 0,0462 $ pod 50h průměrem 0,0464 $; RSI 14: 37",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 4.84,
-   "last_price": 0.04603,
+   "unrealized": 8.35,
+   "last_price": 0.04593,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -8622,6 +8566,68 @@
    "gross_pnl": -11.31,
    "pnl": -13.13,
    "r": -1.01
+  },
+  {
+   "id": 139,
+   "coin": "BTC",
+   "direction": "long",
+   "entry": 48709,
+   "sl": 48328.980992413126,
+   "sl_initial": 48328.980992413126,
+   "tp1": 49279.02851138031,
+   "tp2": 49469.03801517375,
+   "tp": 49469.03801517375,
+   "qty": 0.041401679660996525,
+   "qty_open": 0.0,
+   "risk_usd": 18.55,
+   "notional": 2016.63,
+   "entry_ts": 1798647687,
+   "checked": 1798653697,
+   "reason": "„Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year - Crypt“; sentiment BTC +0,02 (115 zpráv za 24 h); trend: cena 48 709 $ nad 50h průměrem 48 320 $; RSI 14: 54",
+   "quality": 76,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 48435.4,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: bitcoin",
+   "news_title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year - CryptoSlate",
+   "fees": 2.008767,
+   "slippage": 0.803507,
+   "funding": 0.0,
+   "funding_ts": 1798647687,
+   "trailing": false,
+   "atr": 253.34600505791585,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 18.55,
+   "exit": 48328.980992413126,
+   "exit_ts": 1798654260,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -15.73,
+   "pnl": -18.54,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -11283,14 +11289,14 @@
   ],
   [
    1798652467,
-   1833.54
+   1831.25
   ]
  ],
  "next_id": 141,
  "streak_reset": 1798648869,
  "pause_until": 1798735269,
  "equity_last": [
-  1798653697,
-  1833.54
+  1798654269,
+  1831.25
  ]
 }
