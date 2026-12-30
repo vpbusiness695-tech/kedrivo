@@ -1,44 +1,5 @@
 {
  "articles": {
-  "2f3f989c846291cf": {
-   "title": "Standard Chartered lowered its end-2026 Solana ... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3RuV1NhU2pPb211eW01eDNlSldkb1FXOVpTOUd5Ynh2eHI4QTZ6S0MyQ01xTGduQnV6X2h2akpaTTFDSWtJek9samJScE1SSFFvaWtoSmNmeVY4eVVVN0Y0ZHVSdjlLcXN6djY3VnFUMWx2b3UyTzltSXgwcUF6QVhpVTV0Zw?oc=5",
-   "summary": "Standard Chartered lowered its end-2026 Solana ... Pluang",
-   "published": 1798436847,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798437070,
-   "id": "2f3f989c846291cf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0b020e564f9fca3b": {
-   "title": "Kyobo Life verifies stablecoin insurance payout framework using Solana and Ethereum - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeE82VEhMSWQzbFJ0cnJyWFB4Z0drSzAzVzZQTkU2WUxSM3gwZlUwdTB2ZE9scGJMRUxya3lfQ1JlQnpiUTZHWWYzYmRYTHRHejkwS0RIWkFXbHBuUVg0OE9FZWdUcGdBNEdCNXBma0lnYmhydEVOREwwZkFUU3FTXzh2czgxZnBoRExz?oc=5",
-   "summary": "Kyobo Life verifies stablecoin insurance payout framework using Solana and Ethereum Crypto Briefing",
-   "published": 1798436901,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798437695,
-   "id": "0b020e564f9fca3b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "043a2bf5f6f78168": {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -746,23 +707,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5f3fafbb17ead5e5": {
-   "title": "El Salvador plans to end $1M crypto citizenship program after limited uptake - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jaXJFdS1rOUZSanV1akZfTTBrZkx3RnFQYUxNRWx3UTNxVWN0UDBzVTdSVzJadU1Obkt4alNkYlN5QTNVRjBPNHpWMEs0V3BhWWJ2OWl0VkdycldMcG05V1VlWF9aNzJiSlV1azEyN0Q?oc=5",
-   "summary": "El Salvador plans to end $1M crypto citizenship program after limited uptake Crypto News",
-   "published": 1798436940,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798440674,
-   "id": "5f3fafbb17ead5e5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "4581284bc48234de": {
    "title": "Gold Slips as Dollar Strength, January Fed Rate-Hike Bets Weigh on Bullion - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xLXlZa045QVZrSmMwOVdQQTM5REp1SFptQ1ZEQWJ3NlNWNmZrY0FNWnVqU1U4bnFWZDhMMnhUdGJWN19hQXNfQjd4WVFrVVBZcVluUnZWMUtXQkNuc09WZUg1TjNPUmRkdFgxczlMNmtFR1Bla0E?oc=5",
@@ -1012,25 +956,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "0b4b96a79ba7446e": {
-   "title": "Coinbase’s ‘small’ $80 million Christmas hack tops an entire quarter’s profits - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYjdVbXk0eWFpWXhHU3hXWGVIQUFPT3ZsTFNqWWp3NEEtNEFaeHpyT1dOcmtnOEtDY0JyRm1vWjRjN1oyTHRoNDJQSm5MRVR6ZEhJOWpDVTdDT1RqeUlEU0NxWXNFLUJITzZmQTZ4WFpoaUdLVHpMa0l1dDhGYkpUOUk3RzNILTdZOWRJV2M1VWxzYjJpOHpjZmx2bU4tS2JobmJvcE93OTBjNW9NdjRQTU1TTkpOZjFObFNVWEJiaTdFZXdxQzlRU0FsYW1zUkk?oc=5",
-   "summary": "Coinbase’s ‘small’ $80 million Christmas hack tops an entire quarter’s profits CoinDesk",
-   "published": 1798437047,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798441876,
-   "id": "0b4b96a79ba7446e",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "ba9a81445ec4c422": {
    "title": "XRP price at Dec 28, 2026 at 3am EST Crypto Prediction Market - Robinhood",
@@ -53147,7 +53072,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "19c3c7c8c4333eac": {
    "title": "Gold holds steady as markets await Fed minutes for rate clues - marketscreener.com",
@@ -54376,7 +54301,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c5a1bcc074dbd1f2": {
    "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges - LCX Exchange",
@@ -55541,6 +55466,100 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "970c687177159892": {
+   "title": "Wallet Sells $6.46 Million in Wrapped TAO in Under an Hour",
+   "link": "https://thedefiant.io/news/hacks/wallet-sells-6-46-million-in-wrapped-tao-in-under-an-hour",
+   "summary": "A bridge minted most of the wrapped TAO the wallet received. At 12:39 a.m. ET, CoinGecko quoted wrapped TAO about 26% below native TAO.",
+   "published": 1798609775,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798609874,
+   "id": "970c687177159892",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45c1e4ec629531c6": {
+   "title": "Here's how bitcoin and XRP bear markets keep getting deeper - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWEVyc3IxVTFtYnkzTFg2eFcxRjJGSTlsQm5PR01IeENycjBXaThKQTNUTkRxWVJnSGlDSVh1eEh3QkI5STBCMmQzWU9FajFGY3NXZUFYWjl2dTdNWGdsNTJNbFczV1pOakFWc016bXB3WTRLTE9GVEpTa3h3azRsbkowekpFd3hhd2lpY3N1VjNCUWNSMHEwZUxGdjNSTGZ3RFMyX2g3aDNSQXZRbVFPcThCNEFsZw?oc=5",
+   "summary": "Here's how bitcoin and XRP bear markets keep getting deeper CoinDesk",
+   "published": 1798609636,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798609874,
+   "id": "45c1e4ec629531c6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "770e07578d50a5b8": {
+   "title": "Solana Stablecoin Lending Surges to $21.87 Billion in Weekly Volume: Credit Metrics and Utilization Risk - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRG9rZlBJaXJaMGtyckRzOVpEdWN3ckZ1MXVySEt6TWl2QldyTGVQMWhfeGRUWnVBaEdyaXYzQWRMUzMxUGdOSFIyM3poejdVSVA2b0ZISUp5dmpObktISWcxYm51ejJGbmVDZHV6T01CTkVDLVNSdUlKdFlkenBNdXRrcl8wT3A2N3JTRGhqUTRIY2xtbTU3WGVPMHJLR2FUWTN1bi1iZzk2dXFVYTJudXVKQW4yazY4b0xnWDRWaE5FUzgxWEhfMzU1NURhUU5PbVJiOWpGU2pXRmNFeVNzbjREWjd0VVZZcmwwTmE1Q3g?oc=5",
+   "summary": "Solana Stablecoin Lending Surges to $21.87 Billion in Weekly Volume: Credit Metrics and Utilization Risk WEEX",
+   "published": 1798606722,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798609874,
+   "id": "770e07578d50a5b8",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd52acbda5b57da7": {
+   "title": "Binance Coin (BNB) - $453.63 - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSWVYbVNqZ21GQzZNOXA4LXVmNU43S2hyak82dEZnRHhhRmdSaVJwMzZ5QUlveDJzNHRnbWMtR29tLXo0VTVPZXVJaFVVMm1md1h1STFlLWtOMC10?oc=5",
+   "summary": "Binance Coin (BNB) - $453.63 Bleap",
+   "published": 1798603620,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798609874,
+   "id": "fd52acbda5b57da7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3c1739550ba5c6c3": {
+   "title": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:6d657d9a7094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYZUNTcHhlUWxFQnB2WHA1MGE4ZFgycm5qTGFnY29tYnFkc084eHRCY1BvQV9ieHJnb0d0dWhEUmdiSkNINW1aVVlEX3dDd1haMWU5bGFwSG5wRjBpN2JtamRlQ2ptUk0?oc=5",
+   "summary": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:6d657d9a7094b:0 TradingView",
+   "published": 1798602480,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798609874,
+   "id": "3c1739550ba5c6c3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
