@@ -1,26 +1,5 @@
 {
  "articles": {
-  "d6a0cb01ec40f579": {
-   "title": "Whale buys back about 10,973 ETH for $18 million after selling 47,890 ETH - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02d0RlV3JWZnhORHpGZGZvOEhIUXNuY0FJRmlJWWg1NmFqNlpOZFNOQmR5V2hTTFMxWnFfY0RGT3d1WmN6LUNhc2l1ZEdpc0JiWlN3ZDlkQnFydw?oc=5",
-   "summary": "Whale buys back about 10,973 ETH for $18 million after selling 47,890 ETH Cryptonews.net",
-   "published": 1798440229,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798440674,
-   "id": "d6a0cb01ec40f579",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9ea66db0cc812ddb": {
    "title": "HPP Mainnet to shut down in February as Ethereum L2 moves to Base - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvMzd1dFRzbHJ5WWVsSE9HeC1UdG1PYzVnVmViTlVrd1dkdXBIMHlVajN1SXlGaVZXQmdnVVA4czhVNkNFUU9OOFFnSXVuRG9aTnhnRjVGeGFwOVRQMnhnc3dHeFd1TUpYS3gtNA?oc=5",
@@ -178,26 +157,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1a4df6026e8629c3": {
-   "title": "Kyobo Life verifies stablecoin insurance payout framework using Solana and Ethereum - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10UXlXR0RQUVJBSERfQk9CTjNiYi1jWWlqTlNzSktScUo3dHE4OXo4VTNzN2VyTHo3TFlrUGxLSWhRUzFidVhyR3RFaFhqd0JyVTFjMzNrdUtmRTkz?oc=5",
-   "summary": "Kyobo Life verifies stablecoin insurance payout framework using Solana and Ethereum Cryptonews.net",
-   "published": 1798440229,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798441876,
-   "id": "1a4df6026e8629c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "39f08c1dc8600543": {
    "title": "HPP Mainnet to Shut Down Feb. 28 as Apps Move to Base - The Defiant",
@@ -480,25 +439,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "613ecb74cf607554": {
-   "title": "Cardano price Today at 4:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XcXlmUENRekszS0thM1NmeTBsRXJOcFE4cXBFaFlubVppZFpsQ1RGdkJzYVdlT2EzSnZ2WnFMdWNHUWJMelJXUXBSX3RDeDVLTGxiN3ZJWk95MElDWm9RLWpWX2Q2MmVYVy1wQjlhck1NdHp6?oc=5",
-   "summary": "Cardano price Today at 4:00 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798440542,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798442931,
-   "id": "613ecb74cf607554",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 38
   },
   "e80897767ad095bb": {
    "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh - KLSE Screener",
@@ -1766,25 +1706,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b1643270227aa936": {
-   "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mQ09YN2NtbWo4U0tPZHQ3Y0tHZGpadGZQcGxxOFltR0tLeTI5di1UTmxURUdWV3IzY1F2QzVtdHFNOXBVN1I5RjZjRHhuRk5ITFV3am1sMlhyb253SVhteXo5Mi0za3loR2VVRnRMZ3JSSW9GclE?oc=5",
-   "summary": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798440542,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798447266,
-   "id": "b1643270227aa936",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 38
   },
   "8c8cd32dde332eeb": {
    "title": "7 Charts on Another Wild Year for the Markets - Morningstar",
@@ -3411,27 +3332,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "ab6bde1009afe6c8": {
-   "title": "Bitcoin Mining Faces Historic Turning Point as Miners Record Unprecedented BTC Sales - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUlrVjl1U1ZFdlItUG1kdFp2aEYxRUFHMnJoZmtNN05ORTlLSGlhLWZHVmNCWk9OR3dieTFZQi1scUlMNTlWQ283LWgtRnI0S0Q5bXh6S1Y1ZFZjZ1k2NzlQdWRLZEZYZnUydmxoMlliWkdwdDV2d1FWdFJPdGw3MmNjNWY?oc=5",
-   "summary": "Bitcoin Mining Faces Historic Turning Point as Miners Record Unprecedented BTC Sales Kriptofoni",
-   "published": 1798440300,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798453267,
-   "id": "ab6bde1009afe6c8",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "997f219d90ced0cf": {
    "title": "Flop Network Hits New Record for Daily AI Workload - Kriptofoni",
@@ -13440,23 +13340,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "10940c06fbdcbae7": {
-   "title": "Nomura to Sell Entire Stake in Crypto Unit Laser Digital to Marex - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yLUpnSktHWTVMSXBXLUR6TUs5SnlNUk5fSTkzS25kY1RCOHZNem1scU9HQl9XeDlHYmlrdVpXOVdNSU1zcFZZdU81cHM3M1I4dm9FYQ?oc=5",
-   "summary": "Nomura to Sell Entire Stake in Crypto Unit Laser Digital to Marex bloomingbit",
-   "published": 1798440478,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798476075,
-   "id": "10940c06fbdcbae7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8dd0f4db04477ab3": {
    "title": "Global Stablecoin Supply Falls 8% This Year as Financial Institutions Step Up Expansion - bloomingbit",
@@ -27580,7 +27463,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "0c4649cb95def87c": {
    "title": "Cardano Closes Above Short-Term Average After Four-Day Decline - TOKENPOST",
@@ -28319,7 +28202,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ed1243b89bcb71b1": {
    "title": "U.S. 10-Year Treasury Yield Tops 5%: What It Means for Bitcoin and Gold - Koin Bülteni",
@@ -39644,7 +39527,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "200e03adac27d6ba": {
    "title": "Dogecoin Eyes $5 Breakout as Price Tests Multi-Year Accumulation Floor - Coin Edition",
@@ -47789,7 +47672,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e12dcdbe465e0641": {
    "title": "“$44 Billion of Nvidia Data Center Revenue” Is at Risk, per Jefferies. Is the Dip a Trap? - Yahoo Finance",
@@ -50019,7 +49902,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "bc3d0340c556918d": {
    "title": "Dogecoin price on Dec 29, 2026 at 8pm EST Prediction Market - Robinhood",
@@ -50256,7 +50139,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7304ba6bc1cc2e09": {
    "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs",
@@ -53129,7 +53012,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "616cd5a0619ce91c": {
    "title": "Bitcoin Holds Above $48,000 as Market Awaits Breakout -- Market Talk - Moomoo",
@@ -55376,6 +55259,234 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "1d25480b4764767e": {
+   "title": "Oracle Arranges Up to $15.7B for OpenAI Chips, Report Says",
+   "link": "https://thedefiant.io/frontier/ai/oracle-arranges-up-to-15-7b-for-openai-chips-report-says",
+   "summary": "Broadcom would provide the financing, The Information reported. Oracle disclosed a matching credit line secured by the equipment, with no borrowings outstanding as of Nov. 30.",
+   "published": 1798613102,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798613476,
+   "id": "1d25480b4764767e",
+   "score": 0.149,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6433c340e3509e1a": {
+   "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3RFUlB1cDlDS1YyMjBwcENYYkZoRUplR0trSFQ0MFhxVGxmemJWM2h5Z1B5YXRwRDlDOTlaVXRpZmU3eEkzT25MNU1rQ1RidW9DdUtHMnR5RGFCRVdkREhiSzhOcGFxNXh2T1hCSGJRZEFYdTVYZjlLb3o5eGpNc0JFMDNRdG01TGlXUlE0Y1RqeDFhYlpSSGVSeC0xNkU?oc=5",
+   "summary": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges The Defiant",
+   "published": 1798595024,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798613476,
+   "id": "6433c340e3509e1a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e05e4e3a48d7d3df": {
+   "title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3dRUWtoSnNXVGxhTGdob281ZVItMUdlbU9md2JPS0ZvQy1lNWR2OTJHcmxsUXVjUzEyT0hGZldxS2VvRjBQZ0VmcGZuenc2U1BBaExPTlFTckp2dzBBckplT1RiRlB1bzJZWldBQ3pnNkhLZzdEYy1rd2ZNX3ZpT0JTRUJ6ck1zX0lwZVkyR0NqaFFybjlZd2E5cGJlQ01WRkRURE96bHQ5RmotQzdWUnl4cFB0dlZo?oc=5",
+   "summary": "Bitcoin slips as Treasury yields top 5%, ETF outflows return Investing.com",
+   "published": 1798613283,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798613476,
+   "id": "e05e4e3a48d7d3df",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "e1f4d3ec6fb0dcff": {
+   "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - www.stonex.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVdtanFQY0c3dHkybEoydERxdXE4dWItczRRdl9pcE10SVctczRfcXdjekdjRFNEMmtaUkpPa2I4bUlYa3dwR29CQU85MElTSFZzZXZ3RjJEY0VoMlNaWWZORkdseEJyakhDTUdLRzdHU0FXZkRoVHNkVVd5WEdBSnFrLURtSHBLcTBoQm40aVVHcDRvc2EtUFhLTGptSzJCRDZOSHpIQS1sZGxHU1FRTQ?oc=5",
+   "summary": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? www.stonex.com",
+   "published": 1798601269,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798613476,
+   "id": "e1f4d3ec6fb0dcff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1a39d8e269a13dd": {
+   "title": "Ethereum Staking on Coinbase vs Ovallo Fixed Yield - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZMFl3NUtTUnhhOG45QWRrRTh3WmFPcTdtT2RHclQ4OE9mQzllRTZkVTl6LVFGZDhCOFJkYl9HSHhhVWREOEVGOUVmOVhHeG1SSXdnRkxXVVh6WkxPWUpfLWRRbGhMRzlmeUhTbmxQOEI5aEwtY2FIdUY1S3gzQQ?oc=5",
+   "summary": "Ethereum Staking on Coinbase vs Ovallo Fixed Yield FinanceFeeds",
+   "published": 1798613099,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798613476,
+   "id": "c1a39d8e269a13dd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2cd652a9e71ff75c": {
+   "title": "Why Coinbase Lost $87.5 Million: A Solana Deposit Flaw on Christmas Day - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZnFIdW9WYXVfbmIzcllFbEZmQy1yUHFEV003empKTUlUanpPZDJxUUtnYVkwa2tjcGdJdHc3Sko5YlN0QmF5OGc4OE5CSGhNcEVLWjB5S2swd2dtT3VTRnM4d2tlTG5KVkJRaWU0a0ZlaksyakxPWHdJZFJUM3ViMUFyd180d211S2JISHREajBfOU91YTZRQUpPcFdNazROYjlDVUs1RQ?oc=5",
+   "summary": "Why Coinbase Lost $87.5 Million: A Solana Deposit Flaw on Christmas Day Around Prague",
+   "published": 1798606275,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798613476,
+   "id": "2cd652a9e71ff75c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb7e9a7bf1a2dbf3": {
+   "title": "Solana price outlook: Range-bound with buyer support near $59.54 support - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa09tNG1FZmlDdnNfd3hWR3BKRzd3Q2hMRlJWclJ4eUE2Y0ZJZ2t0N1dLdlpMb2dxcGdZU3Z5MUZydWhKb3lvenc0WWFmT1l6czdkWldDYVNNUWJoMkdrVmZxN0V0ai03Sjc3ZVpGTEpNbUUwSFlwQUxXZWpDQlh6Wm15RGpkWUhxcXZiUGxqQkFrR1BILWViMlgtZTJGT1Bo?oc=5",
+   "summary": "Solana price outlook: Range-bound with buyer support near $59.54 support Traders Union",
+   "published": 1798612901,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798613476,
+   "id": "cb7e9a7bf1a2dbf3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "53f6df3fa00cdf4d": {
+   "title": "Stable price today, STABLE to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SUVRtU3Z5dVZsNURDbl8tLWo2b0oxTUE0VVQyZ1U5di1jMkNrY19PMGhjbVdSX3RuZlJvNk5EV3BCWklTOVlyOC0zM3dYTGNyQkt2cktFcw?oc=5",
+   "summary": "Stable price today, STABLE to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1798608759,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798613476,
+   "id": "53f6df3fa00cdf4d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
+  },
+  "0ad160f9165e1ce3": {
+   "title": "Binance Word of the Day Answers Today, December 30, 2026 - Hokanews - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9tM3VOVVppVVh1ZlUyVFBFeHhwZlRLRWJlZzAzYjhPXzk0S0FvdTRpNnVUMmdrTEZsRW1J?oc=5",
+   "summary": "Binance Word of the Day Answers Today, December 30, 2026 - Hokanews Howl.Link",
+   "published": 1798612140,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798613476,
+   "id": "0ad160f9165e1ce3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2d85f063b713ecc": {
+   "title": "LINK Posts a -4.61% Move With Turnover at 0.57x Median in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40RU5CVnJaNjBJSzNwNDJ2cndhSjBESVZrV1FmbGJqRTM4STJ0bktDbmRLUElDdWhkV1ZiSUxYMUNYREx0ZzgxOTI4LXRWQTRyUkF6dE9vdm82ZjQxOTZWSFJDaTFkc3MwdkJ6UG9uNEg?oc=5",
+   "summary": "LINK Posts a -4.61% Move With Turnover at 0.57x Median in CMC Data CoinMarketCap",
+   "published": 1798605180,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798613476,
+   "id": "d2d85f063b713ecc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dfad26d5802db435": {
+   "title": "Parliamentary panel says crypto not regulation-ready, urges strong safeguards - FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnh2dTFqZWhIWGFFTmxyNTFtb29WdG9qd0ZLSHMta2xhbGJzVG55ay1aQTVZalZtOEFoRGVpQ05aZnpCel9CclNXUGZ6ZU5waFZOQkFTQlpyRktKdEl5bHB1b1dKSmViRHAtNndYQThZdDNOeHZBa1ppWTdtUDRlUW1aMHhEVnVFWG9ja0NGWGdUSGV1RXUweXZnaUtYMlNEaE1QX1lR?oc=5",
+   "summary": "Parliamentary panel says crypto not regulation-ready, urges strong safeguards FlipItMoney",
+   "published": 1798613244,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798613476,
+   "id": "dfad26d5802db435",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4fcd757c3f234679": {
+   "title": "Goldman Sachs predicts US inflation drop by 2027 and forecasts Fed rate cuts - FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1RfbzBWMFlSY0k2Mmc0NkhJMVByN1hPN1hKWFI0MlNBOFFMZGtrcThjcjYtWkk4U3YwNjN0VXlES1pqYlk5djR5VS1ZbVl6WEV1cTdwUThXRHc2cnR3VEY0MTNCYUF4NXIxYmZoRVBNakxMUk9xZTB4RjV5dTZsVG1sVVFVX1JmcFpaM2JyX2dtLUpIY1FpMkRoRERZSi13aDdNb1N3?oc=5",
+   "summary": "Goldman Sachs predicts US inflation drop by 2027 and forecasts Fed rate cuts FlipItMoney",
+   "published": 1798613241,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798613476,
+   "id": "4fcd757c3f234679",
+   "score": 0.537,
+   "words": [
+    "drop",
+    "rate cuts"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
