@@ -125,12 +125,10 @@
   "AVAX-long": {
    "coin": "AVAX",
    "direction": "long",
-   "since": 1798616472,
-   "until": 1798623672,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798627869,
+   "until": 1798635069,
+   "status": null,
+   "trades": []
   }
  }
 }
