@@ -1,180 +1,5 @@
 {
  "articles": {
-  "9fdd423b90ebb683": {
-   "title": "South Korea Maps Post-Quantum Shift for Crypto Firms",
-   "link": "https://thedefiant.io/converge/regulation/south-korea-maps-post-quantum-shift-for-crypto-firms",
-   "summary": "The FSC also proposed tighter wallet standards where technically feasible and wants exchanges to assess quantum risk in token listing reviews.",
-   "published": 1798444143,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798444274,
-   "id": "9fdd423b90ebb683",
-   "score": 0.197,
-   "words": [
-    "listing"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "3c7a97297528b44d": {
-   "title": "Bitcoin Slides Back Below $48,000 After Holiday Rally",
-   "link": "https://thedefiant.io/news/markets/bitcoin-slides-back-below-48-000-after-holiday-rally",
-   "summary": "The Coinbase low was nearly 6% below the Christmas Day high but still well above the Dec. 5 trough.",
-   "published": 1798443836,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798444274,
-   "id": "3c7a97297528b44d",
-   "score": 0.291,
-   "words": [
-    "rally",
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c213ff801fc1bbd7": {
-   "title": "Bitcoin Slides Back Below $48,000 After Holiday Rally - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOU94ZXgxWlN3NFIwenF6di1wdjFYVjZzWG5mR21kaVpHMkg5WVBMbnJMckZVNUdyQ05PMnF2R2VoQXNBVU9nc2hQZ0J5Ukh0bnl1LUNQVXZOR01ieEg1R0JvZmtBTHdINi1CeEVISlM5ZkItRGxDd19Jc0pOczItd24wVW51UDJmRmEtZHRjTVk?oc=5",
-   "summary": "Bitcoin Slides Back Below $48,000 After Holiday Rally The Defiant",
-   "published": 1798444103,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798444274,
-   "id": "c213ff801fc1bbd7",
-   "score": 0.422,
-   "words": [
-    "rally",
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fada4c54b8e16b4d": {
-   "title": "Tether’s Bitcoin Bet: How Much Cushion Is Left After a 44% Drop? - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmJjS1RsUGtDY1BMeGFla0E1RG5mZllQVDV6NzQ1ME1BUU9ZWklpeDZyTkV6RDcxWFk5Nmk1aWRuZE10SmF2UzZQYndNS3hIVjdkUEhiOWFLY2NSZUs2aGtXV2F3R3B1NmFtdXdmbTRNQUpvZHV2amh0cHNfTGxvNnQ1N2EzemM3T0RoMUc0OA?oc=5",
-   "summary": "Tether’s Bitcoin Bet: How Much Cushion Is Left After a 44% Drop? FinanceFeeds",
-   "published": 1798443863,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798444274,
-   "id": "fada4c54b8e16b4d",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "24a34eb8ee046113": {
-   "title": "Mt. Gox Moves $1.66 Billion in Bitcoin After Six Months of Inactivity - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU3g0VmFiVDIwY1hmMDBkenpMMEFQblN5MDk2dmI4bVlUeElDSlJqSGJnLWxHQV9ndzhvNXQ0bUdKWUNoWTNvZnRiZGYtNXRNUzRzSDdCa3F3TlluY3BtVWdIOXZfZnpkeTdDTzF3SFFpVm4yN2ZQYmEwZlJvMjVrT21heXRVWnBqQTFEZWVZdVJzejN6UElKVg?oc=5",
-   "summary": "Mt. Gox Moves $1.66 Billion in Bitcoin After Six Months of Inactivity FinanceFeeds",
-   "published": 1798443869,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798444274,
-   "id": "24a34eb8ee046113",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e0cf8a145724a28f": {
-   "title": "Kyobo Life completed security tests for stablec... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTlFWS0tSGNMTGNTV0hlWExnS2d0dElPZGpDX0FGdzRZQTgyLXF4Vm5JdEoyZkV3alR6TFd1aDRCV3BwNzNWOVY4bDkycTB6bW0wMzdEdkEtTDJqVFhZdGpzQzludUU3STZPVld3UTBNRlVJZHZIdzR4Skg5MmpiSlA4eVNaZnM2NnhkaXJuMnJiOFJmbzFWWg?oc=5",
-   "summary": "Kyobo Life completed security tests for stablec... Pluang",
-   "published": 1798443945,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798444274,
-   "id": "e0cf8a145724a28f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f3c5723c43af2ecb": {
-   "title": "South Korea's FIU Seeks Access Block on 9 Unregistered Virtual Asset Operators - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Tb25yS0VVNWZ6VV9BMVhxOWZoT1NLM3NwYjd5TDFoeEtNQUp3eTZ6b2RIc3NRVkFfQ3NuODcxejJvVmpIMlRyNExSa01RZVdrZC1fQQ?oc=5",
-   "summary": "South Korea's FIU Seeks Access Block on 9 Unregistered Virtual Asset Operators bloomingbit",
-   "published": 1798443771,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798444274,
-   "id": "f3c5723c43af2ecb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1c161d9b3c7a3a6b": {
-   "title": "Firm dollar, Fed rate hike bets keep gold under pressure - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUE5zSTNtWXp5TEpiMmkzR3pFYTZzeDNoUnpWV1RnRC14Vlo0c3dKS29qcTNyTTFkd0FIODRHOUhubU1pNm5PM1RQNHBEblRpbGVpUDNJekwwdU9PTnFKTm0xQVdNWlRYaDE5YlpQcGtScV9LN05qUS12T3VXMWdvWTY3RDFyVHY1MzdkRnE3Y1RTdnNvenRJcC1jeGVabzR1WDA4a2s5V3dYVklR?oc=5",
-   "summary": "Firm dollar, Fed rate hike bets keep gold under pressure marketscreener.com",
-   "published": 1798443976,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798444274,
-   "id": "1c161d9b3c7a3a6b",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
-  },
-  "615712150b24fa1f": {
-   "title": "Ethereum price prediction: $1,500 support faces test as Cuba tensions escalate - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazFwSWZuZE1BZVhpTmJCN1BEVjN2eTl2WWlmOWdIeENkT0lZTlcya0ZSVUFZNzlFZEdaR3pDaWt6YWRvcVdCenloVjl3MEhGaGhoX3JvYXM4dGFnSjlVT2xvbEptUGhyN0JZYUpzRVZFQVdBQmgyMER1WlFQcFE1SWNQTDVyOERILXJXVEliT3RMMGp5VnpQQ2xJd2l4X0U1?oc=5",
-   "summary": "Ethereum price prediction: $1,500 support faces test as Cuba tensions escalate Traders Union",
-   "published": 1798444100,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798444903,
-   "id": "615712150b24fa1f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2f907be72e70455d": {
    "title": "A Cooling AI Investment Boom Will Send Interest Rates Lower - Morningstar",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZllLRXZuRm1Fb2l6a3FHcXlIQ1N4UUZldGQ4N3RUTzZjZnptS2N0Y2tReWhYT21ZdzdPY0RhSG1LVGtVc3djMjhoRHE1UXhzVWdodkVhWTVROWJKSjZKTnNmbEZpNnlLT0dCcnhpR3pCT2pkZDlSdjZIQ3I3SFJESnpWLVBFYmlRZlE3WC1CX1B1OWgwcm5RVlhuWGdZTzI2TzE5UA?oc=5",
@@ -215,25 +40,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "71b66f53fb3098b5": {
-   "title": "Bitcoin Slips After U.S. Strikes Cuba - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUUNGVzFvZ0ZfTjI1YmdIZ0NoQzZlX0VfdzdveExfbGsyd2FKOXRLdEVpLWNaNlZrd3BzT0VZV1BqVWdwN2Vndk1nYWVrY3JqYThqc3dHV2x3NGI2LThvRUZGSUpUNlRQODMyYjJ1eTlpeXNBeHI3eGU4QnpqQ3JRVnVFcVY3Zw?oc=5",
-   "summary": "Bitcoin Slips After U.S. Strikes Cuba Moomoo",
-   "published": 1798443960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798445473,
-   "id": "71b66f53fb3098b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "d47ad1bbf817d686": {
    "title": "Bitcoin Slips After U.S. Strikes Cuba - www.marketscreener.com",
@@ -778,27 +584,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4b7d06d26e0f883e": {
-   "title": "Bitcoin, Ethereum and XRP Price Prediction for 2027 - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTEp0UHdXSTFhVm5QdHF0ekVCVjlHd2VQM05HNHM1VXNndVZjSXJWZ1h0YUwwNExxeGdUY0I4YXl2TnNGSm0zaUxtWFNQOUphUFFxMHRPNG1GMGtHNnBKS0pIeDVSX2tGc1M1Q21uR1pHdmNWcjY0a28waGZjaEdrUk5nM0bSAYoBQVVfeXFMTzE2ZmxERHNiVXoyN0xER3I0TkhDd3dWYy1GcVdfem1fWDd3V0pPNjY1WGdiQVY3OUJDSzdZMlJIMUVOalVSdkhEb1BRNjlxdVFmYmpJOG1VTXQ0alJNbzAxbVlnX3NLdk9HWnlwbEFNTGFURTJZYWhTUV9aQmFjN2tXOGV4Vm1US1B3?oc=5",
-   "summary": "Bitcoin, Ethereum and XRP Price Prediction for 2027 Coinpedia",
-   "published": 1798444044,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798447266,
-   "id": "4b7d06d26e0f883e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "03cd4d7661e21797": {
    "title": "Solana Says 30-Day Stablecoin Lending Reached Record $21.87 Billion - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oQkEtTkI1Xy1kZUpkeXZKZC13VE1zMVZRZ0lLWlZEYWs3aV9zM3dSaWVOWkFIblBfZi1kOEc4bWdNVnJGVUstcW10MDFTcUcwa1VyVg?oc=5",
@@ -1143,25 +928,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4cb488f509bc719d": {
-   "title": "Bitcoin Ascending Triangle Targets $60K, 20% Above $50,600 - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU0RLVndrTVlHTm83VklNakxzbmpzeEhseFZ1RUtNYlhGRFU4Y0VsdU9VQ0IzUDdBcExOYnVJdHRXZzE4cTZWTmNRT3NBLWJTV2h5WHY1WHEyQzdrWlN4bHBENFg4MGE0OFp6NVpTUWFVMW1ESXJiOFEzRjNDX1pyXzR2MEs3aTNVb2FSNzZKS1RUVVdjLUpvTWdTZm05U21tQ2YweXBrSkNzZklfaGZvc1ZtdkdsQi00dkVPMVRB?oc=5",
-   "summary": "Bitcoin Ascending Triangle Targets $60K, 20% Above $50,600 CryptoQuant",
-   "published": 1798443937,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798449072,
-   "id": "4cb488f509bc719d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c76c8c044e05eb9b": {
    "title": "Kyobo Life Wraps Up Stablecoin Payout Security Tests on Solana, Ethereum - BigGo Finance",
@@ -1719,25 +1485,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "db32103e26b0078b": {
-   "title": "Firm dollar, Fed rate hike bets keep gold under pressure - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbzVxZm03STFPYU5qb3NEWGFvMF8wMy1BaGN1X0FJZHpESWc4TGFaT28xeklIaHVYU0JFa0ZKMUdDQWFUblN4eUFKNlRvOVRueUpVVzdXdGRwVzVFcE9TM1FtVXFCWEVxTkxuM0s0YV85dzUxUEJFNlowLUtxR0UyVC05OXpXTFJHWFg2VEZUdG0tTml1VUhncF80WEhwcWZydVA4d3ZlTmMxWHlWSHVtWXlFVWh2TjJlN2ZKVlJmcTNoSG8?oc=5",
-   "summary": "Firm dollar, Fed rate hike bets keep gold under pressure TradingView",
-   "published": 1798443900,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798451473,
-   "id": "db32103e26b0078b",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 7
   },
   "a0ade60b212e6889": {
    "title": "U.S. Economy to Expand at Slower Pace in 2027, Inflation to Keep Monetary Policy Restrictive, Says TruStage Forecast, But... - Credit Union Daily",
@@ -17043,23 +16790,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "1c80413d7b329478": {
-   "title": "Netflix vs. Coca-Cola Stock: Which Can Better Withstand Fed Rate Hikes? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVko4S1VkVGtwYXNDWlpvUUY3N2hEbTZLYjFTZjBRZ0FTeUVLdW1hWjBFQm8zNVVBdnlGTTllN042VkZqWVVxczZuZHVxMkktNkJuZHVPdHotUnk2U1BmcHNZOGtyZnNGZDd1ZWpreWQxVUpWYTlGbnE4Z1dEVjZUT3FydEpXc0pOd2JFdU5XYjM1Zkg0WG1jeWFNVHpFUzlkdUJJNDd0MURWZw?oc=5",
-   "summary": "Netflix vs. Coca-Cola Stock: Which Can Better Withstand Fed Rate Hikes? CryptoRank",
-   "published": 1798444163,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798490469,
-   "id": "1c80413d7b329478",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a1d19cea54d1c5c8": {
    "title": "Fed rate hike, Trump impeachment, Amazon layoffs, OpenAI IPO: What Claude Opus 5.6 predicted for 2027 - Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQV25TWkg5RWhmLXM2WUFEMGRVWEpjel8teU0xdGl0RWJtX3hvMmNqaC1hajNhOGp6ZzQzcmxmYTBPODg2U0FERE5MclJPdHBLSUJSNG0tSTVNY29rVV84cV83WmpDSFVyVG1PdnhGUGYwQkkxVEo1b1J0RW5femlBWkJPR3VERkxWejNfRFhlTHJSZ0ZoTmRTZ29xX3JISzVpWlNNdDZienRjeGN6anJkU3Q0eUVXLWhleUFBU0J3U3RIX0xOWDZZSjlHWHhhRW96SmxkdjhHVHl3c1RTSGllSGVrenQ3azVJdUQ0bmhRWXrSAfYBQVVfeXFMTjJfUll6V1JzbW1oNzgxb0RscXJ6TEE1Wi16YWV6TTY2Nk9QYkM4ZTl1bHJhZzJCTnJ1ekR6RFFiQWpTODBsc25wZmt5WWdmU1dYZlFWTjROUTZNOWdOYlp0b05Ha3RSRFlwaVFMWlpjNXVUZWItQ2Zlc3hJLUQwVnFXcjIxQTQ1N1ZHR0w0S1Jqbk9GMmVWQnpsdWo1Ri11OFBWVTlDLTg2eEtYenRpY0VWd2lIZDI5U2s1Y3RTSkMzaDJDSE85SmhlbXltVVd0TzczUm1DamJyVG1LY2JfSWRWRjZOMVV4RHZWQmxsY0tvZmpzSWl3?oc=5",
@@ -25700,7 +25430,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2e0b84c81ab2e58d": {
    "title": "December Price Forecast for Top Altcoins: Ripple, Cardano and Solana at Risk of Another Leg Lower - www.tmgm.com",
@@ -55074,6 +54804,216 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "52a82ef2af85518b": {
+   "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+   "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
+   "published": 1798616657,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798617072,
+   "id": "52a82ef2af85518b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a870278c10c2324e": {
+   "title": "Zcash Jumps 14% in 24 Hours to Trade Back Above $900",
+   "link": "https://thedefiant.io/news/markets/zcash-jumps-14-in-24-hours-to-trade-back-above-900",
+   "summary": "ZEC reversed last week’s retreat while bitcoin slipped. Farside Investors tracked $25.9 million in net inflows to Grayscale’s Zcash ETF over two sessions.",
+   "published": 1798616503,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798617072,
+   "id": "a870278c10c2324e",
+   "score": 0.664,
+   "words": [
+    "inflows",
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a8322f0fdd11ff58": {
+   "title": "Bitcoin Stumbles Below $48,000 as 10-Year Treasury Yield Breaches 5% and ETF Outflows Resume - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IR3RyWkdtekY0NUU4ZVM5ZHZQN3hESmRwM1B0akxKUnB5cnlfRmlkelREcnp1cy1abFNZQng0dktyVTBjWXdKTXRiblVxUWZqQmhBcDFyVThoWUdkTTlxNF9GSFRvdHZyb1IxTk8wLVNkYS01Snc?oc=5",
+   "summary": "Bitcoin Stumbles Below $48,000 as 10-Year Treasury Yield Breaches 5% and ETF Outflows Resume BigGo Finance",
+   "published": 1798616100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798617072,
+   "id": "a8322f0fdd11ff58",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "beba2351a20727fd": {
+   "title": "Initia to Shut Down L1 Blockchain and Migrate INIT Token to Ethereum - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUFNFM3hZSENOSGdDWUIxREZYOGNFU3JkMFUtRXl1OURsUmxyUE1MWTlHX0dHVlQ4S28waWFnRFVqYll0THBKeWpJbmpQbG1yMkpaaWw2ODd1RUdlODhtNXNfdEJIczlGOXB0cDBiRzI4MHo0TGlKMWhPLXc4TklvV2pnX2o5V2FZdXZlUV9VZTZKTFdCTmVV?oc=5",
+   "summary": "Initia to Shut Down L1 Blockchain and Migrate INIT Token to Ethereum ForkLog",
+   "published": 1798615429,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798617072,
+   "id": "beba2351a20727fd",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bec6757791c73581": {
+   "title": "Would You Ask a Barber If You Need a Haircut? for NASDAQ:MSTR by Mihai_Iacob - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmQxV3hlaFlteGJhZklYTmJrTUZfMDg2ekJBNFpJMWt0WVV6U1hJV1dIUzNDd2kzN1YzM21XZ1Y0SHd6T0s1YjBwdjN3endub3FTZk90bVQ3cTJ4c09ZOFMwRGk4N3BBbmhPa2JwVkN3RVhJSXNYbFhPQV8yNGFlZGNZU2tRbVhBVDQtVHJkSXVkVUxFcG5BTA?oc=5",
+   "summary": "Would You Ask a Barber If You Need a Haircut? for NASDAQ:MSTR by Mihai_Iacob TradingView",
+   "published": 1798610407,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798617072,
+   "id": "bec6757791c73581",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c3d150df71ea5d5": {
+   "title": "1 ETH to LTC - Ethereum to Litecoin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBM2JHcjFiT1o3dHliYXd0S1JSRmYxR1RWZUcxckpPODFJTENYS1MyMnA0OW9VNEJWQVBXZFBaTGRvTE1WLU03MWdsSDI3akFNM3ZmWlhsNTRCQQ?oc=5",
+   "summary": "1 ETH to LTC - Ethereum to Litecoin Live Exchange Rate Bleap",
+   "published": 1798610942,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798617072,
+   "id": "8c3d150df71ea5d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a4101fed7f902df8": {
+   "title": "Litecoin (LTC) Price Prediction: $39.62 price sits below key moving averages as Binance order flow turns mixed - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUQyTjhLeGRKaGpQLUpjdER5VVgwOEM2RE10Zl9jQlJocFZYUjBnWEwtQkppUjhrUDhDYVJhemx0di11dXdETmxiNnJsbGQ1WkhXNUliVnM3ejlLQjc1Si1WenV5bUIwNXQ4NEl6UHdxbmh3U2x2QW5CX21CRWNnNm91Vmd6ajFYNTNzeUxVcnRYdXA5ejB1NS1XeUZkNzZlYWc?oc=5",
+   "summary": "Litecoin (LTC) Price Prediction: $39.62 price sits below key moving averages as Binance order flow turns mixed blockchain.news",
+   "published": 1798615800,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798617072,
+   "id": "a4101fed7f902df8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d8cf59a8a6323ea": {
+   "title": "Gate Secures Japan FSA Approval Two Years After Buying Local Exchange - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYeFJZZDVYUktpa1VVZVlPcjQxSTMxcjdiRmlwR1ptcHZxdjRSU1JGUHp5Z2FrU3RhTGlpSVdkMjd6TWoxNzF5MW9HcmVpMG5zMmkxMA?oc=5",
+   "summary": "Gate Secures Japan FSA Approval Two Years After Buying Local Exchange bloomingbit",
+   "published": 1798616406,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798617072,
+   "id": "5d8cf59a8a6323ea",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8416e8c7324a628f": {
+   "title": "Silver faces volatile 2027 as Fed rate outlook, industrial demand and supply pressures shape prices - ANI News",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVF9WTi1KQnk2b0JkUjNCclE1RTExMENQU0JqM3ItN2NMVkZwV0ttLWNvR3ZPbTEzcmxKMm1Mak11d1ozT1ZTdG1jNHAzaE5VZkx4QS0zV0xBZzJnSEMyWWhlSUo3d0htdThod2prc3FTa3BwRUt6UktxQmNYUUtYUjlKdUE3ZC1YcWxJbFdhZGdJMmlFMmhuRl9vQTNCdDNLSGFNVDFrckRRR0dJeld6WUIzb2Q1RjItUlhuc1hkUEk1SFpRNExkRll6cDZNSlZ3V0MtOEtGNTlQQ3BLdEhiaU9sUHg?oc=5",
+   "summary": "Silver faces volatile 2027 as Fed rate outlook, industrial demand and supply pressures shape prices ANI News",
+   "published": 1798616220,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798617072,
+   "id": "8416e8c7324a628f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "edb87cbce9b04817": {
+   "title": "Ringgit Edges Lower to 4.1190 Against US Dollar Amid West Asia Tensions and Fed Rate Hike Expectations - Vocal",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSi1ULUY1ejc1aVRvUVpfSFpCaWtqdXkyN2V6UXk2REVyekxheFM2NE5GbjNyQmhrTlhpYm1lUTdyNVFueUdKNjkzUlkwdTZkUzEwci1JLU5ieEd4QkxGNmdLQTNyc0lVZmJpMnRHOGRpdmVTZG9qNWZsWWdOU19sQUFlVmdiSlFzZUhoNnoxWkQzaEtNY244ZGR1OGxEeHU3RjRHQ0hNMUhMeEhmcWQ5cXJ5djBPLW1kY1hIc3pSNENGZ2kxRGUtdQ?oc=5",
+   "summary": "Ringgit Edges Lower to 4.1190 Against US Dollar Amid West Asia Tensions and Fed Rate Hike Expectations Vocal",
+   "published": 1798616903,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798617072,
+   "id": "edb87cbce9b04817",
+   "score": -0.891,
+   "words": [
+    "lower",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "068ee0992defd048": {
+   "title": "RUTH SUNDERLAND: Fed-up Trump lashes out over interest rates - This is Money",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdThkcktMY3VEeGZsVTJkUXg5X1lOU1FIbEpRVmtMc1FzM29LNWVXcGMzNmhOYVJWSng2Rk03ZU5DcG1oSnhtcTMxajRFRjFlWldGVlBEb0M4Sk9UM1d2RjJZQXhGQXBoRy1HSUZHODFUcExyZ2o4Y3RTZndwTWZwQmU4LVlTSFZDMzJDSHFrWVRnbFVUaXpkRHNWUkpjVkFYWWZnODFQSXRWMDRqWFphSlZjbzZPTDVyX2Y1VkI4ZGY2S2t6UVFXU25VdmVOSEU?oc=5",
+   "summary": "RUTH SUNDERLAND: Fed-up Trump lashes out over interest rates This is Money",
+   "published": 1798610446,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798617072,
+   "id": "068ee0992defd048",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
