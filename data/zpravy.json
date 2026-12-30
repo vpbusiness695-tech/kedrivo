@@ -1,165 +1,5 @@
 {
  "articles": {
-  "6978024db9be773b": {
-   "title": "Bitcoin’s $53 billion mystery deepens as hidden whitepaper fingerprints reveal no trace of Satoshi Nakamoto",
-   "link": "https://cryptoslate.com/bitcoins-53-billion-mystery-deepens-as-hidden-whitepaper-fingerprints-reveal-no-trace-of-satoshi-nakamoto/",
-   "summary": "Grogan says the same folder path appeared in each file, leaving the reason for its use unresolved. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798460402,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798460490,
-   "id": "6978024db9be773b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "39bdc0074d25f81b": {
-   "title": "HMRC Clarifies Transfer Tax Relief for Tokenized UK Funds",
-   "link": "https://thedefiant.io/converge/regulation/hmrc-clarifies-transfer-tax-relief-for-tokenized-uk-funds",
-   "summary": "HMRC expects standard transfers in eligible UK funds to qualify for relief from the 0.5% charge when the fund is notified and its official ownership register records the buyer.",
-   "published": 1798460284,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798460490,
-   "id": "39bdc0074d25f81b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8e866965c06a5c9f": {
-   "title": "Velo Says Unauthorized Transfers Hit 733 Wallets",
-   "link": "https://thedefiant.io/news/hacks/velo-says-unauthorized-transfers-hit-733-wallets",
-   "summary": "Velo’s preliminary tally puts the transfers at about 220 million VELO. The protocol urged Velo Finance users to revoke old token approvals, even if they had already unstaked.",
-   "published": 1798460135,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798460490,
-   "id": "8e866965c06a5c9f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "81e4ab043e43c2e9": {
-   "title": "BitMart Liquidators Flag Unauthorized Wallet Transfers",
-   "link": "https://thedefiant.io/news/cefi/bitmart-liquidators-flag-unauthorized-wallet-transfers",
-   "summary": "The liquidators say founder Sheldon Xia has not handed over wallet keys. Customer withdrawals remain suspended, and no claims process has opened.",
-   "published": 1798460066,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798460490,
-   "id": "81e4ab043e43c2e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ee850fb759347223": {
-   "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
-   "link": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
-   "summary": "Who will get chips now that U.S. restrictions look like they’re here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.",
-   "published": 1798460160,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798460490,
-   "id": "ee850fb759347223",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d08e0e43a48054f8": {
-   "title": "Why Is XRP Still Below $2 Almost 10 Years After First Reaching It? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHZtSGV6UThTLUtiUy1tSVBJVnNMMVU1bUItTGNlVVN2d3NXTHF2aGJzeHVIdTl6aHZoU3FtZ3pia25ldnl2N1k3bFZPTXF5OE81d1pwT1RTcVBwa2hEcWFKdTlEOEdXclBCaC1SOElaX0xZclFBQ1RSa01pcE1INmFXRDgxMFFKOFBPZjRlVWhBaTF2V0x3R2JWQU5samF6bUpLNmZCZmRVNUhlV1pUWFVxVGZuTk1CREUwVEEtT1pZd1No?oc=5",
-   "summary": "Why Is XRP Still Below $2 Almost 10 Years After First Reaching It? Benzinga",
-   "published": 1798459963,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798460490,
-   "id": "d08e0e43a48054f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8164b3bb56cee265": {
-   "title": "UK Tax Authority Clarifies Terms for 0.5% Stamp Duty Exemption on Tokenized Funds - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PTFFLeDNRRGpOSHlCanBpbVZWSE1KZG1BUjZhcUVrYjZfYmwxYndXLUNtV2E4VVdNTENzODRvaDFnbjdFR05kYTVwUWlmeThxZnlMcg?oc=5",
-   "summary": "UK Tax Authority Clarifies Terms for 0.5% Stamp Duty Exemption on Tokenized Funds bloomingbit",
-   "published": 1798459902,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798460490,
-   "id": "8164b3bb56cee265",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "17e7fe8ea6267fdc": {
-   "title": "'Big Short’ Investor Steve Eisman Says He Sold Nvidia: ‘The Easy Money in AI Has Been Made’ - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmlaaUlGaFhiOG9TbWVyY3h4WmNJMExmTDh1T3VYc1hKaV9tMDc0S0RfRlN3bGU4VlJqd1U3VHdMX3ZDWUQ1dXVPb0VTTkdRNEtMMFE0R2pMRVNYSktnQ0NlR2VSX1pWUy04QTZJdjdwaEplSDZ5bmhyeVNNMFI2RFdRR2RVdHIxbHZVOTJHSGt5a2ZERFNvN0hzbTVRa2c?oc=5",
-   "summary": "'Big Short’ Investor Steve Eisman Says He Sold Nvidia: ‘The Easy Money in AI Has Been Made’ Benzinga",
-   "published": 1798460268,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798460490,
-   "id": "17e7fe8ea6267fdc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b7509f8fe89ddda6": {
-   "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-   "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
-   "published": 1798460169,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798461090,
-   "id": "b7509f8fe89ddda6",
-   "score": -0.848,
-   "words": [
-    "breach",
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5ff8322d7dc803ba": {
    "title": "Bitmine Immersion Technologies (NYSE: BMNR) Sits On $11 Billion Paper Loss As Ethereum Accumulation Halts - www.foreignpolicyjournal.com",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUk1zbVkzbWwwNEpFOUxVei14WGFmZ01LeUduaE55a3BxQzZzN0xGcDJYWjZNR1BJMm9hMlAtYnBOQi14eHBldmo3RXpjekJoQ09tYjMzMVVTaERMc1VzTkhJOEV0ZHo0ajl2RVM4YjlKY2psalJfLUozTzZfWlhVRG45U2habnc3VDd4YkZ4aVI4bEg1M3lPdGNhc3FUMF9KMzkwdzlhU3BSbTdueEJ5VE0tVnFZWXpDLXhsNXJLbUotVWRNTDBrRDJMb05QU2ZPYU9TYnVROVpFVlh5TjA2cFJHQkg?oc=5",
@@ -178,23 +18,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4023ce7dbd11dc3e": {
-   "title": "‘Big Short’ investor Steve Eisman says he sold his Nvidia shares - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KVkxDQnFUN2tDVzh3ekdRdE1yZGF4OC04ei12VlZiWWp0RUFlWnlzRlpnSW5keWNoM01PeWRPeGNhYTZtS2l5NzBlWnpBSDJBQ29SeHktcUUtc3hjdFp4cURBaTdNT0pRci1jdA?oc=5",
-   "summary": "‘Big Short’ investor Steve Eisman says he sold his Nvidia shares Crypto Briefing",
-   "published": 1798460468,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798461090,
-   "id": "4023ce7dbd11dc3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -219,44 +42,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "50e19047a0db8829": {
-   "title": "Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSEh5ak1zbi1XX3QyR0RoX1h4Y0R1WVhqWmJjanhNZmxCR0p5YVI2WDUtLTExOVN5M2ZIcnpXdFdfaG5ray03QncxeDlKa29uTWVnOTBleXlMU2NvemM3a3dwcGVqelFMU1JVOFlsLW1DR3FLZEVxdzRtNVh3a0VJNVQyTWJPVjlnS1hwQk1jVjZPSnpUUTBxb1FwMmdScVZnamNaenFLM1JsUUcxSm1rX9IBtgFBVV95cUxPUXd6Q2lydWFENVZmSFFaMFVUSEY5UWhrV29OV1JER1FNZHJCUVFpaGxleU14MnQxa3lGYWlseW12c1VRLXJTVTFKdTV5RjFuM3ZQTVpxZGZ3Zzc5bjFTOERMUWE4Z2xWSXBZdFZOZWFVMDE1cmM0RUtVTDdXSjB3bVdXSGEzaWdkMVNJSGVqTTVyYUhFbGQzT2tIeUR5RXNGX21UWHZmMEh3RlhTYVIwOVZITi1fdw?oc=5",
-   "summary": "Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling Coinpedia",
-   "published": 1798459924,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798461672,
-   "id": "50e19047a0db8829",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "879333036a55c726": {
-   "title": "Bitcoin’s $53 billion mystery deepens as hidden whitepaper fingerprints reveal no trace of Satoshi Nakamoto - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMUU1OHlzOTU2WjJUbnpDQUNCcVRsZFJZMkRrQTFYNm1LWHBDM0RJVW9LY0dzODU4TzBvY1BwaWJlc2t6UTVYeEFaenRJa1ZWYnRJZWVoLVJJZWNjZEU2WWdOXzdxX1BIS0ZINm5pU3FCcXdXNUFLZWMtcVJEaF9FOGxfb1gydFdfTk56bzRmam5ndHJWRGJvNm5mLV9wSjBxZTlfUzRQNVFPbFVYYi1WNHFYUmdhenlXTWx5OTNadEg3b0ZiYWRCRlJ3?oc=5",
-   "summary": "Bitcoin’s $53 billion mystery deepens as hidden whitepaper fingerprints reveal no trace of Satoshi Nakamoto CryptoSlate",
-   "published": 1798460402,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798461672,
-   "id": "879333036a55c726",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "116a14ee0626c537": {
    "title": "Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens - Barron's",
@@ -579,26 +364,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a0afc1f9382f1c36": {
-   "title": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ3RxUkQwQmJPcmFXOUNMbnlyY1pZZ2h6OXJqOTk5c05ZR3BQbTNHY3FKMlJtYTFsNTBkWDZnT183T0RjQUxfaDVVMGZLdHA3LWd1b2F1MXNrMUFnem40UFF2bXZBbTRWZU9FTnVkak52SVBpYkRHbWk3eldKVExWWGZKcUhDRl95RlB3bHNmLXFfTU9uajdlQ2MxNzd3LWo2TElMcUF1TjU4aVRjdEltNE4zRVBNZXFNQmNSN3g5Y0RCbHRhTmJldWdxTTU5NHhHZ0RyNS1nYw?oc=5",
-   "summary": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case TradingView",
-   "published": 1798460153,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798462911,
-   "id": "a0afc1f9382f1c36",
-   "score": -0.905,
-   "words": [
-    "charges",
-    "falls"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "ac4ca10ccabec196": {
    "title": "S&P 500: 3 Stocks Vault Past Nvidia To Be World's Top Dogs - Investor's Business Daily",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOU1pc3hyQ3d3Z1J4b19QVzkwNU9Hcmp4Q2cxbmFfaGg3cUZrOWt3UHF2dHdWVllLXzdDS1o5eFZ6V1ZISDdhS0xzTW9yR01pZ0Z0ZFNnS01seUFyOVFXOHpHYVBDa0JYczBaV3YyYk5Lb0JDYmhPSVZLdGJsSm0xWmpLYUJSaGdxc1BwRnJ0T3lOOE1ic05YRmVuNnpBNWxMeDJqbERB?oc=5",
@@ -664,25 +429,6 @@
    "id": "b66e098721c343e9",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4d78c873bde9a741": {
-   "title": "Nvidia Chip Probe Widens Over $162 Million Server Transfers - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMjd0YmRDamNKRXl0OGpvcThVV2FEVTZybVo4WmZQaDduZFNSdldVV19ZR2dTOEdMeWJQbURMeFIxRHl3SFVhTkNYOXFKOFZmVGh0Nmozc0h6Mmo4N3RIRklkR1pBeVRIT1YxQ2V3VDZWN3pIaEtJR2RuQUhCb290YjZlaHJQNTMzcE1vb1o2QlFzQmp5V3ZmaTJ2VTVpQ0xEVk4wQ1VoR2RqR28tZ0tRY2VpX2FEdWlmZHc?oc=5",
-   "summary": "Nvidia Chip Probe Widens Over $162 Million Server Transfers TradingView",
-   "published": 1798459913,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798462911,
-   "id": "4d78c873bde9a741",
-   "score": -0.635,
-   "words": [
-    "probe"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -842,25 +588,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6a06a33a83284e82": {
-   "title": "Whale 0xB096 deposited 5,312 $Ethereum (ETH.CC)$ ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $Ethereum (ETH.CC)$ ($7.76M) back from #Kraken today at $1,538. [Share Link: arkm.com/explorer/addre…] - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbW00RU13VnVyeDY5U281TTQ5UTY0d2VZcE56bHRCTHBnRW9GSTFQemdreFh6Z05TRWpCS1l3X0RTTVg5ZlBrLXRTV1YtT1VsSWx1WE1XeWZTSldQV2NGVFMwMmJPV05tM0JWXzlQYlgwZVdlUmJ0REVaRngybG5UYWcxTTRYRTAyVDg5dlVzRm0tSjQ5T0Z1SkJob21aeUtoeXdLeE9nNEQ?oc=5",
-   "summary": "Whale 0xB096 deposited 5,312 $Ethereum (ETH.CC)$ ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $Ethereum (ETH.CC)$ ($7.76M) back from #Kraken today at $1,538. [Share Link: arkm.com/explorer/addre…] Moomoo",
-   "published": 1798459903,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798463474,
-   "id": "6a06a33a83284e82",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -1507,23 +1234,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "bdd59f0b0921877b": {
-   "title": "Vietnam Takes Historic Step by Granting Its First Crypto Exchange License - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXZ3NGamkwRFVlbmpRTGNZTmdwYWtnZXlpc09jelhpclZ0MXpzOFVPbVJhVmdncUREcU5mcXYwY25vdjgwRUJKb3hlcjl0bjk4MDdBLWdiSWFNbUZucVV6SlpKSkFHSlN2Y2pWX0ZURmpMQ2tFNjZLRUlzNDloQQ?oc=5",
-   "summary": "Vietnam Takes Historic Step by Granting Its First Crypto Exchange License Kriptofoni",
-   "published": 1798460100,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798465271,
-   "id": "bdd59f0b0921877b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "661de65d3768a7d5": {
    "title": "How Much Nvidia Stock Is Too Much? - Trefis",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdWJua1VibGVtNmd6dnlfU0lFMW1tMHBWbV9LUFRCSE9jMm4yWTR4OFNPNm5nWE8zeW11bDMySkpMWUtrNTV6TDY1cmRkSkxQZy1DT1hyM2w2Q0JEWUd5RFI3VzJkTWFoWko3N0FyZk1oUTFCWVc4bGFXWHdycTAxUldjbm4yNlZHcUpmSko5RmR3ZG5xWHNaNV9EenVkNkpsZ25qMWV2NC1GQjJ2bFNUbg?oc=5",
@@ -1877,23 +1587,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9d6befbecdff4fcc": {
-   "title": "Nomura Laser Digital Sale: Marex to Acquire 100% of Swiss Crypto Unit - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSEhWYm1oWGszWmtlenhaSVJ0bDhvN2hmcXRZeDZmV3MyVDFjS2stNmJkNTdqNGJpaHB5VTE4T05QYTRZUUZTcmgxaWxFT2lIWmFZVTlvOVMtdkVUbXA1dTJOUTBRdkoxUEJxYV9CZUhBRnZhTkZISWphMXNSRGJxWHNnQXU?oc=5",
-   "summary": "Nomura Laser Digital Sale: Marex to Acquire 100% of Swiss Crypto Unit CoinGabbar",
-   "published": 1798460040,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798466503,
-   "id": "9d6befbecdff4fcc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -2332,25 +2025,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "84e6d84737bc369f": {
-   "title": "Firm dollar and Fed rate hike bets pressure gold - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc21YMGtzNHp6SEloRFhwZ0l3NUdKc2xMelhjd29KdTB0OFVIaWNkUUh5RklhZkw4M2tzVDQxR0FtY0xZMjFQZE1ZSVgxbTBMLTczYUdXaW9HT0JoNzFoSmFmZUZOMVhxVnhScTFIY01QUGloUGxJVUgtWHloR0ZBNkN6N0pyUlBiYzg1YnpSZW55RGZHZ3U1OGJzT0NZV0p6NUJsTV9XMldIWjgxUVNBdzlMcG5yVEM1QlE?oc=5",
-   "summary": "Firm dollar and Fed rate hike bets pressure gold TradingView",
-   "published": 1798460451,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798467084,
-   "id": "84e6d84737bc369f",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 6
   },
   "27258dc288bc272d": {
    "title": "FOMC meeting schedule 2027: All Fed decision dates - www.equiti.com",
@@ -3324,25 +2998,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a9a37f8a01464b12": {
-   "title": "Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMWhvNGpaM054T1NNcVpsUXE5THZQd2NleDNIcFpGRmZnLVduNHZNeC1acHZrc2JPT3FkNkRNYTl3UW9mWXo1NGNmYUxOVnRaV1RKS2ZVeHRWUklNZVlvd3lLbVQ5T3VkbV8wYjZXMmp0N0tZUkFiQkZIQVBjZEJhODdNWVp6S0JvZFFCOWlJcEVJUTdYeW9JRXZPUmRSYkFTNzFnQXVybTBZSTRucWJhbTgtMXF3X1RUeUVhYjRxdy1NVVJGNEQ1T0pRMmhFUQ?oc=5",
-   "summary": "Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling TradingView",
-   "published": 1798459961,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798470098,
-   "id": "a9a37f8a01464b12",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "8d474a83b32e0fbd": {
    "title": "Ethereum Is Losing Ground in the $42.7B Tokenization Boom — Which Chains Are Gaining? - CCN.com",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQWRQU2hkdFRnUnBzNkR3MjF2ZEpabEpORmxpWUJsR0JMdjlpaW1YUHAzZzVWYzRoamtXRUhIQW5ONFpjTzNfSnQ0VlBLNUcxV09sX2RYeWlFcU9hQmxQRGk4TEM2QW1OVUNZdmtIaTNGVXNLM2VtMXdydldpU0NGeDRZMDA?oc=5",
@@ -3515,25 +3170,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
-  },
-  "81e472486c1faed6": {
-   "title": "Firm dollar and Fed rate hike bets pressure gold - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGo2dGNBdVpzX25mVmlmU0RrajRNQ2E3WmtwcmJ5cFk4RExydlZ5SldXeEgwTUlJTVlyUmFLdkNDaFJyWFdQNC1SR0JBYnpUVkJpU2ZhNXd1VEZ5VDJRMVJUSWRwR3ByQjVRWC1pMzZSZHhvSG84XzBaYUJXREE1SEVZeHVtWkMyYmFFUEt5bXRRT05rV19EejM3dHpvVGwtaFZN?oc=5",
-   "summary": "Firm dollar and Fed rate hike bets pressure gold marketscreener.com",
-   "published": 1798460481,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798470098,
-   "id": "81e472486c1faed6",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 5
   },
   "837b5b6c9968c493": {
    "title": "Russell 2000 Today: What Small-Cap Investors Need to Know at the Opening Bell - 24/7 Wall St.",
@@ -22282,28 +21918,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7620f240c0fb1aa9": {
-   "title": "LINK Price Could Drop Below $5 Before Long-Term Recovery - NameCoinNews",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rZy1BUjdRbXd1dGxwa0RYQjQ4VFF3VXRiX0JkSC1LZjFxTGY4aDNFWk9CRmx0NVhjdFVMeWdGOThRcUZoOW9SNGZiS0lkMEw5NXZLeVdEekRZd1FYRkVTdUhCV0xWYTY4RGM1SHYzZEpzQQ?oc=5",
-   "summary": "LINK Price Could Drop Below $5 Before Long-Term Recovery NameCoinNews",
-   "published": 1798459895,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798542114,
-   "id": "7620f240c0fb1aa9",
-   "score": 0.0,
-   "words": [
-    "drop",
-    "recovery"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "615426d3741d7dd7": {
    "title": "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA) - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWmdQSUx3N0w0akJYdHZ1MWw0NWQtLXVUYko1cmdvaXFvVU0zeG5zalpRaFJndHpmMl9pUHdMWFZhN0hUUFRwenRqalhfLTE0VzM2NUNQdnZ6UHowRDgtSXRlZGMzYmJhanRMUEE1N3RLM2R4NHIxU3ZNWXNOLVdrUW1CWXk0V3RlQ0oxcnFweC1icTgyZnphV2NiMjJlX2JkSGRYenZoQnBuN29hUUx2ZUpOSm5TM2xmNlFnRmp6UW8wWUtMNnV6c0VlTVpESjNZb2FiNDNsSklKYmMwNnJXWmN4eFFUemZjNE5VM0paZndROEZDdFF0X0ZLZlVlUllrX281UEhjamJKalJjdzNz?oc=5",
@@ -25060,7 +24674,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "5decd4de8764576b": {
    "title": "Binance, KGI and BNB Chain Explore Tokenization - Cryptonews.net",
@@ -25637,7 +25251,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "43e3fe944d7c954e": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Irish Sun",
@@ -25749,7 +25363,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ee0a9c5dcfb0edcf": {
    "title": "Breakfast News: Nvidia’s Road Ahead - Yahoo Finance",
@@ -25766,7 +25380,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "264e2721a8a16d1d": {
    "title": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch - Yahoo Finance",
@@ -25817,7 +25431,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "f6347d402443adc4": {
    "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - Forex.com",
@@ -26244,7 +25858,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "823fe76c1c086aec": {
    "title": "What's Going On With NVIDIA Stock Tuesday? - TradingView",
@@ -26737,7 +26351,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "22e65e568ab86d32": {
    "title": "Waiting On Nvidia Paid Off Only Half The Time - Yahoo Finance",
@@ -27553,7 +27167,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "077197813964b91d": {
    "title": "Michael Burry Spots a Big Problem With Nvidia Stock - TradingView",
@@ -27621,7 +27235,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "f91ead81d7cf3e2a": {
    "title": "Global financial markets in 2027: What lies ahead for the dollar, gold and interest rates? - Latest news from Azerbaijan",
@@ -29816,7 +29430,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "fabaa16303e9efe4": {
    "title": "Nvidia Stock Is 40.7% Below Its High at 15 Years of Profit - FourWeekMBA - Howl.Link",
@@ -30389,7 +30003,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "bee3e687d38a0659": {
    "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027 - Yahoo Finance",
@@ -33573,7 +33187,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "4698e32a2ada2ce0": {
    "title": "China’s Offshore Yuan Stablecoin Curbs Date to February",
@@ -34192,7 +33806,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "d83222a8356a03af": {
    "title": "Bitcoin's 45% crash may be masking an even bigger threat to crypto - Yahoo Finance Singapore",
@@ -41495,7 +41109,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0d695371f28fe08d": {
    "title": "Save shuts down after five years of Solana lending - grafa.com",
@@ -45143,7 +44757,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "98ad937af9dbc198": {
    "title": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China - TradingView",
@@ -52905,7 +52519,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7ac892ada2f6bcdd": {
    "title": "Dan Ives Sees ‘Black Cloud’ Over Nvidia Stock Ahead of CES 2027. Here’s Why - TipRanks",
@@ -53590,6 +53204,274 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "f98c3852c14cb320": {
+   "title": "Ethereum Researcher Claims a Faster Attack on P-521",
+   "link": "https://thedefiant.io/news/cefi/ethereum-researcher-claims-a-faster-attack-on-p-521",
+   "summary": "Antonio Sanso reported a theoretical speedup, not a practical break. Bitcoin’s proposed Waystone upgrade would let wallets rely on P-521 alone.",
+   "published": 1798633064,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798633291,
+   "id": "f98c3852c14cb320",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d8c5853239b1a706": {
+   "title": "Binance’s Stablecoin Outflow Streak Ends on Ethereum",
+   "link": "https://thedefiant.io/news/cefi/binance-s-stablecoin-outflow-streak-ends-on-ethereum",
+   "summary": "December’s net inflows of tracked Ethereum stablecoins offset about 17% of the $11 billion in net outflows from September through November.",
+   "published": 1798632697,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798633291,
+   "id": "d8c5853239b1a706",
+   "score": -0.462,
+   "words": [
+    "inflows",
+    "outflow",
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ad039136505b8985": {
+   "title": "Satoshi Nakamoto’s Estimated Bitcoin Holdings Rise to $54.3 Billion as New Research Identifies 20,800 Additional BTC - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSDhwX2VtMVBHcFZsNExzYXBGRC1tc3YxRnRZQmhkNFEzYm44c2RMbS1qY2t4dDhBeFZXSjVFRlRXdEw3MGFjTmt0eXp5dGZVdy01MEZXQ1lqZDhsczhyQnZBSzBialdtdHNQOVZUTF93bGRiN3dlbkVBZExCSkNtRlFyS0VjempHREpOUTg2azJzWVN1dEhUVERFRm95QlFKTjdDSmhoOHVpYmpZNTJJUkFDR0NHblFTYTRYVDVzVER5WHJlcmlXb25ZbWo3V0dQSTc3UFJB?oc=5",
+   "summary": "Satoshi Nakamoto’s Estimated Bitcoin Holdings Rise to $54.3 Billion as New Research Identifies 20,800 Additional BTC FinanceFeeds",
+   "published": 1798633070,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798633291,
+   "id": "ad039136505b8985",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "89d173faeb339eb1": {
+   "title": "Ethereum Researcher Claims a Faster Attack on P-521 - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZmo3RGotNXdndklSdW5ON3ZaQ2dQTmdCLTVqR1ZNQmpYNDZjYTBoaEV3TFpwUGR5R2dvSzZVVkEzSmxFdWQxZUpOM0U3aXZHbEY5THpZamNKWE1oQjZNeDN3aG5CZHhlNmtOcDZDLXV6OUpoazZ0ZVJDUGJzMmZHaGI0a0hUTW1vN0pj?oc=5",
+   "summary": "Ethereum Researcher Claims a Faster Attack on P-521 The Defiant",
+   "published": 1798633123,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798633291,
+   "id": "89d173faeb339eb1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3bc81695642cae38": {
+   "title": "Binance’s Stablecoin Outflow Streak Ends on Ethereum - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWdVR3RZRjhtUjhWQ1hlZkkya0poT1VSWmRQQ2lRYy1ZVlJlS3dKV0dBd2RURUVxUUd5M2EzcHVnRTJaUVEyWG1tWkZmUmNQdUZxelN5dHhXVVRjeVVCWm9OTHpYenpkZW5raGh6LTNEOFRKRS10M0FfZGQyS01sZWNrRDJxYUF1XzZYVA?oc=5",
+   "summary": "Binance’s Stablecoin Outflow Streak Ends on Ethereum The Defiant",
+   "published": 1798632737,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798633291,
+   "id": "3bc81695642cae38",
+   "score": -0.635,
+   "words": [
+    "outflow"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "50fa6ff31f202d88": {
+   "title": "Evernorth Weighs Deploying XRP Treasury Into Native Ledger Lending - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92YloyMUl4X3V1TldIeEsyT0FNVlRZOWQtZFRFRENNZWt6SGNtVnhkYl81QkpycnJEZGVWalJid3hUV1FIdkU4eEJJbVFZVzJETHdFUGNhY1dZYWdTRThLdFNsR2gwejJZbkVMb3ZNRHdkU1VVcGc?oc=5",
+   "summary": "Evernorth Weighs Deploying XRP Treasury Into Native Ledger Lending BigGo Finance",
+   "published": 1798571171,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798633291,
+   "id": "50fa6ff31f202d88",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f35abfa98dfadc92": {
+   "title": "Stellar Gains Ground On Ethereum In RWA Market - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsaHdQdHBCZGx2cDhaRjAyUElfN3ZPb25lME51VjFtMmVVWnlLcnpyU1MyYVdVa0NaREdyVU53WEtyVkJIc0E0WFF4bXRPdjdiZjVyUXhzWEpKVHpLZU42MEc0T2tEckFDMDBHOGJLSFZDOEdKUTNPOQ?oc=5",
+   "summary": "Stellar Gains Ground On Ethereum In RWA Market DailyCoin",
+   "published": 1798632780,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798633291,
+   "id": "f35abfa98dfadc92",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73fbd7e95538047d": {
+   "title": "From $1.5 Million to $2.7 Trillion: How Crypto Evolved Into a Global Financial Powerhouse - CCN.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXVXZVEtckpfQmFkUzVqNW9sMXRYVTZCME8ybmFEQzVrQWNWbUg1V080VHpkT1V5VGRTdkIzM2RwNWlJVVZBeThYVm4tYjZjbDdFVnplbm51WUZ4ZkdiYVFJYmxPNDdvaEJld212X3pGYkhtaTNkVGdJR255Y015aE4tTW5vT19pNmxWQndROG0?oc=5",
+   "summary": "From $1.5 Million to $2.7 Trillion: How Crypto Evolved Into a Global Financial Powerhouse CCN.com",
+   "published": 1798632136,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798633291,
+   "id": "73fbd7e95538047d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "32de0af14b4e9c6e": {
+   "title": "Bittensor (TAO) Hack: 195,014 TAO Drained via Its Own Quantum-Safe Keys - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9maVVmRmVYUXZCSUUtWVpEUGRfa0VLTWQzeTVBS3lkNVVoUnhuRTNrV3FkM0pFWElzX253?oc=5",
+   "summary": "Bittensor (TAO) Hack: 195,014 TAO Drained via Its Own Quantum-Safe Keys Howl.Link",
+   "published": 1798627872,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798633291,
+   "id": "32de0af14b4e9c6e",
+   "score": -0.998,
+   "words": [
+    "drained",
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f39296f3a2e88fb0": {
+   "title": "Cryptocurrencies 2027: the 10 coins that matter, and why - CryptoTicker.io",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IWXJtcE93b1RfY29UTjgzUjNPa0hKV1UwMnpaVExTcG94aTBPR3UwS05hT3Y2ZHZ5T3J5cHZjT1NfbW1nLVEwS3ppOWl3U1h0cGRnU1V0UVpYSFZETHBMU2d0TTlUZzFmZkUwR3h1cXpPUGwzTzhjOV93?oc=5",
+   "summary": "Cryptocurrencies 2027: the 10 coins that matter, and why CryptoTicker.io",
+   "published": 1798633118,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798633291,
+   "id": "f39296f3a2e88fb0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "be04c12f61203c6f": {
+   "title": "Jensen Huang makes a $126 million move with his Nvidia stock - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1JERF9hemdoekliN2xQOUEwdk5saFFEZV9tZ0pKWG1XUGVIejJGcE9fSnV2OHBybl9VZUhfR2JfUzJMNDlwR3JzNkg1SFJYak93bWFyZm5oR2h3WHpmczRxTElqZmZ3d0ZtTTNKcHFDaC1lNU8xN0JXMk4zMDZTdjZwODN1T0MwbG0zSmVabVJxWHRteC1WMHhxZjdxYUtfUWJwdA?oc=5",
+   "summary": "Jensen Huang makes a $126 million move with his Nvidia stock TheStreet",
+   "published": 1798632420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798633291,
+   "id": "be04c12f61203c6f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "494e0d7c089744c8": {
+   "title": "Better Quantum Computing Stock: Nvidia vs. Alphabet - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1NGU0ltM0lRX3ByNmd5TkQxYnljMm9XX0NGMmIweWpxS3lYNzA2SGFmQ0JCNWNSVkpLMXhlZFFPNnExSXRuRHpCNmRCS3R0OXRoTkJNV3JVekppVTlYVFBHTzFSSVBzUVdNTGtUWURaLW9xalFuSGc3NElzamZ1UXJfN0VYOEMwcTZsellRa2UzNUE2eDB2WXVQMlliSVpxNG5zTg?oc=5",
+   "summary": "Better Quantum Computing Stock: Nvidia vs. Alphabet Yahoo Finance",
+   "published": 1798631821,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798633291,
+   "id": "494e0d7c089744c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2c8973e731f854e0": {
+   "title": "Claris’s Lee Baker on geopolitical risks and potential Fed rate hikes in 2027 - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0ZZZm1mNFpRLVAxdUNhRmhYR0l3b0FiRmZIWGEtdFJ1NVYxdW5lcWUwWjRyUVh1dmVKUFUwejRKYTZVTGRVVHcwTGlqUFNmbTZGWFpDSkE4UFFFX3h1R1FPeW9tUEJKblN4NmJlNEZ0dE1HdmQyTVpHMXhBR2QtdGJqQTQxNHh5Wng4Z055LUlyQlpzM19PNjFob0F1cGNuNG4weWhPMXo2U2N1VXJKUlVuT1BIV3pxQlJj?oc=5",
+   "summary": "Claris’s Lee Baker on geopolitical risks and potential Fed rate hikes in 2027 CNBC",
+   "published": 1798632650,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798633291,
+   "id": "2c8973e731f854e0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d2aeebc401a75275": {
+   "title": "Market Outlook 2027: How The Warsh Stole Q1 (NASDAQ:QQQ) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSGhCUGdrcU55bFNQYmk3WUtfc3lSUGFNV2hkQVZNNTVYTTZhM0QwSUplLURSdG9DbmQ4VDFIMjM1NzZBeTZPVVNKcExqRFZ4dV9pbk5ZenhuNDZCMTZsUWR6ZlFBbENqMWE1ZWxZTC1NWkRaRzFzaFdveTdlV0NTd3gzQ0Y1WS1pNDFz?oc=5",
+   "summary": "Market Outlook 2027: How The Warsh Stole Q1 (NASDAQ:QQQ) Seeking Alpha",
+   "published": 1798632475,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798633291,
+   "id": "d2aeebc401a75275",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
