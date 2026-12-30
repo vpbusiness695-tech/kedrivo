@@ -1,83 +1,5 @@
 {
  "articles": {
-  "a2b2e24f914049d6": {
-   "title": "China warns of crypto mining malware targeting AI developers",
-   "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
-   "published": 1798446825,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798447266,
-   "id": "a2b2e24f914049d6",
-   "score": -0.336,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f70be711d4709b79": {
-   "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMVBETFZDN3Rwb3l6ZzVkalVYaU11YkdUQS1aNzAtVDN6cnFtUm9nTHBSNWlZZmhIeFJscllnbnc1ejRCMFV4TU9qVklSekZLU3ptb2dRY0FyS1FSREdXUW1aaXY4aEx5LVRETDdQWlZYWXJNbFN4dVBJVGplM0t3OUk1eFZTbmdKYjY1ak9vSExiNElmeEZPNXZYMDZ2VkREZFJJMmkzNkFhZjVLbndDMXUtdG9ZUWNl?oc=5",
-   "summary": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity CoinDesk",
-   "published": 1798446930,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798447266,
-   "id": "f70be711d4709b79",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "94ba4630bf3c57a8": {
-   "title": "Bitcoin's Christmas Bounce Is a Liquidity Mirage, Not a Reversal - Blockhead",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDNhdnpDdUpCWExKLURxSldhNnJoQnhiSVlodGFNZkVqSmxfZnVNRWdWd2FmMkJsTWNzRXdydGttWEVVWElRUk5CaHVSUlNBT2VrUDhnWVlzbXJxcUE5SVYxRGI1cWsyVE1xNnZWbzZhc1dLX3VPdmdlV3pVcFNJSk5SSjBhZHVZWTRTWkhNQ2J5QThrTzJDUDZOZElUbFdX?oc=5",
-   "summary": "Bitcoin's Christmas Bounce Is a Liquidity Mirage, Not a Reversal Blockhead",
-   "published": 1798447209,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798447266,
-   "id": "94ba4630bf3c57a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03cd4d7661e21797": {
-   "title": "Solana Says 30-Day Stablecoin Lending Reached Record $21.87 Billion - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oQkEtTkI1Xy1kZUpkeXZKZC13VE1zMVZRZ0lLWlZEYWs3aV9zM3dSaWVOWkFIblBfZi1kOEc4bWdNVnJGVUstcW10MDFTcUcwa1VyVg?oc=5",
-   "summary": "Solana Says 30-Day Stablecoin Lending Reached Record $21.87 Billion bloomingbit",
-   "published": 1798446818,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798447266,
-   "id": "03cd4d7661e21797",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8c8cd32dde332eeb": {
    "title": "7 Charts on Another Wild Year for the Markets - Morningstar",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZktKVktmeDFjNTIyYWcxSDVGQmw3OTJUbmxhcHRNM2VCdUFDM1pwclNiQkpGaUFRd0tqdUlWWC1nUU9jdUt3Z01JcWVuOTZvbTFISVJXWjNuTFBpMVREMGtERHNidDhKQ00wR1VHa3hpdVYxd3kxVkZ5blJzSTNCa3NTX3lCZw?oc=5",
@@ -93,45 +15,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "9f81e1d6411ac24f": {
-   "title": "China warns of crypto mining malware targeting AI developers - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkNPSzRQMHZxdnpPZUpFcWVibzVobkhMWUhsZlhNMUpna1BSRUNKUm5CSUI0TUZSY3hPVXdKeGs4R3VZQ20zNHBRb0RxWnFhLTNrdThkSm53YVEyUUZTVlcxTS1HaTF6Zk0za2F0eFpLcGdNZGc1NWJMSTV5WHh6Si1RZHVMaUF5MmRqYkw5UUcyX3NsbFNtemhlMFlwZGZqbF90M254M3hPVy05WHRDcTF0WU9rdHkteVBuVmNkSjBzZw?oc=5",
-   "summary": "China warns of crypto mining malware targeting AI developers TradingView",
-   "published": 1798446825,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798447872,
-   "id": "9f81e1d6411ac24f",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5c1b9692b6ee2d56": {
-   "title": "Gold Weekly Forecast: Fed Rate Hike Bets Fuel Year-End Selloff - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1I5SEMyYkp3TEVGUXZ6SHJNVUVBR0ZCb3JVSTY2UFhvVzFZSEE2QjNMNm1RejRxRFRrVXZORE9IM2hCckpBN1lDOFNGN1RnWHBFZUFrMFlWd3FQN1VSa0otTHYxTnI5bV9hQk9JenNwbzA3Uk44TDJaNGdMeVBYc2ZfMDY1WVd4SEo3MWxobUJjRUlSdWxmekFaelBWVXlaUFRJNFY1dDh6dDZqTm1xZFBn?oc=5",
-   "summary": "Gold Weekly Forecast: Fed Rate Hike Bets Fuel Year-End Selloff FXEmpire",
-   "published": 1798446854,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798447872,
-   "id": "5c1b9692b6ee2d56",
-   "score": -0.981,
-   "words": [
-    "rate hike",
-    "selloff"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "1e709a51b5f0748f": {
@@ -12903,25 +12786,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9a0eacb7558bc0ba": {
-   "title": "Luxembourg Adopts Major Financial Regulatory Reforms - Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZmVpS0tjZXJZTERET2pvVHhFanNIVEwzM0hZRGI3NTRmamYzRVRPeUtLd0dNd1VZeWsxNWxkZ2RGNm90Q3h1bks4bU9Lc3dlMzU0QldtLThzbWVvY1pLY3M5Z21zU0EzYVNSNE1Qb0c4OE5ucEZUNHlVRTlOdGVSTU1QcTdLc3pMYVBiTy01bHhkWlRFb3JETDVZVktRTUpkTk1vODhITjV4RVhsRWJNZjY0UnZ0SzZuNWxWOTh3?oc=5",
-   "summary": "Luxembourg Adopts Major Financial Regulatory Reforms Legal 500",
-   "published": 1798447026,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798480896,
-   "id": "9a0eacb7558bc0ba",
-   "score": 0.635,
-   "words": [
-    "adopts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8ed29e133b0e06bb": {
    "title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOWdwQW56cWg0RHhhMnRvUW1xTUxUbkg2T1BRTkROWnMzSkNTRnNLWnhEWEl1MVhpZ3h1M0lwaFpSWHN1ZHZ2cTliS3FNWmdTS2cyVHQxM3VrQUIyVkgwenkwYUt3RUU2TVhVQlgtRC1Rc2FlbHZfVEMxNE9vaGF4VVhZSy1sSUtjd3hqZWlhUTI0ZEw2djRrRUpuQVpnU0tvVnFDd0xzYmYwX3VDbnVCRGkyTnp5RGpPdzh2TXpvXy1KelNzLVZJblJvTG5rcGZmbTc4OHc0ZGNUdmNEZ3lJXzRkaEZhYmpFY3M4M092Mm5VZWppZ0dJ?oc=5",
@@ -25357,7 +25221,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "557f7d1036ba01e6": {
    "title": "Top 10 Crypto Exchanges & Apps for Trading in January 2027 - Ventureburn",
@@ -36691,7 +36555,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "07391c4384cf9997": {
    "title": "Dogecoin price Today at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -41222,7 +41086,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9795b2cde1e41948": {
    "title": "Convert 100 JPY (Japanese Yen) to AVAX (Avalanche) - Bybit",
@@ -41898,7 +41762,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "a4d5b295455ca64f": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -42974,7 +42838,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "cc38a5ddd9764420": {
    "title": "BNB Chain Targets January for Post-Quantum Signatures on Mainnet - CoinMarketCap",
@@ -48592,7 +48456,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "2e531565d1ae1b17": {
    "title": "Bitcoin Rose After All 3 Binance Deposit Alerts Covering $239M - NewsBTC",
@@ -53834,7 +53698,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "82822ca26b7eb8ff": {
    "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year - The Globe and Mail",
@@ -54005,7 +53869,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a4101fed7f902df8": {
    "title": "Litecoin (LTC) Price Prediction: $39.62 price sits below key moving averages as Binance order flow turns mixed - blockchain.news",
@@ -54800,6 +54664,191 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca2e518cfa1797df": {
+   "title": "Vietnam Signs Oversight Pact for Its Crypto Market Pilot",
+   "link": "https://thedefiant.io/converge/regulation/vietnam-signs-oversight-pact-for-its-crypto-market-pilot",
+   "summary": "Vietnam’s deputy finance minister expects licensed trading and custody to begin in early 2027. SCEX, the first licensed exchange, plans to start services Jan. 5.",
+   "published": 1798620016,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798620064,
+   "id": "ca2e518cfa1797df",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "051e6791c50683e4": {
+   "title": "AI Prompts Can Leak From Confidential VMs, Researchers Say",
+   "link": "https://thedefiant.io/frontier/ai/ai-prompts-can-leak-from-confidential-vms-researchers-say",
+   "summary": "Trail of Bits researchers say they extended earlier findings to unmodified vLLM in a test that gave the cloud host control over the virtual machine manager and an active role in the setup.",
+   "published": 1798619977,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798620064,
+   "id": "051e6791c50683e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "085284e2fdaafc68": {
+   "title": "On the Chain: Bitcoin struggles to hold US$48,000 as crypto market sentiment sinks into extreme fear - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmhTbXAweFhvNnVfU3BvS2p0TmhIVmItdC1UOUJpQjEtdUVaVy0xaVFVMFQyQWJuN2tLZU1VcDg1YjF2UEd6OGUwaVJtZmdyNlJ4WERtaDFtVnFrcmxUc0tVczN5QjFBNWFhdkZBOU5YTlcwRTlYT0hDNTZwOElqcDNCeTE4bXc?oc=5",
+   "summary": "On the Chain: Bitcoin struggles to hold US$48,000 as crypto market sentiment sinks into extreme fear Yahoo Finance Australia",
+   "published": 1798601400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798620064,
+   "id": "085284e2fdaafc68",
+   "score": -0.905,
+   "words": [
+    "fear",
+    "sinks"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34d853d659f32c48": {
+   "title": "Even the Biggest Bitcoin Buyer Is Sitting This One Out - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRU95VUpNeEdtOTNvYlZPaHZjQy0xTzAyVTAyX2tKWWVJWVN4T0J5UGJLcUlqZGFuRms0YmVCN1VjQ3hkX2pBWlVYdS1CZWRZeE5UVmRtUENTeGVLc0VuUXZWOXZ2bXRkRDREanJtRmdibDBRd3VxRHp5QjhXbFZucVpYa25pdjR4bzdEdi1OUV91V1lrbGRaYXpmYUJXY1RqazJoWDJ3OFNZMHc?oc=5",
+   "summary": "Even the Biggest Bitcoin Buyer Is Sitting This One Out www.marketscreener.com",
+   "published": 1798619708,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798620064,
+   "id": "34d853d659f32c48",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "49d86a101332f382": {
+   "title": "Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DdEh3ZGJtVTA1dzh2UndoZTN4eWJzeFI2bzBlU1hhOFR4bzdVZ0g1U2NOZmZvSWRGZURHckN4N2dIUXpMTVBMRENxb3JOOXR5aHFuTDhSY01yX1R1UmVma3Z1UWRJOUhUSEFsa1M5OA?oc=5",
+   "summary": "Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern? BeInCrypto",
+   "published": 1798568932,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798620064,
+   "id": "49d86a101332f382",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab7732d852a5903d": {
+   "title": "Naira Rises 0.47% to N1,390 Per Dollar in Post-Christmas Trading | - Business Post Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVkR1MDNBaUdfenRzUUp3N3RsbEJNMVlRb3UwZ1RUUU5NSlM0T1cySnUtbTIyLS1UWVR0OU8wOVlqXzVjYVhWUXhPUkVnSkJ3N2NMVFp1Z3FtdkZtZUhPRU85VHRlYW9RMUtUcDFCejJFUFQycllUSDJ1VEdDVm15SjZVOVVpY1c0WERNMW9PWEFYNTFBQVBRNWJsZw?oc=5",
+   "summary": "Naira Rises 0.47% to N1,390 Per Dollar in Post-Christmas Trading | Business Post Nigeria",
+   "published": 1798619867,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798620064,
+   "id": "ab7732d852a5903d",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ddca0deccb25dff": {
+   "title": "1 PIEVERSE to LTC - Pieverse Token to Litecoin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RSUc1MmNXcnFReVFVUGlLXzk3YmE5VmdfbzBEMWFoUDI4eWtlZHRlYkpIZmZMVTZFRUpTN0VTMW5DVXNwclR3TUVVZS1Hem1FcmhCZ3VhWS16X1c3V0hhVg?oc=5",
+   "summary": "1 PIEVERSE to LTC - Pieverse Token to Litecoin Live Exchange Rate Bleap",
+   "published": 1798600125,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798620064,
+   "id": "9ddca0deccb25dff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d68683287c2e9d61": {
+   "title": "CASE STUDY | A $5 Billion Investigation Reveals How Money Moves Through Indian Crypto Exchanges - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTZKWnVKODNDaVFHQXRsOHJOYV9WVk40XzN3dzFTSHBGNllkdVJFd1pHZGY3cl94UUxoTy1yazMyMm5kbGdXXzFTQ2dRQXBBalhhNUkwMW5meTBjYnRwVjhrODduU3dvSWV6WHpFZXJhSEgxdV81UVZXZlRCWVctQnJINA?oc=5",
+   "summary": "CASE STUDY | A $5 Billion Investigation Reveals How Money Moves Through Indian Crypto Exchanges BitKE",
+   "published": 1798617600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798620064,
+   "id": "d68683287c2e9d61",
+   "score": -0.635,
+   "words": [
+    "investigation"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "694e4c8ccccef307": {
+   "title": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZm15WmlRcmt2WGxRczlOSzFIMEV5VkZIOU9ONzNPVlV2Y01WbHVhZTdSa3RORTE5MGFaRVpPaWR1ZjZSeW9iUUk3MDdsYUJDRHh4WTBUUFVtS1NsMm5vcTNqMmxwVVlWZjk2eGxGTmprdHFQVHA1VUxTamd6UVIwWktKYUJld05hZlJadWdPS2UxRnhxeWZpbTJGNHd5bVk?oc=5",
+   "summary": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold Yahoo Finance",
+   "published": 1798615200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798620064,
+   "id": "694e4c8ccccef307",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cbadeaaae90f9372": {
+   "title": "Can Nvidia Stock Double by 2027? Main Street Research Says It's Still the Top AI Chip Pick, With Broadcom as the Ideal Complement - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nc1I2S2FfcFp2bVRuelMtdVltYzQtdDlMbG84Q1l5N043LTkyaFoxem80VGZRMlFMR192aVVtRDdUUE01Z2NsUFN6XzcxajJwYzB1aXpYLXdoY0NOcVNPcjh5d3ZDMkVIcVFPeEtXRzFabFFvUHc?oc=5",
+   "summary": "Can Nvidia Stock Double by 2027? Main Street Research Says It's Still the Top AI Chip Pick, With Broadcom as the Ideal Complement BigGo Finance",
+   "published": 1798619100,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798620064,
+   "id": "cbadeaaae90f9372",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
