@@ -215,6 +215,22 @@
    "direction": "long",
    "ts": 1798641675,
    "trade_id": 138
+  },
+  {
+   "key": "bitcoin s 30 minute rally beat every two hour net move after fed minutes this year",
+   "title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year - CryptoSlate",
+   "coin": "BTC",
+   "direction": "long",
+   "ts": 1798647687,
+   "trade_id": 139
+  },
+  {
+   "key": "chainlink price 7 54 pivot tests a bearish daily trend",
+   "title": "Chainlink Price: $7.54 Pivot Tests a Bearish Daily Trend - The Cryptonomist",
+   "coin": "DOGE",
+   "direction": "short",
+   "ts": 1798647687,
+   "trade_id": 140
   }
  ],
  "moje": []
