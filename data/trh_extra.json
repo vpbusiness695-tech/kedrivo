@@ -53,7 +53,7 @@
   "LTC-USDT-SWAP": 1.0
  },
  "ctval_fetched": 1798460490,
- "liq_last_ms": 1798639225854,
+ "liq_last_ms": 1798639755062,
  "liq_buckets": {
   "1798470000": {
    "usd": 2835927,
@@ -291,9 +291,9 @@
    "short": 1296
   },
   "1798639200": {
-   "usd": 8689,
+   "usd": 12071,
    "long": 0,
-   "short": 8689
+   "short": 12071
   }
  },
  "funding": {
