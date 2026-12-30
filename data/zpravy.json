@@ -1,25 +1,5 @@
 {
  "articles": {
-  "44a670c6916cf5ea": {
-   "title": "South Korea’s Kyobo Life completes stablecoin insurance payout tests on Solana, Ethereum - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUzJxSFZZRVVabHBMYmp3NnRIdDF3QjM5NnJLZTE0MWRRTGV6eU5Ua0phTTJGYjNEa3QtY1laZXlmX1M5QlRFVW9BcnhMUFktdDEzSmFlcXRpSk5FR2ladG93emxCdEh2bHNYRThYb1M0elNaUVJJZXp6RzdjTDBEdmRn?oc=5",
-   "summary": "South Korea’s Kyobo Life completes stablecoin insurance payout tests on Solana, Ethereum Crypto News",
-   "published": 1798442760,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798442931,
-   "id": "44a670c6916cf5ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "e820d8816637134d": {
    "title": "Elliott Wave Analyst Sees Bitcoin's Rebound Stretching to $53,088 Before Next Leg Lower - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGRUk4OVBpdmJmeWExTVY0RTBEOVp4SERURXJhdUpRWXNCLTNGVk1RR3VhRGc3S2tKRTRBRzRBZkw0M2wzSWpDbTU3UEJPZnFSb3NsM2lSN3RYblVYMzFHZmo4ME5HTFlvOUhzdVhVc3F5QTZXVEE?oc=5",
@@ -36,25 +16,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "60c6bea1abcf1a18": {
-   "title": "Avalanche (AVAX) Price Prediction: $5.54 tests lower-band support as futures turn cautious - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3I1b3hhVVY0cnhaQUNLS0NYRHdSQi1QRU5VRVNSMFBJYThjSFM5WVdqTy1hcU9TQlJPUVgwZEgtTnpRcWJuOUhOc2lyZFZpOUZRdG1jUVYzNVhwbFh2b2JvWWwteG15RHZDTHg4MW90Y1FXbkh2enBlQTBBMEp6QW15QW5XOVlhODR6dFhzdGkxODhaNVE?oc=5",
-   "summary": "Avalanche (AVAX) Price Prediction: $5.54 tests lower-band support as futures turn cautious Blockchain News",
-   "published": 1798442700,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798443670,
-   "id": "60c6bea1abcf1a18",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -98,61 +59,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "879f9a9295ef2501": {
-   "title": "Gold falls 1% as Fed rate-hike bets and firm dollar weigh - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ3BkYmEwUWFHbkl2aVlzaDQwc1NTQl9BUGU3RUNrUDlWc2V1dHo5TFFYazdtLVI2bVluZ045V0J2Y1FTMHVzd0Y5c1o2VXRnMno2N2xJSVRuOGFhcGd2QUZkbU1NV1VadjFIcjFmeUEzbjBYYnpLTkhiQ0ducklvZHBRNlRFallxd0QweGE4SmE5WjEwVEVR?oc=5",
-   "summary": "Gold falls 1% as Fed rate-hike bets and firm dollar weigh Traders Union",
-   "published": 1798442802,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798443670,
-   "id": "879f9a9295ef2501",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4b0979e4efde0832": {
-   "title": "Pound to Dollar Week Ahead Forecast: Fed Minutes Pose Downside Risk - CurrencyNews.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSnMtSFM0UFh4MFBEUXl4SlJRUjR4VEg2bF8wTW5mUE5HNmYtSFk0U2JpV1pwS1ZVcFFEQWhxWEMxdFg4VkRpYnNqVEdJUUR4eGthbl9WS3ZPeE81a1JXUUVKM3BVZ01SSmx1eUdGT0lIaXR5Y0tmdVlTLV82Um13eDYwWU8xbFZlWGpQZGlzZDU3Vll6S1o5dDRycFNua1pRVVRoSzI1N05kcmstWEV5Z0N3dVc0QW9WRmlCYldVX2xBRVBX?oc=5",
-   "summary": "Pound to Dollar Week Ahead Forecast: Fed Minutes Pose Downside Risk CurrencyNews.co.uk",
-   "published": 1798443004,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798443670,
-   "id": "4b0979e4efde0832",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "001a134ec0cc5511": {
-   "title": "Trump presses Fed for lower rates as U.S. interest costs top $1 trillion - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNjJfdHBOcTdDR0FDWlNLN0piUzhrcE1ISGkwREVfSGtoeG5yTzZYSHJCSkVMa3pwdFh5MzB2Q2ZUZkR6SjFOMG43T2JtUWVoczhmdC1ndDhLVlIyblZwLVJQREIyWjJBQzA0ZE02SzhlVGFVYm9qQjExWXVSSHo1ck9BbHA0TGJlWjF4Tmh3SzBOckpjQ05NbGJ1U0JGalFmRWc?oc=5",
-   "summary": "Trump presses Fed for lower rates as U.S. interest costs top $1 trillion Traders Union",
-   "published": 1798442735,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798443670,
-   "id": "001a134ec0cc5511",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -563,25 +469,6 @@
    "big": false,
    "cluster_size": 33
   },
-  "85eced8e5dcc9bcd": {
-   "title": "Polkadot (DOT) Price Prediction: $0.50 support is being tested as trend and flow stay weak - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXFscjROSHlRX1VDQkkybUw1LXAweXRfNG9TLUdTODNKbExZMDVscEVwSExSd1RGVzdwbWRXTWZyR0Ntd1FrMWVsNmxBSmZna2xvYWF6SWQxb0dwdmxIN005SlduNkpRbGNmaW1OMVI2Znh6dHlfc19iVlA4S3diMWZSR2xKcVJXdFh1YVpwMEpLakk?oc=5",
-   "summary": "Polkadot (DOT) Price Prediction: $0.50 support is being tested as trend and flow stay weak Blockchain News",
-   "published": 1798442820,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798445473,
-   "id": "85eced8e5dcc9bcd",
-   "score": -0.422,
-   "words": [
-    "weak"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b5c314db82758da4": {
    "title": "India Quantum Readiness: RBI's 3 Dates for Banks - shattered.io",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV3djX3FGblVjN0hONDNuZl9faDVmcEt5NnNGelo5cUUtWlMwZEJrWTJTMEJZVjVSbFBhMUZzUDlYOWZkZ0JUR3Z4aXdadXVmaVhXMzdYUm1pWjRja293M3pOaW1rQ0s1ZWZzMDROMlI1ZGFIbGN3Yjg1VlNwVTNiTUdZQ3VhNURZVnpoT001YkxEdThm?oc=5",
@@ -613,23 +500,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "78d36c8a9b607768": {
-   "title": "Korea’s Financial Intelligence Unit Moves to Block 9 Illegal Virtual Asset Sites - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUHY1TGlVUXJGcmtKWGFlejZ5c0h4RmQ1TVdmd0VfVjQ5b1lBWXdEclV0Ynhva0ZOcjg2emprT0tGN1RHbXhVSGdjdXg5M3A5eUlpQ3JXbVVNZ3BBUWtZcmF6akxKS1IyNjBXT1RMUXlTZ01nVm5ZTXpOU1FKVzB1MmE1UW0xTnJDZVU3Qmpyc3l2QTdYQkJEd3ZPV1BSOHpLS24xei1yRQ?oc=5",
-   "summary": "Korea’s Financial Intelligence Unit Moves to Block 9 Illegal Virtual Asset Sites Coinfomania",
-   "published": 1798442536,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798445473,
-   "id": "78d36c8a9b607768",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1685,25 +1555,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "9b1fce153df55c92": {
-   "title": "Nvidia Stock News: Singapore Brings First Charges Against Megaspeed - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNblpNLUNMVnVMM2lxc2N4eVppV1B0RV80Uk54YUVCSFJoTHVDc0lCMVBKSkVUY0VuaHoyLVZkS0RnNHhUaUdYQmhzbXZXZWczemR2UmRISzg1NGVSbVc0UnpLd0U3Wnc0QzFIYWMtNFZLZi15LXBRaWhWa2pLQ1pVZFZLd0J0T243bTdyWFo3V1lxZGFGeWJ6cWVfMGNWTUx3RC01M0lXSk1oQdIBrwFBVV95cUxNdG5tRjFDZzBJY2ZCaTBuekhHZXk5azkxaGhFczZLZnpCM3VOR3NsOGVVQURzbHV4Q1ZZUkVBVG9FMEstWW5HYW5hUWY2TXptamJFbW1nVVlqTV96MlljcHZBbTduTUdBcG83WTVram85aDZ1ZzZBU1FvR1Eyam1IT0dnX1M5T0VLWllfV3h2c3YyX010SjJib2ZlQTFrSllOc2NiYUlzX0xrU0szSUVR?oc=5",
-   "summary": "Nvidia Stock News: Singapore Brings First Charges Against Megaspeed Coinpedia",
-   "published": 1798442657,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798449677,
-   "id": "9b1fce153df55c92",
-   "score": -0.716,
-   "words": [
-    "charges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
    "cluster_size": 1
   },
   "10a7650b5cabb8d4": {
@@ -23553,23 +23404,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7b9dd176b94eb645": {
-   "title": "OKX AI-Native 2027: CEO Says AI Replaced 99% of Manual Coding - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1ExSzM5Xy15QnQwUkVfR0VHRkh3dEI3bVdIQUpUcXVJcS03YkVNZGVDR1NwcEFsdW56RUxPQlE4Z1YzRjlUNzRzM1ZyREQyWjNQNlZRaDljcVdRTFRzUUhhLXRobTlBd0ZlN3lYRTVpVURwSFF0NnRuZUJ1REdtSVdCRFI1ZWlZ?oc=5",
-   "summary": "OKX AI-Native 2027: CEO Says AI Replaced 99% of Manual Coding CoinGabbar",
-   "published": 1798443060,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798520521,
-   "id": "7b9dd176b94eb645",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "091fc22eb29a3e33": {
    "title": "Unlicensed Crypto Platforms Face Fines as Vietnam Reportedly Grants First Licence - Regulation Asia",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdm5RaHNvTk02VVY0MkRBSnI0SzZtVmN4R2tEZEE2Wm9aYnRUbWxJR1doWmlzWV9SNTVZVzNCdnY4ZGMyM0Z1TldKUTI4dlNURFBpUGJ3bnFTSUdYWTVER1VVdzFoOVdoSkpjSWVpNGpiWFAtZ0hmenRHRXlDY1FiTzhYVnJ0VjM1TWNBV3NnaWRMRnE4a3F2Y0dKX1BsbXY5dzlRcVhCc0gzN2o5cHNuXzBKVGtCNXNNQ0JaYjVIeXdUUQ?oc=5",
@@ -23770,25 +23604,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "82ace3b7c0be2bf6": {
-   "title": "How Bitcoin Mining Difficulty Works and Why It Matters - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjd2NU80ZHNYcmFXaE5OY3htOTM3dTdrYkFVUmZNMkx6eERsZUdLT0IyZTQ3encwQXNSWDB3SGZrZjNfWnNtZkhUSU1nMFVHbHJ2b1BCWG5UZmh5LUhoWlRvYlBBSDY0RVVmTGNiVWFkSkFpcDdabG9BZnhHenNPN2VHYnMwa0xMOC1Caw?oc=5",
-   "summary": "How Bitcoin Mining Difficulty Works and Why It Matters CoinGabbar",
-   "published": 1798442640,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798521664,
-   "id": "82ace3b7c0be2bf6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -25773,7 +25588,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "991296b5bb897b09": {
    "title": "Gold Drops 1% as Fed Rate-hike Bets, Firm Dollar Weigh - ASHARQ AL-AWSAT English",
@@ -26009,7 +25824,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "d47abac76095af93": {
    "title": "As NVIDIA pulls back 40%, Jensen Huang has donated shares three times this year! Despite the shadow of congressional investigations, Wall Street still bets on a big rally in 2027. - 富途牛牛",
@@ -26159,7 +25974,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f58591df8bb6c0b6": {
    "title": "Silver Price Forecast: XAG/USD regains ground below $42 despite hawkish Fed narrative - FXStreet",
@@ -26369,7 +26184,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "29daa558654e99b3": {
    "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
@@ -33806,7 +33621,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "1d0b86ceb8d9d0b9": {
    "title": "Ethereum to pause automatic attester slashings on January 7, 2027 - Crypto Briefing",
@@ -37904,7 +37719,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7ab04eee68012316": {
    "title": "Solana price on 29 Dec at 3:20 am ET Prediction & Odds - Solana - OG Prediction Markets",
@@ -49640,7 +49455,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "81d4865ff9422165": {
    "title": "Euro edges higher despite ECB pause signals, Fed hike bets - FXStreet",
@@ -49760,7 +49575,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9fbd5ba9c94e304f": {
    "title": "XRP price at Dec 29, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -51758,7 +51573,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f19e5b5d0933836e": {
    "title": "1 PAXG to ADA - PAX Gold to Cardano Live Exchange Rate - Bleap",
@@ -55131,6 +54946,133 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3db405a8fb1bd0d": {
+   "title": "The Colony Price, COLONY Price, Live Charts, and Marketcap - Coinbase France - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZV3huZzJUUDk2MlNKbUJCUWthNlZyOHN2MVdvTWh3WUk2ZF9oYlNyd3NlN2hpRmxzSUpHelk1RXptcHBsVDMzUE5UTEV0cVVyQm1kZ3VkcmtfWlVfOWhrR2dxY0FzbUlMUGplazhMM1M?oc=5",
+   "summary": "The Colony Price, COLONY Price, Live Charts, and Marketcap - Coinbase France Coinbase",
+   "published": 1798598300,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798615882,
+   "id": "c3db405a8fb1bd0d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ff5f6990fde9bd48": {
+   "title": "21Shares to Close Nine US Crypto ETFs in January: 5 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzMwc0VPRFRaamRsQWhLNmhqMjdmOUtsckJIbzJlMlJkeExoZ0U0bVNXNVpoTmtmQzh2U0JGclJ6QjJaWGNOaDd1X0pVV3AtbFpDRjBBbWVyZDRtdWhkZFF1bXhfV3hGZ2ladVVQbjZVd1p3X1Zna1Z1YnhoUWRJaDNqVlU1V0xVTE1KR3JkN1IwcDRGOEY2emVwRzFtR3N1VjhlUTRvRHIwbDB4MUIzSTdJNmxpTmtHOXdnQ3g3QQ?oc=5",
+   "summary": "21Shares to Close Nine US Crypto ETFs in January: 5 outlets compared NewsCord",
+   "published": 1798590197,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798615882,
+   "id": "ff5f6990fde9bd48",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "42576caec569b5e1": {
+   "title": "1 SOL to SUI - Solana to Sui Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zTFlQbDl3NVhaVjlSZW1qZTN3T0xOUW43SGk5SkFBUEZ5VWRNUW0xYXFrU0p3bkNnX3EwaV9VbkRPTEYwSW9YM01HSGdESVk5N09vc0UtN3ZBNUljWlZkMUMtanl0VUtkVmc?oc=5",
+   "summary": "1 SOL to SUI - Solana to Sui Live Exchange Rate Bleap",
+   "published": 1798605882,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798615882,
+   "id": "42576caec569b5e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a87d5f433abce7e1": {
+   "title": "XRP Ledger Passes Major Quantum Security Test - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR0N1Qy1oUVdHcWEtYjJGODIzaUY1cFhaanVCb3h5MlVxbEpQdjJsZzJKWnA2SVNTQ29fU2NKSTRjMTlWVTEtWkExUER4WkVvTTA2MlpyQnJYSFFwNlA2UVFKOUxlaE5EcVF1cTVOWjRueE41VzBHNjRfX3hJSmZ1NG9fSXJSOGwyNXlHQmx3aXVacGpfc0VHcmlzQ2psaUpvY0VSRlV3?oc=5",
+   "summary": "XRP Ledger Passes Major Quantum Security Test TradingView",
+   "published": 1798609740,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798615882,
+   "id": "a87d5f433abce7e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "582e63169f42b88f": {
+   "title": "Applovin Corp Tokenized bStocks Price Today | Live APPB Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EUVpOYUkzODZTcEpiTEtNZFptVGgweldXdGdIOHRWRXJjVVpobG9LYk5IbDlNWjVVSnRKRkw2ektseUdSTDY5bFhkalFEVXh2akhIV0R0UG9YQnh6XzdYQmxHOEYzaVBQLWxhbnZJaHZxdXh1SGc?oc=5",
+   "summary": "Applovin Corp Tokenized bStocks Price Today | Live APPB Price, Chart & Market Data Binance",
+   "published": 1798588215,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798615882,
+   "id": "582e63169f42b88f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fc0d957cdfb3bbe6": {
+   "title": "Zcash Faces Critical Proposal to Freeze Assets in the Sapling Pool - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51S0hZNFpnbGJNTlVId3FqSk96UWxUVE1sVlZVUlpQRlhyRmQ4ck50WkowMkRMN2sxT2ZDcHBScjNIbDFYeTRuZWFXZkxsdFZkRFZOYm9ONV92WjdTQ2hYN1JkamhTZ1VNWXBFSFUxbG1JLVpfMjVr?oc=5",
+   "summary": "Zcash Faces Critical Proposal to Freeze Assets in the Sapling Pool Kriptofoni",
+   "published": 1798603650,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798615882,
+   "id": "fc0d957cdfb3bbe6",
+   "score": -0.716,
+   "words": [
+    "freeze"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4d05d4bbc20bbd7b": {
+   "title": "Chainlink (LINK) Price Prediction: Support holds the focus as trend stays below key averages - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdW02bzBXMFVUcU9pLWZJaVBXYko0NnY4RzRmUVFMVUVqUFhROFZuOU9zNnhWYkE2ZUlXM0xWbnNWV0dLVEZBN2ZCcVo4SENUNE9TX2NqeVoxYUw2RHhURGRKV2JzeDg3cENmNllqc0w4UzZELXJIdFBjTUNGV2hZU2NVMDIwdG5STGpOUUNCd1p1YVBKZGdn?oc=5",
+   "summary": "Chainlink (LINK) Price Prediction: Support holds the focus as trend stays below key averages Blockchain News",
+   "published": 1798614960,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798615882,
+   "id": "4d05d4bbc20bbd7b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
