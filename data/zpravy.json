@@ -57,25 +57,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8f795b993ce47965": {
-   "title": "'No signal is a signal too' - Before you buy Bitcoin above $50K, know which game you’re playing - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTV5Ym12TkdVYVpMNVYxQ0NZdDk5eUg3RW9XaktSYTZ3bTdoSUZsaEw5RVNKcDJPQ1lYOTJEUlhRalJVVVJ6TDJsNXI5anNfYUp2X0xFNjQxVDJGTE40Yk9fZDRmSzAzNzc2dHFZU1A0R2VvWW85dlZ2VzY2MEt6MlNiSzZNR2NvcjVqT1IyZ2VKT0lPajlKRExRdDVEdC1XdEJzbWo2ZGdVN3dRS0p2NQ?oc=5",
-   "summary": "'No signal is a signal too' - Before you buy Bitcoin above $50K, know which game you’re playing AMBCrypto",
-   "published": 1798419658,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798420871,
-   "id": "8f795b993ce47965",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "297fdc05f3c2313c": {
    "title": "MATCH Act Spurs Chip Sell-Off and Nvidia Downgrade - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW1zMlRVdXhZQmpWQmQ2cEdGRHBvMVFldDlUTWJ2dHlXSHRWUlN5ZmNjdUZKbzdkNkNkU2VlSVR5cElNWkdSZkcxaFJSeFlWMnBNanBlTUhtRFd1Rmx5aEdOc2FNSlNKRWhvanlEajh2UWtQNmtqczd2aEstRGFTT0VKbDVrd05kb0F5dDFtRlg?oc=5",
@@ -91,40 +72,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "066e5980a5668830": {
-   "title": "Trump calls Fed the 'biggest' US enemy over China or Russia - ABS-CBN",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSXAzSm11ZmNwRXNKX2Qta3dPLWZvYTlpWHU1SEFlMGJrZUZ4Zk8yY2NQV3FMWllPd3lmYWcyZ1hnMFI0VGhPQTNLN202OEp3aExRX3hMQm82Q0QxWFhQRFVKUGlaOE5IRjh5bVlCcnR2blI0THVGNk85UmxNQTZwS1NrRFpGdEl1YUpFWUloa3MtaFRxYWpyZ1BpQWpYaTE3bGtwVXhGcU9wNkk0Y0MwMUJn?oc=5",
-   "summary": "Trump calls Fed the 'biggest' US enemy over China or Russia ABS-CBN",
-   "published": 1798419360,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798420871,
-   "id": "066e5980a5668830",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "f64e997db385cf40": {
-   "title": "Trump: Fed Is America's 'Most Dangerous Enemy' - Newsmax",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRU1ubWcyc081Tzc1VTBUdVVwbFM2RGhjOXlnQ2VKcmcwb3I1dEtXQ0Y1Y1ZYd3hlZFExMUJYWW83eHdtQ1ZkWUFUX0xreGpQUWN6SXJjbFlVNml2THlkRk0zZTBxZU9tZGl2a0dGUzR6X2R3b1ViMF83N0dLTXBQVDdMajNBYlRHc3RGa1lZOA?oc=5",
-   "summary": "Trump: Fed Is America's 'Most Dangerous Enemy' Newsmax",
-   "published": 1798419323,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798420871,
-   "id": "f64e997db385cf40",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -459,47 +406,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1134f389db457957": {
-   "title": "Solana vs Sui | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13UmxCcVhvTWJrWERZaEF5ZWI3ak1TSGFCVnBXT1F2V0Fpd2tUaHR1SnNiS00tbkt5M1hMa1RHV2pISGt4MVYtN19iOGlqXzBpSHhRTjlsRExiX0gt?oc=5",
-   "summary": "Solana vs Sui | Blockworks Intel Blockworks",
-   "published": 1798419129,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798424474,
-   "id": "1134f389db457957",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e755800387545922": {
-   "title": "Why Is XRP Down 46% This Quarter? Its Worst Q4 on Record - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yNWlTelFPNHQ1aDYtNEpIM3pDZ2tKVzg4bHVsX2tiZzkyMldEdFpjd2w0dkZGZkw3dEVj?oc=5",
-   "summary": "Why Is XRP Down 46% This Quarter? Its Worst Q4 on Record Howl.link",
-   "published": 1798419300,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798424474,
-   "id": "e755800387545922",
-   "score": 0.221,
-   "words": [
-    "down",
-    "record"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -3003,25 +2909,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "df1b9a07d0e56dab": {
-   "title": "Ethereum STRATO Price Today: Live STRATO to USD Price Chart & Market Data - MEXC",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pYXotZnRPbHVJUFV3Z01uU3dLWEtvWjZwWmhCU3E0UnJvbnhiQ28xcnFaOUw5WkNfUjduN19PS0N4Yjg5Qy1vY0pqaGdfMGt1d0NmMg?oc=5",
-   "summary": "Ethereum STRATO Price Today: Live STRATO to USD Price Chart & Market Data MEXC",
-   "published": 1798419600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798435887,
-   "id": "df1b9a07d0e56dab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "3278547e275017a7": {
    "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers - TradingView",
    "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQWEJ2bkM1TUNDNHhlNHJva0dCVDhKS1I2RXZ4SlBkd2RnTWtNOE9sYlA1ZVYyZ0ZqS0xZMF9NWnJUY0JuNV94MUVZeTg5cjRrM3RGTHc5NHBsTlZIWm9FRnAwWmZSa2pjUlhlTTRpWk1zZUgyQzZsQzVGNXhjejFNelZOUmt2VFUza1F4bmhCOU43ME9QbXVkd0JVcm9qLXFsYThoVFJ0dmZFbVBkSFdiWFpJb3U4T1haTWo5cVNPb0ZlbUlDcUNlLVlMMi0yVl9WZmlWLXVna2xNQmJud0RtS3JtLUcydmhPU3RoS3UtbzNXR3lsckhZMmRyRnVSNTF5N29ibThhTFZ2OGxSajczc1FNb2xfWDVLZDdGd19ILTFucHhuZ3VfRTlWUHZsdw?oc=5",
@@ -3637,23 +3524,6 @@
    "big": false,
    "cluster_size": 36
   },
-  "b1ffde5c31029198": {
-   "title": "El Salvador Plans to End $1 Million Crypto Citizenship Program by the End of December 2026 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONTFUbURUUHlST3F5TFducU9oOFJfbTlzRmI1WERfNUljWnQ0VTRkZ1hqLUZnX2h5andsdldCWHlXZ1JCMXZBQUp6M1BRLUE0SEx4LVoyaW1BZjNBQXYwZ0dzaDZENXdQXzV5MmpGUXVBNVBybElKUDZJbHo5RE0zV3VrdlpCN1ViM05iMm1ydzRVd19NeXR4YjNSaUdGMzllVkRFbl9qZEJrdGhTaDNGVnB6cmQteVZPYXBOU3lMWmNYeEpXU0Q1cmtpWU00QTNuamVOVU9WeHc0OS1hNTlzQ2pxUXRsQ2M?oc=5",
-   "summary": "El Salvador Plans to End $1 Million Crypto Citizenship Program by the End of December 2026 TradingView",
-   "published": 1798419120,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798438271,
-   "id": "b1ffde5c31029198",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "43bbeff1a0fced77": {
    "title": "Health Insurance Claim Denial Statistics 2027: Who Denies Claims, Why, and How Often Appeals Win - CoinLaw",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QLV9rMThuNlR3MzZLWUdmTkRRQzVaNUQ4TnpyN0FaTDFIV0x4Nk5FM2pENEdzQTBjcWF6d2NpTnVTeFRNVHVDc04xM1NyaHBlb1hzMVR3T1ZDOUR1WmRzNGNzZnFWRGZWX3EtNw?oc=5",
@@ -3785,28 +3655,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "eb6f321c90c7a2e8": {
-   "title": "BlackRock's Bitcoin ETF Short Interest Hits Record, Rises 55% in Two Weeks - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPanRWR3lOR1NRMTgycEFmak5vYjdLQm0xUVhucW1ZR3pXcUFLcWxKaHpqZWJjaWUtaDlOM000TEw2dmUzdjhyZGZmQTUwdlFoR2duV3ZnU1JRb0lJcm1ua1NHbHNob1ktNFNxQ085dWVoVFlhRVpUTzh3RVVXSi1zRzVfblE3cGxsVnNHcXoyTWE0LVBLSXNDVS0yOEdrdWVpb19JaTR6OW9INXBaNC1vWVE4ZTFWVUhUNEVleFBHWm9EZ1BLUWFnUXQySzNKbUt5?oc=5",
-   "summary": "BlackRock's Bitcoin ETF Short Interest Hits Record, Rises 55% in Two Weeks TradingView",
-   "published": 1798419600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798438869,
-   "id": "eb6f321c90c7a2e8",
-   "score": 0.751,
-   "words": [
-    "record",
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "1314f53e2755ca1f": {
@@ -35026,7 +34874,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "882bddbe0d892c8c": {
    "title": "KIMCHI Meme Coin Rug Pull: Is It EtherFather’s Second Trial? - CoinGabbar",
@@ -56399,6 +56247,82 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "0cd9231e7039a207": {
+   "title": "Ethereum ETH (ETH-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UZDZUSDYzYVZoODV3ejRGUzY4M3V0cFNoS2xjZWpJeHY5c282clJ5dU85T0p4T2lFRnVZQU9IRTlDTG9XLWNJSzVGU2R1ZHVCczI1WHd3?oc=5",
+   "summary": "Ethereum ETH (ETH-CAD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1798548587,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798592501,
+   "id": "0cd9231e7039a207",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "656cc252cf65ef3e": {
+   "title": "1 CRO to XRP - Cronos to Ripple Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxNVlycWFJaDBhWDl1ZnlVczhZOWR6b1NwdThLcjdVYXJUdkk3OEtCLVV4dWJKLWRIb0JKdWtoNGNmSVVkbFprUkFOM3R3TzhIOEFqTTJaeUdjNG5oSlVxTGhZTzdJdGc?oc=5",
+   "summary": "1 CRO to XRP - Cronos to Ripple Live Exchange Rate Bleap",
+   "published": 1798577345,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798592501,
+   "id": "656cc252cf65ef3e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "81d4865ff9422165": {
+   "title": "Euro edges higher despite ECB pause signals, Fed hike bets - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNHQ0ZjJiTlV6dmpyR2lZUkh4cDY2NHBaNi16XzBuaC1yU3pHeDZIYTZoQVpPZzF2MkZ1UHVLUkNlOU0yamJpdmFlLWRqcUROWkJjTTFQZTdkR3hYemVWZDUtM1BNcXJIeTFJc3lBQmVkY1VMUHVadFRLSTNTUV9IQkp5RENEVm41RnRQUExJSjVSc0FXSkdsTnpfakh6Z3BRUUE?oc=5",
+   "summary": "Euro edges higher despite ECB pause signals, Fed hike bets FXStreet",
+   "published": 1798592348,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798592501,
+   "id": "81d4865ff9422165",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c1d91a253e70a933": {
+   "title": "Gold falls 1.5% on Dec 29 as dollar firms before Fed minutes - Nation Thailand",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IZXd0d2JYQjBYRmFhVXlaQnBFVjJlTF8tcnFJdjBBN0kyS3BOYnRabHdUQ2ZvTUJacTNtck9wc1dsbTdNbkVJb1pQcUZmb0g4cFpvN0dMcmxNQVZKMVNHeEl0dlg5RWVzNDJCWHgzM2E0bThEREE?oc=5",
+   "summary": "Gold falls 1.5% on Dec 29 as dollar firms before Fed minutes Nation Thailand",
+   "published": 1798588560,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798592501,
+   "id": "c1d91a253e70a933",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
