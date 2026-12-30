@@ -41,25 +41,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7b96fbc1645bdfd8": {
-   "title": "U.S. M2 at $23.62T vs. Gold & Bitcoin: Measuring the Liquidity Lag - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kcExTOWlzZ3I2RlpJQmQ0WEROWDFzaXczN3FJbWJndlBzMEtDcmliekdpUEZ0b1BmSzlNMEtKOFRMMnJjd3EybFRQdDBrNks1OXhRaGZfa25oeHhMRGpRVGQzUGhMaUc5NVZMOGpnQnhvZw?oc=5",
-   "summary": "U.S. M2 at $23.62T vs. Gold & Bitcoin: Measuring the Liquidity Lag Phemex",
-   "published": 1798429248,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798429874,
-   "id": "7b96fbc1645bdfd8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b00ce885d7599d8d": {
    "title": "New MVNO called Bitcoin Mobile is coming on December 31. It's unclear which Big 3 player is involved - PhoneArena",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOU1QeUt4bGFLMlV1cDdwd1pFRFJlaXZBMGVhYmppazM3bXVReEkwTUZlQ2RaR3pHUGZTdDlKWmxIcXhMWDZReW1mWnh1eDRCblBEa1BjXzF1dzF4VlkwUnM4QjIyZkJfWVhvMEtyWV9ZVGdhR0pWYzBvSHdmcThIWGprYmdpVWhSclFDSmZERGxoZE5jOVFOUw?oc=5",
@@ -651,23 +632,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "60410e9a70f78264": {
-   "title": "Why Is Trump Calling the Fed America’s Biggest Enemy? Interest Rates Are the Fight - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSjJRS3BVUzBjLVMzOTRTR29BN3ViUWZBSk91bVZNMkFCV3pkWmcyN2RuLUhJa01mWWdEczV5dmxfekR3OXd3WUw5ZHhSSzhMRm9Qc3hBS2E4SnRNREhiWmRMdzBybDFHeUFocU1vZUJOTllKT3BMNHNwODdMZ2N0WkE5WVFqcVB3TV8tTkFuLXpUaFZER3FtRmNDMjZaNG5JZkNsVUhBcVRNUWdJd2EyZXZLWVFFdw?oc=5",
-   "summary": "Why Is Trump Calling the Fed America’s Biggest Enemy? Interest Rates Are the Fight Around Prague",
-   "published": 1798429178,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798432890,
-   "id": "60410e9a70f78264",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -37478,7 +37442,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "f335e32ebac86f8f": {
    "title": "Artemis Crypto Shutdown: Token Terminal Takes Over Services - CoinGabbar",
@@ -41002,7 +40966,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bc8257796a73a9a4": {
    "title": "Nvidia Stock Today: NVDA Holds Above $142 as Tough New AI Chip Export Law Nears and CES 2027 Approaches - International Business Times Australia",
@@ -45235,7 +45199,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "286c15856aa6704f": {
    "title": "Lite Strategy faces Nasdaq minimum price deadline - grafa.com",
@@ -45526,7 +45490,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "1298aa988f68cea4": {
    "title": "Cardano price on 29 Dec at 12:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -45545,7 +45509,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "0f6063c3c968147f": {
    "title": "Litecoin price on 29 Dec at 12:45 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -47142,7 +47106,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "ab50cf81f9a442aa": {
    "title": "Convert 0.01 ADA (Cardano) to DKK (Danish Krone) - Bybit",
@@ -47997,7 +47961,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "8d277eb68193b96a": {
    "title": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy? - Yahoo Finance",
@@ -48377,7 +48341,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "382e438f4ec8bd5c": {
    "title": "Finance panel seeks crypto taxonomy, warns against sweeping regulation - The Economic Times",
@@ -50050,7 +50014,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "82e8f9ba091089db": {
    "title": "Cardano price on 29 Dec at 10:45 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -50069,7 +50033,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "e0950087e3799851": {
    "title": "Parliamentary panel flags gaps in India's approach to crypto regulation - The Hans India",
@@ -50693,7 +50657,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c0d0623761331c35": {
    "title": "Ethereum Splits Hegotá to Speed Up Validator Key Switch - Cryptonews.net",
@@ -51087,7 +51051,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "81d150247056deb9": {
    "title": "Dogecoin Eyes $5 Breakout as Price Tests Multi-Year Accumulation Floor - CryptoRank",
@@ -51756,7 +51720,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "421333781a97f6a0": {
    "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors - GuruFocus",
@@ -53431,7 +53395,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "aef8e5d3a3d9e35e": {
    "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge - Yahoo Finance Australia",
@@ -53726,7 +53690,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "13e8e6c607ffbd71": {
    "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
@@ -54803,7 +54767,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "e350d71d98b3cf9b": {
    "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
@@ -55267,7 +55231,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "9515287e34165509": {
    "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? - Nasdaq",
@@ -55689,7 +55653,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "000353068f57b7b7": {
    "title": "Record Dollars, No Bid: Why Bitcoin Is Losing the Liquidity Trade - www.blockhead.co",
@@ -55869,7 +55833,246 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "83e2605687ae1dff": {
+   "title": "Coinbase Estimates $87.5M Loss From Its Solana Deposit Bug",
+   "link": "https://thedefiant.io/news/hacks/coinbase-estimates-87-5m-loss-from-its-solana-deposit-bug",
+   "summary": "The exchange says it patched the flaw after an attacker withdrew company funds against deposits Coinbase never received. No customer funds were affected, it said.",
+   "published": 1798601831,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798602090,
+   "id": "83e2605687ae1dff",
+   "score": -0.291,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "61a90120103b3784": {
+   "title": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak Ever — Are US Buyers Finally Coming Back? - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLWJKUXJHS004dGVsaWZqTGFlM2t4WndvWTBhUzFMYXpyN25sWm9lTWNNc3B6OUphaXNTYmZBOXl2ckhuNHJENmFNaEZfX202WURwTnBlS2hTR0dvd29fTUIyWEZTbmQxbGcwb2RKVmhYOVh6bm91X2tRZDI4Ry1QeGV5SEd1M2p5dVhxOHRUVm9pYUNaMmQ3b3RMUk9xN3RrZDY3NmpUNERLZXdKY2V2TDdBaDBMTFNzZW5OOUd2dWV4dy1nTnhOcVJtSTV1X2NYSF9SOHhXQlFaUDhNb3FVcjFFVGdCVmRfNWw2dG1vOTFXU3Z4Z0RQMlRn?oc=5",
+   "summary": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak Ever — Are US Buyers Finally Coming Back? Stocktwits",
+   "published": 1798601650,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798602090,
+   "id": "61a90120103b3784",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
+  },
+  "d079cff3da539f19": {
+   "title": "Coinbase Bitcoin Premium Index Hits 97-day Negative Streak - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11XzRMakF5UzJzR0VSaXpzd3dXUm1PMkY4U09HZERScDFYRnZhY2xvanRVdHBwMTVhNW9LaVQwVmJZSUo2T2dFWTRDTVlZTUNVTU9zSzdfUFY?oc=5",
+   "summary": "Coinbase Bitcoin Premium Index Hits 97-day Negative Streak Cryptonews.net",
+   "published": 1798601630,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798602090,
+   "id": "d079cff3da539f19",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f2054774832a923d": {
+   "title": "Why LLM Crypto Price Predictions Diverge: XRP vs. Ethereum Fact-Check - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMFZTcmpOWGFTTWNNeHNIUGpwYVp2SG9PR2xXeTU3c0E5emFQQVlXLUl2bE5vRjhLUXQ1X0ZVaW5tdVNOclJYSXJPZUxRd3ZTRk93cUR3QmFITzlUblJ0Zzk5VkFXOUJtUmgybWU3X0s1WkxjaXp2LXZLM0VwcFQxcVhn?oc=5",
+   "summary": "Why LLM Crypto Price Predictions Diverge: XRP vs. Ethereum Fact-Check Phemex",
+   "published": 1798601543,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798602090,
+   "id": "f2054774832a923d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ff8e6210bb94a1c5": {
+   "title": "Coinbase Estimates $87.5M Loss From Its Solana Deposit Bug - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUV9qMlRXUlBaeldSbEk2VU4xcWVLbnl2dUpTM294V3hHYmV3Vmc5emdZeTVleldOb3dWQjNFUUdvd2RFbncyTmpnbEpVcExqQ2xUNFN2U2c1eHo4MXkybDBpa3cyRUEzbU5OV0dEVVBORWQzTFlCMDRaYWl6VVFpTnVybktHajBFRTh0MG1uQS1iSUxB?oc=5",
+   "summary": "Coinbase Estimates $87.5M Loss From Its Solana Deposit Bug The Defiant",
+   "published": 1798551519,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798602090,
+   "id": "ff8e6210bb94a1c5",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d94ed5ae0a589f01": {
+   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd24wcXhNcm1rSlRZUE1nSXNQNVBJaF9CbVNubVk0SEpjVWRCVUlKc2cyRER1V29naXFCOWlIaHFkQUN6STFnWkQ3QzAzOTJGaUNLejAtWVFaMmhCYzYzc25BMVViUWlVY0xWU3o0VmxQRFVtd2ZIV3cwM1IzMXlHVTFDekFZYk9jSEdFR2lHZXp5Z01mOVRGMmxaa2ZoUEo2UDNySA?oc=5",
+   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
+   "published": 1798596834,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798602090,
+   "id": "d94ed5ae0a589f01",
+   "score": 0.291,
+   "words": [
+    "crash",
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "2b4dd0c806ae79e3": {
+   "title": "TDOG: 21Shares Dogecoin ETF to liquidate, last trading day Jan 28, 2027 - Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRnJXOWxmZWVuVUdHcWFNcnRvQ0FadDg4YmtpWmg4N0NaLXh3ZURjSl9BdzZzQkk3Q0lob1hrQWdEV3c0Q0VZdzNpZ0ZBQ3dYTVBxTzF6WFRQa25PYzd2aW00Si0wUnNGeFVyN1VzQm5KSnlKYXNPU0ZicEVtRWhabWxrek9EOUZuMVpnVXRqQVc5UQ?oc=5",
+   "summary": "TDOG: 21Shares Dogecoin ETF to liquidate, last trading day Jan 28, 2027 Quantisnow",
+   "published": 1798580089,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798602090,
+   "id": "2b4dd0c806ae79e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fefbd1ec015947eb": {
+   "title": "Cardano price on 29 Dec at 6:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kczJKQXEyR1IydXY3YUphU1lJODFJVUJZTndXRlhQSVF0dmpwQmlYM2hKa0NUdFZXODZTcXFiSVZLanBNdFNhT1Z5ZjZWN3dHcnQ3clBUbTlJMTl5QzRjZ0dHZzFaSzYwOTVyUHI5SW8yS1ZL?oc=5",
+   "summary": "Cardano price on 29 Dec at 6:00 pm ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1798585200,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798602090,
+   "id": "fefbd1ec015947eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "f861076a6a7ab86e": {
+   "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcF9xVVFKblMzLWVZUzVycFBYTnZpSEwtZVI4WW5ZemJWbVQxOW9MS0NwTlpKdEExZzVWRFR4ekpOcjdmM2lDald4NkNpc1dDVmljQkUwRTJpRmI3ZGVsQTl2aG9RakdVczc5ajMxQzdrbzZmTm4yNG5MN0RfSVpOSktFbG03TktoSXd6YTUyM0ZIVFR3Zy1oMGlCUTNuREdCUlVNZmQwUjZDaEU5Z0dMM0Nmbw?oc=5",
+   "summary": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin CryptoSlate",
+   "published": 1798600200,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798602090,
+   "id": "f861076a6a7ab86e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "26010f0773a74d0c": {
+   "title": "Aave Cuts LINK Deposit Cap to 6.8 Million on Ethereum Core - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqQnd1S3Rza1JTZHhfMUc3WjVud1hjelpJRmlUQ1RWajhUZXEwVllMVXJscnV2Y3pnbEFYS3o4LTk3UzhhaFUtRXNSUTBSWFdKZU9VbVRPMnZrNVU?oc=5",
+   "summary": "Aave Cuts LINK Deposit Cap to 6.8 Million on Ethereum Core TOKENPOST",
+   "published": 1798600440,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798602090,
+   "id": "26010f0773a74d0c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9baf33c73bb5f9f8": {
+   "title": "Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2FhclZfaE9fdi1tTV9WTHJia1o5YUZ4bl9yUzRtNGZweGd1VDBFODdvcjZER3NvanlnRE54NzgxU2lVZWV6N3EydnVLOGJ4WnVQYUJQOUpHQU8zaEJhUGo1RXZLZ3VLY0R0LW9RUm4xYlNCUlRQZmFpNmZOLWlnSHZoVTFyTTNTbFBiUVJn?oc=5",
+   "summary": "Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA) Seeking Alpha",
+   "published": 1798601006,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798602090,
+   "id": "9baf33c73bb5f9f8",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "76e1d91fe3e95a65": {
+   "title": "The Best AI Stock to Buy Right Now With $1,000 (Hint: It's Down More Than 40%) - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWZvWDRUOE5ON2RibmNKOGszZ0pfOEJVdHdOaW9TV2VhZDRfRFZpUDlRaV9Pek9zZzFVUkQ5cXY5UnpqaDlWVnd6aF9qZHpReEkwTnZLVnNxS3h0Vng5QXpCSllGTEF5dnIwQTdmeks1cUxUS3FPbUVuNG5yUHl6d3lvTUFkSEdmTDEwVEY2OA?oc=5",
+   "summary": "The Best AI Stock to Buy Right Now With $1,000 (Hint: It's Down More Than 40%) Yahoo Finance",
+   "published": 1798557602,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798602090,
+   "id": "76e1d91fe3e95a65",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }

@@ -3,12 +3,10 @@
   "ETH-short": {
    "coin": "ETH",
    "direction": "short",
-   "since": 1798589942,
-   "until": 1798597142,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798602090,
+   "until": 1798609290,
+   "status": null,
+   "trades": []
   },
   "BTC-short": {
    "coin": "BTC",
@@ -109,12 +107,10 @@
   "LTC-short": {
    "coin": "LTC",
    "direction": "short",
-   "since": 1798591265,
-   "until": 1798598465,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798602090,
+   "until": 1798609290,
+   "status": null,
+   "trades": []
   },
   "DOGE-long": {
    "coin": "DOGE",
