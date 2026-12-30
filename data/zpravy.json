@@ -1,22 +1,5 @@
 {
  "articles": {
-  "6d9e0bba5b61f108": {
-   "title": "Bullion braces for choppy holiday trade; focus on Fed rate outlook - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWklCaWczbkttdEY5bHNyTGVKRmM0M3o1Ti1DanJZcXFOODhNdl9fX3BldHNadk13M1oxUXZMb1NjbU45bHB4TDRzd3hmQU5hZ3dabDEybG9LdTdLbVlLc0llckg2UHptdWo4M2hfbTY1Rkh3NDlVQlkwNlhiOEZHckhqUHdfZWNDSlhZaFluMXZQOFMxMWNYcl9sc0tIYi1mYkd5akY3dmNWTEFralV3V296cWtfc3VIUTFscF9GUHQ2c0ROQWxBTDJzN3l2MTVDSWstRldR0gHbAUFVX3lxTE8tczVtY3ItX01ZT2M2X2dLUDRRMVJfMnJsc1lBQW5GTnlnaGFOMVh4OWRlMWNkQ2s4XzBmT3Rtalh0eUJ2RU1UX0xNZDR4TDdieG5QN1hJN0ZqZGZXdTQ1em80TWtUNGVqcnJrbmdSdi1TbG5vVV9Val92QjAySDZzZnJlbXNqX0dpUkJpVXMxUm14ejhCcFgweUdsMEpMYVBIcnVvQ19RdUQxaWl5SkNHUmNrWkE2Z1FkSnQ4WElSd0FwVjF3U0h1TEc5MzN6QV9CcW52MnB3X3ZkSQ?oc=5",
-   "summary": "Bullion braces for choppy holiday trade; focus on Fed rate outlook The Economic Times",
-   "published": 1798421509,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798422074,
-   "id": "6d9e0bba5b61f108",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "38781698eb3c0eb7": {
    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
    "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -75,23 +58,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "da7a18eb8f557175": {
-   "title": "Former White House AI, Digital Assets Adviser David Sacks Calls Anthropic 'Most Dangerous' Superintelligent AI Company - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6NmtHZldLSjVCQU1mQU5rTTRYUTRsczNUd2ZnN2I1a0JxZjV0RUFCYTVxWUlLRmp6X0lVc1BVbUdvNlg2dGdaby1kTUxwZ0tmWlpqNQ?oc=5",
-   "summary": "Former White House AI, Digital Assets Adviser David Sacks Calls Anthropic 'Most Dangerous' Superintelligent AI Company bloomingbit",
-   "published": 1798421964,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798423306,
-   "id": "da7a18eb8f557175",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -584,25 +550,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "dcfa984359254590": {
-   "title": "Lido exits 1,144 validators after security breach - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUjNHdmZPbVlwX3prSkFvRGZRRnpra0I0LTd2N2dXbmVaSTFicjl5NnlKQjE2VnEwRFZXUzBhM1dwOXJqQUhCTk90XzhOWWpJWG42ZkFyN19fZnFRVHJfc1VnVHE4b3ZPY2pJR182SklxSzJyRzV5UU9fbUNfNjNNaVYtYkEwdw?oc=5",
-   "summary": "Lido exits 1,144 validators after security breach grafa.com",
-   "published": 1798421884,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798426903,
-   "id": "dcfa984359254590",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3cd3f6f6df7b8c85": {
    "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - Reuters",
@@ -29904,7 +29851,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "8c278711a3361b63": {
    "title": "Ethereum (ETHUSD) Regains Its Recovery – Analysis –29-12-2026 - Economies.com",
@@ -35173,7 +35120,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "1d93cea87e327004": {
    "title": "Scam Sniffer Flags Suspected Theft at Brasil Bitcoin - The Defiant",
@@ -35992,7 +35939,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "28d2a9f5e5226e0e": {
    "title": "Buterin backs an earlier quantum-resistant switch for Ethereum’s consensus layer - PrimeXBT",
@@ -36299,7 +36246,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "602dc0261b3f54fb": {
    "title": "Metaplanet announces Japan credit card that pays rewards in Bitcoin - Cryptonews.net",
@@ -38457,7 +38404,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e0950c730006ebf9": {
    "title": "Understanding Bitcoin Prices and Blockchain Technology in Everyday Finance - The Herald-Times",
@@ -46802,7 +46749,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6b867c951f0e5817": {
    "title": "Brasil Bitcoin Crypto Exchange Suspected Of Being Hacked For $6.7M - Incrypted",
@@ -50984,7 +50931,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e92f1bf456066ac0": {
    "title": "Metaplanet to Buy Stake in Nudge, Launch Bitcoin Rewards Card - Briefs Finance",
@@ -51892,7 +51839,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "6da11765c9e0604d": {
    "title": "What Would $1,000 Invested in XRP at the Start of Every Year Be Worth Today? - 24/7 Wall St.",
@@ -53725,7 +53672,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "3e79c24851c3b701": {
    "title": "Dogecoin on Dexsport: Native DOGE, BNB Chain and Deposit Minimums - Crypto Daily",
@@ -54101,7 +54048,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "32f18df30e272da2": {
    "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - Coin Edition",
@@ -54824,7 +54771,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "d60a7d7e21e0cc07": {
    "title": "Cardano price Today at 4:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -56289,6 +56236,204 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "edde8836a0afcbe7": {
+   "title": "Kazakhstan channels locally mined Bitcoin into state crypto reserve - Qazinform",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRU5hYjFHVEpGVnprTldCRFNIZXVtdXFkdFFCbXdnNl9oX3RJOXZIZlFPaThwYmF0UExzVjJHZWpqbUFLS1NncHNKZXltbVpUbmk1NG1uWVlEVklEaDZXeExGSXJicjJ2WURLTzhBMnlwb2RlNFV6bFpEVEJLRG1sNkNDbGktc0FSR0I3VVk1dzNST3c5X2VtWFZ5NEF5cEhBdUxV0gGjAUFVX3lxTE9wNFBTZXp3YXY5VFR1SW1MUjlqVE1QTEFxVHN3ejlZd0pxNzBBR29mV3ZBX3ktcHJWMmNDMmpoRFVuZHA0YkNaeGFmV0JJZmgxSjllWlRwVDgtVnMyMkRUSFpLTUhWZmEzSXVBcTBQZDdkNUhMZkNBQ2cxak5oNkNtN1A3b3lQX21UY0dkZFQxN3Bad2Y5MW1uRUdrVTJSMkEyTms?oc=5",
+   "summary": "Kazakhstan channels locally mined Bitcoin into state crypto reserve Qazinform",
+   "published": 1798531962,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798594870,
+   "id": "edde8836a0afcbe7",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "229ae9bfcc194b84": {
+   "title": "Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1hnM3JMdGV6QnFXLTBFVFlOSjVEM0RQcDZWZnZ2VjlzbU5CWUx3MWdkcXlNblRmTmh4VlhBUmx2LW8zQ3hSUndoYzJ3MFZRSzJhTkU2Q1FhaVd5cFQ1RUh6T2pJNHBINVBVWXEteWl4T3NUSHZGekVwR24yMFplbGdSRnRSUVI0MV9ZdVJGQTM3TlFXb0JTazVSSG4?oc=5",
+   "summary": "Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended shattered.io",
+   "published": 1798594541,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798594870,
+   "id": "229ae9bfcc194b84",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "b4ca12f66f490ade": {
+   "title": "Bitcoin Price Forecast: BTC could break $51K resistance if demand stays firm - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbWZnQ1JDR243czRnaFF3NnpNTE82VTZBT2dEUWlSYkRxWEpWZWNZR0N4QnhhbWJGaVZtckJlOTdfUTNNVklTRDYtaXI2b3VTSXBpVVR3N1ZGUW4zd1Q1azZZNUk4SUp0ajI4TVRiVkkzendWX3dva0o0VWJlZE1HTF9HNmVhR2pickNzU0U1NTFWNEYwdjJfb0F5R18tblRheFZvYWEzMnFWU0dXTlhKbjhad2w2Q2FIQ2I3c3F1QkNUa3dPcXRXeVhpTng4OWhVNGhNZFowWW1rcFE?oc=5",
+   "summary": "Bitcoin Price Forecast: BTC could break $51K resistance if demand stays firm FXStreet",
+   "published": 1798592619,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798594870,
+   "id": "b4ca12f66f490ade",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1297ad414bee0c8": {
+   "title": "Bitcoin (BTC) - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNLU9YSXlVUGt1bWttNGl5emRkRHdxTG52YThZYjRQeEc5ZWswM2pUdkw1N2pMb18tbDRwOFVrNEFURUxlU1JmR3VRYU0yMFBEdExKNkMySi11Nk9TYXo3MHhhX18zWWFnZlppZXdwVGdKLXdaTFZNZUVncXM4OXIyLUt6NEpsSlk5eWxVblpEZFZBS2pyLUZOYUxZVld0UW9XcmlaeDZ1a1VHdzRmak4tN2tIMG1paWM3ZmVYN3dTbThjZFlpQWhWTGcyVDNyTGtaRXo4YnhTUnNIWUQzbzN6SDExZGhDY0Z4cVpvT2FFSFZPVUgzVTA1eVQ1U3lWZ3ZxMUhnM1dRQ1pYTGg3Z3c2YlpqRDZ0UnVncEZjajJxTzFMR0NPc3VCYktWZw?oc=5",
+   "summary": "Bitcoin (BTC) Moomoo",
+   "published": 1798591080,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798594870,
+   "id": "f1297ad414bee0c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 7
+  },
+  "19cf0871600943eb": {
+   "title": "A researcher traced 85.71 billion XRP transferr... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kbTNpWFI0Qnd5WExrM0JMSWxiRmRnV0RmcDhOWGpFeGpqUHhmM1pCR25DdWp4bTNWeHdOZmROc0NEZ2xaZ1A1Y3RuMjZwVkE5a0ExbDl1a2FPakcxUlN4b3V2NVMtVWNJZlM2elZ2VGx5TDFqN2ZVcXVscUVDQQ?oc=5",
+   "summary": "A researcher traced 85.71 billion XRP transferr... Pluang",
+   "published": 1798588614,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798594870,
+   "id": "19cf0871600943eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "af9548b0f9a36872": {
+   "title": "Dent Price Today | Live DENT Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fVFJUM2s1X3VvSHpFLXJMc0FHc1FpMWxEdEhvY2tFaHUzeW1zZUpTU0RoRnVWMGdrYXNRbGNiaFM2WTBISFpQZExUZTd6OU9WQ0E?oc=5",
+   "summary": "Dent Price Today | Live DENT Price, Chart & Market Data Binance",
+   "published": 1798563840,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798594870,
+   "id": "af9548b0f9a36872",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "2e531565d1ae1b17": {
+   "title": "Bitcoin Rose After All 3 Binance Deposit Alerts Covering $239M - NewsBTC",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84cnRwUHl0UTBwRVVPY05RLUNkM0JsckhqQkQ2TTJOYktVZ05WbWRFX1dEekVwNnkteHhhMUM0VkIydXd5cEVtM2ZUeGF1S3h2WDg1RzRzVk5pMW8wa0hoZEZiSFVEODhySmpfTllvSXJ2SVFKZE840gF8QVVfeXFMUFVveEwwLW1VVDgybm5rdDFSOEM3WjdIbmFGcmhSTFRCVHlneTcwSmZfZnRlWW81UHFWd2toazdEWnBrNUltbndaOWpxX2pOSHBXRmlUcWhBMTUzX3VWNEMwRTAyWFJWM2pNT0dFNzRheW9TVnlVLXh6a2RwcA?oc=5",
+   "summary": "Bitcoin Rose After All 3 Binance Deposit Alerts Covering $239M NewsBTC",
+   "published": 1798574836,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798594870,
+   "id": "2e531565d1ae1b17",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c96ad2bbacc25f0a": {
+   "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTliRlcyekN2dGJiYmJnb2xzY2N0ZFN4VnhtNG5teHlPcHdGY0x2SllSbGpBT1Q2Q3NGMkRDd1VKbnc3QmRDbjBYcGxIVUFsVnM2ck1UczFTbmpVQXk0WGFBSE1NY1BobFVTWC05WXRvb28tM2F4X2lRUjhkVHF6ajlhSjBadElhWXlWdU91UF91RXZha29UNk9MU3Q?oc=5",
+   "summary": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027 Yahoo Finance",
+   "published": 1798593600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798594870,
+   "id": "c96ad2bbacc25f0a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c964bc3edbe58ee8": {
+   "title": "US Dollar Rises More Than 5% This Year; Fed Tightening, AI Boom Seen Extending Strength - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GMTFGVzZya0p5SkJsbThfMTA0OFlXN2FNajk1dVlveE5aTU9ITVdaN3lwdG13bGgtbUdfNjZneFM4akpiQlRCTDgxWjN5bHZSUW15MA?oc=5",
+   "summary": "US Dollar Rises More Than 5% This Year; Fed Tightening, AI Boom Seen Extending Strength bloomingbit",
+   "published": 1798594580,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798594870,
+   "id": "c964bc3edbe58ee8",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3329bbf02ded299e": {
+   "title": "Earnings vs. the Fed: Five Growth Drivers for U.S. Small-Cap Stocks in 2027 - Oninvest",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkN1Zk5uRHBiR1N1XzdHcXVIcG5vMy03UzFGTVhVZDR2bVhUVnB6VzZ4UzgzODFISjlaald5bnRkVjhheURSZWVKcEtQTFlrNEVJTG14TnVlTExWN0lMS3FFdmwwdEItRVhTUDlBU0dST201bmNuZ1pza1dNTXo3TjdTcU0ySXJmakZQeTE2OXdjYVdwWjNFUTBMMWc2aGVLcG16Mm9STQ?oc=5",
+   "summary": "Earnings vs. the Fed: Five Growth Drivers for U.S. Small-Cap Stocks in 2027 Oninvest",
+   "published": 1798542075,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798594870,
+   "id": "3329bbf02ded299e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "645c1c50532b2f5f": {
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+   "published": 1798423314,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1798594870,
+   "id": "645c1c50532b2f5f"
   }
  }
 }
