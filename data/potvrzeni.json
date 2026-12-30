@@ -38,8 +38,10 @@
    "direction": "long",
    "since": 1798662072,
    "until": 1798669272,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "BNB-long": {
    "coin": "BNB",
@@ -56,16 +58,20 @@
    "direction": "long",
    "since": 1798666288,
    "until": 1798673488,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798671600,
+   "confirm_price": 49643.0
   },
   "XRP-long": {
    "coin": "XRP",
    "direction": "long",
    "since": 1798669269,
    "until": 1798676469,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798671600,
+   "confirm_price": 0.7536
   },
   "DOGE-short": {
    "coin": "DOGE",
@@ -98,16 +104,20 @@
    "direction": "short",
    "since": 1798660904,
    "until": 1798668104,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "LTC-short": {
    "coin": "LTC",
    "direction": "short",
    "since": 1798662688,
    "until": 1798669888,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-long": {
    "coin": "DOGE",

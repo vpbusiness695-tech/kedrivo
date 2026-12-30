@@ -13,10 +13,10 @@
    "weight": 1.0
   },
   "Google News: bitcoin": {
-   "n": 33,
-   "avg_r": -0.138,
-   "target": 0.931,
-   "weight": 0.931
+   "n": 34,
+   "avg_r": -0.163,
+   "target": 0.919,
+   "weight": 0.919
   },
   "Google News: avalanche": {
    "n": 5,
@@ -37,20 +37,20 @@
    "weight": 1.0
   },
   "Google News: XRP": {
-   "n": 11,
-   "avg_r": -0.205,
+   "n": 12,
+   "avg_r": -0.271,
    "target": 1.0,
    "weight": 1.0
   },
   "Google News: cardano": {
-   "n": 10,
-   "avg_r": 0.238,
+   "n": 11,
+   "avg_r": 0.125,
    "target": 1.0,
    "weight": 1.0
   },
   "Google News: chainlink": {
-   "n": 8,
-   "avg_r": -0.685,
+   "n": 9,
+   "avg_r": -0.549,
    "target": 1.0,
    "weight": 1.0
   },
@@ -85,5 +85,5 @@
    "weight": 1.0
   }
  },
- "day": "2026-12-30"
+ "day": "2026-12-31"
 }
