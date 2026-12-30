@@ -1,140 +1,5 @@
 {
  "articles": {
-  "0b285e4bb5b254b3": {
-   "title": "Lifinity’s USDC Claim Deadline Is Dec. 31",
-   "link": "https://thedefiant.io/news/defi/lifinity-s-usdc-claim-deadline-is-dec-31",
-   "summary": "The Solana exchange says website support will end after the deadline, which applies to its token and Flare NFT claims.",
-   "published": 1798442397,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798442469,
-   "id": "0b285e4bb5b254b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1021c11cf7b2a23c": {
-   "title": "Bitcoin, $Bitcoin (BTC.CC)$. I'm literally SHAKING right now. 🤯 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2JsNTFIRWI0a0FtcC1zci1CVWNCZXJJVEpjZllhSmhSYW9HYlFncWNyYkJYOW16SmFJSmhaS1psd18wVmFPYmpZUjZvaVZnVmZVNVQtNVo3M2tnUVVoN0dEekdFSThmUXFaU0RlVlBlWk01ZDRXV2ZJWE9uMmlLV0tXbGZtS1JGOEtRUlpjTEtEZk5NSzhST2hVM0hmZURiWWF1ZDdpZ2FqdHZo?oc=5",
-   "summary": "Bitcoin, $Bitcoin (BTC.CC)$. I'm literally SHAKING right now. 🤯 Moomoo",
-   "published": 1798441957,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798442469,
-   "id": "1021c11cf7b2a23c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "746b875e45be7151": {
-   "title": "Metaplanet Bitcoin transfers hit $527m in two days as wallets resurface - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aUllraTdWOV9iQ1JNNHB0c2R2SHZleWpISzBIWDYtNUdUeDZVQXFWMHlnUVNZM04zbFh1V082TEp6emZnMWQ0QmNoME1VMGl5UVM4QzJGSmR3ZTV5cUh2V1hCcGpRVFhIbThyenFydGs?oc=5",
-   "summary": "Metaplanet Bitcoin transfers hit $527m in two days as wallets resurface Crypto News",
-   "published": 1798441800,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798442469,
-   "id": "746b875e45be7151",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "79eb6e827fe717bf": {
-   "title": "Analyst says 12 of the top 20 crypto tokens sit more than 80% below record highs - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DSlR2NFotOTZmZURSU3A4eHRlT283bUVDLWpmNnAyTE9ZNVdzdDZ0a1pNOG1fRTNYcHlvb2pKbDkyX0lETF9yOVpXLTRLa3FUWFk5ZjViclpMdHhpbkRKYWc5ZmZra0F5N1pkT1pGTlBfODE0X2hQOTNJWQ?oc=5",
-   "summary": "Analyst says 12 of the top 20 crypto tokens sit more than 80% below record highs Crypto Briefing",
-   "published": 1798441806,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798442469,
-   "id": "79eb6e827fe717bf",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "29bb3af275071459": {
-   "title": "Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance futures stay heavily tilted long - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjdYN2IxRHpsOWN4RE1PR1hOS1FQVEw5TmxEa3dYQUxPbndhQWZMRVpaNDBCaE5vYzBmZFRhc2JpaVQweWJLSXVNdHA1cFlIbkp1VlVLTWUtbW9sVFpMMlBOdmFZTVByX1YyTk9uWnA1amp3ZjBwYVIzSkxnRWR2Y01zMTBOSUZLLU9hZi1WUl9qdw?oc=5",
-   "summary": "Cardano (ADA) Price Prediction: 12-cent support holds after a 3.68% drop, while Binance futures stay heavily tilted long blockchain.news",
-   "published": 1798441800,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798442469,
-   "id": "29bb3af275071459",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d2149a7d1ea02ca3": {
-   "title": "Chainlink (LINK) Price Prediction: $7.48 tests support as Binance futures positioning stays net long, but momentum remains soft - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU1psMHZtY2x6c1NJTzZmM0kzaXZaWjFvdVlJczRyRkhvT0VCc3hHVFYyZmxlNUdMZGlYeE04Vkh6bFRJN3pHakJxekdfYktEcmpESk44UUVwMGlKVzMxTFZEOGtUMVNUTF9tbGd5VTFpV2NyY1plV09Zc0x1clJmRzJyakNTR0k0YkYzbnYwcllQZTJvS1VWWkg1RlI?oc=5",
-   "summary": "Chainlink (LINK) Price Prediction: $7.48 tests support as Binance futures positioning stays net long, but momentum remains soft blockchain.news",
-   "published": 1798442220,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798442469,
-   "id": "d2149a7d1ea02ca3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6735df26aadc4a95": {
-   "title": "Federal Reserve More Dangerous Than China or Russia, Says Trump - News of Bahrain",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0RqV3RQSHJoWW9wVlhORUZmNldMZ09IcWRERWJhZ3lpYklhNndVMFgtc0FXVXh1a2VVVkw2ckE4UTFnSTZrT01EYzlhR2tmNXZHNUNoY1BnTGg2TlpEMlUycG4ybjBDcU41LWZ1S2xCbEN0dXJSeTlIekVTM0hzZV9mc0ZmbV9HS1NFdVpIRGpSOThpaDV2M0RiRkxpbnFZdV8wUzVR?oc=5",
-   "summary": "Federal Reserve More Dangerous Than China or Russia, Says Trump News of Bahrain",
-   "published": 1798442213,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798442469,
-   "id": "6735df26aadc4a95",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "44a670c6916cf5ea": {
    "title": "South Korea’s Kyobo Life completes stablecoin insurance payout tests on Solana, Ethereum - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUzJxSFZZRVVabHBMYmp3NnRIdDF3QjM5NnJLZTE0MWRRTGV6eU5Ua0phTTJGYjNEa3QtY1laZXlmX1M5QlRFVW9BcnhMUFktdDEzSmFlcXRpSk5FR2ladG93emxCdEh2bHNYRThYb1M0elNaUVJJZXp6RzdjTDBEdmRn?oc=5",
@@ -154,23 +19,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "dde5b22b4b6a24e7": {
-   "title": "Why Venice AI Would Need $700 in Credit Sales to Burn One $35 Token",
-   "link": "https://bitcoinist.com/vvv-price-venice-ai-token-buybacks/",
-   "summary": "At the December low, $1,000 could buy 49 VVV. At the high, it could buy fewer than 29.",
-   "published": 1798442260,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798443670,
-   "id": "dde5b22b4b6a24e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e820d8816637134d": {
    "title": "Elliott Wave Analyst Sees Bitcoin's Rebound Stretching to $53,088 Before Next Leg Lower - BigGo Finance",
@@ -250,23 +98,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0cf9ef3766d26f02": {
-   "title": "South Korea Sets Post-Quantum Security Timeline for Digital Assets - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DSmdKVXh0ZUI0eTI5TWVHSS1WdmZnX1hwaVpqMDluSWl0TVpYNk5PcEdVS1ROdTBNMDgxM3U0UHdPNlBxTVhabVF1THprZ3dFYlRRWmFIZ2R3eFk?oc=5",
-   "summary": "South Korea Sets Post-Quantum Security Timeline for Digital Assets TOKENPOST",
-   "published": 1798442395,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798443670,
-   "id": "0cf9ef3766d26f02",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -674,25 +505,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "51695986392488d9": {
-   "title": "Ethereum price on 28 Dec at 2:10 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BT3Njdi0xN3I0Yzk5a2IyT25hN3R6RFlfYW03bXNjWU96R3hzbXdMYjQ4MFFDRFlEOVctdERZSHR6OTFpRml0dWdNY0VWaGExZF9LcHRSYzlZbERpX29uZlZfX0gzLUlCODhzR3FxMHQ5aW1rQnc?oc=5",
-   "summary": "Ethereum price on 28 Dec at 2:10 am ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798441800,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798445473,
-   "id": "51695986392488d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 29
   },
   "f0ddfa07dac6b04a": {
    "title": "Ethereum price on 28 Dec at 1:00 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -1766,25 +1578,6 @@
    "kind": "krypto",
    "first_seen": 1798449677,
    "id": "d532b1b823582a58",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ac86b5c67693d8f3": {
-   "title": "Ethereum Exit Queue Hits 9.7 Times the Entry Line. Is ETH for Sale? - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdjZ0QnNzQ0g2YXpUOFdIX3BzT0hFNnptRk1HbEozQ3VoYTFqLWVvTm9obVduTWw0VTN2SUwzUDZDUmdDN3BUVDY2WEo3anpzSExFS1BtQjFvWjVuU0NKenczQU1WeWk4QUNzSEdPZ1l2SnZSYjlSRndjUGh6Qk5LVm1aV191a2xpT2Vxd24ycV9lcmU2T05xc0VWdmFpS0IyOGZEWHNfM0RHb3M5OUZCVUYyWWl1dmNUeXpsaWlKT1F5VG8?oc=5",
-   "summary": "Ethereum Exit Queue Hits 9.7 Times the Entry Line. Is ETH for Sale? WEEX",
-   "published": 1798442450,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798449677,
-   "id": "ac86b5c67693d8f3",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -9365,23 +9158,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0baac5aab5593e29": {
-   "title": "TRON (TRX) Price Prediction: $0.29 stalls at resistance as Binance flows stay mixed - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONXRVWlh3MzdLelc4aHNOeWxrMTVEVmh6ZzdTckxnOUtEWnJWZlVQZEFQOThqclVDZ2xYb1NaYzdzUmVpRUV0ckpzalRhOWw5dkNOaGZkd25BNUZ2ckFWRnhqcUxGQXlUMy12V3RBRGlleVF1SWptSy1ud3c3clgzcXRrZDZyblEtUjVpYnlUSnFRa2w4aGZ0QlFn?oc=5",
-   "summary": "TRON (TRX) Price Prediction: $0.29 stalls at resistance as Binance flows stay mixed Blockchain News",
-   "published": 1798441860,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798468289,
-   "id": "0baac5aab5593e29",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b43f8db867fe2554": {
    "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It - Nasdaq",
@@ -29173,7 +28949,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1d93cea87e327004": {
    "title": "Scam Sniffer Flags Suspected Theft at Brasil Bitcoin - The Defiant",
@@ -29992,7 +29768,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "28d2a9f5e5226e0e": {
    "title": "Buterin backs an earlier quantum-resistant switch for Ethereum’s consensus layer - PrimeXBT",
@@ -40802,7 +40578,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6b867c951f0e5817": {
    "title": "Brasil Bitcoin Crypto Exchange Suspected Of Being Hacked For $6.7M - Incrypted",
@@ -42461,7 +42237,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a852b046322fc4a9": {
    "title": "BNB Chain Launches Quantum-Resistant Signature Verification on Test Network - Bitcoin Sistemi",
@@ -45892,7 +45668,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6da11765c9e0604d": {
    "title": "What Would $1,000 Invested in XRP at the Start of Every Year Be Worth Today? - 24/7 Wall St.",
@@ -50233,7 +50009,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "956a291ef164e5cb": {
    "title": "Kazakhstan Is Stockpiling Crypto Through Its Coal-Powered Bitcoin Miners - AOL.com",
@@ -50368,7 +50144,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "19cf0871600943eb": {
    "title": "A researcher traced 85.71 billion XRP transferr... - Pluang",
@@ -50595,7 +50371,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "ca6739d3526cf520": {
    "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors - GuruFocus",
@@ -51259,7 +51035,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bcaf85a869dcb018": {
    "title": "Make Ethereum Great Again Price: Live MEGA/USD Rate, Market Cap & MEGA Price Chart - CoinCodex",
@@ -51982,7 +51758,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "f19e5b5d0933836e": {
    "title": "1 PAXG to ADA - PAX Gold to Cardano Live Exchange Rate - Bleap",
@@ -54008,7 +53784,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d5ae13d869b7f4e3": {
    "title": "5 Stocks I Like More Than Nvidia for 2027 - Nasdaq",
@@ -54717,7 +54493,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1d25480b4764767e": {
    "title": "Oracle Arranges Up to $15.7B for OpenAI Chips, Report Says",
@@ -55136,6 +54912,222 @@
    "words": [
     "gains"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8b68ca764aacdf5": {
+   "title": "China Merchants Bank Joins Ant’s 24/7 Settlement Network",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/china-merchants-bank-joins-ant-s-24-7-settlement-network",
+   "summary": "The treasury link connects mainland China, Hong Kong and Singapore. London and Luxembourg are planned for a later phase.",
+   "published": 1798615234,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798615273,
+   "id": "b8b68ca764aacdf5",
+   "score": 0.38,
+   "words": [
+    "settlement"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "540054e810510f93": {
+   "title": "Bittensor Mainnet Stalls for More Than 45 Minutes",
+   "link": "https://thedefiant.io/news/blockchains/bittensor-mainnet-stalls-for-more-than-45-minutes",
+   "summary": "The latest block shown by the Bittensor.ai explorer was still awaiting final confirmation, leaving native TAO transfers and staking transactions unable to settle.",
+   "published": 1798614991,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798615273,
+   "id": "540054e810510f93",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5deea36dd0d3a4a": {
+   "title": "Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80dkg5OFduNkhXYU9fS2dYTTRsOGVLdWRDWERnT0RiVUFXWTNSQ0stakJJbWhRdGFFNzlRdl9CUXBjLUo5dGxRNHhNYU4yOW45RVVTWGtIWENOZ0FqdFNWOHl3ckJzbGdIVlB2ZHlhZEJMbWJ3?oc=5",
+   "summary": "Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m Crypto News",
+   "published": 1798614420,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798615273,
+   "id": "f5deea36dd0d3a4a",
+   "score": 0.635,
+   "words": [
+    "inflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec1c8fc2addb31a5": {
+   "title": "eCash to CHF (XEC/CHF) Today | 1 XEC to CHF Live Rate & Calculator - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBubk0tUm1YblN1VkZTYS1GN0pJSFJKTjZ5VHZjSUswOFU2Nnd2VVdoV201VkhRR25JLXZLQWtmMkQxaXpnYXNqenFGUWtLVVRucHBTVnBKd1k?oc=5",
+   "summary": "eCash to CHF (XEC/CHF) Today | 1 XEC to CHF Live Rate & Calculator Binance",
+   "published": 1798593411,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798615273,
+   "id": "ec1c8fc2addb31a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "fffe697f674c25d2": {
+   "title": "Funds are SAFU Price Today | Live SAFU Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41X2hsN3RGY0dRRTMyVmFZUFozRDIxb3RSWDZCVFNLVFNySDREMUhZRG5NTlppeTE0N0pYSkU4WHhVNmxPcWVuSHZPQ0M0YURYc2lHLS1jbmE3RllGYkk0?oc=5",
+   "summary": "Funds are SAFU Price Today | Live SAFU Price, Chart & Market Data Binance",
+   "published": 1798587600,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798615273,
+   "id": "fffe697f674c25d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "a1a7e4c33142869c": {
+   "title": "Dogecoin (DOGE) Price Prediction: $0.05 Holds as Futures Positioning Stays Long, but Spot Sellers Still Control the Tape - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNzlaZTNYNWR0c2JDNkt1LTNCb2szZ1pNTmhoWkFYd1RXaE1FOVRXWHc0NGRueWNDbTNoc1oxdGJONndHU0xOQ3dkRTRoTzV0QzhQbFRTM19RTTF6UkRvWlVSQnVyYl9QOWl0TWtNV2t1clgtUXdhbG9zcHZSMEtKRUh0QUdLT2lJLVNhazBVdEpRNncwcC1xUU1VbXgxN2s?oc=5",
+   "summary": "Dogecoin (DOGE) Price Prediction: $0.05 Holds as Futures Positioning Stays Long, but Spot Sellers Still Control the Tape Blockchain News",
+   "published": 1798614480,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798615273,
+   "id": "a1a7e4c33142869c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb24f462d35cf607": {
+   "title": "Cardano (ADA) Price Prediction: $0.12 holds as Binance flow stays soft and traders lean long - Blockchain News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS0hJQ2xCUnFVS3lxUW82cTZNdFV1T094VWhLT3N0bERzSEVhWVc0LTlMbDFDUWRwS2lRWEdDMzZIWVJFMVV0czE4VGllNUxYeVBxS0RaY0p6OXRCRnc2MmtrQURKTE1zTEFvNTlJLVJ1QTRLX3AxN1ZfR1NnRWdJWWEzS1d2YTYwSEhWVXpzQkNPTDQw?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: $0.12 holds as Binance flow stays soft and traders lean long Blockchain News",
+   "published": 1798614540,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798615273,
+   "id": "cb24f462d35cf607",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec664027e4bcba0e": {
+   "title": "Changer+ Launches Industry-First Wallet Score After 1.5M+ Installs - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQWJvYURZdFkwM1JjY2Fnckd3Zm8xN3Q3bmVxZWtfbTZnUkZQRTlXbllBVnU1SWMxeXB2THd5TUF2T2I2Y3pYTmR0TTh6dld2SnVWVmlhQ0U0MDJCZGVSZUVxeGVXUGdhSlNUVlJKem1QZUxiNFpRaHNDcXZPTXpsbkZtYlRmQ3lXcncxU1hfaVVqX18yU3Jsa2pISmNTVDZTbEFVMHY3Sm5JLUhLYWdPd1dtS0o0amZHQURTdlEyd0NRN2tUeThRTFNHbw?oc=5",
+   "summary": "Changer+ Launches Industry-First Wallet Score After 1.5M+ Installs DailyCoin",
+   "published": 1798615026,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798615273,
+   "id": "ec664027e4bcba0e",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4231e13582e7445a": {
+   "title": "TRON (TRX) Price Prediction: TRON holds $0.29 as futures selling meets a neutral funding backdrop - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlREZ1d6b3drelFkRkVENzJrRXhiaDIzQ1hxbEFxNmVha3hVcmprVFdYUzdGdzhZakY4ZmI0YVlGNVZuUkh3ZmtkM1Zmb2ZkMUVPcFRtSFRYTzI2M0N5UDFKeWlOU3MyZ0pTMVV1bG9VY1hDSDJJYlZKMWxRVkUwSG5reXAxZjA3R3VENWgwMzlCLUxsWktj?oc=5",
+   "summary": "TRON (TRX) Price Prediction: TRON holds $0.29 as futures selling meets a neutral funding backdrop blockchain.news",
+   "published": 1798614600,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798615273,
+   "id": "4231e13582e7445a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "27b7de7e0100d43a": {
+   "title": "Parliamentary panel bats for investor safeguards in crypto ecosystem, says India not ready for comprehensive VDA regulation - CNBC TV18 - LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTEk0ck5mWmFyTjBLajZmYXpVX19IY2dtbjdvb01qRk93SldOd3A0STVHcGExR2pkTUVoUHMyQVREQk5iX2trOXVTOVdsT3E2cWE0YU9xYk5IdERwTkF5VUhyZ2tDeEJrRWVpSG5SVWVLWlZpYU9OTWhLYk1pcjA4TFNoRll1TU5Mb0ZDcHBpYXZZM2d2UGpMaXRKQ3pzSVJETHZ1ME1fZU1oMVNGUHdPMHprek1IVG41MGxsLWNFOE0?oc=5",
+   "summary": "Parliamentary panel bats for investor safeguards in crypto ecosystem, says India not ready for comprehensive VDA regulation - CNBC TV18 LinkedIn",
+   "published": 1798614655,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798615273,
+   "id": "27b7de7e0100d43a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c65a76d0443a41f5": {
+   "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNHpUenR1NVp5QzNaZ2lNOEY5dzEzaFlDZDZDRlUxM3YtYjVWbmRzdjlNNWNEMkNJT0h3OFVWR0ZnXy1JMXBfRlI4U2xGNnV0TnFWbDdhWm50eWdiSk9MM2hweTBadndLQkktaFRuN2Fsd0l2M045YVZvbDVROHZhY0M4SUZUQzBPVmFpMVBjNTBURF9aeFNPSXBxNlNWWEFSQUhFNkV0ZElLbTk5UXFhS0VDVUVlUkhzT0VIMmFiNkFlQ0ZSTUFNSFg3NTdtYlZkeGg0aFhIOGlqX0VpY3ByNmNTMmVXckNZX21jVm5namNDdTJQTnZ5dktyb0xZZw?oc=5",
+   "summary": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027 The Globe and Mail",
+   "published": 1798612238,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798615273,
+   "id": "c65a76d0443a41f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "bfe96d742dd1be86": {
+   "title": "Fed Rate Decision: Inflation, Rate Hikes and 2027 Outlook - Equiti Global",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2ZqT0t6RFZfLV94T2RFaHQ0aGpHSElBNi11VkRXWDBXaUNXV0FmZ283Q0JmNURhNlVJbk5QS1JJYWFBdnJTbGNwaW9GMkk4eDZyVkxrRjUyRUtUZWlRNXhuOWFCbjl5TjZfOTVCSFJ1SG5LbEZJcU9ILVRHbXlHblpHMDZhVkRkV252N3NXSmNiTmFiS2pmd3dB?oc=5",
+   "summary": "Fed Rate Decision: Inflation, Rate Hikes and 2027 Outlook Equiti Global",
+   "published": 1798610756,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798615273,
+   "id": "bfe96d742dd1be86",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
