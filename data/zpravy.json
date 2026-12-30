@@ -1,134 +1,5 @@
 {
  "articles": {
-  "151aa34b8b8759f7": {
-   "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-   "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-   "summary": "Strategy and Strive take different approaches to deploying capital as both sell more common stock.",
-   "published": 1798473508,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798473705,
-   "id": "151aa34b8b8759f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fafcff2ac4fa831a": {
-   "title": "Lido Contributors Propose Post-Quantum Validator Keys",
-   "link": "https://thedefiant.io/news/defi/lido-contributors-propose-post-quantum-validator-keys",
-   "summary": "The plan would freeze operator onboarding and key uploads in both community staking modules. The contributors say stETH holders would not need to act.",
-   "published": 1798473509,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798473705,
-   "id": "fafcff2ac4fa831a",
-   "score": -0.291,
-   "words": [
-    "freeze"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "9b372852f0300fdd": {
-   "title": "DeBank Says It Refunded Users After 'Hi' Messaging Bug",
-   "link": "https://thedefiant.io/news/security/debank-says-it-refunded-users-after-hi-messaging-bug",
-   "summary": "The crypto portfolio tracker said withdrawals had resumed after a bug involving $21,128 across 1,511 addresses.",
-   "published": 1798473358,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798473705,
-   "id": "9b372852f0300fdd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3a0a8f3f7a49f21c": {
-   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-   "published": 1798473480,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798473705,
-   "id": "3a0a8f3f7a49f21c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1ff386af8887e244": {
-   "title": "Bitcoin slides to below $50K after US strikes Cuba, AI chip exports curbed (BTC-USD) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONnRfVDRvbmY2V2lzSVVKRmxEdy00OGE0cmZUOEZhWmtGV2xfVVpHTEprRVVMX2Fqeld5MkNXcTVrX0psTDd0cVh0YlloSnJqVDNkakd0M0NKcGw2MFlSNTVIVjBhV3ZKWG95aXlWcWc3X05EZGFCRy12TmlPd2JtbzlIWC02X0tzZTY5NlhRR3d3b2labTVadUozeUdpVHlaczl0RTVtUWw4b084VFlF?oc=5",
-   "summary": "Bitcoin slides to below $50K after US strikes Cuba, AI chip exports curbed (BTC-USD) Seeking Alpha",
-   "published": 1798473223,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798473705,
-   "id": "1ff386af8887e244",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4ef938da72e656da": {
-   "title": "Pump.fun becomes fastest Hyperliquid frontend to pass $5B in perps volume - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11cUY5NTVoVURpNUpYQ1RiTUg5RkY4SG9xM3RrSnFtMW5nSTFqUmVqaE1DaUdTdGxqY0VBeFJJaE1JR1paTkl3TWpYZmRzVjZKV2dwUHF0YTVCVXlzUHU4TnBtQzBKM1RJSS11ZW92ZHJaUEVrX3p6NGhOM01rUQ?oc=5",
-   "summary": "Pump.fun becomes fastest Hyperliquid frontend to pass $5B in perps volume Crypto Briefing",
-   "published": 1798473239,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798473705,
-   "id": "4ef938da72e656da",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea75efb0dbccc339": {
-   "title": "Nvidia Replaced Enron In The S&P 500 - That's Not All They Have In Common (Rating Upgrade) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaWE5OXFLTFFUcGVkY0t1TFAyRGswNGxxV05paDVPUlVtR0NhNWpBRllkVk9WbzRQazktcnRzenpVcWxWcFVBVTdubVlTaENRR2FfVE1ZY1dPYVI2RnJ4Q05YZkNkcngxV1hNTjBmdVk0bG9XUVN6cTVTSVRIWDlFSHpPVndkZmNlWFZPT1F3emdVMlozdWhuZ21KZEhMbWgzNXJpU0IyUjNOY1kySF9V?oc=5",
-   "summary": "Nvidia Replaced Enron In The S&P 500 - That's Not All They Have In Common (Rating Upgrade) Seeking Alpha",
-   "published": 1798473260,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798473705,
-   "id": "ea75efb0dbccc339",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "eb11d42e3f458320": {
    "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
    "link": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
@@ -164,44 +35,6 @@
     "falls",
     "loses"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c12013e70f0fc6fe": {
-   "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWWR0TnJqekRNRGIzQi1QX0VmMzJKS3NRTmRIUG9hNnBCMVBnMW9TazM0Znptem9MUnlYM1JLN3VEU2dpZWNsOGQtSWF0bnFrMG1LbDBEekpJLWQ5bldjQlJMWGh0OEpITlBFUDNqdFlvX2FWR1dnV3NxUWFaSWtoWVhhenZsZS1uN2NVaWFsdTdrN3ZNWmJjcXpPWnM1NXVqT3ZkYmNRbUVVX25zMzlwaG54OEZJMVBDZ2dJYjA0M0JzSFpJUUZHcF83RXpGaXQwWDA2ZA?oc=5",
-   "summary": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC The Block",
-   "published": 1798473508,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798474273,
-   "id": "c12013e70f0fc6fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "bbf263f02ac33e39": {
-   "title": "Donald Trump bombed Cuba, Bitcoin and gold both fell - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRmFFdFRNUFpsWFJfeUFfckV2OUJrVzU0ZmJIbVRyNjRqOHkwLW1IR0NsUjMwZHpXdkQxWjg3Rlc4Q1c4NXllUkNnVVJDMGlJRmxWYkxZMFJVRjVpcFhZSEwzUDZpaVNrY3V1WEdzU0ZQOFdUZFFNbURPNV91eE14RHBVNFB4ZVktVkdkRDliV3NLQWYtOFVR?oc=5",
-   "summary": "Donald Trump bombed Cuba, Bitcoin and gold both fell TheStreet",
-   "published": 1798473390,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798474273,
-   "id": "bbf263f02ac33e39",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -357,25 +190,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "9096a5a88006bb5e": {
-   "title": "Gold's 2026 slide from a record high to its worst year since 2013 - qz.com",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlZ214emt0eGF1UFVpWDBpSnBTODFRRFZqOVJpaUpnelpqQWpabzFhNWJqZkNxOE9CRmE1Zlh4Q3hqeUVzcGFabHhwQlVqSmxXNGNYYm9Wd01XckVTLUE2WDVaVlBxdGtQX29tT3VaVjVzRlQ0cG9iRXRqcTlRRlU?oc=5",
-   "summary": "Gold's 2026 slide from a record high to its worst year since 2013 qz.com",
-   "published": 1798473244,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798474273,
-   "id": "9096a5a88006bb5e",
-   "score": 0.874,
-   "words": [
-    "record high"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "0e97bd79cdf965d6": {
@@ -892,25 +706,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "038edb3821cb9a6f": {
-   "title": "STEPN Green Satoshi Token on Solana (GST-SOL) - $0.0003524 - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rWGdaaUIwUXhrYV9ST01GQ1R4TDlITGYwVFpaaVpYMS1yUkhfQXE2UmtkVHV3OEpoVk1Ndm8wd2RmR2JlaUsyNDE3R05tVjlWcUJzSjJvSTRabWlxT1hwSkZn?oc=5",
-   "summary": "STEPN Green Satoshi Token on Solana (GST-SOL) - $0.0003524 Bleap",
-   "published": 1798473120,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798477298,
-   "id": "038edb3821cb9a6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b3ce350dabb64971": {
    "title": "Nvidia Stock: Wall Street Sees 61% Upside from Here as Valuation Looks Attractive - Barchart.com",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclBKTGR5WnhRcjdLaUcwck5VbDN0ZzlWNllrR1RseVpldUx3R0x5S3h1QWV5ZHc2UUNuc1JtVXJyaWtvZ2RXRzlybzVLRXVzaEZmQXhOS2tpREtnTy01M3ZnUERZUnFyVHBvNlQwd3BWeDNTT1lVa3JOdDhHLTliQ1J2X1VjUlhqc3JpQjNBWGM0dlVmUXRkTkw5M2Ixa19YeXF0V1VHdXNpelNXQWwwcExrLTd2djFsbFZrd00xajQ?oc=5",
@@ -1192,27 +987,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8038a020976e0078": {
-   "title": "💥BREAKING: Ethereum developers launch new test network to prepare for the transition to quantum-resistant signatures. $Ethereum (ETH.CC)$ 3.0 IS COMING! 🚀 - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd2plNUxLUHBFTkNKYXJ4anVCbHExRzN4NU5va1I4elZuajNZYTkzWUJKTnRoZHMtWFNNTFU5OEpDSnJPRzVNdFFXNUFhbmcyWnlrZURfUWRoRGhkeWZHSkVnU3JPdzRCNFFQOFBCb09sUDhRcWhiaE1lQXlSZWo1ZmxqSC1NeG8yVkRyZk1fN2FNU0dwVVlaWFJIUVFjc0NEYmFidmZRUkQydUZ5eEFXWEZjU2p5cERnT19pakdB?oc=5",
-   "summary": "💥BREAKING: Ethereum developers launch new test network to prepare for the transition to quantum-resistant signatures. $Ethereum (ETH.CC)$ 3.0 IS COMING! 🚀 Moomoo",
-   "published": 1798473403,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798478466,
-   "id": "8038a020976e0078",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -2428,23 +2202,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 28
-  },
-  "0d539bd8e14ee996": {
-   "title": "11 Best Crypto Exchanges in India January 2027 - Ventureburn",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ianBIaHY5bHFuNVdXcnRiZ1RsdzB0bkpOTFZRcDdsMFVaXy15SjI1NXdFbFNISUtSLUV0RENNejNiRzJhdjhoa045MXlYMktGZVBFRDRpUGRMVGVBcEN4dkJYRk7SAWRBVV95cUxOYmpwSGh2OWxxbjVXV3J0YmdUbHcwdG5KTkxWUXA3bDBVWl8teUoyNTV3RWxTSElLUi1FdERDTXozYkcyYXY4aGtOOTF5WDJLRmVQRUQ0aVBkTFRlQXBDeHZCWEZO?oc=5",
-   "summary": "11 Best Crypto Exchanges in India January 2027 Ventureburn",
-   "published": 1798473422,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798483284,
-   "id": "0d539bd8e14ee996",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "2d1b934d3292fdb6": {
    "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia - TradingView",
@@ -4066,25 +3823,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "acabda5ab1b3d98a": {
-   "title": "Falcon verifies validator headers on Ethereum and Base - Observatorio Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWg0eHBCd29lOTFjYTVuVGJRMXhpRmJ1STlhYUVfVXF5ZUpEb25HM283RXUwVXNjakRZM3hXakRtQ3BRZGI4OHJFOC02YXJWOHhCYXFmZUJQRkJpY0VIOHNQX19qUGJVM2VoUnh3LUZpNDFZbVJkdUluTEhZYm5SRnJUWEVqSE5Ua2I1ekxXMkppdDN6SFNQbnlR?oc=5",
-   "summary": "Falcon verifies validator headers on Ethereum and Base Observatorio Blockchain",
-   "published": 1798473600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798489891,
-   "id": "acabda5ab1b3d98a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "841f850409fab68a": {
    "title": "Nvidia's Biggest Threat: When Customers Become Competitors (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkFJUjRsSS10U1lUeEJGdTVCQm9Cb0hNNWwxbk00eXdxQ3dDLVQ1dEd2Sk1RbVNWOGVxRkdZekxtME9mSzVJNDItMlZDRXZ5NEJLZlR3SmhPcG8xMGVDejVRN3RPWGlQSTBFV0djRElHZzFfa3dJX2ZpNmhldHctekp5cXZuckJXRmRZWm1BaVpIMUVRUWtDWU1pSVN2WGU4cEI3eE05bWlKNnB2S214cw?oc=5",
@@ -4912,26 +4650,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1f0f728cc4e37cd3": {
-   "title": "Same Money in Bitcoin and Ethereum Is Not the Same Risk for BITSTAMP:ETHUSD by realtrademaster - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRTdjLU1Bc19HMmM3VDZtQnYtSXg5VHhieHNwVU5xVGFkdkhBVGRQQmV4Smx4NzJpR09zbTROUFFtMU1wMF9HQmh3Uko4SWc4cFlqRjVWeVZOZmwxWWQ0dkxzRVA0Mzg4Wm8yc1lsU0F3d1pOdGF5SDVXaVlUQl9ybllyYzc0bXhZRThqYmpXWVJZZWo2SWRYdkVUQkhqOWZ6dkVmb2ljNTkyQQ?oc=5",
-   "summary": "Same Money in Bitcoin and Ethereum Is Not the Same Risk for BITSTAMP:ETHUSD by realtrademaster TradingView",
-   "published": 1798473372,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798492868,
-   "id": "1f0f728cc4e37cd3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5ae051a10581d60e": {
    "title": "Coinbase closes third Solana transfer alert since Christmas Day - CryptoSlate",
@@ -27402,7 +27120,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ba98b214e19cdc3a": {
    "title": "Cryptocurrency drops below $50,000 as Ethereum price hits new record high - www.the-sun.com",
@@ -32263,7 +31981,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0b449dbbdef56006": {
    "title": "Cardano Price Prediction: Hoskinson’s $1 Wish Meets a Critical $0.12 Support Test - CryptoRank",
@@ -40632,7 +40350,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fffe697f674c25d2": {
    "title": "Funds are SAFU Price Today | Live SAFU Price, Chart & Market Data - Binance",
@@ -52390,6 +52108,156 @@
    "kind": "makro",
    "first_seen": 1798645870,
    "id": "ad3c32e4d1f2adb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "781c2090f87142b2": {
+   "title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
+   "link": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
+   "summary": "On six of seven release days, Bitcoin traded in a wider range in the two hours before publication than in the two hours afterward. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798646451,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798646506,
+   "id": "781c2090f87142b2",
+   "score": 0.604,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4f4d38c762f01f5b": {
+   "title": "XRP Price Eyes 2027 Rally as Open Interest Hits Two-Year Low - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGJITjBZLVBUWGllUUVPR1p2WjQyWHk3X0UzVUNQV2hmQ21od202RGZ4ZFlLekd5Q1NOMGd1WnNFbkhOdUFFSnQzSkhqWDZXUWFLZk5NUGdBd0JUYThIbFIwNE9qQ0RNbWFBOGUzaWtQMkNVRkZ5Rk9QX2hHZUVTclBYNlhiZ0hUMVhtbnhrZ3hDZ9IBlwFBVV95cUxNdW9QdXdPV3JLVXBnSy1WTWY4Z01Hb3ZveGRQc3NiQ19NTjBiYU5wUnFwTXBZbGFRS1VUQ09lT0pzOUFlWmg4YjFGNWRpcmoyU2RlV0ZHY1FCaTc5T2o4RFdmZGhLalhMUUlKVEkzTmdIdjBublJvRnpja0pySnRTSXZrUENJc3ZCdmtLYm93ZVlOekVGSmlr?oc=5",
+   "summary": "XRP Price Eyes 2027 Rally as Open Interest Hits Two-Year Low Coinpedia",
+   "published": 1798645015,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798646506,
+   "id": "4f4d38c762f01f5b",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e9117de8573742ef": {
+   "title": "Ripple Rolls Out 24/7 Corporate Treasury With AI and RLUSD Returns - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GVlFJdUFmdGhIVUJiRDdUV3NZdGFpSDNaLWlNaXBWWUZfcEk2UW52WGxmVnZZa2p3T3NMQ1ZjSk94OUFfVFJTVU5ZWFhrekFLMmRXUkl0Uk9qOUFNTUFrbTVLb2dCcVpOQzM0S2JveXRWSXdMcWc?oc=5",
+   "summary": "Ripple Rolls Out 24/7 Corporate Treasury With AI and RLUSD Returns BigGo Finance",
+   "published": 1798573471,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798646506,
+   "id": "e9117de8573742ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ce6eabae25dc223": {
+   "title": "Virtual Digital Assets (VDAs) - INSIGHTS IAS",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DT2hZRklNTFBEM3ppT2ZNb2k2VjJzNGljTVBKY244dF9CT0x6dXFHLUx4ckNXdklEeXlEa1BDNzBhMTc4Q0JFc3BkNnhhX0NfQWd6WGlNSkFzbWhKNWcyaUpmbVhHM2JTNEJuSFR5N3pfNXZHdXEzZVZYdw?oc=5",
+   "summary": "Virtual Digital Assets (VDAs) INSIGHTS IAS",
+   "published": 1798627902,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798646506,
+   "id": "8ce6eabae25dc223",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25d61c949acbc76f": {
+   "title": "India's ED names CoinSwitch operator in $5B offshore crypto forex probe - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaDRSazc5TWV3TFNTUHBYX0wtVWlmYXFiR1NLQThuMUpHUlJVenBZWlM0eHZuM01sc1NFbVFBOGhmVjZBU1R2cFhJX2R0MWR3bk5OQ0dENkU2dkJla1gzajJYVFJhMWNHblhlTUxTZXVnNkNUUkFoZC1oV2tBanhSTnZIeXlDSzBZVEUxd0RvSmlrVDRHTXZnOGVRem96dW5KM2t3?oc=5",
+   "summary": "India's ED names CoinSwitch operator in $5B offshore crypto forex probe MLQ.ai",
+   "published": 1798646150,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798646506,
+   "id": "25d61c949acbc76f",
+   "score": -0.635,
+   "words": [
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e94c941ea057871": {
+   "title": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTW1kZHhoZGVuSzBjN2ZDd2JaMnROX3drek1QQ0JGbEk5cWZ2cVM3STMxVVg2eUVCd0JNaTBlLUprZWVDUkpjZFNjQ1dKX1FCTk92X0JoSFk4TjJDV3drRXh1SnlGbGk5eXFyZkhITkliMXZmT01fUTJLc1ZCRlUtcWhwZFZQSVZ3UnZqWHcwQ092aHczUFRZeC16TzdUbTFhaHc?oc=5",
+   "summary": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES Yahoo Finance",
+   "published": 1798610760,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798646506,
+   "id": "6e94c941ea057871",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20a22774dd9b0734": {
+   "title": "US stocks and Treasurys mixed ahead of the release of Fed minutes - Pottsville Republican Herald",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MblQ1eHE3N3lNZTRGVjdCMTFGQU5UV2YxeWo3OTlsaVJ4SC1hU3l1c2E4NllYRWNRVUVSV0NDUHJLNWVEbHdjbXpRY1phWnl2X0s4cWVERGNlRk5UZDgyLVlTMFZ4R2ZoTmtEdDhCMngzRzZQYjB1SnQtVkF2Rk0?oc=5",
+   "summary": "US stocks and Treasurys mixed ahead of the release of Fed minutes Pottsville Republican Herald",
+   "published": 1798644746,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798646506,
+   "id": "20a22774dd9b0734",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ebaa9764299d6fe0": {
+   "title": "US CHICAGO FED UNEMPLOYMENT RATE FORECAST FOR DEC. IS 4.02% VS. 4.03% BLS ACTUAL FOR NOV. - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdWN0c1V0enZJT21CMXdoU1RsNzRpVGpCMjhIT0JkaUFtMHE5Q2FhQ3NyMVZkTVJPU25ES0lRMkttendqS0pPcDhBZldPQkRyLUE0Z1lLRkJ3azRrYk9LNW1CYlVjMHdOaXp5aUpVUzg3d1Zja1V5LVZtWnRNTFBONEtycG1SUHlwQ0JIM3hhaEFUcDVPTWdEeWFrYkx4OEhZSjhDQVJuQVlVeWxFYlJfcGhWU0t2TVQyWElfM0REbkloZ0tlTnBuNFFjbVJ5SGppRklQNGg5a01YQlE?oc=5",
+   "summary": "US CHICAGO FED UNEMPLOYMENT RATE FORECAST FOR DEC. IS 4.02% VS. 4.03% BLS ACTUAL FOR NOV. TradingView",
+   "published": 1798637400,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798646506,
+   "id": "ebaa9764299d6fe0",
    "score": 0.0,
    "words": [],
    "coins": [],
