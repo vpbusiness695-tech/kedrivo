@@ -1,42 +1,5 @@
 {
  "articles": {
-  "ad9b724c1833177c": {
-   "title": "Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN2NITVgtV1lDbi01LUxqeGJ4RGxFemE2elItc3VrQmlFdVhJdzBkWjNLRGxpSjNBYTBRdEJJTE52NkdtbW5mamlxbkF5bUd0TmRSQ0RfdDZjNEZWeUVWY3lkVmxlVHVEajV5c2EwVWRCNk5ZbEtqakVodlJRMzdfRElhUDNMUzdMTUFNV2xpcHBvd3BnMGExTlhHdUxxN1UxVGthbVhaVndmTTBEb1R3VnpOTk83YVhYdzlVT0pjazQ3T3MwYXlJ?oc=5",
-   "summary": "Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum? 24/7 Wall St.",
-   "published": 1798424580,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798425103,
-   "id": "ad9b724c1833177c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "40346bd151b85702": {
-   "title": "Trump calls Fed the 'biggest' US enemy over China or Russia - ABS-CBN",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMFNCNTNEcmFfanZLczhnWnpxV01VUGVGcmdyeHpzaGJ2VWhvcjFZVF9yTEY2LTlvVW5MR3hydUk1MDNTS1hOamFQUWw0eERNSUNyWkJGbkRoRFZES2dmbXdHSGdVaV9IQkU0TVQyZFUwRUY1ZFkyVmdmYTlhaUJ3MjlRd0ZfcEcyZHh5aERqbVNiaktWRDJkYkVHWks0SmE2X0NxRHBWMms4bDBKREVlUg?oc=5",
-   "summary": "Trump calls Fed the 'biggest' US enemy over China or Russia ABS-CBN",
-   "published": 1798424705,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798425103,
-   "id": "40346bd151b85702",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "af17653c5315a7db": {
    "title": "Bitcoin Sets Record for Longest Bear Market; Market Watches Whether It Can Hold Above $50,000 by Year-End - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeU1pNUJEbVZIcVBucHZfZjNpQ09jTFJHRzhJczF4TkN6ZlJkLU96eHdfaldTSmZKS0cwTmxnbldLN1U4X2h2amJfQkEwdmtCMUVQNC00aFpnOVJlY0NYZ2s2MDZWU3BNMEw3R0FIOEpRdXpMQWNJM2FYb0g3V0ZqTjhfY0hhTWZMVUgyLXhmdXhRSTFlWG1ycW15OEtRYmc0ekJRcGFXOFBmQlEtdVRn?oc=5",
@@ -57,45 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fb4391b820230b3e": {
-   "title": "Too Good to Be True: How a Christmas Day P2P \"Opportunity\" Turned Into a Mass Account Freeze for Pinoy Traders - BitPinas",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11bzh4Ti1GeGYyc0MyYjJxbTNTQVZZY2YxUHpFYV94OXFfQ09HNTcxQ3BxTzdfbHNReEpZeUVrWDd6N3FTQ3hNbFVmR0NVY1VibVowaXByaERmYWthVFBVNE9CcnJIU3pCeXFJ?oc=5",
-   "summary": "Too Good to Be True: How a Christmas Day P2P \"Opportunity\" Turned Into a Mass Account Freeze for Pinoy Traders BitPinas",
-   "published": 1798425066,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798425675,
-   "id": "fb4391b820230b3e",
-   "score": -0.716,
-   "words": [
-    "freeze"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "77f8a0b0efcc0b66": {
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
-   "summary": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates CNBC",
-   "published": 1798424880,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798425675,
-   "id": "77f8a0b0efcc0b66",
-   "score": 0.221,
-   "words": [
-    "lower",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "d2ac80ab18173d02": {
    "title": "Trump calls Federal Reserve 'most dangerous enemy' of the U.S. in renewed push for rate cuts - MLQ.ai",
@@ -298,26 +222,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "18588dd995818ead": {
-   "title": "Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVkplQ2NTUXhXaVJLa1ZXTy1DS25EVzh0VExGSngzWlhYb3VlMjJmaHVYSlA1MkpDY2VYZ05HeUtyR21MR19UWUh2R0hNM2l5WXhtZ0NrUHhXWFlfZ3JhWERINDZvUmRWU3Z5LUVxM0s3QlF4SXpJMmhjUWpIWjNpLVZuRTl0MThoUkl1ZjlGRTVCSHh5V2w2NlhwUjU5bDcwQ1llZWR6bVVieUNSRklsckpOa2xQSXBHQ3ZPSHZ0Q0JRb19Rd1RiYWxMemFmcUJPdFY3N3FLYkxkaWd3Q1diMktNc3pSeEdPd0dKQ01admtrTExMLVE?oc=5",
-   "summary": "Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum? 24/7 Wall St.",
-   "published": 1798424580,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798428070,
-   "id": "18588dd995818ead",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9c618b3e31d30b1c": {
    "title": "Binance Completes Integration of USDC (USDC) and Tether (USDT) on Monad (MON) Network, Opens Deposits and Withdrawals - 2026-12-28 | Binance Announcements - Binance",
@@ -1027,27 +931,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d9240c0acd558f42": {
-   "title": "U.S. Government Is Both the Largest Bitcoin Holder and the Biggest Wild Card — Sell-Off Fears Are Shaking Prices - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JbmlkeS1mYUVkUkxKZzFiVEpqUWVqa19MNmo2UGNKbU5QeU9tY3hRZkZGLUdVLWRkaTZZaU5fOHNvb1BHbERQbnozRzI1Vm96ZEZ2UE1ESzNlemUtWUhoNmxfcHZOZWJuT09jRlJUSUZseDR2aUE?oc=5",
-   "summary": "U.S. Government Is Both the Largest Bitcoin Holder and the Biggest Wild Card — Sell-Off Fears Are Shaking Prices BigGo Finance",
-   "published": 1798424700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798431667,
-   "id": "d9240c0acd558f42",
-   "score": -0.809,
-   "words": [
-    "sell-off"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -2886,23 +2769,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6b7baca96d7f767e": {
-   "title": "Euro Set for Worst Annual Performance Since 2015 as Yen Nears Japan’s Intervention Threshold - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY0dkMjZicWRGSWxxNkFEOVIwOUNVOEVSVTctVUVMVVpWcEpEZ2RlWTF3WGpOcklDdDdMTDBoSEJDcXFfTlYxZF9YeXFibnhFRDY1b0c0MEJ1Q3FYeVJvVXBkYzBMT2pNTlp0NVJ1TGFrT0RXanhRekx0SFZLN3VsOGFJck1sUFVMTGtzNkRYaWxnb09aQVEweWN2dWFCNFEtZERrRS0tY0pJRzVBcG1UTEJFVEpUVjdBb25GdW1TTmNPSGFXZk8yNWlseU9jcmRPVFRvZU1NMDFCUDdYVllTaElabldDOUxTU0ow?oc=5",
-   "summary": "Euro Set for Worst Annual Performance Since 2015 as Yen Nears Japan’s Intervention Threshold TradingView",
-   "published": 1798424520,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798438869,
-   "id": "6b7baca96d7f767e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "0d1f6992c3e937f1": {
    "title": "Ringgit faces testing first half as further US rate hikes loom - KLSE Screener",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUHlLcm02WHlGdGtBeGRUOGZuTVdVd3FNWFliYlVtYm4zb2Z6Y0NFUWdKV29qZEhmaXlDZ19lODVOZXY2Z1FLbkdCZmxoclVRUTJESWl1TFVGQkpTd3ptRVBCVTFPeGJpcmxSdkx6dHQ1M3FPTEtjQ1hQZVFyUGRFeTJVX0lzRkxKakFrOFdEbjlKUlFFaThnYk9BLU95THRnd1BRWkhSSWJabHhLYWk2NkNR?oc=5",
@@ -3419,23 +3285,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "729efff18fe1f861": {
-   "title": "Nvidia Faces Tighter AI Chip Export Rules After Trump Reversal - EBC Financial Group",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYUVVHMDRkdUF3dnZMT0lCc1piZU1ZOFpaUGhpWmEwblB4NUdaVTFMU0Y4VERwcnZJU2NROXg1QXIxTUl4dVhveGRHRFNiejNIbzV3VmdQQUpRUVBITGxMQ3dEWUZrU05aLXc?oc=5",
-   "summary": "Nvidia Faces Tighter AI Chip Export Rules After Trump Reversal EBC Financial Group",
-   "published": 1798424700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798440674,
-   "id": "729efff18fe1f861",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4581284bc48234de": {
    "title": "Gold Slips as Dollar Strength, January Fed Rate-Hike Bets Weigh on Bullion - BigGo Finance",
@@ -19484,26 +19333,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "383eac1f8c49c5bd": {
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB?oc=5",
-   "summary": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates CNBC",
-   "published": 1798424880,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798480268,
-   "id": "383eac1f8c49c5bd",
-   "score": 0.221,
-   "words": [
-    "lower",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "4dd222331af8fc3b": {
    "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
@@ -43552,7 +43381,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5d2805b40dd62cc8": {
    "title": "Cardano price Today at 11:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -53111,7 +52940,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "3e79c24851c3b701": {
    "title": "Dogecoin on Dexsport: Native DOGE, BNB Chain and Deposit Minimums - Crypto Daily",
@@ -53487,7 +53316,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "32f18df30e272da2": {
    "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - Coin Edition",
@@ -54176,7 +54005,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "a414907fe9f4ffc6": {
    "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54210,7 +54039,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "d60a7d7e21e0cc07": {
    "title": "Cardano price Today at 4:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -54963,7 +54792,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "1292626c7c4ba49d": {
    "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges",
@@ -55212,7 +55041,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "0cd9231e7039a207": {
    "title": "Ethereum ETH (ETH-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -55231,7 +55060,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "656cc252cf65ef3e": {
    "title": "1 CRO to XRP - Cronos to Ripple Live Exchange Rate - Bleap",
@@ -55790,7 +55619,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "2e531565d1ae1b17": {
    "title": "Bitcoin Rose After All 3 Binance Deposit Alerts Covering $239M - NewsBTC",
@@ -56424,6 +56253,209 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "c744d6f4ec6af2fe": {
+   "title": "Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CWnF2V1RINWl6UFR3eWV4elloUVE2T0tpM2k2UWtwZUtOSW5sRnRwTEpWX0Q0QUlxYllPRTZaNEtiYmU5cUlGNXlCTVY0UzlFX1VXQzhud0NIM3MwREo1U0VnNlNFSXNz?oc=5",
+   "summary": "Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 Newsweek",
+   "published": 1798597680,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798597891,
+   "id": "c744d6f4ec6af2fe",
+   "score": -0.905,
+   "words": [
+    "bans"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "369945855d05ae8b": {
+   "title": "Ethereum ETH (ETH-EUR) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PaVJLY2FrWVBUeDIyTnFCYW9OZmx2RHdOOUhmNTRvanpqeUxwWk50d19VcnVLMmpYWjdiZDlWNmVFUXlKcEVqVEYtS1A4UTRneGVnRXBn?oc=5",
+   "summary": "Ethereum ETH (ETH-EUR) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1798555431,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798597891,
+   "id": "369945855d05ae8b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d681f4779e5f3be6": {
+   "title": "Ethereum pauses automatic attester slashings on January 7 - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWtXcVp0NzFDZ3NPLUJQT2x1bmdVb25scTg4Zi14T1dOcTd4R0JTaVBXTUYyNmhpOURMbm9xVzZlYjI4c2FhVzNremx4b0J1QU92LWRpa1FoZ2lwaDQ1cm5aVjI2Z243cmtJaDMtQ1lOZTlYa3Z0Z1g1cGVaMGNBNXB6dUdlUXZ6Y3Jsd2pwLWI?oc=5",
+   "summary": "Ethereum pauses automatic attester slashings on January 7 grafa.com",
+   "published": 1798597189,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798597891,
+   "id": "d681f4779e5f3be6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f920f97ea39dc21b": {
+   "title": "Solana Switches to Alpenglow Consensus: What Changed on Mainnet - Ventura County Star",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSkduWUt2VVdPc3FnWU12ZUs1ZloxRWp5NFBKMW1nMlUxVE0yTlFUQS1lVTM2MHpwSEl6V2hmc3hYd3MwQ3BIU1JEWnFCQTVtcTVabzhnMUpWc0J0WlNQS3pGQU1EbGx2S3ZKOTBHNnhHY2VSZGVEdlV4bEs2UkJTdkplSURyY2xTaElMWjRtcW84c3h4eks5ekIwVFhlMUFSdW9SaTg4LWM5V1hSV1JmNC1VLWdyUjVZZUR3UDBUZk5SanVyVHBiVzhnTFhNRG0tMndiLWlPTGJOVjA?oc=5",
+   "summary": "Solana Switches to Alpenglow Consensus: What Changed on Mainnet Ventura County Star",
+   "published": 1798575900,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798597891,
+   "id": "f920f97ea39dc21b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b559e9b0d87ffcde": {
+   "title": "Solana Price Today, Historical Data & Market Cap - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uWmlFYjVEZ0FBblRrSXRsZy1PNGhvOEl6WjRONVdYQUhRZDlpMFJXLUR4bEdNeUZGZlZpcTB5SjdtV2Fpc2JrZGlhckRENVBUMmFVRkdGRWpUeEV2?oc=5",
+   "summary": "Solana Price Today, Historical Data & Market Cap Bleap",
+   "published": 1798589100,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798597891,
+   "id": "b559e9b0d87ffcde",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2c455fc39b8d8135": {
+   "title": "Brazil to Impose 24-Hour Delay on Crypto Transfers Over $10,000 From January 1, 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObkdwaUJNRFFFUmF6cnlwSVFHNG12V3pWQUlGZjg0WWl6VXAxelZoRkwzSF9HRVJyVTI2eUVURXlrMkJPbnFSNUhobTRqa3ZjLV83WEJuNkFmZFV4bzRNRlltUVJIcS00eDhuOEQxdTBmcmlXRWZaOEpnVmo5WVptZV9vVjB1OEdIUzZBcDYzRjVUbG5VNi1Vbk9ZbklBd3FWZTBVVmF0LVAtTFIxRk12TlNacVdzOXF6X3BDX0ttbm1jWU5Tb0lyU0xHMVpOTnRNWTNSZS1pYm9RdzhOWkE?oc=5",
+   "summary": "Brazil to Impose 24-Hour Delay on Crypto Transfers Over $10,000 From January 1, 2027 TradingView",
+   "published": 1798590960,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798597891,
+   "id": "2c455fc39b8d8135",
+   "score": -0.422,
+   "words": [
+    "delay"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3bc1248206b39e7": {
+   "title": "Gold heads for worst year since 2013 as iron ore and oil extend commodity downturn - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVjBhQ0syS1pzbXVYZ3ZNWXNObnVwcHViRi1fSk5YeHY5Vy1pY0FIVU1RLXpCX2xGYUVOejI2WlUyWXkyNmlEa251NXFWY1lzeWY5dTZad3VrWHNyWkZtWi1ubTZCYTJOejhsck9scXFxZkVUQzVqMTZUeFBncGNuUUlR?oc=5",
+   "summary": "Gold heads for worst year since 2013 as iron ore and oil extend commodity downturn Yahoo Finance Australia",
+   "published": 1798595700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798597891,
+   "id": "b3bc1248206b39e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7bf180b40472159a": {
+   "title": "Gold holds steady as markets await Fed minutes for rate clues - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWHJLSUp2VF94UVh6RVM2R3pWRnZFVUJ3dmtVd1JVbGFLQ194eFJDazZ5ZTQxU3hqMnFnU0RtdmFnVHpKbmZmSHdJRXVaTnhWV3U4UE5rUjZ3OFR1cnRXamdaQjFLQjY0OGhZLUFBWkhTakh0aTJjUWExeXdMNGFUNEY0N0pNSG9neUc2RlQwcHZUSWpNZ043c0dIdl81WHhTTkRPY0VpSVRodE5vaC1aY1dmU3RVWG00NW9nRWJEc1Nvdy1XRFN5dUl2b2xHYlhMeF9WUjExONIB3AFBVV95cUxQZnNqbXJueldPejZHc0lyQTM3N3g0Rl9EZ2dDaE5nVzNVcUFJM3Z4QTNaTThQZ241eWR6NGhiVTlZRHZBQWtSTFB4ckl4ZEcwTlhRWi0tdS1Eb1RacHNmREJydk4wRmszb1VoZVRjVGkwZm9GNmE1TmFYVW5JR29mX2M0T0VuUU5LS2xrc0xfNFVfQTdiNlI4S3ZZdThRQkVUUHV0ZXdZdEh5aVQyNmFrZC1JRVZIVHRxNW5kVEg4SDE2M0NIOWJfRXFoa3lxVXVCa1QybkZ4cGdieV9D?oc=5",
+   "summary": "Gold holds steady as markets await Fed minutes for rate clues The Economic Times",
+   "published": 1798596186,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798597891,
+   "id": "7bf180b40472159a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "5f103d73bf66b1f1": {
+   "title": "Are markets preparing in advance for consecutive Federal Reserve rate hikes? U.S. Treasury sell-offs quietly \"awaken\"! - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdHdlU3NtTXpBb2VES04tNWhhM0FUYmE5NE5iOElTSmVlcjV5eG9ya1JNVTBvZnBRY0xsaF9nVmFJMndXRnBFcEdWdlBTcWs4VXRDWHpVSEgtOUVQcFVOa01fQjBvZ2xPdFpzVjk1R2VWT3JBZzd2aE5mUld5ekI0MVFLcjZlQVUwUFNXZExxampGRExydEhDR2RlY3M4N1d4X2Nuc2tKZEpHeEpFMFZhbWNtOA?oc=5",
+   "summary": "Are markets preparing in advance for consecutive Federal Reserve rate hikes? U.S. Treasury sell-offs quietly \"awaken\"! Moomoo",
+   "published": 1798591329,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798597891,
+   "id": "5f103d73bf66b1f1",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83b381eab6b17e5c": {
+   "title": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:72b9e1cfe094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWOUF0N2dpeDNSU3RsOGoydGwwQ3hhNWZIa0twaG5mMEJJV09jc185eVUwaFYwWnQ3VnJ0R0dnUU5aX3hwdVJUMHE2SHJrVTRSbkpJbENDSE1HR3hCTy1jN0hVWFo0Z2M?oc=5",
+   "summary": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:72b9e1cfe094b:0 TradingView",
+   "published": 1798596060,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798597891,
+   "id": "83b381eab6b17e5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "19c3c7c8c4333eac": {
+   "title": "Gold holds steady as markets await Fed minutes for rate clues - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRk8ydUtBbFRMbWx6T2Z5dnFrcjc1OVl5RWRBcjBiRm5zWXY4SHE0SEwtTDZMOVFueTNnMGFiRHhLLUMtREYyQWxMYmZlazdPZGptd3FiZTE0M2tGMzI4bnJ5dnNTVDZBMDM4VGpDTzdhbk1OR0dqcFY1NmhJN0R5cFVuUzhFQ0U3TWs5VW5lMGRtdkJYWkJBUXdxZnF1c3ZwN2FkM280Vm9YU2xPRHl1eGktckI?oc=5",
+   "summary": "Gold holds steady as markets await Fed minutes for rate clues marketscreener.com",
+   "published": 1798589777,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798597891,
+   "id": "19c3c7c8c4333eac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
