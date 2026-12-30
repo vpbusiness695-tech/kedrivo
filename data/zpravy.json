@@ -1,103 +1,5 @@
 {
  "articles": {
-  "beb683943078e75d": {
-   "title": "Coinbase Reports Three Solana Deposit, Withdrawal Delays Over Christmas Holiday - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lN0tfNG9TeEM0YVM2MENsUlkwSkRNWHN6R25ycG9PMHNvMjYxTFd5LWl5eWp0bFhRSS12S2RNMU9Fck5MbDRTNmFmTE9jZklXamZLUQ?oc=5",
-   "summary": "Coinbase Reports Three Solana Deposit, Withdrawal Delays Over Christmas Holiday bloomingbit",
-   "published": 1798497126,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798497666,
-   "id": "beb683943078e75d",
-   "score": -0.422,
-   "words": [
-    "delays"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "50641dbb18fffb7a": {
-   "title": "Bitcoin and Ethereum slide as US strikes on Cuba heighten geopolitical tensions - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ROTRobG9YRllrNnUyZ1JtX0I4cjRDeExOQ0NMVDV5cVhURkpjckJSeDJpSVNhUjl4VGd1bHI1QlJvQWtnX3J5MWluNWhObWtlQ0lLajNmNy1weDg0bklSc3hBNFhGQmxGR2NqTXpnR3JyQWxE?oc=5",
-   "summary": "Bitcoin and Ethereum slide as US strikes on Cuba heighten geopolitical tensions Crypto Briefing",
-   "published": 1798497111,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798497666,
-   "id": "50641dbb18fffb7a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "a20ce9e2a8d33ab7": {
-   "title": "Michael Saylor’s Strategy Pauses Bitcoin Buying - The Information",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHcxTnVBX0xnNUVNSEdGOFpGQ3dUMUwySlY5QWZObm9MdzlBUmFNTFVSel9jWHJPYy1uQWIwTTB2YnNhQXowb3pTNUNDWUZNSTBxRG1ZQXRKclMwZHhNS1dHQ09EbWM0UGxNbFlsNXBJZ2Zmd083SU9wZVBSZWRvcUdHWWNDaWE1MERONDFIbms?oc=5",
-   "summary": "Michael Saylor’s Strategy Pauses Bitcoin Buying The Information",
-   "published": 1798497540,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798498268,
-   "id": "a20ce9e2a8d33ab7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3942a878a1502993": {
-   "title": "What Would Buying $100 of Dogecoin Every Month Since Its 2021 Peak Have Produced? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR1JqYl8wS0RHR0J0UWZWaFFwd0RqS0ZROXNsU3FIT29ic2F1SmFvcmxmZ29zRDhDX3dIajZTVjZoczJ6cUdoRnY4aS16ZVF3ZWVSOVZ3Z2x6RlVYMFBIMllWVGlCWTJXQ05PRHdHcTl4QkhxRmpDNldGUWxPYTdLWTEwdk10Vm9EUk1QYkY4ZUtsNEhGbVczWU1SUWl2dG5KMWlIazlSUEZsanExOTFkNzNySnFSNlNqS0dFZGtJWGQ5bUlaSkhYcDlsRGpUU2dJVXZXMA?oc=5",
-   "summary": "What Would Buying $100 of Dogecoin Every Month Since Its 2021 Peak Have Produced? 24/7 Wall St.",
-   "published": 1798497420,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798498268,
-   "id": "3942a878a1502993",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6a8fbb7a6eda123": {
-   "title": "What can investors expect from Bitcoin in 2027? - Burlington Times-News",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObE9XeUtjS3l0ZDFOZ0tBQ2NuVF9aLXo1dzBVSElrOG0zSlJDelV5Y2dyRFlBVWdvdEVxWGwyZDlZY3RURWlWYVFOWTcxYzlzOFZTUk4zdXdIWmVCOU16a1VwOXBraTFndjhkbzJERXg0aDdMS0pPalc2VXVmWlNkdVFOdll3UFpIcHFwWXpZbHptQUlYWU5xUEU1RzkxTWhnWDU0SGc1c1hEUWJMUXZOb3l5cGVBblBhb1VsTHc1ZmpuZmRoRnhJOXF2V3ZZVklz?oc=5",
-   "summary": "What can investors expect from Bitcoin in 2027? Burlington Times-News",
-   "published": 1798497660,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798498904,
-   "id": "c6a8fbb7a6eda123",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4fd50eb1c65b4e23": {
    "title": "Which Could Return to $100 First: Solana or Litecoin? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkVPN0V1aFlFUThlMGJQS3hfSGx6MjcxU2RXU21VM1ZXVlpMUjRTOVZpaTBOYnJfUXdOOUZKRDNfelRjV0p2T2U3VGtqeExhQk41WWhsV0lNYTFBamVIdDlubFBYWHduOWY2T1hWc24tM0loeXBRb29XX3oyanlCOXJvdnBwQTVBT3BwOXdMR0JZWC1OM0pnSjFTN0h0cXRIai1tWEExVHN0TlExeXc?oc=5",
@@ -235,25 +137,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "b49df11b0e0a9c0d": {
-   "title": "POINT-COUNTERPOINT: Fed rate hike squeezes poor, middle class - Tahlequah Daily Press",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNGV1UXJ4cXQ4dzhvbFRtN2ZaVW10cW4xbkhvVG1iN21SSlBJT3Rrb29rN1RMVHI0dUU1eGpIeGxWYUg0T1l3dEdRRXpQbmYzWHphVEMyd1BXLWNiRDFuN2JZYWlmaFNFUTRPSGkyWVRCZGF1TDIxRlZMZEFyRDdkQW1XVllHX0VtWGd2MEpFLUpPX0pPNnowZnpFNUV3MTlYeDZuUERpby1xYXNuTHdvcjhwSnhUbFhiMFlrdmpVN0txbUdJY0UteG1vUlpZbW00NVFpQllxSFZyRklXODU2Rll3dXp4eG1N?oc=5",
-   "summary": "POINT-COUNTERPOINT: Fed rate hike squeezes poor, middle class Tahlequah Daily Press",
-   "published": 1798497600,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798499483,
-   "id": "b49df11b0e0a9c0d",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "0cc7accb512f8135": {
    "title": "Ripio Users Report Withdrawal Problems During Maintenance",
@@ -477,25 +360,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "52823b189da8249f": {
-   "title": "Ethereum Tests Quantum-Resistant Security With New 45K-Validator Devnet - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQODliVHhBcGcxMnl6dU81Znc5SlRlLXJTZGxEcHBDMTdLU1hNZWdNVjlRUW1zWXlBNmtsUzloelh4aXBWMUhpbU9yS2ZjMUYxM1JZQ3NHRjV3Q29hdGJxVjlpMlZUZHE2YTdLeUZfdHZmZzdET2lHeDZ0NkNoREc0SXdNYnBBUGIxaXNPZkFTUjA3Zw?oc=5",
-   "summary": "Ethereum Tests Quantum-Resistant Security With New 45K-Validator Devnet CryptoRank",
-   "published": 1798497603,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798502512,
-   "id": "52823b189da8249f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c86781d125e883a4": {
    "title": "Orlando Housing Market Slows as Fed Signals 2027 Rate Hikes - Hoodline",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT09iak5tQTZIWE5pZmUxN3pQZ3hnbG5JNl9zdG5MX0xoZGV0UjZtWlpnU2R5R0laMGF0dHByVVRZbFBLSUpqNGdURlJqVDhGbzFLUkNZX3FUZFFIQ09PS0JGN2hFNzNaU3dxbHI3aFFjT2paR0ZSX3FhZm9ORWJvYnlmNkpEaFQ1aXVnQlZrU21KOGJZWldRNi1B?oc=5",
@@ -624,23 +488,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 17
-  },
-  "7cf4ee53f0b3c8cc": {
-   "title": "BitTorrent Price Today: Live BTT Price in USD and EUR - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMMEJhOExmTzk0cXRJV29NbjJuWlZHSDJhc1JCOW9ZVC1rRmFuNVJYVUJRT1JkQnJQVlVsRy1MbkxSMGJ1YmJaLVFXbDRVeUVqclBQSjF0Yw?oc=5",
-   "summary": "BitTorrent Price Today: Live BTT Price in USD and EUR CryptoTicker.io",
-   "published": 1798497648,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798503065,
-   "id": "7cf4ee53f0b3c8cc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "867f82b9018585a4": {
    "title": "No NVIDIA? Bank of America predicts chip stocks will bottom out and rebound in Q1 next year, naming its \"Top Five Picks\"! - Moomoo",
@@ -1021,27 +868,6 @@
    "coins": [
     "ETH",
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "392ebd367cb2417c": {
-   "title": "XRP Price Drops 5%: Can Bulls Defend $0.78 as Analysts Eye $15 Target? - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZFYydS14SVh0V1FxS3FrTHZiQi1uY25yQlNITWxrdTRpWkZHejJMLUJlOFhZWFp0MjhDTElyR252R2hDSHhmTzVjaklLWDByYUl1Y2RPUGIyZ0dsRWFteTN4MzJUWGh2SS1aWFdoT0lqUVkyUVNXVGFtZFJWU0NRNEhXRUZuQ2dTa3dCb0d4eGFpVkI3cHdsOHlwWXRvVFBIX2xnSDBB?oc=5",
-   "summary": "XRP Price Drops 5%: Can Bulls Defend $0.78 as Analysts Eye $15 Target? CryptoRank",
-   "published": 1798497616,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798506107,
-   "id": "392ebd367cb2417c",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -27673,7 +27499,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "417735218cbf1939": {
    "title": "Solana Price Prediction 2027: Can SOL Recover to $150? - Coinpaper",
@@ -27804,7 +27630,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1da86edd5b0f4959": {
    "title": "Dogecoin needs an 8% rally to reclaim $0.05, wh... - Pluang",
@@ -28570,7 +28396,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "6b6bc0062eab615b": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -29957,7 +29783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9e53e022317658f8": {
    "title": "ETH: SEC Form 424B3 filed by Ethan Allen Interiors Inc. - Quantisnow",
@@ -35026,7 +34852,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8b37995349931506": {
    "title": "Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern? - Yahoo Finance",
@@ -35374,7 +35200,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "717681b5627455fa": {
    "title": "Cardano price Today at 3:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -40421,7 +40247,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "809eb0de454331bc": {
    "title": "India not adequately ready to bring regulatory norms for cryptocurrencies: Par panel - bfsi.economictimes.indiatimes.com",
@@ -42161,7 +41987,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "77c72590cd0a07a3": {
    "title": "XRP price at Dec 30, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -43850,7 +43676,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "770ce8292865e118": {
    "title": "Coinbase Confirms $87.5M Solana Exploit — Hackers Began Testing the Attack 19 Months Ago - CCN.com",
@@ -55920,6 +55746,72 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "ad82058a6e147020": {
+   "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+   "summary": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower. This post Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "published": 1798670185,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1798670478,
+   "id": "ad82058a6e147020",
+   "score": 0.885,
+   "words": [
+    "lower",
+    "rally",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a1e945445dbd14d6": {
+   "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+   "link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+   "summary": "Bitcoin Magazine Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum upgrade remains a set of draft BIPs with no activation details. This post Waystone Compromise Brings Bitcoin Develo",
+   "published": 1798670073,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1798670478,
+   "id": "a1e945445dbd14d6",
+   "score": 0.664,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0724f599e56b646f": {
+   "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+   "link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+   "summary": "Bitcoin Magazine NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s The NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin's signatures. This post NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s first appeared o",
+   "published": 1798669959,
+   "source": "Bitcoin Magazine",
+   "kind": "krypto",
+   "first_seen": 1798670478,
+   "id": "0724f599e56b646f",
+   "score": -0.482,
+   "words": [
+    "up",
+    "warning"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
