@@ -1,46 +1,5 @@
 {
  "articles": {
-  "af17653c5315a7db": {
-   "title": "Bitcoin Sets Record for Longest Bear Market; Market Watches Whether It Can Hold Above $50,000 by Year-End - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeU1pNUJEbVZIcVBucHZfZjNpQ09jTFJHRzhJczF4TkN6ZlJkLU96eHdfaldTSmZKS0cwTmxnbldLN1U4X2h2amJfQkEwdmtCMUVQNC00aFpnOVJlY0NYZ2s2MDZWU3BNMEw3R0FIOEpRdXpMQWNJM2FYb0g3V0ZqTjhfY0hhTWZMVUgyLXhmdXhRSTFlWG1ycW15OEtRYmc0ekJRcGFXOFBmQlEtdVRn?oc=5",
-   "summary": "Bitcoin Sets Record for Longest Bear Market; Market Watches Whether It Can Hold Above $50,000 by Year-End Moomoo",
-   "published": 1798425114,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798425675,
-   "id": "af17653c5315a7db",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d2ac80ab18173d02": {
-   "title": "Trump calls Federal Reserve 'most dangerous enemy' of the U.S. in renewed push for rate cuts - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHMxUG4xTlNJeUNobG9rSm1qdW9oVWJVZ2F2aHhuekFhRWZreVpRMW1ZLTZXTUlCWFBqb0V6aFBqQlpCeVRJc2tueGQyWFkzaHJXMndkVUNLUG1Lazhwdm1WZ3ppRHRoeEdYd0diOUF1RXZEVC1hWUFJd1JMVVppbUlkLWdwU2dwdzhmX3lUczVBS3NLYUhEcGpCWng2dkVfWVdEUXRGclNxN2hyTGc?oc=5",
-   "summary": "Trump calls Federal Reserve 'most dangerous enemy' of the U.S. in renewed push for rate cuts MLQ.ai",
-   "published": 1798425497,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798425675,
-   "id": "d2ac80ab18173d02",
-   "score": 0.929,
-   "words": [
-    "rate cuts",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6e9d6cd1043bf7db": {
    "title": "China submits draft AI law to top legislature for review - Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NWXR4dmxBSjdDLW9Xa3lpNUY4TmJWNnRqbWg5ekp0ZzVmUkRjTVI1WEpIRlc1ODZ0U25vLXZZWnZnNGQ1WTlUcGxRYU9laTlrclZaMHNTa1VMdWtSSU5XaWRUSDl3eEtaRS03SVZnNA?oc=5",
@@ -398,27 +357,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "419668e6be33e812": {
-   "title": "El Salvador Plans to Shut Down $1 Million Bitcoin Citizenship Program, Visa-Free Status Becomes Key Variable - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hb19qMW0wdWNmYm5jTHdtZTRWYXE4SHJfTHRuMGpoNEN6eE5iRUhfRnhMX0hMSkpnenNicGUyT1F3VTY2LU5DbG9LM0U2N2VEZEdMdXZvbjZFbWNUdEV1R2toMzdrMVMtcFhFYXZ3V1NRN2NpQkE?oc=5",
-   "summary": "El Salvador Plans to Shut Down $1 Million Bitcoin Citizenship Program, Visa-Free Status Becomes Key Variable BigGo Finance",
-   "published": 1798425300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798428691,
-   "id": "419668e6be33e812",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1415be1a335b4c9f": {
    "title": "US-Japan Rate Gap Stuck at 2.75 Points; Yen Breaches 162, Five-Month Low - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fOW1zbDgzZmtjLXFuUzc1eEhYLVB0Vko1cVVkTHVlVFN5UVVWRmNIbDN0eTBaMzBZQmN5OFpiNzJjOGlIcTZmODk4WG82RUMtS1JrY3B1SVNTclNjUmxhUUtENGpJMzNTRlJFZ2lJSHJXZ0RmOWc?oc=5",
@@ -590,25 +528,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "98ff9a8b9c53036c": {
-   "title": "Bitcoin Well Explores Strategic Alternatives To Strengthen Its Financial Position - Investing News Network",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRzNZeWltSk41M1dEUU5iYVZEUWhRZUFidWczbHYxajlIWEVUYm1vN3VjVEVCU2RMTHVKamhLT3o2bFg0eWR5ZzhhS2wyWlpQcmJ0bHd1NFBFb3d6NEpzbkZIVWVmWHFaTkZVc0ItcGFMMHdWMmFrN0VBekhadHJpcUhYTEtuOGVtTDVZbGtqeW51Vk1Cem1BM2l0d3o4T3VubGJpQ1l6SG5LbFNq?oc=5",
-   "summary": "Bitcoin Well Explores Strategic Alternatives To Strengthen Its Financial Position Investing News Network",
-   "published": 1798425668,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798430420,
-   "id": "98ff9a8b9c53036c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1030,23 +949,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "5f1d3dff2f3923fe": {
-   "title": "Israeli Officer Accused of Using Secret Information to Bet on Polymarket, Making Over $45,000 on Iran Bets - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZzBDUmlXd1lYbzVoWkw1QmZYeWpXZ2owaktXMGt5MFVsUnJ1R1VDOFdpSXR3Zi1oTUVxT0FPXzlpa0lqdmlZOUp0VzZFZDFEamR6Y0tvdjl0cmtyZEhTZmNhVDBCdlBTV3NOTUlEWmtlRkREWXFxOURhVWM4Vmw2eU1kN183V0FZbVIzZDFFcUZlTHo5ZFlPcS1vN2NJNnVHb2hjMXZpZ3k3RzVDUFI4UGlvSW5LMmZneEtaOTdvUG5uUTJnZG1iRDNkbG8wTXdPSkgzSHpQbERCdw?oc=5",
-   "summary": "Israeli Officer Accused of Using Secret Information to Bet on Polymarket, Making Over $45,000 on Iran Bets Koin Bülteni",
-   "published": 1798425650,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798431667,
-   "id": "5f1d3dff2f3923fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4608897c185bf67f": {
    "title": "Private Credit Expands into Obscure Niche Assets, Buying Everything from B-Movies and Garbage Trucks to Whiskey Barrels - WEEX",
@@ -12586,25 +12488,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "aa6c3cbb20ea5d9d": {
-   "title": "Current price of Bitcoin for Dec. 28, 2026 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MMXJwTEp2YTlnNWdfWkRvMGthN2FFSi1YWHlhaHZBSVZUS3FaVHdLQUF1VDczYVBtTC0yeXZCX2dCS3VGXzlYVXBXdjNuVnpueGt6QmJaTkpncnJZWVJtQXdiZGg4VWM?oc=5",
-   "summary": "Current price of Bitcoin for Dec. 28, 2026 Fortune",
-   "published": 1798425096,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798465271,
-   "id": "aa6c3cbb20ea5d9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0a5a8e59246e2c61": {
    "title": "Strategy Stock Falls as Its Bitcoin Paper Loss Tops $23 Billion - Benzinga",
@@ -56456,6 +56339,61 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "1d5e9028ff379e9c": {
+   "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
+   "link": "https://www.investing.com/news/cryptocurrency-news/changer-stablecoin-wallet-launches-industryfirst-wallet-score-for-all-users-after-15m-global-installations-5107037",
+   "summary": "",
+   "published": 1798597934,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1798598493,
+   "id": "1d5e9028ff379e9c",
+   "score": 0.245,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bcaf85a869dcb018": {
+   "title": "Make Ethereum Great Again Price: Live MEGA/USD Rate, Market Cap & MEGA Price Chart - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yNEhtX2hJbnlPR05YbklJYkxDSkpXMVNON1JveFRtbzJMOXEtSExHOEZRbzdiZWNIaVVBZmtRTnRkSHFLdzRMc2ZnanlSM0t0dWtYWHhKRng0S3R1dzZGZ3NsTFQ2NXM3?oc=5",
+   "summary": "Make Ethereum Great Again Price: Live MEGA/USD Rate, Market Cap & MEGA Price Chart CoinCodex",
+   "published": 1798578607,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798598493,
+   "id": "bcaf85a869dcb018",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "980536eb0063ff29": {
+   "title": "Dollar perched near 22-month high ahead of Fed minutes - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RXzNSbXRMc280MDFqeUZGOEs0b21PZG51SXhvOTVSSWo0bFk2TWxwX3lDRnlSTWNGTENkQUZHb2VGTHVNcWhla1lkaHd4MVJUcEFFOVVNUFhaLXYtUXNPcnhCbkU5X2hJT1VLelJOMTg3MTdqNjg3RHZwSzk?oc=5",
+   "summary": "Dollar perched near 22-month high ahead of Fed minutes AOL.com",
+   "published": 1798596300,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798598493,
+   "id": "980536eb0063ff29",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
