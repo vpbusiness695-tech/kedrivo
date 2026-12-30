@@ -1,85 +1,5 @@
 {
  "articles": {
-  "38781698eb3c0eb7": {
-   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
-   "published": 1798422083,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798422670,
-   "id": "38781698eb3c0eb7",
-   "score": -0.501,
-   "words": [
-    "exploit",
-    "rally"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "5235f9c2d39cb64d": {
-   "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com Canada",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVGFZMmo5M3ZGd01Ra09ndl92X3FjTXh1cS1pNHBqZ016aTNMQUszY0R6T2JOTVo0MVN4RkRtdkhpWG9IZGFPdjVXSTdBRFM2bXBNRlhEaDIwMUtsM1ZydnUtQlV1OWEyZ0RQdmF0TjIwS0lVdHNxU0xzaWhxX1BjQzF4SDVjT3dVa1o4VTdlRGRHeDA2MS1LLUU5MlQ3WWdMT1VEd1BNS05UcFM2bG50Vw?oc=5",
-   "summary": "Gold prices slip as Fed rate hike bets, firm dollar weigh Investing.com Canada",
-   "published": 1798422182,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798422670,
-   "id": "5235f9c2d39cb64d",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 5
-  },
-  "4857ebf3c64250be": {
-   "title": "Can Dogecoin Reach 50 Cents Without Another Meme Coin Mania? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzlPNUVrNUFJTEhSMVpXS0NxM3B1akY4Vk9DUEV1c01oN0RIbzZoLUJ2OUdGQ2x5YXhveC1NZTc2SmZaYVRieU5QamtGZHBObnB6YTZ1dDN1NlRsaDhmN0pZbUMtTjhWUWlzSzFHYndUZ2FmUnk2Z0FSX2ZieXI5b2w1VWRQdWJKM1JVNkdCRlM1bEZQSUN3WFdSdkZlWmlaTFZHSnNUS20wMkNGZ3gtWW5ZRXFxZ2IxUVE?oc=5",
-   "summary": "Can Dogecoin Reach 50 Cents Without Another Meme Coin Mania? 24/7 Wall St.",
-   "published": 1798422540,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798423306,
-   "id": "4857ebf3c64250be",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dff1c3dfbb1996a7": {
-   "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com Australia",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcDVOOU5FNnhla21ubmREcXlQQ3h6VDNHcUw3WkE5VVRzU1FLYmVMVmRELU4xWnJqV0Vzc29HZFFfbVFDREZGc0FBSndOcElVNXN2dGxWZjQtNFZFZTZ3M3h6WFZIa2d3QnhSRmZKMjgzaTVxUXBXOTVJVlU3MmhZWjNPVHdCcDdqX3hPNFUxR0tYM3AzVmwyQm5MRWMta3NtSDhXZnlwYlhSYW51NUlobQ?oc=5",
-   "summary": "Gold prices slip as Fed rate hike bets, firm dollar weigh Investing.com Australia",
-   "published": 1798422216,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798423306,
-   "id": "dff1c3dfbb1996a7",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 5
-  },
   "ee42f6a67b526f3b": {
    "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
    "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
@@ -121,25 +41,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e2011dd09fa9c9b5": {
-   "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSjA2NVh2MUFocmRfY2czMXhzX3NLVGFvUmdDZ0lpU080U3hyRkFSYkw2TGtWbU5RR2hBYmprRVRwWV82ZTNhcndKckNsdDF4Q2VoVGUxeUdtVWxuUFdKOG8xaW9QRGY5VFpob1JwSnl1REZCV2lPN0QyamdCeHl4TVp5QmpkYUVYc056bzJBV25UdHhBNlA5bm9JYWYwNjROT1FwX2ZXQ25rLVh1NG5aZU1B?oc=5",
-   "summary": "Gold prices slip as Fed rate hike bets, firm dollar weigh Investing.com",
-   "published": 1798422109,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798423870,
-   "id": "e2011dd09fa9c9b5",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 5
   },
   "be5ac7ab19a3de72": {
    "title": "Trump calls Fed the 'biggest' US enemy over China or Russia - The Economic Times",
@@ -214,23 +115,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "47ffe6391e638a17": {
-   "title": "Trump Says Fed, Not China or Russia, Is America's Biggest Enemy: Wants World's Lowest Rates - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRRFZCMDc0bnphU0FUcDZkUjBELUM5RmtudXUzbXdkdUJNa3ZTenpMMTREY2JOTXFGT05JVEpnTExtSl9yVGZCRmN2c2E4UjM3UUhEdFRPVU0?oc=5",
-   "summary": "Trump Says Fed, Not China or Russia, Is America's Biggest Enemy: Wants World's Lowest Rates 파이낸셜뉴스",
-   "published": 1798422186,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798424474,
-   "id": "47ffe6391e638a17",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7cc2112229a16c7f": {
    "title": "Trump calls Fed the 'biggest' US enemy over China or Russia - The Economic Times",
@@ -568,25 +452,6 @@
    "big": false,
    "cluster_size": 10
   },
-  "49216fe61c105175": {
-   "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWGdLd0Q4SDBjbkJYTDRMRUl0SDA3M3BHSmdndjhIWXNzVWZGUUsxTjNYWmUzN3VMUTl6dTRrNC1jYzNvWHVxaHlWbS1Vcjk3VjlwNzh2OXFlS0daN1lJQVFXS3RleWdsbmhidjl2a01ZVW82WG9FMHF0dW5EQ2JGTjQ4c0RISWhwQmQ4QVFzMWJuR2JNSkFpVVV4U2N6ZUlqa0t2QXRnZHREbk5fTDdMRg?oc=5",
-   "summary": "Gold prices slip as Fed rate hike bets, firm dollar weigh Investing.com India",
-   "published": 1798422238,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798426903,
-   "id": "49216fe61c105175",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 5
-  },
   "e5c9143255d1c39e": {
    "title": "Bitcoin Is Nearly Back At The Average Price Holders Paid — Can The Rebound Last? - Stocktwits",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYmhqc3hZWTA4dzBmUXc4bXIydGFIZEs1MFRlQnJaZWN5OW1ocDNHYVZnVDJfRFlCcXgyYnVuR3JfZ0JLTkMyMVM3VTVMZkQwOG1rRWZ0bFQ0SnlGaFlFUF95aXFObkZpSmRYY3RhUDVvSHMtWHZsc01FbkdkLWV1Z2N0bGpmVW8xV0p1WjVOTTZXYU1IQm5Jcy1XSWRnWFh4SnVnNWhvVTN2RFo1RnY2WUdHM1dNSEZIMW5GYXdYNzdDMDN6ZmlkVFNQVGZEeG9wdFpCeUpTMWItWXBFdlJVWkVzRUJHQW5MeVR4Q3N0NjRKM2ZrMnRfNjhfeXc?oc=5",
@@ -806,25 +671,6 @@
    "id": "851e31b5efe39df1",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8bb5eabf63ff4b04": {
-   "title": "Fed rate rise bolsters dollar as traders weigh S&P 500 downside hedges - VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXZCWG1pY082NlZZWmx1UHR5X3dwTWVJZE16Yk45RzVnTUFvQmNFdE1pekY3QkwwcEtuaGNCMFREUnRqaWxBRWlOd29PS2tDVG9XWk9yWmNBSXRxTzNaMEhjZFJ4Z1NiTTltbUFkQUdXOWo3eGxMZ3lYOTd2emY3SDUzcGdFTUtsQWZkTW04dnJxTzdtRjJRemozN0d5em44VXdFcG1FYi1ic2FjRDluZjJQeXpLdw?oc=5",
-   "summary": "Fed rate rise bolsters dollar as traders weigh S&P 500 downside hedges VT Markets",
-   "published": 1798422449,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798428070,
-   "id": "8bb5eabf63ff4b04",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -27573,7 +27419,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "32900f292a636a03": {
    "title": "Vietnam Issues First Crypto Exchange License to SCEX Under New Pilot Rules - CryptoRank",
@@ -38811,7 +38657,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8aa3993c3d595a4c": {
    "title": "Only 5 Cryptos Saw Supply Shrink in 2026, HYPE Gained 146% While Others Fell - Cryptonews.net",
@@ -39161,7 +39007,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f335e32ebac86f8f": {
    "title": "Artemis Crypto Shutdown: Token Terminal Takes Over Services - CoinGabbar",
@@ -42920,7 +42766,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a051bfe7e8d41536": {
    "title": "Bitcoin bears could predict the selloff correctly and still lose money",
@@ -49680,7 +49526,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8d277eb68193b96a": {
    "title": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy? - Yahoo Finance",
@@ -50060,7 +49906,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "382e438f4ec8bd5c": {
    "title": "Finance panel seeks crypto taxonomy, warns against sweeping regulation - The Economic Times",
@@ -53534,7 +53380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f7fbadd78dac11c3": {
    "title": "How Many Years Until Ethereum Hits $4,000 Again?RTX Eyes Q1 Launch Date As 36M Hardcap Looms - TechBullion",
@@ -54069,7 +53915,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7735b5d1bcb4db2a": {
    "title": "ETH’s 65% Bounce Forms While Structure Softens - DailyCoin",
@@ -55409,7 +55255,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "13e8e6c607ffbd71": {
    "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
@@ -55566,7 +55412,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "417735218cbf1939": {
    "title": "Solana Price Prediction 2027: Can SOL Recover to $150? - Coinpaper",
@@ -56434,6 +56280,69 @@
    "kind": "trhy",
    "first_seen": 1798594870,
    "id": "645c1c50532b2f5f"
+  },
+  "6fa6b9ace1b9fa9a": {
+   "title": "Claude collected hardware serial numbers and VPN information in fraud detection tests",
+   "link": "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/",
+   "summary": "The company says it is deleting device data separately and will keep information where required by law. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798594817,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798595476,
+   "id": "6fa6b9ace1b9fa9a",
+   "score": -0.762,
+   "words": [
+    "fraud"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b1468fca9b62c73": {
+   "title": "21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93NmxPN1A5TUhnUnBfQVlJZk1TbW9WTUVLdUU2b1dwNlE2RVpYbDc0c01JSEE2TDQtdzhWZ0FfWXhWOG5PMV9qTU9RZlRKdzA3OHZWanZUQVI?oc=5",
+   "summary": "21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US Cryptonews.net",
+   "published": 1798594460,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798595476,
+   "id": "3b1468fca9b62c73",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "6b6bc0062eab615b": {
+   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUJnWXN3dG5kXzUxZzN5ckxrUXNZTWhEV0gxRnNDcTdfOE1LNVdfakRQcllvTXBIUjJCaWdWLVQ5R3ZvbVVmRnZ2SllTNElVUU56ZHJZZkZfQ3cyXy1ENEZsb25ZMjE5T0RjMGxkTjNobU5UMWhZanctTVdUZ0ZyRW9YQ191OWhsMGNLMWVzR2N6bUtKNXJ4WDk3NE0zaERHUUZSTw?oc=5",
+   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
+   "published": 1798590919,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798595476,
+   "id": "6b6bc0062eab615b",
+   "score": 0.291,
+   "words": [
+    "crash",
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
