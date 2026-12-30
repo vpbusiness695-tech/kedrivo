@@ -1,64 +1,5 @@
 {
  "articles": {
-  "a7ba8a4f4ac48cb7": {
-   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-   "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-   "summary": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
-   "published": 1798484190,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798484505,
-   "id": "a7ba8a4f4ac48cb7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6a31606b7aa6a2f": {
-   "title": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs",
-   "link": "https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs/",
-   "summary": "Two December cuts lowered the subsidy-only electricity threshold by about $7,400 for a standard Antminer S21 paying six cents per kilowatt-hour. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798484449,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798484505,
-   "id": "c6a31606b7aa6a2f",
-   "score": -0.149,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1db9a8d726c199fd": {
-   "title": "Ethereum Price Outlook Ahead of ETH 3.0 as Developers Launch New Testnet - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdXFuUUt5RTQ1OFprTUx1aUVseW9ZbC1VWDg5a0FLS2hqWkp2V21TMzBpRFlEXzluckJ0Z0RZUGloV0FiYk43R1ppc0pBVmctSzlSNnlNTEJCOTdramc4bTh2MDFLd3JRTGZtZEdJTEJ2dW5WNXl1NWdwbEtIbWxVRWRVcXNHVHd4d2JEb0tFcjR2Uk5pR09BLUlfY24zSmxoQ21BbA?oc=5",
-   "summary": "Ethereum Price Outlook Ahead of ETH 3.0 as Developers Launch New Testnet CoinGape",
-   "published": 1798483958,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798484505,
-   "id": "1db9a8d726c199fd",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "13f935a0bbe71e4d": {
    "title": "Why Is Bitcoin Dropping? BTC Slips Below $50K - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFIyRldsb1JUNGZ1cjlvY0lTak1IN3JkSWJfOFBybzZUbi00aXc5Snl0WVVvdFZJaWU3eHNpVXZIdjFPYnFMMl8yWkRMaVpscFl4aGhLcnFLQ2VwR05Ma0FaSDdtVU5HN1VYMkN1YVpCcUFhZzBockpUZ2thU1h2cVdhQThsdm5zYlZyeXZoNDJkdS1FLWFZNkpTOW9wM1lCZmJCb054QnJqX3ZCY2xyRw?oc=5",
@@ -116,50 +57,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "af899105bb4e5b97": {
-   "title": "Financial Stocks Slip As Bitcoin Falls - Finimize",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaTXM1cmRRNHBGWXM4SkYza0xkRDhkZEMtLUo5Sy1GQW5KakNya0szbVA2OXRRY25IRVNILWdleW1zUWNfN1JxZXhCR3NUWlZsV1pGOFRnQXRPUngzTGxSd3pWVlJ2Smd1dmRxMEZ5TlJRbjhKdWc?oc=5",
-   "summary": "Financial Stocks Slip As Bitcoin Falls Finimize",
-   "published": 1798484235,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798485073,
-   "id": "af899105bb4e5b97",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "349442413786d0f5": {
-   "title": "TRON Is Up in 2026 While Ethereum Is Down 47%. What Has Helped TRON Avoid Ethereum's Steep 2026 Decline? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUnRFT09ZcjhkcFRrRHpTRDIyVTJxVENNQzRoTEJ3Mm5rb2p6ZW5ZSjY2ckEzSW5tZVZ2cjB2bkJpaUZYamdqUU5HbTZ4NDdpRE5RdjZGaVh0M0ZTeTRfOGdjUm04RFpXWVFVeDl4QXhaNHFSa05QMDR0UlZick1sckFIcGZTWUtjbUg0VXRHb01MMnlxYkNhN216WFNuNlpKcW5QX1RKajkzTktDOXdHTDhMSHJLYmpITHc1dll0c040dHZmRXBGeTBUVWFKY0VITDBvS2NzMmZweVgxZDVZbWU4VDU3dlVWelN3MGxsM2Y?oc=5",
-   "summary": "TRON Is Up in 2026 While Ethereum Is Down 47%. What Has Helped TRON Avoid Ethereum's Steep 2026 Decline? 24/7 Wall St.",
-   "published": 1798484280,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798485073,
-   "id": "349442413786d0f5",
-   "score": -0.482,
-   "words": [
-    "decline",
-    "down",
-    "up"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -273,27 +170,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "96aef2131831e8c4": {
-   "title": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX1pYLTdDT2FnZ01XUlF3R2xhZmdFeHFLWGFvREd4OFhCLWp5SWNvdjZuT1dtdFJLQnNWSVFGd3FkRlQtRFJjTjhtZU9vb2ZwcmN6QTdMV2pwTWZfdTZGVFNfU2RPcnpFX3ZaZ3MtdUVWcmkwVTFneGk2OTM0bGVZZDY3aFE4a0tadXZnRlBRWmxhOThuVVNSZm1QRmdqSU9tSmpOSlE2NmNONnVKOW1KbHZKaGM3LWs2bUEzeGtKZzdyeHNCUWEtVQ?oc=5",
-   "summary": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs CryptoSlate",
-   "published": 1798484449,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798485673,
-   "id": "96aef2131831e8c4",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "96fc3505891169bf": {
    "title": "How Much Could a $10,000 Cardano Holding Gain if ADA Recovered Half Its Peak Value? - 24/7 Wall St.",
@@ -428,27 +304,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6b58e5d9c8799f68": {
-   "title": "Coinbase’s Christmas hack rekindles Bitcoin’s security fears - MSN",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rV3YyU2JpX3V0blhGaWdZMlRpRFY2RDRJU0h4bHhCeDZKbjA4NWV0QzdvMDRlQUptY1I4RjFJVGN1Nk8yS0lOeWVvck1nd01CVnJwdTZxMkdQNk1ZTURzbA?oc=5",
-   "summary": "Coinbase’s Christmas hack rekindles Bitcoin’s security fears MSN",
-   "published": 1798484132,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798486287,
-   "id": "6b58e5d9c8799f68",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "63d6ec655c95d9c6": {
    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses - TradingView",
@@ -637,25 +492,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "6cbb94dae42d177c": {
-   "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQa2Y4X2hFdDFuc1lVR2Q4NGFGb3JuVkl3eXd3a2t4c0JkNWRlS1JKU3NuX3J0akdQZUpuS3dwQy1MN0I3MmNaQWtvREZFYTR2Y3BTZ2I0azNJcDJoWlRwb2FlMzJOVFpNdWtTcnJmTDM5WDFkY0pYTUpHSXdHOW5LX3V3VDExMEZRVF9EeV9EMjJ2TUZ6bzBYak9KUHd4a05PS1RPNU5sT2lPajhUeTJsZXRIc1JKSFdZSHVUTmlqbkltMGdWdWRubFdiaktxOVZYeVZna0JsNWRtY2VLZ2RhMzlxTEljdUZDTmNsZnl1QkRScGp1cmRBZmZjUDlFUVRub3VISnZZdUpwTjZhR01ZZmNseWRSSWhMNV9YdEppZnBKamhubUZ5NlNIdXVwTUQxckxzdTh3Rk5DRnBqUHZIeThBdGszMHlHZUlPVTNWZmdMZld5UUE?oc=5",
-   "summary": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With The Globe and Mail",
-   "published": 1798483922,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798487486,
-   "id": "6cbb94dae42d177c",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "9a4228e78aff62b3": {
    "title": "Michael Saylor's Strategy Skipped Bitcoin Buying Last Week to Repurchase $243 Million of Preferred Stock. Today It's Sliding 4% as Bitcoin Weakens - 24/7 Wall St.",
@@ -1246,25 +1082,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "fc0281104319fb0a": {
-   "title": "Whale Alert flags $198M USDC transfer from Coinbase Institutional to Coinbase - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IYVhLcjdzUUUtWHN3U1pJT3NUc1BPNHNZOTRzOW5PanBuTGw3Yzg0Y3c2SFlabHRrZ3preE9Sc3hvbm1XanJoemhYS21BTG1iTFg5WENJYlBITU9CN0VtZHJUTS1BYTJVS0NTclQxY2RQcDFvWEJacg?oc=5",
-   "summary": "Whale Alert flags $198M USDC transfer from Coinbase Institutional to Coinbase Crypto Briefing",
-   "published": 1798484317,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798490469,
-   "id": "fc0281104319fb0a",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "adc1cec3d46fc667": {
    "title": "Will Tron Integration Help TRUMP Get Back to $1? - DailyCoin",
@@ -2001,23 +1818,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03b90f1a23dbe494": {
-   "title": "Vietnam Grants First Crypto Exchange License, Requires $400M in Capital to Apply - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbVpCdXBmdkxQc21XRmMyN2JHd3FfOXBicDdjUVBnTXRya2NfSVBRTnFDLXMzajE5cU9oNjhSRG9BLTlBTzRCODE3SEQ3SFhYMDIwMkhTT3I4UUxwNkVNOUZyTHJQYThlV0xfVHdMN3pEcHBpdVo2bjA4b2o0VEFsaGxtUXdiWWFWemRlMzd0Q1FSSnZKREd0M0dMWE1BQjBWVE9qUTQ0bzh4OGUxZ2VOMVZWSXBHSnhP?oc=5",
-   "summary": "Vietnam Grants First Crypto Exchange License, Requires $400M in Capital to Apply Koin Bülteni",
-   "published": 1798484346,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798493481,
-   "id": "03b90f1a23dbe494",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -25180,7 +24980,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b0f4907c15addce7": {
    "title": "How Did a January Fed Rate Rise Become an 89% Bet? - Kalkine",
@@ -50252,7 +50052,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a16ec7aeb77dc849": {
    "title": "India not ready to regulate cryptocurrencies, lawmakers' panel says - ETLegalWorld",
@@ -53399,6 +53199,79 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "edb9b79037a1e581": {
+   "title": "Ledger CTO calls out AI researchers for “never showing the evidence” behind cryptography claims",
+   "link": "https://cryptoslate.com/ledger-cto-calls-out-ai-researchers-for-never-showing-the-evidence-behind-cryptography-claims/",
+   "summary": "Project ManhattAIn shared a file hash after falling short of its goal to let outsiders check a claim about the math behind Bitcoin signatures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798657236,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798657300,
+   "id": "edb9b79037a1e581",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8655541140e0dc0e": {
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "published": 1798657200,
+   "source": "Federal Reserve",
+   "kind": "makro",
+   "first_seen": 1798657300,
+   "id": "8655541140e0dc0e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "345ea1a2ea77616b": {
+   "title": "“How Can This Be a Hub?” FM Summit Panel Questions UK Crypto Ambitions - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTnBpTERJWXpvTDljakNWZzNBeEdGVkE3NW91RU8wWWF6TXBOTVdDempLZ3lXUTBrRUlGa0dTTFBmM242SEc0S0NPYXJfSWc3dllkelFfMW1henNDLTVnd1B1SmFWdktLZGE0ZE4yWUVZOXdrRnZrQ1RESWJtOXlzalZubHBEX21yZ19ZdkVhWXhtN05fS2F4cVVHQXp1SEtXWS1JbjBQVV9melc3RkdDY3I0dER0ZExYRE0xeE1iUzAzdjFzZVlpWm5JZ2lGUQ?oc=5",
+   "summary": "“How Can This Be a Hub?” FM Summit Panel Questions UK Crypto Ambitions TradingView",
+   "published": 1798647319,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798657300,
+   "id": "345ea1a2ea77616b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "65c07fa8fef15b76": {
+   "title": "Fed minutes today: US dollar jumps to 22-month high against Euro ahead of Federal Reserve key documents, U - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOLTNRTWl5dTM0aGU4TmRwNVdXeGZ1MmRWMVdEbHFPNHE1NzQ0NnFXb01DSXEtdVF4NnhHTHkzOFAteFlmTFJuaXFYankwSnFnM1J2NGNYcEZhN3RKMmo3Z21oUnhheHJZcmNabzBTYkhzbHlpMnRVLWlKTU1uTlVGQjA1RnpIamtrWFVOOTJSOUhZMkFINDlVWkI3VHpmUWNEZjhfWklpUDdRZUtHMzNVbGExNnh1NVdsdU9MTmkzS2lvWVlTR0o5TkR2eTFCTmtvRmh3M2dPdG5WN3A2VHgtSXJVQ0ZHeDhOWk50aFVKNDhkb3VHcmVBUlRLSVRMNlJaZlBnRE9aNXJRSUdwZ0N5UUhxUlJ6c19aSXZ6TEJQUnJPRmJoTk9TM1RmVC00TVNHOGgzQ3p0VdIBvAJBVV95cUxNUmREbGZwY2RaaDc2VzE4LWFYYV9VWHZWb190TTY3MDdhS0l6LWZEM2pSQkhnX2lSazR4eTcxZnowd0EtZ01qXzJEcmNhWEp5TDhrNXFtYUV5b09xcGdJd0o3UmEtUEZJMmRBRTJNOUloRWR1aTJsYUFDNEdQckl2aUpJNkNpdzZib184Q3lzMHcyM3JROUNvM3B3S2VjZkNuMkpTYnl0MFZ0UXNRX0pFNGo1N1RLYjUtVGdHTkFQLVgxdkZ0eE5ocmxvVXd5czduM21zWjczcG1HQkNQang0WXBXRjhvTXQ0SFhzajQzTnNlSnBMc20tWVVOeUhtSTBoLVZab0pGM3dLdzNENjVQdnIxNFdGUS1YU0dKbm9WQm5CRTNRcHFOUmREVXBQUTcyU2ZMbFVnd3gyZzht?oc=5",
+   "summary": "Fed minutes today: US dollar jumps to 22-month high against Euro ahead of Federal Reserve key documents, U The Economic Times",
+   "published": 1798653699,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798657300,
+   "id": "65c07fa8fef15b76",
+   "score": 0.834,
+   "words": [
+    "jumps",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
