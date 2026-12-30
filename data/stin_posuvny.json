@@ -16,15 +16,15 @@
    "risk_usd": 37.85,
    "notional": 4455.71,
    "entry_ts": 1798641093,
-   "checked": 1798641675,
+   "checked": 1798642265,
    "reason": "„Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.co“; sentiment XRP +0,41 (19 zpráv za 24 h); trend: cena 0,7569 $ nad 50h průměrem 0,7518 $; RSI 14: 56",
    "quality": 88,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -20.6,
-   "last_price": 0.7539,
+   "unrealized": -10.01,
+   "last_price": 0.7557,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 13.01,
    "notional": 1221.55,
    "entry_ts": 1798641675,
-   "checked": 1798641675,
+   "checked": 1798642265,
    "reason": "„Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Trad“; sentiment ADA +0,37 (3 zpráv za 24 h); trend: cena 0,1254 $ nad 50h průměrem 0,1233 $; RSI 14: 67",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.86,
-   "last_price": 0.12543,
+   "unrealized": 7.62,
+   "last_price": 0.1263,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -17363,14 +17363,14 @@
   ],
   [
    1798640473,
-   1555.29
+   1574.36
   ]
  ],
  "next_id": 239,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798641675,
-  1555.29
+  1798642265,
+  1574.36
  ]
 }

@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 5447.5,
    "entry_ts": 1798641093,
-   "checked": 1798641093,
+   "checked": 1798642265,
    "reason": "„CZ Buys a $3 BNB Stock He Once Paid $10 For - Coindoo“; sentiment BNB +0,33 (4 zpráv za 24 h); trend: cena 460,24 $ nad 50h průměrem 458,30 $; RSI 14: 56",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "428",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.81,
-   "last_price": 460.24,
+   "unrealized": 1.39,
+   "last_price": 460.68,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,6 +58,64 @@
    "base_risk_usd": 38.6,
    "source": "neplatny",
    "reject_reason": "zprávy nepodporují long (sentiment +0,14), skóre kvality 48 < 60"
+  },
+  {
+   "id": 420,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.12543,
+   "sl": 0.12426885656029629,
+   "sl_initial": 0.12426885656029629,
+   "tp1": 0.1271717151595556,
+   "tp2": 0.12775228687940746,
+   "tp": 0.12775228687940746,
+   "qty": 28895.918001033937,
+   "qty_open": 28895.918001033937,
+   "risk_usd": 38.6,
+   "notional": 3624.41,
+   "entry_ts": 1798641675,
+   "checked": 1798641675,
+   "reason": "„Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Trad“; sentiment ADA +0,37 (3 zpráv za 24 h); trend: cena 0,1254 $ nad 50h průměrem 0,1233 $; RSI 14: 67",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": "429",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.54,
+   "last_price": 0.12543,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Traders Union",
+   "fees": 1.812207,
+   "slippage": 0.724883,
+   "funding": 0.0,
+   "funding_ts": 1798641675,
+   "trailing": false,
+   "atr": 0.0007740956264691478,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.5 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "RSI 72 je překoupené"
   }
  ],
  "closed": [
@@ -29416,14 +29474,14 @@
   ],
   [
    1798640473,
-   -312.61
+   -311.22
   ]
  ],
- "next_id": 420,
+ "next_id": 421,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798641675,
-  -312.61
+  1798642265,
+  -311.22
  ]
 }
