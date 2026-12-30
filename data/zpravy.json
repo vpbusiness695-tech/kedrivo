@@ -20,45 +20,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "413815f583d8a114": {
-   "title": "US Bitcoin ETFs Draw ¥45.6 Billion Inflow, but Head for First Annual Net Outflow - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXSm9lNGVtRGRBRjVsblczbDJwX05CRmFxR1k3UXUxZkxkdW9HcmtYeWVBU0JoZ3Zjd2ZyXzhIVHZ0bVE2Zk9HckMwTUx0NE9INExaZlpDM2x0bDdjZEMteUg0V1I3MEFYLXJGV1BPckRrN3NsZHc?oc=5",
-   "summary": "US Bitcoin ETFs Draw ¥45.6 Billion Inflow, but Head for First Annual Net Outflow BigGo Finance",
-   "published": 1798422900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798423870,
-   "id": "413815f583d8a114",
-   "score": 0.0,
-   "words": [
-    "inflow",
-    "outflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "be5ac7ab19a3de72": {
-   "title": "Trump calls Fed the 'biggest' US enemy over China or Russia - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZTVGZjR2bjA3ZGxPWmdkMndCVUt3UnRtTXlvMEdPY1B5QmtzLVk4MXJ1anllYzctZjhCcWZaMmY1YU5hWlNMM2NtSVY5T2laMTA2aXVsdE9RN3BXS3dvbjlNTmR0ZWdZdmpSc1hYdm1UNTlUblZxVzJfaXozZGhTWFhiSVpVTTJveElwc1VIRWk2b1hmSEpLdWtVOW5sb1llY24yVDJrYzljRnVHakIwSzNSYWZhTThPdURyMV9mY3J4amFuLThVeHN0Ymd6dlFycXRPQ0w4UTRKcjVWbnJQLWRjWkXSAd4BQVVfeXFMT010bFNJelJaeXY2SnRJYmZqWkVpY2dGcFVFbUYzcV8xcU04S3lvN2EyeWpIcWcyVEl5cnZqeW8zM3hDM091M190RjdTakZLeXJ2NFh6Ri1PYnlQbUJDazMyWVNSRGdSRUhMakw1ZDFZcUFEZ2dNeXdORk83VUduWDVrTGRQV19wLXIzS0llcWl3Y0RLdGJCOWViR0hlNzl5SHA4eGpEYzd1SEJPa1M4RFBjNER3SUFMUTdyby1KNXlPUDlmTXIwc214cEFtVHdpSjlPZjBucFVrOV9yRW13?oc=5",
-   "summary": "Trump calls Fed the 'biggest' US enemy over China or Russia The Economic Times",
-   "published": 1798422906,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798423870,
-   "id": "be5ac7ab19a3de72",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "56fc81b6beee7b0c": {
    "title": "Nomad's Plan B: Bitcoin, Self-Custody & Mobility - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcDUtTGkxT2x2a3Z5LVNfQnRwSXFKMmF2NVhoUEVpV1ZuSEFXSXpxMjFfZVhNU2RlMDFLc04zNXN5Q19EeWtiRTk4aEYyZFFBalVhQnExRlZvaHB0VVJwbzNUcGFoRGJWbF9OS3hrRWlGWV80eHZaMFROaHpxbXBNbjNXVzdtekpKTjNFSw?oc=5",
@@ -115,23 +76,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "7cc2112229a16c7f": {
-   "title": "Trump calls Fed the 'biggest' US enemy over China or Russia - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZGdBRTl1WTY5WURicm9ocVJYYU96elZHaFRDUGFXWXN3d0JjMEJVWm5aZF9QZmdDMjAtN1ExZW9mYzhyT3pieV9jeHBjVFVjRDRZUmdpUmdNMThRZnI1RVQ3VzlDMkRjOHdZQlV3c05oQnJPem1SLXZGWWJFZnVUajFuVjNGM3dzYllGOEctMmZObXBUMk9YVEhjNkR5czZsWlZzQm5PdG03NkZoRHF2eC1QVTVPWXMxVDFsZVhFY2toRndRemJmUUp4ZVN4dEtyRHJ2XzJxbnnSAd4BQVVfeXFMT010bFNJelJaeXY2SnRJYmZqWkVpY2dGcFVFbUYzcV8xcU04S3lvN2EyeWpIcWcyVEl5cnZqeW8zM3hDM091M190RjdTakZLeXJ2NFh6Ri1PYnlQbUJDazMyWVNSRGdSRUhMakw1ZDFZcUFEZ2dNeXdORk83VUduWDVrTGRQV19wLXIzS0llcWl3Y0RLdGJCOWViR0hlNzl5SHA4eGpEYzd1SEJPa1M4RFBjNER3SUFMUTdyby1KNXlPUDlmTXIwc214cEFtVHdpSjlPZjBucFVrOV9yRW13?oc=5",
-   "summary": "Trump calls Fed the 'biggest' US enemy over China or Russia The Economic Times",
-   "published": 1798422906,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798424474,
-   "id": "7cc2112229a16c7f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "4555dd2b60591033": {
    "title": "Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC - Benzinga",
@@ -660,23 +604,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "851e31b5efe39df1": {
-   "title": "Investors eye Fed minutes to close out volatile US stocks year - Hilton Head Island Packet",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVCNFNMMkhiLWo0NFRIN1VhRXVhc09mbGcycnZjcXVGSWViV28wRG5tZ2U3azA2ZlBYVTZkSlhGTjRmWEh4WDlERDJZZHFrLUNpdkdZYWc1ZFkzTEJaN0dIaGNIN0ZsOG53X2pLUlZGYXVlTHJDbElScDVnVWUxLXZVaw?oc=5",
-   "summary": "Investors eye Fed minutes to close out volatile US stocks year Hilton Head Island Packet",
-   "published": 1798423086,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798428070,
-   "id": "851e31b5efe39df1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a3ab57e1177788a0": {
    "title": "$Bitcoin (BTC.CC)$ - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01RlNGM3VSMlBWdDNSTTU0Z1ZmQzU2S3BOMnpFblZ5R2xVcU12Z1ZzckxMUkdIN1gtQ0l6RUcya1FPTzVsOGhZQTRPN1NpSG5xaDJpSHpIX3VvLXNDTVJYRjJMcGxxREQzaDhQUFJ5SE95NmtzR3dF?oc=5",
@@ -961,25 +888,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d74b0cd72bd9b7b9": {
-   "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com South Africa",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQXlmVzFXLXdLTDdZMXA3SllYb0J5enZuWm5TYWpCNTNzVW05cHBsV0FOSmZ0UUFGVFpQcXNtSURBTmxOZXhHNXVaNmstSzlPS25wSTRWMlF4UFpKSUNuMU9SWEVMS04zNHAtTl84V3NtME1XSWI0bFFtcFJCWnlkZkp5MVpLczh4aTVMU3hWUlA2ZGJVdmVmUVQ0eTJiSmFzLTE3c0Rwd1NpakFMd3ZOaQ?oc=5",
-   "summary": "Gold prices slip as Fed rate hike bets, firm dollar weigh Investing.com South Africa",
-   "published": 1798423251,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798429874,
-   "id": "d74b0cd72bd9b7b9",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
   },
   "5f606e8bca97c9ea": {
    "title": "Fed to hike rates in January, sees pause thereafter: Ed Yardeni - CNBC TV18",
@@ -3112,27 +3020,6 @@
    "score": -0.221,
    "words": [
     "lower"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1314f53e2755ca1f": {
-   "title": "Wall Street's 2027 Bitcoin Targets Swing From $10,000 to $150,000 After a Year of Outflows - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWW5JYXh6YlRPVlVWanp3NzZIUjlaWWdUWlg3dzBQRzQ2Y3NnOHA4cUxIbWMwdjJIM1hIVEdwSHVnWVhjdm5hYXNOVGRNaVFpbEw2ZzVCejhlSmlZSmRkYVNpTnRpQkFEczk2Vi00QTh6TzVpaEttek1ZaFBtZk4wZ2R2UFFnYmxiQVh3Vk5lMXNSeURPY3NESjU3eUs5bmwzUnpGQWRFWEZFVG0zMUtva1JWSFFDaEFXSmowVmxNRm5fNXdQRlZHb2dlNVpkTG9xVERjNHVLVkZfMDNKOXc5cFlHQWlxUQ?oc=5",
-   "summary": "Wall Street's 2027 Bitcoin Targets Swing From $10,000 to $150,000 After a Year of Outflows TradingView",
-   "published": 1798422960,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798438869,
-   "id": "1314f53e2755ca1f",
-   "score": -0.716,
-   "words": [
-    "outflows"
    ],
    "coins": [
     "BTC"
@@ -29655,7 +29542,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1c52a6c02a5bb7ca": {
    "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks - CoinDesk",
@@ -35080,7 +34967,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "cb89f709c14b2412": {
    "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit - The Globe and Mail",
@@ -53302,7 +53189,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "73e03eb5d70e8ebe": {
    "title": "Heading into 2027, Housing Headwinds Persist - HBS Dealer",
@@ -53574,7 +53461,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "930af4f7d75238b2": {
    "title": "Major Linux Distributions Patch 26-Year-Old Glibc Flaw",
@@ -55522,7 +55409,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "127d8128f1c17095": {
    "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - The Defiant",
@@ -56026,7 +55913,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "956a291ef164e5cb": {
    "title": "Kazakhstan Is Stockpiling Crypto Through Its Coal-Powered Bitcoin Miners - AOL.com",
@@ -56343,6 +56230,117 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
+  },
+  "e350d71d98b3cf9b": {
+   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+   "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+   "published": 1798595658,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798596110,
+   "id": "e350d71d98b3cf9b",
+   "score": -0.691,
+   "words": [
+    "ban",
+    "purchase"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6726da99780c2fdf": {
+   "title": "Ethereum Pauses Automatic Attester Slashing Starting Jan. 7 - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDBoN3U5eFZWMzEwRnJzR2hkdFNQNkZqbXYwcHRSWFR5Wm1maGlzRVdmV2hRejNkYW1XMHVvYnc2OEg5cXl0MVVKYWVnN1gwMzNpZnNxYTRLNDBreHdqUHN3R2Q3NG9DQy1mUmJGQUVITldmMUV6R1FaaGh5c2wxSkk0RmR4SmNEcU9MTHA0Zw?oc=5",
+   "summary": "Ethereum Pauses Automatic Attester Slashing Starting Jan. 7 Briefs Finance",
+   "published": 1798595520,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798596110,
+   "id": "6726da99780c2fdf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cf04230094faee37": {
+   "title": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYm8wd2pyVUlncGVPMThMdElPd1Z3dlVwOVB0bDYxTmJ4ZGwzVXlPakdERDhTSHBtTDJ5cmFxM0k1c0dSSWtmR0N0SXRocnJZem44NUVRYVhHTEc1Sk4tQXZqU0FUdGp4ZGZfTHk5bk1BMDJRNUdWNXFXLVBEZmtyQ0tnRWdmXzZ2TEZ3SXhGUEhQNkM2eHNtR1hiOXpmRFlVUnZ6NFljMnBpZEpoU1N2N3VZN1V2dw?oc=5",
+   "summary": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario Nasdaq",
+   "published": 1798594320,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798596110,
+   "id": "cf04230094faee37",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "ca6739d3526cf520": {
+   "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUGtpS1NpSjZMYXk3X21sRVR4eUh0TzhBZHF0dXQ2clM3YUVER2JmUFhKVVRHaHk5dXdYd3R4dkZ0bmZwcF9zY2FadVdEcm96N3ItUjhsMzF5aW1vdEY0QndIRGF5enI1U2tVZk5LR1NNZENFaFJRQVFlckNiMWUtczZHV2JFYlRuYU1CU2dXa2JWcXRBWXBBLUtWNXF2dkhfNG1BQk4wX2Z2QzNxQlFqa240UXVNTW95aVNScDgzSmpJOWhRRkxQeGppRU1ERWptOHYycGpQTE1YTjc3Tm54VTY2VXo1dTMwU0VFZkg3aS1RQmR6bTdFdVllejJLa2lKR0FSMndOME56Mi1XcUY5MDFGQlpzZWNpOHV6c1R3bTFFQzJkYmRhZzhJM1I5TFZNWmRjQlpsWllfaG9rSG04LVhUY0NyUkdo?oc=5",
+   "summary": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors GuruFocus",
+   "published": 1798581659,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798596110,
+   "id": "ca6739d3526cf520",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5bf5134e5d7b4986": {
+   "title": "Australian Dollar declines below 0.6500 ahead of Fed Minutes - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmxocHk1YXhpcDU5emJRc2tpQzdGT1FLa2RZRE93YTlCVDdSWnJjZURjblVJN25BTV9Pc1djNTdNSUQ3bmpHcFl3dWs1N2dvYi0xTG1HMEUxaF9Ed1BZSjNlN0VWV3N3UVVRT2ZZTDdYWkdxb3c0cl9xcjFiejNUc0FDWi1qLUN2Q3dySVM3Skh0REJLakduU1NUVEo0dVB1ekZiMA?oc=5",
+   "summary": "Australian Dollar declines below 0.6500 ahead of Fed Minutes FXStreet",
+   "published": 1798594893,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798596110,
+   "id": "5bf5134e5d7b4986",
+   "score": -0.482,
+   "words": [
+    "declines"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e81f79f39a937f5f": {
+   "title": "The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR2l2RVByNHFaV2VPdWxHTE41a0JKcktPaVlYRmZ5R0VnVndqaGJfcWxVdlNfY3BPcHFLV3ZHdE9UUE9Dd2FGRDZOMFJVZWE4MUNFNVRBVHJRenpJQWNMRE9SeWtOU1Jka3BhQWJZWEEyd2NwanJkTXFjU1dNN3kxa2FNdV9NRHJKVV9OalhuVkl3MUcwZklKekE1NjE3N2lzc0ZaZFBmc2hjbmxILW9INS1jTHV6dw?oc=5",
+   "summary": "The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation Seeking Alpha",
+   "published": 1798564702,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798596110,
+   "id": "e81f79f39a937f5f",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
