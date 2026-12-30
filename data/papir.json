@@ -16,15 +16,15 @@
    "risk_usd": 18.55,
    "notional": 1622.82,
    "entry_ts": 1798647687,
-   "checked": 1798659094,
+   "checked": 1798659673,
    "reason": "„Chainlink Price: $7.54 Pivot Tests a Bearish Daily Trend - The Cryptonomist“; sentiment DOGE −0,02 (12 zpráv za 24 h); trend: cena 0,0462 $ pod 50h průměrem 0,0464 $; RSI 14: 37",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": true,
    "partial_pnl": 12.2,
-   "unrealized": 24.03,
-   "last_price": 0.04543,
+   "unrealized": 22.1,
+   "last_price": 0.04554,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -11295,6 +11295,10 @@
   [
    1798656070,
    1846.93
+  ],
+  [
+   1798659673,
+   1845.0
   ]
  ],
  "next_id": 141,

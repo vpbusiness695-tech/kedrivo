@@ -1,81 +1,5 @@
 {
  "articles": {
-  "2312205eaab730e8": {
-   "title": "Cardano price on 28 Dec at 7:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiamVtZzN0VE5mSU42NXJzRk9EbXJxR3ZtZDNiQ3RjTzQ2M0RoU00xZTBrNnZONFpCSmZSc1VweWFxcGk0N3RRMmxPcnVGcWNqYTZzaUNQRS1janAwcU55RDFxRUtkc1B3eDZ4Qm94cWFmR1Fh?oc=5",
-   "summary": "Cardano price on 28 Dec at 7:30 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798486374,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798486865,
-   "id": "2312205eaab730e8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 31
-  },
-  "96f1bffed28e521f": {
-   "title": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5",
-   "summary": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally Yahoo Finance",
-   "published": 1798486397,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798486865,
-   "id": "96f1bffed28e521f",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cda4f4dbedc010ea": {
-   "title": "Gold prices on track for worst year in over a decade — here’s where they could go in 2027 - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYTZYcU5SWTlsWXpuZlN0N3hIc0tObWVIQVNNLUhqY2hfejducVFUM1B6VTNLQVhLdTIyWVhKMFVRUlQxbFNmYkNteGJVUUtUYy14b2MwU3BCanZmNno1LTF5U3QzODBXek04ajdpcnZ3Z3NwSW1hWmxfUTlfUzN4VzBoSF84d0dGZS1vSmxpV29DbVJBQjd5YnNGck1jZUhxTE9hQnJEa0pLWV9CZVFvZHM2ZkM2bWtMemp2M0pJM1JHdUFS?oc=5",
-   "summary": "Gold prices on track for worst year in over a decade — here’s where they could go in 2027 New York Post",
-   "published": 1798486680,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798486865,
-   "id": "cda4f4dbedc010ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0a970fe9676ab847": {
-   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-   "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
-   "published": 1798486806,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798487486,
-   "id": "0a970fe9676ab847",
-   "score": -0.149,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "f43809ec798bf7dc": {
    "title": "LlamaRisk Proposes Unwinding osETH and rsETH Loops on Aave",
    "link": "https://thedefiant.io/news/defi/llamarisk-proposes-unwinding-oseth-and-rseth-loops-on-aave",
@@ -94,23 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4c9d2ad213aa99d2": {
-   "title": "Trump Warned the Chip Bill Could Hurt Stocks Like Nvidia ‘Very Substantially.’ He’s Letting It Become Law Anyway. What It Means for NVDA Investors. - Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNmpHc2tpREFvdmNGYlNDRm5oSHZMWG55R1BrUkFNcW5EUU1mVjl3U0dqMHpLS0dXLWZGZXFpTHU2TXR4SGFpN0R1SkZlLWNncWVLNDlxMFNKajItVHZZcHZ1UmowSW8tV0lUSnUzeGpFdld0ZWJYSmJPbjhIbVV2N2FvSE1vcmhhdk1NZGVjLU1DSHc0VGkwOGNQdkEwN0lUR0JPM0hqN2NBallTdUpPWURBbTRFbmFSTW15WmFtdk9uQ0ZlTXRnRGJjaHhwSHlQaFRRT2ZlaUdsSFMza0RIX3NfQzZMQy1DNTlGdzdlX013YmE5Vi1NbzdJekdaVUZ3OXhQRFdfQkZvelhMZ2ZtVmVZNA?oc=5",
-   "summary": "Trump Warned the Chip Bill Could Hurt Stocks Like Nvidia ‘Very Substantially.’ He’s Letting It Become Law Anyway. What It Means for NVDA Investors. Barchart.com",
-   "published": 1798486795,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798487486,
-   "id": "4c9d2ad213aa99d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "9a4228e78aff62b3": {
    "title": "Michael Saylor's Strategy Skipped Bitcoin Buying Last Week to Repurchase $243 Million of Preferred Stock. Today It's Sliding 4% as Bitcoin Weakens - 24/7 Wall St.",
@@ -251,27 +158,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ad01d80c2f867b5f": {
-   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN29tM0pnTlBoRlBDak5nSzRmX0IxRUgxVjV2UkFpV2lEYm45aFNHTjZ0S1BITF9fVTdZeWhzc1FEdTBDT0dqdXk3UHB2M0p5QVZxOHV6WFBfWUlZNHVxSkJUbGlZb0xXTWl3V013V0ktOWdNVzVqM19PZ2tPekpiRUtuV2FORUhEc2FkUm9Ed1pRREVtNThIdDJ1RUEzVDVsSWJUNXVENmlVY25JZHRDNzR3elNDS3M?oc=5",
-   "summary": "Ethereum L2 HPP to shut down mainnet, migrate to Base TradingView",
-   "published": 1798486806,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798488671,
-   "id": "ad01d80c2f867b5f",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "6405b44fa18c59df": {
    "title": "HPP to shut down its Ethereum layer-2 network in February 2027 and move to Base - PrimeXBT",
@@ -696,25 +582,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "703e996342c2b175": {
-   "title": "Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTjg1LWlFcGc1Tk1NbzlqOHBXeFF3YlkyYWFiWU01UmZrekFqZFByZ3lUMUJOUS0yWFd5TmtUaWFMa2JwY0Y1VVhxeTBYbHJlZm5Zak11VXBuUkFXd1UyQjNURUJoVkFoNy1VWUNwakU1Y3dsdUJrV0pVQ2tSSUNyemt6SUpoTWpuaTVRM1FVbUJXRXZyWHRB?oc=5",
-   "summary": "Bitcoin Forecast: BTC Struggles to Hold $50,000 Forex.com",
-   "published": 1798486692,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798491063,
-   "id": "703e996342c2b175",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "6e9aefec6176016c": {
    "title": "How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk",
@@ -1164,25 +1031,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e23a5508c0173fba": {
-   "title": "Bitcoin Forecast: BTC Struggles to Hold $50,000 - www.stonex.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcW9ZTjZkNzBTU1pZeG5sMlZWenRzeDdJNVoyM3N0ZkV4LTYxZjJoRWdNcEZqdkJuaDdTUWtGNUR6SVRtRUc5bnVHVUE0c3pBdXRGamtvdjRpOTNUamljelU4VmVuVS1yY0xKWnoteVZRa0hOa1RRZTRiaml3dGVyUFc1UWEzUGp6bXFlSU9nZ0xSRmUwWklOSQ?oc=5",
-   "summary": "Bitcoin Forecast: BTC Struggles to Hold $50,000 www.stonex.com",
-   "published": 1798486812,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798493481,
-   "id": "e23a5508c0173fba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "b50d5a11026338fb": {
    "title": "Bitcoin Could Lag 'Slightly More Bullish' ETH in 2027, Analyst Predicts - Benzinga",
@@ -2797,25 +2645,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dd3f9fe3a9579eff": {
-   "title": "Trump Calls the Fed His Worst Enemy, Demands Rate Cuts - Cointribune",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTzc4blNmYnhvMG1iNWItWngwcEtsZVRvWVZjc1hHeGNFSU1rWFlOdXNXc21Gd3pNWFRUYUYtZkJ4c1hBaHdoa2ZRcWo5VDZraTlnVF9MeThKYTBkUTZuWDJDcjVmWVpoY2dTa3B4NVdlNjhJYy1QTFJOTlB0YVZzdUJDUVV6LVdXYU4yRktn?oc=5",
-   "summary": "Trump Calls the Fed His Worst Enemy, Demands Rate Cuts Cointribune",
-   "published": 1798486356,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798502512,
-   "id": "dd3f9fe3a9579eff",
-   "score": 0.834,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "11693f67a4f867c7": {
    "title": "Why Bukele Could End El Salvador’s $1 Million Bitcoin Citizenship Program Within Months. - CEOWORLD magazine",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0NJME9YR1Z2d2F0UjRiNjBfRzhSRk9Md1N2eGM1dGpxUG5GTl9wQ0xNS3lPdHQ0eTNPbUN6SVZLdmVYVzM5dlM1TFFEUHhQcHZ2Z3MzbS1ZYjBlRGNZX0hxUHZnMnotMUZlZzljVVBtZlpsMFpuaVJQbEMydlBMWTNGaTNyczZ1RGZVQV91Y0hiSDQ2dHdjcXhUeHBLWEZpTmItM1BNaVdJc2t4Y3RJWWxQTU5hLVZHc3c?oc=5",
@@ -3882,23 +3711,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "49f9f20e9c4c1af3": {
-   "title": "Trump Warned the Chip Bill Could Hurt Stocks Like Nvidia ‘Very Substantially.’ He’s Letting It Become Law Anyway. What It Means for NVDA Investors. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWEFKVXJOenV4ZXU0Y3VhRXk1NENpaElua2xqZFF3QnR2MHVlcG9XdGxaZTg3TWY5REttRFdpdnpaRkx1emhkczJYQXNlUFR3UE9MXy1WVlptY0Z4VEdhZldWQ28tdzFXbksydXU4MWZxUUx5NU9NNVpCenpnSHNxM3VXV1dXTXNWVUVIYjJwRlltMVFUYkpYbQ?oc=5",
-   "summary": "Trump Warned the Chip Bill Could Hurt Stocks Like Nvidia ‘Very Substantially.’ He’s Letting It Become Law Anyway. What It Means for NVDA Investors. Yahoo Finance",
-   "published": 1798486795,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798509723,
-   "id": "49f9f20e9c4c1af3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "dc11c8b78abae316": {
    "title": "Dozens of New Polymarket Accounts Bet on Cuba Strike: WSJ",
@@ -26049,7 +25861,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e1a836d274753052": {
    "title": "Bitcoin mining fees swallow $96,500 in 30 seconds - Crypto News",
@@ -26176,7 +25988,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d524bfe774c709ca": {
    "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge - TheStreet",
@@ -27247,7 +27059,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d0aaa1abfd01e662": {
    "title": "Binance Alerts Ethereum L2 Users Ahead of January 2027 Deadline: Reason - Cryptonews.net",
@@ -29854,7 +29666,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a00b63661745bef8": {
    "title": "21shares to liquidate three US-listed crypto ETFs - grafa.com",
@@ -39514,7 +39326,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "54c7cbb9d0c96c2f": {
    "title": "Crypto market in 2026: annual review and technical analysis - Bit2Me News",
@@ -44352,7 +44164,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "57aed668be1a2c08": {
    "title": "Stellar (XLM) Sees $240 Million in Stablecoin Growth as DEX Trading Volume Slumps - Kriptofoni",
@@ -48734,7 +48546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "3eb32e65532522ad": {
    "title": "Vanar Price (VANRY/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -50241,7 +50053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "8b9fcf26bd1da681": {
    "title": "Convert 100 NOK (Norwegian Kroner) to ADA (Cardano) - Bybit",
@@ -51040,7 +50852,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3c8667e7ff8c1304": {
    "title": "We Asked ChatGPT What Could Make XRP Lose Another Half of Its Value - Yahoo Finance",
@@ -52804,7 +52616,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ed307a9c706f3c81": {
    "title": "Dogecoin price on Dec 30, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -53741,6 +53553,159 @@
    "coins": [],
    "macro": true,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5613691af47b5a3": {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "published": 1798659000,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798659673,
+   "id": "b5613691af47b5a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56840fb8568d8bff": {
+   "title": "How Much Extra Staking Income Would Solana Have Needed to Beat Ethereum? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdTMyNk9OU2otX2VaWG9TZDBwVWRwR0VrelNSM3ZNMTZLYlJOdGV0LUhrRHNHVEZmcjFBZXJVeC0yNVhWNHZhRnEtOFljbmYwZTlsOUlncTNHNUJDNjVFcTQ3cDlHc2pGTTdNdjkwX1REQ0hlUWNjbmtkS1lhRHJSSGhLTWh6aUdudzBJVFVHd2NwbVNVaDFKYmxrSzlfRGt4RlhHRElBbEJ4QlpPTV83Q2hCUVVBZHRUclBBMHh5MXVka0U2ZUV0ak93?oc=5",
+   "summary": "How Much Extra Staking Income Would Solana Have Needed to Beat Ethereum? 24/7 Wall St.",
+   "published": 1798659000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798659673,
+   "id": "56840fb8568d8bff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "881b6ad4f6c04297": {
+   "title": "Ethereum’s unaudited quantum-resistant feature hits mainnet at over 570,000 gas per use - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JOURjc3ZNWUhlU2JBUnljWE5ITmVPdUc0UlpuN1psVzY1dWFpM2E2RlhBWndHYVM5Z3l4VjBwWUF4dkxDdG9zVWNZSC1Sc3ZseU9DMjZ4cDViZw?oc=5",
+   "summary": "Ethereum’s unaudited quantum-resistant feature hits mainnet at over 570,000 gas per use Cryptonews.net",
+   "published": 1798659584,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798659673,
+   "id": "881b6ad4f6c04297",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9a2592f715b96305": {
+   "title": "1 MONERO to DOGE - XMR to Dogecoin Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UnR3VUQtN2Z6bEx0S2hVNGltTXAxc0RGY0U0ckxSSXJQUmM1YlVZQ290OWlTMnRJZ1VNd1YzZEV2R29vMmRZdG1fTnlhQ2Z0T1kyeTQ1NGZ0WmdqQlZQY0o5NFA?oc=5",
+   "summary": "1 MONERO to DOGE - XMR to Dogecoin Live Exchange Rate Bleap",
+   "published": 1798656888,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798659673,
+   "id": "9a2592f715b96305",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "2adaa3d0b44f1968": {
+   "title": "Bitcoin and XRP Hit Record Lows Relative to 200-Week Average: Is the Parabolic Rally Era Ending? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0pvOVZoNVZXWFppZTMyWTBNZUNXYlhSRUFNZW5zc2YyYUdxQUtDMl82b1NaNWQtaVk1M09IS0FVWnVVOHFhb3Y5djRqWWp6Mk5PcDJCVnB0d0FQSlRCQWhGbDlfc3huZEJnbGFCdFVXQk4yUnNBaG9WbE03bjZ2TUVud0xCU0NGaHZJUEl4M185NWs4Z2pOTC00eHpOYXVOamNnQ1REY1dZU1BDZ0RsZkg0U2hJWFZzNjA4dFlld2x4Um9kQ2R2WDJMV2RHQQ?oc=5",
+   "summary": "Bitcoin and XRP Hit Record Lows Relative to 200-Week Average: Is the Parabolic Rally Era Ending? Koin Bülteni",
+   "published": 1798610768,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798659673,
+   "id": "2adaa3d0b44f1968",
+   "score": 0.905,
+   "words": [
+    "rally",
+    "record"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa04141368e8f6bd": {
+   "title": "Nvidia’s Role as AI Banker Faces a Test in 2027 - Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfZlBQWWpBQ3JpZE81VEM5UEF6UHRPb2xZWV9VT3NSdEFBV05leFEteC0zUURaUmE0RUp1dWdrOWh6Rk1PNjMtYk1pMDBuNDEwZU5KNlh4cU5CZTdUdml5d1BzV2xEbDdSRGk2UmgzX05oQmVjNnYxc21RQzN4dw?oc=5",
+   "summary": "Nvidia’s Role as AI Banker Faces a Test in 2027 Morningstar",
+   "published": 1798647458,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798659673,
+   "id": "aa04141368e8f6bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1b5323ec01c6dbf": {
+   "title": "Why Is Nvidia Stock Down Today? $108 Billion Less Value - FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tRml0SE9leFpaVUw3Nk9BcjNyX3BUTGxoTkoyeUtBSnA4MVFHdVBYdzdSeFVNQ0N2bXBYamZ1dWszZl9hT3o2Rm1IQ2swU2ZBRmdzMEtvMUphQWdaTkotQ3B1OVRQWWFGSkk2QU9EYkpzUTdXSUNBZXFsNTM?oc=5",
+   "summary": "Why Is Nvidia Stock Down Today? $108 Billion Less Value FourWeekMBA",
+   "published": 1798659287,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798659673,
+   "id": "f1b5323ec01c6dbf",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20dc6bacb61c51a6": {
+   "title": "Some Policymakers Favored More Aggressive Action to Tame Sticky Inflation, Fed Minutes Show - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYXE2UWxlSmlOLTczcjM0NmJHRDFiWGQtZVRDdThwOHlmOHFwX2tNeGVtSGNYV0JJb09jOFNuM0M3U3k3TmhyQWlmRVNMU0g2ZzhMY0doaUttVVoyb3BzUDk0SmtrbXAySUZPdUdqdGNYeEYtMGktNVVvbTNrLXZBQzlzanlidDdNd05zSy04X0JCLUk?oc=5",
+   "summary": "Some Policymakers Favored More Aggressive Action to Tame Sticky Inflation, Fed Minutes Show International Business Times",
+   "published": 1798659408,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798659673,
+   "id": "20dc6bacb61c51a6",
+   "score": -0.635,
+   "words": [
+    "sticky inflation"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
