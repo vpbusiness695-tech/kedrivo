@@ -1,22 +1,5 @@
 {
  "articles": {
-  "8c8cd32dde332eeb": {
-   "title": "7 Charts on Another Wild Year for the Markets - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZktKVktmeDFjNTIyYWcxSDVGQmw3OTJUbmxhcHRNM2VCdUFDM1pwclNiQkpGaUFRd0tqdUlWWC1nUU9jdUt3Z01JcWVuOTZvbTFISVJXWjNuTFBpMVREMGtERHNidDhKQ00wR1VHa3hpdVYxd3kxVkZ5blJzSTNCa3NTX3lCZw?oc=5",
-   "summary": "7 Charts on Another Wild Year for the Markets Morningstar",
-   "published": 1798447427,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798447872,
-   "id": "8c8cd32dde332eeb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1e709a51b5f0748f": {
    "title": "Should You Buy Bitcoin While It's Under $50,000? - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR0VwMklYdVhuSEpHLVJpRXBaWm5FUUhqejZfWW5ZNDNjclh0My1Wd1A1ZHY4Z3pUN3R4dThKaW9XVDc2X24tckVCNmRLWTFuUnY3V1BXaTd4RDd0RTRnZW9qbnZTUXFZZ2ZsYzc4YjcyNUxWVUhXN2VoOUMwNFN3bG1FSW43ZjZiUXJnelRfMldGc0lQVmU0?oc=5",
@@ -56,25 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "712615f68254bfea": {
-   "title": "Swiss Franc holds gains against US Dollar despite Fed-SNB rate gap - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRjRxNm5vcnBOWkJoTXR0U0M4YUx3SUxmX1JUXzMxTFFDZU54YVZINjNkNTZHck5JRU9XWlVBOU15VVdSbnhObnk2YjdfWmxFZG9hMk9hcllxVUw1Y3Z6bVMyUC02MnI1X2prTkN5OTc0bm1sMU5tZmJPWlItU1RXempBeXhmM1ZLTFE4Q1A2bzZaeHhTLUhiaFRJTWpBeXBTVTI1QWd4OTFtNkFLaVE?oc=5",
-   "summary": "Swiss Franc holds gains against US Dollar despite Fed-SNB rate gap FXStreet",
-   "published": 1798447297,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798448502,
-   "id": "712615f68254bfea",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "b5ce8100f8e5887e": {
    "title": "Experts weigh investment prospects as high interest rates cloud 2027 outlook - Vietnam Investment Review - VIR",
@@ -207,25 +171,6 @@
    "coins": [
     "ETH",
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4efd71cc22a954fd": {
-   "title": "Blockchain-Powered Malware: 16 Malicious Open VSX Extensions Abuse Ethereum for C2 Communication - SOC Prime",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN1ZqOHNvVVBmak11b1pCZ1FuYlNiSWlTb0pOR19CM29ZWWtSTGM4RWMyajdnejAtaXhiVWFvOVJfQTVFakJyY2REQ3V4VkhkbGhEX3BoZ2E2ZWZCVDl0QUR6eEVTMFdhX3hBZmlHQmNwdzdhdjRST25abW9NMUFWTHRnVTJfOXBUdlpRanJKVFoxOTZzMm9zYnIxNTZ6T0F0LV80S21Da0lkbmZhN3lKNGN3NjhlSFFiaF9KZ0RpbmN3T0ZNYWhvOUJpLU0?oc=5",
-   "summary": "Blockchain-Powered Malware: 16 Malicious Open VSX Extensions Abuse Ethereum for C2 Communication SOC Prime",
-   "published": 1798447334,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798449677,
-   "id": "4efd71cc22a954fd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -448,25 +393,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "d94c3b9d8087642e": {
-   "title": "Marex Buys Laser Digital to Build a Digital Asset Prime Brokerage - FinanceX Magazine",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYkRzRFUtV0ZURWtWTllpaUdySElBd2FoUmJsVzNsZHhEUHpNU3lhQ1hpaV9yR29EUDdSVDNFb2MyU1k1ak1DcndpcFFGVW9MOVpHMW5kWjFEeklqQ1JlMXNjdExrbHdBSTFYaDBaWER6QXMxS0k0ZlV2elRzR2ZyRERmNkwydGM1QnJjdFRyRVd5S2tQb1BEay1VcG9zT0Y0cHc5Nlpn?oc=5",
-   "summary": "Marex Buys Laser Digital to Build a Digital Asset Prime Brokerage FinanceX Magazine",
-   "published": 1798447364,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798450863,
-   "id": "d94c3b9d8087642e",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7751f695d078de7f": {
    "title": "Nvidia Stock Forecast: NVDA Rejected at $145.44 as Chip Law Nears - TradingKey",
@@ -1461,23 +1387,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c56df90b3c5d3582": {
-   "title": "Developer Acquired 99.91% of Supply Before Meme Coin Crashed 80% - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRbnJLY0VsYUkwcldRaFJzcFAyc0hIVjl4NDB4Z0xKdVVoOXl1aUlrTFc5TV9FdWxxV2M0dkRvLXRBRGtfQXltRUI3T3lhOHhXb0QzT3I0NTRsc3lxQzVDOHRGMzdQRGNLMFFBVUk3bkRfVFNmOFc0?oc=5",
-   "summary": "Developer Acquired 99.91% of Supply Before Meme Coin Crashed 80% Kriptofoni",
-   "published": 1798447320,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798454467,
-   "id": "c56df90b3c5d3582",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2014d13c308e9c52": {
    "title": "US Markets today: Nasdaq Futures down 1%; Nvidia, Anthropic, Micron fall up to 4%; can Cuba tensions spoil Santa Rally? - Livemint",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5",
@@ -2396,25 +2305,6 @@
    "coins": [
     "LTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7cf60b8c0ff1ff22": {
-   "title": "Azerbaijan's Milli Majlis adopts bill on crypto-asset market in third reading - 1News.az",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeHI1M2RSZTVZTnUzTjFoOWhNNlZYUy1iQ1pkU1RXVjNOUldfRWNvWkMyUnNfMlJ4ZVlkSGpDdmZ2b0J3a0ZYcTgxMjI2cXlFY2w5dC1pYTYyWXI5SmlvRTJOcGdoc0tnaWp2YlBVek80T3pBM3ZPNF9xZVFJUDBXVDdVbHhaMEVDdjBfcnREdWVDZm0yOS1HVkl6UUp2TWJSakVXX1ZBQUVTdUtYc2g4eWxlYVNfY25XUGRONg?oc=5",
-   "summary": "Azerbaijan's Milli Majlis adopts bill on crypto-asset market in third reading 1News.az",
-   "published": 1798447555,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798456271,
-   "id": "7cf60b8c0ff1ff22",
-   "score": 0.635,
-   "words": [
-    "adopts"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -20379,25 +20269,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "492e1e3d15a1fcb0": {
-   "title": "BNB Price Today | Live BNB to USD Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sS3kyS0RHQk9NTkRNbnIybUJYTWhCa25RU0VOdndoN1ZHbHdCenRQVDRjWGliaFZfdWc0SXRqRjBQVmpxdnQ1Qnl6QjNoTHp4?oc=5",
-   "summary": "BNB Price Today | Live BNB to USD Price, Chart & Market Data Binance",
-   "published": 1798447495,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798512084,
-   "id": "492e1e3d15a1fcb0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "a68e251a4b491963": {
    "title": "Micron Technology Tokenized bStocks Price (MUB/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hVXNOM1hnZ0JPelk1Vk90OVdrb285N18zYjFla1p3WU1Ma0xCZmNKakdiQm4yRmUwSlBUZGFWODVwTzJGUGhTVmVkNUJ6dllVSWkzTUxOTDNJSFB0VlJXS1hyenVSRlFpMm9ab1BBUzd4N0pBZFhj?oc=5",
@@ -21508,28 +21379,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "607b671b353a8721": {
-   "title": "Trump Announces Attack on Cuba: Bitcoin Falls 3%, Gold Also Drops - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNXpIX0pLQkRvU2JJWHFuQUFpRFlNamo1aTR2dGU3bUcyOTk3T1dybmhxNHoyazVfcXhZZWRLQ2EyUmkzSVUtMnNSYWJvejg2X2Q4NFk0QklMZEFQd0N1cDhuYmt4Y3JDd0pQLWdVamRnSlFiY1RXU3lBVXhQdWRNQ0NMQzUwTVNKQm5RdVJKZEdGOEYxN3g2MGpydDkwTlI2YW44?oc=5",
-   "summary": "Trump Announces Attack on Cuba: Bitcoin Falls 3%, Gold Also Drops Koin Bülteni",
-   "published": 1798447492,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798518696,
-   "id": "607b671b353a8721",
-   "score": -0.834,
-   "words": [
-    "drops",
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bc4493544c9c6c0c": {
    "title": "Can gold reignite its bull market in 2027? Experts: Limited room for Federal Reserve rate hikes fuels new upward momentum! - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWTJoNXBwUzBOV0VweHdGUFRUM0p1alRseHNrVC1FT0RfNjNwRkhBQ1E2MnpSYjRoQlhTX190eFA4RzJXSURVSFhSS1RqcXdSTUhhN0FueW96WWRFY1ExdG5XWXZHSHdvQzNoVDZvX0lUSTY1R1ppaWc0VXJfUjNjVDE3SzM3amw0eTk3dXFsXzZjdC1VU3RQT1ljYmxHaHhrVDhn?oc=5",
@@ -22128,25 +21977,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0e93661108ea8adb": {
-   "title": "Dogecoin price on 28 Dec at 1:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94UkVlYzFxazNCcTJ4eEFYMFVfSVBxLWVLZWhOZ3N6Mm40NGNRNWNwSWdWbFpCV2VkVmJZcngxRm1Wbm44OWNJTEpJU3g5a1FiSHIyeEVRQVhZbmE5M3l1S0xsTGdQOTRCd2QydzV0SHhrZlNKMHc?oc=5",
-   "summary": "Dogecoin price on 28 Dec at 1:00 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798447637,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798522300,
-   "id": "0e93661108ea8adb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 35
   },
   "98fc1f148adaf039": {
    "title": "Ethereum AI Cryptography: Developers Speed Up 2027 Security Upgrades - CoinGabbar",
@@ -27603,7 +27433,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c0134d9be5af1b09": {
    "title": "Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News",
@@ -54849,6 +54679,89 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "adb948ef3635841a": {
+   "title": "Solana DEX Volume Falls 76% From January Pace",
+   "link": "https://thedefiant.io/news/defi/solana-dex-volume-falls-76-from-january-pace",
+   "summary": "Solana’s share of DEX spot volume tracked by DefiLlama fell from 41% to 17%, as trading on the network dropped much faster than on other chains combined.",
+   "published": 1798620660,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798620673,
+   "id": "adb948ef3635841a",
+   "score": -0.38,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6b4c82f17bada87": {
+   "title": "Vietnam’s First Licensed Crypto Exchange to Open Jan. 5",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/vietnam-s-first-licensed-crypto-exchange-to-open-jan-5",
+   "summary": "The Dec. 24 license starts a six-month clock under Resolution 05’s penalty provision for domestic investors who trade outside licensed platforms.",
+   "published": 1798620377,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798620673,
+   "id": "d6b4c82f17bada87",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "365c57b9652513f0": {
+   "title": "Solana Heads for Worst Quarter on Binance Since FTX Collapse",
+   "link": "https://thedefiant.io/news/markets/solana-heads-for-worst-quarter-on-binance-since-ftx-collapse",
+   "summary": "SOL fell more than bitcoin or ether on Coinbase this quarter through Dec. 29. On Binance, it has already logged a record nine losing months in 2026.",
+   "published": 1798620309,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798620673,
+   "id": "365c57b9652513f0",
+   "score": -0.74,
+   "words": [
+    "collapse",
+    "record"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "45a6b62b08334627": {
+   "title": "Solana DEX Volume Fell 76%. Three Price Signals Point to $85 in 2027",
+   "link": "https://bitcoinist.com/solana-price-2027-dex-volume/",
+   "summary": "Solana DEX volume fell from $150 billion to $36 billion in two 30-day samples. Three price measures put $85 in reach if trading picks up in 2027.",
+   "published": 1798619834,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798620673,
+   "id": "45a6b62b08334627",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
