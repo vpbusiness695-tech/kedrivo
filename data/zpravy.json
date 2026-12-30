@@ -1,39 +1,5 @@
 {
  "articles": {
-  "7524537ebb0909b8": {
-   "title": "AWS Details Bedrock Managed Agents Update for OpenAI Models",
-   "link": "https://thedefiant.io/frontier/ai/aws-details-bedrock-managed-agents-update-for-openai-models",
-   "summary": "The preview runs OpenAI’s Codex agent loop and stores session history on Bedrock while leaving customers in control of where commands and local tools run.",
-   "published": 1798478172,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798478466,
-   "id": "7524537ebb0909b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bc7fda123c460e70": {
-   "title": "Nvidia’s Jensen Huang backup plan has a $273 million problem - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWU1uQ0ZROUZPRVJBbnl6TjV2dWR2a0g4SWNiVDIxN2tCeGhUOTZKNVNyMVlXSzRyVlZfWEJWZGZGcDhTb2Y4cDlFRGNBc3JfdFJrX3V5SmlBLUtmV2E5WlE3ZUpBMnBKaktZY0NvQ1dCZzlkZmZMc3VvV21nYkxMRUM4VVlvMjVPQ19VTTVNeGhzR3QwRUhUbUlR?oc=5",
-   "summary": "Nvidia’s Jensen Huang backup plan has a $273 million problem TheStreet",
-   "published": 1798477980,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798478466,
-   "id": "bc7fda123c460e70",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "35c53567673c7c22": {
    "title": "Solana co-founder Anatoly Yakovenko says the ne... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkotdEJFaW1xYlpaSzJ5QUdNWVNLcE9wMW8welVPODN5N1B3bVlBeUFjMGZNaHFwbTdIMGdoaThaTXFLZjNuVTZYemxsWTc2cjJfODFpTDZyR3doSU9ubFZ2cUlMdXVKbGdxV2oyelA5VXBOZ2ViancybVRaMWo2Q3pmaXhlRHNlTTF3MVNhbnF4d2Zm?oc=5",
@@ -480,25 +446,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a422b35a6cab5aba": {
-   "title": "Ethereum Unveils New Testnet in Push Toward Quantum-Resistant Signatures - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVUtnc1RlZFQwd2FoWTJTV0NCd2tuWDlCakhKeTRZZUh1RkJaTEl1S29rUzdiZFp0ODhmSFM1SEE2TlhENzJiRXZCd0o0TzhiNHdOdS04UmgzRWZMOEJyZ3h3WjBFNnFYRldZdVMzODVxaENzbUZ2dk1hUlRtWGdVcjBWNnBMS25TQTdVTzE0elNWYXNxRkVJcWR3?oc=5",
-   "summary": "Ethereum Unveils New Testnet in Push Toward Quantum-Resistant Signatures CoinGape",
-   "published": 1798477926,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798482067,
-   "id": "a422b35a6cab5aba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1aaf72b51907d455": {
    "title": "XRP Ledger privacy upgrade needs seven more validator votes to start activation countdown - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1FsS0U2VjJVTmlwRFdqMFM1RlVTb1hxeWlnMVJGaC1LVng1bHhtNDdPcEpJYVMxeUY5SFBJRE5majRXdkh2Ty1CYWMzY25zUU9yNlpRQjg2aXBZUHpXM3J3N083WFRCTl83RmVPWm5XZWVRSmlkdlZYbmkwOXBVVmVhdWxDbVV1S1NXT05IVXF5bFRHelUwdjNsaUQ3dkJIY2VBZVBQdjZjdw?oc=5",
@@ -689,25 +636,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "35227da48c188d74": {
-   "title": "Why The Federal Reserve Cannot Tame US Inflation - TalkMarkets - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41dU1mSlEyUzZxbklXNkRzNXNvRmlCOFJDZU9YbWhPWmlicEx3T3o0MGxyUGlpRVZCcE1v?oc=5",
-   "summary": "Why The Federal Reserve Cannot Tame US Inflation - TalkMarkets Howl.Link",
-   "published": 1798478400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798482686,
-   "id": "35227da48c188d74",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5aff541409cf5df8": {
    "title": "Bitcoin's Mining Difficulty Has Fallen 14.6% in 2026. Could the Unusual Mining Slowdown Affect BTC's Next Recovery? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTGFLcndEQlFpdDRHcnZGTDgxSkQ4OXNMbUsyM0VBUV9LSGgyay0wMWp5N0tMQXVtWmZKMjBVTkFJWW1wTGFvamYtQldvOHlTV082NmdBMGdNQWhnZHBxa25mTnVRcFREeU9leFg5elRXV0FBUHdMV2hvbl9Pa3hQZkc1bElXNHIyUFZ0Vy02eF9UMDhNbjlkbWE3cjhtUmRBLWlPYTEwLUZ6ekdJTkl2andQclI3U2hSck0waGk3Q0pOUlpqcjdnOEFDSThsR2ZaQUJob29XMlJxRTc2emFTR1NVMkVUZW5SdjVqZ0poUVVZUVpyRmlUNkx3dXlSdw?oc=5",
@@ -721,25 +649,6 @@
    "words": [
     "recovery"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2e1280556519a701": {
-   "title": "Peter Schiff Says Michael Saylor’s Bitcoin Strategy Is Backfiring. Here’s Why - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXZweHpSRTFpSDhidXR6Q2kyTTlSc0IwRW5vR2tKb3VXV0xtUWd4NlV5SDRvVlMtRldvb3JuUjZCSXBXeGFMYmd6cWpjS3kwMktDMVBQVm83Q3A1R3Q5WVhWNjBsLUg0ejM3a2tOd3FIOUFtdlY1LUxWZUw4Y2J0bHpYUUZpcUhWZ01OdTNPWEpreTl1VlMzS0twNG1uZzZnX29JVWpKV2E5VnZYeDlhdVdvekZneVozNTVHWV8tLU5DbFlNS0FPMDBuMEhKT0RH?oc=5",
-   "summary": "Peter Schiff Says Michael Saylor’s Bitcoin Strategy Is Backfiring. Here’s Why TradingView",
-   "published": 1798478330,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798483284,
-   "id": "2e1280556519a701",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -3000,25 +2909,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4cefe70e1d7d4c59": {
-   "title": "Raoul Pal says Ethereum is undervalued at $300B vs. trillions on-chain - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHE5SUpKUXowTi11M1BoQlY3V1JfYUNfWDliQ0hQcDJIUTR5YWpDMlhTSGNuNGRwZlFzNG1YVHpqNE91U3EzckhYUDFZV1FScGVRUEJPZnl3M1lpR3hfTkgzS3ZhejlfVzVTXzJPOElsM3RKdHp5YVpRZTNCYjI2ZXluM3ZLX2NXNEdJeQ?oc=5",
-   "summary": "Raoul Pal says Ethereum is undervalued at $300B vs. trillions on-chain CryptoRank",
-   "published": 1798478139,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798492271,
-   "id": "4cefe70e1d7d4c59",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -49180,7 +49070,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f8a997d28b58aae1": {
    "title": "Bitcoin Price Eyes $51K Breakout as US Buyers Absorb Pullback, Glassnode Says - CoinCodex",
@@ -50638,7 +50528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "59d33629cbdf9ffe": {
    "title": "Bitcoin Price Prediction 2027: Wall Street Analysts Reveal Their Latest Price Targets - Coinpedia",
@@ -52049,7 +51939,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a39cb97fdbfae568": {
    "title": "Berea resident conned into buying $23,000 in bitcoin in cryptocurrency scam attempt - Cleveland.com",
@@ -52332,7 +52222,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0c9601f123cea7b9": {
    "title": "Bitcoin.Tax Discloses Breach of Customer Data Backups",
@@ -52856,6 +52746,293 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "3ecb68f2b034d010": {
+   "title": "Frankencoin Warns of Unlimited 0x Approvals for ZCHF",
+   "link": "https://thedefiant.io/news/security/frankencoin-warns-of-unlimited-0x-approvals-for-zchf",
+   "summary": "The project said 72 Ethereum addresses had granted unlimited spending permission and that no ZCHF was at risk at the time. It urged users to revoke the approval before receiving more tokens.",
+   "published": 1798650908,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798651272,
+   "id": "3ecb68f2b034d010",
+   "score": -0.1,
+   "words": [
+    "approval",
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f217052a06deba97": {
+   "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+   "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+   "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
+   "published": 1798646220,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798651272,
+   "id": "f217052a06deba97",
+   "score": -0.291,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed2c8314b35d45f9": {
+   "title": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdUhQb0t1VThVSm5sNGlwZW1mbVg1anlQYXVUT2o3b3BSdmFMRExyQV82WmVSOWhXbVpTLU0yVFNrWDFZV01KRTFDTVZfZDBkU1hQbklrNHlKZlRtcG96VEFkVHpnMGkweDduWGVsVGpOT0xiQUVaUnhQUW10ejkzal9fM3ZCNmQwVnZiQ29SVWlBWElDYUhVVGlsY1VwUGFfeS1XVDQ4aXpUcGlzc0dXeHZYMXU1Z0d4VHh1S09aaUJ2dzNpUmpjTg?oc=5",
+   "summary": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? 24/7 Wall St.",
+   "published": 1798650000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798651272,
+   "id": "ed2c8314b35d45f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "28005a3452915506": {
+   "title": "Bitcoin’s 55-day capitulation shows first cracks as short-term holder stress eases - AMBCrypto",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTE1PYzVBeWNCRlFTbVBUZ1NmakRad1AzVXVsSUFHWXIwN1FkeTNpODQ0a2d1WkM1YUhDSFRIbkxQVmNKQzVMOG0tWnY2X2xUc1E1a2Q3aDl1ckxJX3o5OXBJOU16NUstZnNJTmxMUkxGbDAwY3FUb3lBRHlTM3hTQVd5TmctQ0dKZTFjU01ibGdEZVVsZ2UxMi1KWGZxd09nRHJJUE1Rdw?oc=5",
+   "summary": "Bitcoin’s 55-day capitulation shows first cracks as short-term holder stress eases AMBCrypto",
+   "published": 1798650021,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798651272,
+   "id": "28005a3452915506",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8645473edb42e427": {
+   "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0gyMGVwSWZUSkxqMVQwY0g5MDhINW80X3NIRzBfR1JuUGM0dEpiRmRiM04zNlVqREt4V29HWkl1cWFFMlhiZFpFZks2R1R3OG01OEs5bE5UeE9rTnRINXNXdi1ndjJIaGt1NUNOQzh2a2hRT2hCRmIxMTZCQzBSeWVDdDJidUpocERPU3dCVFZCQVNkdTR3U2hpSFRhcHN1OXc?oc=5",
+   "summary": "Why a Bitcoin block with 10 fewer transactions took up over twice the space CryptoSlate",
+   "published": 1798650050,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798651272,
+   "id": "8645473edb42e427",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "26667ee448a1fbc9": {
+   "title": "Bitcoin ETFs to Buy on the Dip as 2027 Price Forecasts Stretch to $150,000 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNFl5RHNGN2NpUHhTeUowbjh0R2NZaDZXUUVBcnRmclQwMWg4RGJ6U05FdFg4eV9qUk1CcXlYT0xzRE9udU8wR3o0OHFKeV9YTS1PelFQOTFNSHlGZGdPaDhqcFFHY081cWJGREoyVWVxa0wyOGtvYmZBSGtsSFhVQlJtcGFneVJadUZFWDB3el9rMTA3LXhkTnFUalRHdnowQTJCcV9xX3JacHlPMkZmdlVLMEdTdnpVbE5EWFZxSFg5N0xuYW1LSw?oc=5",
+   "summary": "Bitcoin ETFs to Buy on the Dip as 2027 Price Forecasts Stretch to $150,000 TradingView",
+   "published": 1798641360,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798651272,
+   "id": "26667ee448a1fbc9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "45a9988b9c41158c": {
+   "title": "Bitcoin Gloom Is 'Way Worse Than 2022,' but Lyn Alden Sees Gains Ahead - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLUxDQjdwc1dJSXIxdFNVOHYxeDZhRUV4cXV4dmNaZVREa203bjRzcVJVc2VXdW0yMktuUVZUYU41d2sxaG5DcXdNdGtGZnBXUzZ3LVc3TG9TTndNZEdqWWxwTHpobXRwQTM3cUpLZnBKVnFfemQ1ZWd2UFRDU29KTksyVGgxUU1XSUFFY0Yxcm1aWGRWUktYYk9QUTNCbGdEV29nWnJhT3gxRG95a3BIR3phcWxWQlhEWWVJS3RhTWdkbzdBU0wwYg?oc=5",
+   "summary": "Bitcoin Gloom Is 'Way Worse Than 2022,' but Lyn Alden Sees Gains Ahead Benzinga",
+   "published": 1798649946,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798651272,
+   "id": "45a9988b9c41158c",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d008e2216d30cc9a": {
+   "title": "Solana Leads Stablecoin Growth With $110 Million in 24 Hours - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFJHSXc0TDZpNDZqdXpLa3gtTFRRd0E5YzRwbEJGLWFrdXRrYWgwOUVic3haNjdlR3czNjBwcS1SRTJqVzZZc3RUUXJSZ1pjcWxBYTRWNlB3NlBjcy1OaWtrSDNmYm50UExJZ3RhOFI3OUN4ZFBWSjB3MXREbWZ0bmdhdEo5M2pQb2NNTFlqTGZEa0kwWVlPb19ZVldBZ0wyN3R6cll2WElqanBlX2JzLWx0R0FreE5G?oc=5",
+   "summary": "Solana Leads Stablecoin Growth With $110 Million in 24 Hours TradingView",
+   "published": 1798645384,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798651272,
+   "id": "d008e2216d30cc9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "021ed9095db0837e": {
+   "title": "4 Major Sell Walls Block XRP Rally Above $0.76 Just 2 Days Before 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRnBacjBZc3BEV2F1TGFCQXdGSUROSUFCQXc2ODFhLXBkM3hoUldCMW9MaG5kbkt6NGx6Tl9xcHNWbFFLVTAtMV9NMW91eU5KalFtZ25yOGJoZUNXV3lPTWJPYi1QN1VhbWd0emJYVVRWQzAxTWNNZS1XY05KNVlZTW5BMEp0TEhHUTE4RjljV2xxTV8xSDM4MHZxbGwwNEFsd3ROQlVyeFFUWjJ0REIyc3VZX3c4WFQ1TEtuOUg0VkR3SzhOTUE?oc=5",
+   "summary": "4 Major Sell Walls Block XRP Rally Above $0.76 Just 2 Days Before 2027 TradingView",
+   "published": 1798645905,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798651272,
+   "id": "021ed9095db0837e",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90eefe009cecf4f4": {
+   "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNHQydThERmw1SWNnVERESFRZY0tQa0RxV1MxMjdGN29ZM2c5UFhUellaZW1tUUh2VEpyU3R4X3ItVUozZUl6YUpOQURVdDR0Ti1MN3Q4cE5QcFlzdC1GV1FOY1VMMkFjR2JGamRNa1VCODVKQWIwRW9WZFMxU3hiZ2pUVnl0NGpfb3ZlTnRVOC1lMElsdDFJ?oc=5",
+   "summary": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD Binance",
+   "published": 1798577760,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798651272,
+   "id": "90eefe009cecf4f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90b8fe86c93a2a4e": {
+   "title": "Bitcoin Whale Swaps $5.28 Million Worth of BTC for Ethereum - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BRmhMandRbVhiX1FLREpWdkN4MWxuR2d2akRqdXAzd2pNSVp0NjExZTYyMWxjU0lNQUtVNFllVjhjYWZkX3N4UXRhR2dsYjVZVGRqSkVLMDBqRFJYbjhwYjhkM29LbmhIalp4NlpLT0xCc2g4YVdJ?oc=5",
+   "summary": "Bitcoin Whale Swaps $5.28 Million Worth of BTC for Ethereum Kriptofoni",
+   "published": 1798621920,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798651272,
+   "id": "90b8fe86c93a2a4e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41895df4cd12bc0f": {
+   "title": "Federal Judge Blocks CFTC Single-Stock Perpetuals Approvals - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdjhXaVM2MmRSYmtMcFRQMkFqMjlHNVZudkFhNEd6bjZCN2p5bFJYdE5mWlBTMlZyZG1rdTRlM2l4Ry1SeTNyNjNxSDRBX21hX0p4Y0JEN3RBaWM4NWZHcWJHUGtxUEVSRXhWY3d3bWo4cGJkaW5rNWJ1bmZ3cU5ZMm12MEREaTdPMGRVbk9WVVVjTXdLS0plZHM1Nm8wX2J2WWd5YXg1eF8tUQ?oc=5",
+   "summary": "Federal Judge Blocks CFTC Single-Stock Perpetuals Approvals Bitcoin News",
+   "published": 1798650657,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798651272,
+   "id": "41895df4cd12bc0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fe700a89d97a52d5": {
+   "title": "New York updates stablecoin rules to match federal GENIUS Act - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PYWczS2MyWGZJakRQWkZFREtvdVd4Sl9vRG9tSTJua19QNm5CQ2lROU9Rem52QXFEZlo3cEhCcXYtQ2tSUklYTVJTa20wYzlSRV9FNTZjYzFOMHdjaDdtVnNmaHdIVXFleWdlejQ0WTRtUQ?oc=5",
+   "summary": "New York updates stablecoin rules to match federal GENIUS Act Crypto Briefing",
+   "published": 1798650633,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798651272,
+   "id": "fe700a89d97a52d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd9ba9aaaf70c273": {
+   "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeC1DY3ctbThtZVRWdVZfdUwwdGd5eVppMlhDSFg2RnFhV1lValoyYWFWWVZ4Mjl4aEM0MEtHQXIyQTRCR0ZsLWdBZXhXY2sxUzZZbkpvV3BmaVdlM0RJWHBsZWpobWRDSUlpRzFCY0hiX1o2TlNaTFFnZ3B5ZzRPdzhENmxlc2xnTU9XNzl0OW9fMTlNLUE?oc=5",
+   "summary": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027 Yahoo Finance",
+   "published": 1798648501,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798651272,
+   "id": "bd9ba9aaaf70c273",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c462106d762380a4": {
+   "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one. - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU0lzV3d5OUFmTVVIeHBNVFJuVnBSbTZmMjlVTGNVM1gxMU1aRWRIbWhzUG9nMWt2akFWVWx1Z3l2aEhMaVhuVmpwRWYxRkJIXzkyQmZjQWdNNFZHQkgtN05OT0tTTjBMdk16RUVrRnV0S0h5VVEyNVFJMUVRQjdlamZIQkxXZGpHLXViMFhPdjlPY1U4ajloT2NqXy14ZU9QRzl3eU9DalMwRXQ5SUV0NHB3T2lxX1ZaRFlIUEZSQ0JQOXZaX1I3dWprS1haSEtZNVlhTzJPMTF5cmNlcEhQQzNZMUs1eGpfMmVhR2FwZjk2RU5XZ2VCbnYzdXltUlNZYjM1WA?oc=5",
+   "summary": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one. MarketWatch",
+   "published": 1798648860,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798651272,
+   "id": "c462106d762380a4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
