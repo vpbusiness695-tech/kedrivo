@@ -25,34 +25,38 @@
    "direction": "long",
    "since": 1798623674,
    "until": 1798630874,
-   "status": null,
-   "trades": []
-  },
-  "ETH-long": {
-   "coin": "ETH",
-   "direction": "long",
-   "since": 1798492271,
-   "until": 1798499471,
    "status": false,
    "trades": [],
    "confirm_ts": null,
    "confirm_price": null
+  },
+  "ETH-long": {
+   "coin": "ETH",
+   "direction": "long",
+   "since": 1798632103,
+   "until": 1798639303,
+   "status": null,
+   "trades": []
   },
   "BNB-long": {
    "coin": "BNB",
    "direction": "long",
    "since": 1798630867,
    "until": 1798638067,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798632000,
+   "confirm_price": 461.52
   },
   "BTC-long": {
    "coin": "BTC",
    "direction": "long",
    "since": 1798622473,
    "until": 1798629673,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "XRP-long": {
    "coin": "XRP",
