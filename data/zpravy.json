@@ -1,22 +1,5 @@
 {
  "articles": {
-  "6bae6caf9a4d1263": {
-   "title": "\"Not China, Russia\": Trump names America's 'biggest and most dangerous enemy' in new rant - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtQnZWMTdEcklWb2RqV1l1NDg1WXoza1JJVTYtdmFZRFpaQVAzQ2Z5dk5lam1KaV9yMjdTU1RKcWRaeV9pNWRPRS04WHRxcUIwX253VGtrUmwtVExEWTVWUmJOY3VvR3NoSFlNYnd0QXNIbGxEdG4zOTFDYkI?oc=5",
-   "summary": "\"Not China, Russia\": Trump names America's 'biggest and most dangerous enemy' in new rant AOL.com",
-   "published": 1798446419,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798446691,
-   "id": "6bae6caf9a4d1263",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a2b2e24f914049d6": {
    "title": "China warns of crypto mining malware targeting AI developers",
    "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -29794,7 +29777,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "06696aa333b438d8": {
    "title": "Bitcoin realized cap falls 6.6% over a month despite 25% price rebound - PrimeXBT",
@@ -41199,7 +41182,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7c60c33045cbc645": {
    "title": "Ripple secured final OCC approval for a nationa... - Pluang",
@@ -54783,6 +54766,42 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "5a01a5571222dca8": {
+   "title": "Ripple [XRP] 2027 Outlook Explained: How High Can XRP Price Go in 2027? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUXp1UTAtem9GRWItMnJnVnFTUWVTNU16TDJBMmFDaEh3UWVBSzMwLVFLZV9sTUE2VktHWWdFSFhIVVlEZU9ROXJxd2IxUXBqak8zZUg2Njh5UHRIWUxCeWtJeE9Od3hibTBTOUVMTXQ4UHJtMjNBek45MVBkV1pPUjJad2RRNllPRVhNdUxlNFNINElmcWt0WlV5b9IBoAFBVV95cUxPVF9TS1ZOdHI3LV9xdmhBb2QxTU1EOV9Dc1lHaHBXeWs3bVdDeE5yMEZtc0ZRendtRzR2ZWo3OGRjdnNzd3hxdEFRM2RQUE9WVjdKSFJDZllwV2N4amJ1UHZ2R24zS3ExVzdITV8zYlk2VHBHUEF0MHVYcURsUzJtVEJZdDNRUnFaVmVfSXlzTkhRQjlGcjFZYm1UdFdnTy1Y?oc=5",
+   "summary": "Ripple [XRP] 2027 Outlook Explained: How High Can XRP Price Go in 2027? Coinpedia",
+   "published": 1798618158,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798619490,
+   "id": "5a01a5571222dca8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e068e7ad532637a8": {
+   "title": "Govt Has No Plans For Comprehensive Crypto Regulation, Minister Tells Rajya Sabha - Outlook Money",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWG9pLTdvZ1lmYXdqR0FJSFRScmVpM28wZW5qNUhzcURSdndxbXRWSmdHa29TeThhWmpSd3VoS0V5M3FCdlpJZTE2dmRhMnQySHVXdW5vSkJCNlR3TGhFdUtDbjlaYTNNeEoyVC1jQXFVV0VxVDJzaE9SXzlVdEExejIzeURXRFF2d0JQMU9GeDU0aWhtOGEwTWNJUU1FeFNTYkFsVlg5eUdzTWRheER0NkU4SGVqeDTSAcQBQVVfeXFMTVE1N29kYUhFQzJYbnZvbXZXdlp0RE12S0dTTkd0LUptZTdlb2FXQm5XZW9haHNWejMxV2pQU25UY3BsVjNkVjBmdmVQYUVsY2NQaW1qei1DUVNLcXFGbmlld091OHhVME5IOGpkS1pmZVgycWxfY1VmY2F2Wko4LTJscWU1TDc0bExCNTVoY2doOXlzNWFSVjJTa292STBlZ0dPME9hTXJ3d04wb21MdzdUYVR1UGJsUzRpMEpvUmtaT3Bibg?oc=5",
+   "summary": "Govt Has No Plans For Comprehensive Crypto Regulation, Minister Tells Rajya Sabha Outlook Money",
+   "published": 1798616625,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798619490,
+   "id": "e068e7ad532637a8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
