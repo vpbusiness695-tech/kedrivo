@@ -1,46 +1,5 @@
 {
  "articles": {
-  "2f907be72e70455d": {
-   "title": "A Cooling AI Investment Boom Will Send Interest Rates Lower - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZllLRXZuRm1Fb2l6a3FHcXlIQ1N4UUZldGQ4N3RUTzZjZnptS2N0Y2tReWhYT21ZdzdPY0RhSG1LVGtVc3djMjhoRHE1UXhzVWdodkVhWTVROWJKSjZKTnNmbEZpNnlLT0dCcnhpR3pCT2pkZDlSdjZIQ3I3SFJESnpWLVBFYmlRZlE3WC1CX1B1OWgwcm5RVlhuWGdZTzI2TzE5UA?oc=5",
-   "summary": "A Cooling AI Investment Boom Will Send Interest Rates Lower Morningstar",
-   "published": 1798444838,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798444903,
-   "id": "2f907be72e70455d",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d6c8660eb0dae06c": {
-   "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGZXbkZkWW90eDRTbWFOTVhxeHNmR3RYUjdJa0EycEdEYW5SZERjeEtrd0x0MWNOY3RHR0ZfZktPNkRLVlVCeEtKZng0ZjExVEtlY2JYYWF2NWs2WUEteFhMNm1ldHdHc1ZPYW5KVEJNaEtJVkNaOGx2eDZJVktlRHFVWENmeVVPZGc?oc=5",
-   "summary": "U.S. launches military strike on Cuba. Bitcoin and gold drop CoinDesk",
-   "published": 1798444470,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798445473,
-   "id": "d6c8660eb0dae06c",
-   "score": -0.221,
-   "words": [
-    "drop",
-    "launches"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d47ad1bbf817d686": {
    "title": "Bitcoin Slips After U.S. Strikes Cuba - www.marketscreener.com",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUzlHRHdQelJ2RmhXWUVGc0RkVTA0RDVHcGZxUjNJcWlwOUNCdTYzdVBEdC1hVHFKM3c5ck94cmRJTHdoWkFvMVU3RVZUQlJBT2JwM2wteXhINHU3dWJ5a3ZjTWFJMV8yZHJLM2VNXzVJZW5neTJXXzNYNzB2T2FCTktUTjdqVlN5bFY3MmVfZTJESFU?oc=5",
@@ -153,42 +112,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "29e795d19455a620": {
-   "title": "South Korea Maps Post-Quantum Shift for Crypto Firms - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVF9DakJhbVlLUnJyUFpuMHUyczJVMEhfMHhtcmwtTERITVM5QnlFNE1kdGVDUExxMWY1cDF6UnZiMTNFcE96THZCZDZ4YTBGcGkwMzJGaURvSGhTeEc1ZHQ1ZGdQb1ZNSV85REVsbzF5a0ZoaWZGVmU4d2gyaXZZcEFKcXRMbEY3MFg1alBaWGpEWG1sQmxjUmtR?oc=5",
-   "summary": "South Korea Maps Post-Quantum Shift for Crypto Firms The Defiant",
-   "published": 1798444709,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798445473,
-   "id": "29e795d19455a620",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cb4795befd3a963a": {
-   "title": "A Cooling AI Investment Boom Will Send Interest Rates Lower - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnRsTVFJQmx5V1pwY1gySlhnT0dzWmx3SnVpcmlZdkdxS181UEJQYV9sZWdoV1NIVzBqYVh1ZFJ1ZHkyWnhmNXg2QW5LLVJOdV8yRVdmSWxQelpiT3BOMk1nZjRxMnBES21NdFMwLWdWdGJBS0xqV1NwY1hrcFNrQ3IwcENHVFIwQnZvTG9hR1FJNUtYcnhESzlzWDRYSWU5SURObg?oc=5",
-   "summary": "A Cooling AI Investment Boom Will Send Interest Rates Lower Morningstar",
-   "published": 1798444800,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798445473,
-   "id": "cb4795befd3a963a",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "675a3638d39c3801": {
    "title": "Trump calls Fed US’ ‘biggest and most dangerous enemy’ over interest rates - Anadolu Ajansı",
@@ -1338,42 +1261,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "0a51f5a5a0fe93ab": {
-   "title": "Bitcoin Market Outlook: Five Key Events to Watch in the Final Week of 2026 - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcU5BVWs4d2tUbVR2YnpuQzE5dVFlcEJrbGViX3JfdV92U2xtX2U2WEdwTFdKZTY1NkRsd29TcW54aFJ2WlRiQTNKeXMwcjE0V1U5bnp3WE1ud3BHTUgyUnhQbGluZVNCRTZPa19yQ1YyamMzR0lSdUpTa1lUdlpMV1k1dGwwVnNlVTUzb0ZoR1VZNW4ySW9PaEFUV296d9IBowFBVV95cUxQTzBMOUNzRlltTl9reVpMWmh0XzZUTHA1ZFBuc0x4anV1alJUZkE5Z2dDaWJxWXBPTkJBWUxtUWtQUVQwZVN5YXJBdzB2U0NjWjdtVV93R2E5bkRwMm94dWpUWnduYjE2ZTVVOTVKUGNGWlh3S1JPU3ZWaHJnUDR0Rld5a1FZVmFlb3d0WjNxb01UTWNrcW1MTkM2aDU3dGhtZ0Uw?oc=5",
-   "summary": "Bitcoin Market Outlook: Five Key Events to Watch in the Final Week of 2026 Coinpedia",
-   "published": 1798444399,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798450863,
-   "id": "0a51f5a5a0fe93ab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c4d13c00a4e83cd8": {
-   "title": "Trump escalates criticism of Fed as markets price in more rate hikes - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVh2X182WW5VMDFvd0RxVXBqLXpRVzdndl9yOGNtbXRCRlJURlN4WTVnR0lqSVNfWlBnQi0yRHhTSDlvcUZIeXljdUFMQkZwZDZSeWFVMGpScDc4QkE0dXBFM0JpQWpobnk3TGNwZzlxWEloRy1OWTF1VWp5Zk9ieVZCSXJ5aEZjQU1j?oc=5",
-   "summary": "Trump escalates criticism of Fed as markets price in more rate hikes Traders Union",
-   "published": 1798444514,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798450863,
-   "id": "c4d13c00a4e83cd8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "604b1cf74f10650b": {
    "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
@@ -11997,23 +11884,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5b9544a12f8b8016": {
-   "title": "Crypto cards, AI payments spread as regulatory gaps loom before digital asset law takes effect - 헤럴드경제",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QQmlqSXl1d3RxV2haR1RUX3F5blpNY2R0TDh3UnhQbk5aemRTTjNPMDR3X2VjNmFZcGEzN3FUQlBSRHd2Q0Q0Q0EwS080YTdfcjJzLUJZTQ?oc=5",
-   "summary": "Crypto cards, AI payments spread as regulatory gaps loom before digital asset law takes effect 헤럴드경제",
-   "published": 1798444387,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798476075,
-   "id": "5b9544a12f8b8016",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8dd0f4db04477ab3": {
    "title": "Global Stablecoin Supply Falls 8% This Year as Financial Institutions Step Up Expansion - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NV0M5bWxZZVFSc2pjM3dpUHNTSHBFMTR1eTlvVTBlWHhKcm82YWtuNk52cnp2Y3BvM2piS3BxVDd3aG9TU29XU1hWdkw4OFZpSHQ4Rw?oc=5",
@@ -20553,25 +20423,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "bf11d2c8f8ee1a4a": {
-   "title": "29 of the Top 50 Altcoins Trade Over 80% Below Record Highs - Crypto Adventure",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNHhRMEtpY1plcU9xZExiTmF2Q2dkMXVEa3o5azdEeGMwZFlSNTVQMVZ2VUpBNDJHQXZ5RFhucm5ZT1pPdmRjSkJ2bTgtWW1yTUM2MGZiR2RfOUJCUlFSbkp4VlBaMk93LUZvdFdHWjgtNGUxQkxGTE5XY1liaG1HZG1TTGMyOF95ZjBlRGFVeWk?oc=5",
-   "summary": "29 of the Top 50 Altcoins Trade Over 80% Below Record Highs Crypto Adventure",
-   "published": 1798444899,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798507890,
-   "id": "bf11d2c8f8ee1a4a",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a76483f8a1d12daa": {
    "title": "Dogecoin price on 28 Dec at 9:15 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ubkI1M2ZTUGRqV2dsOVBFYk9ZcmNJek9zX2I1cTQtZUc5WnpkQnBMbHBqUGVEd2s0Z0stcWo0azRCVnpMd2xMYk5ydDI4ZHNIMFhlNm5uUlBya3FRcFYzdFJhMWlkRlRULVhUUnJ1NUQxZmpJbHc?oc=5",
@@ -26765,7 +26616,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ed1243b89bcb71b1": {
    "title": "U.S. 10-Year Treasury Yield Tops 5%: What It Means for Bitcoin and Gold - Koin Bülteni",
@@ -26951,7 +26802,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "554de2a6f91ba429": {
    "title": "Cuba tensions, higher oil prices and Fed rate bets - what’s moving markets - Investing.com",
@@ -26989,7 +26840,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "9dddda1b4ea22199": {
    "title": "Bitcoin Tops 1 Million Daily Transactions for First Time - The Defiant",
@@ -27008,7 +26859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "32ec27e93bdf53d8": {
    "title": "MicroStrategy (MSTR.US) Sparks Controversy by Halting Bitcoin Purchases and Spending $240 Million to Repurchase Preferred Shares - Moomoo",
@@ -28655,7 +28506,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c0134d9be5af1b09": {
    "title": "Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News",
@@ -29308,7 +29159,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2c6614b05d6a8a2c": {
    "title": "ByteDance’s UI-TARS Server Flaw Still Has No npm Patch",
@@ -30584,7 +30435,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "2812456e354e74d9": {
    "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
@@ -30671,7 +30522,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "985c755c9fb79c84": {
    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows - LCX Exchange",
@@ -32236,7 +32087,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "7c13db138ed4677a": {
    "title": "Solana’s 2027 test: RWA growth, a VPN migration, and a $4B USDC drain - Cryptonews.net",
@@ -35235,7 +35086,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c188b0cf2e8f4383": {
    "title": "Parliamentary panel flags gaps in India's approach to crypto regulation, urges investor safeguards - The Times of India",
@@ -36019,7 +35870,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "583fbc73cc80b471": {
    "title": "XRP Enters 2027 With A Billion-Dollar ETF Paradox - Cointribune",
@@ -37064,7 +36915,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "869ffeb0d15a8bfe": {
    "title": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now? - 24/7 Wall St.",
@@ -38090,7 +37941,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "200e03adac27d6ba": {
    "title": "Dogecoin Eyes $5 Breakout as Price Tests Multi-Year Accumulation Floor - Coin Edition",
@@ -39634,7 +39485,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "c8d8e6805db09d82": {
    "title": "Glassnode says US spot buyers are absorbing Bitcoin’s pullback - Cryptonews.net",
@@ -41908,7 +41759,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 2
   },
   "c9f5edd7b95c7824": {
    "title": "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5% - FinanceFeeds",
@@ -42977,7 +42828,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1bc3b923b5c13955": {
    "title": "Argentina rules out crypto payments for citizenship amid economic recession - TradingView",
@@ -46235,7 +46086,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "e12dcdbe465e0641": {
    "title": "“$44 Billion of Nvidia Data Center Revenue” Is at Risk, per Jefferies. Is the Dip a Trap? - Yahoo Finance",
@@ -48465,7 +48316,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "bc3d0340c556918d": {
    "title": "Dogecoin price on Dec 29, 2026 at 8pm EST Prediction Market - Robinhood",
@@ -49201,7 +49052,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 2
   },
   "5219c188876a6e64": {
    "title": "How Interest Rates and Currency Moves Can Influence Bitcoin's Price - The News Leader | Staunton, VA",
@@ -53974,7 +53825,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0ad160f9165e1ce3": {
    "title": "Binance Word of the Day Answers Today, December 30, 2026 - Hokanews - Howl.Link",
@@ -55009,6 +54860,80 @@
    "id": "068ee0992defd048",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dd3276f03ea58a66": {
+   "title": "Coinbase Reveals How Hackers Stole $87.5 Million in Just 34 Minutes - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRzNnQzV0bDlmOHhpRkRUZUNOcVJjbEJzNjA3NG00VklSX3lyTzlmVTg5bzFmRHFDeGxoWDREX1JDWW1WR2VISzNCOXZ4UFVyLXVkM09fS3o5c1Zoa01vdzhlcElBcS1mVzBtZTd0S1JtYWt2Y05LOFN3TmRsSlExSVdTYXN2UnhUdWJtb0Q0LXhubm9vV21ITVpn?oc=5",
+   "summary": "Coinbase Reveals How Hackers Stole $87.5 Million in Just 34 Minutes Coinpaper",
+   "published": 1798617383,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798617702,
+   "id": "dd3276f03ea58a66",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "66a98aba459300d5": {
+   "title": "Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - U.Today",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUsxTU1wV2FUTDBFQjdrR3oyTjdrTUhrQkJ2TUNDb1pDNFpwM2xPY3QxU1pwLXZ1YXlwRlY0OFpBS1NieWw5S2MyR1pNVkJmT00wN251M0VNSVh5UHN3RHJUWFNzXy0zTmZ3TUMyYzdldGtBdjNUUi1LbU1NWTJ6VGdpdkxuTlJwNzVYSG9xU3VneEFhVThPZHhsemtzMVXSAaQBQVVfeXFMUFdYTFVIcXdSb1Vra3VjUnJnR3dTQUpZdm0zM2MyeGgwNjBwRW9vOUNIWGpRMHRuc2NMWGJSRjZRemJPRU9hM3NyNE9VMHJXUVpJcFU1Tk5XV2NyMDN0YUF2aWJPV1dVQjJjNGEySFZfaDYxZDFuQ18ydTJ6MmtGa0tmckNLdlc0ZWVOclZtNUh4bW90MVcyZWhHZ0t4Mk1LcWFqZVM?oc=5",
+   "summary": "Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge U.Today",
+   "published": 1798562555,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798617702,
+   "id": "66a98aba459300d5",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bb2ebd0b81a7d689": {
+   "title": "First Since the 2022 Bear Market: What Does Glassnode Say About a Bottom? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWhIYVA1a0g4SGRtWkJ2ajZoa1FpWG9ZQzA1dk1KTnUzWW4tUE5vdnR0SE4wQWhIQXhtdGFSTDEyTmhkMXlqNlRVMXF1X0lIZFhQUWpDYzRBNXRFOXMyZDNCS1dSeVY1RG4zR29YZ3pWQ2pXWEZGaWRUdHlZUjFldUd2bFBCd0ZkdDRIcWQ2LThmTDZ2OFcwMDZtYlRWMjJOUHBjQkR4SnpVX09IaWJr?oc=5",
+   "summary": "First Since the 2022 Bear Market: What Does Glassnode Say About a Bottom? Koin Bülteni",
+   "published": 1798573237,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798617702,
+   "id": "bb2ebd0b81a7d689",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c85aaf15182f6950": {
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5",
+   "summary": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike CNBC",
+   "published": 1798616983,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798617702,
+   "id": "c85aaf15182f6950",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
