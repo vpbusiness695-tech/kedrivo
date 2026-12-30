@@ -1,5 +1,5 @@
 {
- "next_id": 429,
+ "next_id": 430,
  "items": {
   "259": {
    "coin": "BTC",
@@ -19144,24 +19144,24 @@
   "427": {
    "coin": "XRP",
    "direction": "long",
-   "quality": 88,
+   "quality": 70,
    "components": {
-    "shoda zpráv a trendu": 28.7,
+    "shoda zpráv a trendu": 14.5,
     "síla sentimentu": 24.1,
-    "RSI": 10.0,
+    "RSI": 6.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "shoda zpráv a trendu 29, síla sentimentu 24",
-   "entry": 0.75687,
-   "sl": 0.7514967299241854,
-   "tp1": 0.7649299051137222,
-   "tp2": 0.7676165401516295,
-   "tp": 0.7676165401516295,
-   "sl_dist": 0.005373270075814711,
-   "qty": 6004.39239734524,
-   "notional": 4544.544473778692,
+   "why": "síla sentimentu 24, shoda zpráv a trendu 14",
+   "entry": 0.753002,
+   "sl": 0.7474732656384709,
+   "tp1": 0.7612951015422934,
+   "tp2": 0.764059468723058,
+   "tp": 0.764059468723058,
+   "sl_dist": 0.005528734361529006,
+   "qty": 5867.549262141972,
+   "notional": 4418.276329491428,
    "risk_usd": 38.603,
    "profit_tp1": 28.95225,
    "profit_full": 67.55525,
@@ -19169,12 +19169,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment XRP +0,41 (19 zpráv za 24 h)",
-    "trend: cena 0,7569 $ nad 50h průměrem 0,7518 $ (+0,67 %)",
-    "RSI 14: 56",
-    "ATR 14 h: 0,0036 $ (0,47 %)",
-    "riziko trhu: 🟢 Nízké (31/100)"
+    "trend: cena 0,7530 $ nad 50h průměrem 0,7518 $ (+0,16 %)",
+    "RSI 14: 47",
+    "ATR 14 h: 0,0037 $ (0,49 %)",
+    "riziko trhu: 🟢 Nízké (29/100)"
    ],
-   "reason_short": "„Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.co“; sentiment XRP +0,41 (19 zpráv za 24 h); trend: cena 0,7569 $ nad 50h průměrem 0,7518 $; RSI 14: 56",
+   "reason_short": "„Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.co“; sentiment XRP +0,41 (19 zpráv za 24 h); trend: cena 0,7530 $ nad 50h průměrem 0,7518 $; RSI 14: 47",
    "news": [
     {
      "title": "Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.com",
@@ -19191,15 +19191,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7515 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7518 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,7475 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7518 $.",
    "ts": 1798641093,
-   "valid_until": 1798648293,
+   "valid_until": 1798648875,
    "paper": true,
    "trend_ok": true,
-   "sma50": 0.75184072,
-   "rsi": 55.98527116938455,
+   "sma50": 0.7517633600000001,
+   "rsi": 46.883451506220545,
    "signal_type": "zpravy",
-   "atr": 0.0035821800505431403,
+   "atr": 0.003685822907686004,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
@@ -19207,12 +19207,12 @@
    "sizing": {
     "factor": 1.0,
     "phase": "A",
-    "bucket": "80+",
-    "n": 47,
-    "winrate": 42.6,
-    "winrate_low": 31.4,
-    "kelly": null,
-    "why": "zatím neověřeno – 47/50 obchodů",
+    "bucket": "70–79",
+    "n": 64,
+    "winrate": 39.1,
+    "winrate_low": 29.7,
+    "kelly": -0.3056,
+    "why": "pásmo vráceno do fáze A (ztrátové 1188× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -19241,7 +19241,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4544.54
+    "notional_after": 4418.28
    },
    "id": "427",
    "status": "novy",
@@ -19249,8 +19249,9 @@
    "messages": [
     7533
    ],
-   "checked_ts": 1798641093,
-   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>88</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 29, síla sentimentu 24\n\nVstup: <b>0,7569 $</b>\nStop-loss: <b>0,7515 $</b> (1,5 × ATR)\nCíl 1: <b>0,7649 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7676 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 47/50 obchodů)</b>\nPozice: 6 004,39240 XRP ≈ 4 544,54 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbDNRZTZHRlRfXzhwWWZSRjI4cjE3QmdwUmhPTEhKMFU0eFFJRE1GXzVxVFFKMjlpa29GcXFKNUJaSVI5Y21MTk1kaVhtOWtiUll1VFBLX2VadG9URU9lckFSSjE5SC1EeWNDM0xsaUtYZ0tDR0ZwanJEWXE4WHJMVjhKWTU4S2hrOXRHbGRKQlVnMUFrak1zdEpaeDdHT2ZBR0dlMktFT004UnBlQ29Hb0dmOVU2Zld3bGdxSUQ2cG41WktSMlFVbkZXRkRuU1IxdHJR?oc=5\">Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.com</a> (Google News: XRP, +0,95, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNbk02aHZCNjhXM0dvTGJ0TWxCUXJzVG91VWVFNHFVLVRRN3J4VTFZZG01RVkxbk9EM2c0RXFfMlpDdDRYRnFzWWxWQnF1dXBDMm94eEMySk5UTEhzbEVzWnNneFlQaGRsS2NINmNfVnRlQlhBNzF2dzdfQXUtQ2RyR2ZneDk2Y0cxekFZNkp6bjBrSjZtZ2NDa3FOT2x3SFpZMzBHSWxnb0tyR3J1Z1czRjd6MV9PTFN0SkNHWA?oc=5\">205% XRP Ledger Surge: Payments Volume Spikes Toward 600 Million - TradingView</a> (Google News: XRP, +0,83)\n• sentiment XRP +0,41 (19 zpráv za 24 h)\n• trend: cena 0,7569 $ nad 50h průměrem 0,7518 $ (+0,67 %)\n• RSI 14: 56\n• ATR 14 h: 0,0036 $ (0,47 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7515 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7518 $.\n⏳ Platí do 17:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP long): 7×, úspěšnost 43 %, průměr −0,01R\n🥈 Druhý nejlepší: DOGE long se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1798641675,
+   "text": "🎯 <b>Nový návrh: XRP LONG 📈</b> · skóre <b>88</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 29, síla sentimentu 24\n\nVstup: <b>0,7569 $</b>\nStop-loss: <b>0,7515 $</b> (1,5 × ATR)\nCíl 1: <b>0,7649 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,7676 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 47/50 obchodů)</b>\nPozice: 6 004,39240 XRP ≈ 4 544,54 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbDNRZTZHRlRfXzhwWWZSRjI4cjE3QmdwUmhPTEhKMFU0eFFJRE1GXzVxVFFKMjlpa29GcXFKNUJaSVI5Y21MTk1kaVhtOWtiUll1VFBLX2VadG9URU9lckFSSjE5SC1EeWNDM0xsaUtYZ0tDR0ZwanJEWXE4WHJMVjhKWTU4S2hrOXRHbGRKQlVnMUFrak1zdEpaeDdHT2ZBR0dlMktFT004UnBlQ29Hb0dmOVU2Zld3bGdxSUQ2cG41WktSMlFVbkZXRkRuU1IxdHJR?oc=5\">Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.com</a> (Google News: XRP, +0,95, 3× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNbk02aHZCNjhXM0dvTGJ0TWxCUXJzVG91VWVFNHFVLVRRN3J4VTFZZG01RVkxbk9EM2c0RXFfMlpDdDRYRnFzWWxWQnF1dXBDMm94eEMySk5UTEhzbEVzWnNneFlQaGRsS2NINmNfVnRlQlhBNzF2dzdfQXUtQ2RyR2ZneDk2Y0cxekFZNkp6bjBrSjZtZ2NDa3FOT2x3SFpZMzBHSWxnb0tyR3J1Z1czRjd6MV9PTFN0SkNHWA?oc=5\">205% XRP Ledger Surge: Payments Volume Spikes Toward 600 Million - TradingView</a> (Google News: XRP, +0,83)\n• sentiment XRP +0,41 (19 zpráv za 24 h)\n• trend: cena 0,7569 $ nad 50h průměrem 0,7518 $ (+0,67 %)\n• RSI 14: 56\n• ATR 14 h: 0,0036 $ (0,47 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,7515 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,7518 $.\n⏳ Platí do 17:31 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (XRP long): 7×, úspěšnost 43 %, průměr −0,01R\n🥈 Druhý nejlepší: DOGE long se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1798641675
   },
   "428": {
    "coin": "BNB",
@@ -19355,10 +19356,118 @@
     "notional_after": 5447.5
    },
    "id": "428",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [],
-   "checked_ts": 1798641093
+   "checked_ts": 1798641093,
+   "invalid_reason": "zprávy nepodporují long (sentiment +0,14), skóre kvality 48 < 60",
+   "closed_ts": 1798641675,
+   "tracked": true,
+   "trade_id": 419
+  },
+  "429": {
+   "coin": "ADA",
+   "direction": "long",
+   "quality": 72,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 12.9,
+    "RSI": 4.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 13",
+   "entry": 0.12543,
+   "sl": 0.12426885656029629,
+   "tp1": 0.1271717151595556,
+   "tp2": 0.12775228687940746,
+   "tp": 0.12775228687940746,
+   "sl_dist": 0.0011611434397037217,
+   "qty": 28895.918001033937,
+   "notional": 3624.4149948696872,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ADA +0,37 (3 zpráv za 24 h)",
+    "trend: cena 0,1254 $ nad 50h průměrem 0,1233 $ (+1,76 %)",
+    "RSI 14: 67",
+    "ATR 14 h: 0,0008 $ (0,62 %)",
+    "riziko trhu: 🟢 Nízké (29/100)"
+   ],
+   "reason_short": "„Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Trad“; sentiment ADA +0,37 (3 zpráv za 24 h); trend: cena 0,1254 $ nad 50h průměrem 0,1233 $; RSI 14: 67",
+   "news": [
+    {
+     "title": "Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Traders Union",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmdId2NXWTlySkJyYUh0X1VCa2lpakhvZDdPV3J2TWxFRGx0ZVNhN21YN2NidFhRUUlPS1NrY3ZHQ216cnJ1TTU3bldvc1BCeDJMYzBoTWxpaU9vVzJzdXIzbUN2dk43QU42b3lyWUJZV2tjR3RtekdyYVN5aHl5cXBLZnlZcjJmaG5EU3dudGJKRkFPRWczSGlKOTFFVFpM?oc=5",
+     "source": "Google News: cardano",
+     "score": 0.635,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem klesne pod 0,1243 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1233 $.",
+   "ts": 1798641675,
+   "valid_until": 1798648875,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 0.12326290000000001,
+   "rsi": 67.45971323456419,
+   "signal_type": "zpravy",
+   "atr": 0.0007740956264691478,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 64,
+    "winrate": 39.1,
+    "winrate_low": 29.7,
+    "kelly": -0.3056,
+    "why": "pásmo vráceno do fáze A (ztrátové 1188× po sobě)",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.2",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Traders Union",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.5 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 3624.41
+   },
+   "id": "429",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    7537
+   ],
+   "checked_ts": 1798641675,
+   "text": "🎯 <b>Nový návrh: ADA LONG 📈</b> · skóre <b>72</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 13\n\nVstup: <b>0,1254 $</b>\nStop-loss: <b>0,1243 $</b> (1,5 × ATR)\nCíl 1: <b>0,1272 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,1278 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 64/50 obchodů)</b>\nPozice: 28 895,91800 ADA ≈ 3 624,41 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmdId2NXWTlySkJyYUh0X1VCa2lpakhvZDdPV3J2TWxFRGx0ZVNhN21YN2NidFhRUUlPS1NrY3ZHQ216cnJ1TTU3bldvc1BCeDJMYzBoTWxpaU9vVzJzdXIzbUN2dk43QU42b3lyWUJZV2tjR3RtekdyYVN5aHl5cXBLZnlZcjJmaG5EU3dudGJKRkFPRWczSGlKOTFFVFpM?oc=5\">Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Traders Union</a> (Google News: cardano, +0,64)\n• sentiment ADA +0,37 (3 zpráv za 24 h)\n• trend: cena 0,1254 $ nad 50h průměrem 0,1233 $ (+1,76 %)\n• RSI 14: 67\n• ATR 14 h: 0,0008 $ (0,62 %)\n• riziko trhu: 🟢 Nízké (29/100)\n\n⚠️ Neplatí, pokud cena před vstupem klesne pod 0,1243 $ nebo se hodinová svíčka uzavře pod 50h průměrem 0,1233 $.\n⏳ Platí do 17:41 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (ADA long): 6×, úspěšnost 50 %, průměr +0,06R\n🥈 Druhý nejlepší: AVAX long se skóre 100\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
   }
  }
 }

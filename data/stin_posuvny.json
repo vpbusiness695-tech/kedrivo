@@ -16,15 +16,15 @@
    "risk_usd": 37.85,
    "notional": 4455.71,
    "entry_ts": 1798641093,
-   "checked": 1798641093,
+   "checked": 1798641675,
    "reason": "„Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.co“; sentiment XRP +0,41 (19 zpráv za 24 h); trend: cena 0,7569 $ nad 50h průměrem 0,7518 $; RSI 14: 56",
    "quality": 88,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.12,
-   "last_price": 0.75687,
+   "unrealized": -20.6,
+   "last_price": 0.7539,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,6 +57,63 @@
    },
    "base_risk_usd": 37.85,
    "orig": "papir:137"
+  },
+  {
+   "id": 238,
+   "coin": "ADA",
+   "direction": "long",
+   "entry": 0.12543,
+   "sl": 0.12426885656029629,
+   "sl_initial": 0.12426885656029629,
+   "tp1": 0.1271717151595556,
+   "tp2": 0.12775228687940746,
+   "tp": 0.12775228687940746,
+   "qty": 9738.905639384253,
+   "qty_open": 9738.905639384253,
+   "risk_usd": 13.01,
+   "notional": 1221.55,
+   "entry_ts": 1798641675,
+   "checked": 1798641675,
+   "reason": "„Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Trad“; sentiment ADA +0,37 (3 zpráv za 24 h); trend: cena 0,1254 $ nad 50h průměrem 0,1233 $; RSI 14: 67",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.86,
+   "last_price": 0.12543,
+   "sign": 1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: cardano",
+   "news_title": "Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Traders Union",
+   "fees": 0.610775,
+   "slippage": 0.24431,
+   "funding": 0.0,
+   "funding_ts": 1798641675,
+   "trailing": true,
+   "atr": 0.0007740956264691478,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.5 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 13.01,
+   "orig": "papir:138"
   }
  ],
  "closed": [
@@ -17306,14 +17363,14 @@
   ],
   [
    1798640473,
-   1573.63
+   1555.29
   ]
  ],
- "next_id": 238,
+ "next_id": 239,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798641093,
-  1573.63
+  1798641675,
+  1555.29
  ]
 }
