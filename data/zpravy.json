@@ -1,43 +1,5 @@
 {
  "articles": {
-  "35c53567673c7c22": {
-   "title": "Solana co-founder Anatoly Yakovenko says the ne... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTkotdEJFaW1xYlpaSzJ5QUdNWVNLcE9wMW8welVPODN5N1B3bVlBeUFjMGZNaHFwbTdIMGdoaThaTXFLZjNuVTZYemxsWTc2cjJfODFpTDZyR3doSU9ubFZ2cUlMdXVKbGdxV2oyelA5VXBOZ2ViancybVRaMWo2Q3pmaXhlRHNlTTF3MVNhbnF4d2Zm?oc=5",
-   "summary": "Solana co-founder Anatoly Yakovenko says the ne... Pluang",
-   "published": 1798478711,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798479093,
-   "id": "35c53567673c7c22",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4b74aeac9d2e961f": {
-   "title": "Will XRP Regain $1.55 After Tokenized Stock Debut? - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yNThqbEVwMUVYWHpiMTFwR3FYdTVNaXd3OXQ3UUg4dzMyelZkalpVT2dOaTJvd192cldEa1FyWWN6eWZOOGVtWklnQURleHp4N3RQMkFKaEdqemgwMzMySVBDMk1RWlpoVWVSakxNb09ZU3E2WlZsTFZrUQ?oc=5",
-   "summary": "Will XRP Regain $1.55 After Tokenized Stock Debut? DailyCoin",
-   "published": 1798478700,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798479093,
-   "id": "4b74aeac9d2e961f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5ce1b933703c58af": {
    "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
    "link": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
@@ -389,25 +351,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9fe20767263b9af3": {
-   "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
-   "link": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
-   "summary": "▶ Bitcoin Magazine Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discredit Bitcoin, an innovation the government can't control. This post Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "published": 1798479023,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1798482067,
-   "id": "9fe20767263b9af3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "39a1b62b9a650e67": {
    "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
    "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
@@ -531,25 +474,6 @@
    "words": [
     "rally"
    ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b02f4d6c577083f7": {
-   "title": "Todd Ault: The Quantum Scare Is A “Hit Job” On Bitcoin - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONXJhQ0l3X0RDSUwyS0lkcHBpY3hpMmNvVjFjZHIxWmFXV3RKY3U4ZUl2NXR1R2tFVnFTd19waE55X0psYVM4Z19EUzdEZVBrMVZieTh6WjVyOWdDZVh6U3pDRXdvTktDZzhZRThZdkZNYTdSLXpzWGEtWTZJVWloS2JrZE1qdTZNVEJIcXh1MA?oc=5",
-   "summary": "Todd Ault: The Quantum Scare Is A “Hit Job” On Bitcoin Bitcoin Magazine",
-   "published": 1798479023,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798482686,
-   "id": "b02f4d6c577083f7",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "BTC"
    ],
@@ -4643,26 +4567,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2803d8d2ea0ec51d": {
-   "title": "Anatoly Yakovenko Explains Solana’s Execution Advantage Ahead of Ethereum - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3B5UWNaS2F4VmhZcG5QWXhzYnJCNXdaSTVJTFdTUjhEZXdqWjg5dzFodGdDdkdaU1ZPNl9KNmR2UU9qaklFdkJfQmV5SlFIaXJXZEZnT1p6bjBKam50VkRhV3lfTU1ldERiYS10aE1JbDE1QkwxWkN3ZmhDZEExT3JCYXFwT21tNHJxN05UMA?oc=5",
-   "summary": "Anatoly Yakovenko Explains Solana’s Execution Advantage Ahead of Ethereum CryptoRank",
-   "published": 1798478895,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798500687,
-   "id": "2803d8d2ea0ec51d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6eee356ace06d1f4": {
    "title": "Is BONK The Best Crypto To Watch Right Now? - The News-Enterprise",
@@ -9657,25 +9561,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "991296b5bb897b09": {
-   "title": "Gold Drops 1% as Fed Rate-hike Bets, Firm Dollar Weigh - ASHARQ AL-AWSAT English",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVFBXeFhYaEJhV290clEwSEl0Y3dLeGZJSU5DN0taVEdaRkpzX08zSlU4alV4SkNDRm9LMXBSSC1fc1BlLUx2X2UxLUNPb0NPYWZ6R0RWaFhGMzF5RWRwZ0ZJRkwtenpzanBCdzQxN196OE9QQzMyVVZOOHVfSjBoSTI3ajhtRDFITXNvWVAzS3UxNW5Wd1pMdw?oc=5",
-   "summary": "Gold Drops 1% as Fed Rate-hike Bets, Firm Dollar Weigh ASHARQ AL-AWSAT English",
-   "published": 1798478511,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798530070,
-   "id": "991296b5bb897b09",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "1520752958192f15": {
    "title": "Bitcoin Could Be Near The End Of Crypto Winter, But A Quantum Upgrade May Be Its Next Catalyst, Says VanEck’s Matthew Sigel - TradingView",
@@ -24590,7 +24475,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "1298aa988f68cea4": {
    "title": "Cardano price on 29 Dec at 12:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -24609,7 +24494,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "0f6063c3c968147f": {
    "title": "Litecoin price on 29 Dec at 12:45 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -24628,7 +24513,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "0ccea9439b760b73": {
    "title": "India not ready to regulate cryptocurrencies, lawmakers’ panel says - 104.1 WIKY",
@@ -24696,7 +24581,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6c60f476744daed9": {
    "title": "Should You Buy Nvidia Stock Before Jan. 5? - AOL.com",
@@ -25353,7 +25238,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "7f3a7be09ca1160b": {
    "title": "Chainlink price on 28 Dec at 7:15 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -26206,7 +26091,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "ab50cf81f9a442aa": {
    "title": "Convert 0.01 ADA (Cardano) to DKK (Danish Krone) - Bybit",
@@ -29076,7 +28961,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "a58447b33dbdf4f7": {
    "title": "1 XRP to USDP - Ripple to United States Dividend Program Live Exchange Rate - Bleap",
@@ -29114,7 +28999,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "82e8f9ba091089db": {
    "title": "Cardano price on 29 Dec at 10:45 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -29133,7 +29018,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "e0950087e3799851": {
    "title": "Parliamentary panel flags gaps in India's approach to crypto regulation - The Hans India",
@@ -30232,7 +30117,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "fcceb46e18353122": {
    "title": "Nvidia Stock May Have Bottomed, But I’m Still Not Buying It Here - Barchart.com",
@@ -32171,7 +32056,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "111f786e2758c5e2": {
    "title": "Litecoin price Today at 8:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -32190,7 +32075,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "aed9ae3b89edd306": {
    "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC7 Los Angeles",
@@ -32343,7 +32228,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "bd0c762bc2a04940": {
    "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027 - Yahoo Finance",
@@ -32495,7 +32380,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "aef8e5d3a3d9e35e": {
    "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge - Yahoo Finance Australia",
@@ -32595,7 +32480,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ad63ef30b1fb218e": {
    "title": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? - AOL.com",
@@ -32727,7 +32612,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "b164c87692f03269": {
    "title": "Seven crypto firms approach FCA for authorisation ahead of new digital assets regime - Financial News London",
@@ -33023,7 +32908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "17241c6812dc224e": {
    "title": "Indian Parliamentary Panel Says Country Not Ready for Full Crypto Rules - Briefs Finance",
@@ -33192,7 +33077,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "81d4865ff9422165": {
    "title": "Euro edges higher despite ECB pause signals, Fed hike bets - FXStreet",
@@ -33312,7 +33197,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9fbd5ba9c94e304f": {
    "title": "XRP price at Dec 29, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
@@ -35094,7 +34979,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "f861076a6a7ab86e": {
    "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin - CryptoSlate",
@@ -36887,7 +36772,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "cc854bc191706b3a": {
    "title": "Coinbase Solana Deposit Bug: Postmortem Details Christmas Exploit - CoinGabbar",
@@ -37566,7 +37451,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "9c9d09da3dcfb6dc": {
    "title": "21Shares to Close Ethereum, Solana and Dogecoin ETFs in 2027 - The Crypto Times",
@@ -38737,7 +38622,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a87d5f433abce7e1": {
    "title": "XRP Ledger Passes Major Quantum Security Test - TradingView",
@@ -39546,7 +39431,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "9a6ae3456fdb7033": {
    "title": "Treasury yields edge higher as traders await Fed minutes for January rate clues - PrimeXBT",
@@ -39888,7 +39773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "297a9ea0ab053b61": {
    "title": "Gold hovers near more than one-month low ahead of Fed minutes - CNBC",
@@ -40677,7 +40562,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "380f8faa1526fd06": {
    "title": "Changer+ Launches Industry-First Wallet Score After 1.5M+ Installs - DailyCoin",
@@ -42073,7 +41958,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "3db1abd0f73cdbf2": {
    "title": "Cardano price on 30 Dec at 2:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -43315,7 +43200,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "ee2bb2f1466239e4": {
    "title": "21Shares Dogecoin ETF Announces Closure and Nasdaq Delisting - TipRanks",
@@ -43579,7 +43464,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "5bfa6d2bd61a70cc": {
    "title": "Dogecoin price on 29 Dec at 9:15 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -43770,7 +43655,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "20e1355bed3b90e8": {
    "title": "Better Quantum Computing Stock: Nvidia vs. Alphabet - The Motley Fool",
@@ -45448,7 +45333,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "0b3dd624c78b67eb": {
    "title": "Vietnam agencies sign crypto market oversight regulation - Vietnam Economic Times",
@@ -46086,7 +45971,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "01bc0911a9570fb6": {
    "title": "Dogecoin price Today at 3:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -46105,7 +45990,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "ce0d9b428f13f4ea": {
    "title": "Nvidia Is Down 41%. Still Hold It For Heirs? - Trefis",
@@ -47502,7 +47387,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "542364dd5db3065f": {
    "title": "Dogecoin price on 29 Dec at 4:30 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -47521,7 +47406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "e1ad7d8f2f7c0717": {
    "title": "21Shares closes Ethereum, Solana and Dogecoin ETFs despite zero-fee offers as investor demand remains weak - Business Upturn",
@@ -47582,7 +47467,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "37d70ac604512dbf": {
    "title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations - The Globe and Mail",
@@ -48236,7 +48121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "9376fc906b901208": {
    "title": "Chainlink says more than $16B migrated to CCIP in 2026 - Crypto Briefing",
@@ -48812,7 +48697,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b1efc6f4ae493246": {
    "title": "Abraxas Capital withdraws $142m in Bitcoin from Kraken and Binance - Crypto News",
@@ -49412,7 +49297,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "354bd46451055b8a": {
    "title": "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation - Yahoo! Finance Canada",
@@ -50049,7 +49934,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8ca0dcc43832a6e2": {
    "title": "SNAPSHOT S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Reuters",
@@ -50289,7 +50174,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ad3c32e4d1f2adb5": {
    "title": "US stocks and Treasurys mixed ahead of the release of Fed minutes - WPLG Local 10",
@@ -50439,7 +50324,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ebaa9764299d6fe0": {
    "title": "US CHICAGO FED UNEMPLOYMENT RATE FORECAST FOR DEC. IS 4.02% VS. 4.03% BLS ACTUAL FOR NOV. - TradingView",
@@ -51115,7 +51000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9732371c8f056131": {
    "title": "24 Hour Crypto Recap: Here’s What Happened in the Market - CryptoRank",
@@ -51374,7 +51259,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "93fc134695b9065a": {
    "title": "India Investigates CoinSwitch-Linked Crypto Purchases Worth $5 Billion - TOKENPOST",
@@ -51482,7 +51367,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f30804890854b401": {
    "title": "Today's Mortgage Rates: December 30, 2026 - MONEY",
@@ -52639,7 +52524,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 33
+   "cluster_size": 34
   },
   "ce25ed5d032b0e63": {
    "title": "1 MONERO to ADA - XMR to Cardano Live Exchange Rate - Bleap",
@@ -52711,7 +52596,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "33cec9cdb3cf5d1c": {
    "title": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027 - Yahoo Finance",
@@ -52805,7 +52690,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "28005a3452915506": {
    "title": "Bitcoin’s 55-day capitulation shows first cracks as short-term holder stress eases - AMBCrypto",
@@ -53033,6 +52918,241 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "bcd91e2254a2fc24": {
+   "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+   "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+   "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
+   "published": 1798651338,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798651894,
+   "id": "bcd91e2254a2fc24",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "46a07d99bb6a6d93": {
+   "title": "Gram Hit $2.91 in May. A Dollar Would Be a Win in 2027",
+   "link": "https://bitcoinist.com/gram-price-prediction-2027-toncoin-dollar/",
+   "summary": "Gram fell 59% through December 29. Trading on TON held up better than deposits, giving the former Toncoin a case for a return to $1 in 2027.",
+   "published": 1798651644,
+   "source": "Bitcoinist",
+   "kind": "krypto",
+   "first_seen": 1798651894,
+   "id": "46a07d99bb6a6d93",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c3ad691ed61d4d9b": {
+   "title": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTnRvVlBZWEVNWEg4QUMtRFBQU0ozRkd0UHBIOHY4X2xBVm5ETjFEcElIX2luWEhQZFNKOGEwR0hYMjhKV1lFVDlXZmZobFFrMldlclp3T2ZDZVRtcmhEb2dUOFIyRGg1MWhQT2JzUm9aYlJjbjJrMmV2bGZHOHA0aUp1MWhGVzBVSXhsRWM5eGlicVZadjJIZnVQWEZINjdkVlFJ?oc=5",
+   "summary": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? Yahoo Finance",
+   "published": 1798650006,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798651894,
+   "id": "c3ad691ed61d4d9b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "445b54bb2fdc65c3": {
+   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmxJekpLZWN5M0xmTzFQS0haSE1rdERCTXhtN1dHa1R6cDJ5Tm5BTVp4SHd0a1MxaS1BMHByRXpIZDRNdUVERW5DV1AwRlhTYXVYV1JjZzJ3czRPM1pLYnZxRUlhQk9xUDhnS0M3Z0g1Vi11cVkwbjlmaUwzYlpzLUMwOUdOMGU3N0hudUkwX21Ybnc3cTYxVWVYczQ3dnpyX1M3enVqLVQtZw?oc=5",
+   "summary": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs Yahoo Finance",
+   "published": 1798650062,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798651894,
+   "id": "445b54bb2fdc65c3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ebfcd200b5aeec8b": {
+   "title": "Warren, Brown to lead crypto oversight in Senate - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc0ZwRFdJWEhhdERMa2t2Z1E0ZHFnRU1PWjR1SEtySXUydjhIMVdqbDNiZTZnTVFqZ1RWd04taDBSbDRsZGNZcGhvQW9iLXRSTEVLNXdkZnhXS2l6VnpmSFJGeWpwVnJpa3JjMVRfdG10dmlYSEk4YnVISVNKeURUUzg1NjdQNzBZ?oc=5",
+   "summary": "Warren, Brown to lead crypto oversight in Senate CoinDesk",
+   "published": 1798649021,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798651894,
+   "id": "ebfcd200b5aeec8b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9edc3f2ada75b545": {
+   "title": "Fake Solana Deposits Cost Coinbase $87.5M, More Than Its Q3 Operating Profit - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORUtPMnU0dzVxWk1YQXdGSklTVWFBQngwUnotZld3VnNfVmhZTU5XRTdMYmtMUlpodTNBX0VmcEdLVGM0a1lpVUtmOGRhNGlXdXpSMzRjMFlVcGN2d2ZWNF9Ua0N6eld5S0NvbzBJM0hNNU5sTXdPNmNwSmFyRmE1LThRSXlDbnJKUVRIb2ZVTnV2QnFXZjh3MVB3dlZSTWQ4Ykp2OGQ3MERQU1ZxNkpBMnhnd243aC1SZVdtQk1XVldkZm5TSnRwMGw2cms?oc=5",
+   "summary": "Fake Solana Deposits Cost Coinbase $87.5M, More Than Its Q3 Operating Profit TradingView",
+   "published": 1798614960,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798651894,
+   "id": "9edc3f2ada75b545",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2e8c960f63138262": {
+   "title": "Dogecoin price on 30 Dec at 10:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kTy13VmZUdGt4ajU0SFY4Z0dDNnFId2Q2b29HWHBLZXppN2pqS3l2NThWa3IyZXNlZ0xFclpEYzkwTEU5Z2ZOcUxHRFJ5V01JVEo0Z0dacEJrUXRnX3hPZWJ0aGMyMHktbG0zZEg1Q055X3FqTTZZ?oc=5",
+   "summary": "Dogecoin price on 30 Dec at 10:30 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1798644600,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798651894,
+   "id": "2e8c960f63138262",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 34
+  },
+  "ddb4741eff68942c": {
+   "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbHBCQlo0TG0zTEFiYUlmNUZqOW1nZWo0N0oxYlBCQzZOMHhzelJocFNCNG1rdDdGTTBGeGlLMGdlN2ctZmMxTXZzdFdGNUQzWU1tY0d3dWluWWtFdmZ6ZkF2aG5JNWdPNkJURTBXZWhOZWtjRHkzRjBqVzZiX1g3N0RUMmhjbW42R3JudGhRZFp0bzN1VHZjM3dEUG1yMTNEQWY0dDdzYlZIX2JuY09XZWZjNWJ4aGxaaEZ0UncyOHRMQlgxd2x2TFdidHBRMFIzRFYtaFRsbXg?oc=5",
+   "summary": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout The Block",
+   "published": 1798651338,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798651894,
+   "id": "ddb4741eff68942c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "03e126ec045d6956": {
+   "title": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdktKZFdKckV1RXp5T3V5YVBUZ18tSVl2dUM2MzBuVEpuczR5NVZBZ3lFVXpkZG9jenJKWEJHZ0ZfeEh0MDZIeGNwbXZuQjNGSUc4aDM4QlA3NWdBMnNkMVZUTTRpRk9sUFh3ai11TVdwZWFudERZWEFWcmt4bGNtSHRfWVo3ZVBiNTY3NEt3ckxPSlpNQmFqTlBWNA?oc=5",
+   "summary": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest? Yahoo Finance",
+   "published": 1798650190,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798651894,
+   "id": "03e126ec045d6956",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0a1cd69d5f9a893a": {
+   "title": "Global Markets: Fed rate hikes likely in 2027 - Farmtario",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORjU2LVVqRDFjZWp3YWlqcW82ZmxVUkNhVmtvMkdyeVF1bUhtWFFBS2dDZHdXSFhjdkVfUVZVZVpqel9Oa1l4MnVhSWNNVHBOX1J1bUgySE81QTFmaXhibjJnZlZUWDVOZ2t0X1dZYlJ1djloLW5YUlNsWFF2U3lQdTFTczhVQkNF?oc=5",
+   "summary": "Global Markets: Fed rate hikes likely in 2027 Farmtario",
+   "published": 1798642518,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798651894,
+   "id": "0a1cd69d5f9a893a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "277b8c3e5ffab3b5": {
+   "title": "Fed Rate Hikes Could Backfire in 2027: 5 ETFs to Watch as the Dollar Rally Faces a Test - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNM2h6WnU0NXRyd19zNVBOX2VyR2VIdFdRZmVRSHZSQ0N5T2dSV0llbTBnWFFCZWVkTzVKdWJLV2p6QXNwYmZkRE5qR0pOS3pXYUVOMjR1b216clk4X0VIWFJRSGYzQzRzQVBSUEtocy1RS2NxLW9FaGVzTWpnX1NlNGkzWXlJSXd0bnlnUU5XanAwcUlHUU1XRUlkWkV4WVI1dER1bFNpYmd1c2VFNC0yWEpFblQyLUFzUVhqTFZzTHI1dHYwbThKQUN0Vi1aWTltZkppX1g0N0VzRndkN2c?oc=5",
+   "summary": "Fed Rate Hikes Could Backfire in 2027: 5 ETFs to Watch as the Dollar Rally Faces a Test TradingView",
+   "published": 1798647641,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798651894,
+   "id": "277b8c3e5ffab3b5",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1ed72a3c190b98bc": {
+   "title": "US stocks and Treasurys mixed ahead of the release of Fed minutes - Los Angeles Daily News",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54UGc4Q3gzYXNqay1qWUlUbEJPM0VJOXl5cmw0bFFaQTNxczRkb3pMTkdUYnB1WHhuc3BfdmtrTVZ3ZzF1RG9Gell2S3k2VWNrWnJST29vM0FXTXYyVXZoLUlucW9WNTIxUjJBSW0xNmd4UklXcEE?oc=5",
+   "summary": "US stocks and Treasurys mixed ahead of the release of Fed minutes Los Angeles Daily News",
+   "published": 1798638171,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798651894,
+   "id": "1ed72a3c190b98bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3a5c73bf6604906b": {
+   "title": "Fed Minutes Could Reveal Why Officials Expect 2 or 3 More Rate Hikes in 2027 - www.indiagazette.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMUtobzZONWU3cWd4NEdfV2RWMFE5dXlVek1vVHEyUEVqdUxWYnFfTG94dDVjQ1BDQXNuYnNoUTJEWHJsOHdmZlZ6amk1bURkSGpNRFgtMFNGQlE2cGs1TTRSRFRzc0lBQkhzSVpDTlNnSFJIQTU1MW9hWEQwTlgxUU5fYVRtc0FfWUhCS1lQa1ZILXJYOHQtMVY0R3piQXBjdDF2WnE1TjROM3d4ZjVDYTJUUkhLVGw0M21ndA?oc=5",
+   "summary": "Fed Minutes Could Reveal Why Officials Expect 2 or 3 More Rate Hikes in 2027 www.indiagazette.com",
+   "published": 1798633920,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798651894,
+   "id": "3a5c73bf6604906b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
