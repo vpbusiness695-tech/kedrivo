@@ -1,65 +1,5 @@
 {
  "articles": {
-  "7fcf54eb993bd83f": {
-   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qYlJJTHBrTUstQ3VaRjh0NzB4UTFKWnFtN2N3dHd3dXB6OUhiZmt6YkZ2di1Wa1RMV2pmUzRKQWRtZUlpaDkzU3AxZUE4NXk0THI2Vmo1X1g?oc=5",
-   "summary": "Bitcoin slips to $48.5K as Christmas rally loses steam again Cryptonews.net",
-   "published": 1798429446,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798429874,
-   "id": "7fcf54eb993bd83f",
-   "score": 0.422,
-   "words": [
-    "loses",
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "dacb1033cdd326ad": {
-   "title": "Rising Legal Risks to Digital Custodianship Push Bitcoin into the Spotlight - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2NYOHZUYWh3RU03M0N3aDhUQk1nMVBGTkZJWkF0YTNHekUxNTBDWUg2QjJxLUdQOUh2RDY1Z213T21FS3BSamE0QTJlOERQZVpreUF2Z1EtX04wa2ItaHBPc3ZQWmUwLUpjZDcxTllJSkdvc0ZVN1lHTFR1eW92bXhyM0VqZUZmUlkzSHJndmNYdw?oc=5",
-   "summary": "Rising Legal Risks to Digital Custodianship Push Bitcoin into the Spotlight Briefs Finance",
-   "published": 1798429320,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798429874,
-   "id": "dacb1033cdd326ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b00ce885d7599d8d": {
-   "title": "New MVNO called Bitcoin Mobile is coming on December 31. It's unclear which Big 3 player is involved - PhoneArena",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOU1QeUt4bGFLMlV1cDdwd1pFRFJlaXZBMGVhYmppazM3bXVReEkwTUZlQ2RaR3pHUGZTdDlKWmxIcXhMWDZReW1mWnh1eDRCblBEa1BjXzF1dzF4VlkwUnM4QjIyZkJfWVhvMEtyWV9ZVGdhR0pWYzBvSHdmcThIWGprYmdpVWhSclFDSmZERGxoZE5jOVFOUw?oc=5",
-   "summary": "New MVNO called Bitcoin Mobile is coming on December 31. It's unclear which Big 3 player is involved PhoneArena",
-   "published": 1798429824,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798430420,
-   "id": "b00ce885d7599d8d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2ad4d30868010f47": {
    "title": "Ethereum price on 27 Dec at 10:35 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLOHFLUldCVnAyUnRaRGpFQ1RQWTh4S3pTd2NSRkdsR1NKT2RKRFhreXE1NGtjQzgzTDdaLWJscnpCM0s4b3hZb1d5UEg1amt0MVlKZy05WkU5NXF2bjlVTHFNaWtIeXRfV21nY3pEdzJaNDRfSHFj?oc=5",
@@ -99,25 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c4f2253a56afe8d1": {
-   "title": "Cardano price on 27 Dec at 10:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5RGFZc3Q2QUJoeURPVjYxcHMzLUpfc1c0bzBfTlRGd0NBd3EwUXJxaklpLXBEcGwzc0hPN1Z6TlAxeEdBbVIteDkxd2dwSE0xX05NWEE0dkluU2tPbmRlSl9mTmQzR1lUeW5wNmtobDJNbkJ4Q2c?oc=5",
-   "summary": "Cardano price on 27 Dec at 10:45 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798429500,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798430420,
-   "id": "c4f2253a56afe8d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 25
   },
   "52c182674f1f8b57": {
    "title": "What Signals Will Fed Minutes Send as Markets Bet on Consecutive Rate Hikes in 1Q 2027? - TradingKey",
@@ -30307,7 +30228,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ee1e3feba9c37910": {
    "title": "XRP price faces a 24% downside risk despite a massive token burn proposal - Invezz",
@@ -30425,7 +30346,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "59c76ca460345d95": {
    "title": "Shiba Inu (SHIB) Price Prediction: 24h volume is thin at $1.36M as bearish moving-average alignment leans on fragile support - Blockchain News",
@@ -30577,7 +30498,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "08f5b7bf59e5a4c9": {
    "title": "Volatility Shares Sets Reverse Splits for Four Crypto ETFs - TOKENPOST",
@@ -35691,7 +35612,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "84b330fb4c98706c": {
    "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027 - The Globe and Mail",
@@ -51283,7 +51204,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4771b34dc38777de": {
    "title": "Spark says USDT savings deposits top $730M across Ethereum and X Layer - Cryptonews.net",
@@ -53052,7 +52973,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d60a7d7e21e0cc07": {
    "title": "Cardano price Today at 4:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -53978,7 +53899,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1da86edd5b0f4959": {
    "title": "Dogecoin needs an 8% rally to reclaim $0.05, wh... - Pluang",
@@ -56073,6 +55994,220 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "77fbcf8091bca3b1": {
+   "title": "Samsung Shares Head for Worst Quarter Since 2000",
+   "link": "https://thedefiant.io/frontier/markets/samsung-shares-head-for-worst-quarter-since-2000",
+   "summary": "The stock fell about 35% from its September close, even as Samsung's latest earnings showed record profits for its memory business.",
+   "published": 1798602193,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798602672,
+   "id": "77fbcf8091bca3b1",
+   "score": 0.149,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "51fb0cc816e3ccd0": {
+   "title": "Bitcoin Daily Transactions Top 1 Million: Separating Runes From Fee Demand - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeHNTOC1GR1lyMDV0WVU1aEJnV3hoRDRFb3h2TklqTV8zREVYZ1FjVXNLa213VjBxb3FqTHIyTmpQY0VsUU1OeFVpbFJGQWM5b1ZxSk03eDZDWDBhUUxQQVZtT2FHbGRqS0t1Zl9uX1czVmh5NnRBWG9zYVYzcmNsbG04dUZRQQ?oc=5",
+   "summary": "Bitcoin Daily Transactions Top 1 Million: Separating Runes From Fee Demand Phemex",
+   "published": 1798602490,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798602672,
+   "id": "51fb0cc816e3ccd0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3dcf952a7b7454ee": {
+   "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - LCX Exchange",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFlUd29BSmVqWXNaZjhmUGVmYzhybFpRMGlaVlZVWHZyS2xib0pxWnFyNE9BbUlYTDd6anVCOF9qekIwX1oza1ZIYTRLd3FjbVpqNkw2WkZKTEFSaFNHY2IzNGR2ZmVVc3lydEZTS1U3LVQzTU1hckp3U1pnYzk5Zlk5dWJsd3JGYjBCSDV3?oc=5",
+   "summary": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs LCX Exchange",
+   "published": 1798599480,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798602672,
+   "id": "3dcf952a7b7454ee",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9e53e022317658f8": {
+   "title": "ETH: SEC Form 424B3 filed by Ethan Allen Interiors Inc. - Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlhlRG1RZ1lIQmlFdHJESElwenA0NnJlLXpiXzFLSjBtdVh2WlcwazhNWUtwdDZlNWFGOENnUzh2TF9qSW43NGtSLXVzQmRIVmdHdFl3dGZ2UTZLdlE4NkllOElRR3dVNG16R0tqenZuZURicFZwSDJHTnZOTjBrVkpBTGYzWTBfR2N0aEhOUmJ3eFl3Yzk0?oc=5",
+   "summary": "ETH: SEC Form 424B3 filed by Ethan Allen Interiors Inc. Quantisnow",
+   "published": 1798580990,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798602672,
+   "id": "9e53e022317658f8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "203fff3889b95f08": {
+   "title": "Solana’s Major Technical Upgrade Meets with a Halving of Value: The Divergence Between Institutional Adoption and Price Plunge in 2026 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPckZ0U0czeE5yTlg3bExueHhQMjBBTF9BVW5aWjEyM2lTYV80cnVETFdqUXB5NF9xbXBFV09TQ0xGOFdYdzN5YWJJWUUyRlJCYU53Y0FyTlMxbGptNDFCdUNSbk0yZjNiZFBkeEdoLXV2amw2TEZmNTlGcHRJX0hGMXZnelVhdWlxeEFacFlZOS1JRzc4LXJuSEk4aC1RUlRyZUE?oc=5",
+   "summary": "Solana’s Major Technical Upgrade Meets with a Halving of Value: The Divergence Between Institutional Adoption and Price Plunge in 2026 Moomoo",
+   "published": 1798597385,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798602672,
+   "id": "203fff3889b95f08",
+   "score": 0.358,
+   "words": [
+    "adoption",
+    "institutional",
+    "plunge",
+    "upgrade"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7dfbe8977e4ab52a": {
+   "title": "XRP Perp - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lQ0l3S243RW4zeURDeTJiM0JzelBDT2lReXVzMGJOOGNmWGFyT3FMblRaNnd4QTljNlF1dGp4ZnpfZw?oc=5",
+   "summary": "XRP Perp OG Prediction Markets",
+   "published": 1798598078,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798602672,
+   "id": "7dfbe8977e4ab52a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4e1135dc77f13108": {
+   "title": "BitTorrent [New] Price Today | Live BTTC to USD Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TdjFvUnNFSTBMXzFkWlF3eERoaGotdTc0WUFaMU9wbi1wWmNmQzlHNWt1T19wNnlWODNUMzdaNHFhd2dvXy15blhXMDlvb0t2WV9ITHdwZVRkNmtMakln?oc=5",
+   "summary": "BitTorrent [New] Price Today | Live BTTC to USD Price, Chart & Market Data Binance",
+   "published": 1798597059,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798602672,
+   "id": "4e1135dc77f13108",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f19e5b5d0933836e": {
+   "title": "1 PAXG to ADA - PAX Gold to Cardano Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tZDZVV2lWODY1LTUxU0tzWVY3UXFUX1g3S18xTnFSSUtHUkFVSVdhN2cyZmhRRnM3REp1R1RHQlZpR1ZWakhlbkJuTm5DdEEyRDQyTU50RVcyWTA?oc=5",
+   "summary": "1 PAXG to ADA - PAX Gold to Cardano Live Exchange Rate Bleap",
+   "published": 1798562205,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798602672,
+   "id": "f19e5b5d0933836e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b218e04e7d525077": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk a new bearish leg in December - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVjQ1MXY3Z1ZZOWY5NmVWSktNb2gtV2taWk5sRUJJSlVTSlNnOERzSkJJWlgyVHhJQmQ3QTZBV2ZiMFFhX1lBa3RCUGo4X3EzYVBfRDlkcHpERmhuT3RwZzhKVTRzdUx0LTRFOEYxSU1Ob18yYmIxOVJWNldDMS16Z1FfTHBVVV9oZ2ZUWDhUQTdjSXRucTU0RmY0c2w2VFdJQTZUbTRmdEs0ZTBndHMwbnViV2E0UGNfOHZMbFY4WDJvNGhhZTRGRG9FSUFWY1ZFSl9GQk9pb0pqQ3h4MFFwaktmdVFmeXhIWVE?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk a new bearish leg in December www.tmgm.com",
+   "published": 1798516558,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798602672,
+   "id": "b218e04e7d525077",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "85e8f929798f800c": {
+   "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’ - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQ3E5NGNDT0tRcEU3QVBPbWU0V1R2cWdwT1F0VWJERHVLbl9JMzBlcVRKaVR1NTJGLUJfRXBHVy1MdGt6ZndIRWNFVzJ4X2lUSXpIb3BrY2paNlR6dmNLc2JOWUpwZmREUXJsZFVzTUdOY2RXRWNvN0U0TnctTTVaYl9YQng4Tko3ajNzenUxbE5OWWxwYUcxMFpJa3ZuTmRhWjZEdGltQVRqcm1LUFhqajB1cnFQRGZYc1pmX01mODNnMERYdmdXd2hvalBtZlFxVnNoS2U5V2h3cUNBZjhyTVJURW8?oc=5",
+   "summary": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’ TradingView",
+   "published": 1798601040,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798602672,
+   "id": "85e8f929798f800c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0829c8249f20eac7": {
+   "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2VCNDBGWDV0akt3M1RIMlJxa25NdmRxSVoyNXJFNldZeUdxem1uODhwQjk5MTZ4Y3A3bVo4YUhFOEc5RlBVSG1wLW9RRlV6dXd2dUF4U0N6bGtUeG5FN3JWeV9lSkRMSnR5RHBNd3JkSW8yaWw5aHFQUFdfQ3NXNFUxMm80QW1UQ2V3d2s2ZDJjQktUYnNhYWRLSGVmUQ?oc=5",
+   "summary": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters Yahoo Finance",
+   "published": 1798579803,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798602672,
+   "id": "0829c8249f20eac7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
