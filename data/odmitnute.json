@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 5447.5,
    "entry_ts": 1798641093,
-   "checked": 1798650101,
+   "checked": 1798650671,
    "reason": "„CZ Buys a $3 BNB Stock He Once Paid $10 For - Coindoo“; sentiment BNB +0,33 (4 zpráv za 24 h); trend: cena 460,24 $ nad 50h průměrem 458,30 $; RSI 14: 56",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "428",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -26.05,
-   "last_price": 458.37,
+   "unrealized": -29.6,
+   "last_price": 458.07,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -29552,14 +29552,14 @@
   ],
   [
    1798648299,
-   -416.54
+   -420.09
   ]
  ],
  "next_id": 422,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798650101,
-  -416.54
+  1798650671,
+  -420.09
  ]
 }

@@ -16,15 +16,15 @@
    "risk_usd": 18.55,
    "notional": 2016.63,
    "entry_ts": 1798647687,
-   "checked": 1798650101,
+   "checked": 1798650671,
    "reason": "„Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year - Crypt“; sentiment BTC +0,02 (115 zpráv za 24 h); trend: cena 48 709 $ nad 50h průměrem 48 320 $; RSI 14: 54",
    "quality": 76,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.14,
-   "last_price": 48643.0,
+   "unrealized": -0.82,
+   "last_price": 48723.3,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -73,15 +73,15 @@
    "risk_usd": 18.55,
    "notional": 1622.82,
    "entry_ts": 1798647687,
-   "checked": 1798650101,
+   "checked": 1798650671,
    "reason": "„Chainlink Price: $7.54 Pivot Tests a Bearish Daily Trend - The Cryptonomist“; sentiment DOGE −0,02 (12 zpráv za 24 h); trend: cena 0,0462 $ pod 50h průměrem 0,0464 $; RSI 14: 37",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.94,
-   "last_price": 0.04628,
+   "unrealized": -4.65,
+   "last_price": 0.0463,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -17497,14 +17497,14 @@
   ],
   [
    1798648299,
-   1517.69
+   1520.3
   ]
  ],
  "next_id": 241,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798650101,
-  1517.69
+  1798650671,
+  1520.3
  ]
 }
