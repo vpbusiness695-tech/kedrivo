@@ -1,62 +1,5 @@
 {
  "articles": {
-  "dfbe4a2da7dcb58d": {
-   "title": "DigitalX Says Rates, AI to Drive 2027 Digital-Asset Market, Bitcoin Dominance to Persist - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrVTh6MmFyNUw1VlkwOVoyYW5JRFZHRUMtQ2FHTHZLclN3MVRXbHRFVS1qNHI5SWVkVl9EQlp3YUlVVGtaMEYwUkNDM2I1akh1QTgxRQ?oc=5",
-   "summary": "DigitalX Says Rates, AI to Drive 2027 Digital-Asset Market, Bitcoin Dominance to Persist bloomingbit",
-   "published": 1798418777,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798419090,
-   "id": "dfbe4a2da7dcb58d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9b21a600edd6ab1f": {
-   "title": "How Much of the Crypto Market Would XRP Need to Capture to Reach $10? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR2NfME03dHpnQjVxYVRBbzFIZmV6VVJzdmZ2UG15ci13SjdfUHpHM3M1aXZWcTZNaFU5OFd3MXZrdU05R1pOZXdJQzJQMkpnS0hHZzlDWV85SkxQM09CX3ZLUlRRclNkc0plaW9VNHZFclNzLUR4OGVhbHlTNVFZcXk5LTFIQ1VrdXZMd21GSXVuZmdaemFrOHNDZ2lUQV9DRk53ejlSRV9RbExwaFFsSVY2ZXJtVkVObXFKSDJGUnNtLXdv?oc=5",
-   "summary": "How Much of the Crypto Market Would XRP Need to Capture to Reach $10? 24/7 Wall St.",
-   "published": 1798418580,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798419090,
-   "id": "9b21a600edd6ab1f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0124957066942ccd": {
-   "title": "Satoshi’s $50 Billion Bitcoin Holdings May Move as Quantum Fears Mount - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBESlpjdFk1VGVJRG9ybWRzOWZ4b0xWSGVHdi1xZk92Z2N2eDFXLXBUUE53VnRKS2xfRVhMRUJicE8tcklEOXNmZllySFVTdEhqMXBCdXRyaHlFcTBDajRSa1Z4RDR3SExrc3ZBaFA3NDRyWHZS?oc=5",
-   "summary": "Satoshi’s $50 Billion Bitcoin Holdings May Move as Quantum Fears Mount Businesskorea",
-   "published": 1798418968,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798419703,
-   "id": "0124957066942ccd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5c01398e7b127b13": {
    "title": "XRP price at Dec 27, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZElCVVh3a1pEZlRzZ0puLUNwQzFTdF9CckNGSTRPc0xUVUdTT05TbzUzNkUtb2MwWWhvNlhrdS14QV9hWTZsczlaMGRPNFhoeXJ6RGQ2QkctaER4TkgxYWVZbGRZV3ZYNldyYWwyZzRXUVYwU0pNandDYnpicXljWUtYS2hZNVVzejRwcTR3NkZ4ME1OUDN2TGhzMGdEYzNTZ1UxdTB0V2lSZ09hb3c?oc=5",
@@ -5383,23 +5326,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f3987864dcee2ff": {
-   "title": "World Liberty Financial price today, WLFI to USD live price, marketcap and chart - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PS0Jybkg5Z2FfSXJfZmk0RWs1OEhLX01sZ2NhODJZcmlvOWR6bXBCUDZVWG55NUVRckppNDQ5VG9SLURnMkJMb1Nrb3ppcFFTQ3BjdlBQcUp1Q2htV1c4R0JNZnczWmRSczVhZ1lQek1jRC1V?oc=5",
-   "summary": "World Liberty Financial price today, WLFI to USD live price, marketcap and chart CoinMarketCap",
-   "published": 1798418690,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798443670,
-   "id": "1f3987864dcee2ff",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -12694,25 +12620,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "abe821d203b9295e": {
-   "title": "Near Protocol (NEAR), Monero (XMR) and Dogecoin (DOGE) Price Analysis for December 28: Calm Before the Storm - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYWMxVl85T0F6ak5jbGJOQU1Cc0JVbEt0ODJuT0c4VkFieEgxNnF3eWZKVS13Y0NCM2FINmV0M3gzanFkcVdxSFY4VEk5X3RDam0wMkdlRGlJQVZxMkM1YWZCS3A2Z2xfazBCZkt2em51TDh1c0tIOW9qcFdlZ3lIMEtSS3kzaExibHRuNkx4X3l3WTNVeXh5NWdTVk1Icy1vQnJ3aHdzRFpOT0FUMm81Z2ZkSmFsVjVmR2gwNGNnUUFXN3fSAcgBQVVfeXFMT1FrUjJoU1lwZnRSZVBjMUc4UHh0QkdwNXdIRGpaakNnU1o1WW9UeGp2R2ExV2dFWW9QeDl6X1Rxd195aWhMNkZhVU12YWhZRDNGVkExUDVENjd3U1JUR3hSS1lLcE5SWTdjQVhzRjJDaV9jYnZXTFZ6cUREUWU1dldNbElNczNTMmRtS3NoVTBueUtVOXZjdWxZQWRHLWlSdWpiQk0xU00tTkQ2Z3c1aWhpUmFQSkpjVzVPYUV2TjZYaXFjTVZubnQ?oc=5",
-   "summary": "Near Protocol (NEAR), Monero (XMR) and Dogecoin (DOGE) Price Analysis for December 28: Calm Before the Storm U.Today",
-   "published": 1798418555,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798462268,
-   "id": "abe821d203b9295e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -37499,7 +37406,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fa453fa6abe4defd": {
    "title": "Binance Alpha Trading Competition: Trade UnifAI Network (UAI) and Share $200K Worth of Rewards (2026-12-29) - Binance",
@@ -41444,7 +41351,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "773f038c0eb5a183": {
    "title": "Is AVAX the Same as Avalanche? Avalanche Network vs AVAX Token Explained - OneBullEx",
@@ -45168,7 +45075,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "07391c4384cf9997": {
    "title": "Dogecoin price Today at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -47579,7 +47486,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "683f29ae755f7892": {
    "title": "Dogecoin price: Open Core proposal targets mutated block handling - AD HOC NEWS",
@@ -49699,7 +49606,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "9795b2cde1e41948": {
    "title": "Convert 100 JPY (Japanese Yen) to AVAX (Avalanche) - Bybit",
@@ -50375,7 +50282,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "a4d5b295455ca64f": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -51451,7 +51358,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "cc38a5ddd9764420": {
    "title": "BNB Chain Targets January for Post-Quantum Signatures on Mainnet - CoinMarketCap",
@@ -54390,7 +54297,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "3e79c24851c3b701": {
    "title": "Dogecoin on Dexsport: Native DOGE, BNB Chain and Deposit Minimums - Crypto Daily",
@@ -55455,7 +55362,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "a414907fe9f4ffc6": {
    "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -55472,7 +55379,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 3
   },
   "38ea4fd63c17c277": {
    "title": "Tencent Holdings (Derivatives) Price Today | Live 0700 Price, Chart & Market Data - Binance",
@@ -55489,7 +55396,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "d60a7d7e21e0cc07": {
    "title": "Cardano price Today at 4:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -55661,7 +55568,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "38c68823a17d26fb": {
    "title": "Dogecoin price Today at 8:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -56242,7 +56149,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1292626c7c4ba49d": {
    "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges",
@@ -56395,6 +56302,103 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "127d8128f1c17095": {
+   "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1BPZzA5UmN3VFByQmhnQU5pWkZoSWlrU0VqZjV0WE51bGY4bjh1bERYT1BUWEd0dDBaWHFjM200MHZRTUFpWC1xbV8wNGUyOWIzZjVZMWtuNi1UaWNQejNPSFV2V0M0RF9nXzVrZjlFV3V5VlREZ1E0SUZnUFFuczVyNWpqZ1Nrd2dtYWFPRWxxNUEwSVc1cUszbWVhUGEzam5USXVTcmg?oc=5",
+   "summary": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs The Defiant",
+   "published": 1798591421,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798591884,
+   "id": "127d8128f1c17095",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "SOL",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1da86edd5b0f4959": {
+   "title": "Dogecoin needs an 8% rally to reclaim $0.05, wh... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNmdwRUp2NW5KbkluLXZvcy1JTHc5blVYZ2JYX1JZajd5VDQwaEU4YVdjM0JXbWxBb0pDbkZKUVBPckNDREwxM21rdmpkT3JQbWtFUFVqelNlLTVldmtCYXJvUGVEeFEwNk5KcGo1UWIxSzAxLWpVOG5mRHh4b3M4Q0ZYMGRpakNGd1IzWUk2WQ?oc=5",
+   "summary": "Dogecoin needs an 8% rally to reclaim $0.05, wh... Pluang",
+   "published": 1798591860,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798591884,
+   "id": "1da86edd5b0f4959",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4a4925b66ac13621": {
+   "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
+   "summary": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited Yahoo Finance",
+   "published": 1798591436,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798591884,
+   "id": "4a4925b66ac13621",
+   "score": -0.221,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "57eda7357cf284e4": {
+   "title": "Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVRvd0pQT1BrbHZVbERxV3I4N2dKQW96Ny12RDhjSHVxQy04SFpuMWw5NTZWd1EyaTBoQndWbW9nM2FoRU0wcDZzWUlqUE9PRWVpdzBYVzJhSmJrMlJTNkgwV3F6WjM1aFBRX2RQd1c2NXY4VjdIRTRMWUNRenhUc1VjWG1RVVVKQ0U1NlNoNzhzWnBmbTQzbm0zeDBaQUJ0X2E2MmxLUjM0NlZobzk0U1hObEo0TDRIaEttTmhEOS0xUl9LTU1CRmpn0gHQAUFVX3lxTE9wWXB5M2lfellzS2cyZlkzRUhXeVZ0YUZLZDZJQ1E2Q0pyajRGc0dQTHliVGJUZ1l5c1B2cWVyanVyOEFPV0h3SnNTcnh1Q3VGUnVCS0kzdmFnaUpGZTlfOTk4clhXYnZzbWViN1hzSm9iem94T3loQXBrQXJVM1hpbVdodVRscFJfbUZjR3JuZERKNm56SW5LT0MwdnRQZ0dVRHB5bFR6SnRmNVRLckZXS1lQZXJyYzBWLXVrVXZCc2dnTDNTZDZtNFlzLXlwMjA?oc=5",
+   "summary": "Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates The Financial Express",
+   "published": 1798590960,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798591884,
+   "id": "57eda7357cf284e4",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5bfbc87ee478cbd4": {
+   "title": "Gold holds steady as markets await Fed minutes for rate clues - NST Online",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOFhHMDNZQmJ3VW4wd2h2NWUxSnhuSkhDTTlQV3puTFlHd2xrWVlZenBqUFR1MU9selFqTENqVkxvaldSVThQYkFVcGxUVGFpRTNQMENSbWhmb3RlOWVXNHh0NmFEMVJwVEFqRkVsS1RRQy1sbERjZUZCaVRyX185ZWktaWZfbXkyUmRkY0E5clFTMmRMY2lnV1pBX2xpSHpGYXZaTGs5OFA1UzhjeDhqM0530gG3AUFVX3lxTE9oeUJjNkNQeFpUY01aaU5NWWxpMFphb1RHSXBHaWJTbldNMkI2VWVKNndJdzQ5QXgyS0tZSFd2WVRpNENtWGZCcV8yUUxEVzkxLVB6VGVHcFQ4cDNwYXZWQjY5SElNVG9hQzd6bjJaekJvbjhZQTMtSHRuVUpqRGEyT1dxd3FqQlVLMThLUnZVT1kySWpQd0d6YUlzdFVTZmc3bDZhdGg2ZVd2RWFOc2hPYnpTb3VCUQ?oc=5",
+   "summary": "Gold holds steady as markets await Fed minutes for rate clues NST Online",
+   "published": 1798591539,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798591884,
+   "id": "5bfbc87ee478cbd4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
