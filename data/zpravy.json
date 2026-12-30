@@ -1,41 +1,5 @@
 {
  "articles": {
-  "677f25e00b25b7e6": {
-   "title": "Dogecoin fell to $0.04701 as market weakness me... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONWVBd3c4dkVFZG9hTXpuXzNLWVlOaGRsUmtTNElMVC1SbWtMaWk0NHM2c0RzZjlvN3lWbG5ET0t5eXRUV0VmNmp1Z2c1RDg0bkVQeUloem5sV3BLMTBBNWppOU1Rckg1QzBzM2RQZWktMllQYlQyMVpPYkJSOEFhZjRfTUZWTFR5TG1PTg?oc=5",
-   "summary": "Dogecoin fell to $0.04701 as market weakness me... Pluang",
-   "published": 1798458137,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798458670,
-   "id": "677f25e00b25b7e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "67a89d44541a2a8a": {
-   "title": "Nvidia Is Reshuffling Its AI Chip Testing Team: Report - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTWFxY0puOTdLdkl6cFZ6cVl4NFFBelhxWTMydHkwV2xTNUJuMFRxYS0tTVVGZnJ4VGZUdUJfQkdEUWF6WW1SYTdiUGtjNF9VSzdzM3lsMjNET00zMFRVcHM2NllsTGtyUkxlcF9fXzdmNUo3aEV6MnNsWGdKZC1jbUY3TFJ5U2tSS0VXdUh5UWpNVzNNQXJFOUNGREtkdWtLcnl6c1g3SWRGSkZNU3JDYktIY2pLVS1BVXdobzNpS0s1RktIbFl3OUdia0xpOE9lY042UkFhUFZpRjRzY3plUWtpbjVvS09mYnhHTlFGTWd2UW1kRkZqSVRxZWNxeW5YQzFsZWJteDIyS0dfdlRLQkgtbnh2MTNuY0pr?oc=5",
-   "summary": "Nvidia Is Reshuffling Its AI Chip Testing Team: Report Benzinga",
-   "published": 1798458327,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798458670,
-   "id": "67a89d44541a2a8a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c8e9350f63f2dd5b": {
    "title": "Google just pulled off a surprising AI comeback. Here’s how.",
    "link": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
@@ -49,61 +13,6 @@
    "words": [
     "selloff"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "944c1e1293c63ec0": {
-   "title": "XRP price in 2027 and how much of its losses it could realistically recover - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMmhNOTg0ZXZOODRXc29YMWltYXZSQ1drblF4ZEMtUHdkaVFJSkpxZ25UYTBocHE4RENwdi1XaTZXdjJLMjBabWt5bDY2RlUzU21xMEEtY0VBY01BZDJWME1MNnlVWVBYTXYwQW9ZX1dfcGoxMllfb3lTQlJrczBlLWRGOFJ3X18xSk1yendQbV9yeUdPczY2Y1ZoSlo?oc=5",
-   "summary": "XRP price in 2027 and how much of its losses it could realistically recover Crypto News",
-   "published": 1798458600,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798459304,
-   "id": "944c1e1293c63ec0",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "004a2fb421cbfd19": {
-   "title": "Bybit Reinforces Support for VIP Clients With Extended Tier Protection - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWjBrRXpIVVpZSWlRdXBmYUpjdjNFdUNwUTVxb1d4d2tBa29NbUc4ZUpsZnlUNUhmczF2eXlPanhJWGRMV3V3N0Y1elZEN2RxWWltcmRxZ1hPZU95MlVRMzg5QzZpcEx4dDhJRGR6THMwRTFPSUc3VXBNc0VjaXZ1U0hFLUYtLUVucWRUZEtheWtOemZwaUFwX0FkaUFqOFI0VkJvNTFNQXc2bEF0?oc=5",
-   "summary": "Bybit Reinforces Support for VIP Clients With Extended Tier Protection DailyCoin",
-   "published": 1798458559,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798459304,
-   "id": "004a2fb421cbfd19",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "86b975ed0955e7f6": {
-   "title": "Canada Pauses New Money Services Registrations With No End Date - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UVkUxVjZHazQ1dnA5c3l5eVpIREdiT1VpcWYwSGh6bGd6bmhGZ0t0UUdUcFVxbE12MjB5OGhjRFhFLVNnQXdNaHZiTmp1Y0M1bGlOUEFldkNoZjQ?oc=5",
-   "summary": "Canada Pauses New Money Services Registrations With No End Date TOKENPOST",
-   "published": 1798458351,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798459304,
-   "id": "86b975ed0955e7f6",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -160,44 +69,6 @@
     "up"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6db8f1c187cbefad": {
-   "title": "Is Bitcoin a Buy in 2027? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MTEdrbzJ0YzJSdUQzV0ppcHhaRi1MTDlYQ1dOb21zT2hkVE4yc0VhNnBXRGJtcUNiZ2hpSHVoV1JTZ1ZtTl9ybnZiMlQyT1BmNnBidmtzMzhRcTlaVnd5QklVZi1BY3JNZS1GTjJCbkIxR2haNVE?oc=5",
-   "summary": "Is Bitcoin a Buy in 2027? The Motley Fool",
-   "published": 1798458661,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798459871,
-   "id": "6db8f1c187cbefad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ea06051a946ef6f5": {
-   "title": "$1.66 Billion Bitcoin Transfer Tied to Mt. Gox Shows No Sign of a Sale So Far - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUkpBMHlpUTc1Wi1rMDVCaWpzSnJkSWRZd1pVV3ZqVjc4cDNKRGVlNTFXME1FQ0hGYjd6aHR3eUJsN1czdWZjZ0pVNktzcEVlYi1ZODJQYl9ZaHNTcmZkcEVnWU5zSTliUFdsSXJzMmdpQlhQNk9TZ01PVElGYzZlZmpVa2JOdjdoN3NvZmpDY1RYWFFQcnRvTWFZNmxsRzlCYXBGeGNnTQ?oc=5",
-   "summary": "$1.66 Billion Bitcoin Transfer Tied to Mt. Gox Shows No Sign of a Sale So Far unchainedcrypto.com",
-   "published": 1798458600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798459871,
-   "id": "ea06051a946ef6f5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -379,25 +250,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "6b46fc349dd60980": {
-   "title": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOOU9vbXRtVVBocE5KcVpQUVlIcVJjcWJpQ1ljUFVZcl9BUEVibkRZbWU2T1BDMUJXMGVXb2hZeVZBTlZEQjNlUEM5MTlFcUhNTlBUTzBTLS1tdTZFeksxMzJTbDJGVEJMVmlLV2NZX2tqNlg3aE1zdEduVVN6TVBvQV9fR2locmNucnhQZ0RjSHJTN0dxVjYyR0JXamFVMFpXb0IxdERQVGZpYlQyYzE2MVowemdXaFFyOTBrblV2aWlUb2M4LVZqeFN1OTVTSE4wUjROcEZZTm9WS0c5cFIzMUYtbF9HMWVQc1JWUUJLLXJ0QjR5VzFrckM3aE04a0l1cUQ5RWhUVHV0VFlJSE9NZUQwajhCUXUzeDBZ?oc=5",
-   "summary": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills? The Globe and Mail",
-   "published": 1798458226,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798459871,
-   "id": "6b46fc349dd60980",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "72ba2464676f29a3": {
    "title": "What Singapore Charging Megaspeed Over $162 Million in Diverted Nvidia Chips Means for Investors - 24/7 Wall St.",
@@ -734,23 +586,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b7fb11afb827cc38": {
-   "title": "5 Stock Picks Last Week From Wall Street's Most Accurate Analysts - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMWFRVzhsNGhpTHg5MGlhYWxSOXZCMjY2NGlFWDJhSTlaWWtjLXc0NlJPUGlYQnVJa3B1VU8wVjVoVURGcF83aUdWeHpYZVROZFphdTVIR2cwWXktam9FdGF0RVlTd2hHclBIWDdLSmlOc3IxTWVDTFhMRFdsVC1pS1M3TFhpdFBiS196M1BLU0tuT2JZY1hhVHc0dHNoNUxtNFRzOUQyVDZJbWdoVVJUMGh2Q04tTFhyeWYxU19FWmt0UVZ6VmRRcWtZSVg0Y0MwYmpDbC05VjhKUQ?oc=5",
-   "summary": "5 Stock Picks Last Week From Wall Street's Most Accurate Analysts Benzinga",
-   "published": 1798458425,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798461090,
-   "id": "b7fb11afb827cc38",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "177b9d663e3801b9": {
    "title": "Alphabet: Why Google the best Magnificent Seven stock for 2027 - Invezz",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYmR2MHR6RUlsNFVOVnpSQ3FRRXRBcktnUF92NVFHTUxEUUNMSjZnZzNKR1JvenhocUdOa0luVG5fdko3MmRueTNaTG1IMS1fQlJPbnR0emtLeUNZR0U3b2tFM3p3anVqUUI3X2pNUldvRWlkMkktMHd2TWVHeF9GcTBOdjVXdUVhTGRyVW1JQ3FJNk1mTEVnckkySFRtZw?oc=5",
@@ -1058,25 +893,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4ed4749678744662": {
-   "title": "Buy Solana in Canada | How to Buy SOL with Credit & Debit Card in Canada - Changelly",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hVDB0cGZIa1hYSzJKZ2NjWWhaQWZsQzdjYU51Q3hvZ0U3eUNvaDViX2xjSVh5TklRY2laYnF1NUFjZkd3RkEw?oc=5",
-   "summary": "Buy Solana in Canada | How to Buy SOL with Credit & Debit Card in Canada Changelly",
-   "published": 1798458353,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798462268,
-   "id": "4ed4749678744662",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "fc76071960071968": {
    "title": "Cardano price Today at 7:45 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -1559,25 +1375,6 @@
    "kind": "krypto",
    "first_seen": 1798463474,
    "id": "6a06a33a83284e82",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4a9a92ad38d05b48": {
-   "title": "Forecast update for Ethereum -28-12-2026 - Economies.com",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY2Zlamdwc3poUFp2T1FzMnU5cEFhVDR6ejN5VWNTREx4QVN5ekxEMGZBLWt6ZjhWWk5CUzJRZno2U2dfak0zcEF2TDdLT0Z5MmJCbEx1REZrUlIxTEJ2S2tqeFBESXhweXRkcXlIQzl1SjF5bHJpeVgxZU51b3NrVHFnZnN4SzZaWnd5a09TZUtENG8?oc=5",
-   "summary": "Forecast update for Ethereum -28-12-2026 Economies.com",
-   "published": 1798458365,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798463474,
-   "id": "4a9a92ad38d05b48",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -2598,25 +2395,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1f4883a498b0cf09": {
-   "title": "XRP Sees Biggest Deposit Dominance of 2026 on Binance - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHVrejZ2Y08yZWVucThtS1dSM2JmYTk5TU1Bbk8tLUNfRUY2MVJwYXdzaW1TWDlTYkV6X0FQTkxlRkd4OVVZLUxsUGlxZ1dWbzU5eW11SmZheFdWQjRDaThRZHRCeDZSR2pONlRaV21XejJvVGx0bXI3M2RXV3kzdjJRMDNEb2dILTJXUk9vS1MxcUZOTjRxZzJBNGd6YXp1NmJUMm9lSVV4dlYxT2IwTw?oc=5",
-   "summary": "XRP Sees Biggest Deposit Dominance of 2026 on Binance TradingView",
-   "published": 1798458279,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798465867,
-   "id": "1f4883a498b0cf09",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "2b870d4ee85606ca": {
    "title": "Bitcoin Quantum Debate, Stablecoin Rules & Circle’s $300M Deal - StealthEX",
@@ -3789,25 +3567,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "443db703ee9b3ff9": {
-   "title": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPNC11RFJVamNsdlBiYjZFWjdUYkF3emkzQm5NQklERjNiOVU4cmYzTGVnQ3l2QWtTd05XaW9VeFNhckE1c0pyV2poWHp5WFBZQWpGQTQtT1Y0eTFhdUowakRGaUttamRFZ0FndEFNeWlzUXc3Nlc4MkxxcGVYemp1OHdlbTJLYjZvcndKTUdhdXdnbTd0QV83VFo0dkFsZGhGM3I3VTM1NWZjTFJUYlV6aWpIM2VwY2RHdG8yZzJNeU5zQUFFWmlPU2ZGZEVuTGdGWktpUF9XZXkwVC0tSGVSSTFxY21fMnZuanI2U2ptMUMyNWxmYjNsbHZsZ0Z5YTJOVV9nUjAyUUVBRVU4VDE3NVBPX1l2UU5TS3c?oc=5",
-   "summary": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills? The Globe and Mail",
-   "published": 1798458230,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798468870,
-   "id": "443db703ee9b3ff9",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "ef6d7b7e27b7a083": {
    "title": "How a Bitcoin ETF dividend could delay part of your tax deduction without you placing an order",
    "link": "https://cryptoslate.com/how-a-bitcoin-etf-dividend-could-delay-part-of-your-tax-deduction-without-you-placing-an-order/",
@@ -4002,25 +3761,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "606d718836efbae1": {
-   "title": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNQWdEQkpGZGtNUkFSeDZXUi1rSUxjV3E0VEFabDNmcEtUTVlNNFltcktGTzJiS3luNFpER1FjeENFXzFPR3RCekRYc1FWX0VOVkE2Rm9lUUd3b1NxR3JUN2swTlBKS2hCdnRzM0JuMFZKQk9fVlRxRi0xSDZ3ZmlvMWtmN3hnem00WlR6N1U2UXhFaURnamFITU9SUzRxNHB3Y3hvcU9sNy1mYnNudVRpLUlmLUVMN3ZpY0pDMEpkaWNyYlpGSl9yUDFlWUwxSUFmcUdjbnBLWnlXQ1VaeHpKbWg1X2ttMUVjdDdQYTg4bHBTcGNCVFg4VHgtVXNBOVBYZUExZzFsaW5vLVZ4NmJmSlN3eGRacmxiTlFNYQ?oc=5",
-   "summary": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills? The Globe and Mail",
-   "published": 1798458505,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798469471,
-   "id": "606d718836efbae1",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "c475ae2f88b32a48": {
    "title": "FOMC meeting schedule 2027: All Fed decision dates - Equiti Global",
@@ -17581,25 +17321,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "5ac8244589340f97": {
-   "title": "Avalanche price on 28 Dec at 12:30 am ET Prediction & Odds - Avalanche - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2NkktejRlWEhCeW5SdXJzSERwUXFUUXN3OVZFc2JscFRrckNDcW5SaG12NHFnQkdqYkRuOEpQblhsbms2LUxzSDlZVXdWMkZPajdzYUVCZS0wbC01b1NaeE1RXzdJV2NEWnFxeGxJTnJUR3VjRlpMUQ?oc=5",
-   "summary": "Avalanche price on 28 Dec at 12:30 am ET Prediction & Odds - Avalanche OG Prediction Markets",
-   "published": 1798458215,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798522300,
-   "id": "5ac8244589340f97",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 19
   },
   "f12edf5e489f46b3": {
    "title": "Upbit Announces Listings for Three Altcoins: ICNT, FRAX and MAGMA - Kriptofoni",
@@ -51797,7 +51518,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "7b371a3ecd32dbb1": {
    "title": "21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures - unchainedcrypto.com",
@@ -53625,7 +53346,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "84d57db1760c5db4": {
    "title": "Study: Tether Rarely Froze TRON USDT Recipients More Than a Day After Their Senders",
@@ -53886,6 +53607,236 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "6d854a715a1adadb": {
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+   "published": 1798631063,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798631472,
+   "id": "6d854a715a1adadb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "95d7c0dba1f595aa": {
+   "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+   "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+   "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
+   "published": 1798631220,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798631472,
+   "id": "95d7c0dba1f595aa",
+   "score": 0.635,
+   "words": [
+    "dovish",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7fa201f82f7acdd9": {
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVURnMklWTmVhWFYyOHBISVpZazlfOERzdHRsaHpIWUJnUzZvWXNmQTc5U0V2LVJ5M2lsT0RwWERNR08wSlpnelBISXNYMFNuczNTWk42ZlNkb1pCel9fVm5aMm5saWk4Wkg2M2xoN0N5b3VGclRYdXNySUowQS1Udzl4eVA1LTIteXM1OEdFYUNFUHR0R2ExTjU5U1NON01CeGt4ZEw4azR0QldNWUNKRlJCTTVDMkFsa2l4LXd0M2hJUms?oc=5",
+   "summary": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto TradingView",
+   "published": 1798631063,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798631472,
+   "id": "7fa201f82f7acdd9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c32c0ec8e47b11ab": {
+   "title": "Brazilian crypto exchange hack exposes the limits of proof of reserves - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFdLSmtBWXUxcEEyUUc3Zm1JMHdsakthQUZKaXRaRDA0NVh2cUR6Y29ta1lIeFF4cGJiVkxFNXVPM052LVRCZkhGVVc1eE9JdnA4UDVnM3RmQmJoQ3ZwZlBPNjc2UmVfRzFjZXVYZXFEYjlQR3Jma3dScE1MbHVlU1VKSGlYTXVIZ29RLWdyRUtPaURQam1FbDNEQQ?oc=5",
+   "summary": "Brazilian crypto exchange hack exposes the limits of proof of reserves CryptoSlate",
+   "published": 1798630263,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798631472,
+   "id": "c32c0ec8e47b11ab",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "b456f8dc6bcfb188": {
+   "title": "Ethereum Price Prediction as January 7 Upgrade Targets Future AI Threats - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcXRka0JnOXVmQ1dBQ0IyajhpUGdraE4xRGNZNEF4RmpPWTVMQXVITXFqdENhNnpWcllXcXltQUJLZVF4YlZtTmZvdXhRWTJzRU9ySFJZOXg1djRHUzFYeEk0X2hMNS1tWVRZVU9EMm9QbHZmT1QzMTR3VFRrNVJ1R25CZXZnZjdkeE1BOXBndEVES0RKZC0xX2F1cEdYVXZINUJCZQ?oc=5",
+   "summary": "Ethereum Price Prediction as January 7 Upgrade Targets Future AI Threats CoinGape",
+   "published": 1798624867,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798631472,
+   "id": "b456f8dc6bcfb188",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f8356adaa2188677": {
+   "title": "Coinbase puts Christmas Day exploit loss at $87.5M, blames Solana deposit bug - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81MEU4YnlYeW9qc3BrNXJ4MjJhVUVtbmpOTXgtTnVjSFg3dXpRQUNSMkN6aTdWRXRJa2Mwblg1VXExLXdjem0xRGl2YzIwSTE2OWhsbnVOZkUwbDFXUmc3NHVwOTRGWU9NQzRrQXNFdDNPQWxmcnF0dHZJZU1Gdw?oc=5",
+   "summary": "Coinbase puts Christmas Day exploit loss at $87.5M, blames Solana deposit bug Cryptopolitan",
+   "published": 1798631121,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798631472,
+   "id": "f8356adaa2188677",
+   "score": -0.981,
+   "words": [
+    "exploit",
+    "loss"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "19cce0563112e746": {
+   "title": "205% XRP Ledger Surge: Payments Volume Spikes Toward 600 Million - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbk02aHZCNjhXM0dvTGJ0TWxCUXJzVG91VWVFNHFVLVRRN3J4VTFZZG01RVkxbk9EM2c0RXFfMlpDdDRYRnFzWWxWQnF1dXBDMm94eEMySk5UTEhzbEVzWnNneFlQaGRsS2NINmNfVnRlQlhBNzF2dzdfQXUtQ2RyR2ZneDk2Y0cxekFZNkp6bjBrSjZtZ2NDa3FOT2x3SFpZMzBHSWxnb0tyR3J1Z1czRjd6MV9PTFN0SkNHWA?oc=5",
+   "summary": "205% XRP Ledger Surge: Payments Volume Spikes Toward 600 Million TradingView",
+   "published": 1798626900,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798631472,
+   "id": "19cce0563112e746",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "20f9f4617cc0c82f": {
+   "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiWkF0RnYtZTUyd3BIVU9LRExrdWM3QWNZUFBkYnJhM2YwVkYwZUNPRUlJWTFTMl9lZndLamxGNGlpR2FLQnNXSHhQUVY3V2ZQUlFQcHpYVWIxaXQxN244?oc=5",
+   "summary": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) Bybit",
+   "published": 1798626900,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798631472,
+   "id": "20f9f4617cc0c82f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "489e40c880335d7e": {
+   "title": "Brazil Crypto Transfer Hold: Will Your Money Wait From Jan 1? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSm9Bb3pIcE1lWjZybWFNZHUzbTU0RVJ5OXBuSms1dXVwZjRnZzMwXzNnY0p4b0NIcTUtWUpZMDczRnBPbzdsSFpubHd6QlA2VDVveFROaGQ1LVNlbWxha2h0cFdSemRTWkJ4WndpWDZzM0FpakxHbERZV3NnUU9YU0lfMEMxSDA?oc=5",
+   "summary": "Brazil Crypto Transfer Hold: Will Your Money Wait From Jan 1? CoinGabbar",
+   "published": 1798630800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798631472,
+   "id": "489e40c880335d7e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9f2d852c5b2f63d1": {
+   "title": "NIGHT Price Prediction: Big Announcement, $0.04687 in Focus - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05TGtXT3FBYnNZbmlYQzJKZXZUM1ByOWlXZjM1RjZVbkhlX28zZ3Y3STdMRGp4Nmg3eFE2VmlnLWw5M2dTdFRTUlNRbGpDZkdIVGxBWlJyNVpaZ3RnS1BVVnNHT2VUNnNlZmcyU1gwQzAyaW8?oc=5",
+   "summary": "NIGHT Price Prediction: Big Announcement, $0.04687 in Focus CoinGabbar",
+   "published": 1798630500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798631472,
+   "id": "9f2d852c5b2f63d1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b9c5f13068ed6015": {
+   "title": "Should You Buy Nvidia Stock Before Jan. 5? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNERzak9DazhtbGNiQlE3WkQxN3FTU0pyQVVBOUR4YlR5TXJDaU0yejJpLVBTU3kxSkh0RVF2NlZQV0M4SEI3SUNQMExFVml5YXJYVkVST1pTWkRVcUIyUFJSbjdXLUN6dC1za1BGSUUxOXNndHBTWWVDTThzNll2bllLMDdqVUpFaVBnQmF1VXlMa2RVZGtFRXdyZUhDc2pzNHNnUmd6VmFUVmtfTkJRSEN6VTNvSzZJQ0Z0RmxmU3ctUVk?oc=5",
+   "summary": "Should You Buy Nvidia Stock Before Jan. 5? The Globe and Mail",
+   "published": 1798622554,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798631472,
+   "id": "b9c5f13068ed6015",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4618a626de910e5e": {
+   "title": "Nasdaq futures attempt rebound: 5 things to know before Wall Street opens - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0ZEcmJoM2RNVlB1amZGeFp4SnRqQ1FPQjNUTWVLOTRmell6QkdYMlpFbFlxSGZpZ3JhQlFjQ2VwRXhCU2RpNS1ZT2c1aGJoSlY0YTZnY19VNjBmdEZ6ZnFRT2JOMUdxQzcwRU0yTU4zOFdGRUtpOVJRU0xkcThkc2pkRnNHUjdXZ1Z6ZFYxQm9vVF8zSGN0NVQwVUNtdWk2d043Z0hLX184ellSejZ3OQ?oc=5",
+   "summary": "Nasdaq futures attempt rebound: 5 things to know before Wall Street opens Invezz",
+   "published": 1798630886,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798631472,
+   "id": "4618a626de910e5e",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
