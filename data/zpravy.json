@@ -1,28 +1,5 @@
 {
  "articles": {
-  "c3745b3a993c96f7": {
-   "title": "Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdown, XRP Ledger Foundation Announces Major Quantum Upgrade - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sSTNLUmkySWZqdFlkNjh3d09UV0xkbGhHMzdLM1M1MjU0TGhyRmRnU3JpRnlZUmhOZnRjTEVPalVSdVJpenhmekljZ0d4MENsN3UzSmZRckhUZU0?oc=5",
-   "summary": "Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdown, XRP Ledger Foundation Announces Major Quantum Upgrade Cryptonews.net",
-   "published": 1798415946,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798416097,
-   "id": "c3745b3a993c96f7",
-   "score": -0.635,
-   "words": [
-    "crackdown",
-    "upgrade"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f2f46d92200233ce": {
    "title": "Ethereum price on 27 Dec at 2:05 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjUFYzQlhSa3NKdElkMzhndGFSb3hTNjdLdnlWb0p0cm45NlZqSVVfOVNxVEN0TU9feVQycVV3X2lQUU02RTFMd0Z3aElXWlFjV1hESXNKNVg1VEVlczZEMk41TEZZY0pzTG11RFVMRjRCS1pnTGc?oc=5",
@@ -60,25 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 38
-  },
-  "49961b7a50774cf5": {
-   "title": "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGlDQkFwZllQblVIMHJIUU80dllhSE9fTGxKVndYaG4tNDFvOTY2S2M0X3p0ZWxKRWFpSlFWUDBudnVNZmxvM3VJb3NrMkxOOHJhSTdzczNEcDItMGJxNVViaVVJbG1CbTR5cGVYRlA3ZllIdU01dFdIMWl3ZnRQOUFmNnVJcE1DUi0zZW56a1didDNWZElJ?oc=5",
-   "summary": "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ Newsweek",
-   "published": 1798416060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798416464,
-   "id": "49961b7a50774cf5",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "a84f35ba83c4feea": {
    "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
@@ -3541,25 +3499,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "18fdf23f6f904db7": {
-   "title": "Ethereum STRATO (STRATO) Price Prediction | Forecast for 2026, 2027, 2028, 2030 & Beyond - MEXC",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CdUlWZm42eWlNWVo0clpPUUVmSEtGX3lEWUlkM0R1VHdKTnc5Z19DSC1KcE00LVRCUUFxU3M0WFJROUc4c2tJVHdJN24yV3F5azVIMUg2VVVVYmRZNVl4eGVGaw?oc=5",
-   "summary": "Ethereum STRATO (STRATO) Price Prediction | Forecast for 2026, 2027, 2028, 2030 & Beyond MEXC",
-   "published": 1798416000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798435887,
-   "id": "18fdf23f6f904db7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1de16c4aa3542b37": {
    "title": "Solana (SOL) Price Today | Quotes & News - Moomoo",
@@ -16610,25 +16549,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "c356d26a5456aec3": {
-   "title": "Convert 0.001 BNB (Binance Coin) to IDR (Indonesian Rupiah) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUX00wMFhvTUUwOU9SQU1iM19QOFJhTjVwb3ljWmtPdkZ1YUhDYlpjOW55Zk4tbTBfZ09KX2l3U3gyTGJpLTlBNHFMWUNkYnBwSmxfVjJEZHJLQWlrcUNn?oc=5",
-   "summary": "Convert 0.001 BNB (Binance Coin) to IDR (Indonesian Rupiah) Bybit",
-   "published": 1798416000,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798469471,
-   "id": "c356d26a5456aec3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "07325b074e27172f": {
    "title": "Cardano’s Year-End Pause Meets a $0.24 ADA Goal - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52SUR0cVF3VmRpTmpObFExTTE5Z29FTFdETjBOTG50YVoyRW5qNlNVNFNqSGwzTnpjMlpzcl90b3RZLU5zWDdxUmVLa2xweV9aNkduejFGMEYyRTBQeHEwcFBlbmQ4WXZqZUZSOGlYck04TUdzcThV?oc=5",
@@ -16970,25 +16890,6 @@
     "BTC",
     "ETH",
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b04ed7618dc86fbe": {
-   "title": "Convert 0.01 LTC (Litecoin) to PKR (Pakistani Rupee) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11QngtQmRYdEFETGQtVXhldXZkZzFERUJLTFBwMmNBZmM0VG1wWHBkNzBEWTRJdGpaWnNDa2ZldzdmUHhnZFg2TndFbEg1UklvMXBveHVod2NTZWptVmc?oc=5",
-   "summary": "Convert 0.01 LTC (Litecoin) to PKR (Pakistani Rupee) Bybit",
-   "published": 1798416000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798470098,
-   "id": "b04ed7618dc86fbe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
    ],
    "macro": false,
    "crypto": true,
@@ -17645,25 +17546,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 40
-  },
-  "b034c1044c83a678": {
-   "title": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuOXkzUHJzOGZoa0NmN3REZlZEalF3Sm9EcmFlX0FqYXVRSkdHd3dLYVRwTy00dHRXRVdKOVhSVHQyRlR3OWtXOU9peWdleWg1ZU1DSFZwQzU1RUU?oc=5",
-   "summary": "Convert 1 INR (Indian Rupee) to DOGE (Dogecoin) Bybit",
-   "published": 1798416000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798471265,
-   "id": "b034c1044c83a678",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6eeae3c36acebece": {
    "title": "These 2 ETFs Offer Very Different Ways to Play Nvidia in 2027 - 24/7 Wall St.",
@@ -18630,25 +18512,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "233df7b8c01ffe91": {
-   "title": "Convert 1 USD (United States Dollar) to ADA (Cardano) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAySzZjNWxHcGxGZjRneTBkb3hRaUdPR0NBekZoT09naldtSmxENm9BX1ItZ0hPWGtDN1JVR245VVByTXhyMi0yX1NWVU5JbTI3MTBMcHk0eEdQQQ?oc=5",
-   "summary": "Convert 1 USD (United States Dollar) to ADA (Cardano) Bybit",
-   "published": 1798416000,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798473705,
-   "id": "233df7b8c01ffe91",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "bb9aa1db018d3ee3": {
    "title": "Litecoin price Today at 12:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QX2NWU1g1QzdWZTI0Sll0cFI1R0tEdGQtSGR0Sjdpa0k5RDdOa2ZDLUc4dVBiVUthNUNCREFjVzlZUUczcWw5QVNIMWJOOWZ0N0NjdDcyYTFlenU3WmdPTFpmU0MzejN6emtNWFZxNDVsSnBFU3Q4?oc=5",
@@ -19406,25 +19269,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "112a30ab579a818a": {
-   "title": "Convert 5 LTC (Litecoin) to TWD (New Taiwan Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XdERJQjFPcDQwcHp0M1IyZEUxRWo1aUtwdUVyR1hIbW13UXc1eHNSa1pKWldzeFZQbGxLVXlEWDVDNmR5MnFzMnA2SXptci1nM0FVcHF6ek9idw?oc=5",
-   "summary": "Convert 5 LTC (Litecoin) to TWD (New Taiwan Dollar) Bybit",
-   "published": 1798416000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798475504,
-   "id": "112a30ab579a818a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "698d53ede8175b30": {
    "title": "Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaDRjOU1rZFYxRjJJQlhXMkg5c1BwNm5pM3QzQ3Z1d3pwb0JhOXptZVFudUllRk5lQVJSOFFLUTI3eG5wSjktdXFPTkFPNE43QlZ5N3FZTFktQm0yZ0k4LVVEWG9leWp1emkzNXZidTJxZXluZkJhWFgyTGpOc2c1Q2p5OER4Y05jXzlBckd2bF9MNmJSei1vWEZZNkt0R3VOeU1xUHVPaWozcEs5SGRudXVoV0tjZ3VFSFZmcERVT0U?oc=5",
@@ -19820,23 +19664,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b5cc21f5eb71dfd5": {
-   "title": "Democrats Flag Five Loopholes in CLARITY Act as Trump’s $1.4 Billion Crypto Income Fuels Senate Standoff - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92WDNmb2drb3NPbXRYTk9MTFFtNFZyY3hrZDBXa2pBYzdlR0dvMnZVTzF6UDRTczNvZUtjRlhmQ29Rd1R4ZHBBR19sQzNRTFpEUFhMUGhKbGgzdi1xRkIyUVlHZDZJVzlhSVdOVlZQS3l3OTNwcXc?oc=5",
-   "summary": "Democrats Flag Five Loopholes in CLARITY Act as Trump’s $1.4 Billion Crypto Income Fuels Senate Standoff BigGo Finance",
-   "published": 1798415724,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798476075,
-   "id": "b5cc21f5eb71dfd5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8dd0f4db04477ab3": {
    "title": "Global Stablecoin Supply Falls 8% This Year as Financial Institutions Step Up Expansion - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NV0M5bWxZZVFSc2pjM3dpUHNTSHBFMTR1eTlvVTBlWHhKcm82YWtuNk52cnp2Y3BvM2piS3BxVDd3aG9TU29XU1hWdkw4OFZpSHQ4Rw?oc=5",
@@ -20207,25 +20034,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "1ea81f3f444c1821": {
-   "title": "Convert 1 SAR (Saudi Riyal) to LTC (Litecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Md2lDX3l0dFZjU1h3dG55TmpubVFsUnBxZ3VFMUpXT2N3azJEUkdqQ014QmZlSGtCZTktazJ3eXQ5aTgxdDE3U1pJd0lSQjU2V3pQYVYtWXJ6QQ?oc=5",
-   "summary": "Convert 1 SAR (Saudi Riyal) to LTC (Litecoin) Bybit",
-   "published": 1798416000,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798476670,
-   "id": "1ea81f3f444c1821",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9acafdd757bd30e7": {
    "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
@@ -23089,25 +22897,6 @@
    "big": false,
    "cluster_size": 28
   },
-  "7889a682b91c5364": {
-   "title": "Convert 100 DOGE (Dogecoin) to ZAR (South African Rand) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUTGxEa3BTcFdYUzJPMWhkS0FwQlFZamNpN3N5bzlyMlk5QkRQY0NOWGFoUUdJeEJuN29DQmZuVUJiRDVOTWlpQjBLZHBNZFdqcmRjYlcxbHZtNVI5a0E?oc=5",
-   "summary": "Convert 100 DOGE (Dogecoin) to ZAR (South African Rand) Bybit",
-   "published": 1798416000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798485073,
-   "id": "7889a682b91c5364",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "50fefa536eaabb8c": {
    "title": "Ethena Pay Records Remarkable 112% Monthly Growth on Avalanche - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFVWx0QzQ5bmNnMXhBYzB6eTE1RGdCYmk1Rmp1cXJNUFpCMjAtUWZydGZNazFNSlVIYWdmY1NQQlVfZW9MQlRhVmo1VE1VRzY5emVCU3Zqb09TWHhnM1JxYWQ5LVRhd2pnUmlVMUEzQQ?oc=5",
@@ -25713,25 +25502,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c083d6f203e5485a": {
-   "title": "Convert 10000 USD (United States Dollar) to DOGE (Dogecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1UE5jZ2hKOUx6UDZtenY5dnk1SXpyME9ubWxoUEFNS18wRnB5Z0NacUI1YjZnSF9UbHp1a1BQQ1pva09BcmE0d0FZVEo2MHlCSTJLR3g4YnRlSVVyZWVUMg?oc=5",
-   "summary": "Convert 10000 USD (United States Dollar) to DOGE (Dogecoin) Bybit",
-   "published": 1798416000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798493481,
-   "id": "c083d6f203e5485a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "04d782002ff7aa8d": {
    "title": "Hara (HART) Schedules New Token Burn as Supply Reduction Approaches - Kriptofoni",
@@ -29907,7 +29677,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "3a4495f17c0ed08a": {
    "title": "Cardano price on 27 Dec at 8:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -30114,7 +29884,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "6dd3449b40c0f35b": {
    "title": "Dear Nvidia Stock Fans, Mark Your Calendars for January 1 - Yahoo Finance",
@@ -31799,7 +31569,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "3045612b7684f473": {
    "title": "Azerbaijan Crypto Law Bans Bitcoin (BTC) Payments After Final Vote - Cryptonews.net",
@@ -32804,7 +32574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "6a2297aad858a6b4": {
    "title": "Putin Signs Russia Crypto Mining Law With Up to 5 Years in Prison - CoinGabbar",
@@ -34037,7 +33807,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "510be52206f98d6e": {
    "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -34056,7 +33826,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "1b4c324538217578": {
    "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027 - The Motley Fool",
@@ -35196,7 +34966,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "65b3d05b037bcf5c": {
    "title": "Dogecoin Faces First 3-Year December Losing Streak Since 2013: What’s Behind the Decline? - Analytics Insight",
@@ -35291,7 +35061,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "b5d8daf821d2a145": {
    "title": "Coinbase Attack Investigation Reveals Hacker Also Probed Kraken and KuCoin - Kriptofoni",
@@ -42532,7 +42302,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "11fcc4fba74ee780": {
    "title": "How to Check the Live AVAX Price Chart and Buy AVAX Safely - OneBullEx",
@@ -43553,16 +43323,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cc2b838fb4e7cddf": {
-   "title": "2026 with you: a thank-you from Kraken VIP",
-   "link": "https://blog.kraken.com/kraken-vip/2026-year-in-review",
-   "summary": "From F1 in Austin to a cigar lounge in Bangkok, here’s your 2026 with us at Kraken VIP, and a first look at what’s next.",
-   "published": 1798416000,
-   "source": "Kraken blog",
-   "kind": "burza",
-   "first_seen": 1798555876,
-   "id": "cc2b838fb4e7cddf"
-  },
   "ec110078bafa088b": {
    "title": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
    "link": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories",
@@ -43833,7 +43593,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "4aaa35613587915b": {
    "title": "Convert 50 USD (United States Dollar) to LTC (Litecoin) - Bybit",
@@ -44209,7 +43969,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "9429dd6ac80e13c7": {
    "title": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story - TradingView",
@@ -46029,7 +45789,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "039b644916a8e6fd": {
    "title": "Fed Rate Hikes in 2027: What They Could Mean for Crypto and Bitcoin - CoinGabbar",
@@ -46261,7 +46021,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a642a70c9a8b6eda": {
    "title": "Bitcoin Bounces, but Benjamin Cowen Still Sees $30,000s as a Risk - TradingView",
@@ -46608,7 +46368,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "52b649f56dbbd43e": {
    "title": "How a $647 Christmas Profit on 10,000 XRP Turned Into a Loss - TradingView",
@@ -46720,7 +46480,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "8f325d85ccbe5500": {
    "title": "India's Lawmakers Say the Country Isn't Ready to Fully Regulate Crypto - Startup Fortune",
@@ -48478,7 +48238,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "286c15856aa6704f": {
    "title": "Lite Strategy faces Nasdaq minimum price deadline - grafa.com",
@@ -48769,7 +48529,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "1298aa988f68cea4": {
    "title": "Cardano price on 29 Dec at 12:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -48807,7 +48567,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "0ccea9439b760b73": {
    "title": "India not ready to regulate cryptocurrencies, lawmakers’ panel says - 104.1 WIKY",
@@ -49414,7 +49174,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f32a5e026ec77e45": {
    "title": "What Is Global Trust Fund System (GTFS)? Is It a Stock, Fund, or Crypto Asset? - OneBullEx",
@@ -50670,7 +50430,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4049674845e98627": {
    "title": "Bitcoin ETFs Are Losing Their Edge: How 5% Treasury Yields Are Changing the Investment Equation - TradingView",
@@ -51476,7 +51236,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "117ded9b96694791": {
    "title": "Bitcoin Price Prediction: Rally Hits Exhaustion Phase as BTC Rejects Move Above $50K - FXEmpire",
@@ -52792,7 +52552,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0129a277d33d234c": {
    "title": "What Is Behind the 89% Odds of a Fed Rate Increase in January? - kalkine.ca",
@@ -53293,7 +53053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "82e8f9ba091089db": {
    "title": "Cardano price on 29 Dec at 10:45 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -54411,7 +54171,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "fcceb46e18353122": {
    "title": "Nvidia Stock May Have Bottomed, But I’m Still Not Buying It Here - Barchart.com",
@@ -56369,7 +56129,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "aed9ae3b89edd306": {
    "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC7 Los Angeles",
@@ -56522,7 +56282,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 20
+   "cluster_size": 21
   },
   "bd0c762bc2a04940": {
    "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027 - Yahoo Finance",
@@ -56557,6 +56317,144 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "0d695371f28fe08d": {
+   "title": "Save shuts down after five years of Solana lending - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQWJLQ2FQZ1NJeGRaejBIQTIyQ3VHcmVsY2N6N1N0Nk5JZnlpOHY1QlFFSFNtTHI3M01CTWs3b3NkUUdPSnR6SzBDWGxJVHFPYl9DWFdKcjNQU213a2lhWk9aM1NWazhvN0hGTGZEd3BUd1VlV3Z0V0RIWnhEN3RoZUszMk5tcVE?oc=5",
+   "summary": "Save shuts down after five years of Solana lending grafa.com",
+   "published": 1798588297,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798588913,
+   "id": "0d695371f28fe08d",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5090e69327e28536": {
+   "title": "ChatGPT Examines Which Crypto Could Outperform Bitcoin Over the Next 5 Years - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGI3YU9lVU93NWJLaXV5eVAzamo1LU1NX3piRUdNSEpwZmQtTldCcjN0TEZPdm1aV2dlSEhPQV96ejNaOXU5YWlVUWFfbW9HNTJiQ1loWE94ME5tcHZITzU3eXNlMDJ6Vmd1a25lMjVZaGhqOVBUZWdQc19aUHhrS1pxZWgyME5SM1RZNWk1QQ?oc=5",
+   "summary": "ChatGPT Examines Which Crypto Could Outperform Bitcoin Over the Next 5 Years AOL.co.uk",
+   "published": 1798561177,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798588913,
+   "id": "5090e69327e28536",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "315a9b1a651a2f79": {
+   "title": "Solana had the largest long-account share in a ... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOczBxd1MwTHZDb2l1TXlEWlp1Q0lYU3NObk1kWHlRT1gzeGl0N25sUzFOZUNEMU1hbEhHSGtYa0xXX09TRlotV013M1JsWXhhVGxhcGJteXpRbDIxVDlYM2V5cEVuRDdyVXMwT3ZqaW5CeXhkSDhxdnhKczIwU2R3dXJTcTFSUQ?oc=5",
+   "summary": "Solana had the largest long-account share in a ... Pluang",
+   "published": 1798588255,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798588913,
+   "id": "315a9b1a651a2f79",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ded1df92ada5d458": {
+   "title": "Ripple Patented Technology to Conceal Intermediary Banks as Early as 2018 - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmI5WWQ0R09ZUll1bVJSV3NJMC1UbzJ0Vkt4VlR1YUl4MVdGMzFHbWZKQ3lab3J4ZzQ2Q0N3X0xzRGdwSnRocnNONHoydEZ2LXVxaUtCbllxUGdIN1VBMEdlTWROT0QxSjVVanNkQVhQbkx3QWxneUN2dHM4WGltWVJuM2dEN0p1MUdlaHJxZUtMcWU4REhSOHdQWS1XUGN0RDlV?oc=5",
+   "summary": "Ripple Patented Technology to Conceal Intermediary Banks as Early as 2018 Coinpaper",
+   "published": 1798588548,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798588913,
+   "id": "ded1df92ada5d458",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dcdfdb21035d057f": {
+   "title": "Cryptocurrency Exchange CEX.IO Halts Withdrawals After Detecting Unusual Activity! - Bitcoin Sistemi",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2czUFlOaXJFTFZDdVFjSUVRT2ZLTHNyT2dmQzJZRFk1UDB4bXhOUjZCY1llRVpNSEt2WFR2b0lqNEFhWUd3Ym5XZ1pLS2dzU3NUV3ZQT25pVzF1cmlvdmxxQndMOW41MlpRWGJMbGhZcUhOY3BPZEI0MXNXdjNNZ1pXTGJVV0R1OWF2LWtFUTJqM2FiVnNNU3ROeUN2RzhaU1NGWGNReWc1OFgxNmlfWXFB?oc=5",
+   "summary": "Cryptocurrency Exchange CEX.IO Halts Withdrawals After Detecting Unusual Activity! Bitcoin Sistemi",
+   "published": 1798573268,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798588913,
+   "id": "dcdfdb21035d057f",
+   "score": -0.782,
+   "words": [
+    "halts"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "feb0cd7e13bf66c0": {
+   "title": "Dogecoin price on 29 Dec at 5:45 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyRlNjVU5ZWE5selZUdVZmVW1FY3ZzZmJhSWpyTEdMdjJ5c1h2bTQ1aXByOThnSmN1NkVGV3pfSHJveXpadE1hU3l0cHVWeFlJM0R1UUgwQmRPd0Z4R0J1Qjh3Vk9la29wN2tqSkNLcDZCQWVPSnc?oc=5",
+   "summary": "Dogecoin price on 29 Dec at 5:45 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1798584300,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798588913,
+   "id": "feb0cd7e13bf66c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 21
+  },
+  "aef8e5d3a3d9e35e": {
+   "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZNWVWZlN0YnVSSS1Tdk04X05pVzhfcTFGSVVHQ0JyYi1mTXhtSHJpeUw5bkxIMTZFS0pxcGpRUXRhQmluNEJFajBqSmVoOVhBQkxFNkpSNVdRMHpEZGxBSWl6RFdqeFdQaXZKaGt3VjczTi1CdU9aeQ?oc=5",
+   "summary": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge Yahoo Finance Australia",
+   "published": 1798585620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798588913,
+   "id": "aef8e5d3a3d9e35e",
+   "score": -0.537,
+   "words": [
+    "plunge",
+    "rebounds"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
