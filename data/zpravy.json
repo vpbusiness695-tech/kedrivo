@@ -1,80 +1,5 @@
 {
  "articles": {
-  "7fd72a62fbbffb49": {
-   "title": "24 Hour Crypto Recap: Here’s What Happened in the Market - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOal9rM3czYVd0Q19fLTY0cHd4UkdRMll3M1dUU2pxMDVPTWpLTjdSYjFCZVE2UEU2QUdrXzF5THFXcmwxNGJ3SXF6allTYVhNMWlyV1JJNHdsWVFaNWJ4Q19LWlYxTmdPSXAxM2dKY3lEeW14S2hJVXFQU2RvSE9HSEp1bkVlSmxhVUZZ?oc=5",
-   "summary": "24 Hour Crypto Recap: Here’s What Happened in the Market Coin Edition",
-   "published": 1798433674,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798434110,
-   "id": "7fd72a62fbbffb49",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7d7b75e13d4f9541": {
-   "title": "Trump Calls the Fed America's Most Dangerous Enemy as More Hikes Loom - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0NqbnJjVFFmZ2xsa1dzWUxvUlU4VjRlYkp0enJKZlpRYmpwNmZOcVFfX3d0dlBaak1SUm4ySDZVRHk1NlRwYTBfTGdKOHVSb1cwUFo1dTdvbExFb01ESFlaVlVHVHFFMWV2bnlOMjBVS0Iwbm5jYUY1TzctOGc5UU84cHQ0ektuRERQM29EX1c4TVNIZUJvR2RhdV8?oc=5",
-   "summary": "Trump Calls the Fed America's Most Dangerous Enemy as More Hikes Loom Startup Fortune",
-   "published": 1798433699,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798434110,
-   "id": "7d7b75e13d4f9541",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "36629eb3cd627104": {
-   "title": "Gold prices drop over 1% as Fed rate-hike bets and dollar weigh - https://www.businesstimes-bd.com/",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14SUNMNDBuUzg2anhZSE45U0ZLVTFpamZfVlJEWmRIaVU0b2VROW5TbkJwclVyanJlLUE5VW5SdlotTEdXZUtneEM5RTNIYllwV0FYclpJYkZsWUdpOEIteVFrMTV2dWdRR2s1UjBzYw?oc=5",
-   "summary": "Gold prices drop over 1% as Fed rate-hike bets and dollar weigh https://www.businesstimes-bd.com/",
-   "published": 1798433814,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798434110,
-   "id": "36629eb3cd627104",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "51c6e1bcf651ddee": {
-   "title": "Gold Prices Rise As Dollar Rally Stalls, Fed Rate Hike Outlook Limits Gains By Kedia Advisory - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFBvSEx4QnVfcm9xclV5SUJfbldqWndTWk5UcURyV3hPMTZUTW5VUGw0OUZMY3hBdXlDYnNxMXJHN0NFTXQ3ZlVULUQzc0p0WThtUUFUMjZHVTlaeEJOOXJvRVhDb1ExOXdFSUdaZ3lJNjNtYUtMTU0zMGQ3YV9GcDE1N3FDSnNUZEgxdTEtS1Vkb1BLMW91M2tIWndueHVqNW9WbklTTGlJbEhLUXBMZDJ1Q09QWHhuZGdqWHBhYWFoNm5zU3BuZw?oc=5",
-   "summary": "Gold Prices Rise As Dollar Rally Stalls, Fed Rate Hike Outlook Limits Gains By Kedia Advisory Investing.com India",
-   "published": 1798433822,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798434110,
-   "id": "51c6e1bcf651ddee",
-   "score": 0.716,
-   "words": [
-    "gains",
-    "rally",
-    "rate hike",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "31f2fa01e2be413a": {
    "title": "Bitcoin's Christmas Surge Fizzles as Price Slides to $48.5K, Slipping Below Key Cost Basis - finance.biggo.com",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nSks0R184NVhRbFVMakJJODNEck83ZU9GTkxTUDVQMWVPRjB4Q0ZkLVVtRGdxYWhqSV9OZ3NZcE1aYTk1X0EyVXVUbWlLM2pvUElSS2dwemZ4azZHRkdsSnZreHFnai1Ib2FsR1pFb1JoYk1hVEE?oc=5",
@@ -97,23 +22,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "2595174c65ff269b": {
-   "title": "Companies Rush to Quantum-Proof Crypto - The Daily Upside",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmpkckxlMEx2blA3QUVMdGdBcHZiMHVkQkl2TFIwSHF2MnNHOGlFcng4LTdGalB6TUhGV1c2VnVsX1c3cVpHM2xmVW5FMEhyOUctalNhWWhkWFh1aG5VSkxhY0dJN1FxLS1lajJOVFJyX0xyN1pTSnhBMGpzMVFlY3ZvNUR2eTFz?oc=5",
-   "summary": "Companies Rush to Quantum-Proof Crypto The Daily Upside",
-   "published": 1798434060,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798434668,
-   "id": "2595174c65ff269b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "41cb17921b3294f7": {
    "title": "Buy Dogecoin With a Credit Card: Paybis vs Coinbase in 2027 - The Good Men Project",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGxzR0g2MmRCWTFVeWtzQXdIZ0NuYzFaRUhVZWhZVDBNdE9qOWx6QzlxcmR6NXNaU2tWYnJibks2a1VuSDM1OG4zbDYyc2xrcGdKODF5eU8zenNPNUlzVTVWVTdhaEdpaThZNndkM2RYOG0xb3FCY3ZJM282ODVpZVVTVTdtdlp4UUxlOEtOTnhkbkVXNWQ5aDROZGk2UzRPMzUzbQ?oc=5",
@@ -130,23 +38,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a6b7aa3f8fd8614": {
-   "title": "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens - Firstpost",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRVFGSEFfSFdsd0hSQ0VkMFRxOXFQQ1pORFhpbnZaUlNxNHVyVzlJbFcwd1JZcVlmcGxRaUpycF95akJ5Nm0zcThHZFBlQlJnSEcxdXVmUWNEVnZDUjdxaV91Q0tCeG94enQxRVozd0VacThkd1dPN3VWelZZWk9TRWJ5cGtvVmZIUDZYd0hLbXZoeGgycHpjUzF1UlRTdHU1ZGJtb0trTHZRX3lURWw3QUhmR2VmSks0bDY1TzVnTmtXZEFMVVltbNIBzgFBVV95cUxNd1licThXOE5PVm1JUFA2d0RxQm5QR0wyeTRvOW5TSjYxTDNVTW1zR3dkblNiM01iaVV5Vmg3b0lmVXJ2aFdkR1NKelllZUlMbXU5OW5ScmZjXzZVYUVTWV9fVnY1ekF2VXdPQ3c3OGU1WDhfcjM3eGFJbUVZVDYyd0lyeUkyY045eWRyT081TWwxWm9OdmkyUlU2VGhLajJleXRFd2tDcWF1Ni1Fc2pFZVNGcTNWOVRsNU44eGNNdTY5Z2NjN2E2V2pabWFtUQ?oc=5",
-   "summary": "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens Firstpost",
-   "published": 1798433915,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798434668,
-   "id": "2a6b7aa3f8fd8614",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -691,28 +582,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c7a547c809d63a0d": {
-   "title": "Bitcoin Mining Difficulty Set for First Annual Decline Since 2009 as Profitability Sours, Hashrate Drops 20% - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0RFo3TzhLZzVDYVNGY0VtUmtYUUdPWWc2c2ZIM082WTU3Q2YyZUhVMmVlU0U5T0E1YkI3UTBTNnQ4c3RGd0d3aFJod3JiMzc1dHFzNGx4SE1SUloyZVhZNllCWks1d1I2Z0tsX3VITV9jMEZ6Nmc?oc=5",
-   "summary": "Bitcoin Mining Difficulty Set for First Annual Decline Since 2009 as Profitability Sours, Hashrate Drops 20% BigGo Finance",
-   "published": 1798433700,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798438271,
-   "id": "c7a547c809d63a0d",
-   "score": -0.809,
-   "words": [
-    "decline",
-    "drops"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "b58cd16835fa228f": {
    "title": "XRP price at Dec 28, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -2774,27 +2643,6 @@
    "big": false,
    "cluster_size": 29
   },
-  "60347105d8933c64": {
-   "title": "Whale buys back about 10,973 ETH for $18 million after selling 47,890 ETH - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxZ3pZc3lwQzJXNnFsZ1RRNVVUUUdnVWhyS09kVFFSUmttR3pnYTZiMmN0YllNWXBmTjRqMUNRdFhKbnhQSXQwQ0p5REpFUnRNUWFwSGd1MFNGU3pGRUNGQlVSb3F2NlFvNV83Q0tDNzh4dw?oc=5",
-   "summary": "Whale buys back about 10,973 ETH for $18 million after selling 47,890 ETH Crypto Briefing",
-   "published": 1798433926,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798445473,
-   "id": "60347105d8933c64",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d4272e99ad34646c": {
    "title": "RevShare says a Solana vault flaw enabled 599 a... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaElGQVRLNUhJODFEb3JJd3ZDZFFCblRyNmhHR241SUdPVUI1WDFIdjlNTW5kYWlHV2RUXzFFVXQ0d0paN0ZnZk82M3R6ajRHZGxYYVV3NnRuY2d1S1hqdGVZczA5RDFBQ0E0ZGY2M2RVUC1LZWw4eldDYlFjUXpOT05DVWNOQ1VPbGZWb1F2VQ?oc=5",
@@ -4016,23 +3864,6 @@
    "kind": "krypto",
    "first_seen": 1798449072,
    "id": "c56bb67b6c7cb389",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f06466c9525f6500": {
-   "title": "Turbos Finance Shutdown: Withdrawals Open Until February 26 - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUHBEaWZHT25PU1FPM2M4UFFLMC1xcXpaaXl3WV8tRXFIYWJLWk5XTTh1OEJnVWc0QldpWjI4dWFYLVZjUGFMMjFMVzlfY09tLTJIcTFBY3M3cDRPZ05tUkdiZlVNeEJVV2g0am9YdTdCczhJbVdKU3lzRUxDbVgzcE4zV1pSUQ?oc=5",
-   "summary": "Turbos Finance Shutdown: Withdrawals Open Until February 26 CoinGabbar",
-   "published": 1798434000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798449072,
-   "id": "f06466c9525f6500",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -9200,25 +9031,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "50bd87397acc6d2a": {
-   "title": "XRP Escrow Unlock on January 1: How Much Will Ripple Keep Out? - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5xeWpqLVdQaEpCbnlfOW1lRTY1VlBtSDhPZU81a3pVVTh4QktUYXgtUVFjNWROcTZSVkFz?oc=5",
-   "summary": "XRP Escrow Unlock on January 1: How Much Will Ripple Keep Out? Howl.Link",
-   "published": 1798433640,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798462268,
-   "id": "50bd87397acc6d2a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "d82bf3baaac7ca78": {
    "title": "Dogecoin Bulls Wanted 5 Cents. They Got $2.34 Million in Liquidations - NewsBTC",
@@ -32214,7 +32026,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "cb89f709c14b2412": {
    "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit - The Globe and Mail",
@@ -42474,7 +42286,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "90091d2494cbcdae": {
    "title": "Before the bell: Cuba strike fails to derail Bitcoin ETF inflows - Yahoo Finance",
@@ -52656,7 +52468,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "127d8128f1c17095": {
    "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - The Defiant",
@@ -53160,7 +52972,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "956a291ef164e5cb": {
    "title": "Kazakhstan Is Stockpiling Crypto Through Its Coal-Powered Bitcoin Miners - AOL.com",
@@ -53522,7 +53334,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ca6739d3526cf520": {
    "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors - GuruFocus",
@@ -55655,6 +55467,82 @@
    "score": -0.938,
    "words": [
     "losses",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "2a5f748f9394e8f4": {
+   "title": "Strategy’s 12% dividend stock lost investors 12% in just four weeks",
+   "link": "https://cryptoslate.com/strategys-12-dividend-stock-lost-investors-12-in-just-four-weeks/",
+   "summary": "STRC posted losses in 13 of 18 overlapping four-week periods ending Dec. 1 through 28, even after accounting for dividends. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798606254,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798606901,
+   "id": "2a5f748f9394e8f4",
+   "score": -0.173,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f1a6dbf79e7947fc": {
+   "title": "BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZXFneERIMUZoMWdBZlZuRVlWVWh5ZjlwQ2xHaHBYSmFCaUY3bjZTYUVheW5XNXh6UGdZRzJ6dlkyY01pWlBsSHA0aFRpcE92VnlvdzQ5MTBSMVFnNUF2RmZjTG5rZE9sMGNONnBOUVl3TGp5Q3p2c0RMdTZ2SEszczJEQ3Z5cl9kVWprbG5BdmRuNlgtdTNQajlScG1fajJHSFFnNERhUHNEU1pyQi1pU01BZmFXVVU4T1ZISkZn?oc=5",
+   "summary": "BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% CoinDesk",
+   "published": 1798606200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798606901,
+   "id": "f1a6dbf79e7947fc",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "15ddda810569ac11": {
+   "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkRuVTNEWU1VMGQxblBCcE5LblQ4eU9mVk02M0pPWkdLTDYzMGFYbGdkZEFKdy1RaE5YVFFsOWRmTGxfNTFaZGtHcnIwa0JrN3d6c1Q4OUNvRzJLVlpLTEt5elNaM18xOHZoOVdrM2pPLVVQRGNlalctdEN3ek1RenI4QTZ6OUVzTXBETEpaQlJtelNaUG1jTDMteUU?oc=5",
+   "summary": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia Yahoo Finance",
+   "published": 1798600080,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798606901,
+   "id": "15ddda810569ac11",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b894febb3b2cfcf": {
+   "title": "Fed minutes preview: three things to watch as markets bet on a January rate hike - Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZFd2QUxBRXpkbE96Wkh1RWotaWYwVHg4OWFHUXpGMmg2aGVtRHY0aEVtaWtGcTRqWUptck1iRVpCaU54ZjdpY0dBaGZIeTZ1MGRMdHlaQnRrc01nazZMZDNBTTRSRWRPenloXzNVNHM0WHFQZjB1LW1LMjhlVHBVbmZKcTVHQVJlM05zcGZpb9IBlAFBVV95cUxOWENsYjY5Mi03NkNoY3pxeFBBaTFkYUl3TnpJYk5mc3lWLTdTWGpIbTMxbmt6dE9RWUYzc0phRnhnYVN1ckFBLTV2N2pqbXR5WWplclU5V3BSaEhhUWdhUmd0LWxhSDdkcm5FeGRwejZndUZxVVhHT3hsSVBBUEdYX0lkNk1yamt5MFZiY2RGdnc3aksw?oc=5",
+   "summary": "Fed minutes preview: three things to watch as markets bet on a January rate hike Forex Factory",
+   "published": 1798596600,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798606901,
+   "id": "3b894febb3b2cfcf",
+   "score": -0.834,
+   "words": [
     "rate hike"
    ],
    "coins": [],
