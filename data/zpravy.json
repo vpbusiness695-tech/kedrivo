@@ -1,62 +1,5 @@
 {
  "articles": {
-  "f2af3c48c746ee0a": {
-   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-   "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
-   "published": 1798433419,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798434110,
-   "id": "f2af3c48c746ee0a",
-   "score": 0.716,
-   "words": [
-    "record high"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "c69f437abb952ff8": {
-   "title": "Bitcoin Has 40%-50% Chance of Already Bottoming, Variational's Justin Bram Says - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zVzdMalBrMFpRZndPVEtyZ0tUcThYbV8yeExYSjFaZFA0SGppR3hTckx1aU9tVlRBMHMxWjd4bTZ1ajZEbWRNQWJYUmdQc3NkSXVTYg?oc=5",
-   "summary": "Bitcoin Has 40%-50% Chance of Already Bottoming, Variational's Justin Bram Says bloomingbit",
-   "published": 1798433221,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798434110,
-   "id": "c69f437abb952ff8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f818ecdde2fc5b6": {
-   "title": "ASST Short Interest Nearly Doubled In December – Then The Bitcoin Stock Rallied 47% - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSS1mdFA1MDVBREFzNExVazR6X1FnS05IcDZDS0RaMm1VVmgtZDVNR3lEYWhhbGRtZHlPeDdqT1UtcUdueU1oR2ZtYS1kbmdOcE1heHllS2c4ZXdvQ1pXcnlTaXpIcGVDa21IOWhKcU5NR0ZsNUNQdVZfZk9JNjJNNTllZHRZUU1JdzhOYjExMlV1TFJzTW1vMXI0UHdPWUVZbXY4TVByZDljM0pnd0RNR1V1RWpOcGg3bWsxYURqOA?oc=5",
-   "summary": "ASST Short Interest Nearly Doubled In December – Then The Bitcoin Stock Rallied 47% Stocktwits",
-   "published": 1798433006,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798434110,
-   "id": "1f818ecdde2fc5b6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7fd72a62fbbffb49": {
    "title": "24 Hour Crypto Recap: Here’s What Happened in the Market - Coin Edition",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOal9rM3czYVd0Q19fLTY0cHd4UkdRMll3M1dUU2pxMDVPTWpLTjdSYjFCZVE2UEU2QUdrXzF5THFXcmwxNGJ3SXF6allTYVhNMWlyV1JJNHdsWVFaNWJ4Q19LWlYxTmdPSXAxM2dKY3lEeW14S2hJVXFQU2RvSE9HSEp1bkVlSmxhVUZZ?oc=5",
@@ -1803,25 +1746,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 39
-  },
-  "b6b53bdf8249e2a1": {
-   "title": "Warning Sign for the US Economy as Small Business Confidence Hits a Two-Year Low - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11ZE1ubUNIRDVub1p6R2Zqc013Uk16OWp3N0QxOGdSb2VKbmRmZWw5YUpnYkEweEZrRDh5cEpwMXg1ZGI5b3VOQ1phNHlQaUNIeENTQ013R1JPb0lBdGxCM0w4aktGUnNyRWxkQ0ROWnRWdUprUnJXcHdRZjNZUQ?oc=5",
-   "summary": "Warning Sign for the US Economy as Small Business Confidence Hits a Two-Year Low Kriptofoni",
-   "published": 1798433220,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798441876,
-   "id": "b6b53bdf8249e2a1",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a5f9773e54e4b1a3": {
    "title": "Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity - Coinfomania",
@@ -6676,25 +6600,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "e1d5efc8edb7b371": {
-   "title": "Casper HTX Delisting: Why Is the Network Asking to Pull CSPR? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeThSbXNoR3hJNXRTUTdld01SQ2E0ZnhraVVJNm5pREhxWEl3LVhyMnl0cTAybUpxbmp1d25SbkZkcjktRkotclpSQlhQcjhKUnFQUkJTV2JnVU80V3dmNXpoa0lKdEJuNlVYQ3cwckZGMnBabmh4R1lHNHIwZ3kxSg?oc=5",
-   "summary": "Casper HTX Delisting: Why Is the Network Asking to Pull CSPR? CoinGabbar",
-   "published": 1798433400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798456271,
-   "id": "e1d5efc8edb7b371",
-   "score": -0.874,
-   "words": [
-    "delisting"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "08eef7ba669c4284": {
    "title": "Chainlink Reserve Adds 580,463 LINK in Four December Deposits - TOKENPOST",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rbmhkRlBSRGZraFlDLURjYk5Yc2t4dUpTS0hBNFpKRjBVRFNtSTBUODNrRVJKdGVvampXTzlrM0RQdndVMDZ6NThUYlpTdmsyQVhOVm40a2Z0Zw?oc=5",
@@ -7185,25 +7090,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6eea9609bf59d535": {
-   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcDJVSE9oZ19uUXpjbDQ4N3BETFNfQXhDQWtyQ3ZMTklNeFlJZU1MWmRFNVQtbXJDRWdKcmZKdU1xVUxTR3ItQ2JpN01MdGgzWWZpOGU5ODNpeXZXaUZCSjF6VTBVRjdHUWFULVlrX2ZkRmVMQ3B1eVlDR0hlQ2kwVnpHVUhJQzFXWjdWcTB3dnJZUmROaXJDUnRsaTdFVG9qRWRWWkhmUk1WNXYxeDc4Tkk0dnNDN005ZUVacU04NnBNNFR5?oc=5",
-   "summary": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high TradingView",
-   "published": 1798433400,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798457489,
-   "id": "6eea9609bf59d535",
-   "score": 0.874,
-   "words": [
-    "record high"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "aec4a5af4ab007c6": {
    "title": "Bybit Secures Seychelles VASP Licence Among First Two - FinanceFeeds",
@@ -28367,7 +28253,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0ae9ae54aa9da96b": {
    "title": "Deutsche Börse Leaders Discuss Onchain Confidence at Link:NYC - Coinfomania",
@@ -36788,7 +36674,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "75216a7bd771d44c": {
    "title": "Alive News Faridabad - राजनीति, मनोरंजन, खेल और व्यापार की नई खबरें - alivenews.co.in",
@@ -37406,7 +37292,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "49ad56678cb11817": {
    "title": "Ripio CEO Says Device Intrusion Prompted Service Halt",
@@ -37820,7 +37706,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "773f038c0eb5a183": {
    "title": "Is AVAX the Same as Avalanche? Avalanche Network vs AVAX Token Explained - OneBullEx",
@@ -41544,7 +41430,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "07391c4384cf9997": {
    "title": "Dogecoin price Today at 12:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -43955,7 +43841,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "683f29ae755f7892": {
    "title": "Dogecoin price: Open Core proposal targets mutated block handling - AD HOC NEWS",
@@ -46075,7 +45961,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "9795b2cde1e41948": {
    "title": "Convert 100 JPY (Japanese Yen) to AVAX (Avalanche) - Bybit",
@@ -47827,7 +47713,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "cc38a5ddd9764420": {
    "title": "BNB Chain Targets January for Post-Quantum Signatures on Mainnet - CoinMarketCap",
@@ -48067,7 +47953,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "22b6d1457f8bae67": {
    "title": "Levi Cook News — Latest Crypto Updates - CryptoRank",
@@ -51831,7 +51717,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a414907fe9f4ffc6": {
    "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52037,7 +51923,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "38c68823a17d26fb": {
    "title": "Dogecoin price Today at 8:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -55628,6 +55514,153 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "f8b4168324cd1d79": {
+   "title": "🥛 Who owns Bitcoin now? 🔑 - Milk Road",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wNXAwdk1zUTE5aW1hRV9nTUJtQXlNVzRsdmw2U29VWXQwRy1vM3F1bjIyaVVJX2FQbGhQTzFGbk0yMlhVYk95NmFSZkdvWDRlbTJwcURoXzd3cVE?oc=5",
+   "summary": "🥛 Who owns Bitcoin now? 🔑 Milk Road",
+   "published": 1798577297,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798606269,
+   "id": "f8b4168324cd1d79",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e53957c185c060a": {
+   "title": "Solana Leverage Trading Protocol Lavarage Resumes V2 Trading After Hack, Plans to Gradually Expand Access - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNN2Vtd3NBMm1SenRGdi1vdzdJLXoyYXZvN0U2LTFFaGpNYW1BTDRqQ1E4cGFQSUpfN1hfbUdkLTRFMnJKcnJFT2dRQmJYU2xRN3QyMUQ1OUFDWHlSMnY0QmhGRmgyd1U3UWU3UlFjRG5INGRFU0JuMWYzNktubmdFUUZhUFc3SGQ3eHJfMFdDSG9RYTB6RjBVSmg0UGRlcDkzOHZ6U0doUkU0aGt1dDI0c2FwTDl0TzdkVmZHaURmUTh6M1dQaWtsc0czMmlRYk5KS0lBeGxIcXVwRExCVVE4OHpsMjVVaU9zZ1FZMng4Wjhlb0FY?oc=5",
+   "summary": "Solana Leverage Trading Protocol Lavarage Resumes V2 Trading After Hack, Plans to Gradually Expand Access WEEX",
+   "published": 1798578141,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798606269,
+   "id": "6e53957c185c060a",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "a9716f99ff6bfacb": {
+   "title": "Gensyn Price (AIGENSYN/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PNHVXVDkybjFibWVSU1J0X3B5S3FNS3JGZFdROHJGLXhacDE2bkItSWtFT0RFN3U1WkRrM293N0tacTB0MkM4V2dUZ0pzUmtYTVZVbA?oc=5",
+   "summary": "Gensyn Price (AIGENSYN/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798565640,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798606269,
+   "id": "a9716f99ff6bfacb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1d7fc8fc48cafd27": {
+   "title": "Why Is the Save Solend Shutdown Happening and What Is the Deadline? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmtuRHNxY2JmRC0tVU52c1EtTkZlb29vY00wWDRWZ3hxZzlqTG05Nlo5S2JYNFd4bEVjT0JxeU1oVkZPLU9uR3Q0NTNqVnBJVW9JWnEzNTRBanpPbXRMWWtXM2Y5V01FaTdyeGxid1pOT21HNnpFXzlhbjFqaWNwTldn?oc=5",
+   "summary": "Why Is the Save Solend Shutdown Happening and What Is the Deadline? CoinGabbar",
+   "published": 1798605900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798606269,
+   "id": "1d7fc8fc48cafd27",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2fa34af19d18427e": {
+   "title": "Chainlink (LINK) Now Guards 71% of the Oracle Market, $27B in DeFi - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPMDlrUm9DWm5TQ1VfTFUwR09jNkNJekFRWkQtM1dQRXZrQ0ZSd1lOMnV2WExtYmVnZjUxVGdJMHlBREdkVGVOM01NbjFhQU4wbXFYMA?oc=5",
+   "summary": "Chainlink (LINK) Now Guards 71% of the Oracle Market, $27B in DeFi Cryptonews.net",
+   "published": 1798606130,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798606269,
+   "id": "2fa34af19d18427e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d3baa107fbcfae9a": {
+   "title": "India not yet ready for comprehensive crypto regulation? - IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjdmU2J6VHo3dGxXbXdzMDltbmFEY0Q0ZThkX3J3MmxoQlBPcnpNWmJMVm9QQUV3Y01LOWMzeFFycVNCQmFMclhQRmRBWmdlWDNRY1JTTHljQmZKTi0zUmJnM21ZY2NIYXg4ZkNxdnJXN2Q5YnR5ZzZJdXVITEpWYXpzRGZ1UHJRQXdfbkdNemtlRWY4SnpxQjQyT29GdmNTUnVDOXpmVkM?oc=5",
+   "summary": "India not yet ready for comprehensive crypto regulation? IDNFinancials",
+   "published": 1798605600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798606269,
+   "id": "d3baa107fbcfae9a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "98ad937af9dbc198": {
+   "title": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWVR2S29IMlJtVGpPd0diMTdlMGk0Ync4M3h4UTl3bEpjSlNDU3BueTVjU0FhVzg2T2tBZjUxN1Q3ajM3S18xbGNYTXVrWDZ3aERSdU9NemhyWkY0cVh6MF9LaUc5Q0ZQdmJrTjFYUExLTXdMS1ZEdnBwN2p3VFVtQTJrbUFXSGhoSnNZTXRQaE1LZXQ2MURqYUZJaW9GZFdrUFBaM3hycGFUVW15OU9IZXpadTd5amhwUV9wLTNIbFlLb0wzQW1BRWg1cnd0UndFdnpMQi1CZllOa2NKNDVyWHNZaUNKa3dXNHg1S01RQi1ac1hxdGhMZzhJU2g5QQ?oc=5",
+   "summary": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China TradingView",
+   "published": 1798604520,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798606269,
+   "id": "98ad937af9dbc198",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c52c9a699d442d55": {
+   "title": "Gold extends losses as firm dollar and Fed rate hike bets weigh on bullion - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEZmY0Z4bnZtQnJKMFZ5V0RwbVM1OTRsRUk4Q29iNmJ5ODZEMWJFRU1NX0VZaFJMZnJQandnTE80SHNENktpZDNFUW9zcEtkOFNRdEU0MUhJQnJtWEtjSGFKc0JkMHdsa1Y2ZVZ6cUQ5WFU3SHV3Zy1VcmM1dVhfYzVTOVFWN0dUTjF1YjNuRml0NkVka1ZIMER3Y1J3dU5IaTZz?oc=5",
+   "summary": "Gold extends losses as firm dollar and Fed rate hike bets weigh on bullion PrimeXBT",
+   "published": 1798560152,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798606269,
+   "id": "c52c9a699d442d55",
+   "score": -0.938,
+   "words": [
+    "losses",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
