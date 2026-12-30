@@ -13,8 +13,10 @@
    "direction": "short",
    "since": 1798659094,
    "until": 1798666294,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "ADA-long": {
    "coin": "ADA",
