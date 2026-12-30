@@ -1,24 +1,5 @@
 {
  "articles": {
-  "2e987a5e6d1f9453": {
-   "title": "Ethereum price on 27 Dec at 9:30 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55dXM5SHo0enhLSkdjVXJ3TTdhRUx6Wk9oZW1sdmtrTmdSZHRjRlNBdjNjLVFzcXpvNm55NGo2WG91OGF5Z0dQVGVhYVNCWDEwSVZJVklWQWYxUEFSTExnLVJKTzU1ZDUwcG9rZWRIb0ZZQk9RT1E?oc=5",
-   "summary": "Ethereum price on 27 Dec at 9:30 pm ET Prediction & Odds - Ethereum OG Prediction Markets",
-   "published": 1798426720,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798426903,
-   "id": "2e987a5e6d1f9453",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 26
-  },
   "497420a51545e410": {
    "title": "XRP price at Dec 27, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWlSdEhEa1BFODFKY0RSb3V2SE1Uamo5UnlTeVh0ZXVtOWNDQ0lDRTc4c1V3Zl9ycy0yUE5SYl9seldJQ1BGcmpma1VYTTd5U1dSSTBaWWxpVGluLTdxMXJZdGp2ZnI5OXZHMnFpelptZ1hKS09IVFUzT3hGSjhFcDd5TEt1NDExb0p0VElGcUttNDJha3BoNGtPalpuZ1ZBSjhYaXZqZVRETnVNTUJJ?oc=5",
@@ -166,25 +147,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a3ab57e1177788a0": {
-   "title": "$Bitcoin (BTC.CC)$ - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01RlNGM3VSMlBWdDNSTTU0Z1ZmQzU2S3BOMnpFblZ5R2xVcU12Z1ZzckxMUkdIN1gtQ0l6RUcya1FPTzVsOGhZQTRPN1NpSG5xaDJpSHpIX3VvLXNDTVJYRjJMcGxxREQzaDhQUFJ5SE95NmtzR3dF?oc=5",
-   "summary": "$Bitcoin (BTC.CC)$ Moomoo",
-   "published": 1798426883,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798428691,
-   "id": "a3ab57e1177788a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "fc0957676615bff1": {
    "title": "Bitcoin’s 425-Day Drawdown vs. Prior Cycles (2013–2026 Data) - Phemex",
@@ -397,25 +359,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5ed9b0bbbc7f79b4": {
-   "title": "$Bitcoin (BTC.CC)$ - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOTWJDMXA5bGNCSXlhR09mck1zZkRIWXlxbzZDeWpibWxVcUhUYUFJbTdvWGwxZGRCVEFsYllxMmdBTDYzMEFYVDBsQTJaYWhiSUZtTWdEbjNsSWVnRlNzY2pvZTV2b0hBWmp4NzR1RmVFLUxIUmZ5dkp2YlBlRFhGU3BoY1BLRWFjWHo0bGJqSmQtejQ4ZTlSM1V5MV9oQnZ5UHplV3JTOHBlWUF1OXpwY0VXZE1ZV2RRR2w1UkRqb2RPSjBoeFBiT2VRUkVhX1dyY2RDc0R6LU02d0Z0N1N5RDhJeWdBZWROTjA2WUxOUnJOb2NnMEhCX21jNlhZRjBJZkJsUUVkOGE4c3AyaTU1ckUtZFY0UnZNb0JFTU0ydGpHcXkwRVpybEFfNUpoLXlFU05kQy1SYlNXNVZqMmNGUGVWcE5LcEM0WS1oMElWc1cteUtyT1l1OA?oc=5",
-   "summary": "$Bitcoin (BTC.CC)$ Moomoo",
-   "published": 1798426883,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798430420,
-   "id": "5ed9b0bbbc7f79b4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "2ad4d30868010f47": {
    "title": "Ethereum price on 27 Dec at 10:35 pm ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -17081,25 +17024,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "b7f673929ecb3308": {
-   "title": "How Ethereum Transaction Fees Are Calculated - The Evening Sun",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM3NmWjVraVlGcE5ZWUJHczhmd1pqbENJc05ldVdwc1F0aGJJMGxjbDI4OWtrM2dSbE1ScGxqRzcwWnlZUXo5U21jZ0VQelpoODFpU3o3SlhsVHo1YVNyLVhEckRNdVl5aTlvYklvSzJpNzh0SktzZzNDbXYzcm9jbENqLWlyeVJTcjlSemN3NGpGcHIyakhQRmY1ZTRhWkdLZjQ3a29KdndDUGFfbXJYS2FjWUp2RzdIRXNva2RqY29qU1RIdTZ4cQ?oc=5",
-   "summary": "How Ethereum Transaction Fees Are Calculated The Evening Sun",
-   "published": 1798426620,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798476075,
-   "id": "b7f673929ecb3308",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6e51c3f3aa1fcaf3": {
    "title": "Is Ethereum or Bitcoin Quantum-Safe? Where They Stand, and Which Networks Are Further Ahead - CoinCodex",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZy1PMWZ5MkJwTFBfSHUxdXYyUVdRRE1rMTViQ1RPZy05NVhPSU5nMFdFTFVPaGdGZ3I3YXM4MWZPakQxNlBpVHg0THQyc3NXZDhOMnRwaWQtZEptUmwxY3FGdkRmVHFzdkxFZy1qNHFHVkd2bU1SdVZmOXFuQ3JMSjdTME04Q2cxWTdvY1BhTkszRlR1SWZsLVV1aU8zZ01RQXk0aVAzdWxjUVhJY25tNm9pNXRYVWpuU0ZBbWNDWWM1bUVm?oc=5",
@@ -18394,23 +18318,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bcdfaa17b7280712": {
-   "title": "Daily Observation of Cryptocurrency... - ChainCatcher",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwY1cyYzhUV1lWV283RTh5U0xGYnhhRDU2QWhPbkVhUHgtRXZaTndaTjA3U1RBNlRwaEJ1c1ZyVUFGY2R3V0ZyZGhjSXlzYzBMTkh0NV9IQmwxaVU?oc=5",
-   "summary": "Daily Observation of Cryptocurrency... ChainCatcher",
-   "published": 1798426655,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798478466,
-   "id": "bcdfaa17b7280712",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -56203,6 +56110,23 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a42fefb5439c431e": {
+   "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnVvMkd3c0pSTWVzLXJVRXBWMDlIVWRIa00tVkk5NGFnSkJnU0cwdnhsYTZRNDhNQ01HZzNkeW9SMXd5a0FmdVFuWlI4bFBZdnNZRWZTdEFtaEd4WHVUUDFqdFh2b1RMdS0yUkxwWmFGeWxocjdvVEpkdVEtWWtXc2JadXBiWlVmTVBtSWt2R25vbFRyLW5pag?oc=5",
+   "summary": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal Yahoo Finance",
+   "published": 1798596660,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798599703,
+   "id": "a42fefb5439c431e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
