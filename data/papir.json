@@ -16,15 +16,15 @@
    "risk_usd": 13.01,
    "notional": 1221.55,
    "entry_ts": 1798641675,
-   "checked": 1798644071,
+   "checked": 1798644694,
    "reason": "„Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Trad“; sentiment ADA +0,37 (3 zpráv za 24 h); trend: cena 0,1254 $ nad 50h průměrem 0,1233 $; RSI 14: 67",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.75,
-   "last_price": 0.1258,
+   "unrealized": -0.17,
+   "last_price": 0.1255,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -11154,6 +11154,10 @@
   [
    1798640473,
    1857.32
+  ],
+  [
+   1798644694,
+   1854.4
   ]
  ],
  "next_id": 139,
