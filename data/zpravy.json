@@ -1,77 +1,5 @@
 {
  "articles": {
-  "586e6b05ca49a43e": {
-   "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-   "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-   "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart.",
-   "published": 1798495921,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798496464,
-   "id": "586e6b05ca49a43e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f8902125f4368ec3": {
-   "title": "PlayStation’s Privacy Policy Spells Out AI Training",
-   "link": "https://thedefiant.io/frontier/ai/playstation-s-privacy-policy-spells-out-ai-training",
-   "summary": "Sony says it may use players’ personal information to train AI. Its policy lists no dedicated opt-out. Some players can object to certain uses of their data under local law.",
-   "published": 1798496321,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798496464,
-   "id": "f8902125f4368ec3",
-   "score": 0.149,
-   "words": [
-    "lists"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cca00ccfea92dbef": {
-   "title": "TeraWulf Unit Closes $5.25 Billion AI Campus Bond Sale",
-   "link": "https://thedefiant.io/frontier/infrastructure/terawulf-unit-closes-5-25-billion-ai-campus-bond-sale",
-   "summary": "The 10.25% notes will help fund three data center buildings for Anthropic in Kentucky. TeraWulf provided a limited construction guarantee but did not guarantee repayment of the notes.",
-   "published": 1798496229,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798496464,
-   "id": "cca00ccfea92dbef",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5099f79bc18b7215": {
-   "title": "Expert sets date when Bitcoin will hit $160,000 - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43TGxDZk50XzdUUU9oamVVUlFkalpkMkRBYlFRWVZQeFNaUUtJc3VJVFBIbkFKRmFEM2JDVC1lUndrVTNfMklhU0h4dWZBdXl4ZWdObUprSzM?oc=5",
-   "summary": "Expert sets date when Bitcoin will hit $160,000 Cryptonews.net",
-   "published": 1798496162,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798496464,
-   "id": "5099f79bc18b7215",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "05ed81c85929f4a2": {
    "title": "Perps roundup: Bitcoin, gold and silver fall ahead of Fed minutes - Kalshi News",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UVmxjbFFzQktUUXp6d2E3RE5uLXJUOXpRbDlhZ0FSWHlKc0FTT1FKMXRJM2VsUjFjaEdzanRIbnY0VUwzTWRrdnAzU2J4cUxXUWdTYXZJRmdHMHZHUzc5Y3NGMDVtM05Nb3lod3NDV2FDZw?oc=5",
@@ -2110,23 +2038,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7eaa3ff8b3cecd5d": {
-   "title": "If Hyperliquid’s Revenue Doubles, How High Could HYPE Go? ChatGPT Runs the Numbers - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaHpnWGQzejZHQW1WTjMwMVZMQnFFX1AxdUhRbzdDcXJSbkIzdERIeWtNN3dlRkI2WU9QMlFQLXEzVkxPcFMtWXMtMVdFaHVtSmIyZlloX1hOZW5VYlNzaFZ2YWRHTXdoVUk5b3RUTGY5UlpjaU9kenhwMHhTMkZxSHhNNlVtU1JxVEkzV2txSXdJaXlLaG80VVMwRWZNVGc3eE00cEh4dFl1NFpncEdEdWI2N2ZTZnRXNmtUbFc5cU9QcFlCUUZLRXNiRmhXeW9FdGRJRw?oc=5",
-   "summary": "If Hyperliquid’s Revenue Doubles, How High Could HYPE Go? ChatGPT Runs the Numbers 24/7 Wall St.",
-   "published": 1798496220,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798512674,
-   "id": "7eaa3ff8b3cecd5d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -7894,23 +7805,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "7a2d0b35c62b5641": {
-   "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RbzFjVm5DbndjTlh1SDYzWWtLUExOSklpUVZPSnY0YjdTVU5peUxQazZOQVFfb0JIdjVTLTVmcFo0V0NPNnJGY3BGX0d3bWk5?oc=5",
-   "summary": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798496400,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798540290,
-   "id": "7a2d0b35c62b5641",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "7992399b52a6065a": {
    "title": "KuCoin EU Sanctions: Why Are Crypto Users Facing AML Flags? - CoinGabbar",
@@ -33745,7 +33639,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "fc0d957cdfb3bbe6": {
    "title": "Zcash Faces Critical Proposal to Freeze Assets in the Sapling Pool - Kriptofoni",
@@ -36055,7 +35949,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c0227867c3481c91": {
    "title": "Cardano price Today at 10:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -36247,7 +36141,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "09c9fe54e6d016c4": {
    "title": "21Shares ETF Closures: 3 More Funds Set for January Exit - CoinGabbar",
@@ -37195,7 +37089,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ed412895c761d254": {
    "title": "Vietnam's first licensed crypto exchange announces 16 digital assets for planned trading - LuatVietnam",
@@ -37860,7 +37754,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e5b9016e03db0263": {
    "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - Nasdaq",
@@ -46800,7 +46694,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "32e2d52352a3eb65": {
    "title": "UK Crypto Firms Face Banking Barriers and Approval Delays - www.tokenpost.com",
@@ -47358,7 +47252,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "aa68fe5bd926d82f": {
    "title": "Could Litecoin (LTC) Become the Hidden Gem of 2027? - U.Today",
@@ -49184,7 +49078,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a52528c83d5b31a0": {
    "title": "We Asked Claude AI Whether Hedera Could Become More Valuable Than Cardano - 24/7 Wall St.",
@@ -49623,7 +49517,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "236047a7601f5fc5": {
    "title": "Hyperliquid (HYPE) Records a $17.5 Billion Decline in Trading Volume - Kriptofoni",
@@ -50448,7 +50342,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1a2a8a841d89d915": {
    "title": "Canadian Banknotes in Circulation Rise C$3.3B in a Week",
@@ -53693,7 +53587,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "1f09be5726113eb7": {
    "title": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - Yahoo Finance",
@@ -53872,7 +53766,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "085793513b39fee3": {
    "title": "'Almost all' US Fed officials see more interest rate increases needed, minutes show - www.thenationalnews.com",
@@ -54062,7 +53956,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "c4870d67f6e3f681": {
    "title": "Dogecoin price on Dec 31, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
@@ -54132,7 +54026,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "69316a7a68d1b126": {
    "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show - Bloomberg",
@@ -54339,7 +54233,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aa474a93157feced": {
    "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - The Motley Fool",
@@ -55157,7 +55051,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "849f7c5d693e211e": {
    "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning - TheStreet",
@@ -55568,7 +55462,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "478d396cbfc57778": {
    "title": "US stocks fall sharply as Fed signals further rate hikes - Anadolu Ajansı",
@@ -55841,6 +55735,208 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3291b4fa40500075": {
+   "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+   "published": 1798668687,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798669269,
+   "id": "3291b4fa40500075",
+   "score": -0.537,
+   "words": [
+    "war"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "078db705951d2e5f": {
+   "title": "Waystone developers allow standalone secp256k1 in proposed Bitcoin quantum upgrade - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHVQQWdZZFUyNjdwbzFxdDVOYnYxdDlUNjZSM1J4cmFZanh0Zk13WEVTRUJzMXN6dnBHSjVxQzRsRmNqMUJIZXpRc3ZFVFRRVkpiNVF1VjNESlV4V0FlX3BUanhtdVhvUV9TZFduQzNFTENldGp3UlI0UVRpZFJYckV2MldwOGVwMEcxSHdLUHppUzhfLUVQR0o3Z3dxRGpUbk8zdHRTSlByRVAy?oc=5",
+   "summary": "Waystone developers allow standalone secp256k1 in proposed Bitcoin quantum upgrade PrimeXBT",
+   "published": 1798668123,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798669269,
+   "id": "078db705951d2e5f",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "419efc1b7d77cdca": {
+   "title": "Base Doubles DEX Market Share to 18.1% Despite Slump in Broader Market - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9md2tCS3A4RU1pdl9lM2dEY0dDWi02SzRzWDg4UndIYmpjcXRxaVRLcHZySEFlRFMwOGZvNDZrNFJlM0tJMC13amVNeW15RlpwR2VZTg?oc=5",
+   "summary": "Base Doubles DEX Market Share to 18.1% Despite Slump in Broader Market bloomingbit",
+   "published": 1798668810,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798669269,
+   "id": "419efc1b7d77cdca",
+   "score": -0.782,
+   "words": [
+    "slump"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ed06e30e2c57fff0": {
+   "title": "Chainlink or Dogecoin: ChatGPT Predicts Which Could Gain More by 2031 - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORGd4LXFhSDd4R2JmLWV5SnBNUjUxeEtIMDFwZWVudDQ3OGpjRHh5WjdhSUlIR2gybkd5UW10V1VmSUYya1JxVVJORFB4Wkdaa0xkYXdoTjAxSldCRUdmT1l3UFZZMWZVSWszdy1NVWdVYWdnaFNISmtCdzdQRzJuNXFpRDNfVVMxMkp3dFVRRDBUdEs3ZWk0eVlIRlpuanBYNTRWMUgxTVltY1RVQWFoS0Y1cmxsdlUxMDNBblhkZ0VNQXNwYUE?oc=5",
+   "summary": "Chainlink or Dogecoin: ChatGPT Predicts Which Could Gain More by 2031 24/7 Wall St.",
+   "published": 1798669080,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798669269,
+   "id": "ed06e30e2c57fff0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1690a349b698e499": {
+   "title": "India pursues CoinSwitch over $5B in trades as police ramp up action - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjJZUGppT1plb29RQTRiZUc0MTVJVzN2YlhIZmoyaldCX3JTYWZ4VkNfYmJZWkQ4MXJOdkxxU0k1MUhLN3lQWWFQOC1neVZ4UllNajNhb3ROVkxLYkhJZTE0eVY0UXIxbzdVZzUyRXd4RkNuQXNuR3E0dDNiRjgyeg?oc=5",
+   "summary": "India pursues CoinSwitch over $5B in trades as police ramp up action Cryptopolitan",
+   "published": 1798646671,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798669269,
+   "id": "1690a349b698e499",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c1e2b0625db745b": {
+   "title": "India not ready to regulate cryptocurrencies: Lawmakers’ panel - Borneo Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2htMjVzQk9VcDdNanFiRHBZR3VjcDhmRldaT1A5N281LUdyYWlLSENEOTFEdU13aXZvNzdKZnhjNDdqSS1PbXk5OTJJc1ZrLVpOaTFTbHBkaG55b0JNTE9oVGxQMEttaGpwVXNOZFZaZG9NcnlXeEpYMVcyNktmZFRCTnRONV9lQjMwd2xIc2JnSnJPSUE?oc=5",
+   "summary": "India not ready to regulate cryptocurrencies: Lawmakers’ panel Borneo Bulletin",
+   "published": 1798668587,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798669269,
+   "id": "6c1e2b0625db745b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f2392700ad6c51f2": {
+   "title": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNkVhaDlhUmJuRDZrV1JRQ2c4Ti1CaUdEa2hzc0dHb09oTHpvNWR2dGZubDBia21iQkRtQnFFaEZzb0phUXgzTmx4ekRQT0FzcDVEdW1BZVRfdV9JUkE1QnNFaHhMWUljUWZGcmt4WHdkQWFGODFXc3R5SnFONVNROHppSHcwVG83RlNZeGhYcFBva2FEemJFVzVVOHUzb0g3?oc=5",
+   "summary": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027 Yahoo Finance",
+   "published": 1798667881,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798669269,
+   "id": "f2392700ad6c51f2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "33616a5af7438dcd": {
+   "title": "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQenRaWlVCS0RMbTd6TUY4cGJQSExrcUlBWlVDR1lOZVh6cUU1RUtHMVlwX2ZaYzNHQVVCV3FyNWJqUGh1LWNiMXZqb29jTDRDQWc0b1RqTG92UjRLWGp2a1BpT2h6M29Hb1ZNcWE1aUE1VlEzT21MZFV6ZWthM09jZ1RhaG1ZclczUG40ZU9sNGJsUndnQlhjOA?oc=5",
+   "summary": "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia Yahoo Finance",
+   "published": 1798667942,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798669269,
+   "id": "33616a5af7438dcd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c0cb1cd25e6bf26": {
+   "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbkFxRU5xTjMwbjR1SE5XT3poRDNCUHRQOVh0WWJITENCTHJYZ29lRnlSQ0h6UnJvU2ktR1l6eEs3clhFYkFfa2lBSHY3WFhtcVN3N1RWOUtZMHFqanNrY0JZbGdmLVRFR24wMzBlZVVldEtYX0RCc1dDOGRUa1dFTFJNQ2pfcmJ0WnItcm1tWHUyS3hjZFRfRVNDOXFPdkhTSEx0MEpyeEQwVGV0bVRGOU1mS09DWGg1YnlNMjhMem1lQ09RbGc3c0gwTUhhVHNzOFZfaVh5YkNPUFJJNkpNVGR1S190aWZVNnc?oc=5",
+   "summary": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027. The Globe and Mail",
+   "published": 1798664246,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798669269,
+   "id": "0c0cb1cd25e6bf26",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "25ecec16fc84d85c": {
+   "title": "Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNlo1LU5McVdGNzdqY3lRd3dYdnJqamVzOGMxUGdTZm1QQUVmUXF0Qi1WQ2FPa2JQT3BZZjVjb1lZUHZVMXRCV2lrVzdRdEZHS1I0ODBVRE5kMG5mN1J4SFFFWE5ISzF4ZFczM1VEMTVTQmVwVHZ4R0ljbXpzWC1mbnR5M3gwTWpwMHo4UkFEcFlxN3RzUGhaY0xnaU5DdzMwZzhlQzdFaVBnSlUxalB3QzhPclhoM3h5cmJPVHlTd3lvNHdjUmdORDNR?oc=5",
+   "summary": "Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data The Motley Fool",
+   "published": 1798643101,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798669269,
+   "id": "25ecec16fc84d85c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0f3616594fe0bcc": {
+   "title": "Stocks drop as AI uncertainty mounts - The Detroit News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLXg1Yzk3X2p4dmxMVHp4amJRVEZpWFdzVGt6UWVncW9vN2JtZWRBY1Z2NFY2S0p3N08yVHAzeU1jRUNXcUVWVFl0RjVUbHE5MGpRZVhjWnltamFBNGFrT0xVemRjMWxkbkZsU2h6bGIxWlptb1ZzVHNQOGZ6Y0pPTkpCQkZ6QXdvUkRhUDlZWU5mWUc5VEs3ZUNTaENRS0NtMHRvRVZKQnMtVHZPMzhJTFg3TlRNQ2RLMUtPTXVOSldQYWhr?oc=5",
+   "summary": "Stocks drop as AI uncertainty mounts The Detroit News",
+   "published": 1798666260,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798669269,
+   "id": "e0f3616594fe0bcc",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
