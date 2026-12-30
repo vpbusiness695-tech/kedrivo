@@ -1,85 +1,5 @@
 {
  "articles": {
-  "fdff270ef7bbb096": {
-   "title": "Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYThBMHhaVy1vdzJ5d1pPNVdncDVMc1FOMzBCUWVfc29UQ0NEN0pPN000UHdwMUJWMVJVOHRvUWk3LXRMbElrNWxIcGNEa1dObHpKa1ltRnVhS2trem1tLXBRWkRfYl9NZWIzc3g1MWpneGxDTlJNZ3pYUno3dmRGS1BtaldpQ01jQ2xTdHNLSGZKUUlYWFI1ZA?oc=5",
-   "summary": "Bitcoin Slides Below $48K After US Military Strikes Cuba Bitcoin News",
-   "published": 1798448877,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798449072,
-   "id": "fdff270ef7bbb096",
-   "score": -0.537,
-   "words": [
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0a2a8d38a0c8c64a": {
-   "title": "XRPL Lending Network Introduces Credit Market Infrastructure Amid Growing Institutional Activity on the XRP Ledger - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNVA1dnQyRXdPVWxNdnh2RUZGNTJDVUVaeVpmNW9VX1FicmJ5a2E3XzBFTEFPNTl4bG1CSkRzVXVwdFVSbGt5MDJKdTRtVFF6OVhOTnRWR0lOekh5RnNKY2M3cGN5TXYxbEMxbnhJSlVfaDV6ODlvb3BRODFxRWxST215S0ZKS3lRZ1N0ajE3ZVd3QnhXaDRxSVlpZmF4OXpLYURib2JEejBvQmhBWXY1Wjh0WUdQTVNCVUJsaWstUVZyU0FrR1RxVi1BOFd0VC1PNlZJdHBrbEJyZjV1WkRHM3JBVF94WllmZWotUQ?oc=5",
-   "summary": "XRPL Lending Network Introduces Credit Market Infrastructure Amid Growing Institutional Activity on the XRP Ledger The Defiant",
-   "published": 1798449561,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798449677,
-   "id": "0a2a8d38a0c8c64a",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "10a7650b5cabb8d4": {
-   "title": "US Dollar Rises Amid Fed Rate Bets, Chip Tensions - Forbes Middle East",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm1temFaN3NlQlBMQlpHOHpVazRJRmxwRDVRT0RUV3pfS0xTR3BLYmRzZGdLVnFTM2RDcmdLQWtlRDlLS2tGeEEzdGVvUUZZSzVQM2NsVUlmOFhUVEs1ZkJ4WDNJaTZvNmlBSWNOajAtLVRjZmFJaV9ucnJMMXBZdnYxSWRKbFhCVmdSYmdSX2NacU5US0h2Z1NsTTRGQVJDdUEyajRKalpIVlE5NzBVYnh3?oc=5",
-   "summary": "US Dollar Rises Amid Fed Rate Bets, Chip Tensions Forbes Middle East",
-   "published": 1798449519,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798449677,
-   "id": "10a7650b5cabb8d4",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d910f94b251a4b4d": {
-   "title": "Mt. Gox Breaks Months of Silence With $1.66 Billion Bitcoin Transfer",
-   "link": "https://bitcoinist.com/mt-gox-bitcoin-transfer-34358-btc/",
-   "summary": "One address received $48 in Bitcoin. Just over 21 minutes later, it received $290 million. Five more addresses followed a similar pattern.",
-   "published": 1798449569,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798450303,
-   "id": "d910f94b251a4b4d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e4505b6ecb81dd3d": {
    "title": "Should You Buy Bitcoin While It's Under $50,000? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWU5qTmR1elpUQXNwdEdrWHlWVl9xWktKaVRmcFZHZmF5SnpEbGdwbEtFVVJXRHl2QWl1Sk9kcWVyeHM5MFlXYTE5V1hiemZtdkxuZkdDUkRCYzVycm1NX1d1ckdPWEcxYU1Ib1JhYktueGJ3ZUtyMDVfQ2o3TWhFV0RMUW03NDZBMUFGdlNhYjlwWEZaX3JYNkhuWmRKSXFtUU5GM25OZG5PNzAwM3NEdm1LNWdHcS11MmZJSlZybkJ6cEE?oc=5",
@@ -119,27 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "117866bbd5320fa4": {
-   "title": "Bitcoin extends drop below $50,000 after US strike on Cuba - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTBra25pd2xvdmNmOHJwTzlvOXZLYjFnVlgtMGdtd2l2NVk5WFhNSkhTYlBDS1BoYS1VMnZ1MHZ2SXRNSloyMlA1clFFbGdBdFk2MnNyNHhRR2xTV2RQSWN5Tmc4UVUzb2pHTjIzZjBHTEQ0ZVhGczhVejdVTXRSZUY4cmxvRmxFeEdIei13MWlFall0NEFuY01Mb0FmQ0FIZTVnYUt5SGgxaUdLZFl5N1pkeWpVM0ROeHl3Ug?oc=5",
-   "summary": "Bitcoin extends drop below $50,000 after US strike on Cuba TradingView",
-   "published": 1798449603,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798450863,
-   "id": "117866bbd5320fa4",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9c8111f21137b772": {
    "title": "What Would It Take for Cardano to Get Back to $1? - The Motley Fool",
@@ -341,25 +240,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "f5f79f905e348cdf": {
-   "title": "Should You Buy Bitcoin While It's Under $50,000? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM0NVOWNFYy1SYXFrUGRlemZRYU5aMFU2RF9oVVVzRi1UaWFTelNIeVpWdE5idk95UkMtYXZUYU5RclRBeFVmYnFGOFlTanl6TXdxX0xBZ3VXeWZxeW1rTE82M3VCdzI3ZlUzWnk4OC1JWEthNFdVWGk0X3I2eFFnbFR3?oc=5",
-   "summary": "Should You Buy Bitcoin While It's Under $50,000? Nasdaq",
-   "published": 1798449300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798452100,
-   "id": "f5f79f905e348cdf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "4c101df010ffe1b0": {
    "title": "Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger - CryptoSlate",
@@ -703,23 +583,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "6ff5469e1f82730d": {
-   "title": "Donald Trump singles out Switzerland once again in an attack on the Fed's key interest rates - Le Temps",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMU51U3hwSnREZEs3TWotRWFXNy0xVk1yNXpOSEdUeGgwRlZ3OUIxX3ZkenpvbmhWSFROczNodzFxdnZ6Y3lPZVJrNmMyYW55emdfbGFxZkxmMVhmdHFWbGRiN3JvWXA4Z0QyelU4emsxa2hzTzdqVk1FSkxlakVwcG9zM3EtNVI3OFVIWDBuY1ppWGxqbUx5eEFuWlc5V2w0Q0VaRzJ1eUlWT0liX0toS05QakpSZWo4YTV3WEZEd3k2SXhfOEp3QlZvNHJ3MTA?oc=5",
-   "summary": "Donald Trump singles out Switzerland once again in an attack on the Fed's key interest rates Le Temps",
-   "published": 1798449434,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798452671,
-   "id": "6ff5469e1f82730d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6f488ccdf20a55f7": {
    "title": "Bitcoin’s Winter Is Getting Old, but the Money That Powered the Boom Might be Moving On - The Dark Side Of The Boom",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM3VxcHdROGJWZVRVQ0d6b0RGTHl4bk91REEtMEZoNjh5Q0kxMlh2dUN2cHVnWTZrTEZmOFVqY1FZVTNOejNBdnMzTFB3dFJZYVhZVGJTdGZtWWpLLVFaSTBMTkI1NE5YWmh0bFZFVVB3S2liaHVJUndjQ0Y4X2pmRjdR?oc=5",
@@ -738,25 +601,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f92f8cc9abaf09a2": {
-   "title": "Should You Buy Bitcoin While It's Under $50,000? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVnFkVmVodktuTnczcmFka0lCV0JOMWFBMUNpYjZ3ckJpNmdiTl93akdXZGpkSzU3a0FQNmFpSGhOLWwtLS1NRzlHMmx5Z3k1SERhZkdaRXhHbEc1UVBqTjc2QkdxRzI1eVpBTkU2UXZpOVBjVDdLcndHNzZxUnRtcldHMVZFejNXRDBTT1ktUEZ1REpMNXNfWHZ3RVRQYVVaS1hSaWZzVXAzV3E5VW9wOUZtVUhfUTBNODh6OHpnM250TU5WN1ZtdA?oc=5",
-   "summary": "Should You Buy Bitcoin While It's Under $50,000? The Globe and Mail",
-   "published": 1798449316,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798453267,
-   "id": "f92f8cc9abaf09a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "4691592733a1949e": {
    "title": "Pumpfun Referral Code \"CUT100\" – How to Connect a Crypto Wallet to… - Steady",
@@ -1118,25 +962,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0dc30222e977689d": {
-   "title": "US Dollar Rises Amid Fed Rate Bets, Chip Tensions - Forbes Middle East",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSC1VTUhBYmpuWTRaeFVDZ0Fwb3UxVW4wUWlvd1FoMWpSYUlBcVZEZ0U4a3p5aDNpNlJaQk04X0gxUlEzVHlnU0p6ckFBZ3FSaVdMbzh1UnlteEtKc3BpWFVzeVFJa3ZyZVFqYWJ5Uml0aWpXMXJhRnJ5c2o1XzhCdXBnVVE4M08zeW9RLXh6dlAtYk1aWEEzcXdlSTVtam1KbEpTVlBEQzI1aUJLQ21GemVhYUJWOGM?oc=5",
-   "summary": "US Dollar Rises Amid Fed Rate Bets, Chip Tensions Forbes Middle East",
-   "published": 1798449561,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798454467,
-   "id": "0dc30222e977689d",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "e80278675ee6d8a1": {
    "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
    "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1325,23 +1150,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "104044b146fc62a6": {
-   "title": "US Economic Calendar 2026: Fed Minutes and Major Market Updates - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JWUswZlJ5YWphUVMtTDZXZXNHdzhoYzNHZW0yLWJ6QzE4Z0FqT0I4dVowSnZpMWZiWnpURHZNWm96SGRNUGVPeDZqRm1BTjJQME1OSmJUNVlVbkhoSDJpTVh3Rk5tdw?oc=5",
-   "summary": "US Economic Calendar 2026: Fed Minutes and Major Market Updates CoinGabbar",
-   "published": 1798449060,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798455065,
-   "id": "104044b146fc62a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -10092,23 +9900,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "17575febf83d0f96": {
-   "title": "Li.Fi Reminds Lifinity Users of December 31 Deadline to Claim USDC - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeHpQQzFyU05RMzZ1a0tpbkJkb2YzUVNXSHNHc0tmeEJveU8zRmdnYVJRQWY5cjhfcEtHOUdmSkFRemppWHVPZThpa09YTXFMcHVxVkZqU0NYX1hMdWVjams2aHNDbG9sUE1jdGJWejN0TkhQOVh4WkE2YWlMZmNWZ2FvclM3NTJXZVhRQWhDX0tkWTZUaDJKSlJFb1NmT3dtaUJOODhzZlNKbzRvdUJObUhaYnBwc0RvTnNzNF8tTDE?oc=5",
-   "summary": "Li.Fi Reminds Lifinity Users of December 31 Deadline to Claim USDC WEEX",
-   "published": 1798448872,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798475504,
-   "id": "17575febf83d0f96",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "0a839492e4e6010c": {
    "title": "Trump Coin Price Today, Historical Data & Market Cap - Bleap",
@@ -27836,7 +27627,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8caf95ab067d9249": {
    "title": "Convert 100 MDL (Moldovan Leu) to SOL (Solana) - Bybit",
@@ -30570,7 +30361,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3920488a1be3c0db": {
    "title": "Gold and Silver break out, joining Copper and Bitcoin - FXStreet",
@@ -30764,7 +30555,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "33e74620a6ff0bca": {
    "title": "Putin Signs Law: Illegal Crypto Mining in Russia Punishable by Up to 5 Years in Prison - Koin Bülteni",
@@ -31244,7 +31035,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "75216a7bd771d44c": {
    "title": "Alive News Faridabad - राजनीति, मनोरंजन, खेल और व्यापार की नई खबरें - alivenews.co.in",
@@ -32532,7 +32323,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "11fcc4fba74ee780": {
    "title": "How to Check the Live AVAX Price Chart and Buy AVAX Safely - OneBullEx",
@@ -33495,7 +33286,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "db39c1a21933346c": {
    "title": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now. - Nasdaq",
@@ -33785,7 +33576,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "6567948534623485": {
    "title": "Pundit Predicts XRP Repricing Ahead of This January 4 FedNow Update: Guest Post by Times Tabloid - CoinMarketCap",
@@ -34199,7 +33990,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "9429dd6ac80e13c7": {
    "title": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story - TradingView",
@@ -35682,7 +35473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "e0de163196ac5158": {
    "title": "The Last Time Nvidia Stock Was the Magnificent Seven's Worst, It Gained 76% the Next Year - 24/7 Wall St.",
@@ -36019,7 +35810,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "039b644916a8e6fd": {
    "title": "Fed Rate Hikes in 2027: What They Could Mean for Crypto and Bitcoin - CoinGabbar",
@@ -37304,7 +37095,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "f5fde3291e53b514": {
    "title": "Chainlink Price Prediction: Can $85 Billion in CCIP Value Support LINK? - index.vn",
@@ -38759,7 +38550,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "1298aa988f68cea4": {
    "title": "Cardano price on 29 Dec at 12:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -38778,7 +38569,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "0f6063c3c968147f": {
    "title": "Litecoin price on 29 Dec at 12:45 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -39522,7 +39313,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "7f3a7be09ca1160b": {
    "title": "Chainlink price on 28 Dec at 7:15 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -40375,7 +40166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "ab50cf81f9a442aa": {
    "title": "Convert 0.01 ADA (Cardano) to DKK (Danish Krone) - Bybit",
@@ -41991,7 +41782,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "54511236a4d14ad7": {
    "title": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin - Yahoo Finance",
@@ -43283,7 +43074,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "82e8f9ba091089db": {
    "title": "Cardano price on 29 Dec at 10:45 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -43302,7 +43093,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "e0950087e3799851": {
    "title": "Parliamentary panel flags gaps in India's approach to crypto regulation - The Hans India",
@@ -46340,7 +46131,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "111f786e2758c5e2": {
    "title": "Litecoin price Today at 8:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -46512,7 +46303,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "bd0c762bc2a04940": {
    "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027 - Yahoo Finance",
@@ -46664,7 +46455,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "aef8e5d3a3d9e35e": {
    "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge - Yahoo Finance Australia",
@@ -46896,7 +46687,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "b164c87692f03269": {
    "title": "Seven crypto firms approach FCA for authorisation ahead of new digital assets regime - Financial News London",
@@ -49263,7 +49054,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "f861076a6a7ab86e": {
    "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin - CryptoSlate",
@@ -50194,7 +49985,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "98ad937af9dbc198": {
    "title": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China - TradingView",
@@ -51056,7 +50847,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "cc854bc191706b3a": {
    "title": "Coinbase Solana Deposit Bug: Postmortem Details Christmas Exploit - CoinGabbar",
@@ -51735,7 +51526,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "9c9d09da3dcfb6dc": {
    "title": "21Shares to Close Ethereum, Solana and Dogecoin ETFs in 2027 - The Crypto Times",
@@ -52004,7 +51795,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "51aecc35c79c0ab0": {
    "title": "‘Damage Has Already Been Done’: James Lavish Says Bitcoin Won’t ‘Fully Recover’ Until It Becomes AI and Q - Benzinga",
@@ -52101,7 +51892,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "c09bb30450fb2dce": {
    "title": "Dogecoin Declines for Fifth Day as Futures Open Interest Rises - www.tokenpost.com",
@@ -54057,7 +53848,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "297a9ea0ab053b61": {
    "title": "Gold hovers near more than one-month low ahead of Fed minutes - CNBC",
@@ -54316,7 +54107,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d6b4c82f17bada87": {
    "title": "Vietnam’s First Licensed Crypto Exchange to Open Jan. 5",
@@ -54540,7 +54331,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3844370f9cf3a1c9": {
    "title": "Best Online Casinos Canada 2027 – Top 10 Highest Paying Sites for Real Money - Houston Press",
@@ -54788,7 +54579,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "492e1e3d15a1fcb0": {
    "title": "BNB Price Today | Live BNB to USD Price, Chart & Market Data - Binance",
@@ -54846,7 +54637,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 25
+   "cluster_size": 26
   },
   "380f8faa1526fd06": {
    "title": "Changer+ Launches Industry-First Wallet Score After 1.5M+ Installs - DailyCoin",
@@ -54955,7 +54746,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "46d6a42de9547dae": {
    "title": "Cuba tensions, higher oil prices and Fed rate bets - what’s moving markets - StreetInsider",
@@ -54992,6 +54783,175 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "5613ce61e65de12c": {
+   "title": "Bramble Adds Post-Quantum Signing to Starknet Accounts",
+   "link": "https://thedefiant.io/news/blockchains/bramble-adds-post-quantum-signing-to-starknet-accounts",
+   "summary": "Eligible users can turn on the experimental feature without changing addresses. A Dec. 30 forum post asks Starknet which method to standardize for deriving Falcon-512 keys.",
+   "published": 1798622063,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798622473,
+   "id": "5613ce61e65de12c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "23d7914aee6b0692": {
+   "title": "Bithumb CEO and Former Chief Indicted in Loan Case",
+   "link": "https://thedefiant.io/news/cefi/bithumb-ceo-and-former-chief-indicted-in-loan-case",
+   "summary": "Prosecutors allege that former CEO Kim Dae-sik obtained 1.1 billion won from the South Korean crypto exchange without putting up collateral.",
+   "published": 1798621749,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798622473,
+   "id": "23d7914aee6b0692",
+   "score": -0.052,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f9df88bc38a88a85": {
+   "title": "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAydTZGS3ZNYjV1c3BVYWRKdGU2MWJteWZUMUYycTVWRkxGZGR2ZFVZU3RHcnhhbHNLWDdqbU9RX28wQXRhak0waFdDTjhnaXR3eU9MOVFXYTQxWG93eHNTdWctbTY4Z24yV2ZjYg?oc=5",
+   "summary": "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced BeInCrypto",
+   "published": 1798619315,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798622473,
+   "id": "f9df88bc38a88a85",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "419f39ee024f4f17": {
+   "title": "Solana DEX Volume Falls 76% From January Pace as Market Share Slides - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0dKWGpTVW5yNFM5TjFHSGhJa3JwQlg5X1NhRmVJdFREV1hTSkRCYk9uSG5ua1Z5cG9GUlRCZ05nRms0SEwwdHdxNTV2TWdRekJkUFFWS1FVUWhDbm9BOE5TWXdnVzN4TzMzaEhST0wzdGhUZEtBaW9oUDktVUpFcGx0SlBFOFVNcjFNVEc3Z0FVaHRCYjJaMkZ3?oc=5",
+   "summary": "Solana DEX Volume Falls 76% From January Pace as Market Share Slides PrimeXBT",
+   "published": 1798621367,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798622473,
+   "id": "419f39ee024f4f17",
+   "score": -0.834,
+   "words": [
+    "falls",
+    "slides"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0b226d8eea6a0a74": {
+   "title": "Dogecoin price on 29 Dec at 11:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42VThJZC1YZGdBYnlFNHhLMV9qaWFKMEpLLUhicS05ak16QTh5WXB0UGRLMzBFZXNwYVo1NTJEM1A4ZUVLT1RNNHUwZ2NPckNPb0JFdENWV2FaMDg2WUo2RkpfQklaM0hrQTJFeDAzRzgtcndKOWVn?oc=5",
+   "summary": "Dogecoin price on 29 Dec at 11:30 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1798561800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798622473,
+   "id": "0b226d8eea6a0a74",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 26
+  },
+  "a738484fc20b32b2": {
+   "title": "India not ready for comprehensive crypto regulation, says Parliamentary panel - The Pioneer",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWVlSRlpnc3ZDNTE2NDJMUXlyTmFxR3IzQ0p2UWpmdVRHWkc2aG9rSFhEQWh0Tzd4UDVrQ1JWNnRjYS1lX3dxYUFoVF90ejdrQ1B1cHl0d2YwYjIwRW1iRENLR2Q4Ul83YzF5cWF5MHVhTnBlem90SmtXc1g5UEMySXdEVUtQRjBFOEtDc2JZZm52cHRuTTdEY2libXlsVUhhdVd1TXBqWUtTOFE2bHo00gG8AUFVX3lxTE5ZcEtrR2VvbXVRTFBFb2x2OVlqbkJLNlphemYyb2FFTmRlZ1ZaUnhrTUZ2eWdjNVg1S1JhZG1NVzZpaUhHamphODdfQjlqWDI0SnFDbGFHT2JBeW14SlpneVFMTUhNaVA5VVVMbXhnSmZjOGl5OXBzNWFVNGxvVklzRGpIUTlybmZzTm1kVktJeGNIem5CTTc5QTYyTWNReEVOMm91c0hZSlNOY05jLTR1ZGo1Z1JtVnk1WTJu?oc=5",
+   "summary": "India not ready for comprehensive crypto regulation, says Parliamentary panel The Pioneer",
+   "published": 1798621262,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798622473,
+   "id": "a738484fc20b32b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "774440aebb658030": {
+   "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3I5V3o4MERHRTZEenlRRl9kbDhub0J4T2xJWmhNbVZWUWJCYUtJb3A4ZjllRDUwZGNmYk13Q3hrdWlvOXBMRHdfdnpVWkR6MjFHZE5CcWtfX0hKNmNtUkRpUXo5NnhzSWdHMlFjYklwNmdnRTdPOFgzQXRxYk55NWdvcWhsaTFxS1l0S0dQcGVNcXhRd0ZTQUZxTHVRQVIzQzF1akNpUTZkbFBtcnpxcHJJLWFseUd6Sk9nYXhNTnhfV2s?oc=5",
+   "summary": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. The Motley Fool",
+   "published": 1798621561,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798622473,
+   "id": "774440aebb658030",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73564fcf9d17f9a2": {
+   "title": "Gold and Silver Price Forecast: Metals Slide Ahead of Fed Minutes - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdE1ncERiQTJjME55RzJxamlkYUxTOGZkUVBFaXpLYk5hdDNpNU9kLTBYelZRT1NSamVuSUF1RmpKU0M0RHU4aVF3QmVqOEJVUzJQQ1V1NFBRb2gyUDRSZGwyZmhFd3ZHazh5OWJrT0Y2cTcwUEc5SUNQMEh0OGlYcml2SnVWTTcwRjRzdllJLUYxUXE4LUlGOXIxLVptbUM5aXFlal9mc1pxV3l3THJkRTg5UEFtQQ?oc=5",
+   "summary": "Gold and Silver Price Forecast: Metals Slide Ahead of Fed Minutes FXEmpire",
+   "published": 1798617200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798622473,
+   "id": "73564fcf9d17f9a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c446e9ddce62e321": {
+   "title": "Gold Could Rally In 2027, But Record High May Be Out Of Reach - Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkd5cDZjSFVSRUpnX2doZUtEWDJHNkgwbDRyVjF1Q1IzWnFRaWlzYzJRVFFPTlN3TnFJVmhfYk9oYnVXbmlMX3FiVmRyUGF1dG1INTJjcGxWMVBTVVpVdkxuZnNRYmdCM21OVldyTm9UNzNLX2dBOE5EUGtFX3ZYSjFEV0ZyTHFFWUpwUktWUy0xX0VTVEt5NHRGY1ZXZldCNUp6WVJxZ2c2NDBxbHlpeg?oc=5",
+   "summary": "Gold Could Rally In 2027, But Record High May Be Out Of Reach Forbes Middle East",
+   "published": 1798621777,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798622473,
+   "id": "c446e9ddce62e321",
+   "score": 0.984,
+   "words": [
+    "rally",
+    "record high"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
   }
  }
 }
