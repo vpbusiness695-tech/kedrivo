@@ -1,143 +1,5 @@
 {
  "articles": {
-  "765453a3afa679ac": {
-   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-   "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
-   "published": 1798491372,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798491704,
-   "id": "765453a3afa679ac",
-   "score": -0.462,
-   "words": [
-    "approves",
-    "exploit",
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
-  "2234d1b8757495ce": {
-   "title": "Coinbase closes third Solana transfer alert since Christmas Day",
-   "link": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
-   "summary": "The latest warning stayed open for 15 hours and 4 minutes. Solana’s status page listed no network incident over the three days. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798491650,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798491704,
-   "id": "2234d1b8757495ce",
-   "score": -0.149,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "1c404ca6e402d806": {
-   "title": "Anthropic Estimates AI’s Boost to US Productivity Growth",
-   "link": "https://thedefiant.io/frontier/ai/anthropic-estimates-ai-s-boost-to-us-productivity-growth",
-   "summary": "The Claude maker found no clear shift in unemployment or inflation-adjusted hourly pay in more AI-exposed jobs relative to others.",
-   "published": 1798491152,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798491704,
-   "id": "1c404ca6e402d806",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f3b43f834e191c1a": {
-   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-   "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
-   "published": 1798491540,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798491704,
-   "id": "f3b43f834e191c1a",
-   "score": 0.149,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "5d60d6897a45c26a": {
-   "title": "Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmhwUXdFaHNNbEtDc2diMThaTlBFRE0xUnpTM3hoWW5TNTJCMkdVZlFHazRWZXBPNnh2c0xXYkpqeHhHTW1QZzN4QXJSel9ScnZmSm0zcTlzZzB4UXBwcXc2dU93WFUwOVBSY0NFZWwzU2YtQ3BuYzNKaWl4TTNTdWxOT2RwSFdMeTJCLUs0R1JUUkVPRG9z?oc=5",
-   "summary": "Bitcoin Forecast: BTC Struggles to Hold $50,000 Forex.com",
-   "published": 1798491106,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798491704,
-   "id": "5d60d6897a45c26a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "5b5b3cc35a3e50af": {
-   "title": "Trump-Era Crypto Rules Face Democrat Reckoning As 2027 Arrives | ZeroHedge - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aODlCREpvaWh6WVNBWGN4aGlVaVZINm5QSnF2TTBiTVFPOGdLdXd6d1l4Nmt6bDRkOF9j?oc=5",
-   "summary": "Trump-Era Crypto Rules Face Democrat Reckoning As 2027 Arrives | ZeroHedge Howl.Link",
-   "published": 1798491596,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798491704,
-   "id": "5b5b3cc35a3e50af",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fcbd0dd19a8a3e12": {
-   "title": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXFtaE5pQjFYcUVJT19hSXR2bG9HcjdQTDZpNjdJNXlOQUVQbUQ4Mkw1bVQ5SzdPS3Y1RDRISUp4QndiUUZWUUktUXNYc2k4RV9TVzYyVFF3N2ZMMUp2bGd1YlI0ajFQUXpIU0N5Y0UyLTdJMWVhREl4bnJBMFJpalpyMWdydW5pMDJCMG1QcVJsam9lVHhzUjB4MURUeGdzSUEyV09zbTczLUF0UkVIRWJn?oc=5",
-   "summary": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall TheStreet",
-   "published": 1798491600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798492271,
-   "id": "fcbd0dd19a8a3e12",
-   "score": -0.075,
-   "words": [
-    "fall",
-    "strong"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "afc0031a7483daa9": {
    "title": "Ethereum staking posts its biggest 30-day drop since May as Binance’s ETH balance grows - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYzFuU0FGZ3dNUmIwM3J6enRLenR2OHdVa3lQTzZHZnpRTW81d2tmRENLR2NhOU1hY3ltV193MGxSeDJ5TGRkT1FFbWNtLXF6SUZabDN6cHZUdDFGNzNlTXg1OGVvTHpqMktrZ1IyOGlDcHhYTG80aURpMU91cEdtOG5QSWNSaGxleWxYYUdMdEVFVGRhX2hFUlVhbkdwYTk3NGlwMjBUTkdEc1k?oc=5",
@@ -216,25 +78,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5ae051a10581d60e": {
-   "title": "Coinbase closes third Solana transfer alert since Christmas Day - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjVndksycWNpTF9LNXhrNGhqbF8yNXNTQV9BMDBJYTdEb2NDVjQ0aHRaZG9EQnpDVW1mMjd5MUFCNjA5NGFyYmlXblUxZXFDc2pKNDBoMDZTX1IwTGVWYkViQWd0b3FrY1gxVkRPWHZvb0Zxbkw1ZXpIcmYyNlpEamU0SVZURVllcUlQS2N3eHYwZw?oc=5",
-   "summary": "Coinbase closes third Solana transfer alert since Christmas Day CryptoSlate",
-   "published": 1798491650,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798492868,
-   "id": "5ae051a10581d60e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "59137dde012b8fb1": {
    "title": "Securitize pays Apple dividend in USDC to 20 Solana wallets - PrimeXBT",
@@ -316,29 +159,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2478120de4ae2636": {
-   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONVlQejBrUkVTaUs1UU5BMTdVZFhpWVBNcVJaOEhHX000bTVSQzJkaGVkMGxwdjJSaEZoOUwwems3Tjc1SG55aXpNRTUwOGhtb1d6MEhKbGpJVXRKZUx2dHJNR0MxYUtqTXVGaGtONHNoNHZfTFJxSmVzWkdSdWJfdjBKQ05EYTNIZmtvMWRLN2N0SkpObDNiQ1R2a0dEaVNZYjRGT2xJRzh4aTl5NnVkSVRrNXJrdmI0OWhMczRyc1JBWG5IV1E?oc=5",
-   "summary": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum TradingView",
-   "published": 1798491372,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798493481,
-   "id": "2478120de4ae2636",
-   "score": -0.635,
-   "words": [
-    "approves",
-    "exploit",
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
   },
   "1fdb6177a7031b21": {
    "title": "Lido Lays Out a Plan to Protect 9.6 Million Staked ETH From Quantum Computers - unchainedcrypto.com",
@@ -735,25 +555,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "98d8198bb2a4014a": {
-   "title": "Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VdlA1aS1RUTRlYUk0WElTeWdicV9vMV9jaFY3emdUVGpKanh3NmxGbGpjaURfQVdmMHpTcGZUQTI2c3B2TnFnZTJIaDFobmFXS0ZkcUFPUnBfRzVCOVFuMTMwb3pFempjc0JZcVowTmIwUk9MMXVoLTFPVQ?oc=5",
-   "summary": "Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move BeInCrypto",
-   "published": 1798491600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798495870,
-   "id": "98d8198bb2a4014a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "ddbd68b554106c85": {
    "title": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeXZ3c0xVZXgtaWE2RnRwZnluc1hVaE5NYjVWUGI5eFkycnpOOGVmcDlKM2syTTNhV2loLWJrYWFXTzJORnRESFRzTUxFY0Y5YkkxSE16dWhnOFZkdXp5YU9XRDVRaDhhUHFJXzBBT2pucWNYaWp0bm5CenlkTy13THdzT3Q1LWlhRUNuZjBKc1c1WjlJSzZ4a3lLUEVmbjQ?oc=5",
@@ -1134,25 +935,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0b7b3b54be58aee8": {
-   "title": "XRP Ledger Privacy Vote Is Stuck at 22 of 35: What Would It Hide? - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81VGxvLWR6SEplY2V4ZnpuRUFpZ3ZVbUZZeDdUcnlKeDJmb3JuUjNCdkVDdmJZbTBMdDBr?oc=5",
-   "summary": "XRP Ledger Privacy Vote Is Stuck at 22 of 35: What Would It Hide? Howl.Link",
-   "published": 1798491246,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798498268,
-   "id": "0b7b3b54be58aee8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -2183,25 +1965,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4f1db78f47ed1d7b": {
-   "title": "Apple dividend paid in USDC on Solana as Circle reveals how it worked - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM3dZTjFmTWY0TXdNbVRnXzBSRnpTcjltbnh2VHFEZkZrZ1NPRlVsTFo4bF9aWkp0bGRfWW96aU9wbzV0NGxiMHh3RUZjYlhSS0tvQXh3TjVTUG5DaFZjdzR6VEZLcVhiZzhnMHZJLUdSS3dERkJ3MnRVbmR1Ml9SdnlpS203QzJ6TFhMTUd4QkxpWXVuU3JiV0VXMV9Zc1JReUVuUk02MXc4RHJFYktMM1BfNExUV2RUWHRsdWd6bWxHbTRfZ0E?oc=5",
-   "summary": "Apple dividend paid in USDC on Solana as Circle reveals how it worked WEEX",
-   "published": 1798491647,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798506107,
-   "id": "4f1db78f47ed1d7b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -5601,25 +5364,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "12bb1e2793ec4db9": {
-   "title": "Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZmE0cGNTZ3o5aEU1c3BRMWpySm90T0lGLXdBc2VCeG5KZXFmNGpCalg3cmlMN0NpanVtTnE0YUtRQUZWMzNtYktvQnJHWEk1ckxqRFJDdVpCVmd3UzJiemNZNTZPbzVlQ0xKOTBZMzRpU1lvQ1BCUWN3Mi1La1M4alhUOVIwNVp4bllrNHVLb1VWU1czenEw?oc=5",
-   "summary": "Bitcoin Forecast: BTC Struggles to Hold $50,000 Forex.com",
-   "published": 1798491232,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798528877,
-   "id": "12bb1e2793ec4db9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3239459e87887823": {
    "title": "BNB Price Prediction: Jenner hardfork, neutral funding, and a $462.30 spot price keep traders focused on confirmation - Blockchain News",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWW1mMHBDNjViTEpVZXRQUk44NWlLV1ZKcHAyWVA3cnFUTjhSM1hucEM0WW53NHNpV28wM3NnN3pTcW85Y1hCU2ExNml6UndiYlphYVZsc1JjSlFMWlJSOUlKUXVkaU14QW9hQlRYbzZGa002bklRaFg4MHZpb1NGd3JhUUNPZVE1MDA5T2JXOUl2R3d6Zjg1azRaUWlHR2hfdnN2dA?oc=5",
@@ -6326,23 +6070,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "4c11212c5328089a": {
-   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOek15Y281VUZsSTBqMGRkZUk2Z2RnT3BURGtHejEwMnk5MkNCNnp1RllXSU5JZ01kX241ejhIWkhwZDdUVXJ1NW45WGZkcTA2VlBRQnZmeVdKYTNSXy1hT2N6RVhlakVDcUh1ekVHb2JJQ2N6UXNYaC1HMGwzalFwaHpCYzRUQ1VjUEZhdHNKUWtlemhoOHkzT242WmpBQ3NBcTRuNEFqUlNjeVEwYTl5RXFjakpyLTE1V19sT0VOTmk2TVFDTnc?oc=5",
-   "summary": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. MarketWatch",
-   "published": 1798491540,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798530691,
-   "id": "4c11212c5328089a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "46669f0135acd41c": {
    "title": "OKX’s X Layer Tops 10 Million Daily Transactions",
@@ -9667,23 +9394,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0a0a46e1bc762dfe": {
-   "title": "Securitize distributed Apple token holders’ qua... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNckZERHhfcjltSi0tTEEyUXpmR1VJNUZQS3NOQTJxVUF0NTlGRml4bjNTd0FkTnZieGwyOVV6V1VTc2hZcmZhRWFpcUJHWThNemxlY2hkYW04UFM3X2NRZjRCVWRDMzJxaVRGa0t0RnhaSFY2dFRaa1ZRdFNjRzhZSjQwb2Q4XzdUVXItUXB3?oc=5",
-   "summary": "Securitize distributed Apple token holders’ qua... Pluang",
-   "published": 1798491445,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798542114,
-   "id": "0a0a46e1bc762dfe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "615426d3741d7dd7": {
    "title": "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA) - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWmdQSUx3N0w0akJYdHZ1MWw0NWQtLXVUYko1cmdvaXFvVU0zeG5zalpRaFJndHpmMl9pUHdMWFZhN0hUUFRwenRqalhfLTE0VzM2NUNQdnZ6UHowRDgtSXRlZGMzYmJhanRMUEE1N3RLM2R4NHIxU3ZNWXNOLVdrUW1CWXk0V3RlQ0oxcnFweC1icTgyZnphV2NiMjJlX2JkSGRYenZoQnBuN29hUUx2ZUpOSm5TM2xmNlFnRmp6UW8wWUtMNnV6c0VlTVpESjNZb2FiNDNsSklKYmMwNnJXWmN4eFFUemZjNE5VM0paZndROEZDdFF0X0ZLZlVlUllrX281UEhjamJKalJjdzNz?oc=5",
@@ -11397,23 +11107,6 @@
     "BTC",
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b59598e003491962": {
-   "title": "Advanced AI-Powered Crypto Investment Research Platform - SoSoValue",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43ZzNVbXRoTXcyZUlTbEEwTnVIa00ydzhnbWRkdV9TSUFEdlhZTkxPdGM1Uzg3UWVpZHpET0F5WGxkWm9GLWF5bmI2TDc2VVRZWmxqYXE5dGs1QQ?oc=5",
-   "summary": "Advanced AI-Powered Crypto Investment Research Platform SoSoValue",
-   "published": 1798491699,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798546265,
-   "id": "b59598e003491962",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -27485,7 +27178,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5094cc901882465f": {
    "title": "Form 4 Grayscale Ethereum Staking Mini ETF For: 29 December By Investing.com - Investing.com Canada",
@@ -28388,7 +28081,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d60a7d7e21e0cc07": {
    "title": "Cardano price Today at 4:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -31546,7 +31239,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f19e5b5d0933836e": {
    "title": "1 PAXG to ADA - PAX Gold to Cardano Live Exchange Rate - Bleap",
@@ -34795,7 +34488,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a1a7e4c33142869c": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 Holds as Futures Positioning Stays Long, but Spot Sellers Still Control the Tape - Blockchain News",
@@ -35104,7 +34797,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "de6e6d45a397db6c": {
    "title": "FOMC Minutes Today: Why Bitcoin Traders Face a Key Fed Rate Test - CoinGabbar",
@@ -36874,7 +36567,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a90de6edd344d1f6": {
    "title": "Three 21shares ETFs tracking Ethereum, Solana a... - Pluang",
@@ -46962,7 +46655,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "5183adbe0d5227e9": {
    "title": "A BNB Chain januárra tervezi a posztkvantum-aláírások bevezetését a főhálózaton - CoinMarketCap",
@@ -47404,7 +47097,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0558c809d637dc04": {
    "title": "Crypto summary for December 29: Mixed market, Algorand +9% - Bit2Me News",
@@ -50023,7 +49716,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5771906126fe44ef": {
    "title": "Cardano price on 30 Dec at 10:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -50448,7 +50141,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a52528c83d5b31a0": {
    "title": "We Asked Claude AI Whether Hedera Could Become More Valuable Than Cardano - 24/7 Wall St.",
@@ -54231,7 +53924,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "2051bb8f73f2bc0a": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54755,7 +54448,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f7150249f180ed72": {
    "title": "Shopping on the internet with bitcoin: a guide to the process - Burlington Times-News",
@@ -55039,6 +54732,151 @@
    "score": 0.221,
    "words": [
     "higher"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ea6a348fa27276d": {
+   "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+   "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+   "summary": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
+   "published": 1798664212,
+   "source": "Decrypt",
+   "kind": "krypto",
+   "first_seen": 1798664504,
+   "id": "2ea6a348fa27276d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5a6a7596993d20fc": {
+   "title": "Waystone Draft Keeps Bitcoin’s Current Schnorr Option",
+   "link": "https://thedefiant.io/news/infrastructure/waystone-draft-keeps-bitcoin-s-current-schnorr-option",
+   "summary": "The Dec. 30 revision brings Waystone closer to rival Hashstone, but the two proposals still differ in how they verify and combine signatures. Waystone has not been activated.",
+   "published": 1798664141,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798664504,
+   "id": "5a6a7596993d20fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b5a80ec53b3adbd": {
+   "title": "What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2Rfc3BGYy1VTFNvamhzRXlzUUhyTnpuZFhhOG1lM01mNjZxWGRNdXBiaE5ZSVd5RUJ4cENyQjZzWEpFMlRRSXQ2RDUtOFpjTFZnVEdfU3pIa09nbS1na1FGeVhCc1I5elUwMWRIeExLV2I4UFhDNldXeTN4dGVCUGVJSkFDdWhNOVRFbElLUEY2MzE5dGxVeFBmTQ?oc=5",
+   "summary": "What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today? Yahoo Finance",
+   "published": 1798663377,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798664504,
+   "id": "1b5a80ec53b3adbd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e85f0c0c39e7d093": {
+   "title": "Fake Solana Deposits Cost Coinbase $87.5M on Christmas Day - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXZzU3E0NkR6OUdHYUpoaHJBVWdKMHdjbnNZTTRvNXhyUTFFYlRxVU9nT0FURENSU1VwdUFPU3k1aWJTQTBqZEVqdDBReGhRc1B4THlJcFlTeUJXQ3pZSXE5b0JrbXNwTVVKcmxuekJYWkVtT3dTdlFlRlFLY3J4QU1lWnVudHpQRUtRbm9uMmZ3ZEk?oc=5",
+   "summary": "Fake Solana Deposits Cost Coinbase $87.5M on Christmas Day CoinMarketCap",
+   "published": 1798663500,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798664504,
+   "id": "e85f0c0c39e7d093",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "61eb6ba97be69d6b": {
+   "title": "Ritual Price (RITUAL/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WcFFXZURta3hHRThOa0l5ODFXSnVVd1UtOFQ4ZlpIZnZGXzNoaFVuNnF1MGNlelg3dEwtTXhYMVoySlBEVklRUXVkbkkyTE9R?oc=5",
+   "summary": "Ritual Price (RITUAL/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798606320,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798664504,
+   "id": "61eb6ba97be69d6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "085793513b39fee3": {
+   "title": "'Almost all' US Fed officials see more interest rate increases needed, minutes show - www.thenationalnews.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRjNHX25VUS1UcjBuU3lJb2RtY25COHRLYUlXb3o2N3VscWw3UDlGUktMZkc3X2RSMkNTMlE4ejBjWGJLSmhqRmZ3SEpUSmhTVDliR3RCVGRFRU5ZMWQ0TXYtTnFSeUpVNEpYamtlcEVTYVc0NkpYUDBmbjVvb285NlprWlVVR1lwOG93?oc=5",
+   "summary": "'Almost all' US Fed officials see more interest rate increases needed, minutes show www.thenationalnews.com",
+   "published": 1798664335,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798664504,
+   "id": "085793513b39fee3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bdbeb0022ef9f385": {
+   "title": "FOMC minutes show Fed sees more hikes needed in 2027, two voters favored 50-bps hike in December - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDlIb3VpVmZuM3VNMlhzV3pNVU03Y193bzd1dUI5cmFFVjRhWE16dG4yS0ZVeDgwdk40amNZM2VqdllHb1F6STBEcnZLNGkwNWtkSDhsQjRRZWxVRmdzMlBKd1ZmdXZnbWNuQ0FuNllTTnprcFg5VXJxMHZ6VWpfd0UxbDQ4LUNlZVN3MUc1NGd2bWp2ekNnX0JYbHc5azNsMUNOX0RwMHJ1SldCc1hDdG0tV0ZURWZFVzAtcFB3?oc=5",
+   "summary": "FOMC minutes show Fed sees more hikes needed in 2027, two voters favored 50-bps hike in December Kitco",
+   "published": 1798660814,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798664504,
+   "id": "bdbeb0022ef9f385",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6e2fcd2927c6be21": {
+   "title": "US Dollar Holds Gains as Fed Minutes Signal More Rate Hikes - Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORFpGWnNJQzJwVUlmMWhZcVI3ajF6UE9YMEdxQTYyVmhkcjhpSmswaHVOMzRUOGZ6TXMxWWNsWmhiMXlPMmtzRTRhczNvM1NVMDU4Y2VQcW51QkJTcy1GUzZHSmFybDNCLV9KRmNiNE1pN2xuOEtkaVpVNU5sbjBBWWd6MnJTZw?oc=5",
+   "summary": "US Dollar Holds Gains as Fed Minutes Signal More Rate Hikes Global Banking & Finance Review",
+   "published": 1798661245,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798664504,
+   "id": "6e2fcd2927c6be21",
+   "score": 0.537,
+   "words": [
+    "gains"
    ],
    "coins": [],
    "macro": true,
