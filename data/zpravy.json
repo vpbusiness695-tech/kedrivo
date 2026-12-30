@@ -1,118 +1,5 @@
 {
  "articles": {
-  "bfbaec241db2935c": {
-   "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHR3c3ZPTHQ2eDhQbUYxN3ppTTIxRzJzUkNUR2NiUEsxeVBSWXltaDFrSE1vWS1uMVhjUmRYMUNKMUgxeVhMZ3k2MVlWdUZUY2U0SHpidWlxd0hNQlJxSzdtbGdqTFNJWkxrXy1ySTQyMDQ0eVdnRHFQUDdsY3dYdGZIZU1OenI4ekw3VzNkVldtT1lpdExYenQ5WERpMXVDUGFHV1A2Q1JuQVhfUUdxMWJ5eG0?oc=5",
-   "summary": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs CoinDesk",
-   "published": 1798430640,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798431063,
-   "id": "bfbaec241db2935c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "2456e7a82731e305": {
-   "title": "XRP price at Dec 28, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS21sY3BoOHk2eUZncTlaamJnYW12M21taDVsZTVYTEFHdjc4SzRjMG9HeVZGVW1LS3ZuczRfeXBkZEpHZUJHWXc5eDlTdGhwcnZhblFpcEM0UWEzMjFIX2NrVzROeVpiWGYzcHhlQXlsRmZLc05EZUhFMkhqRHZLcDdKRG9SU2NPMWhDYmNWR3BleFluUzZGQUNNakxDcjNES01QeEw1OTlTNWg2Y1B3?oc=5",
-   "summary": "XRP price at Dec 28, 2026 at 12am EST Crypto Prediction Market Robinhood",
-   "published": 1798430758,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798431063,
-   "id": "2456e7a82731e305",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 26
-  },
-  "013228072ca3dee9": {
-   "title": "$50,000 and $1,600: BTC, ETH Remain Stalled Below These Levels as XRP Retreats – Top 3 Bitcoin, Ethereum, Ripple Price Predictions - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSDVzeGtkTS1RUXo1TnFwWTh6Q2c0SG0zOFN2SjRaTlppNktZMVVreGs3UlBCMGNjeWlEaF92djNHWktlMWF2bnlWTkFmSjFFNDNzRmdWQURHejk1SGJreGlSWUVnTGZjMFJiNk9jNFdaZU40eEF4b09uUkdfV09MbmV0TWtZb09VZzRMMkVaS1VyMWUydDVJRi1MSW1vRElEYnpmQ3B6b09Pb0oxTUdqMFd2ZVNueVV0elMwVDItQkN0emJSV2EzNkhxUERVVlZRT2g0MW9peU1zT0NkNkVHQXZ3dU1HS3p6N1RfcVNHMFd1YU1wZmc?oc=5",
-   "summary": "$50,000 and $1,600: BTC, ETH Remain Stalled Below These Levels as XRP Retreats – Top 3 Bitcoin, Ethereum, Ripple Price Predictions www.tmgm.com",
-   "published": 1798430553,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798431063,
-   "id": "013228072ca3dee9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b000934276001128": {
-   "title": "Zcash faces tighter privacy coin rules worldwide - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnh6aWhGajc2SVAxbFVkX2N5Ul81bl80b2wzNUdtS18xUW0wMW9CX0s1a21odjZja0s4cW42dXFaNXFfZmgxOUlSX0FkX3VSZ0oxM20tUFJDN2lQRTJLNHNTbkhYcXB2dW9pdjN3aGpLa19BNmdLR2tQMGlHbElpeE85LUg?oc=5",
-   "summary": "Zcash faces tighter privacy coin rules worldwide grafa.com",
-   "published": 1798430609,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798431063,
-   "id": "b000934276001128",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6a113edc75829242": {
-   "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - bfsi.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeFRKVnRmM1dnMHJ5YkREQ0RWdlNodHdRNy1yMy1ZUHRmY3pZcnhHMExOR0hiMVI0emgzWExEUTBGakkxTkRhRzhGeTRuZXZoNXRlTzh3ODZjOVBHZUxFNzVwUVAxdHRneExRTndjcWpnZ1hGU1hRRVBtRU9RVTJ0bWZhendtdWt3NERfcjFTZU9sN3FINDdyQ1pVX0g4Y25LMEpTN2tpWkVVSklKYWtDNVNXaXcxX1d1ZTVxckYyNXI2U2VRYnRZZzRzVFI0QUZSRUw2VXlMS2t2QUFXZi1qRmJIVWVhekk0Z3NKTjdLUU9RZkxLemY40gG2AUFVX3lxTE11V0w4dXJrd1lYUjRkQXk3V3l1SDROU1N6WkVoRURYMUUzU1hOVGVxb0ZUTkhlcFFzejZCYXdnV2diS0pJQ2RlUmUxTDVIR1Bsel9Ob3A3ekpiUnk1elBIdEZUbXpsN3REbmlObmNMcEVNc1NwSEpKTVlRRnJ0MjdPOEF3WlVaOVFiMkdmeUhfWlVwLWhlbi1QVnpKLVdfZ3Y4ZWd2dzNOdnVKMVNLbE1jdW1aYzR3?oc=5",
-   "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh bfsi.economictimes.indiatimes.com",
-   "published": 1798430972,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798431063,
-   "id": "6a113edc75829242",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "786b3eb301e4d2ef": {
-   "title": "Silver Price Forecast: XAG/USD tumbles to near $41.70 amid hawkish Fed prospects for early 2027 - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ05XVUlTUTlZZFc2M2VuRFJBUXJOZTJDdy1NSFVQQy1pZjZKel9xd2ZYNVB6eWhQWExadUhIN00tNndSYlFBTzV0YTBMc29NTHEyS3FpeHdvT3NKcUdWRm5vSDNlVDg3dGxXc0p4MWRGOVFHbk8yY2huODVHVFF5ZTRDRHJMdmdHaWhEazBsWjFNUnNPdFlOemhnSUl6aWdlbHVrX0NaQm1nQmE3Ny1ad3dtbXU1QU9qWWNwVVJYSjNaRVozREVDZVozM1llT3hYQkphVU5SQ0UyTENLaWpZbmViOHZJSTVWTzlLQkFvOA?oc=5",
-   "summary": "Silver Price Forecast: XAG/USD tumbles to near $41.70 amid hawkish Fed prospects for early 2027 www.tmgm.com",
-   "published": 1798431025,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798431063,
-   "id": "786b3eb301e4d2ef",
-   "score": -0.966,
-   "words": [
-    "hawkish",
-    "tumbles"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "c0bf839da202cc8e": {
    "title": "Singapore Charges Megaspeed in $162M Nvidia Server Case",
    "link": "https://thedefiant.io/frontier/regulation/singapore-charges-megaspeed-in-162m-nvidia-server-case",
@@ -170,46 +57,6 @@
    "big": false,
    "cluster_size": 23
   },
-  "436ec6cba8928b14": {
-   "title": "Solana spot ETFs saw $2.28 million in net outfl... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY0xlZnhqb3JCdlFsR212d01tSWs2ZWU2QkFsQzhvOEhINHV0NkhKU3U5dkU2cy1ucUVublBtNVBKNlU1bk9hZnltcWFXblRZZTQyTkFmSXpWS3BZUVFTUTRWX1RMSUwwSlJ5cHlCamdrQkN0NjViNWZxSk5wMk9RZWZrNC1tQVd4bTlpaw?oc=5",
-   "summary": "Solana spot ETFs saw $2.28 million in net outfl... Pluang",
-   "published": 1798430958,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798431667,
-   "id": "436ec6cba8928b14",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9b1943b7b831def9": {
-   "title": "XRP News Today: Long-Term Holders Say Token Is A Ghost Town After Lawsuit Win - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ2dwZ19mZm41TWN6bG5oYjU3bkR4aTM3empfOTJ6dzNLR29lc2JmTmVINEY3UE5VRWJ5UVZtVEpfaTA0N3QyeGEtUW5kSHRLam9BVC02UlJLcjF3SDhJNWUyLTZnWkcwdGMtTUN5TXc4cjZLUFA0bFpTNldWNUE4SUpIdDhYemNscnpkdlVlNXAzTS1SQUN1VkNGMWdCOC0tMml1NTVOb2QwNTBSOV9SQlVrSGxUZWPSAbwBQVVfeXFMTjdDVlNhMjRva3l2S1BwRTZZTlNPd0k1NnBubDNGZ3dRMmI0bzZkWW54bnl6TWppLTZiOWVQXzBEUlgtcFBDS0JPLU9NNHN6UzhURXBhU3NGNlhrQjVuZ185NlRVdTd6THB2OTdLRzNnT3lhcmJwWkVSSGpFc0U0OWM2bm8wR1hfTmxfSEtMcHZGQm5ycjdaaUgtcHAwTXFORlVOSDJUZ1d5ZlZrT1dDX1ZQai1FcVpvU2w0UzE?oc=5",
-   "summary": "XRP News Today: Long-Term Holders Say Token Is A Ghost Town After Lawsuit Win Coinpedia",
-   "published": 1798431053,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798431667,
-   "id": "9b1943b7b831def9",
-   "score": -0.809,
-   "words": [
-    "lawsuit"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "4608897c185bf67f": {
    "title": "Private Credit Expands into Obscure Niche Assets, Buying Everything from B-Movies and Garbage Trucks to Whiskey Barrels - WEEX",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNXM3WFdQX2tHa3p5Q0JaUENCSnppeEliSEZ5SEw0Vm0tUVdxX0tybm9jM3pubmUxNEdSaDlWQWx2MElmZzMtUmFPa3pPNnlybEVxcnNXRnpZd2UyZmFkajJ6OTJ5LXlOQ3FHa3dzTFVVNHFFT2tqaEh0MDRSbExEeTlCV1FzVG52YVlpTGw1d2JPOFJxRnd6QlhsV2xUaURlWW05NEliRmVWeURTUTUyb1lYcmZsNjNVbldYYTk1UjB6RnlXLUFVaUFKZXBBek01LXNWWjBvSTY5ZEZwN2g3UkQ1MEt3RUhIellqUldGdHRMcEh0NWJ3eWctSlJhTVlfeHdwVmR4QQ?oc=5",
@@ -247,43 +94,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3ec2e834f29518a0": {
-   "title": "Gold Heads For Worst Annual Performance Since 2013, Prices Slide 1% - BusinessToday Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnRoOXE1RHRaQ2hfenExTVZYelptNWJBOVc4amYzWFpzRUN2M0s3N1JxckxORDJPUHV3WDhJNkhHUkdSaFpaaVltVUxyX0FkS2FYUUYxS1E5dUp1MFI3QW0zY2drNGtqb2RZWmt5ektneUQxSUdMdno2N1F6OW55VmZlZWk1X05NaHBsVU91dk1Db19iN3oxeU9BSDJ2RTNwVUU4NWxCdFk0akszRk1r?oc=5",
-   "summary": "Gold Heads For Worst Annual Performance Since 2013, Prices Slide 1% BusinessToday Malaysia",
-   "published": 1798430868,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798432302,
-   "id": "3ec2e834f29518a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d2817868c186799": {
-   "title": "Silver Price Forecast: XAG/USD tumbles to near $41.70 amid hawkish Fed prospects for early 2027 - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdGRqRHQ1ckYyUGE5NmFSb3VvVE9mX05wNURDU09nWmhtb0l1VGhkR0w3MmVsNjZhQmRTLVBfYk5UZ0lIZ1BVZHZld3lQem4zVEZqUXRvRUk1dmFPVmdsb0dDSXBYZDNtcU5CNFJBbUZreDZnOXg4aHJPVlpsQmFSV0c3OTJGS3hrV3FjM0h6eDlxMnRKNnVySFRVMUZZWGFUZGUtUGQ3blNxRmZ0NWJYakdEMVU4U0FwbjFfQnZLdGRMRXBueDVERnRXbnVOeUQ2LVQ0c1BERHBYZXRQOHFBNEVicWNyY1hUOHJSeEM5NndiT1k?oc=5",
-   "summary": "Silver Price Forecast: XAG/USD tumbles to near $41.70 amid hawkish Fed prospects for early 2027 www.tmgm.com",
-   "published": 1798431023,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798432302,
-   "id": "7d2817868c186799",
-   "score": -0.966,
-   "words": [
-    "hawkish",
-    "tumbles"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "481a346b26a2ea5c": {
    "title": "Gold Rate Today: 24K Gold Falls to ₹1,27,250 - HDFC Sky",
@@ -333,25 +143,6 @@
    "kind": "krypto",
    "first_seen": 1798432890,
    "id": "93df59f772e4b605",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bca403860019498e": {
-   "title": "Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXp4aUxoaFp4RHlyY2pXNHJVeFk5aTh1RmZQMWlXLUFKSzdzYmNlTDQ1bG9ocF8xUUFVZTI4YTk0SWNnTl9TamZ0Qnl3SDhwS3ZoMUtVQ3U1VnFMWFlfQTg3UWVwMm1wSHZvSVF5Sk1zSmZIMXVKSFRJYXY2X04tTEV4dGNoUmFaYnlnbXVVX1o3c3lRZkxya1VsSzd0eXhjX1l0Q29RZw?oc=5",
-   "summary": "Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked Yahoo Finance",
-   "published": 1798430760,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798432890,
-   "id": "bca403860019498e",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -805,25 +596,6 @@
    "big": false,
    "cluster_size": 22
   },
-  "b89e4800f3217b43": {
-   "title": "KCEX opens deposits and zero-fee trading for Meowchiavelli on Solana - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2lJRTAxN3IzQVlYQ2xzRk9WeFlEcEZaWndYT3hNTFJ1UHcyakJFdXNfbEZVYmhBQ0gyUkxud3RvVTcxV2hmdmg5bGx4dW1YVFRsTzBpOS0yZlIxbmxVYjgySGpuN0RBZ2FSMzY2MkcyMnV1N0JUaEtVUmVXZ2hLVXNldDNQZFA3cGdQVEFBbS1ZeFd6dmc?oc=5",
-   "summary": "KCEX opens deposits and zero-fee trading for Meowchiavelli on Solana Traders Union",
-   "published": 1798430661,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798435264,
-   "id": "b89e4800f3217b43",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "495f878104c950fb": {
    "title": "Dogecoin price on 27 Dec at 3:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yWnFCcHo1VzZnRUtIcl9CN3FidEE2bUtNZXVsSkVrdVRBdkVYdWYzdzNjWEIxbk9oVDlhVlJWR1lycXJqNDM2WDNFQnVwMkNkUU96Z2hQdXNBVmFLOU9QYndQa2RUTWRpSVBwYnJmR3ZwR2NDSnc?oc=5",
@@ -842,42 +614,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 22
-  },
-  "ad251d9756e5f088": {
-   "title": "Gold slips as Fed rate-hike bets dampen appeal - cfo.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdmNhSUlxbEtNMUNidDJKQ21jb2VSeTNaTl9JSFF2OHVOUHJydmxWaC1LLUc4N2xOWElXbGY4UHdzQVJXSktEX0EyaUxseHV5OGN3VFRZMnBoVTYzbmVXbVdqUjlmckI3YjUyUGM3Y01LbHFWZ2dDNlF3Wk9MQ2R4LWlCS1FiMmdsOVFzUHQzdUJvckNveGJvYkdYb09WYkZFeHRqWGVaUXVxR1M4c0hzcldCM3RldTB6QVHSAaoBQVVfeXFMUFVxSjhWRWMtNUZfNWs5ajZHcG1qNWNqWEF2X1dsZUItcE1GdUx3NzBVZ1RkRF93Y19kOVdWaGdGUnk1Sm1JdElEMTZ1bnctNkpwMmNuc3VNTkNMQW9RbHd4akxIeUR2ZTNyTmpna1F2ZlU3TjFXUDhMSEtGdHo1M0NqNGJ5QWM3cXNUUXlxQlpITENtNkFFeEhINmR5bzR4dlJsM3hzdFl6S0E?oc=5",
-   "summary": "Gold slips as Fed rate-hike bets dampen appeal cfo.economictimes.indiatimes.com",
-   "published": 1798430783,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798435264,
-   "id": "ad251d9756e5f088",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "998877697e7fd245": {
-   "title": "Trump Calls Federal Reserve America's 'Biggest and Most Dangerous Enemy' in Fresh Attack - International Business Times UK",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWU5ndG5ZMzA5dXl4VVJnb2ZPSkRmMUVoaE1EdjRyeDdXQkdTa2RXTERxUlNNV0NOTzJxQmZBa19ybU9fRkVOeURmZTdqS0JxWVFhalJ6bVZYay1jYU1kTGdBdkFwTEN5bU9ZMy1lVl9aZUtFMmlXckFVRjRxOXlBV2Vxa3VWMndTYlhPRA?oc=5",
-   "summary": "Trump Calls Federal Reserve America's 'Biggest and Most Dangerous Enemy' in Fresh Attack International Business Times UK",
-   "published": 1798430517,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798435264,
-   "id": "998877697e7fd245",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "404e4c6ba59f8ea3": {
    "title": "Gold, Silver price in Bangalore today, 28 December, Monday: Check latest 24K, 22K, 18K rates as yellow metal slips 1% - Livemint",
@@ -1208,26 +944,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "90a5f1a751a56efa": {
-   "title": "Silver Price Forecast: XAG/USD tumbles to near $41.70 amid hawkish Fed prospects for early 2027 - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY1kwc195clM1RHU0aWlPS1BvRmFCVW1YSXRwbTVONE9JTU5XRktJNEdFOGtpYk1BXzVVZmE1MWZrN1Nfcnd1a3V2ZE12WFhXMVVaLUctWm1CblVIYThlUklFWjNqS1hYVGtnY0Jac3FvRnFyd2I3TUNVLWJpbGNNdHJBbHp0UV9GVk9oOTczRUF0RFBKY1lSTmtnMG1QQkZxV0ZBcWpweGRiR2pZNW9BcklZQXVrZnBUeC02RlBfN01MQlUwWHJ0Z2JkOVFpcUZ5?oc=5",
-   "summary": "Silver Price Forecast: XAG/USD tumbles to near $41.70 amid hawkish Fed prospects for early 2027 FXStreet",
-   "published": 1798430811,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798437070,
-   "id": "90a5f1a751a56efa",
-   "score": -0.966,
-   "words": [
-    "hawkish",
-    "tumbles"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "0206d68caa32d3e3": {
    "title": "ETH price range on Dec 28, 2026 at 1am EST Crypto Prediction Market - Robinhood",
@@ -1942,25 +1658,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "384bf056aa021048": {
-   "title": "Can the XRP Community Burn Ripple's Escrow Without Ripple? The Rules, Explained - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kVUR4UkhrclgxSVBkazFpMVJreHpCUEhGSHcwVHRyYkpIbVhkRndkN00zNFBRdFRqWWdCMEF3R1lsejVzZWY2YUxHRXgyMi1kLU1xNWV1UkJWSlFyb0diZm8tUzFfR2dtWjdid0t5eUcyTk0?oc=5",
-   "summary": "Can the XRP Community Burn Ripple's Escrow Without Ripple? The Rules, Explained BeInCrypto",
-   "published": 1798430761,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798440084,
-   "id": "384bf056aa021048",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "5e66f382e0533d5a": {
    "title": "Dogecoin Supply Rises 7.38M Coins Between Sunday Readings - KuCoin",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFNWdHZmMmNOaTlwNTMzb1BockI4RFEyZGRzYnEwRlpyXzVZWWFDRERoLU02NlE1M2FCUTVJZlhyNlFydVI2UE5nN0tSY0NXYXVSMFM4QlRENm5kSEV2Ti1JdWQwaVowUV9nNjZKekZIcUxBWC1HSkdXbHg0eHRNNFVsYXpwbDBVa2FIN0NfRER5NFlDNHc?oc=5",
@@ -2150,25 +1847,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "6b99bc9cd0da6c92": {
-   "title": "ETH price range on Dec 28, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbEpkcHFOYk5CNkx4M0czckpsLUY4RERlZ09VTHhXYV9WdmFqbFdtTXkwbHAtUjh2YkNueE00bE1naXdEcE9kX0xFdDJodENLazhvSm1kZ1dFYjJUeWl5RVlrWUdMcjN4aWdMNUR2VV92aUlFOWpBRlY4MEN4M3VJZ2NpdkR1UmtpNnFsSHdCWlh2QTJpcGZHNEF6alhuMVZJV3lzTElocjBDekVOQWpqQjIyc2twZXM?oc=5",
-   "summary": "ETH price range on Dec 28, 2026 at 12am EST Crypto Prediction Market Robinhood",
-   "published": 1798430757,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798440674,
-   "id": "6b99bc9cd0da6c92",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 26
   },
   "d6a0cb01ec40f579": {
    "title": "Whale buys back about 10,973 ETH for $18 million after selling 47,890 ETH - Cryptonews.net",
@@ -23711,23 +23389,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "b4236a94a5f20eac": {
-   "title": "Zcash faces tighter privacy coin rules worldwide - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYkNsNFNpZmZBTWdtNzNqQms2LS04ZlRFekR2N1A3ckhpSzZlTFNsX294SjlLN0R4NWJMN1pGc2RFQmYzTWZKUi1QNGJobmxGRFVNLTNQcnFrREVZTWEtRUlWRnU1OVRteW5WUGdob1BZbVFRTHl0RTlnVDRhV0xrSGdQYktBeXJM?oc=5",
-   "summary": "Zcash faces tighter privacy coin rules worldwide grafa.com",
-   "published": 1798430585,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798500065,
-   "id": "b4236a94a5f20eac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "0cc7accb512f8135": {
    "title": "Ripio Users Report Withdrawal Problems During Maintenance",
    "link": "https://thedefiant.io/news/cefi/ripio-users-report-withdrawal-problems-during-maintenance",
@@ -26928,23 +26589,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9038b2797a25a2f7": {
-   "title": "NetNet Price (NET/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BN3g2aXpEekM1SFF1ZXJhYS15T1I3S00ydENHakQzZ2JXWmk1VWg1LXRTN21laVVsZjZVZUVjbkxNV0oxRm5EUnJvMEV6Z2Y5?oc=5",
-   "summary": "NetNet Price (NET/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798430940,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798516913,
-   "id": "9038b2797a25a2f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "c2645bb264d73b6d": {
    "title": "Cypherpunk Technologies Tokenized bStocks Price (CYPHB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -44888,7 +44532,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "286c15856aa6704f": {
    "title": "Lite Strategy faces Nasdaq minimum price deadline - grafa.com",
@@ -45179,7 +44823,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "1298aa988f68cea4": {
    "title": "Cardano price on 29 Dec at 12:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -45198,7 +44842,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "0f6063c3c968147f": {
    "title": "Litecoin price on 29 Dec at 12:45 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -46795,7 +46439,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "ab50cf81f9a442aa": {
    "title": "Convert 0.01 ADA (Cardano) to DKK (Danish Krone) - Bybit",
@@ -47769,7 +47413,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "169c7da566ac4683": {
    "title": "Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView",
@@ -49703,7 +49347,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "82e8f9ba091089db": {
    "title": "Cardano price on 29 Dec at 10:45 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -49722,7 +49366,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "e0950087e3799851": {
    "title": "Parliamentary panel flags gaps in India's approach to crypto regulation - The Hans India",
@@ -53084,7 +52728,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "aef8e5d3a3d9e35e": {
    "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge - Yahoo Finance Australia",
@@ -55683,7 +55327,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "f861076a6a7ab86e": {
    "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin - CryptoSlate",
@@ -56049,7 +55693,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7268d54909cf2975": {
    "title": "🥇📉 GOLD HOVERS NEAR MORE THAN ONE-MONTH LOW AHEAD OF FED MINUTES 💵 | FinSquawk on Patreon - Howl.Link",
@@ -56101,6 +55745,143 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "145dffe095fc5e63": {
+   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+   "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+   "published": 1798603096,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798603870,
+   "id": "145dffe095fc5e63",
+   "score": -0.956,
+   "words": [
+    "exploit",
+    "halt",
+    "loss"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "6010c27e99ac560c": {
+   "title": "Coinbase Loses $87.5 Million in Attack Exploiting Solana Deposit Flaw, Says Customer Assets Unharmed - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qSy12LWptZDR5R2x4S09uUHhwYVlzNHlaT0RVZXdQZ3J1MFR3QmhLdXozMmlyX20xMDZmM1pxTUUwbGQ0RGZqZm9NWVUxMWJXOUFGWg?oc=5",
+   "summary": "Coinbase Loses $87.5 Million in Attack Exploiting Solana Deposit Flaw, Says Customer Assets Unharmed bloomingbit",
+   "published": 1798603441,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798603870,
+   "id": "6010c27e99ac560c",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "73839e72381f236c": {
+   "title": "XRP price at Dec 30, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1NYUncwdk1LZXpiZmpPZENkaVhndlJzZElPRzBqSmNBV3p4U3pCOUtibTRleFBHT0gwNEkyMFp5M2pNUlFBd0lTX2YzLU9kN1ZDN0VBNEZXUlNtMGpVLTJCZE04elU1U2thRlZhUnN0cjlOdjBPZzNrb2E5Rnh5VDByLXVWQTVrNWF3SjJpU2QxN3VreThsZUpidFV1ZW4xTlh6NVMtMUY5ZV83ZDdv?oc=5",
+   "summary": "XRP price at Dec 30, 2026 at 12am EST Crypto Prediction Market Robinhood",
+   "published": 1798603530,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798603870,
+   "id": "73839e72381f236c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cca13e44d98d0520": {
+   "title": "Chainlink price on 30 Sep at 5:30 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WaTN6c0oyU20wT2w4MmZrTVNnZ3A5T3V1RXRYbVg0UHpfQUV0SjdaUDFxajJTT2xIa09IbUNIUW5rck5RLWYxeUd0RTh0VzJfdWE1SGpiQVZVT1V6TGFVVlhHWWxUVFJCdnFXd1U1WGx2UFgwbE5F?oc=5",
+   "summary": "Chainlink price on 30 Sep at 5:30 am ET Prediction & Odds - Chainlink OG Prediction Markets",
+   "published": 1798598011,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798603870,
+   "id": "cca13e44d98d0520",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 9
+  },
+  "a61790144a5a5586": {
+   "title": "India Has No Plans for Comprehensive Crypto Regulation, 30% Tax and 1% TDS to Continue - CAclubindia",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUVIQ0o0cmpuQjFBUU5IMTVTYlJ5bzRIQzg2emIzdV92T2xDdlVOTmk5ak9qR3lVOHl4Ty1SMW5YdW5vdG5LWkN6TTV3NGlNTVozbWFoYlNaR2pBd2JXVGZEMzlSQzg5Ul9ady1mT3Rnc1FwNUVvSWJoUExIc2lBSzQtdVRYbXE3Mm5FbW9TNTZ4TmVqOGFnR3FMTkM0bC14YU1sYUNkWEZWSFh0ZHRoQU82eFl0SnN1aGRZeXNTOVhKTTJU?oc=5",
+   "summary": "India Has No Plans for Comprehensive Crypto Regulation, 30% Tax and 1% TDS to Continue CAclubindia",
+   "published": 1798602960,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798603870,
+   "id": "a61790144a5a5586",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97ebc4c10023f893": {
+   "title": "Federal Reserve Rate Hikes Before 2027: Reshaping the Landscape of Five Major Crypto Assets - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTJIVUJXNUk3aEV5NEtqUHp2c3V5eml5bkxEU3JWdXc0ZDg3WEZfcmdDallPOEw5UkFfcGQ2V0pfYjY0WV8tYnBPdTJkd1RoY3R1RnlfcE1ZZ29pdlFjdGxQLXpoWENxQ1RTQ1B3RC1zcFdPOTRseG9DV2Y5dDNDejF6UlBtcWlMME5lOXlyekdGeWUtNFZDdTIyTDdzamhZTkVrYTd6c3RqM3N3Wnc?oc=5",
+   "summary": "Federal Reserve Rate Hikes Before 2027: Reshaping the Landscape of Five Major Crypto Assets Moomoo",
+   "published": 1798598610,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798603870,
+   "id": "97ebc4c10023f893",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2e48147c9e32bf8f": {
+   "title": "Further Fed rate hikes could be a policy mistake, warns Global Economic Advisors' William Lee - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPZW1mejVNaUI0Z2VwdWYwYmYzbEJlOEkxRUg3ZWN1dVUxTFdPdDhSZGFKMGJlb2Fnc3RLclk0eVIteGZLMGFmS3FHMnY3c0RhQTRtTU9IVzRSY3RJZWMyYVlJYUxWNlZQNG9Tdk5Ob0xlZWR4N2g2NjVDMmdOSzVHRl92SldZTXRnSFhFNFpWb1AzUEEtRE9ZOXNESVZqZTVzSWsxSlNFMHNhM2hkY0hNOWQxNU9jMmc5SUQ1eUhGMzZyN2p1Qnk2a2txcHRiV1Vna0Iyb05SQTN4Z0NYVWhYbTBQUHZGQ1Q0eVNIaExZN1FVZHZld09VbFgzRVU1VWxpZHNGc3RqWUFNNk90RTZkX0FxYk5CTnJYaUVQM01iTl9zR0tNeXJTTHRuQW5xYUxTa3BCaE1FVk9WZFhNd0hNeVdHNVRfSmMyUWwxYjNLZw?oc=5",
+   "summary": "Further Fed rate hikes could be a policy mistake, warns Global Economic Advisors' William Lee CNBC TV18",
+   "published": 1798602684,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798603870,
+   "id": "2e48147c9e32bf8f",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
