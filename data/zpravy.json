@@ -1,22 +1,5 @@
 {
  "articles": {
-  "645c1c50532b2f5f": {
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-   "published": 1798420943,
-   "source": "CNBC Markets",
-   "kind": "trhy",
-   "first_seen": 1798421490,
-   "id": "645c1c50532b2f5f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6d9e0bba5b61f108": {
    "title": "Bullion braces for choppy holiday trade; focus on Fed rate outlook - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWklCaWczbkttdEY5bHNyTGVKRmM0M3o1Ti1DanJZcXFOODhNdl9fX3BldHNadk13M1oxUXZMb1NjbU45bHB4TDRzd3hmQU5hZ3dabDEybG9LdTdLbVlLc0llckg2UHptdWo4M2hfbTY1Rkh3NDlVQlkwNlhiOEZHckhqUHdfZWNDSlhZaFluMXZQOFMxMWNYcl9sc0tIYi1mYkd5akY3dmNWTEFralV3V296cWtfc3VIUTFscF9GUHQ2c0ROQWxBTDJzN3l2MTVDSWstRldR0gHbAUFVX3lxTE8tczVtY3ItX01ZT2M2X2dLUDRRMVJfMnJsc1lBQW5GTnlnaGFOMVh4OWRlMWNkQ2s4XzBmT3Rtalh0eUJ2RU1UX0xNZDR4TDdieG5QN1hJN0ZqZGZXdTQ1em80TWtUNGVqcnJrbmdSdi1TbG5vVV9Val92QjAySDZzZnJlbXNqX0dpUkJpVXMxUm14ejhCcFgweUdsMEpMYVBIcnVvQ19RdUQxaWl5SkNHUmNrWkE2Z1FkSnQ4WElSd0FwVjF3U0h1TEc5MzN6QV9CcW52MnB3X3ZkSQ?oc=5",
@@ -56,23 +39,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "edb739e7c78f8192": {
-   "title": "Trump says US should have world’s lowest interest rate, brands Fed country’s ‘most dangerous enemy’ - Newswav",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQel9HdTdPaDFuVzVEcnQ1SzJna2xjMjF6d0ZSNGhPX2dJVWFNUDZIM1loR3h1U0FnaDF6QmR6WHNEQTJCemNNMF9tT25SQm5yaDNIWUhOenBNWnM2QXZ4VzNpSzYwUUtHRjhTUlRLM0R2VmRha0cxOHBCUmdUWktZb0lTVDRwSEhFRzJlc1VqNWhpMDNQRGc5aklIVkFJQWdNU1NiWTJNTGlzRl9Wd0xDbEJqOEMtV2s?oc=5",
-   "summary": "Trump says US should have world’s lowest interest rate, brands Fed country’s ‘most dangerous enemy’ Newswav",
-   "published": 1798420920,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798422670,
-   "id": "edb739e7c78f8192",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "5235f9c2d39cb64d": {
    "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh - Investing.com Canada",
@@ -165,25 +131,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "92a4ce2b63a60ab9": {
-   "title": "The \"Username\" Left in the Bitcoin Whitepaper: Coinbase Executive's Reproduced Analysis Closes the Trail - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11TE9LdVpRTDVUd1hZcjd6S1E0aW5qRlFmSUhZekl0M3RpaEs3ZE9hbHhnZ2IyZURJOGhwWDZsZjlycW1QMXFjZHkzemttTWJjckF4clBsclVick5XWWtpQUVtQ1ZrSjU4cVFpazJCTEJZR3piV3c?oc=5",
-   "summary": "The \"Username\" Left in the Bitcoin Whitepaper: Coinbase Executive's Reproduced Analysis Closes the Trail BigGo Finance",
-   "published": 1798421100,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798423870,
-   "id": "92a4ce2b63a60ab9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1144,23 +1091,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "a371fd411f5bad21": {
-   "title": "Trump says US should have world’s lowest interest rate, brands Fed country’s ‘most dangerous enemy’ - Malay Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdVJWcld4dTh6V1RaNUpxMmgxSnFUUmRmWlpOTnROaTVfTDg3REJLbkhfeEZuLXJUdE9JdEVhSEZUTzktaVF4R1JvaDliZy1BQ2NqTmxmQ293Q3JkTmpka0pWUUswR3dvSE41VnFJaWZwamU3LVlTOVdRSHpGTWp3SnJ3OVhyOEVSckxDSndsbWg4NjB6WHVzYUo5cXlueVJ4LU1ZbVhOWFBkaTNuc2owdk00RlQ0eUROR2dYTk5GaktVZGppUFFDX3V3a2toNzlNdXFLVC14OWRvajhVMlkwTFFlY9IB6AFBVV95cUxOdGtFWENPdEJoSlpiMWo0R09vQ3JPcDdoY3lLbE5VV3NXUU0yM0RMU0JTTzlVbnNOTzJ4OU5tVEhHTlNwNEc4R2UyTmg5Y1pHTmJneGVlNTFPOE96WldPQUlzTVNmUGRiOHN2YW1hejRTYWJJbWdnUVNndVl3XzctVHlnQjlzQ0huMTgtRkRDSVZQRzdIU3pBdXBZMGd3VkFaakVua1RUOWdPMU95bkJIMlF6aWlIXzEtUmg1dVdIc1R2UzBXVTYwaW5kQW5FODRneFRLemNkNkhMYTdIOGZYR1Vwcm51NkFu?oc=5",
-   "summary": "Trump says US should have world’s lowest interest rate, brands Fed country’s ‘most dangerous enemy’ Malay Mail",
-   "published": 1798421264,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798429278,
-   "id": "a371fd411f5bad21",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "730359bc1cb5593f": {
    "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - Business Recorder",
@@ -2262,26 +2192,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e37c9f44b97fb4b9": {
-   "title": "Chainlink vs XRP Ledger | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxSmU5NWFyYzVyOTJnMW5jeXhxZllYUVZLejVtaEZ6Vk9aTFZILVViT1QyRk1IUmRFYzRZcjBhRzI5QlNQLVJBOTlfN1VXaDkxR0dpY1luNk5fZEl0eUpFb2F6TDg5Nm9qTVE?oc=5",
-   "summary": "Chainlink vs XRP Ledger | Blockworks Intel Blockworks",
-   "published": 1798421074,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798434110,
-   "id": "e37c9f44b97fb4b9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7fd72a62fbbffb49": {
    "title": "24 Hour Crypto Recap: Here’s What Happened in the Market - Coin Edition",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOal9rM3czYVd0Q19fLTY0cHd4UkdRMll3M1dUU2pxMDVPTWpLTjdSYjFCZVE2UEU2QUdrXzF5THFXcmwxNGJ3SXF6allTYVhNMWlyV1JJNHdsWVFaNWJ4Q19LWlYxTmdPSXAxM2dKY3lEeW14S2hJVXFQU2RvSE9HSEp1bkVlSmxhVUZZ?oc=5",
@@ -2743,23 +2653,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "06957b8b619e15a6": {
-   "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
-   "summary": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year Reuters",
-   "published": 1798421330,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798435887,
-   "id": "06957b8b619e15a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "0a66142ed42b7d70": {
    "title": "Gold drops over 1% as Fed rate-hike bets - www.uaebarq.ae",
@@ -3241,25 +3134,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "b4139f621ec225d6": {
-   "title": "LOOKSMAX Market Cap Briefly Tops $1.49 Million on Solana - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTW93SHpPVTBLTzA3YUcyaXhqdWY2NnJGZS1lYlJWR084QTVxUnIzYkhTM3diNHNtX0JjU0Nzem44Q3lYaUp2SkhadWZrZ1U4Z2VDQU03TWdaV3cxM2ktOEd1T2phU2c5OGF2LVNKQTJTQUlVTVhtWkF4UWtkcHJaUWMwN0RaRGk5ZTd4UE1KUXQwWWRMWnNGVFc2YW1BVHdrMU5NVWt1c0RYdGE1X3J4Y1RFWXJHdk5sSVE?oc=5",
-   "summary": "LOOKSMAX Market Cap Briefly Tops $1.49 Million on Solana TradingView",
-   "published": 1798421100,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798438271,
-   "id": "b4139f621ec225d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b58cd16835fa228f": {
    "title": "XRP price at Dec 28, 2026 at 2am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzVpM2VaVkloRDV1OTg5RHJZZ1VYN2YzNHhHNVBuTGRHdVlUWnViNkNWSHAtVlFPZjhZaVpRdlAtNGRfbG52WWI4S25WSmNqdUpQaVU1NUp4R29HazItcmlDRVhPM1lRRy1nUTVZZlQwX0Vtd2k3UEh4ZmYtY3pfaHhScVQtNkEwQ1ZQLUItMkN3U18tcmk1T0lwU0ttNF9sRzVBUHlpcEpua1JaOVE?oc=5",
@@ -3339,25 +3213,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "43bbeff1a0fced77": {
-   "title": "Health Insurance Claim Denial Statistics 2027: Who Denies Claims, Why, and How Often Appeals Win - CoinLaw",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QLV9rMThuNlR3MzZLWUdmTkRRQzVaNUQ4TnpyN0FaTDFIV0x4Nk5FM2pENEdzQTBjcWF6d2NpTnVTeFRNVHVDc04xM1NyaHBlb1hzMVR3T1ZDOUR1WmRzNGNzZnFWRGZWX3EtNw?oc=5",
-   "summary": "Health Insurance Claim Denial Statistics 2027: Who Denies Claims, Why, and How Often Appeals Win CoinLaw",
-   "published": 1798421142,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798438271,
-   "id": "43bbeff1a0fced77",
-   "score": -0.537,
-   "words": [
-    "denies"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "1717ff626041cc42": {
    "title": "Megaspeed charged with conspiring to illegally transfer Nvidia-chip servers - Longbridge",
@@ -56087,7 +55942,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e2071875ddec318c": {
    "title": "Brasil Bitcoin suspends platform after suspected $6.6 million hack - grafa.com",
@@ -56379,6 +56234,61 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
+  },
+  "956a291ef164e5cb": {
+   "title": "Kazakhstan Is Stockpiling Crypto Through Its Coal-Powered Bitcoin Miners - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1hwQk1hMnRWWGU4ZlRmNi00M3hBN21sX0dPaWxYR1plM1VwaWc2V0FRT2tSM0hRNDRyUjlnTXhqRDBwY3hMdWRzOFpoY1hxZ1lkNnNIdkVOWG1MTDZuOGNTZEx4VkNCdVN3UlM0ai0xcmVrUUx2REVlQ2txbWhaRU1jVmVNVUVhQWV1LWpUdw?oc=5",
+   "summary": "Kazakhstan Is Stockpiling Crypto Through Its Coal-Powered Bitcoin Miners AOL.com",
+   "published": 1798593360,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798594150,
+   "id": "956a291ef164e5cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4b3a8acea759fcf3": {
+   "title": "US Senate Blocks the CLARITY Act Again: What Happens to Crypto Regulation Now? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUU52X2JJTG1sS25nbUtpdFY0c0FtaEpteE5oMzRDMlg0VFlWYlFMdk5BUFJzd2xDNU10Rk1qTERvZ1c4TkhybTBfUmhUdUV3bVVPdzBqNG9VcFlaMk04Rzg0QWRvUmxpbFBpMTdFQkg1elB3LXZ6ODJjdU1lbUl3cldBaUdlbi1iRmZsaGJrc003dXplcGpLOGVaYTBiZkwxYjhiSFA3MA?oc=5",
+   "summary": "US Senate Blocks the CLARITY Act Again: What Happens to Crypto Regulation Now? Coinpaper",
+   "published": 1798593649,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798594150,
+   "id": "4b3a8acea759fcf3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6b1fbb8d5e45ca5": {
+   "title": "Gold holds losses as investors await Fed minutes amid rate-hike concerns By Investing.com - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQalFTNi1NTDExeU9kNXBSUXN3cnNUdVJsZW5meWwwOTloQlNZX1lfQkxJUHFWZ0lxWVNjVU90X05ZZVh3U0cyZUZIekZCUE9wY3Q1ZVA2MXF4YksxQUZpelByQzF4OWt6c0V6WVhod0ZNaXgya3RQTXBrZmxoOWJTTjZ3ZG9EQ0hfdDNudzdnN182OENGLVJiQVJoR0xPRWJTM2lTZW1TQVUzeTlhOUxaT1VscWRvN2V0MXBNMUJ2Szh2SDctX0E?oc=5",
+   "summary": "Gold holds losses as investors await Fed minutes amid rate-hike concerns By Investing.com Investing.com",
+   "published": 1798593857,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798594150,
+   "id": "a6b1fbb8d5e45ca5",
+   "score": -0.482,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
