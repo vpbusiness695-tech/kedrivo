@@ -1,43 +1,5 @@
 {
  "articles": {
-  "604b1cf74f10650b": {
-   "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-   "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-   "summary": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
-   "published": 1798451158,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798451473,
-   "id": "604b1cf74f10650b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "2d02afcef23b48ba": {
-   "title": "MARKET ANALYSIS | Most of Bitcoin’s Fall Came Before the U.S. Strike on Cuba - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sYW9jdDZ4RjhkYWxpNVUybWRNd0JETllXRjdMUEUzdXZrYzhyZXpSb0RVUTlyRHlWOTBmUHBfQk9naGNfVmh2RTRMRlNCcUlHS1RrVHZ6TVZCQm9hUlBMSkdUaWZaRk9HOTJGR1NR?oc=5",
-   "summary": "MARKET ANALYSIS | Most of Bitcoin’s Fall Came Before the U.S. Strike on Cuba BitKE",
-   "published": 1798451233,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798451473,
-   "id": "2d02afcef23b48ba",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "71f0b0f1949761aa": {
    "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
    "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
@@ -69,27 +31,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f02cf901b044581d": {
-   "title": "Ripple Moves Up XRP Ledger's Quantum Defense, Aiming for Validator Proposal by End of March - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdEhZMlh3M2pWVmd6dzNXQzR0Vk1TcFhOWXl0ME9ycHppZVRtSnVpQWJIeVlIcktQcHNTSEl4amo5bS1XRzRjdTNzdjNzR3o1N1RVamRnSkp4Q0luMEJNZU9EMTJoTlM2MUdZSFJCZ3BhSTg1ZGRCZlVKSWhSYUVUMW8wTHRvVG5pN1hRdjFXeGtHb0xwS3ZPYTRwYjhxcjBhQ0hxeGVMU0MyLWowOE9ONzJhRmdYMUpFVUE?oc=5",
-   "summary": "Ripple Moves Up XRP Ledger's Quantum Defense, Aiming for Validator Proposal by End of March unchainedcrypto.com",
-   "published": 1798451400,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798452100,
-   "id": "f02cf901b044581d",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -126,28 +67,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dc2d00a827f10a2f": {
-   "title": "Coinbase, Robinhood And Circle Stocks Give Back Christmas Gains As Bitcoin Slides Below $50K Amid US Strikes On Cuba - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUUZFTUNuRUR5ZEw4bjd3ckdhWVpNc09EM0tmLXhuNEZIRHVrNzRJTWlFWFVoU21QTlZjR2ROU1diYXlOWTVjSVNCYldyLU1tWVZ1WjQtV2dVYUdDaFg0YWtLWm5UVGxPeXFjdzZjalNDS2h6Zk5RQ2hxR05Gc1VmZWp1dGZuNFBWUmJyN1h1RHpqYnJ1ekZHMV9KLWRIVE1PLS1mLTMyU0EwT2l5VHNoTDNXaHkzNFhJMDlCM1dCRDNtVkt3ZmZHMFJodEZBcnZSYjNNTUNrU284YmtIZXRWUnYwUWs4YS1Wb1ZsU1Y5LXcwVmtCUkF4QnhPZDB3RFRqeTJlMV9B?oc=5",
-   "summary": "Coinbase, Robinhood And Circle Stocks Give Back Christmas Gains As Bitcoin Slides Below $50K Amid US Strikes On Cuba TradingView",
-   "published": 1798450913,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798452671,
-   "id": "dc2d00a827f10a2f",
-   "score": -0.0,
-   "words": [
-    "gains",
-    "slides"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -267,25 +186,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 32
-  },
-  "9ee7158f6f999667": {
-   "title": "What Would It Take for Cardano to Get Back to $1? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93Nm1aZGNydGl3Z091VFN6NExJa0J1Y1NaYVprbEt2ZWRLUEtXaU9DT0lXcW83cGpDVUxqTkJjLUlFSzVXZ2JxSnlJOUJkWE9ZT0RmVUlFNVhFWFJpczlvakdRRWFZQ3p6SFE?oc=5",
-   "summary": "What Would It Take for Cardano to Get Back to $1? AOL.com",
-   "published": 1798451402,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798452671,
-   "id": "9ee7158f6f999667",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "32a65779e0451d56": {
    "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors - The Block",
@@ -534,25 +434,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "85df8f26dddc4ff3": {
-   "title": "What Would It Take for Cardano to Get Back to $1? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uUW9FRTFrNU52MThpdEhleVZtUnJNVUkzdlV5WGV5NnRvblZGX01NeGdEMDMzcGdmVU5OTnJDOVFxQUV2QlU3MDU0NkgzdmFaSUZnOE1mMnNXMWtPTG9jY0EtN0x3TWEwU1ptalg1OU5Odk9ZMkNSYg?oc=5",
-   "summary": "What Would It Take for Cardano to Get Back to $1? Nasdaq",
-   "published": 1798451400,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798453905,
-   "id": "85df8f26dddc4ff3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "ebf22f9d1443f266": {
    "title": "A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027 - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcHlfREUzNndsMGdobE1lcnEtN1NXTFVVR19jWGhsZjZ5ZTVNVUVjbjQzSDlidnNMTmRsajZ6RnZoMl9GZFdhUmFhcW1XejNCbFpXSnpkQmtwOVpGNFNGZUVFLTZTU3hYRy05TUlfZGhILXdKZlRkVlVvVHJmYlVtcnQwcjFtYnhVTmZfMmt1V0JmMkNxRURHRFp3bG5aZzN4YWFlMQ?oc=5",
@@ -726,23 +607,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "6f57b31b3baf79fa": {
-   "title": "Best Phantom Referral Code \"join100\" – Essential Tips for Improving… - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNajd5em1kNFEyel9ZUlVGSE1EbE1OS0hadVVYeGJvSTlpQ3g1U3RrMUNxaTRRbUNUR056bW5wdWtUR25nRmRsNHRkVi13ZTA5RGpGRVJwZUVvTU0zOW8wV1Z6bnhVS2hyT1Q2TWxoejhPRW1Tek9hNlhoVmdmX3ZWR0tKQTBxYllscEZoTGJ3QlFaRTQ3dDFJOV9ndnRGVTRaX0kzaw?oc=5",
-   "summary": "Best Phantom Referral Code \"join100\" – Essential Tips for Improving… Steady",
-   "published": 1798451003,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798455065,
-   "id": "6f57b31b3baf79fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6b8758e53819d6e3": {
    "title": "XRP News Latest: Ripple Can’t Promise a Price Rally, but It Laid Out XRP’s Next 12 Months - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQi1YNWhGWWpwaVo5ZjV1djhzV0pVT1g2NEhuQ2Q0LWc4WGI2cDlzZVJsQV9OV2VhZk44Y1RjcUNkN2ZtU0pQNjlIY2tvNDVzUVNnaGZfbzBhdmRWZ0RldTBKd1VSN3g4VExpeUFPZE5nS240bHRPNGk4SVBpMzV1ejRnRzlNS1ktNFRsX1ozY19yejJZM21YcVF4aU9qZ29pQ3Brak9WUzkwa05FUmNZc01xb9IBuAFBVV95cUxOX2hBRDF2MEtOMTBjR2M2bUhyeUtYVVYwWVFuNXc4WGV1ejcxV0VfUWFpTWlaUk04ajdiOXlTY2JCcnJkbGFXQ3hCbFY0V1RoanNPel95UTFhQzE1cWRwLTJlMUZ6dW1VRDQ2T0Q4MFdEVnRmS29tUnZtNzlsRjdtM1BXaW1CTUl5SVhvYmFVR1JOQWJoMW9FMzhCS0lYNHA1Q3A5aEFjVlhfLW8xeDQtY1QzWE5PeS1G?oc=5",
@@ -883,27 +747,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "c67a7642696d690d": {
-   "title": "Bitcoin Pares Losses After U.S. Strikes Cuba -- Update - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT2I1WmwzaHpnNEExTkNoYXV1STlVSTNQR0dWcXIxX2FaQ1NOR3hTckFmYk1IaFh1OXQ1WF9qWEQ1VW4zV21IS3lmVlhma0Rtdy1URmJhWnM2RjRfUEJVNE5DMU5sVjg2SFdYVmE4X1NETC1vRGtMQnp3dG0tdzh1Q1JKcHNyeERYTHJlbmZhLUxsUDctM0NBRA?oc=5",
-   "summary": "Bitcoin Pares Losses After U.S. Strikes Cuba -- Update Moomoo",
-   "published": 1798451119,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798455709,
-   "id": "c67a7642696d690d",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "f23015ae46a838d8": {
    "title": "Bitcoin Whitepaper Metadata Yields No Satoshi Identity Clues - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU0Q1bG9NRjhrdFN2VllSSHduVC1ORDF0TWgtRk14RVVodDN0LWpZVXJBTVl4amE0LThnMzFZS2VDWnlKSVRwT0ZNT2ptRG1OYUtBOUNDQUJRWFZPQlpreGIxcEJHZERVd09BeUh0bW9Qb3JDX1lDVnBUV2g0eVh1c1RoZ3RtangzWnl3amxaRDRRYVJQUXJZa3lTOXFKd1ptczBEN1RuR0JrWTlhSmRLSXVsdG9uWUozVS1JdGhqYUJvVXhYN3Br?oc=5",
@@ -1000,23 +843,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b51f7eec34c8ffb0": {
-   "title": "Phantom Referral Code \"bonus100\" – How to Manage and Organize Crypto… - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWE5REF4ZmtzZElpX3M3QWludXRYcERjcjJmT0xWV3JLdXdUcjRlYVJJMnBROEJwMHBtblhVVUVhYmJXOUdjUUFOX2I2Rm1mVnNKeFB3OXJtT3hLVVR2SEpVS29QUGRhSHJId1ZHY0dldnc0dUUyU1c0R3FTR2hRQjh1T0o2UHQ5QlZ2Y3RNVTAzVDVsWmtITGxJSjVjeGx1dklUVQ?oc=5",
-   "summary": "Phantom Referral Code \"bonus100\" – How to Manage and Organize Crypto… Steady",
-   "published": 1798451004,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798455709,
-   "id": "b51f7eec34c8ffb0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c47771389ac19e30": {
    "title": "Critical Solana Governance Vote: 162 Million POD Tokens Could Be Burned - Kriptofoni",
@@ -1206,25 +1032,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 20
-  },
-  "d61e4a95a4825056": {
-   "title": "Phantom Referral Code \"cashback100\" – A Beginner's Guide to Solana… - Steady",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHRoTnNfVGluSUdpVUxONEEwTWtadXp3Umd4VnJNWnl1VnZsSTA5UXZ2bXMzMEpGMGZMRV91VHBuN2VKTFZzOGJrb1ZZaDNRenl4OElUMzdXRG9sN0JzUjdRcDFMU29xVWczTF80bjY5QlEyQVh6R2RBVWVtd3IyMVZ2aUZ0SHRGZ3Bvc0xPNmFYYkc5aWxmU0J2TW5BUllobk9sUg?oc=5",
-   "summary": "Phantom Referral Code \"cashback100\" – A Beginner's Guide to Solana… Steady",
-   "published": 1798451003,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798456271,
-   "id": "d61e4a95a4825056",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "36d93bec7b21f110": {
    "title": "Pumpfun App Referral Code \"join100\" – Step-by-Step Process to Sign Up… - Steady",
@@ -3434,25 +3241,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "609cdd820114a050": {
-   "title": "Hummingbot (HBOT) Community Approves Key V3 Open-Source Proposal - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jRThvbllubDMzeDVqZHQ5ZmZxWmlPZmdOaHFTYWdiN2pPeWNEOWlrcFJKdWw2SnNKcG1wMndxdERRWElYY2NfaWMwUkNpSUI5NXpFVEVCMVQ2dUlaQ2hnTi1hd2hSaFVLaU00N2ZROGRZSS1xZlU5WXBn?oc=5",
-   "summary": "Hummingbot (HBOT) Community Approves Key V3 Open-Source Proposal Kriptofoni",
-   "published": 1798451160,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798461672,
-   "id": "609cdd820114a050",
-   "score": 0.716,
-   "words": [
-    "approves"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "3b591a1d111cc58f": {
    "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex - TradingView",
@@ -17985,25 +17773,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "be434c032c20b362": {
-   "title": "Mt. Gox Wallets Move After Six Months: Where Did $1.66 Billion in Bitcoin Go? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGFrNDVPY1R2VHIxdHQwUDQ2dktMV3lGZlh5T09QS3h4blBUZEU1cnJfeGdYMTl6R1N3ejVOMXBOTXpSYmgwb2hnY3ZTUENsOUVMeU01cG9XYWotbVkybmN4Qnd6VkFKTWViTDVVZTE2cFJyN0tUZXVTa3F3T08xZFQxZ1phUl9qS0w4TWhQNnZSN0lnSWhzTkNjM09uUkMzOEFpRmZjM1VpdEQ4cDhvSFJB?oc=5",
-   "summary": "Mt. Gox Wallets Move After Six Months: Where Did $1.66 Billion in Bitcoin Go? Koin Bülteni",
-   "published": 1798451450,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798506107,
-   "id": "be434c032c20b362",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9e52e23348dca64c": {
    "title": "Putin Signs Law Targeting Unregistered Crypto Mining - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmpMck1RaUNmcWM3NUt2R1hOUHl5RV9zazFBTk1KLXNNMF8tWkt5RV9OMC1aamphYVR4SGhESm1DUWlybG55ajJjaklaLUhRaWRJYnlQdmZmYndIeXJxdi1YX21sRkR1OG5Fc2lublRubkF4VVRITTRQRnU3UmRPYWduYko0WGxNSHhpTTFJTjItQVlr?oc=5",
@@ -20968,25 +20737,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03bdcd87a9d0f728": {
-   "title": "Core Price Prediction: 20.90% CORE Surge Faces $0.008472 Test - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HUlpIdlZxNlA3SThXNkFpUmRkTVg1a1BJQVQtejZrS1hkaTFJemJJTVZORWdjNUk0N2ZqdThCY2J4WkRuSzl2akVzT3FaSGxteHhxSG5XOUx3aHd0TE1rRw?oc=5",
-   "summary": "Core Price Prediction: 20.90% CORE Surge Faces $0.008472 Test CoinGabbar",
-   "published": 1798451220,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798523462,
-   "id": "03bdcd87a9d0f728",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -25994,7 +25744,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "3d8eef6a47f49358": {
    "title": "Gold price today: Why is bullion rising ahead of Fed minutes? - Invezz",
@@ -28534,7 +28284,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fa764b19b60db534": {
    "title": "From Distant Threat to Market Crisis: How Quantum Fears Reshaped Crypto in 2026 - Bitcoin News",
@@ -29820,7 +29570,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7c13db138ed4677a": {
    "title": "Solana’s 2027 test: RWA growth, a VPN migration, and a $4B USDC drain - Cryptonews.net",
@@ -40398,7 +40148,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "a4d5b295455ca64f": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -48894,7 +48644,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6010c27e99ac560c": {
    "title": "Coinbase Loses $87.5 Million in Attack Exploiting Solana Deposit Flaw, Says Customer Assets Unharmed - bloomingbit",
@@ -52116,7 +51866,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "582e63169f42b88f": {
    "title": "Applovin Corp Tokenized bStocks Price Today | Live APPB Price, Chart & Market Data - Binance",
@@ -52849,7 +52599,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "ec56bc284702b3e5": {
    "title": "XRP price faces a 24% downside risk despite a massive token burn proposal - Invezz",
@@ -53284,7 +53034,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e068e7ad532637a8": {
    "title": "Govt Has No Plans For Comprehensive Crypto Regulation, Minister Tells Rajya Sabha - Outlook Money",
@@ -54237,7 +53987,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "419f39ee024f4f17": {
    "title": "Solana DEX Volume Falls 76% From January Pace as Market Share Slides - PrimeXBT",
@@ -54764,6 +54514,240 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "ab35ab403a3f36f1": {
+   "title": "Bittensor Records Show Post-Quantum Key in TAO Transfer",
+   "link": "https://thedefiant.io/news/security/bittensor-records-show-post-quantum-key-in-tao-transfer",
+   "summary": "A wallet used a quantum-resistant key to move about 108,000 TAO, but the record does not show how the key was added. The network halt blocked wrapped TAO redemptions.",
+   "published": 1798624244,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "ab35ab403a3f36f1",
+   "score": -0.197,
+   "words": [
+    "halt",
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a77f454092f24cb": {
+   "title": "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSlRuOG9FemtXdkV4aDNMX2t3TXpWZU9SdUhqdXN1OFpRb2tiQ3B0ZUlZSUlpZnZCQ3U1ZGRuZkM2YV9tajVxa2E4T3gtakg5aHNOUXAtaVBMeXhoTFNsRjRNUUZpU3dmbzZzSlVoZnlXYVpuYVJJMkdrU1ZqRV9pb2NEYWxKYWtTaFM5RXRROW5rbkhrTWlNXw?oc=5",
+   "summary": "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced Yahoo Finance",
+   "published": 1798621699,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "1a77f454092f24cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0bd47ad88dc3a643": {
+   "title": "Bitcoin Faces Chaos In 2027 As Altcoins Prepare To Surge - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDBoVGlDTks5VmZSSW4waFFMX1JZMFZReVc5bWR3Z0tZVGNhY0JYVVZxYjZKUlU2X29QREYtTlhpX084M1F0dnhXWHRUSTN3YWRPU1Q1aVpHYXlsYkdrSHFuSU5tdW9Vb04yX2UzXy1BQTZjdFVWemFpb0RQUkhpUmdsaWp0T3JIaER3Q3c0NHFMdw?oc=5",
+   "summary": "Bitcoin Faces Chaos In 2027 As Altcoins Prepare To Surge Cointribune",
+   "published": 1798617900,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "0bd47ad88dc3a643",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8ef67fd00920b6e": {
+   "title": "Bitcoin Inflows to Binance Reach 234,000 BTC in December, Highest Since November 2025 - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeUpvdUF6S0p4ejFXZUNUVDdxMzJJMDlRTS11MkE1M3JuZHJQMU1NYUljYnNhc2paUmdqTTZnRGkxcWlFSG9McHBVeDkxLXg1c28wczRHLXhUYUhlRGlsTVhsdTMycVFrZ3RfX2RrOXJPRHFremp3WlR5TnlyQzZNMXdMYm1DZkxSM1Z3S3cxamdwZ0NVdjVZcUpPb2sxMWZFUHVBMktZblVjZDdaSFhJLU53ZGNZQS12WXZyUm81d2QxRzVZazhMWk9wTTA0VExETUFKbzBEQWNkNmpkMnpKVGRn?oc=5",
+   "summary": "Bitcoin Inflows to Binance Reach 234,000 BTC in December, Highest Since November 2025 CryptoQuant",
+   "published": 1798616493,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "b8ef67fd00920b6e",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c059d2e8f51f0a9": {
+   "title": "The Million Transactions Per Day are Surpassed by Bitcoin - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR1dxS2NfbEV2UktlRGpUN1R5a3RuWnE0T3JKd2FyVzhGMDVGOVhiMUhfc1Z2LWY1NUdJMElXUVZvRlZWWnhPN3VxM2xWQmpqMFB2MDJhSnFQMlFjOHdFTWxxTDNIVjUySG1FTFJ0MXlXSjRxdnl4RDM5czJBYlhoZDVCQldYZ2xnZUpxdFlyajNndkE?oc=5",
+   "summary": "The Million Transactions Per Day are Surpassed by Bitcoin Cointribune",
+   "published": 1798621500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "9c059d2e8f51f0a9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec649bcc5babf9a2": {
+   "title": "Ethereum Could Reclaim $2,050 in 2027 Even With a Million More Coins - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNajdFdi11UzJmUkpsUG1fY1NsaFM3LURYRTg5ZWJ5U1BnTHliamd0NlNkZWJSYUxGUVR6a3NvSTlySnpaYjZvTjZmbTRvWWhRSXIxRUJWc01vY2xsNkRXRE5VYmx6NUtkaXFLVGhFQTFaQUt5YTYtQTd3RDhTSzltNHJ1RWpQckZtbDkwb1ZPRWx5bDJvQnRjbDVRbHNZRFQ5N3UyLW5hZTNUX0NjZ1J0VnNJa3IwRVZaeV9zbV9BZUZ1UkE?oc=5",
+   "summary": "Ethereum Could Reclaim $2,050 in 2027 Even With a Million More Coins TradingView",
+   "published": 1798622517,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "ec649bcc5babf9a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e0af23e1105ccdd9": {
+   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa3lIcDdzNDFZaEJ1aVNvZEVtUmxsVGlLcEFBZGU3R2RkaDRHU2ZqZ0NlQ3FsSk02d3VhZ1pGUkoyLUtuYnlUZ0lJaENmR3Z5Y08tZ2E4eVQ5ekdmWWs0aE83UnhJX2N4X0I2VTV6ZTZmZEYtMVhQeUh5cTM2UzlSWk1lbTkxUnZkR0lvMlgtMGRTSEtXakYwN3U5OUZ6Z3FSa1BiaDZvenpiWWpJVkEyRlFIVGk5Sk5RMVhv?oc=5",
+   "summary": "Coinbase confirms $87.5M loss from Christmas Day exploit TradingView",
+   "published": 1798603080,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "e0af23e1105ccdd9",
+   "score": -0.981,
+   "words": [
+    "exploit",
+    "loss"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 2
+  },
+  "8991d1a991c10aad": {
+   "title": "Ripple [XRP] 2027 Outlook Explained: How High Can XRP Price Go in 2027? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUXp1UTAtem9GRWItMnJnVnFTUWVTNU16TDJBMmFDaEh3UWVBSzMwLVFLZV9sTUE2VktHWWdFSFhIVVlEZU9ROXJxd2IxUXBqak8zZUg2Njh5UHRIWUxCeWtJeE9Od3hibTBTOUVMTXQ4UHJtMjNBek45MVBkV1pPUjJad2RRNllPRVhNdUxlNFNINElmcWt0WlV5bw?oc=5",
+   "summary": "Ripple [XRP] 2027 Outlook Explained: How High Can XRP Price Go in 2027? Coinpedia",
+   "published": 1798618158,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "8991d1a991c10aad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7b74e5e168d041e6": {
+   "title": "XRP Ledger Clears Quantum Security Test, Awaits Validator Approval - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSUljY2djQVNUR2ZHeWI0MUgxQ014OW5nYWljNDhYeldIV3V2T1ZxY3M3UFpEbmt1WTVBc2F3N0pZZW1RQmFaalczZDdJcm96dUh5aFpralFHQWtyY3VPSzhPWS16eVcyMnZlWWlzd2xGR3UtbWJBVE1WZi1yelF2bTBWU2JJLThJcXlQdEhVTzkxVDI3Q0pSOXJ6RzZWOWZBdmdBcEZYcTgwbzVJWjJpNXZ3c2NOaVNGSVRNb05nelJTZU0?oc=5",
+   "summary": "XRP Ledger Clears Quantum Security Test, Awaits Validator Approval TradingView",
+   "published": 1798617713,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "7b74e5e168d041e6",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9070797df859035c": {
+   "title": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOXBJbm5aRnNSMGUyTk55RzNZXy13TmtQZVVldmRral9KU2ozU1JzZUc5TjNMZlhoT0EydE9HX21qQlZZU05ER1RDelpvUjFOTkhwdGpBSkp0NTMtS0FnT3hPYTlLbVV4M2R1NmlBeEVPTUxsWkN6aTYyclRfT2Rzam1fUFA3QWs5TDF3c1ZublZnSFFUNWVNSjVFcGVQWGlYbk1KZG1FNTdEWjdjNEZYWGxmenRQNWc3ME5IRDhFbFNwenY0RWFJN3hVUTNnVmZSUzEySmdxR3VneTlCQUptaXRpajZsYzlSbWJ0Y0NoZDdJWHJtVHVCendxbUlhdw?oc=5",
+   "summary": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now? The Globe and Mail",
+   "published": 1798538896,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "9070797df859035c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c59d27914fc265b1": {
+   "title": "Gram (prev. Toncoin) Price Today | Live GRAM to USD Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96ZVRUdEVLUEV0RFNVYXJ6T2lXSV9NMGVrYW5INEg1My1KdHRwRUF3ZDRNZEo0VXBDVWRjc0paM3dwWW95QnlOWHduMkRQS3ptRVE?oc=5",
+   "summary": "Gram (prev. Toncoin) Price Today | Live GRAM to USD Price, Chart & Market Data Binance",
+   "published": 1798550340,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "c59d27914fc265b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "e9ed1094240a33b9": {
+   "title": "Did the Google Gemini Hack Expose Model Weights or Only Code? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxN1UxZkY0Vk1nY0ZCUmljODc5ZmxNYlo4eXFqN1FvLVZnOTJXN2lEck1maWN0T2R6QzBzMUFmdnI2NmEyLU9MaVpkU1BuWWFYdWF5eDFUa2hzWlNHd2RTM3FwZEh0SDdZbkNSV2ZvbXM1aDVaM2FyZmhOUlNlQQ?oc=5",
+   "summary": "Did the Google Gemini Hack Expose Model Weights or Only Code? CoinGabbar",
+   "published": 1798623900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798624266,
+   "id": "e9ed1094240a33b9",
+   "score": -0.954,
+   "words": [
+    "hack"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
