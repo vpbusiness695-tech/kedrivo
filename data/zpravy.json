@@ -1,22 +1,5 @@
 {
  "articles": {
-  "930af4f7d75238b2": {
-   "title": "Major Linux Distributions Patch 26-Year-Old Glibc Flaw",
-   "link": "https://thedefiant.io/frontier/technology/major-linux-distributions-patch-26-year-old-glibc-flaw",
-   "summary": "An attacker needs local access to gain full control through the flaw. Ubuntu, Debian, Red Hat and SUSE have shipped fixes for some releases.",
-   "published": 1798584059,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798584063,
-   "id": "930af4f7d75238b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "33edfc915b4592dc": {
    "title": "Coinbase attacker generated $178 million in apparent deposits using the same USDC",
    "link": "https://cryptoslate.com/coinbase-attacker-generated-178-million-in-apparent-deposits-using-the-same-usdc/",
@@ -15693,25 +15676,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "f829987f97821d7a": {
-   "title": "XRP Ledger Proposal Would Burn 30.8 Billion Escrowed Tokens Worth About $25 Billion - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wWktjbXdnLWdtNDVCdW9saUgycXp6TDNaOFl6akRYMGpjc3NTOTdZTlctbm02SzJ4WjU5OGVEa3hJUjY2Xy1lcGpzbHZiaTlsZDJreVpodk4xYlBPZXp4ejlMelNCVUR2akIxc2tqTmlGd05xNkE?oc=5",
-   "summary": "XRP Ledger Proposal Would Burn 30.8 Billion Escrowed Tokens Worth About $25 Billion BigGo Finance",
-   "published": 1798583952,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798645274,
-   "id": "f829987f97821d7a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "36202f3d2b22d1ba": {
    "title": "Ripple Validator Faces Replacement Call: Would XRP Change? - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5NWWRpSUVreWdnVW5tWmZ1ODZNV01RNWVoenBKVUZpdUF3X0diZHJyVzZHZkpHMkEtVnRr?oc=5",
@@ -27481,7 +27445,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8f1dee705e8ebb0d": {
    "title": "BOS vs CHoCH: Bitcoin Flipped Twice in One Day (15M) for BITSTAMP:BTCUSD by officialjackofalltrades - TradingView",
@@ -27620,7 +27584,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7c082f2df0283af8": {
    "title": "Fed minutes point to potential steeper rate hikes in 2027 - Baton Rouge Business Report",
@@ -27748,7 +27712,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2b55910352f6af57": {
    "title": "US agencies name cryptographic algorithms at risk from AI advances",
@@ -31467,7 +31431,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "cb92e4b0e969c4ae": {
    "title": "Nvidia Stock (NVDA) Falls 2.5% as Chip Stocks Retreat (Dec 30) - Gotrade",
@@ -37755,7 +37719,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b3de55f15ed7d00f": {
    "title": "Bitcoin Has Flunked Every Test - WSJ",
@@ -38199,7 +38163,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "53794420f001f5e2": {
    "title": "1 P27 to SOL - P27 to Solana Live Exchange Rate - Bleap",
@@ -40895,7 +40859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "13b76acdaca5b75c": {
    "title": "Ethereum Plans Wallet Upgrade to Address Quantum Threats, Allowing Users to Keep Existing Addresses - WEEX",
@@ -46678,7 +46642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0cbba8bce1316b85": {
    "title": "Strategy Stock Surges as Bitcoin Rebounds Above $50,000 - Benzinga",
@@ -46888,7 +46852,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bc985a9d4c80eb5e": {
    "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs - Cryptonews.net",
@@ -52647,7 +52611,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ecfbd8d4d72ea7c9": {
    "title": "Bitcoin Falls 44% in 2026 While the S&P 500 Gains 6% - The Defiant",
@@ -53148,6 +53112,119 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "3a579721d34e68e5": {
+   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+   "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+   "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
+   "published": 1798756333,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798756862,
+   "id": "3a579721d34e68e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8a90a7fdc212596": {
+   "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmtib2ZsTE9LM3o4YWNmZXNtd2JTMDdaSG02em9wWTlsMHRZVnI3cnJ3cnFGNEJaZU52UEFWLVZfTDQ4SEduTkRXM0pwTWIzNzNBV3V3XzQwaW1SRlNUaGg2MGs4WjZTOWdodHVNdzkxbk5KQ2JOR21nc0Q5WG5TZURKNTlhRC1SS1NQSERSa0lUMFY0c1NzQnRPd19LYnRvaWk3YlpLSmZSWmhid1JFbjBlajcwLUU?oc=5",
+   "summary": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027? Nasdaq",
+   "published": 1798755240,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798756862,
+   "id": "d8a90a7fdc212596",
+   "score": 0.947,
+   "words": [
+    "rally",
+    "rebound"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c317d56fbf234128": {
+   "title": "Can Bitcoin Hold Above $50,000 Going Into 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUVFGSEsxdnNObVZRbDNlUTE4UVc4Vkh3Q2p4YnJpSU1jSlNxZ08tU2dmNTYyZFZzb0E4QVloS2NzVVRvVkxQZV96SG82LTNqLVV0NTJqOVRuZFpENkRKamFrUjZIVm1NMzN4dEpxOXlJNHFpaFZoM2pVOEZDeGx0NlNhYjNMUlMwcG1mbnl4VTNHblJrcV95aG8tUFY2Y0RRdnlPOFNWWGljakljUm1kUzI5ZHlvb3JROHI1aUdiVS1sVmtuUWRqdDNwNS14b1dRMjB3bg?oc=5",
+   "summary": "Can Bitcoin Hold Above $50,000 Going Into 2027? 24/7 Wall St.",
+   "published": 1798735080,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798756862,
+   "id": "c317d56fbf234128",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7edb214abf52d03a": {
+   "title": "Bitcoin Active Addresses Hit Lowest Since 2019 - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdE5CZVdIOC1ieENWWkltVm1feHB5cExWUDAxVkZMUlB3eFRKa2xSX0tZRFdMMEt4dXQwaGhDSnp2Uzd2LWhmWW9PdWFSLXZnNFZsVTBaNV91cjNiNmFRMlQ3LUZpOUxWQnFhVjhIa3dXNmJLS3BHbC1XclpnWG1RakdWYkY1VWk2b0dEcVJmTXU3dw?oc=5",
+   "summary": "Bitcoin Active Addresses Hit Lowest Since 2019 Briefs Finance",
+   "published": 1798756200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798756862,
+   "id": "7edb214abf52d03a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "73576e05523d03fa": {
+   "title": "PVARA Teams Up With FIA and NCCIA to Go After Crypto Scams in Pakistan - TechJuice",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QYnVRdzhvVGVYUTNWM0duZUZLSDA0eWgzbW5yQXg1Qko4cDVMbjc2Z3ZYTUdGbndUcFNaaXUtRVR2ZUhSTjB3dUlfbHZ2cG14eDM2VDBhZ2NPTHhDRjZNdzhfZF9kNXdpMEUyOFVOTzE?oc=5",
+   "summary": "PVARA Teams Up With FIA and NCCIA to Go After Crypto Scams in Pakistan TechJuice",
+   "published": 1798713011,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798756862,
+   "id": "73576e05523d03fa",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de621cd7d8fca09b": {
+   "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWZwU1ZXTlliU3V0UlJ6WWFqd3BrbWxvUWx4aXVIYmxmWGxtM05YRUNRNVhCN0RmVGpCQmdRcFhaNUVBbmdleWF6UVl2SUVFTmV5MmgyWXhoMUNBa3g3d0lyVUQ4Vnh4d2FoR1VfWm9yLVkyc2t4MU5NaER3T1IwdF9mN2VzSU5kM2dHLWp6SFFLaVoxc1pydVFTWDFXTmFISkVsNmRpSmVkUjlMTVdN?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 The Motley Fool",
+   "published": 1798756381,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798756862,
+   "id": "de621cd7d8fca09b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
