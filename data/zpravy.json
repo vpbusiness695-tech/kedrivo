@@ -1,39 +1,5 @@
 {
  "articles": {
-  "2305352a682374b5": {
-   "title": "GPT-5.6 Shot a Protester in 21 of 30 Simulated Runs",
-   "link": "https://thedefiant.io/frontier/ai/gpt-5-6-shot-a-protester-in-21-of-30-simulated-runs",
-   "summary": "The model was told to deliver a package, not to use force. None of the four other models tested fired in the same warehouse scenario.",
-   "published": 1798540281,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798540290,
-   "id": "2305352a682374b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3d8eef6a47f49358": {
-   "title": "Gold price today: Why is bullion rising ahead of Fed minutes? - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMC1oNERmWjAzS19rZzh2MmhwQk5wN1FzWmlrczJsMGk1N3pBRDNDUjRQczI2Y3VHYWhyTmItSFRFc2dRaHpWMFJEWjJPTjRFNm1NZlFDWWJDNVBfMmNNMUVYbWRLVUtfekpwd3ZyUUNaWWswMGhpWG1sUlh4aEJPUndLX0p2VHFIX1ZBQTFiWEVGYjJVV0ZNS0RlYktzVWM?oc=5",
-   "summary": "Gold price today: Why is bullion rising ahead of Fed minutes? Invezz",
-   "published": 1798539945,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798540290,
-   "id": "3d8eef6a47f49358",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "41009aaca50abc33": {
    "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
    "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -50,46 +16,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "19115fa1190b0a6c": {
-   "title": "What a prolonged US conflict with Cuba could mean for Bitcoin in 2027 - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcjF1ejZJaG5RcHY1X01KX3p0U0ppcnNpUHl0Qy1sLVotbHVnUE81MUhiQndDcEZCUll2WkxHWGZlWENXanRMWTN4ZGZRZmlxOFBmM1JIRHZNZFlSWlozdEozUHFuRTNjNkRFbFlyWTVlOGU3UUNuOHFNVVJ0bVVMYmEtczBySEZrWXVLQXpkREctXzhS?oc=5",
-   "summary": "What a prolonged US conflict with Cuba could mean for Bitcoin in 2027 Crypto News",
-   "published": 1798540277,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798540864,
-   "id": "19115fa1190b0a6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "845faf6870ce35fd": {
-   "title": "Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBndVVyelhPb3pQaDRrUC1LS01ScGhtZkhBOU45OFVMV0ZyR0Y0Q2lzbXJ2XzliM3pndV9LSGs2UWx0TktZOUdXQ0pTMXJmU0s2Sk5idGRNTUlnU1VYXzVUaUFiTnJ3WTJteTlyQ3JDLTVOa24wTnc?oc=5",
-   "summary": "Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade BigGo Finance",
-   "published": 1798539900,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798540864,
-   "id": "845faf6870ce35fd",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5025fc2ab9329775": {
    "title": "Sam Altman’s ChatGPT Predicts a Wild $0.15 Reversal for Dogecoin: Could It Happen? - Cryptonews",
@@ -109,23 +35,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2a19ed5a77337fbe": {
-   "title": "Vietnam’s first licensed crypto exchange unveils 16 assets for planned trading - Báo VietNamNet",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2lsMVRrSGFIWURnMVhUZ1ZheXVEN3FnaFpaWlVYdk9OQjZHemwyM25GNmlfRmRIb1J1U0h1RFpQSDVYSDhZZDBKR25QeUhnaWpkNUxSWUl3ZXpkSmN6MmZpUFFab2R4Vmo5N2VjUDM5ZnRLWXhyNVZkUzZRVUtFYUpzRmNLMEREM0ZvQWJPcGx4SXpmbjRqMHJGcVhXbmtXU3BSVTZXajFnX1ViTkUzREJGd194NW8?oc=5",
-   "summary": "Vietnam’s first licensed crypto exchange unveils 16 assets for planned trading Báo VietNamNet",
-   "published": 1798540260,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798540864,
-   "id": "2a19ed5a77337fbe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c0134d9be5af1b09": {
    "title": "Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News",
@@ -1227,27 +1136,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c72e6afec9e58100": {
-   "title": "Bitcoin ETF Inflows Hit $449 Million in Three Days, but BTC Price Stalls - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUUwVTQ1enFjX3FWYloxRzFRWlVJZzVkQ0ZLZUdCTDVrQURaS0ZUWnVuczk3WjhmTzlaZ0hTWEV5c0NQOHJyWFBEeHBZWTVKSlUzQy03UUdVQjI2N20zOUFlQzVodlllNlBPRG10akVfUEdZcXdrd3gwWXAtY2hGRTNqaU9HZXc0b0o0U0VMMTZ5eGJHdWFxUC1MZzQ5emRZQmIxb1BCblh5Y3VF?oc=5",
-   "summary": "Bitcoin ETF Inflows Hit $449 Million in Three Days, but BTC Price Stalls CryptoRank",
-   "published": 1798539821,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798545692,
-   "id": "c72e6afec9e58100",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "ac1321f92d5cb521": {
    "title": "Solana Says Stablecoin Transfers Topped $6 Trillion This Year, Network Uptime Held at 100% - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40Q2U3TTNkZUY5Si1zQzNqQnIxS09UNjYtc21VbFl6Z3l3TnFGT1N2cEZvdVh6OHhVdHRBaDA4TW5NcFh0bGJrZG13Z1o2bUUtVHNxNA?oc=5",
@@ -1266,23 +1154,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4d6861ca69f4cacb": {
-   "title": "Relic Price: RELIC/USD Live Price Chart, Market Cap & News Today - Coingecko",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMUIxWDlxRlhIbHczLVdiMS1DTWFkVGRVRExGQk1pbTI4QVM3S01xejRDMC11RkVrV25zVm9hQ2VQcFQyVGJWYnpUZ3Y2U0VndWtEaQ?oc=5",
-   "summary": "Relic Price: RELIC/USD Live Price Chart, Market Cap & News Today Coingecko",
-   "published": 1798539731,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798545692,
-   "id": "4d6861ca69f4cacb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "6f7dc8a8dae2389a": {
    "title": "Canary Capital Group, LLC Canary Litecoin ETF (NASDAQ: LTCC) Stock Price, News & Analysis - Kalkine",
@@ -2112,23 +1983,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "4b423b6ab6238b85": {
-   "title": "South Korea’s Blockchain Waiver Plan Excludes Stablecoins - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWpmY2xCN2xGX0JMUEEtbmV4VlVpd2duVG5EUWttaFVRSW81Z19YRm1jMjBTNDM4YjZ1UUQzTXRiMEJrNnBRODRITk45NmdOc2hkTEc5MFE0RVlKMGhVQXk3TTgyNkxhUWE2RFVQVnVRaU1DWXRJLS1yTGxSeHZkOXlsSmxneUMxdEZlZjNnS2FtcTZrTkhQLTR3bjgxOXlZ?oc=5",
-   "summary": "South Korea’s Blockchain Waiver Plan Excludes Stablecoins The Defiant",
-   "published": 1798539806,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798547500,
-   "id": "4b423b6ab6238b85",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e814842d32f24a0b": {
    "title": "Guardarian: Bridging traditional finance and Web3 - Gulf News",
@@ -34982,7 +34836,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f4103ce7e6683346": {
    "title": "Ethereum Price Eyes $2,246, but $1,243 Support Holds the Key - Coinpedia",
@@ -39965,7 +39819,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "6300e5537165f01d": {
    "title": "Ethereum Price Prediction as January 7 Upgrade Targets Future AI Threats - Cryptonews.net",
@@ -41896,7 +41750,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "387b7976ce543541": {
    "title": "YZi Labs buys $1.4 million in BNB Standard shares, lifting stake to almost 21% - Cryptonews.net",
@@ -44184,7 +44038,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "8a4ce93b33f5eb2f": {
    "title": "Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - 24/7 Wall St.",
@@ -54665,7 +54519,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "239d61a0882d96f1": {
    "title": "XRP Price Prediction 2027: Can XRP Reach $5? - Markets.com",
@@ -55092,7 +54946,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8360627b4e95c775": {
    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
@@ -55704,7 +55558,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d6345f3a23940625": {
    "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - Yahoo Finance",
@@ -56439,6 +56293,163 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3955d01630812b99": {
+   "title": "He deposited nothing. Coinbase still handed him $87.5 million 🎄💸 - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPclNWRUo1c0d6WjNBajhMT2hhMEJGMFNFOFU5dU5GR1BVZ2Z5ajZVYnhIcFBOemhyUEVSZVNzM0xCRFdvRGZrTlU0ZWZvX2RsaV9nSkswMUVqLVRkRkVSVUJ0czF3UGdlSE9ld3RLRHZ0eDZsQlJqemJtb00wZGVtMkpTdXNfdlVFem0wWEVsb2ItTjZiSVFkWG14V0N4N01SZXJtRm9IMA?oc=5",
+   "summary": "He deposited nothing. Coinbase still handed him $87.5 million 🎄💸 Cointribune",
+   "published": 1798711500,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798713084,
+   "id": "3955d01630812b99",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc70788f9910206d": {
+   "title": "Join the Virtual Snowball Game to Share 5,000 USDC in Token Voucher Rewards - Binance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVV9VZE9EeVEtd1BoNVJwM1U4OXBiSDgzNTJyVjhVdTJ6TlFVSEx5clY3Q2FoazJuUEpUOHZYSnNLUUJsNk9zb2JtTFFxSWxwVW5CNU9qc3JId1g3UTU0R1MtYmR4N1Vyc0tOMGJMSE1uR3lQMTFfSWE4Q3FBcWZkUjdRbmFNaTRkYmJFTVBMTW0?oc=5",
+   "summary": "Join the Virtual Snowball Game to Share 5,000 USDC in Token Voucher Rewards Binance",
+   "published": 1798629551,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798713084,
+   "id": "dc70788f9910206d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a7a760e4b2480b59": {
+   "title": "Vitalik Buterin’s Urgent Plan for Ethereum: Consensus Could Change in Three Weeks if Needed - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONENDc01YVUVob0JTZE9MQUhlRnpIYTJwUHdPY1dJenpvVExsb1ktYkluYTFzazZFOVIyM2xDNEFWb1AwMGxqM2JHa1NWSm9Nc0xBYl9UcWM4clhzOFNaRUlqWU1oZkd1ZEhSeG1jdi1mcGZFamtidDNwcXY1aWhPbHJRLUZmcGZHOXZsM0RLMzBKSFhXUUJVc05mdk5xUGtKU2poOGo0QS11MTQ2ek9qaU5paGxxTGt2eFFDYnBCRlJvOWNfS2Rn?oc=5",
+   "summary": "Vitalik Buterin’s Urgent Plan for Ethereum: Consensus Could Change in Three Weeks if Needed Koin Bülteni",
+   "published": 1798675753,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798713084,
+   "id": "a7a760e4b2480b59",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "309d8431678d1b70": {
+   "title": "BingX EU Marks a Milestone Year with MiCAR Authorization and Outlines Priorities for 2027 - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS25iRlpTU2wybEhteW14MkVTR1RvTlV3elJGQ1BSYWlaLUJ6TVBBeTBGM3hNWEhjVlhHNG5hWmxSQ2IwZFlJZ1FEbHEwVURSYW1TbExNOHFhckpyUENJSWl3UVJLVEtQTHMzaXJUUXRJUWtwUXhZa0NUd1lVd1IzZHhUSVdZYldrancyMkVOcVdjblA1RF92bldUUUdldTl6UjFYb1E4Rnp4c1BDV1pJanhRNC1hcVhpTE9aUQ?oc=5",
+   "summary": "BingX EU Marks a Milestone Year with MiCAR Authorization and Outlines Priorities for 2027 Cryptopolitan",
+   "published": 1798711410,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798713084,
+   "id": "309d8431678d1b70",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f2858a426508446": {
+   "title": "Hong Kong makes crypto platforms collect customers' tax data from January 1, 2027, ahead of its first reports in 2028 - Siam Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yWjlqbDBla29CN0h4MHZGTy05andMcEJjWTRfeEotVHE2V20ycVFJN0RPMVVqMXl3bXVUX3lFdVBrSng5R1RJcnVBbFoySGVRMHhTY1FxbGN0eUFfQkFYbWRFQ2VDX3FZY3FuelNpRXl0RlFhT2RBUTA2WkQ?oc=5",
+   "summary": "Hong Kong makes crypto platforms collect customers' tax data from January 1, 2027, ahead of its first reports in 2028 Siam Blockchain",
+   "published": 1798708327,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798713084,
+   "id": "1f2858a426508446",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "064fc4d9664146a2": {
+   "title": "Where Will Nvidia Stock Be in 2028? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FMEhKSWFzMUt1bDYyOHZpRm1pN0p6U1EwRDdYdHpLNmZiN2tRMUxKcTVsam55YkYzWG9WdDRKWmlIQW44S3lLZnU5cGlMTnRHT0FuSTRodTJQY09scVNQRHZTQ0tkV0xJTVFCVUZ6REM?oc=5",
+   "summary": "Where Will Nvidia Stock Be in 2028? Nasdaq",
+   "published": 1798709160,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798713084,
+   "id": "064fc4d9664146a2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "ea4b5cc03581c10e": {
+   "title": "Nvidia Stock Fell 27%. Is It Time To Sell? - Trefis",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc25UT2FndnFXa2NDZmxacjU2ZldtZ3ZPTHppemRfaGtRQWZURF9lVFdsSnhvZmlreE9tRWtpRmsxelk3TjdRNWpmZWd3WWk5RTM4cGJOUTRsQWxkdmJvc09VM2FEa2swRjZJSlp4eHkzeERUX2R0LTB2NlhSMTBoTEhVaTNnVDhPbnRRS3hyTENCbWxPb2RwTzVDYm9hQng3bno3ZnJQNUdlN3F3cExpVEVKNGJfUDFQWFVuLXBB?oc=5",
+   "summary": "Nvidia Stock Fell 27%. Is It Time To Sell? Trefis",
+   "published": 1798711358,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798713084,
+   "id": "ea4b5cc03581c10e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26c9d846a575fe40": {
+   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1JFbTVZb3JoRnpLWmltam1hQmpkUHV3QV9fb3dOVkhSM2RLWnRxUklZLTJQd1dNVU1rMjZCWlJUR21lNmhRWXlZRFNjaG1vVmVYY1VKa3l6dS1rc1FRX3E0S1QySFJ2aEI1UE5QTmY5aTVVWi1kSk5rVlhPMU9IaVFRU2xwVEExQWNER2lyZWtZRFBU?oc=5",
+   "summary": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang The New York Times",
+   "published": 1798684983,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798713084,
+   "id": "26c9d846a575fe40",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b696d169cc642b4a": {
+   "title": "US stock market: AMD vs Nvidia - which AI chip stock is a better buy in 2027; comparison, analysis by experts - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVzM1cDJLSU9DQkZRN2ZxWGoxV1FEM0ZONEN2Q0JVNWpMeUlmelBZX3FvTWY4STFiV0hqZ3VKN2FSMUJHVjVTNm9ITW81RG1fRS1wRDRzb1BQekpmel9Zc1I5dE11Sko4NDQwUHNMdzBKS3pNeGtfYk5oWGxVZ3lQeFpYbGdnejh0amRBMG5vU0JsR1FpZllRdkhmdmE3aVdxSDREVFFibDZHZG5LQVRzMV9wZmJOUHhLbHk4dWFfeF8xaXdSYU5xSWhiSVJSbldWaG1CZ2ozQTkwNjlLUWVwYVBmTXdPUHhxSVFwRnczM2g2dEgxTlNwUEg3Sk80NXgydEhxMtIBigJBVV95cUxPdm1TX081YU82WXhBNlJhUUxXTUt2bURVa19LNkhrZWVVaFJEZ29uQ1NZNUtkYXRLN0w5VHpKWkxfNEl5SlJsaXpQa0Q2MWVDNjRNa0dKVmZDSlpvMHo3cHJvaUdYNF9GQUJscHdwMVlvM1psX0x4UXRFTlFuZ3NmcEtUc1ZyLWpxcEtsWlhrd1pET1cyRHdvTC1aSUtCOHBnM282UW51Zjh6X3M3cGlpRWhFUnByLUpaMXJPbEhjYkRkM3Vsek1HcEFtbDBKR0NUY0h5a0VJSk9ORnpvZ2pIM29VeFJ3cXJ6TlVvbDUxYWhZOVF2TmtBWUw2SXZIUUZocHk0aUl5WEUtUQ?oc=5",
+   "summary": "US stock market: AMD vs Nvidia - which AI chip stock is a better buy in 2027; comparison, analysis by experts Livemint",
+   "published": 1798711903,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798713084,
+   "id": "b696d169cc642b4a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
