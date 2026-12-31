@@ -1,43 +1,5 @@
 {
  "articles": {
-  "6da11765c9e0604d": {
-   "title": "What Would $1,000 Invested in XRP at the Start of Every Year Be Worth Today? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOG8wZnBISGIwbDBqdnlKaXVaZU5YWTN2a3dnWlo2TWpIZTcwQzZkdWh6T19hckdSN1Q5SGJfODl1cFlLbXZrRjhGVG9aZXdZUW9TOWpRY19Kb3BlM1FCZUk3YXI3clVTbFQzODZIcVNScjNROVNxNGxjTEY5LTVLekNQX3RodGxSUXFFQ2ttdkw1b2lyUHFmTFJmVXFGSVEtb0QyUHIzNm83amZTQWhqQ2h6YjgwaE1wYU1Femp4S2pKelBqRExNQVRWWFY?oc=5",
-   "summary": "What Would $1,000 Invested in XRP at the Start of Every Year Be Worth Today? 24/7 Wall St.",
-   "published": 1798577820,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798578098,
-   "id": "6da11765c9e0604d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "712f862fe8d0c359": {
-   "title": "X Money is testing select cryptocurrencies; its bank partner integrated RLUSD, not XRP, into core banking. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTTdndlR3TjA0SWNBMFp6UElndUpKRm9nODNIUU1IYTRibXFZVUtpV2ZfLWYzNlc5YjI1UTJwcWJnQ1dMUWlsRkFHdl9STTFVYVlwYktKaVhqQzMwdUVoalgzazBReGpldDZyd19saXhGY1M1bVotVFZIRmNpU1pXNlZHaw?oc=5",
-   "summary": "X Money is testing select cryptocurrencies; its bank partner integrated RLUSD, not XRP, into core banking. Pluang",
-   "published": 1798577613,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798578098,
-   "id": "712f862fe8d0c359",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7565a10a97272094": {
    "title": "BRICS Bank Plans a Distributed-Ledger Financing Platform",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/brics-bank-plans-a-distributed-ledger-financing-platform",
@@ -76,28 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "308aa1d543b0e82d": {
-   "title": "Top Cryptocurrencies Fall; Bitcoin Drops Below $48,000 Level - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVnN1dmszV1Q0QzhpaEswY01SNVpwajhWUWRRY0NQZVJqazlQLUI0WTlqVHRHWHZGUWV5YlpTZ1RiMkRtNDNlYXBoVTRmTERUSnlmS212UmVwdE9OSFk1UkF3OEdNc21KNF9UUm5ndkV1M0RkSFlFb0EtbmE0eUVIaG1qUUU2RkhtaGJLSWVrSWxIRklCcnp3V25oQnJObG1mNVhRRDlSM0RmbnlXRHdqOA?oc=5",
-   "summary": "Top Cryptocurrencies Fall; Bitcoin Drops Below $48,000 Level marketscreener.com",
-   "published": 1798577892,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798578679,
-   "id": "308aa1d543b0e82d",
-   "score": -0.782,
-   "words": [
-    "drops",
-    "fall"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "170705f629d921f0": {
    "title": "Form 8-K 21Shares Ethereum Stakin For: Dec 29 - StreetInsider",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmhEQ3FSWXhLcnhXa0VYOWJzcEF5N3FYcllmM0lYT2d1d0hCTjNrOUhKSUFTbV9IQ2VzVnAxaU1Ma1NibEQ2ZjNXd3h4LTFOSzIzMVZIUUZiSWd6U1hEM0NlX1JXQXktWjZqaWdYR0o4X2dXMjM5c0J1WFdkUjhkTklCa2dCa3Rsc1kwTk5LVXdOU3pGenN1UmFTZVVDTS02Tl9nWW5B?oc=5",
@@ -114,43 +54,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "21299910f4846ad6": {
-   "title": "Initia Foundation Proposes Shutting Down Its Hacked Blockchain for Good - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlVMcnhQMUZkZ2pON0pzOU16RVQ0NndZM09hR2RsYjc2RWhjRXEwZGxwM2hrdEhTaVEyc2RHQnJKN2dFNV90SnZFcmlxMG1oQTQ5NHljd2hDTG1zUXp2MThiSnczNmVtNktlYnRMYS1Oc051WEp2dGROcU5WcVRGUm42dHpXWDRiR2dpblhVTDBVVk9ZQnJoQmhkWWRyU0lPTHc?oc=5",
-   "summary": "Initia Foundation Proposes Shutting Down Its Hacked Blockchain for Good unchainedcrypto.com",
-   "published": 1798577700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798578679,
-   "id": "21299910f4846ad6",
-   "score": -0.97,
-   "words": [
-    "down",
-    "hacked"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "d62649d9576806eb": {
-   "title": "Pump.fun’s weekly volume hits $231M as PUMP rallied to $0.0035 – Bulls eye $0.0037 - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVBLaEFCYmFURVlmRi1ZNDJSMGRlZkRiMTEzTnBpdV9ESXBGQWFRVkk2dWk0ZXV6LVpPZE4yWFQycXBLR2VyM2ctYzE0LXZHaDNFNXRtdUpyQUpKcFZFMS1KUW52dFU4SlZUMm5EcUdUb0RvdTg2MGh2NHAwVWFxV0dNN2F6ZlFKYjVYQkhxcWdKM1BHLWRTSVFfT3RKSWw2?oc=5",
-   "summary": "Pump.fun’s weekly volume hits $231M as PUMP rallied to $0.0035 – Bulls eye $0.0037 AMBCrypto",
-   "published": 1798578058,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798578679,
-   "id": "d62649d9576806eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -173,23 +76,6 @@
    "big": false,
    "cluster_size": 24
   },
-  "0d2b7bf5d6031dd5": {
-   "title": "Nvidia Stock Is Trading at Just 15 Times Earnings. Why $5,000 Could Double by 2027 - GuruFocus",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRHRFV0FFOE44SjdldUhyWllvQ3FVRGludDNVdmlZLXo4Q2p0RDN5Rzdkb0Mzb0NGS0o5bUtzSnlvNUVVMXkwSlg0QWVnM1FsV2UyV2cwX2dWaURnYU5SNm5yN0VqZ3pLUGs3anZnMENhVFRkRkM3TDBxeG85Uk91MktFa1JWUUNDWTB5RDBEMEdkS3dwSlBtQnpfakxsb3F5Ylp0cXhZRXZ0RTNCR1lXb3FkaV95R0FxcWc?oc=5",
-   "summary": "Nvidia Stock Is Trading at Just 15 Times Earnings. Why $5,000 Could Double by 2027 GuruFocus",
-   "published": 1798578000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798578679,
-   "id": "0d2b7bf5d6031dd5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4736ce29d004ca03": {
    "title": "Oh My Pi Missed Its AI Reviewer's Call for a Human",
    "link": "https://thedefiant.io/frontier/ai/oh-my-pi-missed-its-ai-reviewer-s-call-for-a-human",
@@ -206,25 +92,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f129c01ce729c457": {
-   "title": "Where to Buy Bitcoin – Pick an Exchange or ETF, and Skip Bitcoin ATMs - Money Crashers",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Rams2QjNVNEoxTnFjT1gyX2p0eVRzcGtYZF9IUmVwb0ozSW0zQnVYTGx5Z3VDQ1JpS3MwdDN3QlZycElPLThibllMUkZ0ejlFZWhGR2taeFdPbFRRQlM5Nw?oc=5",
-   "summary": "Where to Buy Bitcoin – Pick an Exchange or ETF, and Skip Bitcoin ATMs Money Crashers",
-   "published": 1798578000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798579266,
-   "id": "f129c01ce729c457",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -481,27 +348,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "b3716950d95c401f": {
-   "title": "Initia is shutting down its blockchain and moving INIT to Ethereum - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWDByQVROX3N5bTZGWVJwT2I2VUIyQUd5djlEc2FSaHRhRDZ4VXk0NDhzdTdQMTItV2Q3bnpnQnRBeklwWUpWdXNsQmtSLWdkZTNDWlltVnlJRWIwdlJ3NHg3aVBtNjVIMHpzUFI2SVVlbWk4dkcyU2cxN21CTzM2VTJGeUVrVFUxS21VZERJSzZ6R1JIUGs2ZUFR?oc=5",
-   "summary": "Initia is shutting down its blockchain and moving INIT to Ethereum Startup Fortune",
-   "published": 1798577728,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798580470,
-   "id": "b3716950d95c401f",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "729b86c67285eb16": {
    "title": "Ethereum (ETH) Stablecoin Supply Jumps $2.8B in 30 Days as USDS Leads - Cryptonews.net",
@@ -1771,27 +1617,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "ec48252ad867a847": {
-   "title": "Solana Lender Save Shuts Down and Sets Jan. 12 Loan Deadline - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakJ4N0owRUhhaUZUbmt3cG1RYzFqNXVpXzJWeEp4emVaR0lkaU5yQnFJMFQ3eHNoSlhWWEZiWldrX1VIdUVIWi1BR1Mwc0VxWUdlTDJrVDhDdGpHc3A5VjczWXVSSzVkTFExaUY0S19Bc0VxWVJGQ2JodVpBU05ZSWhGN21NZGtuN1cw?oc=5",
-   "summary": "Solana Lender Save Shuts Down and Sets Jan. 12 Loan Deadline CoinMarketCap",
-   "published": 1798578000,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798586468,
-   "id": "ec48252ad867a847",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "1b8ae8cca7fb36e9": {
@@ -8243,25 +8068,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "b8d704c7108fb06f": {
-   "title": "Grayscale Ethereum Mini Trust ETF (ETH) stock price, news, quote and history - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FNV9OT1VkZG5JLWRFc1JHRkdZM0oteUNGNmN5WEpmVFlmVGE4blE2WlJKaHBpVG1nS1F0LWNROEttTFNycG9sTTNNTk1tSEdv?oc=5",
-   "summary": "Grayscale Ethereum Mini Trust ETF (ETH) stock price, news, quote and history Yahoo Finance Singapore",
-   "published": 1798577685,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798618870,
-   "id": "b8d704c7108fb06f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "325f9db1c20e1239": {
    "title": "Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0lST3NQeVNpUmpUcEx0amREbEZ1VGhadXNiMTJmbFhBTjIxTnVmRlV0RGU0TS1BWWttNEUwSUZIS3JLekZFT01nWDNVRWRKMmQ4TUVoSEtSNEZ6N3pIYXZlcjZWeFVrSG0zc05DOUM0MGg0T0hJc1pLM1JtUzlyTWtsWmtBbXo1aDcyQldLTDJ6aUZTT2R5MDlnZGkxRGNVNVE?oc=5",
@@ -13457,25 +13263,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "00b894f549587b32": {
-   "title": "Ripple National Trust Bank Is Active: Does It Have Fed Access? - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ORmtubFRWa24ya0tsdHAtMm93andJV0E2WmMyUzdUYm5QellSdHBvV25wRW5NRkt5WDcw?oc=5",
-   "summary": "Ripple National Trust Bank Is Active: Does It Have Fed Access? Howl.Link",
-   "published": 1798577737,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798635091,
-   "id": "00b894f549587b32",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0b3dd624c78b67eb": {
    "title": "Vietnam agencies sign crypto market oversight regulation - Vietnam Economic Times",
@@ -20619,23 +20406,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "90eefe009cecf4f4": {
-   "title": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD - Binance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNHQydThERmw1SWNnVERESFRZY0tQa0RxV1MxMjdGN29ZM2c5UFhUellaZW1tUUh2VEpyU3R4X3ItVUozZUl6YUpOQURVdDR0Ti1MN3Q4cE5QcFlzdC1GV1FOY1VMMkFjR2JGamRNa1VCODVKQWIwRW9WZFMxU3hiZ2pUVnl0NGpfb3ZlTnRVOC1lMElsdDFJ?oc=5",
-   "summary": "GraniteShares 2x Short SK Hynix Daily ETF Tokenized bStocks Market Stats in USD Binance",
-   "published": 1798577760,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798651272,
-   "id": "90eefe009cecf4f4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -29193,7 +28963,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "14737ed16f308b53": {
    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
@@ -41743,7 +41513,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "02ef6e3014742cfe": {
    "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more - Yahoo Finance",
@@ -51959,7 +51729,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "a0271c1a15c09c2c": {
    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
@@ -52152,7 +51922,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "fb485e9666d01e55": {
    "title": "Student loan interest discount deadline arrives as Fed signals possible rate hikes - cbs19.tv",
@@ -52465,7 +52235,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "d53a7aae0747e457": {
    "title": "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm - TradingView",
@@ -53824,6 +53594,27 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6ed58f8808d26c69": {
+   "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
+   "link": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+   "summary": "Coinbase says US customers can add missing costs by December 31 for their own copy. The exchange still reports proceeds from the sale. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798750203,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798750923,
+   "id": "6ed58f8808d26c69",
+   "score": 0.291,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
