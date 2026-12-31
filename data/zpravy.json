@@ -1,45 +1,5 @@
 {
  "articles": {
-  "23620f68e26994dd": {
-   "title": "Will Bitcoin Abandon NIST Standards Amid Quantum Threats? A 13-Year-Old Warning Resurfaces - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNUY3eldRc3RRQ05LVlNWSHhUUTB4Z0kyeFdEN2YxblM5bWtnVTNOSWlkU3k1Um1RWEZhMnpmUk1pNW83bHhvV1BhTnhpYldIXzJqZlFmd0xVLVBxX3JYQ0t2WnRybnU4LXdneDd6ek9zZnU5NEN2SXhqNHdFRllKT2tPSHl4UXQxdG5MQ1g4WkVYbDVXZEc2bWo1TllPeVJnTjhmZUlYUWM?oc=5",
-   "summary": "Will Bitcoin Abandon NIST Standards Amid Quantum Threats? A 13-Year-Old Warning Resurfaces Moomoo",
-   "published": 1798509097,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798509723,
-   "id": "23620f68e26994dd",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b3f58fb2684ccec0": {
-   "title": "Azerbaijan bans crypto payments under new law - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1lDQmpsZGwzT292MnlfcXFxc3JzemlScEZ2MU1sT0xyUTM0ZnhEX0ZXOVQ1Wnl1aVU4UEhtNERoQXNLRzcxaHpkcHBPS3ZLaHJpQ0tyN1dfeTRrclhuSlVHTGVIM29BLWZWU2tDQ0c0ZHZDN2ZLaGs0X0MzSV9EYQ?oc=5",
-   "summary": "Azerbaijan bans crypto payments under new law grafa.com",
-   "published": 1798509150,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798509723,
-   "id": "b3f58fb2684ccec0",
-   "score": -0.905,
-   "words": [
-    "bans"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "dc11c8b78abae316": {
    "title": "Dozens of New Polymarket Accounts Bet on Cuba Strike: WSJ",
    "link": "https://thedefiant.io/news/markets/dozens-of-new-polymarket-accounts-bet-on-cuba-strike-wsj",
@@ -3570,27 +3530,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "930d66a03eb1197e": {
-   "title": "Bitcoin vs. gold - Institutional Real Estate, Inc.",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2dVVhLU9ISWVnXzh5cnE5V3U2SVRpVkRGRE43MlNaYzNvbWJuNmhTQ0p1WmVLSS1FdkFPN1ZTc1U4a3E2MFctU1A1ZUdrTURVaE1DcUZiVmJMdHBBM2EwZkk2a3I?oc=5",
-   "summary": "Bitcoin vs. gold Institutional Real Estate, Inc.",
-   "published": 1798509400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798533671,
-   "id": "930d66a03eb1197e",
-   "score": 0.358,
-   "words": [
-    "institutional"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bcd3b62fefe0d4d1": {
    "title": "Bitcoin Price Keeps Breaking $50,000. Then Midnight Hits - CryptoRank",
@@ -27772,7 +27711,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c5a1bcc074dbd1f2": {
    "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges - LCX Exchange",
@@ -29030,7 +28969,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "8800462a42542cd1": {
    "title": "Wallet Sells $6.46 Million in Wrapped TAO in Under an Hour - The Defiant",
@@ -31564,7 +31503,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "d633fc81be830d10": {
    "title": "Silver faces volatile 2027 as Fed rate outlook, industrial demand and supply pressures shape prices - The Tribune",
@@ -51383,7 +51322,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "392dfb0a88864a50": {
    "title": "Fed minutes signal further interest rate hikes in 2027 as inflation progress stalls - Beinsure",
@@ -51629,7 +51568,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "92d76002ec63f6ed": {
    "title": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 202 - The Economic Times",
@@ -51873,7 +51812,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "4de027284cbf0130": {
    "title": "US Stocks Fall As Fed Minutes Signal More Rate Increases - Finimize",
@@ -53569,7 +53508,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "aa1021697d2f53c0": {
    "title": "Dollar Climbs on Expectations of a Hawkish Fed - Nasdaq",
@@ -53737,7 +53676,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "604eb2cdd63bf69d": {
    "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now. - The Motley Fool",
@@ -54998,7 +54937,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "2de719283b24c957": {
    "title": "4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times - The Motley Fool",
@@ -56460,6 +56399,86 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "00e50413bdd7116a": {
+   "title": "Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVjhmcXZwOU9KTlFKSDlmdW5LcmtueDlOZjRkS01HWG1DSnZzakdCeXc4aGNYNjhxSDJiOHlCd2pIRG45STRnMHFZLVRMc3lTcV94X0lSVHhyRUhvLWY0OFBidTZubV9WcFdZcWRYNW80ZGEzQW1FVmZUemRIN3NzWmxGNktLWXllSlBfZUg0WHppQjk3WF9lMnV5cW9GeEQ5LTd2d29pZGRQNGNG?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to Benzinga",
+   "published": 1798682047,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798682506,
+   "id": "00e50413bdd7116a",
+   "score": 0.782,
+   "words": [
+    "rise",
+    "upgrade"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "92be1f629f2b5e99": {
+   "title": "Beat the Clock: Measuring Blockchain Speed in Crypto Commerce - The Stockton Record",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVGpCN2F2S3NnUGFSMmpzeVRjSDdTejdkWkx4ZmpTakVaNi1xWElNZ0xlYTlJb1JQOG1DRWdvYTdMbDg2azNGT0dyTms3UjExdHRmV0F1NGlWQ1g0cEYyWEtHSzZGaDltVHdvMGlUenRNYXFYU1JxSDBzdkVkNFlFMHA5V0JPZmczT0ZVbVVwZ2EwUXkwenUwSzF3eExMZDJMeHMwWURHLU5ENkF2NEpVQVdOemZESzloMVBUQVRJVGhvaVdtbFU0Wi16eEtvdWNZSWxITFR3ZjR1bjgz?oc=5",
+   "summary": "Beat the Clock: Measuring Blockchain Speed in Crypto Commerce The Stockton Record",
+   "published": 1798667700,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798682506,
+   "id": "92be1f629f2b5e99",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e8567399de6e5290": {
+   "title": "Vietnam ministries tighten oversight ahead of crypto market launch - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYmpqTTd1Qy1CckY3SkVIMXFDcFd6eG43alFSNHYtRnc4SDBySm9IM2RUcXV2eFlXWXRwTnF2UXp6YS1FQW5VME92b1FkUldwRUhaWVBrNkYxNjNlSU1qY0F5UkEzWVhibU9Yd1pQSjlsc25VTzQxcmtsajlHeWJBTDRyZS1JZ2hINEllR2Q3WWlWYlBobjBqaGFVRU4?oc=5",
+   "summary": "Vietnam ministries tighten oversight ahead of crypto market launch grafa.com",
+   "published": 1798681839,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798682506,
+   "id": "e8567399de6e5290",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7dee1c55bebbb9c8": {
+   "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WCTI",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYlh1M2ZSaExub3U3X1VqRW5YN21CTWtOZWhMTURIWmNqLU9XbTlxOEZUVzMtX2dlQTRtRVBFZGZ2S24yUjljb3FuSm1xRk5BcGhGX05CRl9USExheVN5UFlLZ3hGSHVSZDdfWE1VNFNxRzF6Vk1mejBQbDEtb2lrNldVTUhNUGdDbi1kb2R3ZjIxTDlISFNnNTJnWlI2dDNsVHNPVTJPS2ZOTUNia3lQQ1hhRlZCMmtvdEE?oc=5",
+   "summary": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation WCTI",
+   "published": 1798680886,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798682506,
+   "id": "7dee1c55bebbb9c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
   }
  }
 }
