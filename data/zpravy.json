@@ -1,62 +1,5 @@
 {
  "articles": {
-  "e3c9dd21ba171919": {
-   "title": "Pendle Price Took 25 Days to Win Back $1 and Just Hours to Lose It",
-   "link": "https://bitcoinist.com/pendle-price-dollar-buybacks/",
-   "summary": "PENDLE lost $1 within five hours of Monday’s close. Its biggest fee day of the week won’t turn into instant buying.",
-   "published": 1798525120,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798525287,
-   "id": "e3c9dd21ba171919",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ef42749200ba496e": {
-   "title": "Did Ripple Really Burn Over 30 Billion Tokens? How Will XRP Price Change? - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN3FmazV1VkFvbm1uWGx3aWFEWkR3MkdQU3hmcG5qTzNDM1Z3U3JTdW1LZWExUHdHaVlLZ0ZLaWstTzlEOHU5VUIzZjR6NlBlcVRfcGMzX0VwZWRUS2NWeTNBa1I1anFBM3VDNWpvczFuVUpZeHlkTFBSQi1kRUVqQVIwVnFaNUQ3d2wwVGh1RDF5Wnk0aUY4aDRNUFRoZEY2cjJhYnZyakxtdDdH?oc=5",
-   "summary": "Did Ripple Really Burn Over 30 Billion Tokens? How Will XRP Price Change? TradingKey",
-   "published": 1798524701,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798525287,
-   "id": "ef42749200ba496e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f8242baca722b21a": {
-   "title": "Cardano Price at $0.1244 as Daily Trend Remains Bearish - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3dOcFhYWE90LWUzVlNHZ3pQZ2VLQkhJVE1jMmdOdkNnZDVzLTBCWGJwOUw0Z2stNWVaWjNDNFg4RENuNGM5aGVPVHN5cHU1dXBpREZWVjVvb0hiUDhoVXpHQkFjSmtsVzNweEJBZnZybk16WFJZXzVNOHMwMExsamVudnhpZVZnT3NlaXA5Q1FVZkxFUmtVd0ZNYldHWWxSMk1v?oc=5",
-   "summary": "Cardano Price at $0.1244 as Daily Trend Remains Bearish The Cryptonomist",
-   "published": 1798524864,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798525287,
-   "id": "f8242baca722b21a",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bf2de6d38eb3aec2": {
    "title": "South Korea’s Blockchain Waiver Plan Excludes Stablecoins",
    "link": "https://thedefiant.io/converge/regulation/south-korea-s-blockchain-waiver-plan-excludes-stablecoins",
@@ -337,25 +280,6 @@
    "big": false,
    "cluster_size": 29
   },
-  "6a2297aad858a6b4": {
-   "title": "Putin Signs Russia Crypto Mining Law With Up to 5 Years in Prison - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50cGU5eTdlSTY0c1RxSXRFSURLVVg1OXVDMG95ZzYzMFI5b3R6NFpfTXVick5rRHZmaHl5THFYRUp0N3hXVmxEY2FiWkZBclVOSEFCMUxiNDhzVHBLR0V3M1QwWC1hb3hNR0ZiTU9USVlSVTVZ?oc=5",
-   "summary": "Putin Signs Russia Crypto Mining Law With Up to 5 Years in Prison CoinGabbar",
-   "published": 1798524900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798528275,
-   "id": "6a2297aad858a6b4",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "0ae9ae54aa9da96b": {
    "title": "Deutsche Börse Leaders Discuss Onchain Confidence at Link:NYC - Coinfomania",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOclE0VEV4ZkYydnJiYW5ZX3RFenhqakRSNEdyOUU5aU5iWGo3SlBTalZSczVodFpOazNkSk5qdExrbjlQYnNKZllLRElnaElSdExjd013SEkyQnZwQ2hraUpmUF9kMU5RZFlaN1ZzeUYxY2ZnS1lWT0VCekc3N2Z0Yll2cnl5c1hhTDRtWGVR?oc=5",
@@ -571,23 +495,6 @@
    "kind": "krypto",
    "first_seen": 1798529491,
    "id": "6ddec1dabe64f338",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "36b3f305fb838f19": {
-   "title": "Ultron ULX News: Is Its Price at Risk After Bridge Fund Drain? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBESmk3ZlNhTi1BdGxzakVZMF9CWFdNNjE1VVFOcGFsbnI5bXpwSWR2QU9UektORkp3ZUFZYTdLTnVjdlY2U3QtUVl3LTltMnZ5QlNqeUlLaUM2NjVKazlTNFBBWjAtZkxjcVR3c2VyV1ZQU21XeDdn?oc=5",
-   "summary": "Ultron ULX News: Is Its Price at Risk After Bridge Fund Drain? CoinGabbar",
-   "published": 1798524900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798529491,
-   "id": "36b3f305fb838f19",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -1496,25 +1403,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "bcd3b62fefe0d4d1": {
-   "title": "Bitcoin Price Keeps Breaking $50,000. Then Midnight Hits - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oY3IwTm1rV1dUZUxxVTRHNHp3WWtEQWgwMXQ3SGl2dENEbXE5UmRvMEF4T0dBM3paeG5oR1NxYU5neW9pa1ZsV29SMUlpeDhZRmxCM09NcWZBbGtlYXpmV29MQy1KbFZJR2JEaDZDemY4cUl4Wkp2eA?oc=5",
-   "summary": "Bitcoin Price Keeps Breaking $50,000. Then Midnight Hits CryptoRank",
-   "published": 1798524983,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798533671,
-   "id": "bcd3b62fefe0d4d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "cb62ddb6a5869ab6": {
    "title": "Gala Games restores GALA transfers on Ethereum, plans phased restart - Crypto News",
@@ -25710,23 +25598,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "23f071af87044bf8": {
-   "title": "Update on the Leverage & Margin Tiers of USDⓈ-M Perpetual Contracts (2026-12-31) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkJVWGlyYzdrZVcwUXdiTXlIXzlzdWw1SkpsZmszZEdqWmtNZzRZV0xMLUwtcFRjbG1SOVlwRURUMDJZNktDcm53b1l5TGtPYUFlWWdJMzhsYlExUlNxcGJHYUhxOFQ4a08yODB5ZTJMbktLT2hGaEY4eTBxdGRiZWJpdDlvWDNJcXgzWWhnT2g?oc=5",
-   "summary": "Update on the Leverage & Margin Tiers of USDⓈ-M Perpetual Contracts (2026-12-31) Binance",
-   "published": 1798524952,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798608071,
-   "id": "23f071af87044bf8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "d3676fd83ef00ef4": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTZXaVdjMF9TYXZQdFduV3dIUms1OUlxNWt0U0F1NkhHRi1raXh1NF9JVU9VMndVUEpQTEdPb3JaM1d1THRDMF9kZXFMMUt1OEdMRk5kaXlUV3FrUHhFaWZMaHdwWnBjc1BEdFpuUmxYTzc0Y3pGa2gzMHJVX0tBdjNHeGtQN2xmdEdVaDJ6VDRmNUZadEN2Yk45WXFVeC1WR0VMQg?oc=5",
@@ -27857,7 +27728,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 11
   },
   "bfe96d742dd1be86": {
    "title": "Fed Rate Decision: Inflation, Rate Hikes and 2027 Outlook - Equiti Global",
@@ -34672,7 +34543,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "fdd0e49e4c8248a9": {
    "title": "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027 - TradingView",
@@ -35995,7 +35866,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "1a569c97776b60ce": {
    "title": "What's Going On With Nvidia Stock on Wednesday? - Benzinga",
@@ -40428,7 +40299,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "dca6d6c414b67159": {
    "title": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China - The Globe and Mail",
@@ -41391,7 +41262,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "57bafd096e115c82": {
    "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
@@ -42205,7 +42076,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "c462106d762380a4": {
    "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one. - MarketWatch",
@@ -46355,7 +46226,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "c00aad726dfb47d3": {
    "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them. - Yahoo Finance",
@@ -47894,7 +47765,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "1fc9de4ba400f5a6": {
    "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027. - The Motley Fool",
@@ -47928,7 +47799,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "876aa81efdc618bd": {
    "title": "Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400 - Yahoo Finance",
@@ -48801,7 +48672,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "eac83f9c63ff423a": {
    "title": "US stocks slip after Fed minutes hint at further interest rate rises - Financial Times",
@@ -49752,7 +49623,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 10
+   "cluster_size": 11
   },
   "c6b841a6a855810a": {
    "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - The Globe and Mail",
@@ -55003,7 +54874,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "761b1e2cc4155117": {
    "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana flash signs of recovery - www.tmgm.com",
@@ -55929,7 +55800,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9bece03d0d422892": {
    "title": "Binance Will Support JPM, MRVL and ORCL Cash Dividend Distribution via bStocks - Binance",
@@ -56971,6 +56842,25 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "934a0975a6755140": {
+   "title": "ETH price range on Dec 31, 2026 at 1am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeENEeTJLc0JYbGpldkxDclFubG9wcjU3ODNZclE2YTk5Y083LWM3YWFKVEo3YU56enIxeE54VnJnT3ZsazV0eHJIbUNGYTFkR0VQQW5QenAxMEtKNWk3cDNQaFgteVZodVVrVTBYeUpCZWFoVjBZbGRsaGV6RWRIakFWMnViNkV1RTkxbjlMM1NpRzZRR3M4UkZlSURUdUxkMnhoVWxJYVZuM3lwajJPZ1dxcDFGZw?oc=5",
+   "summary": "ETH price range on Dec 31, 2026 at 1am EST Prediction Market Robinhood",
+   "published": 1798693438,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798698082,
+   "id": "934a0975a6755140",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
