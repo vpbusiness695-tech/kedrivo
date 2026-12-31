@@ -1,60 +1,5 @@
 {
  "articles": {
-  "ee1e3feba9c37910": {
-   "title": "XRP price faces a 24% downside risk despite a massive token burn proposal - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSVVTTlFBQ1p4N0ppZ2lzMTdNUWotU0FUQ3docjEzSi0xS0hZUGpXc3pPUnRWclVMdUd3QTV3M1Rrb0tScmx5R3N2bWVGOUZDUUJwWWhGSFZrWkRwVEpQN2M1cDh4amhqOTRkRXhYOHJmUXNmWHM3a1FQbHdwczZRU21nV3huRUNTbDgyYzcwelpKRnJuUmNVQUlKM0dUYzBkMFdkR1AySDY4Yi10OVVsTndicVVYeTloTFE?oc=5",
-   "summary": "XRP price faces a 24% downside risk despite a massive token burn proposal Invezz",
-   "published": 1798530579,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798530691,
-   "id": "ee1e3feba9c37910",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "875ddc3eabb1b745": {
-   "title": "Nvidia stock faces a New Year’s Day test after Trump’s latest China decision - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaUx1Q2dHdndPLUNQUmlEM3BYSDBCbU5rZHJUdTZ2S3JMZ3M3R1ZPZjQ5LTE3a2p4NUlXMEcwMTloY25ZVFQ2VndrUlQ5amU4WmZ3OUIxTFlDSm1Fc1FEMUFZYlJlWWJBX1ZLdXVJN3JMSW8zT0dNemVIRHV5S1c0R1lEM2lQVlpoTy1MWWM0VnpIYzdzS1FPYjZIYkw4T2pNM1B6WjJiVzVnZ2JDX2Rlc2x2SQ?oc=5",
-   "summary": "Nvidia stock faces a New Year’s Day test after Trump’s latest China decision Invezz",
-   "published": 1798530576,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798530691,
-   "id": "875ddc3eabb1b745",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d47abac76095af93": {
-   "title": "As NVIDIA pulls back 40%, Jensen Huang has donated shares three times this year! Despite the shadow of congressional investigations, Wall Street still bets on a big rally in 2027. - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1JfRjFnY3QyaXJLOElDV1BIV3pLZ09VZk9IRXFfNXdUOFcxS1MxWnlldkc2bG92ZXlWQWxIbXhPZW1OUG0yN0xkZkRtNFp5VGpRYWpNdkY2ZzY4emhjVF8yTHhGMjBkN0tNMkpVcWpCMEUybWtBQ1cxODVwcWxnTlhyUk1ZS0VtZXd2UkNiNjdWcHBENDJHMi1LSV8tMUE?oc=5",
-   "summary": "As NVIDIA pulls back 40%, Jensen Huang has donated shares three times this year! Despite the shadow of congressional investigations, Wall Street still bets on a big rally in 2027. 富途牛牛",
-   "published": 1798530567,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798530691,
-   "id": "d47abac76095af93",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "46669f0135acd41c": {
    "title": "OKX’s X Layer Tops 10 Million Daily Transactions",
    "link": "https://thedefiant.io/news/blockchains/okx-s-x-layer-tops-10-million-daily-transactions",
@@ -109,59 +54,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "08f5b7bf59e5a4c9": {
-   "title": "Volatility Shares Sets Reverse Splits for Four Crypto ETFs - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qaUFJZ2IwUmloUFlDRlJCTVZvaEVKa25RSWVXRUFLRjJFbWx6MDhfWnMtYXI3eEtfamRNTE1lbWhUYzE3OWhWeHFwdVZ3TGtsQ25zSXlLdkhHdw?oc=5",
-   "summary": "Volatility Shares Sets Reverse Splits for Four Crypto ETFs TOKENPOST",
-   "published": 1798530075,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798531297,
-   "id": "08f5b7bf59e5a4c9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "faa6f47107412461": {
-   "title": "Nvidia stock faces a New Year’s Day test after Trump’s latest China decision - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2JXdENDTkhuXzZlWXZDamE3NTJ1QVFOcXluYklCWWVhdkNISFF1LWJZXzFwZV9HU3R0ZDhMVmJ4TWZCOGxoQlJWZHBGUGNocXhObllTRmNkQnIxLUROaHlDUk5icjVlVTE2a0tibEgwVUFDeHNKQVhKLUFaWE5tcXZWRkxLdlc4dGFSUmx3UGJMZC13X3RaN1doSDdBY3c5cTVfVExtclVrNS0xSXNvQmsyWGktd1E?oc=5",
-   "summary": "Nvidia stock faces a New Year’s Day test after Trump’s latest China decision Invezz",
-   "published": 1798530216,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798531297,
-   "id": "faa6f47107412461",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f58591df8bb6c0b6": {
-   "title": "Silver Price Forecast: XAG/USD regains ground below $42 despite hawkish Fed narrative - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVG15WU9XRWFabHdhVk5LNVhmeUxXb2ZYZ3Z5d3lwYWRONmp0eC1maHl3UzUyZzl6TFdEbmFyc2JVN0JJY1JrbVJqWlZoTTVjMGFaWjBlMEkwZ1FlQUZUQzNfalpKSTl6NFFBc1pYS1dSVUMzNDNYYkxBMTJpVlBISk40QTBXQ2ItN2JUQ19UZHpkdlVIZUVsa3FJXzVOcU1CbU1CRG9zNU9UdDRXcENIbERBbU5VS3dkVXpfbTBuekZkb2Et?oc=5",
-   "summary": "Silver Price Forecast: XAG/USD regains ground below $42 despite hawkish Fed narrative FXStreet",
-   "published": 1798530465,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798531297,
-   "id": "f58591df8bb6c0b6",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -841,23 +733,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "86475bc47f243165": {
-   "title": "A Bill Regulating The Cryptoasset Market Has Been Passed In Azerbaijan - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcl84SXlfQmo3MktCZ0dVQWxyZTVtT1VUQmFsQWdneWpjU2Npcjk4eFJnNHhkb0NWX0RLTmVabmI5Q2NvckxEQUY2NGxPYUZBVEw2RVRrQ0NfamVmTE5hUXVYdUluUktLXzFFanB0QjlPVmlhbEhadllsaXNfNFdPYm92ZklvNTNRUjBDTkNMUUM1SVJxc2xlMUp1U3M?oc=5",
-   "summary": "A Bill Regulating The Cryptoasset Market Has Been Passed In Azerbaijan Incrypted",
-   "published": 1798530106,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798534710,
-   "id": "86475bc47f243165",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0b335d8fab7e0947": {
    "title": "Musk Disputes Report of Nvidia Chip Discounts for SpaceX",
    "link": "https://thedefiant.io/frontier/ai/musk-disputes-report-of-nvidia-chip-discounts-for-spacex",
@@ -1456,25 +1331,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "5fe1028c819ba671": {
-   "title": "ProShares Ultra Bitcoin ETF (BITU) ETF Price and Holdings - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN21lNmxjSWF6V3Fwa0FnMUlsT0txanpfN3RQWHdrRU4yWm9zRXFNdFNlUjJHU21POFRFc2RGNUZHS3pmdzhCMDBPcW1sa1YzWkVLdGUwVTlJWHdKLTV5OEhJcGdxQlAyZER4MVVhbXhac19QNTNiNWpUOFBBRmZ3MDZSTklpdjdwZXFQN25B?oc=5",
-   "summary": "ProShares Ultra Bitcoin ETF (BITU) ETF Price and Holdings Business Insider",
-   "published": 1798530406,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798537716,
-   "id": "5fe1028c819ba671",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0b3f5269b77e4f68": {
    "title": "Pareto Urges Users to Revoke Old Idle Finance Approvals - The Defiant",
@@ -27190,7 +27046,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "09198d2348bf4354": {
    "title": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:4bebdd567094b:0 - TradingView",
@@ -39739,7 +39595,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b957a104b2e3cd35": {
    "title": "India Keeps Crypto Unregulated, Retains Existing 30% Tax Regime - CryptoRank",
@@ -56744,6 +56600,23 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "668baf567c9ffdb2": {
+   "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+   "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+   "summary": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
+   "published": 1798702979,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798703465,
+   "id": "668baf567c9ffdb2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
