@@ -6,7 +6,12 @@
    "since": 1798756862,
    "until": 1798764062,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     144
+    ]
+   ]
   },
   "BTC-short": {
    "coin": "BTC",

@@ -16,15 +16,15 @@
    "risk_usd": 18.33,
    "notional": 1189.22,
    "entry_ts": 1798737060,
-   "checked": 1798758095,
+   "checked": 1798758666,
    "reason": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 40,04 $ pod 50h průměrem 40,59 $; RSI 14: 30",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 1.25,
-   "last_price": 39.97,
+   "unrealized": 1.54,
+   "last_price": 39.96,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 18.33,
    "notional": 1175.19,
    "entry_ts": 1798740668,
-   "checked": 1798758095,
+   "checked": 1798758666,
    "reason": "„Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni“; sentiment AVAX −0,57 (3 zpráv za 24 h); trend: cena 5,510 $ pod 50h průměrem 5,637 $; RSI 14: 33",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.22,
-   "last_price": 5.54,
+   "unrealized": -1.46,
+   "last_price": 5.513,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -112,6 +112,62 @@
     }
    },
    "base_risk_usd": 18.33
+  },
+  {
+   "id": 144,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1597.75,
+   "sl": 1615.5850205553052,
+   "sl_initial": 1615.5850205553052,
+   "tp1": 1570.9974691670423,
+   "tp2": 1562.0799588893897,
+   "tp": 1562.0799588893897,
+   "qty": 0.4540051183300944,
+   "qty_open": 0.4540051183300944,
+   "risk_usd": 9.12,
+   "notional": 725.39,
+   "entry_ts": 1798758666,
+   "checked": 1798758666,
+   "reason": "„Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin c“; sentiment ETH +0,11 (44 zpráv za 24 h); trend: cena 1 598 $ pod 50h průměrem 1 619 $; RSI 14: 45",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.51,
+   "last_price": 1597.75,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "fees": 0.362693,
+   "slippage": 0.145077,
+   "funding": 0.0,
+   "funding_ts": 1798758666,
+   "trailing": false,
+   "atr": 11.890013703536804,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.12
   }
  ],
  "closed": [
@@ -11575,9 +11631,13 @@
   [
    1798755065,
    1817.71
+  ],
+  [
+   1798758666,
+   1823.25
   ]
  ],
- "next_id": 144,
+ "next_id": 145,
  "streak_reset": 1798648869,
  "pause_until": 1798735269,
  "equity_last": [
