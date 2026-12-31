@@ -22,25 +22,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8b8d2c6061d2db70": {
-   "title": "Aave proposal seeks faster exit from $477M in leveraged Ethereum loans - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XWUhQdnFwVnlDMFlVUzg4MHVhMTdIY0VoUlN5RFdOR3JKTHhMR3RUUG8tUXdtWnQ0bHU2NHg4YWNkdWloN0p6MENnd1JvOXVFQlFWWXY4VGZFTjVNclhJWkFzNnM4UWlMMllINXRXSERRVWl1WE5PX2czVQ?oc=5",
-   "summary": "Aave proposal seeks faster exit from $477M in leveraged Ethereum loans Crypto News",
-   "published": 1798527660,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798528275,
-   "id": "8b8d2c6061d2db70",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "41c85cb8e8533c7e": {
    "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYTVZLXpYbUd2R3VNc0poYzFzd2FVYmdYSXM1Yk9KSGhITjFoOFdpMWpYVjU4ZVJYMnhnNWZkdGg0MXIzUUxJNXJRWGVzeDZRR2hyZWQwZW9UbnZEbWlNWXVudTkzWm9rZ2R3UV83NlR3VjBlUl92X0pQdXRVNjhzV2RDVUY2TnFvTFoxempQaFl0blVKRXRwT29XWWRaYkM5eGNibnVhcmxlXzJLcXd2TjBhdllrSzhPV2ZHZHpYYi1WaUU?oc=5",
@@ -316,23 +297,6 @@
    "kind": "krypto",
    "first_seen": 1798529491,
    "id": "a36e859e336943cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "296b2c6715b0be82": {
-   "title": "South Korea Considers Allowing Crypto Market-Making Under New Law - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ma1UzTFdHUmdZang0eDhYd2pVX2JGaXhHTUhhMy1vakFVV1pMVWdaSWs3dG9UV1o0TVpLNFdzQ2l3eVY4NVNyeG5jcEFtbXlSMmN1MHN5Q1l6VE0?oc=5",
-   "summary": "South Korea Considers Allowing Crypto Market-Making Under New Law TOKENPOST",
-   "published": 1798527704,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798529491,
-   "id": "296b2c6715b0be82",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -858,44 +822,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 28
-  },
-  "2a6a2f159772d8a8": {
-   "title": "Dogecoin price Today at 4:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UZjNGZmFTdE1qMW5pYklfOExZTzF6UWt3NGZPOHZvc1dXZ3JtZUdPdlViU2R0UEd1OXZ3NWJPWngyUVFXbXJ0a2FLdUtzTC1WcHAzMmJ4eFBjaTJUbVZCeTB1bWVIWlJEWFdTa0R4ME1vMm1DTmc?oc=5",
-   "summary": "Dogecoin price Today at 4:00 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798527321,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798531872,
-   "id": "2a6a2f159772d8a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 32
-  },
-  "510be52206f98d6e": {
-   "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SY19wcEtfUXJ2RTVjVHpIM3huOHBPcVgzYUFZMC1nNEEtWkhMNWtDbjB0aWo2OWx2UXU4YjlhaERNMk10RlhDek1rMGVicjFHaHJzblNPYVJtVWNVWXhrQkdhRll4QVJ5UWdTUUpPNHlNUGd4RHc?oc=5",
-   "summary": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798527321,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798531872,
-   "id": "510be52206f98d6e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 32
   },
   "1b4c324538217578": {
    "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027 - The Motley Fool",
@@ -3344,23 +3270,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "080ef156e1673af0": {
-   "title": "Lite Strategy Receives Nasdaq Deficiency Notice over Sub-$1 Shares - index.vn",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTZadzBvT2ZwQ2t0WElZTGpFWkJUSE5uYlZ0SUhGX2wwMElRRnVxN1h4WUQwaGlidmpxenoyR0JWY0ZFWTcwYmtCZkdMLWZzRkdoZHVFZ3FZZFcyX3UxbElmMmgwcU9PMUh2OTdkNkRYdzZSTDZZSEQ1ZE5TOTZFbnlselR4VlkyY3lhenpDT05Fa29lckZNa1IyR2c?oc=5",
-   "summary": "Lite Strategy Receives Nasdaq Deficiency Notice over Sub-$1 Shares index.vn",
-   "published": 1798527480,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798541465,
-   "id": "080ef156e1673af0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -29349,7 +29258,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "380f8faa1526fd06": {
    "title": "Changer+ Launches Industry-First Wallet Score After 1.5M+ Installs - DailyCoin",
@@ -30745,7 +30654,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "3db1abd0f73cdbf2": {
    "title": "Cardano price on 30 Dec at 2:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -30764,7 +30673,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "5dbc8e73fff838b1": {
    "title": "Digital Bridges: How Software is Uniting Crypto & Legacy Banking - Enterprise News",
@@ -31987,7 +31896,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "ee2bb2f1466239e4": {
    "title": "21Shares Dogecoin ETF Announces Closure and Nasdaq Delisting - TipRanks",
@@ -32065,7 +31974,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "7f9385d7788826b0": {
    "title": "U.S. Bitcoin ETFs Recorded About $7 Billion in Net Outflows in 2026 - www.tokenpost.com",
@@ -32251,7 +32160,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "5bfa6d2bd61a70cc": {
    "title": "Dogecoin price on 29 Dec at 9:15 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -34777,7 +34686,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "ce0d9b428f13f4ea": {
    "title": "Nvidia Is Down 41%. Still Hold It For Heirs? - Trefis",
@@ -36174,7 +36083,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "542364dd5db3065f": {
    "title": "Dogecoin price on 29 Dec at 4:30 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -36235,7 +36144,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "02a8baa84e8c95f7": {
    "title": "Litecoin price on 29 Dec at 4:15 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -38247,7 +38156,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "2787f3986eeb8d55": {
    "title": "New York Adopts Stablecoin Rules Aligned With Federal GENIUS Act - TOKENPOST",
@@ -40046,7 +39955,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "93fc134695b9065a": {
    "title": "India Investigates CoinSwitch-Linked Crypto Purchases Worth $5 Billion - TOKENPOST",
@@ -41835,7 +41744,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "ddb4741eff68942c": {
    "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout - The Block",
@@ -42478,7 +42387,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "0797d4519d40e666": {
    "title": "Litecoin price on 29 Dec at 3:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -42671,7 +42580,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "9ae8a701b142f829": {
    "title": "LTCC: Sponsor fee to be paid daily in cash or in LTC from January... - Quantisnow",
@@ -42709,7 +42618,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "8228295a2db2c4d0": {
    "title": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA - The Globe and Mail",
@@ -43114,7 +43023,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "89344e76494c8113": {
    "title": "Upbit Adds This Altcoin to Its Warning List: Deposits and Withdrawals Suspended! - Koin Bülteni",
@@ -45434,7 +45343,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "354b4cd739427359": {
    "title": "Cardano’s ADA Decline Nearly Triples Cost of a $1 Million Bill - TOKENPOST",
@@ -49179,7 +49088,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "f8136ff35ec4e483": {
    "title": "Indian Authorities Probe CoinSwitch Over Suspected $5 Billion FEMA Violations - bloomingbit",
@@ -49473,7 +49382,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "af8003f00c6b7f2b": {
    "title": "Fed Minutes Point to More Rate Hikes. What a $100,000 HELOC Could Cost Retirees - 24/7 Wall St.",
@@ -51247,7 +51156,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "3220a0490f6667c4": {
    "title": "Cardano price Today at 7:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -51266,7 +51175,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "af9486b93ee19025": {
    "title": "Canary Capital’s spot XRP and Litecoin ETFs wil... - Pluang",
@@ -51305,7 +51214,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "b269ed2c6466ff26": {
    "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch. - Nasdaq",
@@ -51561,7 +51470,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "fcec0722f5b57cbb": {
    "title": "Bitcoin Slips to $48,200 After Fed Minutes: Why Did the Two-Year Treasury Yield Fall? - Koin Bülteni",
@@ -51637,7 +51546,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "a80870864eda854b": {
    "title": "How Israel Seizes Crypto Wallets Linked To Terror Financing - Howl.Link",
@@ -52423,7 +52332,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "835724e99f469ca8": {
    "title": "Chainlink (LINK) Price Prediction & Forecast for 2026, 2027, 2028–2030, 2040 and Beyond - LiteFinance",
@@ -52762,7 +52671,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "9cc8f0ef649674fe": {
    "title": "Nvidia, Critical Metals, Moderna, Coinbase, Carnival, and More Stocks That Explain Today’s Market - Barron's",
@@ -52895,7 +52804,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "7a86e2843f61a119": {
    "title": "Musk Says Grok 5 Beta Is Open to a Select Group of Users",
@@ -54333,7 +54242,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "5c7d78cfd8918c03": {
    "title": "GENIUS Act rules take effect with $10 billion threshold for state stablecoin oversight - Crypto News",
@@ -56131,7 +56040,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "9b6cd86c0742c93c": {
    "title": "Litecoin price on 30 Dec at 1:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -56150,7 +56059,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "3bccdf8b59c78b15": {
    "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? - The Globe and Mail",
@@ -56325,7 +56234,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "52eb6ab47add8594": {
    "title": "Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh",
@@ -56354,7 +56263,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "d64ce764c7b4fdf9": {
    "title": "Dogecoin Price Prediction: 21Shares Plans Exit as DOGE Rebounds - CoinGabbar",
@@ -56415,7 +56324,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "7bef68ae3226d12b": {
    "title": "Iran crypto regulation: major reform ends legal uncertainty - Crypto News",
@@ -56752,7 +56661,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 36
+   "cluster_size": 34
   },
   "7c9ba743bd37f8d0": {
    "title": "Litecoin Post-Quantum Plan: What the MWEB Exit Switch Means - CoinGabbar",
@@ -56887,6 +56796,105 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "768c6bd7debc37b2": {
+   "title": "Why Is Bitcoin Up Today? Quantum Compromise and a Squeeze - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NMGROcTFlT0ROR0RsOHRzb2t6X3dkVGJvcVkyV0RneFhoT1VfbUwxajRsY0s1MHBLdmZwZEVycGQ4bDdxZndCbmgwLUNma1M1WHRRVS1JaUZ0Z21UeFpXQi16TnpNZXdnTmhpSDVIUmxhVWw1T1JF?oc=5",
+   "summary": "Why Is Bitcoin Up Today? Quantum Compromise and a Squeeze FinanceFeeds",
+   "published": 1798700094,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798700505,
+   "id": "768c6bd7debc37b2",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77adeb69a76e4131": {
+   "title": "Ethereum outlines post-quantum account upgrade proposal - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVXVxZjNZV3hmQmhILVVlU0JjRDZfZWFHazU3ZUJmQU5UanJ0aktrUjFENUxJelI1WGgtb1NuOFBEVkRBcVNURmI1OHNQOWlGM1NBVldYRUxnOTBoRlNzYy1FbUJPV1JTRmoyNVlKZ0lBLUYzWG5LdXNoTy1zSl9FSDFSb25aNFAwUW1sTVRR?oc=5",
+   "summary": "Ethereum outlines post-quantum account upgrade proposal grafa.com",
+   "published": 1798700246,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798700505,
+   "id": "77adeb69a76e4131",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "14aaca9efe06ac30": {
+   "title": "Crypto price predictions 2027: Dogecoin, Venice Token (VVV), Near Protocol - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTm5HZzA4NGd1Wms3RzdBUGVwNWdIdk5SajhYVGYxc2hXSHVOSjVmb3BybEdwajljOVh0TlpZbU9jMS1lQllOMnNUS0pvVE5FcmhZcV9ZTVpQOGhJTldfRHQ1emFpV0xfcGw1NDgxM0JSQXZ5Z0tDV1ctOXJTYVpTWWFERkxRazdzdEpvek5ERkVZczhBX0RzcXRETFRIb2EyNW0yWXFkTk9uaU1r?oc=5",
+   "summary": "Crypto price predictions 2027: Dogecoin, Venice Token (VVV), Near Protocol Invezz",
+   "published": 1798700420,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798700505,
+   "id": "14aaca9efe06ac30",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f4abce6f864f981a": {
+   "title": "India’s $5 Billion CoinSwitch Probe: Do Foreign Exchange Laws Cover Crypto? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONjNKejNROVdTR1luNmlRMEt6WDloUEFNdXQ3UHdCV0UxTnFDZlQ4MXhqeWFHVzdMRmFEZFBTSmZpTlp2LU9SSkR0YnVHSk1IcGJpY1VGS0pacDIzalZsUXp4cGlVQXNRaXdiNGNMeTJNU0I1MEFhZ2k0NmFiY1RsMVEzRHd3QmF0NjBoMU12RzdlYkhuTUcxNDZ4T194T0lFRFJDZVMyX3JlTmpvTDBZ?oc=5",
+   "summary": "India’s $5 Billion CoinSwitch Probe: Do Foreign Exchange Laws Cover Crypto? Koin Bülteni",
+   "published": 1798615199,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798700505,
+   "id": "f4abce6f864f981a",
+   "score": -0.635,
+   "words": [
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b27e7fe7147cdeb2": {
+   "title": "REGULATION | Ghana Created a Bitcoin Mining Licence in 2025. No One Has Been Licensed by End of 2026 - BitKE",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WczNYYXh2RG1RNmZUMW1jRGRISG5JVjNEU21RUFh4LWxkSWlPNTA5SmREQVJHb0hYRGFiamJQZXk4dXRFS1R1anFiQS1uZUV4MUdlcG1QNE9nNjgtOV9OSEtHLW0wRVdHbXhhNmJBeGEtSFVJaW9n?oc=5",
+   "summary": "REGULATION | Ghana Created a Bitcoin Mining Licence in 2025. No One Has Been Licensed by End of 2026 BitKE",
+   "published": 1798696800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798700505,
+   "id": "b27e7fe7147cdeb2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
