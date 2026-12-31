@@ -1,94 +1,5 @@
 {
  "articles": {
-  "74c2739564b1a6a0": {
-   "title": "Ansible Galaxy Taken Offline After Security Incident",
-   "link": "https://thedefiant.io/frontier/technology/ansible-galaxy-taken-offline-after-security-incident",
-   "summary": "Lava Labs says the public automation registry was breached and urges operators to verify packages downloaded since Dec. 7, including copies pulled through mirrors or caches.",
-   "published": 1798507611,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798507890,
-   "id": "74c2739564b1a6a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "08590e5cbdf31b40": {
-   "title": "Wyoming Declares State of Emergency After Cyberattacks",
-   "link": "https://thedefiant.io/frontier/technology/wyoming-declares-state-of-emergency-after-cyberattacks",
-   "summary": "Five National Guard personnel began state active duty as officials confirmed that some personal information was stolen.",
-   "published": 1798507565,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798507890,
-   "id": "08590e5cbdf31b40",
-   "score": -0.501,
-   "words": [
-    "stolen"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2395f1777a1d1bdf": {
-   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-   "published": 1798507800,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798507890,
-   "id": "2395f1777a1d1bdf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "25e5fde9fc68bce5": {
-   "title": "Ethereum Reversed from $1,600 Resistance - Action Forex",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1Fsa2F4aDdjRGlEeHN6TjdFU0J6MFJRSmxGNnlrV1loSy0ydkhEVF9wNGdsMy0zbWFlUUlkejRwSV92a1N5QUMwcC03RlMxY2dhbjlkaHNhZ1pKN3NZanRXb0ZSdk52Sl9zZWJDS1A2TkRwVm9icUY3VENpcjdKVndjZmpKYmw5V1Y5VGZMaXdyNjBwejVGUWRJX2s3RjlMQ1dMcGhpc1g0Zw?oc=5",
-   "summary": "Ethereum Reversed from $1,600 Resistance Action Forex",
-   "published": 1798507238,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798507890,
-   "id": "25e5fde9fc68bce5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f2c7d43ddb5584af": {
-   "title": "What consequences do users face who have traded with an exchange after it is sanctioned? - 深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX19JRVA1ZWlMYmJnVFVxZG9XMjBHVlBCVll0S3cyZXVDRkczTzdLaDVwYnplTm0tRUFURnBrWVVaNXZITDFnRkpTVXFVb3FjVnkzU2V6ZW1LUVBPd0ljQ3pHWElYa2pUVndyT3YyNkRZeUJSTDNhUDRiREl4MHpOdVZtb2VGeGplS1ZRcXJZU3g0U2hfLXg1NFRYWnhEeGhZQU15X29wT2c?oc=5",
-   "summary": "What consequences do users face who have traded with an exchange after it is sanctioned? 深潮TechFlow",
-   "published": 1798507205,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798507890,
-   "id": "f2c7d43ddb5584af",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "0ffd7e17a13219c4": {
    "title": "Striking Dogecoin On-Chain Data: Only 18% of DOGE Supply Is in Profit - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YQk1qOHl2cjgwdmd3cXhNRXhELWVPX0ZoaDJXWXh0X1duNGhDM3c4WThYdm53REJfWmxOYUNqRHhqMWxEUFQtM0l1UXh0dEgzdnVHLXo5QTRQbUxEMVJvZmhULXRLaEJvUVJZeFU3cW1sYzY5enc4?oc=5",
@@ -220,27 +131,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 17
-  },
-  "95ef1e83fa99fd51": {
-   "title": "Ethereum's 2027 security upgrade: safer signatures first, faster transactions later - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOGYxaTdiNlhMWFZvR3lmLTMzQ1pVdnprRy1zTHpQY0FGckxaeTVybG43Ym9rZWhNQWhWNkNkdlZMemhPLXRUV2dRejVrbDN1ZDF3NVJiT3hjSUJYVl9UZUgyd2RIQ3gwcGo2RG1ReGRLQ09JajRnanBUZUlhV2Y2UkhhbmVTMEhuVWNGajBmd3JwLVA2cURGTm1OWTlDdlRUU0E0azhHTUhReFhaTnpCaGZxQnktck9WazR5eXFCeEk?oc=5",
-   "summary": "Ethereum's 2027 security upgrade: safer signatures first, faster transactions later investingLive",
-   "published": 1798507251,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798510881,
-   "id": "95ef1e83fa99fd51",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9d639c5cf3ef9cd3": {
    "title": "Binance Earn: Make Your First Subscription and Enjoy an Additional 10% APR Boost on Selected Featured ETFs - Binance",
@@ -641,23 +531,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "15c87d295f79d326": {
-   "title": "SCEX becomes frist licensed crypto-asset trading platform in Vietnam - Vietnam Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmVqZWFmUkdKeURhbVhnZVJLV2RSanpacW5PWmRWdlE1S2JvWURlc1J6eURocFM1elJxdDkySUhDVHdzeVg2MEc0RHZlT1RQWTg4bElRLTBlRThEMG1OeGE4VGktVDNHdVkyMTh3NnNiZXBEdk45cm1qbF9vNDUybDU2QjB1QjZiNHNWWjBNR2QyUDAzZHVpc0RNbmY?oc=5",
-   "summary": "SCEX becomes frist licensed crypto-asset trading platform in Vietnam Vietnam Economic Times",
-   "published": 1798507800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798514471,
-   "id": "15c87d295f79d326",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "46505e6a36b19270": {
    "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNkw5VlVaZk13VW1ual9kV015TlZCQmNRZ1JUVjkzOFNhSGtKUjBrbldPRkxiZGNqdTNGVTZJcml0cmVzNXptTTdBUmdwd2FfODhvTlIwaGt4S1p5QTRlZEN6WkJNcGd6R2NxZmluZUV1VUtjWWhPQzFZQ3c1czk0Xy1QbDUwLTBKVTJrUG9kczkyXzVnRmljZGdVSTg2RWJreFl2UUszQQ?oc=5",
@@ -733,42 +606,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "d98443bbaaff3042": {
-   "title": "Uniswap vs Pancake | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LSGtSWnBFdTlGVF9hazVTRXA0RkJhN3ZFRjFMNTQyZzhhTFE0MEFMblQtWEVVZEJHWWduTWJRWGx1YV9JRlVzMzlFU2piOXhmbGhsb1ZFNGRvTjFZWmxWeXhmc3VkczRr?oc=5",
-   "summary": "Uniswap vs Pancake | Blockworks Intel Blockworks",
-   "published": 1798507213,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798515097,
-   "id": "d98443bbaaff3042",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d2c0d0198178b7be": {
-   "title": "Chainlink price on 28 Dec at 5:30 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZdHNVTHZ4ak1DcGVmUFNJZGI0UktIS0JkVFRIUm84ckw5VXFHME9pbjYyQ0FhLU5maGxSZ1lrczU2MUloZG4tSGx4TWJmSnNKQk8xbnZKYTZRVTVSSW51eVNSWW50SWJXbEdfSDVPSWJRWm1VYkF3?oc=5",
-   "summary": "Chainlink price on 28 Dec at 5:30 am ET Prediction & Odds - Chainlink OG Prediction Markets",
-   "published": 1798507092,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798515097,
-   "id": "d2c0d0198178b7be",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 25
   },
   "c28c2dee69922afe": {
    "title": "Buying Bitcoin in 2026? Here's how five major crypto platforms compare on fees, wallets, payments and regulation - International Business Times",
@@ -18698,25 +18535,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "71ae85fe9ecc2cbb": {
-   "title": "BNB Chain vs Kraken | Blockworks Intel - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeVFvX3lXTWdzd2RDX0RkMDZZRGFhakRXOEJtT0hncTIzejNTMUtPUnhleWdkR3NOWnNJN2ZrN24xTnBSSUM2OVlZU09xOXVZUW1FREdNbUdqb3psa3RVRVdR?oc=5",
-   "summary": "BNB Chain vs Kraken | Blockworks Intel Blockworks",
-   "published": 1798507698,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798569671,
-   "id": "71ae85fe9ecc2cbb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -56541,6 +56359,95 @@
    "crypto": true,
    "big": false,
    "cluster_size": 8
+  },
+  "7a86e2843f61a119": {
+   "title": "Musk Says Grok 5 Beta Is Open to a Select Group of Users",
+   "link": "https://thedefiant.io/frontier/ai/musk-says-grok-5-beta-is-open-to-a-select-group-of-users",
+   "summary": "The test is meant to identify what still needs fixing. Grok 4.7 remains the flagship in the public API catalog.",
+   "published": 1798680290,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798680687,
+   "id": "7a86e2843f61a119",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "95c1b39ccdea957b": {
+   "title": "A hypothetical sale of 1 billion DOGE would be ... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1dwWEtuNHgweDllYVZwX0Z3NThiUk5pRjlwdVk1U0NmeFRSaFUxYVR1SVpiUF93eTBrTjZkeGdONXRSRTVhamtzOGxiTUJMVEdpRDJvM0NtMjJZUUNmTTZ4b2UwZlE4YmFpbEo3QWRTcWdKRTFBX2R0UWZrQWZoQVIzUEx1dFJm?oc=5",
+   "summary": "A hypothetical sale of 1 billion DOGE would be ... Pluang",
+   "published": 1798680276,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798680687,
+   "id": "95c1b39ccdea957b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5809e1425377f297": {
+   "title": "Cardano Ranks 19th With Market Value of About $4.75703 Billion - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54a1hrNXBmTHZveGx3eUNSRTJPQ2RXOTlEVE93M3YzUjQ4bExETVpSWU8yeWtldXBfZ0xHUGZZZl9jby1BeUVSUUtpelZJYkpzekY0bTBlbmRqZw?oc=5",
+   "summary": "Cardano Ranks 19th With Market Value of About $4.75703 Billion TOKENPOST",
+   "published": 1798678620,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798680687,
+   "id": "5809e1425377f297",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "553de18032b28286": {
+   "title": "India panel pushes cautious path for crypto regulation - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONF9YOFNkY3lYZldkSmUtNzVkVmdIRGVPNzFyaGxkRnZFRFNRTTB3dVVnMkVGbzFzcVI2NjdNNmpNQnNFbVdsbXhOZHY2aTI1OHNFYWFCVjVITTJpOUpjeHR4cDh5MFJhNlVTbElmbDdJbFVyV0pUZGJQQ1VReENvYTFicER6cnJzSnd2Uw?oc=5",
+   "summary": "India panel pushes cautious path for crypto regulation grafa.com",
+   "published": 1798679963,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798680687,
+   "id": "553de18032b28286",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8c582f3e43907d98": {
+   "title": "Fed officials signal more interest rate hikes in 2027 - Finance & Commerce",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUWJxNEVqZHNTbEYzaDB2MFgzRXVkb1dkR1F1cldreE04ZGQzZHZoSExTTU5OY1dSNnY5WndpbHdpeUJKQk02b0ZBQlhBbXpMVUJVeFE3V1B3OWtCOW1jYVBtTnR3RTFnOWhLdGhlRUpWZW4zN05SS0RuZ3RpUXVTQk8xYjAzSjNlNTJXQ29hN0RKc29ZdWc?oc=5",
+   "summary": "Fed officials signal more interest rate hikes in 2027 Finance & Commerce",
+   "published": 1798677673,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798680687,
+   "id": "8c582f3e43907d98",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
