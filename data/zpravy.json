@@ -1,24 +1,5 @@
 {
  "articles": {
-  "0ffd7e17a13219c4": {
-   "title": "Striking Dogecoin On-Chain Data: Only 18% of DOGE Supply Is in Profit - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YQk1qOHl2cjgwdmd3cXhNRXhELWVPX0ZoaDJXWXh0X1duNGhDM3c4WThYdm53REJfWmxOYUNqRHhqMWxEUFQtM0l1UXh0dEgzdnVHLXo5QTRQbUxEMVJvZmhULXRLaEJvUVJZeFU3cW1sYzY5enc4?oc=5",
-   "summary": "Striking Dogecoin On-Chain Data: Only 18% of DOGE Supply Is in Profit Kriptofoni",
-   "published": 1798508220,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798509048,
-   "id": "0ffd7e17a13219c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5eab731434f783e4": {
    "title": "Haiku 5.5 passed 120 courier injury tests and then missed 41 alerts during simulated shifts",
    "link": "https://cryptoslate.com/haiku-5-5-passed-120-courier-injury-tests-and-then-missed-41-alerts-during-simulated-shifts/",
@@ -27376,7 +27357,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9e53e022317658f8": {
    "title": "ETH: SEC Form 424B3 filed by Ethan Allen Interiors Inc. - Quantisnow",
@@ -29605,7 +29586,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "7c69f1c020818356": {
    "title": "Convert LAPUTA to EUR — Ethereum Origins to Euro Converter - CoinCodex",
@@ -29722,7 +29703,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "62949fb4391e7341": {
    "title": "Stock Perps Block Raises Questions Over ICE’s Hyperliquid US Plan - CoinGabbar",
@@ -32793,7 +32774,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "717681b5627455fa": {
    "title": "Cardano price Today at 3:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -37250,7 +37231,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3c1cdde88ca1d578": {
    "title": "Bitgold POCP Upgrade: New Protocol Could Restore Minting - CoinGabbar",
@@ -41269,7 +41250,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "770ce8292865e118": {
    "title": "Coinbase Confirms $87.5M Solana Exploit — Hackers Began Testing the Attack 19 Months Ago - CCN.com",
@@ -47769,7 +47750,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "31e3605bf2963b1c": {
    "title": "Has Stellar Become Cheaper Relative to XRP Than It Was in 2021? - Yahoo Finance",
@@ -53548,7 +53529,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9010e9f8f5cd752c": {
    "title": "Convert 0.001 LINK (Chainlink) to EUR (EUR) - Bybit",
@@ -56443,6 +56424,61 @@
    "id": "8c582f3e43907d98",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5484afad8a60f8ac": {
+   "title": "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs",
+   "link": "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/",
+   "summary": "Six funds averaged less than $100,000 a day in estimated turnover across the 20 sessions CryptoSlate examined from Dec. 1 through Dec. 29. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798680631,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798681270,
+   "id": "5484afad8a60f8ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e87e84a4dff2839": {
+   "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbVdsNHVLOGc4ZkxvUDRtUlBoMzFPT0tXR1JYdGFqYm53Ql84OTRuaXpVTFdMQ3hwdm1LOGJuWWxGSWRHZWtXYnZkdTNiVkxWLV85UDVLMWpHbjd4SW5NazVFRnhMVlI2YnpVdWZ1SUJQU1ZQcDYxQ2ljM0JfNkhjREJqX0lYdUp3QndKbkR1SG9HYmo3T0pfSHE0UVpPcVZieHd5aGcxVzkyTzBWaTVubElxZzhRRGpFSDFB?oc=5",
+   "summary": "India names CoinSwitch in $5 billion crypto foreign exchange investigation CoinDesk",
+   "published": 1798615241,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798681270,
+   "id": "9e87e84a4dff2839",
+   "score": -0.635,
+   "words": [
+    "investigation"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f7b1ebd27c02273a": {
+   "title": "Federal Reserve signals more interest rate hikes in 2027 as inflation concerns intensify - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT0tTLVRwb3pySmdXZi14QW1VU2FnY3hxSmw5Z1hpRGN1M2ItdnBfUW1TNXVOeHc5ei05LUFtMlUtNlY1SGstX3JGYk1OTF9kLUtSZ1JwZ2RzcW5ZWS03Y3U2OGFCWWNoNFJFQlRIRUNWbjViV2h4TllwWFZSU2FKU2pBaGlZTHJWQkh4ekNVRUhZWDB5Z0g1anpzRnI4VDl1NW12SDlYeGVfM0NOX0hQUHVWN291dEhNSlB0cWpUZkwtUW1QdndQZGRDZk44ck1qYVdfODRjZVBqUmkybXBpUFBsSDRDazRxcElnVHpLc1A?oc=5",
+   "summary": "Federal Reserve signals more interest rate hikes in 2027 as inflation concerns intensify Proactive financial news",
+   "published": 1798677000,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798681270,
+   "id": "f7b1ebd27c02273a",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
