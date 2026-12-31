@@ -119,17 +119,10 @@
   "LTC-short": {
    "coin": "LTC",
    "direction": "short",
-   "since": 1798737060,
-   "until": 1798744260,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     141
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798747871,
+   "until": 1798755071,
+   "status": null,
+   "trades": []
   },
   "DOGE-long": {
    "coin": "DOGE",
