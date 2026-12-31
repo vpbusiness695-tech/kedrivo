@@ -1,86 +1,5 @@
 {
  "articles": {
-  "f1d481173da13a65": {
-   "title": "Could Ripple, Cardano, and Solana risk a new bearish leg in December? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObk1odHJOM1hHUUwzLXd3eExjUXJHVE5VX2tadExyVmlPcjR1LUJpLUQ1YTU0RUtTcWpHZmpDSFN0b3MxV015SnNHaW1ELWY0NmZhNWotSGM5WE9FbWZtYjNuSTVUb1hXcUFzUzRMcmpmbHZUMXowcXBXMUpqaHpuNllzUkxDaDV6ZHdEOXhqNmU1WlBxOS0zQ1hHbmo4allGY3N4YlBuNXpsT0VzeHNNaVlDQzZjVXR4LWZubFBYNjhLdm5BdmFVOXhMRm40d3hpb0FRd25rejVsQ1VqTG1wSlhB?oc=5",
-   "summary": "Could Ripple, Cardano, and Solana risk a new bearish leg in December? FXStreet",
-   "published": 1798516097,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798516271,
-   "id": "f1d481173da13a65",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "856dcfd79ddf0c90": {
-   "title": "Wyoming Cyberattack Takes Dozens of State Sites Offline, Guard Called In - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xWW9xQ3NkMTMwYzMtV2NhTXBZQWlFUmpsUW1YVlN2UDZyZkJNQ2N3ZVBTUTdDam1xZFFR?oc=5",
-   "summary": "Wyoming Cyberattack Takes Dozens of State Sites Offline, Guard Called In Howl.Link",
-   "published": 1798515833,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798516271,
-   "id": "856dcfd79ddf0c90",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e241553187845bf9": {
-   "title": "Bitcoin ETFs Hold Over 1M BTC as Exchange Reserves Drop - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXB1aVJUSGlMUF9jenNMN0F0Vy1FbUFKbEpfWUdWWUtEYWRYYkJ2dThKeUNqMVNWV2YzMUdpSTUwSVJLTnZHX2tES21oQVNPNWNyQUR2OFpjRW41SW5OYURwaDNMeGtiY2M5THNmR3lYR01fN2VvU2k5NkJXelFWTHJKWk82eEJEWngzcXRqNjlPdw?oc=5",
-   "summary": "Bitcoin ETFs Hold Over 1M BTC as Exchange Reserves Drop Briefs Finance",
-   "published": 1798515900,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798516913,
-   "id": "e241553187845bf9",
-   "score": -0.537,
-   "words": [
-    "drop"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f9dcad687c302be6": {
-   "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMWFuSllxcW9mWXVwM05McTZoLW1GRVR2OTBpT1ktcGE3aWIwRmlrbXQzd0N0SlAtYl96ek9xQ0xscVFsVW1YQ1JNVjNVNzNiek1FM0FUOXotRnZMLWtYTHJZVHZaM3VaNjlHMFYxeWhvWVkwQlphdzNrRW9qakJxTjdDLWkyMXNZX2dfS3oyWm9xMDg?oc=5",
-   "summary": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030. Yahoo Finance",
-   "published": 1798516200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798517466,
-   "id": "f9dcad687c302be6",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "7931b678d7debdd4": {
    "title": "Litecoin Mining: Three Pools Account for 75.9% of Block Production - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYMWJlZ1ZLYVQ5RUQ2cS1FT1pEWXBmYm9fUmQtM1psWWo4c3Q3TTdXdWEzV09COEprdTZjVWdHZ3dJcnctVzRfN1VlT0tZQWVKX2FYdldsY1BEY0hYV1YxYVBydG52Y1Y2ZEN0RVRzRWN1VGo2cXc?oc=5",
@@ -27557,7 +27476,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5fb4e228ec212704": {
    "title": "Fed Minutes Due December 30 After Unanimous Rate Hike - WEEX",
@@ -28609,7 +28528,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4c160c151ccc16b8": {
    "title": "North Korea Stole Record 9.3 Trillion Won in Crypto, Seoul Says: 33 outlets compared - NewsCord",
@@ -29010,7 +28929,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0ad160f9165e1ce3": {
    "title": "Binance Word of the Day Answers Today, December 30, 2026 - Hokanews - Howl.Link",
@@ -30394,7 +30313,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "d633fc81be830d10": {
    "title": "Silver faces volatile 2027 as Fed rate outlook, industrial demand and supply pressures shape prices - The Tribune",
@@ -41421,7 +41340,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "71c0a23dad248333": {
    "title": "Coinbase Confirms $87.5M Solana Exploit — Hackers Began Testing the Attack 19 Months Ago - Yahoo Finance",
@@ -43198,7 +43117,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "aa68fe5bd926d82f": {
    "title": "Could Litecoin (LTC) Become the Hidden Gem of 2027? - U.Today",
@@ -45024,7 +44943,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a52528c83d5b31a0": {
    "title": "We Asked Claude AI Whether Hedera Could Become More Valuable Than Cardano - 24/7 Wall St.",
@@ -50883,7 +50802,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "be27d55ca1c03214": {
    "title": "Ethereum Foundation Researcher Says AI Improved Elliptic-Curve Attack Efficiency, Raising New Wallet Security Risk - bloomingbit",
@@ -52331,7 +52250,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "507094c37ef70ebd": {
    "title": "Meta Tech Ventures Limited (METATECH.BO) latest stock news and headlines - Yahoo Finance Australia",
@@ -52662,7 +52581,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c43837f3fcd1c162": {
    "title": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead - Nasdaq",
@@ -52818,7 +52737,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cc75ec40d09505b1": {
    "title": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement - WEEX",
@@ -55388,7 +55307,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f2debdc90969734b": {
    "title": "Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper",
@@ -55901,7 +55820,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "41af104e93007318": {
    "title": "FOMC minutes: Despite unanimous December decision, a jumbo Fed rate hike was discussed - Scotsman Guide",
@@ -56392,7 +56311,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9aede2caa3ae0296": {
    "title": "Michael Burry sends a strong signal to Nvidia stock investors - TheStreet",
@@ -56454,7 +56373,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "88fe8fc345b5c57f": {
    "title": "Cardano price Today at 10:30 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -56522,6 +56441,259 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f58bad524245acd9": {
+   "title": "Bitcoin Climbs To 26-Day High As Developers Draw The Line On Quantum Security - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM1dsVjZOZHUtNzFhalZUdTM2UTBPaVhBSDBzbXpYaWYzeGdWZWdFSEw2WFJidFN5TGdyUU9tSi1DdmF6UDh6d0JaTEg0T2xIbnY2V19fUTU2X01oVzAyakRlZmFFdk1ieGo3ZWhVQVpTVHdyZFFoTVFSeXF5b1lSVGhNNHZsZ19IWHpSVTJ2R1pSb1ZDLXc?oc=5",
+   "summary": "Bitcoin Climbs To 26-Day High As Developers Draw The Line On Quantum Security Yahoo Finance",
+   "published": 1798687020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798689072,
+   "id": "f58bad524245acd9",
+   "score": 0.635,
+   "words": [
+    "climbs"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1e0f7be5806bc7ee": {
+   "title": "BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONzFJb0ZGZDJVRmE3OHBPU2QtMHBVNWZpd3k5NUFUM1VJU3FGQllvczhlcnRQUk9qQVExbFB0OFRuemZYRDIxRmVSZUtvd2RON1FEcmUwcVdxUGdIQmgwVHNldXFBLWp1RzByeW5aaV9RRDlURnEydUVvNWVpY0VuX213TEotdWZQN0NrLWozQVQtYU5pa1NNUEV30gHWAUFVX3lxTE1jSXRJbmJaMTRmTXY2c0U3eUR5Y0haeEtxaWN6MkEwUjhDWl9odzdKc1ptTzdvZGdISHpwbEYzV2o0VWhhQlBJendzc1ZVRDlyemd5TlRaaTFmMkFaOU40SEwzdjhiTVlra1QxM2x0WEtlSGlBbkNOVkZDMDRZQVFINnJJV1kwbFVjbnNpQ2NpYVVjQ2tIYk56SHRyT3dpZnZKYXoydjRESGdtWWhYLXlIR2NVajVDMVlqa1hNOE9tY2xsSGdjNVllZlhGQmxpZXVodkZxOWc?oc=5",
+   "summary": "BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds Coinpedia",
+   "published": 1798680068,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798689072,
+   "id": "1e0f7be5806bc7ee",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b2456ea8706730c3": {
+   "title": "XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX29ia2RWemVva3E1Q0JlM1NxVl9SU2tWcXBuMlBmRDd2NFhaai1oNGh0VDZFY2E2N21DUkpyVEltMk5ZcXJjNzREc1ZfMW94ME5FMjE4MjdYN19kVTZHRjFTM2VIOW80aHJ1Q2ZmZm5YQ0VNM2k0RmhSNEp1UnRTeFN3Q3A5Ulk2RW10WmpPX1A1bkxZYk80d1BOcDBiNE1ITllxTtIB4AFBVV95cUxQRDhIOWktVHAzVXZrQVJXekdzazItZ01vNzQ4Zk1VR2ttVHZVeVVfeHJ4a29iZ3B3WWl2ZkkzSl9jdGxTTmMxOHE3dkZVbjhRNGlEYVNTNF9Hblgxc21LZWFwRjcxTU1FXzZJZjBrLUdoSDdBTmc0MG1JZkxydmF5eUtWTFIyQ3BvT05Jampab29BcnphS2NtRWI3X2o5LVRjbzZwZkx3NDhpVVYybnFPaWltMFBIVjlwc1ZneG5UQ0NaYXVSaEttUHU5MXZwVkJrYW1tcDV4ZnRIRkdST19Tag?oc=5",
+   "summary": "XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows Coinpedia",
+   "published": 1798672477,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798689072,
+   "id": "b2456ea8706730c3",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b116e4ad769608b2": {
+   "title": "Ethereum Price Eyes $2,246, but $1,243 Support Holds the Key - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM1V6aTFhWGxFVE5TYm9sTWxldUh0M0lWXzhybEJ2STlyOENvY3VYQVI5d3dDNV92cFNUZ1FnZnFpWmJHLXo4aWd4dXRodTJsRDdTRFV6VmxXT3VoR0hWMEljQms0cERlSG5HS1RnNTVFRFNJSC0ySThQb21meWNpdFEyanF0bVZBLThfU2JCS2k2eXV3YV9Nb3BzT3pUdzVJRmFVUDA0a1ZhTDN1V0MtRDFtcVVOTjg?oc=5",
+   "summary": "Ethereum Price Eyes $2,246, but $1,243 Support Holds the Key TradingView",
+   "published": 1798646330,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798689072,
+   "id": "b116e4ad769608b2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c6f4156a7ee21494": {
+   "title": "Solana Price Prediction 2027: Can SOL Recover to $150? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMndyeTBHVHRCRWM1emU0LTRwZDRIakJvRy04TzhzSGdfay00LU5TYlJrR3RKSE02MFM4OWxydTZlTnZ5cmp5NTBBZDU2cUZiaEVLUlB2WTFaeU5QRTBESVBCSWlnNVYtaEItTkNwQXFpWHBDalBBSHpDdVVvUlhaUVpYeHJHT0dfRVFDUTlRbVZ0a1U?oc=5",
+   "summary": "Solana Price Prediction 2027: Can SOL Recover to $150? CryptoRank",
+   "published": 1798646674,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798689072,
+   "id": "c6f4156a7ee21494",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "761b1e2cc4155117": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana flash signs of recovery - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPem9IZlg1bW1mQTFrbWdCSVQ5QTUzOS1ndElUQ3VHaEN6ckpTVjZ4Rng5STJnZDZrY0JPUlJROWRZZ0ljdm4yUWVtZ3NEWlQtUk5Sb2hVTTBOS21MWFUwR21nanZzZmZPaHgxTlNVWktoNDhBTDB2U2w4M25MREpReGxWVEJPbS1jcFk2SnBKd21aU3NaV0l3bmtJeDFxTnJIWTRXeEp6SXJpWEZFdHFEVDBXSjRYYkMzWks1c2R2djNIbG5VamlZWENRVjhDMlE0bDgzaFkweWRoTGEycTlR?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana flash signs of recovery www.tmgm.com",
+   "published": 1798688845,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798689072,
+   "id": "761b1e2cc4155117",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "803e074b224dca20": {
+   "title": "Ripple, Cardano, and Solana Show Recovery Signs: Top Altcoins Price Forecast - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOVpLYzJLRUkxRi0xbkFHaEVNblNSLWRzRmN2elNnOVVoSDRhV0lGTTc3Q0JxYURzQk5yQjc1UFVFeXpQMGMwdkVKSTVtNEp6OG1EQzBjMkFObGc5NWxYWmFELUNGU0I5VzlyUVV1LXZvUnVCQ0F2bWJrS0c4dzQwTGVIOUVVMXhhT2xramxBQXE3YjVyenVBdUsxT0FYaEh0UXNRQTd5b0lpYzU2M211UnBweHdYNVNCMUlmTXVRMndTSEdZOFZKRHowdUcyazNmVmJGRnl4eWtORVFz?oc=5",
+   "summary": "Ripple, Cardano, and Solana Show Recovery Signs: Top Altcoins Price Forecast www.tmgm.com",
+   "published": 1798688844,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798689072,
+   "id": "803e074b224dca20",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3286ac1597211e8b": {
+   "title": "DAPPOS price today, DOS to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LSWNMQnpBVjI4b2Y2QXVLN3liTGN4NmFNbnlTNTAycWNjMWVRMkhHMW5OVzVTdmVsR1M3TXZBX0FfRU1YTmJvR0J3VkVMRTFFN1A2cDN2MA?oc=5",
+   "summary": "DAPPOS price today, DOS to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1798682754,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798689072,
+   "id": "3286ac1597211e8b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8e7c23a8c804efe9": {
+   "title": "AVAX: a +4.47% Day and a -1.53% Week Point Different Ways in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZcTFuakdHS1ZmVGE1azV4OUQ0SllheURFVGdHd29rZGdyTGI5a0otNS1PbThsTHhSTURiU1UyemxvR2lLZ1NIeExEYkJuQnRyZ3ZtLTR3NW13UkFURFBhSy1JaVRUMFhmLUw2bzM0UVY?oc=5",
+   "summary": "AVAX: a +4.47% Day and a -1.53% Week Point Different Ways in CMC Data CoinMarketCap",
+   "published": 1798682580,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798689072,
+   "id": "8e7c23a8c804efe9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6a4fa60da065d19a": {
+   "title": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUx0ajVBenppaWQ4RlVLTUVRZV9mcHE2T19Hc3JnZXVPTkNJZzdWcWpHbVgtM2ZzSjVDVGFFRmJFSDY4UmRldjJIVDFsZ0xiWkN3cVo2RldzNDVucTY3V1YtM0NrbHRjNWVaMENycFRTbFFKVWdYMlVRUllNV25CZF9vVXpHYWctUXRZS1lnN1AxRWlZRmJwRkdvWWpZZ2I0N3c?oc=5",
+   "summary": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027? Yahoo Finance",
+   "published": 1798687200,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798689072,
+   "id": "6a4fa60da065d19a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "c8d491ec252479db": {
+   "title": "Nvidia-linked stock hits 52-week high despite declining revenue - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ2RNVlhQYTVQUnVDZ2hwRHgteWR5cENaLVZRYUMzc0RxNmlSTG1YQzN0d09CZ09TTFZoamxiV0F5c0p0bnBFNklEN01KYjVGeDdLUl9ndkFFZDZDUHVucUtGNy1hZmItU3hkMDhMMGFRX1FHSTFvRVZfOEhnSW1GaDFxSmpHMDBmLUhwQjJIS0FraWhfeF9R?oc=5",
+   "summary": "Nvidia-linked stock hits 52-week high despite declining revenue Yahoo Finance",
+   "published": 1798681360,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798689072,
+   "id": "c8d491ec252479db",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "cb92e4b0e969c4ae": {
+   "title": "Nvidia Stock (NVDA) Falls 2.5% as Chip Stocks Retreat (Dec 30) - Gotrade",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRXVsQmtmQ0ZVdVZadnhKZFpKdGo5QXNfYWpqaVQ3TWh4cUFGeUJvS015cWVRdkRMZGdyXzVIOER6RXpjUVVEcnI0MVNtQmhIdWhiTVFZN044cXV1Y2ZxTTdRUDlSWGJfdXJ2M1U1WGR3Wl85WjhpMUVDN0wxYVZITg?oc=5",
+   "summary": "Nvidia Stock (NVDA) Falls 2.5% as Chip Stocks Retreat (Dec 30) Gotrade",
+   "published": 1798686000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798689072,
+   "id": "cb92e4b0e969c4ae",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8fefdd3734769248": {
+   "title": "Fed officials see more rate hikes ahead—and some say a larger increase could be justified if inflation does not cool - Latin Times",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVbHRiMDVEYThUR0FjT2t3NzVKMHFjdnhrR0JkOENjNDRHV1ZDLWtLSnpvMnc4d3doM09sQ2JGaVlYdzB4czR2aDZRRTl3Um1tR1daUGprWG5ZX1FOcnhib2hxRFFvemVfVWdoWUJXYU0xM3hZSGFaREphYw?oc=5",
+   "summary": "Fed officials see more rate hikes ahead—and some say a larger increase could be justified if inflation does not cool Latin Times",
+   "published": 1798688034,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798689072,
+   "id": "8fefdd3734769248",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
