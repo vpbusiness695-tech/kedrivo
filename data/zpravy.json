@@ -1,60 +1,5 @@
 {
  "articles": {
-  "4681e11d6ed97861": {
-   "title": "Bitcoin holders could pay twice to solve a problem they never face",
-   "link": "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/",
-   "summary": "At Blockstream’s Dec. 26 estimate, spending all ten directly would cost about 19 sats less if the fee rate stayed flat. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798504231,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798504300,
-   "id": "4681e11d6ed97861",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "33521e2d7faf1e41": {
-   "title": "Bitcoin holders could pay twice to solve a problem they never face - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnExSHhpM3pDTERPRXQzWnRJSnVwRUt3UDF4NUFCM0VibzJ6Ti1hV1lFbjMyTjFDNEU4ZTF6T0JiR1pBd0VMaGZGSDN5cmp6NkRsZWNoZ242TUQtRnA2SEZXMVJnUjNPdmNnb25zOUJYb2NPYkVHOFdrTVVoQ1RXYWVkejF0NkZFUjV5ZmtrWGx5SXNlT0E?oc=5",
-   "summary": "Bitcoin holders could pay twice to solve a problem they never face CryptoSlate",
-   "published": 1798504200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798504890,
-   "id": "33521e2d7faf1e41",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d78c2479d2fe0fa2": {
-   "title": "Gold Price Outlook Hinges on Fed Rates as Spot Slips to $3,621. - CEOWORLD magazine",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3oxcWh3b0NtOWIwNTN1MUdjdjNiQjRYRjBmMldHZ1FKdTR2am1mX0h4RFNodmx0RFN5VEdBN21QUHJNNVA0MXc4V3NXMnBtelZndjNzM2NOb1Jwd001N2lleUlBZU1VbkVsejNQS3BXVXpvSC1hOGRadE02RkpGMzgyeFFyc0tTbG9WaThXZC1EdXpJR0JJUQ?oc=5",
-   "summary": "Gold Price Outlook Hinges on Fed Rates as Spot Slips to $3,621. CEOWORLD magazine",
-   "published": 1798503710,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798504890,
-   "id": "d78c2479d2fe0fa2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7f8c9d766dab4c27": {
    "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
    "link": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020/",
@@ -946,25 +891,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "644032309944e080": {
-   "title": "Dogecoin price on 28 Dec at 7:30 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyRkJqSjNoc2hvQlZfRWZ0ME5IaDYwVi1GYkI4aG41eWp6MGNramxaOTV0TzRHbGpZc0ZYNWdkQzZvSWluejEtNUFQYXlGUXB0VmRJaHdVQlRCZjhiNkFvWGNfNFVhbHV1Q01PZDRSTlBMUUpPbkE?oc=5",
-   "summary": "Dogecoin price on 28 Dec at 7:30 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798504200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798514471,
-   "id": "644032309944e080",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 13
   },
   "3a4495f17c0ed08a": {
    "title": "Cardano price on 27 Dec at 8:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -5177,27 +5103,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 20
-  },
-  "65b3d05b037bcf5c": {
-   "title": "Dogecoin Faces First 3-Year December Losing Streak Since 2013: What’s Behind the Decline? - Analytics Insight",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbDVEUGRfMVRNX2tZN1VremVmdDNhbldUM09jRS04c2w1SmxaUkdoLUtkSUJuTjl6MXAxM3dTeUNPX3dRcEY2eGZ3cEZzWW5KdWFHRVZ0NDBoeFVMMjVpd2hnZEUyd3dEN01jcERqRUZrUWdFRGRGMDFvR21ZT1dfelMyakxGN0xxdm9YOFJXY1JrZmJKeWZBSmk5NW5vRVBteVVsT0JQMURWMDE4SDlNUHFMWV8tS0p4bDN4OXRIMmtnVzdYbkxj0gHUAUFVX3lxTE1NSEVJYVJUR19xVHJTcFF2em5yV0p4dDFELUZhSU02UEFtcXZKemI1YnFBTlhmaWxJQWx0Z0JFU2F0RWdHNUh5MGRPdV9hcVNHZGhXOXA0X3JBQlY0RlVNbGN4cWdDbFc1dURDeklJSlgybFVxdl9jTU9tOTRMU2wzUHFVSmptX3RkNTk0RW5KekpyN2xlUk5EM1pid1VnUnpZM3ZoMFJ1Y1hRMFlZbjZ2ajRLS3BwSG5sdDhaSlhaSDZSUXB4Qkk1bGNRMzJFQkdQSWtj?oc=5",
-   "summary": "Dogecoin Faces First 3-Year December Losing Streak Since 2013: What’s Behind the Decline? Analytics Insight",
-   "published": 1798504200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798536076,
-   "id": "65b3d05b037bcf5c",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "236e54e77226bb6f": {
    "title": "Sentinel P2P Withdrawal: Why Must KuCoin and MEXC Users Act Now? - CoinGabbar",
@@ -26067,7 +25972,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0cd9231e7039a207": {
    "title": "Ethereum ETH (ETH-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
@@ -27428,7 +27333,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "5f103d73bf66b1f1": {
    "title": "Are markets preparing in advance for consecutive Federal Reserve rate hikes? U.S. Treasury sell-offs quietly \"awaken\"! - Moomoo",
@@ -45670,7 +45575,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f217052a06deba97": {
    "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
@@ -49773,7 +49678,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3187bf13297f1de2": {
    "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
@@ -55278,7 +55183,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f32debc876f70d5b": {
    "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - The Globe and Mail",
@@ -55572,7 +55477,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "42b0de412cdb2102": {
    "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now. - Nasdaq",
@@ -56207,6 +56112,198 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "7173c9b1e6bf678e": {
+   "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
+   "link": "https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/",
+   "summary": "Anyone can run a follower aggregator, but issuing certificates depends on how much signing stake connects to Mithril’s message network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798677058,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798677097,
+   "id": "7173c9b1e6bf678e",
+   "score": -0.38,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "67d904d53144f261": {
+   "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+   "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+   "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
+   "published": 1798676520,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798677097,
+   "id": "67d904d53144f261",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b2df429465ae4f8f": {
+   "title": "Satoshi Nakamoto May Have Mined Early Bitcoin With a PS3 - Gizmodo",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZDJHMFk5RmRhOWJrYzIybzRfeWMzcWxOUTY5XzJRQndCMjdaVXQtOVNSYVNVa0NwLUtURTdzOUkyVndLTlRQRkY0TVRpYVR1dTAzNTdzWG5DUnJNVU51bVBPWDA0VERyVnh4ZzBNQkNYMVZaRVZpZXREbE1qTWkxdzJjWmpHaG1iTDMwSVR3SmE?oc=5",
+   "summary": "Satoshi Nakamoto May Have Mined Early Bitcoin With a PS3 Gizmodo",
+   "published": 1798674238,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798677097,
+   "id": "b2df429465ae4f8f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "df3014c608a0f119": {
+   "title": "Is Mt. Gox About to Dump Its Bitcoin? Where the 34,358 BTC Went - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93S0NqVi1VSG40aHZZZmZITXowTlV5SGUwSDgtdElQeEhQejNaS2paWm1ScWh0Umk4MWs5Si1WZGtIR2JCeXc1NHF6SzVWYldPUzBzT252TzJQeE12Y3RmclpxcEFnTlVqQkY0?oc=5",
+   "summary": "Is Mt. Gox About to Dump Its Bitcoin? Where the 34,358 BTC Went BeInCrypto",
+   "published": 1798642800,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798677097,
+   "id": "df3014c608a0f119",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cdd332f5e5b4df93": {
+   "title": "Frankencoin Warns 72 Ethereum Addresses Have Unlimited ZCHF Approvals - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLXRBeHJwNEpUUzBjekgtYVFZanRTTmYzU25JUUc5Q0NqeDRpRmRiWVhMUWczbHV4dXpXdHVkX2RCZ2VtTEVqVWc2QUZkcWdjTkY0R1FPTEhiNFIzbVZmQk44cFlENlBSb1k1QUVvaDZjbXM4TVB4RFNPbHdUSlpoUGM2UXpBYW0wSEJXZHd4TGxmeFNkMndkQkRVbFU1SS1JY004Q0tmcHgzRHhhV2Jud0MzOGVtbkwza25hVXhOdS1Jb0VGQjlYVnJ6U3Q?oc=5",
+   "summary": "Frankencoin Warns 72 Ethereum Addresses Have Unlimited ZCHF Approvals TradingView",
+   "published": 1798651275,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798677097,
+   "id": "cdd332f5e5b4df93",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2ff65af05843cfad": {
+   "title": "Solana Price Flashes Bullish Signal but New Highs Remain Elusive - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ29rQmRnamtlNzdZbjZOSldWb3hodTdHTUk5NVpZQjhVZzhnaC0weUFhVXFFUE5JamE5X2dEUjdOTFEtajRHNVBhZzBjckR3d2JPcGZtRERzRzhhOUV4OVhTSG56T2pJSjhtVWpJaXB6VjhxVERmOUFTOGVzckNXb3dGdkMtRWZtcmZ0TDNFNTlkeGItaUx6dVNHWFoyaEdJQTAxMQ?oc=5",
+   "summary": "Solana Price Flashes Bullish Signal but New Highs Remain Elusive CryptoRank",
+   "published": 1798672980,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798677097,
+   "id": "2ff65af05843cfad",
+   "score": 0.716,
+   "words": [
+    "bullish"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1f11ab2c98726d89": {
+   "title": "How Much Would a $1,000 Investment in XRP in 2017 Be Worth Today? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1IxVUJUSWQzMmRicVhnUkp4YXpWNFo0OFFSV0I2b0IzdmdnNWxLSTVjai1xMFhldDRsTWl6djk0YUxQUm50QkVLNE1Rc1BaUVc0ak5wMEZPb01DODVEU2VPTGdoSEx6Q3ZFTF9HV2V0RHhqT0J3a2VLTmE3OXVRdTQ0SEd6dXF0NDhLU3I4UzVHcDZBbkE?oc=5",
+   "summary": "How Much Would a $1,000 Investment in XRP in 2017 Be Worth Today? Coinpaper",
+   "published": 1798676767,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798677097,
+   "id": "1f11ab2c98726d89",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ad8bfac20592701": {
+   "title": "BNB Chain Says New L1 Gives Builders More Control Over Transactions - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVHpuY2x4UURrZ0VFNmhBaVlOdlFnR25sbVZwXy1zaHhLdTZ6N3k4N29PSjhsMWUzY1BaOFJqVFRDbi1Ta3k1UU5nWkRYQzctd29takJjMlhNSEpERmc1SDBQZGpLa1NkV1gtc1U0UzY4aXE2RFVsdlpVall1N0ZNWGR2N2hwSUZ5UHk4S2JUeGVtLTRlREMxb3hIVFVzZVVPNUJibDE3S09TUTJhVUwxcmF0bWd5eE5DVWRvaFFKdmJVa3MxV1VGamNB?oc=5",
+   "summary": "BNB Chain Says New L1 Gives Builders More Control Over Transactions TradingView",
+   "published": 1798646665,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798677097,
+   "id": "5ad8bfac20592701",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c59abc7059099fa": {
+   "title": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaldQc0hncEtqVTAwTTdEbEFJbmh6Q1VDNVp1MFBJUzJSbVBtSmFnemtlZGZxem9yaXIwZ1VYVGpEYVFPc0w5WDJWa3E0R19pWUpGZk5oMERCbVFCMDMzQkNOYjIxaERIOFVDeURwWXgxcnZpMlZlM2U2anpUWG1xVVdTUjdUNG82OUZjWUhsSGdwaTVmUGc?oc=5",
+   "summary": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert Yahoo Finance",
+   "published": 1798672216,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798677097,
+   "id": "0c59abc7059099fa",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "fe7818184e9c9aac": {
+   "title": "Fed officials said progress on taming inflation had ‘stalled’ - The Boston Globe",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTloX0Z5b2tteXN6V2dJZ1N0OVFaVEhmZjV5VllWODVUbzctaGY0NkxzRzlZZWZDLXRCdlBoRXhWWWxWVjdGNF9vUTlQdlA4UVdxZEoxZk5wZjVtbWxsNE8wbGpCOUkxeDJCRllLWVZUei03T2FhUUdqSFFlQXVNdWRHYnVqTjZaanU5QUMxOW5iaVE?oc=5",
+   "summary": "Fed officials said progress on taming inflation had ‘stalled’ The Boston Globe",
+   "published": 1798677034,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798677097,
+   "id": "fe7818184e9c9aac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
