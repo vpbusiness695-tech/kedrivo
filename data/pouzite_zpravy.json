@@ -199,6 +199,14 @@
    "direction": "short",
    "ts": 1798737060,
    "trade_id": 141
+  },
+  {
+   "key": "avalanche avax perpetual futures volume plunges 54 60",
+   "title": "Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni",
+   "coin": "AVAX",
+   "direction": "short",
+   "ts": 1798740668,
+   "trade_id": 142
   }
  ],
  "moje": []

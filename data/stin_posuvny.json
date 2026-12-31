@@ -16,15 +16,15 @@
    "risk_usd": 18.33,
    "notional": 1189.22,
    "entry_ts": 1798737060,
-   "checked": 1798740099,
+   "checked": 1798740668,
    "reason": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 40,04 $ pod 50h průměrem 40,59 $; RSI 14: 30",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.36,
-   "last_price": 40.0,
+   "unrealized": 0.65,
+   "last_price": 39.99,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -57,6 +57,63 @@
    },
    "base_risk_usd": 36.66,
    "orig": "papir:141"
+  },
+  {
+   "id": 242,
+   "coin": "AVAX",
+   "direction": "short",
+   "entry": 5.51,
+   "sl": 5.5881659463481,
+   "sl_initial": 5.5881659463481,
+   "tp1": 5.392751080477849,
+   "tp2": 5.353668107303798,
+   "tp": 5.353668107303798,
+   "qty": 213.28296946242256,
+   "qty_open": 213.28296946242256,
+   "risk_usd": 18.33,
+   "notional": 1175.19,
+   "entry_ts": 1798740668,
+   "checked": 1798740668,
+   "reason": "„Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni“; sentiment AVAX −0,57 (3 zpráv za 24 h); trend: cena 5,510 $ pod 50h průměrem 5,637 $; RSI 14: 33",
+   "quality": 79,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.82,
+   "last_price": 5.51,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: litecoin",
+   "news_title": "Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni",
+   "fees": 0.587595,
+   "slippage": 0.235038,
+   "funding": 0.0,
+   "funding_ts": 1798740668,
+   "trailing": true,
+   "atr": 0.05211063089873389,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -4.6 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 18.33,
+   "orig": "papir:142"
   }
  ],
  "closed": [
@@ -17660,14 +17717,14 @@
   ],
   [
    1798739460,
-   1523.98
+   1523.45
   ]
  ],
- "next_id": 242,
+ "next_id": 243,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798740099,
-  1523.98
+  1798740668,
+  1523.45
  ]
 }
