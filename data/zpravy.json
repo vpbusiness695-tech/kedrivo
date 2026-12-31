@@ -1,24 +1,5 @@
 {
  "articles": {
-  "2d02df3d61f76daf": {
-   "title": "Bitcoin’s ‘Lost Decade’ May Already Be Half Over — Why Benjamin Cowen Is Buying Despite $35K Risk - CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3ZmNnUzM3lVU0daNHlQb3lsTEdWUXZvOC0tSjItUzE2azAxQmZ0cnl3cUNhc3ptZm1CM3JoRl9oZF9qMmRtS2lNNFVhblhKRlpuMnh3UlVUVy1yeGluenEtUmJYT0E2VzFiNnI2WWlGeHBqWE8wdmJ3TGRiclFPNGFwbGw0TDhyWG51RzNR?oc=5",
-   "summary": "Bitcoin’s ‘Lost Decade’ May Already Be Half Over — Why Benjamin Cowen Is Buying Despite $35K Risk CCN.com",
-   "published": 1798545136,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798545692,
-   "id": "2d02df3d61f76daf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2812456e354e74d9": {
    "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
    "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
@@ -36,23 +17,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "93fb97f29b03b064": {
-   "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-   "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
-   "summary": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
-   "published": 1798545664,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798546265,
-   "id": "93fb97f29b03b064",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c32a024c233229f8": {
    "title": "Coinbase Shares Deposit Bug Details With Crypto ISAC",
    "link": "https://thedefiant.io/news/security/coinbase-shares-deposit-bug-details-with-crypto-isac",
@@ -67,23 +31,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3d00cd1da1e1162d": {
-   "title": "The race to build self-improving AI has an unconventional contender",
-   "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
-   "summary": "Ben Goertzel, who helped popularize the concept of artificial general intelligence, believes the next major AI breakthrough could come from outside Big Tech.",
-   "published": 1798545600,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798546265,
-   "id": "3d00cd1da1e1162d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -109,27 +56,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "75d9e9e6b7a715da": {
-   "title": "Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOEEySlRDWVdGUlVLejR4QmRDNWphc3p2RnFkV0lldWtMM0stam5PaE1pZEw3VDVYRmN5dDB5SFFTWmRJNm8zeDNNTUwxMDBzZzBDMVBSQ2xyS000UXdyTkhRdlJVdFhyWUd5TkVRQzdCeWtYTk9LOFpHTHhnNFJBdFI2VE1lY2NqMnhYZXU4UEprTkR3dGFBZXphdU82ZEVJMUdld0toZHAwQy13QmpxSE5mMmFfRUlCeUxleWtzMk4tbGVwN2hWNzhJN2dMeXNkdWpyTmw4N3VaTzFQcUZYSzFlWk1URXph?oc=5",
-   "summary": "Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers TradingView",
-   "published": 1798545600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798546265,
-   "id": "75d9e9e6b7a715da",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "c57feed51f8f02ca": {
    "title": "Strategy and BitMine Halt Bitcoin and Ethereum Buying, Shift $270M Into Own Stocks - CoinCodex",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRFhia0oxY0I2bGR2WkNhRGJzdHpDaWFoV09uSjh2Tl8wbHNxbUZpZDdoaXlBbFBSaFNMS01WUU9DYkVEWFRDSnNXbGk5MUVQaWt2VG15c3N3ZkxDN1JiWEgxTUNJWjRUOERkY1pZOTgxSWV1Tk5SdDJKNEM2NHFBNU9KdTlyQzNISWJHYnh0cHhOUS1sdGVxbGZJNHd2N3FtRlNnbVJtbUNTNnI3VlliendPX2lEay1o?oc=5",
@@ -146,48 +72,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f9d8ae3d96737eea": {
-   "title": "Key facts: Solana hit by Coinbase delays; Alpenglow speeds finality; tokenized assets grow - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaFJsVmxPREFpMVFQWFNoS1Vpa1F0SV9mMmowMXRhb1l2S0VUTVoxb3o1bnNZYzMwUWJGNTdjYmxoY3NRSEdvUUFVUlJRRVJxbUt4ODR5LVZQLWdwcXZnaTFmMTNVckdqRFhXczNPRWIwdEJBNG9XWTE4SzQ4dnozdm96dU9RaXEyU3NKN2k2ajBjeFMtV29UZkQ2OE1Zbm9ROWt2cmwwbGRkNkJvNXVMU2hhM29VVEU3bnZvNFNhYldKdVA2ZXZYaElYaWZwd0Y2VXNyVmhkeXpHN3I0emlCdjItMA?oc=5",
-   "summary": "Key facts: Solana hit by Coinbase delays; Alpenglow speeds finality; tokenized assets grow TradingView",
-   "published": 1798545600,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798546265,
-   "id": "f9d8ae3d96737eea",
-   "score": -0.422,
-   "words": [
-    "delays"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6600fa841c576a81": {
-   "title": "Key facts: XRP targets amendment; Ripple plans code vote; ETFs see first inflows since Dec. 3 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTVUwZXpCZEFEY1pCOXRNRl9aOHVZck9PU3NmMlBrUWlaTTVvNWRlT2F5WjNxT2hyY0QwLXc2OEREcXlFWTRTN0ViLWU2ai1NZWFzZDROYXpQNWlRNHlJTDNtbEllVHh0Y2JxcVNObHJpZFI4bnVZbDQtZHFqdzFNTi1pOG5FWFJBX2doNVpSQTJtdG5FbXJRT0c4SEhIVHlSRzFralZXZ1ZUMXVjODJ6aGVYS1NxSEdwMENTd3ByUmhFUzNEelhHcUR5Wi01bzVKd2E2RmZrZThMV1lGREttUDVGV2M3Zw?oc=5",
-   "summary": "Key facts: XRP targets amendment; Ripple plans code vote; ETFs see first inflows since Dec. 3 TradingView",
-   "published": 1798545600,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798546265,
-   "id": "6600fa841c576a81",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -212,25 +96,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "0e02ac047490ba52": {
-   "title": "XRP 5-Year Outlook: Is This Cryptocurrency Worth Buying Right Now? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbksyQXgyeXp6OWJ2bnR3U1hIQkhuUkNaM0twd1NITXg0dGUzc3BKcU5DUEZuVmwzX1hRYjZ2RHZDbVVWV3ptSmhNbzh5LTRmWi1IbFlOVUZ2dURtd0x4VWtsRDRRNXdBcklRZjlHb3QyQnRtX0RYUzRXdVV2bXJTeXBSeFZxUm00YTBwQVJjRkU4UHdQVXVEaU1YT2hpZzFzVDFKRDFNaldDX1k?oc=5",
-   "summary": "XRP 5-Year Outlook: Is This Cryptocurrency Worth Buying Right Now? The Motley Fool",
-   "published": 1798545602,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798546265,
-   "id": "0e02ac047490ba52",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "2cb64958c880deda": {
    "title": "South Korea Includes Chainlink in SWIFT Stablecoin Settlement Trial - NameCoinNews",
@@ -497,25 +362,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "b8934527044a91e7": {
-   "title": "TAXATION | Moving Bitcoin to Your Own Wallet Can Count Twice in EU Tax Reports - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxZEgwVGs3RmVXdnVyZ0hFUTRCTzlKT3ZBT3hRNm80MzFGX1RSY1RZRUZIVlY4dVQ1Nmd1WElaR3RqYjliX2Y3MzE2X1NFMjVEMF9Lek8xaHFucVBQSGtxbWpHaDk2QUMzdWxlV1dmYVFJd3hrd21odg?oc=5",
-   "summary": "TAXATION | Moving Bitcoin to Your Own Wallet Can Count Twice in EU Tax Reports BitKE",
-   "published": 1798545600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798547500,
-   "id": "b8934527044a91e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "513ae47d5da53e11": {
    "title": "U.S. Democrats Signal Tougher Crypto Oversight, Raising Uncertainty Over Next Year’s Market Structure Legislation - bloomingbit",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DNGswOFE2NmJHbWVGVEtWNk9TaVFWWWgyTW12RGVOYTFIM1M5d3k4b2ZhMXAwcUhFazNCSFZMczZ3MlVXSHNuNFA1M2J2R0padkgtbQ?oc=5",
@@ -549,25 +395,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5e897c591ff4978a": {
-   "title": "Key facts: Cardano's Dijkstra fork activates on Preview; Node v12.0.1 gets config fixes - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVWxPTE9mLUhsaHU3bXVabW1yQktOYW9acWR5cTdLenVENkw4WTdFWnlBNG5ScVdpTWtZckZyUzhJZW1PcHhoMV9sWU50VHhVUElFUWVkNV85U29PWUU1NDRmdXV0d0gyc3I4RUk5ZDhVUGJDd0RXVTJyMHJ1UXcxaGQ3QXFTcDlpOXVqcmNuOTlUVG5vdEl1MDNOTldOakNkUTd4RWZYOEE3R0h3bWdfRTFCblpYMkt4azFyR0p3VnJhQURTRVRmanZiS2RQbWZLN1B0S1l2bjQyUWpEcV96Uw?oc=5",
-   "summary": "Key facts: Cardano's Dijkstra fork activates on Preview; Node v12.0.1 gets config fixes TradingView",
-   "published": 1798545600,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798547500,
-   "id": "5e897c591ff4978a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1457,27 +1284,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d1496f9cfca703c7": {
-   "title": "U.S. Spot Bitcoin ETFs Extend Inflow Streak to Third Straight Session With $147.8 Million Net Inflow on Dec. 28 - HedgeCo.Net",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb3hVaEdFNll5ZFZaUEs3Y21UcjhhQ3Y3ZHJzcHVxSUFWVHdOWVlzYjdoeV9QTDZhYVBLNGNKcVpOZWlmY0Jzc1NFMnh5RHZCR0xFTkFsVmNWbjE2c1ZZbXhnbVBWT1FuRVM4Slc1ZERkOWRkZFFacmVHRW1OSW16TVRTQW5XZS12TUZkbHRLbUVqZ1RTUzlRZmRsaldRR19rS2Y1UjVrR005R0dXSVFYVFBuc2VqcWNFbktIT3QtYnNJUHpZSW03Q204SE1jMTZlM0tObENaQXc1SURseXc?oc=5",
-   "summary": "U.S. Spot Bitcoin ETFs Extend Inflow Streak to Third Straight Session With $147.8 Million Net Inflow on Dec. 28 HedgeCo.Net",
-   "published": 1798545265,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798549870,
-   "id": "d1496f9cfca703c7",
-   "score": 0.905,
-   "words": [
-    "inflow"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "66096dcfbd9f0b28": {
    "title": "Bitcoin Price Tests Historic 100-Month Moving Average Amid BTC Mining Stress, Quantum Risks, and Global Market Turmoil - Crowdfund Insider",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaXpaVEtDU2RrOGkzd09xTDJmQURrbWtQSTJ3cV9IMDNsZzRmaEoxNHlWMGY3TlUtMDI0dU5icldpSkhuemRvTjkyWHRDNUxxSnBJbXN4OEdBX2RMUHhtSHBxZGx2NzhxNFVlV3h1V0txLVpIZ0pORUxxZFdTREVRV19qMHdXOURRUXJuNWJZZ3JpV2xWYTcyUDhkaFFTTTVNVjNsLWtleHF5UzdZcTNSNWI3cTAwTkZpSHpxWFlsUFlPd1dkV291UEF0M3VQVUNIWG9tcWNudDR1aVBLRTBKaDd4MWdHSTBDRHN6NW53RDNrT3dqZWg4Vw?oc=5",
@@ -1614,23 +1420,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7c30c6b46e54135a": {
-   "title": "79 Jurisdictions Commit to OECD Crypto-Asset Reporting Framework, With 46 Set to Begin Data Exchanges in 2027 - HedgeCo.Net",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZy1jWU5SSWh3b25tMFl4Y3I2VF9CRGtsQmtrOHF4b0ZHNGhvUTAta1hUMmhxajBhQ01Zb3FfMFZUWWZPdGdta2ViN2tWSzB2dGdDd1lmb09Vc2lsU29adzJOQnV2VnpveFd3OC1zc21CSDhTYkpKQ2FkQjZ1SVI4NjlLaFJ1M25TdW9jYXFBT0tyQTVWZ093RkIxYXpaWTY4emZydjZ2UG8zaW9xQ1ZMSFQ3am5Dc0hJVlNsakxoSTYyblZUUl9XTF8tTnZwZW5RT0tHYTkydnU5QnFfbWRJ?oc=5",
-   "summary": "79 Jurisdictions Commit to OECD Crypto-Asset Reporting Framework, With 46 Set to Begin Data Exchanges in 2027 HedgeCo.Net",
-   "published": 1798545265,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798549870,
-   "id": "7c30c6b46e54135a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c7b5a548d7345199": {
    "title": "India not ready for comprehensive crypto regulation: Parliamentary panel - Business Standard",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdXU4YVhtUzFaMzJMbDNSQVFPeDd0NEI0c19aaGg3ZmFWWVU3XzVoMkRjbktubFF4MkdVWkhzUXBoc3hXOUhxQ2ZzMkFyczRybzZPSTlUUGY0VFF3TGFpZW5xQk5ER3gwTGJiak5rM3ZXWHZQbWhEd1BVYzNnT1JQTGt4NFh3Ymg5OWcxdkFlVDBSRE1IUERoRDBWYmlGTWtTZEtpYVVzMHhQY2ViVmdNWTBOSjBKeGVGVU9UUTJxQ1lGU0J5Y2FIb0RUQzZVTmRORnhIT1V2bDJDN05nMmVkWXFn0gHnAUFVX3lxTE85OG9PQjZrRVRITmtSOWpNM2VkNVBOWVMzSThid1hBSGV3N2JWMXJBNEtCMVZ3am1MTmhCanNld1FmazdwTFYxYTFiRUlBUUtvZFFNQlRwX0t4emtwZDdGbUk4TVRqVUUzRkp6TGVpa1U1TUdYZUtqZExRTDBqM3ZucE9QMXdLMHl2TlBwNlVGRzBJeDI3QXIxM3BBSGhuNlBBLVI5SUtGNjRBZ1hrVFRVWWU4c3hRUzl4X1loWmNNRUxDTUZ5NGlLejhFMVJzRkVTYUVEUGkwRzdQNS1Cd3dYaUdhODkzZw?oc=5",
@@ -1756,29 +1545,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "0c616da84581e162": {
-   "title": "Key facts: Aave DAO approved contributing up to 39,639 ETH, estimated at $63 million, to DeFi United for bad debt from the Kelp DAO exploit, with 99.18% support. - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOM3VkYVVpWVFLZHlEQjNvMkJtTkJTZmIydzR4UmFHcEFVYkxBMkg4V21FdDFUSGFScDI2MGlRXzdhM01ET2M1Y2J1WElLQ2ZJVS1MUjZBQndwYnl4LTVkWkwwYVZIMXBWYmFYUVlKWmktdkgyajN3R1JVT2g3eG54dTRlZXc0aVZmZ3lFS3lzRTF4Z2taMU0yd29OM1VhQ0cyczFTVUxaX2xzQU1BWmhZNm1kaE5YVC14Qk83T3kxV0lldGlWeWRrX2FXbDZidDQySkJqaFd0NkRBOUhqcFZVcTlaeUxNcGJVSHg1M3JucjJjUk55QVVyWVpsOTE2aVgxelB0OGJJelhkNERLb2dqMlFDcDZCMHY0WkhGS1RrT2tFaXVibmh5VENHeUFma2FNVDZwLUZ0RzM0UVZR?oc=5",
-   "summary": "Key facts: Aave DAO approved contributing up to 39,639 ETH, estimated at $63 million, to DeFi United for bad debt from the Kelp DAO exploit, with 99.18% support. TradingView",
-   "published": 1798545600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798550430,
-   "id": "0c616da84581e162",
-   "score": -0.635,
-   "words": [
-    "approved",
-    "exploit",
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "cbe1824d6e21b6b1": {
@@ -3757,44 +3523,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ff51906c612c477d": {
-   "title": "Solana price Today at 7:00 am ET Prediction & Odds - Solana - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NMlNscko2VGJWblpnaVU5T0I1Q29xOGttXzJ1UGltN3ZZODRTNGVDdjRqUkJUVWtEdmE0SHhpeHdZZ2FIbVoxNm9xTTFsQ0cwYURrQXlMd3N4TkdUeXQ5MUs4OTJuY2I4Rjh4dzU3V1lXZkE?oc=5",
-   "summary": "Solana price Today at 7:00 am ET Prediction & Odds - Solana OG Prediction Markets",
-   "published": 1798545420,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798556514,
-   "id": "ff51906c612c477d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 28
-  },
-  "6567948534623485": {
-   "title": "Pundit Predicts XRP Repricing Ahead of This January 4 FedNow Update: Guest Post by Times Tabloid - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVbkZ4UEFJbDFtcG92Q09oQ3NOMV9QbGtKNl9mWVlDRi1NVnYwdFBQbGx1emxpNmEwNzM5OWJ4MGRIc1dYLVo2c095eU9QUV9xaGFZcTJGWTBsVzd5Vm84QnBDSHBtLXd3UjZTS2VXbFdYQk1KM0FPQVYzNmMyUQ?oc=5",
-   "summary": "Pundit Predicts XRP Repricing Ahead of This January 4 FedNow Update: Guest Post by Times Tabloid CoinMarketCap",
-   "published": 1798545623,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798556514,
-   "id": "6567948534623485",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -12197,23 +11925,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7818f668089101ea": {
-   "title": "India not adequately ready to bring regulatory norms for cryptocurrencies: Par panel - bfsi.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeFVmX0FEMW1GZmJoN195d21qanRKR2xLcEdtczVhMmU2SzMxMWgtQlp3Mm1WOXZST190NTFUOUNKcGV4OVVEYTV0REg1dDM1SmJGRXFuNUZlRE9GQmdlMl9OR1pvRFFheTJnWkh0UXgtNTd0NUZjX3FDTnNueUhWUnpEWFhoal9SOHBlS1kzWkI0X2ZNcUI3NFVXUGE4X2Nmd18yc0ZTZUdfaUtJaEFEUUZDMGJ5S3d6RzJMUGp4cmh2UUtPWnVjNlFiLUhlajdWbHFRUHAybUo5eW5vNlBIWW9n0gHiAUFVX3lxTE14VWZfQUQxbUZmYmg3X3l3bWpqdEpHbEtwR21zNWEyZTZLMzExaC1CWncybVY5dlJPX3Q1MVQ5Q0pwZXg5VURhNXRESDV0MzVKYkZFcW41RmVET0ZCZ2UyX05HWm9EUWF5MmdaSHRReC01N3Q1RmNfcUNOc255SFZSekRYWGhqX1I4cGVLWTNaQjRfZk1xQjc0VVdQYThfY2Z3XzJzRlNlR19pS0loQURRRkMwYnlLd3pHMkxQanhyaHZRS09adWM2UWItSGVqN1ZscVFQcDJtSjl5bm82UEhZb2c?oc=5",
-   "summary": "India not adequately ready to bring regulatory norms for cryptocurrencies: Par panel bfsi.economictimes.indiatimes.com",
-   "published": 1798545656,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798577485,
-   "id": "7818f668089101ea",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "5aa82d46d20ae2e9": {
    "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNU1yczYtR2tUb2MxVU1vbkVqNTdBQkxjWVhYSy1yT3YzakdsYloySUFzMEt1eGN0RkRhNlpVSktsZTZidUZsRGxHenlid2MxVzBlbkpLLVkxdXAyY2F5WHRBVy1PaXJqVGo2V2dwUnV3d2pyRnZVemhMR1hodG40WmtQb2hSanpheGY3VVV6R29vSFBObDVfTjFTMkVTaGtSVUVab2NwNXp2UFhYamg4bGNUSGo0b1pfbENSY1YySVI2ZVFBUkRONlM4XzRwYlhHendWSVFGTUM1Mk50dWhjUGNxV204Y3o2MVRFVzQydGhQaXpMSnc?oc=5",
@@ -16875,23 +16586,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6cbbdb504fd2c366": {
-   "title": "79 Jurisdictions Commit to OECD Crypto-Asset Reporting Framework, With 46 Set to Begin Data Exchanges in 2027 - HedgeCo.Net",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUjR4aVFCQ1g4VlUxRTd2M2hVeFVyeWpJM09WbU04NGdJZ01FLXBnNmhEdkxoUDhycXBxaUg5S0xldTlOeGNSOHdsaFFZcFF1QzNuTWJjX3dFbnFsWUdBVjBxZzBESGhRWThxNzJRWG5hOXhfc0pTZ2xlUjNYMDA4SmlJNy02QU5yeU9CS2hQb3ZURHcydEZPcDE4R1d4NUE1OGo4NWJuNk1peGVHNGRCS1JRZjRROERrWk1VZi1Ncm9xcVRSenpMRldxWXBRUQ?oc=5",
-   "summary": "79 Jurisdictions Commit to OECD Crypto-Asset Reporting Framework, With 46 Set to Begin Data Exchanges in 2027 HedgeCo.Net",
-   "published": 1798545198,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798596674,
-   "id": "6cbbdb504fd2c366",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c21d9d9db7dd6aae": {
    "title": "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027. - Yahoo Finance",
@@ -27901,7 +27595,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "fdd0e49e4c8248a9": {
    "title": "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027 - TradingView",
@@ -29224,7 +28918,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "1a569c97776b60ce": {
    "title": "What's Going On With Nvidia Stock on Wednesday? - Benzinga",
@@ -29459,7 +29153,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "f4cc65b82a9ec952": {
    "title": "The Fed, A.I. and Other Big Questions for 2027 - The New York Times",
@@ -30149,7 +29843,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "86817ce51a86800d": {
    "title": "Gold price prediction: Bullion rate falls ahead of key US Fed interest rate document, what to expect on Ch - The Economic Times",
@@ -33657,7 +33351,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "dca6d6c414b67159": {
    "title": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China - The Globe and Mail",
@@ -34620,7 +34314,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "57bafd096e115c82": {
    "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
@@ -35434,7 +35128,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "c462106d762380a4": {
    "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one. - MarketWatch",
@@ -39584,7 +39278,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "c00aad726dfb47d3": {
    "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them. - Yahoo Finance",
@@ -40736,7 +40430,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "2a95607959161a6f": {
    "title": "$Ripple (XRP.CC)$ - Moomoo",
@@ -41123,7 +40817,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "1fc9de4ba400f5a6": {
    "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027. - The Motley Fool",
@@ -41157,7 +40851,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "876aa81efdc618bd": {
    "title": "Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400 - Yahoo Finance",
@@ -42030,7 +41724,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "eac83f9c63ff423a": {
    "title": "US stocks slip after Fed minutes hint at further interest rate rises - Financial Times",
@@ -42981,7 +42675,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "c6b841a6a855810a": {
    "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - The Globe and Mail",
@@ -48255,7 +47949,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "803e074b224dca20": {
    "title": "Ripple, Cardano, and Solana Show Recovery Signs: Top Altcoins Price Forecast - www.tmgm.com",
@@ -48278,7 +47972,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3286ac1597211e8b": {
    "title": "DAPPOS price today, DOS to USD live price, marketcap and chart - CoinMarketCap",
@@ -48915,7 +48609,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4cba84baf2a7685c": {
    "title": "Ethereum (ETHUSD) Confirms Our Price Target – Analysis –31-12-2026 - Economies.com",
@@ -53370,7 +53064,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9d747c0bad4f3b64": {
    "title": "Is Wall Street Done With Bitcoin? $7.4 Billion Left ETFs in 2026, With One Catch - BeInCrypto",
@@ -55420,7 +55114,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f72a96d149f7732b": {
    "title": "21shares hikes staking commissions on $250m Solana ETP - ETF Stream",
@@ -55519,7 +55213,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "121eb6601f61e7d4": {
    "title": "Crypto Today: Relief rally gains momentum in Bitcoin, Ethereum and Ripple - www.tmgm.com",
@@ -55543,7 +55237,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b8b078485d557a4b": {
    "title": "Dogecoin price on Dec 31, 2026 at 7am EST Prediction Market - Robinhood",
@@ -55882,7 +55576,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6ca53636dc6568f6": {
    "title": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56046,7 +55740,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6b169c4b1250895b": {
    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
@@ -56084,7 +55778,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "13e8e6c607ffbd71": {
    "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
@@ -56263,7 +55957,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2ba19479a9dd0196": {
    "title": "What Is Bitcoin’s Price Prediction For 2027? - Forbes",
@@ -56486,7 +56180,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 12
   },
   "479c12b836758530": {
    "title": "Jim Cramer Has a 4-Word Investing Rule That Helped Nvidia Investors Capture an 800% Rally - 24/7 Wall St.",
@@ -56505,7 +56199,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f515301b78a3018f": {
    "title": "Better Quantum Computing Stock: Nvidia vs. Alphabet - The Globe and Mail",
@@ -56522,7 +56216,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "02ef6e3014742cfe": {
    "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more - Yahoo Finance",
@@ -56669,6 +56363,269 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "a84ffe00c2b059a7": {
+   "title": "Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOEtWTm5oNlExbHFjNDNEdGV4T0EySVNYYnhoMVFBUjZmZ21BZVppRVhlR1EzLXBkeUl3RExEU2pPSnJLeGpuZWhRU1hZMlhmMUZEVjNjUzVxQ29XemtmamdIaU5EUWJQb0REeXpGX0xkMHF3ZERZblV5NU5KSk5Bc2wtd282UDBIdHBLT2VCejRjUjlqUzBmQWsyMVIwejlkQmgxeVhVeVpOQkdmX0hrNURTdkpDd2h4RE1mVlJHWEhkQzFhbU5F?oc=5",
+   "summary": "Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes MarketWatch",
+   "published": 1798716480,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798718498,
+   "id": "a84ffe00c2b059a7",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a4ad7162d9e70283": {
+   "title": "From IPO mania to bitcoin’s bust, these 5 storylines defined markets in 2026 - Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdkNsVDlmZFNNdFhvbk1ucEF4V0FDb2x2V2RSWnNXbHkxYno2emNaYXZKMExhWDhheTV1RlZLZDBmNk1DRk1WU3cycGRDZEJlT3ZvNXBMTTYwOUt4VTVvUWNwRUxaR2JoMVVRZVRrYUNfODMyVUpmT0ZIY1c1anF3LVExRW1lU1dYVlZra1NiTWZVU3piUDlvRmV5OGlKWnl2S21r?oc=5",
+   "summary": "From IPO mania to bitcoin’s bust, these 5 storylines defined markets in 2026 Business Insider",
+   "published": 1798714200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798718498,
+   "id": "a4ad7162d9e70283",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "10678c96e8aee583": {
+   "title": "The9 (NCTY): Bitcoin-backed loans terminated; forfeited 346 BTC collateral - Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTlIxOVZSOE1WSmpGaDc2Nk0zN1FUOC0yZWRsNmQwYUh5dmJKaE5rckRLRTluUXJNRDFPX3hER3FqZmhCM2V5aHk1QmdaWjh3Y1hmSmczM2ZMMzNXOGVkX2NLY2JtZ0pfaVpEM2tjRS1KTG5FUEhQZDg1MEgxZTUteDA5NA?oc=5",
+   "summary": "The9 (NCTY): Bitcoin-backed loans terminated; forfeited 346 BTC collateral Quantisnow",
+   "published": 1798717215,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798718498,
+   "id": "10678c96e8aee583",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c895b4a7b79fcbce": {
+   "title": "Why is Bitcoin Price Up Today? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1BGZWF6ZmlPYmxDeTdaMHpndVZoV2V3WUZ4bXM3MnliT1V4ZE1HbkpUS3ZkNndwZ3dLSllaeWcyZVJRS2d6OWtaWlBnTnRHc21fenhqQU9udV83V0JzUlBJUGowaEFSeFUtclNOTVFoelpMSFMtM1doa0pjXzAyWXAxVDgxcndoSC1BRk1lRVllX2c?oc=5",
+   "summary": "Why is Bitcoin Price Up Today? TradingView",
+   "published": 1798709537,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798718498,
+   "id": "c895b4a7b79fcbce",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "94ae07c814040922": {
+   "title": "Waystone Authors Will Let Bitcoin Users Keep Current Signature Curve in New Addresses - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3FVclpHWGtfakpzRlhqUFpmcENUZlZJYnpVMjQzaHNoTUQtZDJwbGFqV2pyaElaMTg4SFBPTW9NSEFkV3JkZnN0Tm9pckdfYWdJYlV1enJFdkFyYk15Q0EySzlRbFFBcm1hUzgwYXY0V29SS04yZk9wUVl5SENtTkNPVHhBaGpsdUU5b2JaTThNNU9xbnU5dDlXbjdKeUlyZHlBMDJlcGtOVXFsbDk1SERwM20?oc=5",
+   "summary": "Waystone Authors Will Let Bitcoin Users Keep Current Signature Curve in New Addresses unchainedcrypto.com",
+   "published": 1798717500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798718498,
+   "id": "94ae07c814040922",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e1fddd68dad02d00": {
+   "title": "US Spot Bitcoin ETFs Near First Annual Net Outflow After $7.4B Exit - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTGlXMGswTkVrZlo2Rm5QOU9NUVdqNE1zVzA3WDk0cTg2MlRiRmI5OXozSXRnUlJFS095ZTRkZ3JxeWU4bmhNSWtPQnFxb2tOZHZnWk1fZDlZU00zeEtfOTNrcHN2MXExNVcwd1ZkYkhxMmloY3pwQzZuaDdubXFZaXgyNXVrbnNMMXYzR1AxdWFsb1RJUGI0ZWhwamtzZkpqX3hzeEpTZGRBdXV6R053?oc=5",
+   "summary": "US Spot Bitcoin ETFs Near First Annual Net Outflow After $7.4B Exit Bitcoin Foundation",
+   "published": 1798717788,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798718498,
+   "id": "e1fddd68dad02d00",
+   "score": -0.635,
+   "words": [
+    "outflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3e34701395e8ad36": {
+   "title": "Better Buy in 2027: XRP, Solana, or Bitcoin? - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeTNfMG54c0Q1eGFSZUtIZlgtM0dLWHZpeVpEZjl2dF9uT3p6cnEzV0hsQVEybEo0Q2VILU02X2lhUDdYV2x2TFczSDhFVVlBMC1OekU0ak40ZkdvVGRwSUZMMGVGZ3FRb05SVnA3Z1VOUVN3Vi1lZnJGTS1jTks1ZkQ0ZFIxMDctMUcyX3RTN21pVU8xQWNPcFlCUC1wN2M?oc=5",
+   "summary": "Better Buy in 2027: XRP, Solana, or Bitcoin? WEEX",
+   "published": 1798714920,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798718498,
+   "id": "3e34701395e8ad36",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d743cbe361bf20e5": {
+   "title": "Can Ripple (XRP) End 2026 With a Bang, or Will Bears Strike Again? - CryptoPotato",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlnYW12b3hYWjdlbGJTdXhwRUpJQ3E2LWNrV2VQSUMwOEFVcGstc0NOcWNucklBSmdDRTM2UGtwWlAwN3gzZXNKT2ZLMU43ZXBMOFJXdkZGQWE0eURmVmRNaTJZU0pqM3AzRktZQV9Qejk4TWxEUE9TakF6V2doREE0THFQalJLckc1bTZSQVlrdw?oc=5",
+   "summary": "Can Ripple (XRP) End 2026 With a Bang, or Will Bears Strike Again? CryptoPotato",
+   "published": 1798718040,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798718498,
+   "id": "d743cbe361bf20e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a5bdd771325518e8": {
+   "title": "Crypto Today: Bitcoin, Ethereum, Ripple – Relief rebound builds strength - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONkhPWTV3R181UzFGS0RXYThwT2pBTDNRdGtkaE8yQ0xLUjBSd3RRaDRINVZYaDI3NFA2WE9lX3h5bEtxQm80MExha3lLdWRZX1FNU2pXbjFzb1J4ZWJ6WFZOcm00Yk53VGF2S2FwVXNKNTJqcWk1dHFPVmFvSGt6VzZYWEFqWjF1TmRoUlRaRlBVNUJvYmdEc2xNdlJWTUpwT1VCdTdTRkVvRlhfSmFLaVZVVVFZb0VHS2tPZnQwOVE0YVB0Tm9EYVNlV25EZm00TkE?oc=5",
+   "summary": "Crypto Today: Bitcoin, Ethereum, Ripple – Relief rebound builds strength www.tmgm.com",
+   "published": 1798714790,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798718498,
+   "id": "a5bdd771325518e8",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "b968a787005449a1": {
+   "title": "Top Altcoins Price Forecast: Is a recovery taking shape for Ripple, Cardano, and Solana? - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRnVQUEZOUW5pTy1uNk1DYXVNVU9EUHVOYkNmS3dtZEEwdjRNNG9DOFNtaVN3eVNVNWNXTXBhUWFndkx6M1Nld0R3NjJ5M18zTDhMamxzYWpSSE5lRjRRZWVRTmNfcnJsSjdpTDlxeEVwUkNvV1Z3OGVGVlVjSHlMMDlwV1d0M1FVNDItVHVOYk41WGpGWHR5bWZhZWMtd0xlYUV3M2dkYkl1RDk4QzNqWHJqTHJUREZ1S2M0QktZd1YyaV9qVWNJZ3h4Q1VFRlJXVG01NU5UbDB2Wko4Ym9v?oc=5",
+   "summary": "Top Altcoins Price Forecast: Is a recovery taking shape for Ripple, Cardano, and Solana? www.tmgm.com",
+   "published": 1798688844,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798718498,
+   "id": "b968a787005449a1",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0f8d8884d73458e0": {
+   "title": "Bitcoin Capitulation Deepens as Loss-Making Binance Inflows Hit Three-Year High - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14RURuOUJYd0preTN4WVFSelJLVk1WTExBZVAtS25qeVIzSXlJd29zb1pYUFVMbVN1djZaMldUS3JCV3lvb3I0Q1ZGZTVCdTlnZjF1VVhxcEVEcnZxMjBoUG1kZzc1OURBc202SWdlNnQ5ZXJzZFliNGNNRHo?oc=5",
+   "summary": "Bitcoin Capitulation Deepens as Loss-Making Binance Inflows Hit Three-Year High Kriptofoni",
+   "published": 1798717440,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798718498,
+   "id": "0f8d8884d73458e0",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb64421bf4946440": {
+   "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORmZaTzc5enlQbTFHaEhPTHRCYUU2cmRpdHA2dkttUHFxM2ZYdm1qVlgxRGVGOXMzbTk5b3EwaTYtMmVCenZmY09RMGhWS1RTTU1DeFVQOU9HcnRmY1FNM195a0d6TVhucWVOdmx6OGRnbDZXamxLcEJ3VFRoM3I1LWdNWjZYLUNwSW1Zc1JzNmZpZkRKNGY3YTJQM204VlZf?oc=5",
+   "summary": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027 Yahoo Finance",
+   "published": 1798717801,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798718498,
+   "id": "eb64421bf4946440",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 12
+  },
+  "11a96db739ebf2b4": {
+   "title": "Jim Cramer Has a 4-Word Investing Rule That Helped Nvidia Investors Capture an 800% Rally - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWNtSG9OdE1PS1dTRWxIRzBURGxBaF9KUHRFWi14a1pOVTF4c2VaUmlpa3J1WmtaVlJ6U2ZsM21sSXlVbUZUR24zcFpRSmxXNlJ5b3dYUDZzUGJCMkFKaTE3OGNXd3BPamR1UVZkUHNoUnJfMmtyUHRyMmZJd0xHTkJTTUpZNmo1eFFJS2ZjX0lWUk95aDcw?oc=5",
+   "summary": "Jim Cramer Has a 4-Word Investing Rule That Helped Nvidia Investors Capture an 800% Rally Yahoo Finance",
+   "published": 1798715832,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798718498,
+   "id": "11a96db739ebf2b4",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
