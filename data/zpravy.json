@@ -1,22 +1,5 @@
 {
  "articles": {
-  "e0de163196ac5158": {
-   "title": "The Last Time Nvidia Stock Was the Magnificent Seven's Worst, It Gained 76% the Next Year - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmFBLUJyOFpnRjVuRnpITEFTVjQ2T2wwMlB1TTJVZHU5a1NnSmFkbXVISWtmV001ekxVNzRENGxYN0ppVThxTV9QSkNiLThTRm0yanpXcWlFOXVGTnpWX0U0TVRFS09VS2l3Znk5VVBWeEZGOGlWNThSYXBkUUZMa3pvcjVjUk96ZEd5WVR3TW5KbEhIYTJFV2dLZVQ1bmJUVkxGY0NDVmlNN0R5U3BNNVpZcHpaTkRVSDlJbjNtQ0tWV20xMXRTSEp3?oc=5",
-   "summary": "The Last Time Nvidia Stock Was the Magnificent Seven's Worst, It Gained 76% the Next Year 24/7 Wall St.",
-   "published": 1798559580,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798560104,
-   "id": "e0de163196ac5158",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "e166e9497624bc8f": {
    "title": "vLLM-Omni Adds MiniCPM-o 5.5 With Native Duplex Tool Calling",
    "link": "https://thedefiant.io/frontier/ai/vllm-omni-adds-minicpm-o-5-5-with-native-duplex-tool-calling",
@@ -45,25 +28,6 @@
    "id": "13585a14719bcd17",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1d3fe73ab871bc8": {
-   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-   "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-   "published": 1798560000,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798560674,
-   "id": "c1d3fe73ab871bc8",
-   "score": 0.291,
-   "words": [
-    "purchase"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -416,28 +380,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "200e03adac27d6ba": {
-   "title": "Dogecoin Eyes $5 Breakout as Price Tests Multi-Year Accumulation Floor - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3RQX2h2aWlzcVk4ME5yNmlKVF9TUXJIZEJkQkVidWc4aGVwcy1JRzdMdl9MR3Y4TEs3U2xwZGZrZWNnQUdmMWItX3lDY3NmbjVUcHBtdE0xRWVpT1E4cWlPYlA2bklwV3d5UjFJTnRHYlN4X0xraTBOWmRHdnMtY1ZVb3k2Q3YyQThuX3B1VDQ3eUlWc2ZHdURB?oc=5",
-   "summary": "Dogecoin Eyes $5 Breakout as Price Tests Multi-Year Accumulation Floor Coin Edition",
-   "published": 1798560000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798561887,
-   "id": "200e03adac27d6ba",
-   "score": 0.905,
-   "words": [
-    "accumulation",
-    "breakout"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "d7596030a8ddc36c": {
    "title": "Hoskinson Sees XRP As SWIFT Bridge For Global Pay - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hVW1heExWOVVldHRUd2VaUWlQbjJnUVNENHF4ZnFjRDlwR2ZUS2l4eG5NbWZBcDM2dkNva1VQZWFfeHEtaW02VURGQjdvY2hSREhpSE8zOXFlTHVFNVpCR2hnN01lSjBNQ2RNQktoTUdzUUNBSHh4Q1JUMEs?oc=5",
@@ -568,40 +510,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "24ff6329b1410a8a": {
-   "title": "Why India is holding back on comprehensive crypto regulation - Latest news from Azerbaijan",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa3Z4UExGdF9qUG1sTVZWMW8yTTV1bnRISm5xUFlCYmV2LU9MTlYwNnZYQW5LbERHZ244UWJXWVNaV3lQcnRKa0JoMzdZWWY1WDlCQVRHNDBWYS1XNG1NWlZSb2RtbkNYUDV5YjFpSDBVXzJfR2JqeGFfRjlQd0lnOVpGanFtQWN3?oc=5",
-   "summary": "Why India is holding back on comprehensive crypto regulation Latest news from Azerbaijan",
-   "published": 1798559825,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798562394,
-   "id": "24ff6329b1410a8a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cbaa8decbcc372ce": {
-   "title": "The Last Time Nvidia Stock Was the Magnificent Seven’s Worst, It Gained 76% the Next Year - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXgxWGsyd3VJV0M4WmF3a2x2RWpiQk0zQl91ZG5nWkpZQzN0aEtNNmM0SzdZUS1DQ2Zmd0U4aUdkeEpZWURDR1NGMmZMejh1MUhnejZqQXJrWTY0Q3M5aUFISHJXU0ZiWDFkNjFkekpJQndBNnJMNWloVnd6YmduZGx6blNVSFk?oc=5",
-   "summary": "The Last Time Nvidia Stock Was the Magnificent Seven’s Worst, It Gained 76% the Next Year Yahoo Finance",
-   "published": 1798559621,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798562394,
-   "id": "cbaa8decbcc372ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "320e25d4d7409bc0": {
    "title": "Stock of the Day: Is This the Top for Nvidia? - Benzinga",
@@ -1107,25 +1015,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "bd3cd74ef5ba01d9": {
-   "title": "BlackRock’s IBIT Dominated the Bitcoin ETF Boom. Now It’s Leading the $7.4B 2026 Exodus - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVVMtMmM4b0F5V1pjYmdrZzZYNU9DWjN1eUJqRTVhRmtLakN3RG5qaGFVTkNYaDNnRm04TXRlamJ1aExQMVlkWTVRWWFiRXNvZmFvcUhPc1NnOFhQNTNXOEh4TXlEbWc1U3M3dnhqRFF4WmFnQUNKNE5BYXVTTVZKS3ZVcXMwUFZER1hrR2hackFQQngweG96TjBmSGlUUWlSbTVHMXJEb2gxV0ZsRFI3aXRfRkRXN3QzMlZuakR3Z0lUSE1PYTJBakp4UGZKaXZCSE9mdjdmQ0tOc3Fm?oc=5",
-   "summary": "BlackRock’s IBIT Dominated the Bitcoin ETF Boom. Now It’s Leading the $7.4B 2026 Exodus TradingView",
-   "published": 1798559488,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798564275,
-   "id": "bd3cd74ef5ba01d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "d3938825fb79d192": {
@@ -2967,23 +2856,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3d25ed60f7278ffc": {
-   "title": "Banana Gun to IDR Today | 1 Banana Gun to PHP IDR | BANANA / IDR Live Rate - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tZC1SakFnM3NUanhfUlI1S195WnQxSEd6T1lCVHdhVjlLUGFoU0RybmluaHdOZTdsV2FjSzF3Y2wyT3NsQlRsNm1CeW0zNG5hUzRaMi1LSnFta0oxMkZj?oc=5",
-   "summary": "Banana Gun to IDR Today | 1 Banana Gun to PHP IDR | BANANA / IDR Live Rate Binance",
-   "published": 1798559834,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798569088,
-   "id": "3d25ed60f7278ffc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "a852b046322fc4a9": {
    "title": "BNB Chain Launches Quantum-Resistant Signature Verification on Test Network - Bitcoin Sistemi",
@@ -10082,27 +9954,6 @@
    "score": 0.537,
    "words": [
     "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9f0203bb3b72a2d2": {
-   "title": "Ethereum’s Share Held on Exchanges Falls to 13%, From About One-Third in 2020 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGpZUE11UUZpa2ZWMnowVGNaYmVEUWUxS3ZiWGtLaG5jQ3h2WXdWOGMxWDZxaGZRMTB4b2ZRYWJtbE1ieWV0ODRZRkRoc0xkYjFBMkdBQW94WW93SVB6cDFkSDVmZTJ1SDBpWUpTb3dGbzZOcFBtQjBwSWItcmpQMEFUYWVJaC1hLUx2SW9nRGo3aklrcnBzUEpKeVpDVkV5OUg0YVJRcW1yYXIzUGcxZGx5TkZydFdWZ0dXV19WMks5bjlEX0NVZVhLOXc5VFU1LXZVag?oc=5",
-   "summary": "Ethereum’s Share Held on Exchanges Falls to 13%, From About One-Third in 2020 TradingView",
-   "published": 1798560084,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798596674,
-   "id": "9f0203bb3b72a2d2",
-   "score": -0.537,
-   "words": [
-    "falls"
    ],
    "coins": [
     "ETH"
@@ -30780,7 +30631,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "98a2bc6d256c9c48": {
    "title": "Bitcoin Price Prediction 2027: Expert Forecasts, Major Catalysts and Key Levels to Watch - Cryptonews.net",
@@ -34786,7 +34637,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "75695f4c120814f0": {
    "title": "Form 8K 21SHARES DOGECOIN ETF For: 29 December By Investing.com - Investing.com India",
@@ -35991,7 +35842,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0c95feb15b6a5761": {
    "title": "XRP price at Dec 30, 2026 at 6pm EST Prediction Market - Robinhood",
@@ -39145,7 +38996,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a917435b0c0de139": {
    "title": "What Would 10,000 XRP Be Worth in 2030 Under Different Scenarios? - CryptoRank",
@@ -39823,7 +39674,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "f2debdc90969734b": {
    "title": "Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper",
@@ -42381,7 +42232,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0e6822b87f093b6d": {
    "title": "LINK Posts a +7.02% Move With Turnover at 0.80x Median in CMC Data - CoinMarketCap",
@@ -42881,7 +42732,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "fd2d6a4b1d408390": {
    "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -43107,7 +42958,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f7f2572a9699406a": {
    "title": "Ripple [XRP] 2027 Outlook Explained: How High Can XRP Price Go in 2027? - TradingView",
@@ -44137,7 +43988,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "490bc19bcad9d100": {
    "title": "Chainlink (LINK) Price Prediction: $7.75 price tests $7.67 pivot as ETF inflows cool and futures positioning stays mixed - blockchain.news",
@@ -45134,7 +44985,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "45e56fed0529426e": {
    "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick. - Yahoo Finance",
@@ -46908,7 +46759,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8eee7085edb034db": {
    "title": "Cardano’s Leios Load Test Processes Data at 30 Times Mainnet Rate - TOKENPOST",
@@ -49204,7 +49055,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "33bc26efe2be11a3": {
    "title": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -49221,7 +49072,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2e2023b416ec33ac": {
    "title": "Ukraine Investigates $7.46M in Crypto Donations Sent to Ex-Minister’s Binance Account - Coin Edition",
@@ -49403,7 +49254,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "adeec74cb8a4af50": {
    "title": "FIGHT price today, FIGHT to USD live price, marketcap and chart - CoinMarketCap",
@@ -52658,7 +52509,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3f10a608fd9cc340": {
    "title": "Crypto in 2026: Biggest Winners, Losers and Power Players - DailyCoin",
@@ -54054,7 +53905,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "237090fbba611ddc": {
    "title": "Convert 1000 TRY (Liră turcească) to BNB (Binance Coin) - Bybit",
@@ -55327,6 +55178,140 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76270dffe292357a": {
+   "title": "Bitcoin News 2027: 5 Key Changes Across the Market - Racine County Eye",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XZnlZNGk1SWVBRGZfLTRxYnlodGwyR00zV0pwVlZFTUdZQ3cxUHQ3Y0JMZFVmN0V1TTdFX2Y5OElWMW84SXd2MVlEMlYxSkw5ZFp6UUd3MzdSUF9uSnRXVjhEa2R2Q2ZyQ2haQlZzR3l3MHdhejhpM0c3QVZmQVk?oc=5",
+   "summary": "Bitcoin News 2027: 5 Key Changes Across the Market Racine County Eye",
+   "published": 1798732143,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798732910,
+   "id": "76270dffe292357a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d38243a8f3a07d6": {
+   "title": "Bitcoin believers plot a bounceback - Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sMTNfTm9fSWJlaEszRzh1RFhhVnpUdzljMTFycmRjbjNaWldZX2pqS0FIUVYwVGZmV0ZXaU9HaE1kd3hRV01SRUZQcFVINkkyVWJSNllJNk1EaFJRbFZGeXJaTlhOUnlWRnpyYWN5ZjVxRzZRSWc?oc=5",
+   "summary": "Bitcoin believers plot a bounceback Nikkei Asia",
+   "published": 1798730105,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798732910,
+   "id": "6d38243a8f3a07d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "71f883288a458ca6": {
+   "title": "Bitcoin Market Cap Pushes Back Over $1T -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMS13cDdMQlFhRFdKdXdMcXFPZG4xRHZ6UHhzOXFGZ3YxTjJkLVhwZjMyVVZnWHFtX3pBRUE1OU0tV1otWTY5bXVFcWNycWRUYXdublhaZk9haE9LdWJ5OWxPX1VLRGFYcGQwYmJEQzRBT0F5WTB6YXo5T1phS2M3NUR2azZvekFMOWpER0JfSnBWaGxVa1hDTjRR?oc=5",
+   "summary": "Bitcoin Market Cap Pushes Back Over $1T -- Market Talk Moomoo",
+   "published": 1798729071,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798732910,
+   "id": "71f883288a458ca6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "212de6e5857e235f": {
+   "title": "Quantum-Resistant Bitcoin Upgrade Odds Jump to 35% for June 2027 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNllEblhsTnExTjE4UDYxelFpQnRoWkhQVUtxOW9KZUNvNHo5bnBnMThoQUFCT3VkdlhEUF9TYkFxVWNWWHkxSGRxODBSYV9pSXN2b3NuVzJqQkVJUHFIXzZWVndlM0lrNm5jTWlOZGlDVFJXdkJnZDFoRVRRVXZ2a2VqdndsTXlUOVJOQkxzSzRoWnYyV1HSAZsBQVVfeXFMTmRuOHBab0pidTZ2NTNaMUh6dHdkZkh6enBtMHFkZW44ZWlXWmZqRFR0anlmcWRub3lRb2NNV3M5Q1B6VzE3UDhMMnQzSjJodGlwVmZIV3ljcmNHR1hLcWc2a3Q3LWlFUEdTV0VZSGRtZDhDUEMyakRKTnpmcFVyMC1QSk1sQnZkVlpnT2FINnlGWGVCeDlQOVZ3U0E?oc=5",
+   "summary": "Quantum-Resistant Bitcoin Upgrade Odds Jump to 35% for June 2027 Coinpedia",
+   "published": 1798730476,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798732910,
+   "id": "212de6e5857e235f",
+   "score": 0.874,
+   "words": [
+    "jump",
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "53883c812ae4dc6b": {
+   "title": "Solana (SOL) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOSEVYY25JRWdzUEhCeE9XVG91d2V1V1pqY04xbmswMFlwSVFST1c5dlNleF9ZOFI3bVRPdWpZczlfOTZIa25CZjA5cXNVdjZjSXppTlcya1h2RlcwWU5rMFBULUFOanE3cWJ1ZEpSUHBxdmpFN2EtaFpyeE1QYmV4NVhmalJzMDhOamM3WEhPcG1hNzdicFE1dWVCWm9iS1J1Q20zaGhQNFhHTzZKMFpnU2hUZEdOOTZ2TnBKRmt1d2VRbnRDWFpaLXZkQjhMUVdLN2Q2QkMyT1VKLUhaMkR6TDA2Zmxmam1DZFpvbjJuUzRLTGJzZEtEeXAxZjVEVWhDTHhmYlpxbVRWV2dmTURmZTBGaWliN1dTc3ZvTVhNTVFVekhUc0xkVXVWY3JETnhjcVdGMXFpX1dwZGM4Y0w1N2doWVh4RktnTkJHTlJONGU1WnZDaWdwQnVNYjUzeUROWVZwZndKSDR4QXNubkVpc1dlalVsT2FmYXc?oc=5",
+   "summary": "Solana (SOL) Price Today | Quotes & News Moomoo",
+   "published": 1798676472,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798732910,
+   "id": "53883c812ae4dc6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6ce4ef96410dbc48": {
+   "title": "XRP Price Targets $15.61 From This Rising Monthly Support - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3VlQlhKLTNBOS1lcWxTMHFSNkF0VnoySFprRHhTb3pTQUtFRUtKWHRoRlVYN3MzeG1fTHRwOGJYTGxBTTdRSmhoV3ppUkVaZl8wRlN1djY2Vm9TdVptb2tlbGVHd0Q4TjZMWURIWmpUQnhqd0Y0TkpIVi1kUkRVcHRCVE5oaHZaLU9vXzNoUi1YLWNHWm9PNkpn0gGfAUFVX3lxTE9KeXV3OUFrUFZGQ2o5NDZELVVFS2wzUG9PNjhWY09FaFFQZDRzRnJwM0dpQkVBaXZiQzBsbFIzUEJKeER6R3ZDVnRjRkV3Q2pIb3Fubzg3N01lRzhwNm5SNVJhTlpaRlktQ1NnWUtqTUZLSzNROWVOdzBKa1hOaXU2cy05czg1N0xBSU0zd09QcGIwMHM3ajhZTkJ1RUpyTQ?oc=5",
+   "summary": "XRP Price Targets $15.61 From This Rising Monthly Support Coinpedia",
+   "published": 1798731900,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798732910,
+   "id": "6ce4ef96410dbc48",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "41442c5b5ae13813": {
+   "title": "Binance Secures Bhutan License Ahead of User Contract Transfer - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qVEZ0dkFQYUVNeWZoWWxNc2JIT2tCMUlDcnJBMzlKbURHaU9NcmdBOWIzVDVNMF90aHJhbGF6THc0TFYwUm13VHlnRFNWQ1Nkb3JueGw5VTVRa0U?oc=5",
+   "summary": "Binance Secures Bhutan License Ahead of User Contract Transfer TOKENPOST",
+   "published": 1798725922,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798732910,
+   "id": "41442c5b5ae13813",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
