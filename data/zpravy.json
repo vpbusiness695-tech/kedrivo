@@ -1,46 +1,5 @@
 {
  "articles": {
-  "7f8c9d766dab4c27": {
-   "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
-   "link": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020/",
-   "summary": "Glassnode traced the Christmas rally to spot and futures buying as active Bitcoin addresses hit their lowest level in a series beginning in 2020. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798506001,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798506107,
-   "id": "7f8c9d766dab4c27",
-   "score": 0.782,
-   "words": [
-    "rallies",
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c4fbdc4db9f7a251": {
-   "title": "Prediction: What Could 1,000 Avalanche or 10,000 Sui Be Worth by 2030? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcS1uTlI4bXBiSTk5aWtGMnVHMmViU0NsTG85QjJjVFZnbDh0eXh4U0loaHM4UjItZjR1YkFMdXk5RkZybHFoVzBMQmVOVW5QOTJsTWNoQU45SmcxMmRwVkVFY0gxbG5NSmVxektiZVpTQU1oZE5iZXVzMkpBUU4zZzhNd3FMYlRIVk84ekNWWW9Qa3I3bEZuWFUzakJhNC11MGxTMUFtTE5yMXc3S1Uta0UyZ1ZqY1VEazhndTVsWHE0Y3M?oc=5",
-   "summary": "Prediction: What Could 1,000 Avalanche or 10,000 Sui Be Worth by 2030? 24/7 Wall St.",
-   "published": 1798505820,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798506107,
-   "id": "c4fbdc4db9f7a251",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7617adc742a4a3ec": {
    "title": "XRP price at Dec 28, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEpYVGRFYTYwejZ0UjdmN3J1Z3Rwa3k3SUpzc2I0djhOZFNPMEdRTUctRzZYdkUwcm9YNjB0OHFkOGp1djhRSDdmN2dObklyaHhvanpRbG0xQ2xaUVJRc1RRb1d0SHM3Wk9Hd3N0dGpFQXNPanpjREhGanIycnBwSXhEY3lKMVJtX2YwUmxwRUR1UXMxR3M4WGotZi1XZzNTelZRak9SRnVUZlNmUWc?oc=5",
@@ -59,23 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 18
-  },
-  "70fb33bd387147f5": {
-   "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEYtQkg5Wk5zRGdjb1NodlAwXzh2cHFsZjRNampEYVhNdndWcUg4TkNqam5zRlA0LUFPYlZSLWdLZWU0ZS0wWHp4Nm5weTVSbkJ2WXQ0cUhZaHNfTkUxdkZDZjluOVN6M21NbVVldTBwSjg2emw2RUJJRFRJVGlrQ0tMbVJCVWtYbTN3VFpn?oc=5",
-   "summary": "Did Anthropic Just Say \"Checkmate\" to Nvidia? The Motley Fool",
-   "published": 1798506000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798506674,
-   "id": "70fb33bd387147f5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "74c2739564b1a6a0": {
    "title": "Ansible Galaxy Taken Offline After Security Incident",
@@ -129,27 +71,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "d5e95313b3dde501": {
-   "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020 - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd19VNHR1QWRHNUk3R1Z0MVhmNFZPM25BYlByMTV1NGVvVFl1SkdSeWIyUDlLYmZfUmJ3UmlLSjkzOW5OZEhQWm1VcTduREVJWlZYZV9YcHpfMXluaExWVWRSSUh4MkFJLWh6UTMwN3JUX3l3SkpPNHFDOEk4aGUzV2I1M1NWelZ2NWN4LVZ0TlhrVERnZXJjMzdTam4?oc=5",
-   "summary": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020 CryptoSlate",
-   "published": 1798506000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798507890,
-   "id": "d5e95313b3dde501",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "25e5fde9fc68bce5": {
    "title": "Ethereum Reversed from $1,600 Resistance - Action Forex",
@@ -285,25 +206,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "eb60b09f73530dcf": {
-   "title": "21Shares Dogecoin ETF Common Shares of Beneficial Interest (NASDAQ: TDOG) Stock Price, News & Analysis - kalkine.ca",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15OTUyLVNhcW1LNkkyNWRNM0NuTG9EWGR3VS0teVZGbnpPVFJBeE9JTFQ1ZHhnWlJBWUtlaWQyNjRNdy1zYmdfMFM2VTRkdklv?oc=5",
-   "summary": "21Shares Dogecoin ETF Common Shares of Beneficial Interest (NASDAQ: TDOG) Stock Price, News & Analysis kalkine.ca",
-   "published": 1798505596,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798509723,
-   "id": "eb60b09f73530dcf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b3f58fb2684ccec0": {
    "title": "Azerbaijan bans crypto payments under new law - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1lDQmpsZGwzT292MnlfcXFxc3JzemlScEZ2MU1sT0xyUTM0ZnhEX0ZXOVQ1Wnl1aVU4UEhtNERoQXNLRzcxaHpkcHBPS3ZLaHJpQ0tyN1dfeTRrclhuSlVHTGVIM29BLWZWU2tDQ0c0ZHZDN2ZLaGs0X0MzSV9EYQ?oc=5",
@@ -374,27 +276,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c4f4c712a7823a42": {
-   "title": "XRP January History: Does the Price Usually Go Up? - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52bDFXZUYxSURsMGw5ekJoWk94bXJqU0h5QVoxbjdkMkVtM0xmdE0wMnRCcmstbTZHRS1N?oc=5",
-   "summary": "XRP January History: Does the Price Usually Go Up? Howl.Link",
-   "published": 1798505640,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798510881,
-   "id": "c4f4c712a7823a42",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -945,23 +826,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 25
-  },
-  "487b0f3f1f410112": {
-   "title": "NVIDIA scandal - Britannica",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tTE90Z0pMMmJWWGJzcTFwc3JjYlNpQTFfYkN3TTItSmJpMG9PNXhyU19oNUpRckVOS3Z0WUZuYzNTVlhpdERyOTg0R3k1WDNnMnNCN09ON1N4Zk0?oc=5",
-   "summary": "NVIDIA scandal Britannica",
-   "published": 1798505951,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798515097,
-   "id": "487b0f3f1f410112",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c28c2dee69922afe": {
    "title": "Buying Bitcoin in 2026? Here's how five major crypto platforms compare on fees, wallets, payments and regulation - International Business Times",
@@ -1553,23 +1417,6 @@
    "kind": "makro",
    "first_seen": 1798519271,
    "id": "32116da53e561a9c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d534a29986fff85f": {
-   "title": "Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027 - Forex Factory",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeTFhczJSMzZ3SU00aDgtUWZHbnUzRTJpeXE4QVBIaHFKUTlHLXN0eVF5UUJxUExVT2hxb3E4UDFZNXA1eXIzbXJfQWdfMzh2Y3hZU0Q4TG1ueDBQdWFwbk1sNTdrU2dLX0RvT0ZhUWJMR3FHSTFKMXpMcUI0X3duYk1ZUm91QdIBiwFBVV95cUxPUi1PaDdJc1dWcXVuTWZ4Sm4yZFpUdDFMYnNZOFdZQ3I3SkltejZKN2V2cHFjYy14YU13TGg3WWticUxjaDdvY2YxblYxZ21tbnN1dzNLSzVOaTh1cXRnVHhpc0psb2pVWGhBSnl5YmR5aXZ3VVdVSW1hYzVGMDRIMWJrb0ZfcURzR3U4?oc=5",
-   "summary": "Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027 Forex Factory",
-   "published": 1798505700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798519271,
-   "id": "d534a29986fff85f",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -3266,25 +3113,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "4f8db15bffeea997": {
-   "title": "XRP Ledger XRP - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CaGZuTmdOdzVsa1NabHl5aTdDNmtiemRoU3JqU2ZtTkpqQk85WjVGd0hKTEtZQ0FTaVdEeEdoRWxsNjVrWENzMG04RGV6bGx2V3FnUGUwUG9zZUI4MVZSN1VmdVplRmZU?oc=5",
-   "summary": "XRP Ledger XRP Blockworks",
-   "published": 1798505579,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798530070,
-   "id": "4f8db15bffeea997",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "54d65e5c9954bf03": {
    "title": "Ethereum’s biggest corporate buyer has stopped buying: how bad could it get? - Invezz",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbFhmWVRBZTgtc0RYVjNVcUNZZkdNeVhnRFVZZmVmVG5rTjdsRkw4cjhhN2NOSXQ4Wnd0YjJSOVdtR0lTOW1xQmc5QjF6TlRDcllGODFnbjVTTUh1QU1RcVNnaENOa083bmJFN1UyU0txN1NPN3hwQmRmQndlTnV3MUJyaGR6T0dWOVkweTY3WG43MEZBb2hPbDNNNUFtWjZ4bFJlS0RacnZfRU45emhCZVFn?oc=5",
@@ -3771,25 +3599,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "dbda4cc76241eea0": {
-   "title": "Ethereum ETH - Blockworks",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44Z2RmNF96RFRSQ3VxNk5SeTZLamZpZ295aDItV1ZMMHlkMWZvOWVkUkNHU1BLYkpFbm80SF9iR3ZfOVNFbG52RjQ3aTBpeTlTbXhkSVBNSktLdG1hcFR6cVVxNGg?oc=5",
-   "summary": "Ethereum ETH Blockworks",
-   "published": 1798505955,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798531872,
-   "id": "dbda4cc76241eea0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "f16414ab23277b7a": {
@@ -53775,7 +53584,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7a2d0b35c62b5641": {
    "title": "Canopy Price (CNPY/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -56483,6 +56292,120 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "963114b3e7deee10": {
+   "title": "Bitcoin’s Coldest On-Chain Readings May Be Telling Us Something About 2027 - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY2Npc3pzS05jQzZhMC1xaDE0WERtQ29zWTI4SUJQN09lbTJ0dE9MbHdCRXBLVmJVVGtiU21tb0RvS2xmbkRCaWJkSTlfaFBfT3puRWpvaTAxRm1seXRLNkpMNlY2M0JhLXlfT3NyamE4Y0I5UTF5bFRhNno4NU5NZVNXcW16TENIYWhiOVQwSjRDZmJmcm5jLUNweTVnZWVWOEdkbVkySTJGRXBNNmJ3VGdLa3JkOWVKQVJBQ3FTWDFscDV5cjdmbHktc1pVRFplQ2toWjU3bEI?oc=5",
+   "summary": "Bitcoin’s Coldest On-Chain Readings May Be Telling Us Something About 2027 CryptoQuant",
+   "published": 1798674075,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798678905,
+   "id": "963114b3e7deee10",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b3a5c6a6e460482": {
+   "title": "Solana (SOL) Price Today | Quotes & News - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOMnFSVl9xSjhjOWktTWhnYXNRcnRFYjA4SFRKc2g1aFRyaWlCQ250UTA3aVAzNldRLVltOXFxVmMzdFNZc21jZEVsbjZoSjFRazc5bld1X0tJTG9GSk43LXFqbkNxUEY1QjdsNEtScDBvc2diX2FoM3NRZzdoT2otQ3BOdWdicHhZVVZQT1N6ZzJ4bGtabnA1aWlrYURTclJiVHR2WDdPcENaRld3eWtqbURsdjFZYTd0aVdzUWlYajlJclNLYVMwbjBZcnc3Yk1oR1U5WjFIYnhYbmZ3T1REY05DanJaOXQtekNnSGtBZHNueFZQdW9WNFNJMG1rN2VibjlHMVNzV2xLZWo3UE9rNUZPZ3hZdVZFcDZ1VE1MMzBqSUU3N2RDQTNSYWhaNFlETnhSVkhtb0JFV3ZuOU4tMnFxa0J5Q0xxWlh1dHZB?oc=5",
+   "summary": "Solana (SOL) Price Today | Quotes & News Moomoo",
+   "published": 1798655108,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798678905,
+   "id": "6b3a5c6a6e460482",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a917435b0c0de139": {
+   "title": "What Would 10,000 XRP Be Worth in 2030 Under Different Scenarios? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSFNNUXhPeVdDM2VfTF9SZkpCTDJ1ZUtlX1JzcFpnbWhDU0NNckU4dkNITGptdXF5bXVxMjdnOWVmNUpxU2JqeWhmbFNmZUVFLTBHWUxaLWtGUnlHR2hOdkR6bGI1ZS1wdkxGTlVsRFpvcUhOd0loMVgwT2dRWXNsVmlfdkJfNDkxQWFzWmZJVHkzbmFmNDAzLVEwSFp2RHFEZExwRw?oc=5",
+   "summary": "What Would 10,000 XRP Be Worth in 2030 Under Different Scenarios? CryptoRank",
+   "published": 1798673642,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798678905,
+   "id": "a917435b0c0de139",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "db0b2e3542c9d1bc": {
+   "title": "Chainlink Rises 5.77% Over Four Hours to $7.81 on Binance - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pNmxiTXZsVE9CS0pTaUVJY2FLSHNLUHFQcl9WZVlCOHN2c0hUZmh3VkdLVDNqZEI1YVhpaENpTmpLaFBIVzAxRGxsVW4yajFPLU13c3dpZzNqUQ?oc=5",
+   "summary": "Chainlink Rises 5.77% Over Four Hours to $7.81 on Binance TOKENPOST",
+   "published": 1798678320,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798678905,
+   "id": "db0b2e3542c9d1bc",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c9f35570bc47706d": {
+   "title": "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases - U.S. News & World Report",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcWt1cVZha0JFNHpZd1RRQzlNRFBjX2xobTEyajVYNV9vRW8wQkEzeThDaDl4M0lMaVlpYmNVTVBfTkptOEhZVTNFRTA1X0dibkJyaGkwMVpuOUJYWXI1djJRQlctYWZkaHIyaXJIdThTWnB2MFJadnlfNlhsUmVIYUpka1kxS1dOUWlEV1Q4TDVIXzdHbjViMW9ndmRDSWNvb2VWand2QzB1UGFOTVNmZkRPT0UwTVNkMnFnRE9pUHpMWmEySHQyNzFOenJneWg5QXI2RXNzbEo3ZmZLT0FzTFh5enIxa2QxX1Mw?oc=5",
+   "summary": "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases U.S. News & World Report",
+   "published": 1798663500,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798678905,
+   "id": "c9f35570bc47706d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9a43afba6ba4b5fe": {
+   "title": "Euro steadies near 1.0600 as Fed Minutes boost rate hike expectations - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWIwc2pXNGFqVnBjUlBFRjVSRm1KY0xrZWNwZmRsQ2lvNHVjMk1hZUxnQVhIY2x6MmJqMnhNWDdyRW14WFFlQzJqQV9VMnA1eDh2QXczYVhSdEFVNUlXV1dRXzZJREtsRzY5ZFM5NXF0VFFQSjMtOTlvbDhIckxQeEg1YVFjWWplUENKN2tUSms5TzVmRklVcVJPamlfZE8yaVowcnFneFN6VXkwWnRrOA?oc=5",
+   "summary": "Euro steadies near 1.0600 as Fed Minutes boost rate hike expectations FXStreet",
+   "published": 1798677761,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798678905,
+   "id": "9a43afba6ba4b5fe",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
