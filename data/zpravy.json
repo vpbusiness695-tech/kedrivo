@@ -1,22 +1,5 @@
 {
  "articles": {
-  "16f5c6b32254dd7c": {
-   "title": "What Consumers Should Know About Paying With Cryptocurrency - DelmarvaNow.com",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUktqSEFnZGhRQ3hRT2kzX2tBc1NUNUQ1Y3JBYUh2U1RKdmVGYjlWcWN3cm5TeXpKSFRRRDJjZkdqWERuUkFCMlhWamFDTE9WaTV2MGZfajMzSXV6UlRrVUZCYThCLUlJMzhSaERWbFN4RFNyV2VLaGRKMV8tTExRRURnLVFEUnlzWmNESWpRUlN6WFNsUC13TUJHc3ZDWDB2MnhSTFdYdU8tVmYxdmFESF9jb0R3NmsySzgwWF8xM1ZWdl9BN0Z1aEdCY1MxU3otazRLZkNReUNqbmdsUmc?oc=5",
-   "summary": "What Consumers Should Know About Paying With Cryptocurrency DelmarvaNow.com",
-   "published": 1798517700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798518696,
-   "id": "16f5c6b32254dd7c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1b69910fe548ef22": {
    "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
    "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
@@ -280,25 +263,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7539225c43347211": {
-   "title": "Solana (SOL) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOTk1KYjdqc3RCX1Nja1ZrWmZnOTRrdEpRR042NnFSbEhYb1VuT0hIWUVaMjZweFlKYUdGdmhCQW83ZW5kZU9LM290SndYeDFWaW5JTlZBNUlkOTItQlhJSmRNVGhVc0hqSFloNlpYUjhJbVJaN1JIYV84ZC1SSzB1eVNoNVQ0QjM2aUN0d3JldDIxRkVEbnZSWkhEZTR1WnFNMm1UQXBaYWc1Uk55eHRUVVlKNXFrbFVjdmlBc2J4OU9ZeGVrVzhkUHg2VTFHTnB3cVY5ZWJKNHp3N1NlcTdIX1F3TEhVMTRIdUEtRy1zRlU3Q2Jlb2hTZ0ZPdzEzZU1fejdoYlFhTTdjNlkySkpZOWRuMU85bGhJY1JKTlFn?oc=5",
-   "summary": "Solana (SOL) Price Today | Quotes & News Moomoo",
-   "published": 1798517525,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798522300,
-   "id": "7539225c43347211",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d1ab661769e623dc": {
    "title": "Bitcoin Climbs to $49,176 as Crypto Market Value Slips - TOKENPOST",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hN2dhME8yWGRxdEhNTnl5VWZMRWlkZUJzWWpOVVEzR2hiWFY0dXlEWW4yMlJiODRlbGNVb29kNkVTQjB6OFFjYmVnRm5uVU0zNGx6QWphX3ZGUQ?oc=5",
@@ -374,25 +338,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "60d5c948fc07b9d5": {
-   "title": "Litecoin price on 28 Dec at 4:30 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqQlJuWk9KU2xwRUJXUGNWc1ZqT2J2Q3RIRUdhS216d3d0VGtLZE5OaTlvbFk3OXR6RUFabWNyN01wdjNKcFUxRU15Vm1Za0NRWlNiUWlWd3REYjVvVXF3QV9tREg4ZDZfcVZsQTVBWjd1ZzZOLVE?oc=5",
-   "summary": "Litecoin price on 28 Dec at 4:30 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798517533,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798523462,
-   "id": "60d5c948fc07b9d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 31
   },
   "3045612b7684f473": {
    "title": "Azerbaijan Crypto Law Bans Bitcoin (BTC) Payments After Final Vote - Cryptonews.net",
@@ -53224,7 +53169,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d1f0d67798b16852": {
    "title": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert - TradingView",
@@ -55942,7 +55887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "877b97dfda103f19": {
    "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin - Cryptonews.net",
@@ -56053,7 +55998,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b3a980753ddde317": {
    "title": "Why These 2 Altcoins Beat Bitcoin in 2026 - BeInCrypto",
@@ -56772,7 +56717,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4676a93f9b6b98ba": {
    "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - bfsi.economictimes.indiatimes.com",
@@ -56792,6 +56737,95 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "94f14c82492149cb": {
+   "title": "Bitcoin Just Recovered Above $50,000. Here’s Why - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1aldRMlAxOVlnNld1SldzdTBIX0duMnlLODlBWXMwelU2LVI4T2ZiVUlMdUZpUFBJSjRkLXRuTTJ5MXkydGtFX3FvbE9ZSG5CZGJncXZMSDFxTExWS3BmYWdiQ0Z6eXJndVkweE9hdFZNdw?oc=5",
+   "summary": "Bitcoin Just Recovered Above $50,000. Here’s Why BeInCrypto",
+   "published": 1798650068,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798690870,
+   "id": "94f14c82492149cb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a033984f1bce9586": {
+   "title": "Convert 0.001 AVAX (Avalanche) to CHF (Swiss Franc) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zMExaNVNlRlN3M0dnZ2trRXBtWmc2OVlDaDNuQnhJa2w5cWJTWk90Y0JzeUZvSzBCOUw0alVGMUsxRVdaWXdxdzFzTWJSMlpIRFdmQ2hheWlkejNLLUR2Yw?oc=5",
+   "summary": "Convert 0.001 AVAX (Avalanche) to CHF (Swiss Franc) Bybit",
+   "published": 1798663260,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798690870,
+   "id": "a033984f1bce9586",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ea5e8cea4bee0e16": {
+   "title": "Zcash (ZEC) Whales Make $23 Million in Fresh Withdrawals - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wTkN1V1QtMHhaR2E3di1iTzVsMHlHRFJVeS1lLXU1bVhaQ1dHNk5XY1FZSE9vaHo4OTFucm1TRWtrQ1hsVnc4eEtUTmhna25WcjJYMW1NbTFzMmNDaWxjRnc5cEJvak8wWUI0NzI5bDZNSVhWOUNSTA?oc=5",
+   "summary": "Zcash (ZEC) Whales Make $23 Million in Fresh Withdrawals Kriptofoni",
+   "published": 1798690040,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798690870,
+   "id": "ea5e8cea4bee0e16",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9516af4cd7eb672f": {
+   "title": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjkyb28tTkk2anQ5V05HX2RDUDBGeFM4ekoyeExoM3V4aUFIYm5GYVF3blpiMDhGbVo3UWRmZ2JDeXRsZExmMTB6UkVtWmgwOGlVR21rTnd4OVN5OHluX2hMdnNPSVNEMjJrTjFtWktITW50VnFPdG0yZGpHdHdPNnhUZ1B6bU42cURjU2g1alAxMk55NUZyRWJUZUtzWlZLX3c?oc=5",
+   "summary": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders Yahoo Finance",
+   "published": 1798672405,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798690870,
+   "id": "9516af4cd7eb672f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c73f9e635bfc8325": {
+   "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeEFXYVJIejhYaGNvQlVObEQ4bFN3X3UtSUxESDR1eXBHeDZiT2pnM2x0dVpBOW5wano1MzJMbWJvR3NVeURVYzY3dUh0dDdjOERBTm9kWDVDR0h6Z1lyelNScTF0U1doOEJvLXZUWWt1M3VWbUJvYUdudHFET0QwaXg2Y1k1dWFXTlQ4blBiX1hxQkQ4emlpOUZsT25SZDVrZmw3S3VtLXZfWmxMbjdEdlVHbDREZ3ZvYmNFd1BoTUtqWXNY?oc=5",
+   "summary": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch. The Motley Fool",
+   "published": 1798671661,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798690870,
+   "id": "c73f9e635bfc8325",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
