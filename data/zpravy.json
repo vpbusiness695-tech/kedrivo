@@ -1,144 +1,5 @@
 {
  "articles": {
-  "ab102769fc65103d": {
-   "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
-   "link": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
-   "summary": "Bitcoin Magazine North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns South Korea’s intelligence agency said North Korea took 9.3 trillion won from overseas crypto firms, including Binance, to evade international sanctions. This post North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns first appeared on Bitcoin Magazine an",
-   "published": 1798549254,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1798549309,
-   "id": "ab102769fc65103d",
-   "score": -0.291,
-   "words": [
-    "record",
-    "sanctions",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8a19a079d9c2cb2d": {
-   "title": "Winklevoss Fund Buys Gemini Shares From Nasdaq for $1.48M",
-   "link": "https://thedefiant.io/converge/cefi/winklevoss-fund-buys-gemini-shares-from-nasdaq-for-1-48m",
-   "summary": "The privately negotiated purchase added to a stake that already gave Gemini’s co-founders voting control.",
-   "published": 1798549303,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798549309,
-   "id": "8a19a079d9c2cb2d",
-   "score": 0.462,
-   "words": [
-    "buys",
-    "purchase"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8335a5c3ed2853eb": {
-   "title": "Save Pauses Deposits and Borrowing After Reported Exploit",
-   "link": "https://thedefiant.io/news/hacks/save-pauses-deposits-and-borrowing-after-reported-exploit",
-   "summary": "The Solana lender put the loss at about $10,000 across three pools and said withdrawals and loan repayments remain open.",
-   "published": 1798549215,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798549309,
-   "id": "8335a5c3ed2853eb",
-   "score": -0.885,
-   "words": [
-    "exploit",
-    "loss"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "9bd2be13abdb45a9": {
-   "title": "BTC news: Kazakhstan starts adding locally mined bitcoin to state crypto reserve - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRqU08zckhzTDVqQnp0WWRYbUJ5RkpPZFh4VnNUOXIwRnBwZlBjdXkzUHNfLTQzLVJCbkhiTTNfOGVzS3ZYT19XSjVQSjBCUlU0M2NNQ2JLQVdDbzFfRlBJOS1seDkxYXhkQUc5THR5bzNFT1hwQlJwc0pQYVVmVkJ2SVdEdWQ5d1ZsaU5zc1N6OWxqV1pGWlJCQ2N5ME1pOTNXWmd4S2txVklvbU5XOGhEbXE?oc=5",
-   "summary": "BTC news: Kazakhstan starts adding locally mined bitcoin to state crypto reserve CoinDesk",
-   "published": 1798549132,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798549309,
-   "id": "9bd2be13abdb45a9",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f335e32ebac86f8f": {
-   "title": "Artemis Crypto Shutdown: Token Terminal Takes Over Services - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NjdBeXR3ZGJYLVVtZVVBcUJSVmg1REMxZFU2SklmRzZreG1iNUNvTDg1OG1fcEMwODlERGxuRFYxcmxTNjNhaHJnaVpET1l3X0xxNFprejlJOVQwdHV1dWstYk9POGp5UHJQbV9IVFBVeGxRTHNj?oc=5",
-   "summary": "Artemis Crypto Shutdown: Token Terminal Takes Over Services CoinGabbar",
-   "published": 1798548849,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798549309,
-   "id": "f335e32ebac86f8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c9fb29e4c24c645": {
-   "title": "Cardano price Today at 8:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzcUVLYkxlQWROUkZhelRoYll4WXJ4VzlSanJ0WkxQRnhZdEhueWczS2xwaWdORnBWdVdYRm54by14LWNHRGlYbC01N252MENrRU8yMDRYdXhEUnpLR29ucGh0ZFRjRUdyM01XRVNoRWlFYmtI?oc=5",
-   "summary": "Cardano price Today at 8:00 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798548956,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798549309,
-   "id": "8c9fb29e4c24c645",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 43
-  },
-  "7f5f608cbcee4ab7": {
-   "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-   "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
-   "published": 1798548706,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798549870,
-   "id": "7f5f608cbcee4ab7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "088380e53841d3a5": {
    "title": "AI21 Targets Reward Hacks Before Reinforcement Learning",
    "link": "https://thedefiant.io/frontier/ai/ai21-targets-reward-hacks-before-reinforcement-learning",
@@ -192,27 +53,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9f0025bba309f595": {
-   "title": "Bitcoin Can Be 'Off to the Races' in 2027 Without Fed Rate Cuts, Analyst Says - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeFVWSkFrakJKb0h3Q2xwV3pIZkpvOXZSeklCMDFMRDZvY05DU3pibHp3YmRIRVJsLTBtT0JjbGxGZTRjeG9oTHJrRjN5Nl9xZzBIOFg4WmNFcTlNNGZMYXBWQTVMcFdoYWdVbm1zZjZLbnZvbzJucUJjM244dkVxTVpmal90azZkV09kVkx3aUFtOHNySk5oQTdIdW44eUFYcFVURDRVMVdoZXpuWVU4QW0zWWV3czlXTy1BcV9uTHBJNXk0UWI0YlZmWkl1S3pYNUE?oc=5",
-   "summary": "Bitcoin Can Be 'Off to the Races' in 2027 Without Fed Rate Cuts, Analyst Says Benzinga",
-   "published": 1798549259,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798549870,
-   "id": "9f0025bba309f595",
-   "score": -0.686,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "86963d2bcd572d97": {
    "title": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings - ethereum.org",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zcHo3TkpVQWR0VjJCdHBHZ0U2LXRDZ1BQQUpNOUJiVTh6Y1ZHY2wzRkRYRGNpZnZDZzVBblg0YUx0TFZmU3VSSmsxUkdWY2VFemtJMVNsc3VNQzI1ZUI2eWdaSFo?oc=5",
@@ -256,40 +96,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "c7b5a548d7345199": {
-   "title": "India not ready for comprehensive crypto regulation: Parliamentary panel - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdXU4YVhtUzFaMzJMbDNSQVFPeDd0NEI0c19aaGg3ZmFWWVU3XzVoMkRjbktubFF4MkdVWkhzUXBoc3hXOUhxQ2ZzMkFyczRybzZPSTlUUGY0VFF3TGFpZW5xQk5ER3gwTGJiak5rM3ZXWHZQbWhEd1BVYzNnT1JQTGt4NFh3Ymg5OWcxdkFlVDBSRE1IUERoRDBWYmlGTWtTZEtpYVVzMHhQY2ViVmdNWTBOSjBKeGVGVU9UUTJxQ1lGU0J5Y2FIb0RUQzZVTmRORnhIT1V2bDJDN05nMmVkWXFn0gHnAUFVX3lxTE85OG9PQjZrRVRITmtSOWpNM2VkNVBOWVMzSThid1hBSGV3N2JWMXJBNEtCMVZ3am1MTmhCanNld1FmazdwTFYxYTFiRUlBUUtvZFFNQlRwX0t4emtwZDdGbUk4TVRqVUUzRkp6TGVpa1U1TUdYZUtqZExRTDBqM3ZucE9QMXdLMHl2TlBwNlVGRzBJeDI3QXIxM3BBSGhuNlBBLVI5SUtGNjRBZ1hrVFRVWWU4c3hRUzl4X1loWmNNRUxDTUZ5NGlLejhFMVJzRkVTYUVEUGkwRzdQNS1Cd3dYaUdhODkzZw?oc=5",
-   "summary": "India not ready for comprehensive crypto regulation: Parliamentary panel Business Standard",
-   "published": 1798548985,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798549870,
-   "id": "c7b5a548d7345199",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "2a96faed155422b8": {
-   "title": "South Korea plans financial-sector blockchain trials, excluding stablecoin services - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TdGYwY0lXWG10cDl2d3FSN1VnOU9ZWnRod0Q0bkpLLTZZTF9mUEhlUkhPbjRWdjU4RnppSUFPRFVDLXJzd0RGRDVtbDhiY19sbWNzQzRHV2tFa3RQU0g2am14V1JUaUE?oc=5",
-   "summary": "South Korea plans financial-sector blockchain trials, excluding stablecoin services The Cryptonomist",
-   "published": 1798549220,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798549870,
-   "id": "2a96faed155422b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d1d7f0ab1a338ded": {
    "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
    "link": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
@@ -327,25 +133,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "38d3e2a7dae6e914": {
-   "title": "Bitcoin dominance looks like Dec 2024. Altcoins are much weaker for CRYPTOCAP:BTC.D by AsItPrints - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1htSWpXMDh0dU1fV0NxNE5YVnd3aGUwcFpWSjNWcG5ZUnk5cHlJQm1PNGJRNGlfTFJXWWhBMW5Od2xhMHlGS2kyeUtWeWpNMXdmc09ySy1VUHlGaXZUTGIyVlluN0wxYjNWZmwwaklOcm5NZ042cWNIZWNMTkNkS3UxTHdsclktT2lqR2xpVVdLZTFsTklSdWFYT0JvRGppMEVxMnZxQ2lRN0p3QmlIVXl3?oc=5",
-   "summary": "Bitcoin dominance looks like Dec 2024. Altcoins are much weaker for CRYPTOCAP:BTC.D by AsItPrints TradingView",
-   "published": 1798549187,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798550430,
-   "id": "38d3e2a7dae6e914",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -558,23 +345,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "93dceeea218be8c6": {
-   "title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYlpKNEdMVFY5bkpNVDhDZFM0S09SdHVzcGt0RUNwYTZjMUhVbjkxRnBHUkRPOFc4Skl5c2JKMWRqdjcxQUR4dWVRTEl2OV90YXlBU3oxTjN1dVZ0MUhKY2w4OGVwRTZDQkdTMVJia0dWTHdaUHVXT2VCdHVxeEJNbG5RLWEtZGVCWHd4VXVSM3RMeW1VLVJLYllUS08wSVZoMW5uelhLSEtOaU9wVm5vWTNtVGVOd1dDV3NSQ2VFVGU4UU9aSnBSMy1vTnREWXFpRjFYbjN6TmNzQUJZ?oc=5",
-   "summary": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. The Globe and Mail",
-   "published": 1798548758,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798551675,
-   "id": "93dceeea218be8c6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -913,27 +683,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cb5c75738a9c20ea": {
-   "title": "North Korea Stole Record $6.96 Billion In Crypto, Seoul Says - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1la0FtVVdpNzlqRzFJRExDdU16ZEtSd2ZYS2dnWjhlczRUUkF2RjlXRnRfcE1qaHJsLUJoX25yNEFlWHROMl9UZktPRGY2TThEWTg2WXlCUFB3dTQzUXpWdmR0Mm1Ld1pBVG1icWxwS3Zjem1UYm9aUVBFWE8?oc=5",
-   "summary": "North Korea Stole Record $6.96 Billion In Crypto, Seoul Says Bitcoin Magazine",
-   "published": 1798549254,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798552898,
-   "id": "cb5c75738a9c20ea",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "7c5e413cf5125a3e": {
    "title": "AI agents lead crypto sectors with 21% weekly gain as real-world assets rise 0.4% - TOKENPOST",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaN0N3MlBDcHdnSjRzV0p4QXEzRWNMUTZvTTJ4MGZYMllGd0pCSlhIRm95djM1YUFCRVNvdGZqOUJ6MW9abGxISmdLYjY4Z0ZvelV5Rk5QQVNhZw?oc=5",
@@ -1012,27 +761,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
-  },
-  "e58cd8efc879dd08": {
-   "title": "Bitcoin Can Be 'Off to the Races' in 2027 Without Fed Rate Cuts, Analyst Says - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdkJDTk5fRWwtaHRCQjFPX01pd1BJOWVYSHdIWmQzdy1fbndNSHQwQU55R2ZVMmFjRHhsT0tNaG5pV2FvMkVRVkN1bzB5NUpVYVAtcm53TzN3SHdST2pyS0lldEdGb2ZHenVNUml4VkFCUjZybHZRLXJObE1tc1lRMTlwd1Z1U2htaU9LNEYyQkdwU01rTklqbFpJdzdwcExKMkFRWjhOYXp2VDU0NllnczY4dVltY0hBTU56MTlxekZJQUxLSUptV3BidEVNZw?oc=5",
-   "summary": "Bitcoin Can Be 'Off to the Races' in 2027 Without Fed Rate Cuts, Analyst Says TradingView",
-   "published": 1798549259,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798553497,
-   "id": "e58cd8efc879dd08",
-   "score": -0.686,
-   "words": [
-    "rate cuts"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
    "cluster_size": 2
   },
   "5566296655c810bf": {
@@ -1527,23 +1255,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7bffcbe2ddde221c": {
-   "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYjVCQlVEWjN2ME9GY2dEalppRlpUb1QzWVVXaTc4MWhCTzZzZHRabDg4X0RCZVJFX01ILUJ6VlNLVXNLTEhxZWgzWm9udExCUGxGNnhkcWRKYWp1RVItb1h3LURjanphV1NDQmE5X0N1UXFRTmFTM0plN1pnSUdWNkFPQVdfbHlYRTZpR1hZZ3N3aS1mMnFvVjV6dFRHTDRyMF9UMHlLRTVBRy1HX2JSeUNva1R3aXNxNHd6Z1lUTUt4Zm9FZDdxdkVtZ2RibGl3?oc=5",
-   "summary": "South Korea’s FTC backs plan to let crypto exchanges hire market makers TradingView",
-   "published": 1798548706,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798554073,
-   "id": "7bffcbe2ddde221c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "0c02f40ba01e8262": {
    "title": "23-Hour Stock Trading Was Meant to Change the Game. What’s Really Happened. - Barron's",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLVNIQlUxdXp0NkNLX3pfc3BjbXdyWTRSbURueDNzUDdZWnlRaktoUzdsSzRpVzBmbFhCak94anpXZ1pKQXE2YVg0NEtiVklKT0hFYm92WXJDNDduZUlHNlZ2Zlp2ZTNoanVsRkxnTklxWkk4ZU5OVk1pUUc0eWxVMHo4RlhDeUU?oc=5",
@@ -1648,27 +1359,6 @@
    "score": -0.075,
    "words": [
     "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f46ba12eed4e5de9": {
-   "title": "Bill Miller says Bitcoin's recent decline is not 'entirely rational' - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb1J1RThIbVEtUWZ6Q245aF9BZWZpVHZIYjNua1BWMkJkU3dBSTJySDlZNEtwUDZjNFBhWFAyNlFKektzYk80b0FCektQcWh5QWpzRXBwM2FSY0l0SVNHRVIyb1NRS1BDSzE2VnhkQVRQdjg5ZUw1NDkyM3pFNkFNaEJfSXM3OC1sRHlFanVILUliS01sdDR6S3R1Q290UENoREk0dzR1eW9pWEYtakY1NlpwZmdJQ09WVjhFOEZHRGU?oc=5",
-   "summary": "Bill Miller says Bitcoin's recent decline is not 'entirely rational' TradingView",
-   "published": 1798548897,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798554687,
-   "id": "f46ba12eed4e5de9",
-   "score": -0.482,
-   "words": [
-    "decline"
    ],
    "coins": [
     "BTC"
@@ -2984,23 +2674,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "98030122d3c9b1b5": {
-   "title": "Breakfast News: Nvidia’s Road Ahead - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPekpydHk1LUN6ZU5KalQxVlV0clBUR2ZCT2JqNmpSME1KOFZpQ2lyaW5VSnI5ektkLWFXal9kYVdJUHJaZTlvOHdROEFIbHU4YVVpd1o4UWxUM1NNb29XaG9sRmtUSVVWZmVTMFhoWjB1MTVNZ1NmQlJPX0dGWENmZDlBX0F3OWQ5bGRuajZ2enU2b3pKbWNVd1BlZVE0NHVKSU5MU21GUm5BdTNQZXN6X0hWNVdYOS03MlE?oc=5",
-   "summary": "Breakfast News: Nvidia’s Road Ahead The Globe and Mail",
-   "published": 1798549238,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798558287,
-   "id": "98030122d3c9b1b5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "fabaa16303e9efe4": {
    "title": "Nvidia Stock Is 40.7% Below Its High at 15 Years of Profit - FourWeekMBA - Howl.Link",
@@ -5424,23 +5097,6 @@
    "coins": [
     "BNB"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "596b4b892d281b00": {
-   "title": "India Finance Ministry Says No Separate Crypto Rules Planned, Existing Tax Regime to Stay - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fNHJ1TWtPVjAyNWJwaGFpemk4YkFkanQyTEo2TElPd1NSMjh6TnJuZTR4SUZiWUhTTDZFSDRHMlBVaGl3UXVZcDdTSDNwZG9EWkpzNA?oc=5",
-   "summary": "India Finance Ministry Says No Separate Crypto Rules Planned, Existing Tax Regime to Stay bloomingbit",
-   "published": 1798549240,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798564871,
-   "id": "596b4b892d281b00",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -23136,25 +22792,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0fb9edd016df1e43": {
-   "title": "Ripple National Trust Bank Listed as Active by US Banking Regulator - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12YUh6SlVTeGJUYVFzbk02QUp0b3Zpc2R4bEdIRndqTnpkMXRSRVR5akdMaEszWEVjLW9GZUsyRUVVMEFHMWFzTkRyaGJxSkl5SFlzeDNPMW9pdw?oc=5",
-   "summary": "Ripple National Trust Bank Listed as Active by US Banking Regulator Cryptonews.net",
-   "published": 1798548903,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798627869,
-   "id": "0fb9edd016df1e43",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8ae4beed5711ede2": {
    "title": "Crypto Today: Bitcoin, Ethereum, Ripple – Relief rebound fuels bullish hope - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSjQwSE1nVDJSdERaUkg4eXlVdTNtVEctTjdiZDNPcUo1RHU1QXNTS3lnNWZ0dW55eTZNR3QxZWFieDhXal9DSXQ2TWtTUmxBUGlvNlhmQmtFYWZ4NFF5NTNhTmNsQm4wTmhFYS05d2tudmlzOFhJRHpjRERmQmt1NlRTbEpXTU5CYnBMaWtoR210TVQtaktFZDRZV09kdTM2M2NsMDJVWm53cFBBRHQ4UU40RWxtN292S3QyV1pKcVhKNnZPWUdQSHo3REVGVHJQNXc?oc=5",
@@ -26436,7 +26073,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b6f73345fbc7acb1": {
    "title": "Coinbase Says Attacker Exploited Solana Deposit Flaw in $87.5 Million Loss: how 9 outlets framed it - NewsCord",
@@ -35000,7 +34637,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7992357fe121ded1": {
    "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
@@ -40004,7 +39641,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "75695f4c120814f0": {
    "title": "Form 8K 21SHARES DOGECOIN ETF For: 29 December By Investing.com - Investing.com India",
@@ -41209,7 +40846,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0c95feb15b6a5761": {
    "title": "XRP price at Dec 30, 2026 at 6pm EST Prediction Market - Robinhood",
@@ -44158,7 +43795,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d9460b9ed80b8dc5": {
    "title": "3 Cryptocurrencies That Could Double Without Returning to Their 2025 Highs - 24/7 Wall St.",
@@ -44536,7 +44173,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "f333343bb45e6fed": {
    "title": "Cardano price on Thu at 12:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -45520,7 +45157,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 2
   },
   "433066153930fc18": {
    "title": "Binance Will Support JPM, MRVL and ORCL Cash Dividend Distribution via bStocks - Binance",
@@ -47599,7 +47236,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0e6822b87f093b6d": {
    "title": "LINK Posts a +7.02% Move With Turnover at 0.80x Median in CMC Data - CoinMarketCap",
@@ -47869,7 +47506,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "3289946673af1ecd": {
    "title": "frong Price Today | Live FRONG Price, Chart & Market Data - Binance",
@@ -47886,7 +47523,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "06b6a90bee5b8fab": {
    "title": "Dogecoin price on 30 Dec at 1:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -48099,7 +47736,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "fd2d6a4b1d408390": {
    "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -49355,7 +48992,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "490bc19bcad9d100": {
    "title": "Chainlink (LINK) Price Prediction: $7.75 price tests $7.67 pivot as ETF inflows cool and futures positioning stays mixed - blockchain.news",
@@ -52126,7 +51763,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "8eee7085edb034db": {
    "title": "Cardano’s Leios Load Test Processes Data at 30 Times Mainnet Rate - TOKENPOST",
@@ -54439,7 +54076,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2e2023b416ec33ac": {
    "title": "Ukraine Investigates $7.46M in Crypto Donations Sent to Ex-Minister’s Binance Account - Coin Edition",
@@ -54621,7 +54258,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "adeec74cb8a4af50": {
    "title": "FIGHT price today, FIGHT to USD live price, marketcap and chart - CoinMarketCap",
@@ -55948,7 +55585,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2708d654d2fbfaac": {
    "title": "Ripple Joins BNY Mellon and Rockefeller on Federal Trust Bank List - TradingView",
@@ -56086,6 +55723,156 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b047ac34c8f24f6": {
+   "title": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000 - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUwtZnZmQ00zNXNHOGdGV2czNGRfSzlLaTJFQVZwTDlnMFFSbHNMNnliS2xMeFphTXp5aUxaM2FCRnptSEZHLWJCOFRfZVZjdVlBYjZYUm1aNnl2SU8yWXRDUDRsV21zdVBqdlk2TkRiZ2RkWGx4OTlyS3JvREloVUdhNVV2NGxzZGQ5VmVYck93ZHpOQVBRbExnNmtmQU91RHFoQnh2NA?oc=5",
+   "summary": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000 CryptoSlate",
+   "published": 1798721119,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798722111,
+   "id": "6b047ac34c8f24f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "24f823cb84b1d822": {
+   "title": "Solana DEX Volume Falls 76% From January Pace - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEemFkdlRWVVkzQi1GTzhaZERoU0RKb1RwcFdJLUZQYlJ1TWQyX0UwcHFGZ0NiaE9oSUQ0S1pQUXh0SmpiUFNkUDRLaFlQczM3RXBoT2UwQQ?oc=5",
+   "summary": "Solana DEX Volume Falls 76% From January Pace Cryptonews.net",
+   "published": 1798661348,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798722111,
+   "id": "24f823cb84b1d822",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "36ba34e2f7437355": {
+   "title": "Will Flop Labs Validator Upgrade Make Testnet Blocks 63% Faster? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGx0ZFUxejF2R1BBeHJCWUV5clV1R3JaQjY5RVNBbEktZ3BHYVg5b3JWNUdwaDRrekMwMFdQa01pUDJUQzZDSnRqRWJUYjR0enVQRmt0VnJCa1pXQXI2V0M4TUNvV0dmcng5RHdPbFZXSU9MbHR2NEZTS3oxenA5c3luOA?oc=5",
+   "summary": "Will Flop Labs Validator Upgrade Make Testnet Blocks 63% Faster? CoinGabbar",
+   "published": 1798714500,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798722111,
+   "id": "36ba34e2f7437355",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ea2d9a532d69fb5c": {
+   "title": "Remittix PayFi Launch: What Is Actually Live Before the Presale Ends? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObjFJOFk2NFhhSmo2WW9uejhFbUZvTEM0bWtldm1TTVYyWFM1ZTAxMS1JQWZFZk1iZmc3cHZQejNCcXpzUDhLQ2Qwd0lmS25kcFpBb0dqNU4zVmFiZDFjdzBwLVUyVkJGRXZyQXd5dnFlYzV2eFdILUpHT3hnMDN4Yk5Gc3l3dmtjRTVyaw?oc=5",
+   "summary": "Remittix PayFi Launch: What Is Actually Live Before the Presale Ends? CoinGabbar",
+   "published": 1798714800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798722111,
+   "id": "ea2d9a532d69fb5c",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd9d5591203fadab": {
+   "title": "New York’s Stablecoin Regime Heads for Federal Review After State Adopts New Rules - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTU9CUjdwLXpCbjBPeVVudHU3VVI2Q1RkdF9iX1BBRlYxVEkxMjFpcEdGaWdodlRvMkV6eWdwSWVzWGZVbDlKSElOQmYxbVdKRUd0elZ1NzdaMVlpay1BcnVhdGdVZVJtVnFsa0pCdW9pTmpTeGxBVElLY3l0MHd2WlYtVV9yd2MyMGFXbUo4MjQ5VjB5VGFXU3lSMDltUVg0VFNXTFloWi1rdWZCRnRj?oc=5",
+   "summary": "New York’s Stablecoin Regime Heads for Federal Review After State Adopts New Rules unchainedcrypto.com",
+   "published": 1798714800,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798722111,
+   "id": "fd9d5591203fadab",
+   "score": 0.635,
+   "words": [
+    "adopts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76b0e3c810fa23cd": {
+   "title": "2 Stocks That Are Better Buys Than Nvidia Right Now - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY3BxTFV1WlU0bUpiVG1LaU1JOEdHdHdKMDBnY2tyUHVDbjJ6WDAtd3RxZWtHYWhKNDN1Nno5Ql94dEZxdUZBeXdTVlBxRVQzeERaaG4tWDVmcWtnb0FFanpxM21adzdvRWF5cllBQXlwUnNTazgyZHBVcFY4TWVDQS1LTUY1aTVlYnFtdi1LREpCNW1fN2pucEJB?oc=5",
+   "summary": "2 Stocks That Are Better Buys Than Nvidia Right Now The Motley Fool",
+   "published": 1798721521,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798722111,
+   "id": "76b0e3c810fa23cd",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "674423b3acbc55f9": {
+   "title": "Nvidia stock has more downside than upside in 2027: find out more - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQktMdVRJc01QQkJWaHlZRHMyYVplUlp4YzZ0YUlpSHlSLVVmeWpWbV94bndVV3V5Mmw2ekxCa2NpVHV3Q2VXMUNudDlULTJDNEdmbnA5UE9tanNfM0JxRU5ySFQ0UUQ4aEFNM2tIQl9zT253NDRyamp3TkRmaUV6SkJGdkFXS2FCamhyMzVDYi1pRF96Q050LTlhYmVaUjlGUi1BRDVR?oc=5",
+   "summary": "Nvidia stock has more downside than upside in 2027: find out more Invezz",
+   "published": 1798721941,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798722111,
+   "id": "674423b3acbc55f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0ec16bde67315cf": {
+   "title": "First Look: Futures Slip on Fed Rate-Hike Signals - GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTdRS3hELW1iTTl6eVhXMEdZRUx3T1hIM19XMGNlRy05bHBGN3NWeVdDVU5XRU5pRi1BdE03dUdmVTVLaEdkYnhYYThKRlhneUdmT1ozdzhQQUlBWExYYklGMGtZTTF5RlRBOTFmTlFJZzdCbU1jcTRZalVteGM2Vjdib2R0RGZpZU1CcVdobw?oc=5",
+   "summary": "First Look: Futures Slip on Fed Rate-Hike Signals GuruFocus",
+   "published": 1798721584,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798722111,
+   "id": "a0ec16bde67315cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
