@@ -1,43 +1,5 @@
 {
  "articles": {
-  "284387ef669d34c0": {
-   "title": "Winbond Reports Cyberattack on Its Information Systems",
-   "link": "https://thedefiant.io/frontier/technology/winbond-reports-cyberattack-on-its-information-systems",
-   "summary": "The Taiwanese memory chipmaker said the intrusion had not materially affected operations or finances. It was still investigating whether any data was exposed.",
-   "published": 1798512896,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798513304,
-   "id": "284387ef669d34c0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b45bbc0b1f0700f4": {
-   "title": "ETH2030 launches formally verified Ethereum execution client - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT2JrVkRFNnlWbTJPbzUyZ3ZDa2pVWHBwSmhZS2ZWeVRxcnhVQXlzV3MwUF9pZFFNTS10RkdWZHFhZ3hSTjBETnR5aG1pbXU0QWxGeGk3STEtczdBeVIzYjZnOU10M1ZpbUQzVDBWaU9PcmVTUWlqWVMwQUdLc1ZhMFc1UDJsRVR1a21GSzdOSnQ5dXRfRmpSZnNJNlk0TFI2RTJNdm1pYlZsVm5Id3Z2VG9XbmNCVkJLUkp3RVl2ODVYaWVGdVByeU9TbTVHNkZnd2FQVHQwMkJyZjVu?oc=5",
-   "summary": "ETH2030 launches formally verified Ethereum execution client grafa.com",
-   "published": 1798512935,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798513304,
-   "id": "b45bbc0b1f0700f4",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "b93530fb61408288": {
    "title": "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
    "link": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/",
@@ -56,25 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "6181f237617cfc9b": {
-   "title": "Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNGRFd3NDcEJmRmhEbTdWNlJMb0VwYy02ekFRTDBGMUhBZ1A0ME8yWFUtRk5wUnZydUk2MlNlQXhFc1d4LTRGSUVHTTJDdzEtU1hyQWNPMUdmamZCNnRheE5wOEdkT3VtUUk5OVJpX0psM0c1LTFjRnF6UE5aZU9MYUo2NHZiRjZNNmF0V2dMckZERHh6THUxcXpVXzRON0hBWnNQUHBEdjd6bzVqZ3VLZVdaUzJ4bGg2SGRzcS1mRm5USW56Y1ByS1cwODh3Rm9WMVM4SHVvYzNGd0xKaXhqVjhVdVcwWmo0TzFQeWM2UXF5cmJz?oc=5",
-   "summary": "Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says TradingView",
-   "published": 1798513080,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798514471,
-   "id": "6181f237617cfc9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "fe30c50a1f125109": {
    "title": "Lite Strategy faces Nasdaq minimum price deadline - grafa.com",
@@ -464,23 +407,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "866b88d02ab043d1": {
-   "title": "Nvidia Stock (NVDA) Flat at $141.85 (Dec 28) - Gotrade",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQU52c0JqT1RwTnhGUTBEMHJ6aDc3c2ZfaklzdzFQaGNIWFppNFBGX01OS0E5RWlLQUh5aDI0eGRGNEZiTFF5d1A2QmJvTUlGTDZTTVhiVkdKMU1peUpKQWpWbWlnYlJwdDBrYlF4NWhoZnNyeVJQRFpUazdudGMzOA?oc=5",
-   "summary": "Nvidia Stock (NVDA) Flat at $141.85 (Dec 28) Gotrade",
-   "published": 1798513200,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798519271,
-   "id": "866b88d02ab043d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7fa2dccc55168add": {
    "title": "Nvidia Rental Plan Could Lift Valuation Past Chip Controls - NVIDIA (NASDAQ:NVDA) - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMTlaeHdxYi1ZUmlyMUpQS3NBbWRJclg5bU5WUGhDMDV0S3lFcFVqOHVOREY5QzcxQlVEZWU1WEs0clotWlFHTUJVaWV4OHlNSlNseEg4R3lMZVh1bUU1bmljeUdjZGdhYkVSTWdoSFBjVF9pcnVRTmIxaUUtX3RIcG1mUUozS2ZmdmRZWk51cmFSWDNxajI3VC14a2JkSHZHemMweFhTVkdoejNYbFQ3dkM3NlNqT2RYTnFYUjhSZEZobFJSajJkeVY3ZGNCQQ?oc=5",
@@ -853,29 +779,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c5f1ac18f47ad11e": {
-   "title": "Bitcoin Futures Bets Surge But Weak Network Activity Raises Questions About The Recovery - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZ2ZGeUxOUTcxQzdIV3FZc0ZvTmlSbWJaSUNGay03ZDJfTVZzUHdrWWFLa3VwbkhuXzNWMGJnZWtNdUpENkE2ak5kT1l3UDdUSkF6QnRZakJUM05wdjdQcVVpOVJJMWc2MjRRcEN2emZTSENqem9la25SWXhYQ1p2NzRESEZHaXF6by0tdzNwb1A5ZHY3ZDdENEc4a2RCbmFUNkZReVRxX2ZlSENFMWNqZmxrUnpHTUVlckFlQlNfWV8zSWJqQkJuYkkwbVRhSXM5bkZ2bV81OGZJbVZ1M25fUlpYRWVKME91Y09STFVyZHVxNndiZHFROVFBY05STkpHVDIw?oc=5",
-   "summary": "Bitcoin Futures Bets Surge But Weak Network Activity Raises Questions About The Recovery Stocktwits",
-   "published": 1798513080,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798522880,
-   "id": "c5f1ac18f47ad11e",
-   "score": 0.874,
-   "words": [
-    "recovery",
-    "surge",
-    "weak"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -8965,25 +8868,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5755da5d46039df2": {
-   "title": "Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPblFvVE9uVy1vZUNza2lSZmpXbW9MUHIzT3NueFN4THZpU1RoaU52SlRzb0dBWTg2ZkczSGdlM0o1SjhWRnR2M3ZqdnpoeXhVNF9qcWQ3MWNWVGxuOFU1MXBMLW9sRm9VVkJSeDBZaldPdS1BRTJJZ2lDek1PZmJRRjFpUUF2TlZxcWJfQVU1Vi04aE50cTFPejJQR3ZaTkxN?oc=5",
-   "summary": "Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says Yahoo Finance",
-   "published": 1798513080,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798549870,
-   "id": "5755da5d46039df2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "66096dcfbd9f0b28": {
    "title": "Bitcoin Price Tests Historic 100-Month Moving Average Amid BTC Mining Stress, Quantum Risks, and Global Market Turmoil - Crowdfund Insider",
@@ -28724,7 +28608,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "7c69f1c020818356": {
    "title": "Convert LAPUTA to EUR — Ethereum Origins to Euro Converter - CoinCodex",
@@ -29452,7 +29336,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "0ad160f9165e1ce3": {
    "title": "Binance Word of the Day Answers Today, December 30, 2026 - Hokanews - Howl.Link",
@@ -31912,7 +31796,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 4
   },
   "717681b5627455fa": {
    "title": "Cardano price Today at 3:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -46888,7 +46772,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "31e3605bf2963b1c": {
    "title": "Has Stellar Become Cheaper Relative to XRP Than It Was in 2021? - Yahoo Finance",
@@ -49249,7 +49133,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "2051bb8f73f2bc0a": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52423,7 +52307,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "47941de1c7335988": {
    "title": "India Isn't Ready for Full Crypto Rules — Parliament Panel - CoinMarketCap",
@@ -52667,7 +52551,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "9010e9f8f5cd752c": {
    "title": "Convert 0.001 LINK (Chainlink) to EUR (EUR) - Bybit",
@@ -52861,7 +52745,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "db6208394eaa87a5": {
    "title": "Fed Minutes Point to More Rate Hikes. What a $100,000 HELOC Could Cost Retirees - Yahoo Finance",
@@ -54461,7 +54345,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "f3759405010ef0e6": {
    "title": "What Has Diversifying Between Dogecoin, SHIB and PEPE Done for Returns? - 24/7 Wall St.",
@@ -56309,7 +56193,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "433066153930fc18": {
    "title": "Binance Will Support JPM, MRVL and ORCL Cash Dividend Distribution via bStocks - Binance",
@@ -56343,7 +56227,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "41af104e93007318": {
    "title": "FOMC minutes: Despite unanimous December decision, a jumbo Fed rate hike was discussed - Scotsman Guide",
@@ -56489,6 +56373,62 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "754c70b95582a808": {
+   "title": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
+   "link": "https://thedefiant.io/frontier/technology/sk-hynix-to-buy-asml-chipmaking-tools-in-6-9-billion-deal",
+   "summary": "The memory chipmaker plans to pay for deep ultraviolet scanners as they arrive, with the final delivery expected at the end of 2028.",
+   "published": 1798686069,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798686095,
+   "id": "754c70b95582a808",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "18ba2fb3555f493d": {
+   "title": "Ripple patents describe network routing methods... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTldpRVE3czM5akZNLXlnLVVjbzVnZTBkQjZPQk1KX3c3dVBiQ2doSURyUFo2MmJZN25SWEN6dGVmcWROSS1UZVE5SVhTVTZsb0VkWUd6TVJTZ3V0TThONzFMY1otR2FuUWhjb1I2NmdyNWhWbHRocGhBT09kUjNfR1dNd09pNy1ScWM2cTZaUWF3Z01hMHNXTA?oc=5",
+   "summary": "Ripple patents describe network routing methods... Pluang",
+   "published": 1798645485,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798686095,
+   "id": "18ba2fb3555f493d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75e075e2cca715df": {
+   "title": "Dollar Climbs on Expectations of a Hawkish Fed - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOEJfRDZGODNxN1hKU09BNWdaMjJUeWFfSnM1V0FDdEpVYlUtLTBFUjJ1Z0dOb3NhN0QzMWs0T2oyaHBhcko4Y3N3bERrdWJIekVZN3NhdTNQWG10bENVQWVPajlXVy1VWURaSm14cXFVZ2NfcTVMTjQydFBfcUtTYXEyVkc1ZXJHUnVNa2liVzBkSWdEekQ1dUEtWmk3aXo5R3ZJY3lfYWZaOTQ?oc=5",
+   "summary": "Dollar Climbs on Expectations of a Hawkish Fed Yahoo Finance",
+   "published": 1798662928,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798686095,
+   "id": "75e075e2cca715df",
+   "score": -0.149,
+   "words": [
+    "climbs",
+    "hawkish"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 2
