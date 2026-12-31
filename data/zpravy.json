@@ -1,39 +1,5 @@
 {
  "articles": {
-  "729a36be00a2d175": {
-   "title": "Trade[XYZ] Adds Six Private-Company Bets on Hyperliquid",
-   "link": "https://thedefiant.io/news/defi/trade-xyz-adds-six-private-company-bets-on-hyperliquid",
-   "summary": "The rollout brings the total to 13 markets since Dec. 24. Cognition’s contract hit a morning high about 72% above its first trade.",
-   "published": 1798562934,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798563083,
-   "id": "729a36be00a2d175",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b06ca9aecf1b3b7a": {
-   "title": "Massachusetts Judge Lets All Eight Kalshi Claims Proceed",
-   "link": "https://thedefiant.io/news/regulation/massachusetts-judge-lets-all-eight-kalshi-claims-proceed",
-   "summary": "The Dec. 22 ruling keeps the state’s misleading-marketing allegations in play alongside its unlicensed sports-betting claim. It does not decide liability.",
-   "published": 1798562899,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798563083,
-   "id": "b06ca9aecf1b3b7a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4e060dee27e411b4": {
    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
    "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -96,50 +62,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "44b0fccce98d2fdb": {
-   "title": "CT revokes Bitcoin Depot license; scam victims face uncertain recovery - Hartford Business Journal",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZTd1aWFQc09yYVZUUENkNzhDdGgzTUlGZmxRbTBxT0FHNXNJcHhoTTk3bVhsNHFaTjQ5NDhLMUtBMVpuUzlDcUI1WGFNcXREMG5CUDFiT1VUYTFndmxQRXltazFPeW01eVNvZUlfNTJXQ1ZuZDdRM25RX1VqQmRjUDlaWnoyQjJYRmpZb3FITF9rZi1UTkN2ZVBiZEVRVVNMdEViM1d3T04ybnM?oc=5",
-   "summary": "CT revokes Bitcoin Depot license; scam victims face uncertain recovery Hartford Business Journal",
-   "published": 1798563022,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798563703,
-   "id": "44b0fccce98d2fdb",
-   "score": -0.635,
-   "words": [
-    "recovery",
-    "scam"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "80e8d5287c271cf1": {
-   "title": "Gold Faces Worst Drop Since 2013 While Bitcoin Confronts Consecutive Annual Losses, Derivatives Pressure, and Historic Mining Contraction - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZ3RPcHJoNWwxUEo1bWZGakppbTlwaGxQSEJnbThxcm81RmlmVTFGZzNuU2lKRHMzNnZEX1U5M2FrM05kTDVZbE1MM1kxSTgyd0lra1VIQlBwbXk0S1BMRWdYT29Fa29DbE9mT2JydEhYWWhOczUzaThlZXhGLW5KMF9JbGpnRkowT0RHQzNuS3JsTndocmRTWXhzOXJqSjhNLTdKVDFrbmFtRmdZM2ZMR3JEUDhxdWplelgyTHA3YXd5X0RJcGtNRG5weXItaGRSeFRobVRQMENHSE92RlBkemlsaTljYzZkYjlRMW5acHhGZ0xsYi1TZlB4Mmt2WTBTQ1gtbm84ZW5nRHhsY3RDWW1R?oc=5",
-   "summary": "Gold Faces Worst Drop Since 2013 While Bitcoin Confronts Consecutive Annual Losses, Derivatives Pressure, and Historic Mining Contraction Crowdfund Insider",
-   "published": 1798563000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798563703,
-   "id": "80e8d5287c271cf1",
-   "score": -0.809,
-   "words": [
-    "drop",
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8c8c5e9b133314f7": {
    "title": "Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01T191a3haM25hYkRJejFtMk92MG5lQUZlNFZwb1VYSTg4M1VDMHhBSUt4Nng2ZENkck5lbGFsYUZsS0hiZlgyUjJxTk1PNUNEVW1ScUlBZFJIUQ?oc=5",
@@ -179,25 +101,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2dd7c97f774819a6": {
-   "title": "Save shutdown gives Solana borrowers 2 weeks to repay loans as AI risks grow - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkbjRWbVRrUVdzVWUwakdPeU5kRFM2cDNIY2VCNUJmVHRDSVZWSUZxLWxEeVNHQ1N4cTRvcENWaF9WT0Y2UWdnRzJ2T1Zrak51M21vUVFDWGd0Z2c1TldsV1JBVDk5UTN2N3pha2luNExUbk80Z1Nscg?oc=5",
-   "summary": "Save shutdown gives Solana borrowers 2 weeks to repay loans as AI risks grow Crypto News",
-   "published": 1798562700,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798563703,
-   "id": "2dd7c97f774819a6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e894b959c4742492": {
    "title": "Ripple Price Analysis: Can XRP Hold Its Rising Trendline or Is Another Leg Lower Coming? - CryptoPotato",
@@ -1648,28 +1551,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ba98b214e19cdc3a": {
-   "title": "Cryptocurrency drops below $50,000 as Ethereum price hits new record high - www.the-sun.com",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTHVNQlV1SXNuVFZmXzBuUzY5QUdPbnYtOS1vczFVblBjb3c3Vmk0Wmh1ajViQzZreF8ycC11QnZ3UmRfRWl5LVh5dk9nYVA2Z0lBS0JmQkVodm1hdFhEcjhsY0RMQ09VRHN4bDU0M0lDMEpFaW16eXFMeUVabVUzNnY2eVI1T0NQR2d4TUF3bDVIS1p3NDhiLUc4UVRLY0t4WVB2YUZZUEdMTWJDZlJlTzd2bERKT1RMNWxETWp3aGZZZXNhZUV6YlNRUHNJaHU3cWc?oc=5",
-   "summary": "Cryptocurrency drops below $50,000 as Ethereum price hits new record high www.the-sun.com",
-   "published": 1798563029,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798567772,
-   "id": "ba98b214e19cdc3a",
-   "score": 0.635,
-   "words": [
-    "drops",
-    "record high"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "93bec05c4402a966": {
    "title": "Cardano price Today at 1:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSjhYREZmbDkwUFdZMWc5TW9CeF9MQkJDUEw1MktPTUtUTVNVbnN0d0Nza3ZWOFlfZFh4MkRLTGVSUXJPU2hyajhQck9RMlFsOUdYTkdfRGFWZF9DY2hieF9SLWxySU5NV2pPazdDbzVtU0ly?oc=5",
@@ -2811,25 +2692,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "876cc1a6b009fb6e": {
-   "title": "Bitcoin’s 2026 Reality Check: Two Crypto Myths Finally Crumbled - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83d0ctSmNrS1IzNXJDVTZkYVhjU2ZIZXNXc1JLRUZBSEtQVWNWOFNQTWQ1ZGtuMnU0N2d2LUwycXpxU3RZOUplTzlKRG9TM20yNHdycE52eWM?oc=5",
-   "summary": "Bitcoin’s 2026 Reality Check: Two Crypto Myths Finally Crumbled Cryptonews.net",
-   "published": 1798562834,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798572070,
-   "id": "876cc1a6b009fb6e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "1e6b29f7f7ec7518": {
    "title": "Zcash Surges 60% in 2026 While Bitcoin Falls 44% - TradingView",
@@ -4493,25 +4355,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "418a4456130b7fc1": {
-   "title": "Initia to Shut Down Network After $6.8 Million Lost in Three Attacks: How Can Users Get Their Money? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNajFnT2ttRm5VdDk0RzNhRjcyNUU3SzBTZ2tJUjh5Vkg2RkRiMTI2VENuY0pscXdSSWNjRWduV0NCVWVaTGVEaWJ0djM4NnhYMm4wZUJMMVY0MEwyRENod1phcTlGVDdLcXdHenRacVN1UHFfaUIydzFIM25ZNEdzSzMweElMT1lnRUtBTG1WVi04XzBhTGdGektrNzJRX0w4bWtMemZlN0lzUFd1elEzSzFWNlFpcGJDS2Vab2RRYUFlbUw5Nkd1bTdtZWsxT1dGR0E?oc=5",
-   "summary": "Initia to Shut Down Network After $6.8 Million Lost in Three Attacks: How Can Users Get Their Money? Koin Bülteni",
-   "published": 1798562673,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798576868,
-   "id": "418a4456130b7fc1",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -13637,27 +13480,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "66a98aba459300d5": {
-   "title": "Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - U.Today",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUsxTU1wV2FUTDBFQjdrR3oyTjdrTUhrQkJ2TUNDb1pDNFpwM2xPY3QxU1pwLXZ1YXlwRlY0OFpBS1NieWw5S2MyR1pNVkJmT00wN251M0VNSVh5UHN3RHJUWFNzXy0zTmZ3TUMyYzdldGtBdjNUUi1LbU1NWTJ6VGdpdkxuTlJwNzVYSG9xU3VneEFhVThPZHhsemtzMVXSAaQBQVVfeXFMUFdYTFVIcXdSb1Vra3VjUnJnR3dTQUpZdm0zM2MyeGgwNjBwRW9vOUNIWGpRMHRuc2NMWGJSRjZRemJPRU9hM3NyNE9VMHJXUVpJcFU1Tk5XV2NyMDN0YUF2aWJPV1dVQjJjNGEySFZfaDYxZDFuQ18ydTJ6MmtGa0tmckNLdlc0ZWVOclZtNUh4bW90MVcyZWhHZ0t4Mk1LcWFqZVM?oc=5",
-   "summary": "Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge U.Today",
-   "published": 1798562555,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798617702,
-   "id": "66a98aba459300d5",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bb2ebd0b81a7d689": {
    "title": "First Since the 2022 Bear Market: What Does Glassnode Say About a Bottom? - Koin Bülteni",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWhIYVA1a0g4SGRtWkJ2ajZoa1FpWG9ZQzA1dk1KTnUzWW4tUE5vdnR0SE4wQWhIQXhtdGFSTDEyTmhkMXlqNlRVMXF1X0lIZFhQUWpDYzRBNXRFOXMyZDNCS1dSeVY1RG4zR29YZ3pWQ2pXWEZGaWRUdHlZUjFldUd2bFBCd0ZkdDRIcWQ2LThmTDZ2OFcwMDZtYlRWMjJOUHBjQkR4SnpVX09IaWJr?oc=5",
@@ -16288,23 +16110,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 37
-  },
-  "5dbc8e73fff838b1": {
-   "title": "Digital Bridges: How Software is Uniting Crypto & Legacy Banking - Enterprise News",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLVZJbXJrUUVJZzljNVFaSlZ3dlRYTDh4Z282VG1oYWR6WURuS2ZDRnlBUmtraWR0R1F1Snl0LWdiR0R3WDZWcEdKQl9ydFJfOGc3RjdCM095NkFDZm1WRDFraFBCS3JWeGFxZ2otVWF5Unh2ZERKam9yUmV2VHZ1UFZiZUNPOXhtakZfcGFVemFldEJNMnBpaGtnT2g2anpqbVU5VmNyb3N0Qzdod2NzRlFkS2dzSTBWUy1TaFdDREZpbEt5WXJjWHhMTFpzRHdQWndSdlhyalRBbm1heW50SUZsTWU?oc=5",
-   "summary": "Digital Bridges: How Software is Uniting Crypto & Legacy Banking Enterprise News",
-   "published": 1798562580,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798626065,
-   "id": "5dbc8e73fff838b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7cb5d9ab9b9ee2f9": {
    "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them. - The Motley Fool",
@@ -45404,7 +45209,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d03e2bcaeb24ee22": {
    "title": "Bitcoin Rises 5.7% in 4 Hours! Here Are the Next Target and Critical Support Levels! - Cryptonews.net",
@@ -55002,6 +54807,218 @@
    "kind": "makro",
    "first_seen": 1798735284,
    "id": "0a1ef4ec16cd65af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f67050da9b6aceb": {
+   "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
+   "link": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
+   "summary": "Crypto Reaper estimates $44.8 million in bullish bets could face liquidation near that level. CoinGecko showed heavier sell orders on Binance and more buying interest than selling on Coinbase. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798735502,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798735861,
+   "id": "7f67050da9b6aceb",
+   "score": -0.422,
+   "words": [
+    "bullish",
+    "liquidation",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "adc4e1c4a316af66": {
+   "title": "Why wealth advisers scrambled to get clients into a strategy that books losses on purpose",
+   "link": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories",
+   "summary": "A hot new financial product supercharges tax-loss harvesting.",
+   "published": 1798735620,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798735861,
+   "id": "adc4e1c4a316af66",
+   "score": -0.336,
+   "words": [
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "036fb219052b5871": {
+   "title": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
+   "link": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
+   "summary": "Among the S&P 500’s worst 15 performers of 2026, Wall Street analysts expect four to roar back by over 50% in 2027.",
+   "published": 1798735380,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798735861,
+   "id": "036fb219052b5871",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68c0aaac942363e2": {
+   "title": "Can Bitcoin Hold Above $50,000 Going Into 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX1RXc1lqMVRnNDFER0h0X3ZFTnpOTjZGNkFFSUJRZ0djc3ZzdGF1cmJlLUxnX1l4Ny0yQmk1bnNMcVRGQjIzS2Nkd2hVQVJsaF9sSG1xaXlDSnVfN3pWM1E4clk1TUNtcmpteUhUZjNlYnNwQWR6LW9iTDBIWXB3QTQ4MmFmVFJiMkN6M3BNdU1xaUpDazcwcFdQMWNWQVRJbnl6Q0d3?oc=5",
+   "summary": "Can Bitcoin Hold Above $50,000 Going Into 2027? 24/7 Wall St.",
+   "published": 1798735080,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798735861,
+   "id": "68c0aaac942363e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0cbba8bce1316b85": {
+   "title": "Strategy Stock Surges as Bitcoin Rebounds Above $50,000 - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSnAteHpPbk9XOTI4NVhqOExGcVNEQTZYYU1aa0JEMm5iR0VpekhuelYyLVRWUFZyRV9OZ2Q0Zmo2UzY1YUM5eVV1Q2dHSmJkangyRWhfMEFKSWlXQzNpNUZVeG9PdlN4YzlhVlBkRVl6T1N5MkEyaV9xMjNJcm1rTUtLbVRqdjBxM05LN1ctYnFPRmhXMS1QZ0ExV3pBOTBxTnFGS2tuNWNfWHRfQWdwRGhSaEs?oc=5",
+   "summary": "Strategy Stock Surges as Bitcoin Rebounds Above $50,000 Benzinga",
+   "published": 1798732941,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798735861,
+   "id": "0cbba8bce1316b85",
+   "score": 0.96,
+   "words": [
+    "rebounds",
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c79e0b266bc5a9f3": {
+   "title": "Bitcoin Hits $50,000 and 'Gets Stronger Under Pressure,' Scaramucci Says - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcHBLSzRNNHJxMTZLZkJTeE1iRXhiN0pRbGdHNWRjZnJDZ0VBcUhvZ3ZCSjZqdFEySVlvNGR3azlxUVprOWs4eEtWdExuRk1vdmpQZVNiV2YxeEVQZ3hxaV8xbTh4WWNGb09QcU14RGpWTFpvVzI4NzlvQ1JLMHZ6QklxbFpEaENfRWFMQVdZYTZFbzFITDNfS3dPcTJOcUl2Ykp0ZVg3N0FJZmhBNnRibVpwdTduVkxScWUzRnk2djFiMlFfOVE?oc=5",
+   "summary": "Bitcoin Hits $50,000 and 'Gets Stronger Under Pressure,' Scaramucci Says TradingView",
+   "published": 1798731007,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798735861,
+   "id": "c79e0b266bc5a9f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eca032d15ffdc23d": {
+   "title": "Ethereum Price Prediction as Vitalik Proposes Quantum-Resistant Wallet Upgrade - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CMC1fSXN5ZzRqQlNWRXZsRmdhZ0VsQkpOaWdOSVdHMXRZbnNzbmVKWU1VZXQ2NE5WYU5XdFdxTjN1M0tFNFVHQTRtTlVDdXVEbFY5cEZseGplQQ?oc=5",
+   "summary": "Ethereum Price Prediction as Vitalik Proposes Quantum-Resistant Wallet Upgrade Cryptonews.net",
+   "published": 1798735480,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798735861,
+   "id": "eca032d15ffdc23d",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98a958bc86b67375": {
+   "title": "Solana Price Outlook as Crypto Market Recovers $100 Billion—Is $70 Next? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sWlN2Q2Jtd0JYaElqYnJBRzlVYjBxenB0R2VsRVBucHJZVGpBb0VZRW5meVdYLUZvYmw4M3hSRzg1TWNHY1dMZzNtR0M0VWRCZDNyUHZNdkFGc0k?oc=5",
+   "summary": "Solana Price Outlook as Crypto Market Recovers $100 Billion—Is $70 Next? Cryptonews.net",
+   "published": 1798735466,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798735861,
+   "id": "98a958bc86b67375",
+   "score": 0.635,
+   "words": [
+    "recovers"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bf729536bd735eed": {
+   "title": "Tether And USDC Hold 85% Of $280 Billion Stablecoin Market As 2026 Consolidates Crypto Power - OneBullEx",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVThTbTNmTkVndXhFcGtvbFljWlFBU0xtM0lfdUVfcmZ1ZFllQVNrcmFYTHowa05jQ2IyaWdMaEVLRU1CcWtod1l1LUkxZlFoUEItV0RrMW82enlMelB1V09uTDNiMnM2UmZhMjNoYTBOQWVLS2xLTzgxS3QxdWM3eTZ1eFlSbzZqcUJQWkNEbGZtejk0aEtNRFhnUHJIREw1a0pqekw2cS1JRW1pODh1WFFvS0hhTk5LUnlaMk9EY1JzOWpBUnRaNmtR?oc=5",
+   "summary": "Tether And USDC Hold 85% Of $280 Billion Stablecoin Market As 2026 Consolidates Crypto Power OneBullEx",
+   "published": 1798726708,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798735861,
+   "id": "bf729536bd735eed",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1fc303e0cebf9837": {
+   "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNkxCRkxJVVZUcHRfUWFzMzlXU1JReWplV0RWNEI4OTJIbkVJb0VURHBHbHpMcHU2bW9wVG5BMURYSW45YW1NdmZTVFlhdlNuZERMamttdEZZZm42alhfU1FoT1R6a0VWa2x5VmtxMVlwUDdKcml5S21oVUNMczJOcGEySHp4TDlXYmdwbnBTcG5DRmNXbHM0Si1NZEM5YzdTS1Z5WVFFbm1ua2F6aDM2UHhaQ2lSbkkx?oc=5",
+   "summary": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target The Motley Fool",
+   "published": 1798735501,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798735861,
+   "id": "1fc303e0cebf9837",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "28456af4a6c445b0": {
+   "title": "Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEdzVzZBcy12TzNpdzFCQVcyQ0pBakJFREJrUS1Yd0JpdVBSWHZYd3FyQXhLc3MzZFVBaVV5cTROdHRXRTN3NDd1WTVCUHQyOVl0RWJWcU5ubWQyWUNMSjNYS1Y2TlNldTFPTFJBQkducDBrRnA2TnhMQ3hTQk5SRW1wVER1Q3djNk4zeWlvYjVBQk1LMjhyajFGYmx2OXFr?oc=5",
+   "summary": "Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands Yahoo Finance",
+   "published": 1798734652,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798735861,
+   "id": "28456af4a6c445b0",
    "score": 0.0,
    "words": [],
    "coins": [],
