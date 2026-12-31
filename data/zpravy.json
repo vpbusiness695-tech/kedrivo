@@ -1,43 +1,5 @@
 {
  "articles": {
-  "a612344526b93d47": {
-   "title": "Bitcoin Tops 1 Million Daily Transactions for First Time",
-   "link": "https://thedefiant.io/news/blockchains/bitcoin-tops-1-million-daily-transactions-for-first-time",
-   "summary": "BitKE found that roughly three in four of the 750 or so transactions it sampled involved Runes, tokens issued on Bitcoin.",
-   "published": 1798536435,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798536704,
-   "id": "a612344526b93d47",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "9dddda1b4ea22199": {
-   "title": "Bitcoin Tops 1 Million Daily Transactions for First Time - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUkc2LXhad0ZjbWZad1h2N0owbHVKaGpoVE9SOXNWWkFuek5FclR5SGhtNURqbTlWZWtHMGZ0SjZ1bk1ocFlEMjZvbVdERWV1dWZ2ZHFEX1Z1dDU3X2tMbmZISDFwSVZJVTJkaUE0YWd6Q1dzMUpocnJhZlh4MHQ5blR4OE9lQW9Wb0liVTBrNmZOQ1BpYUplcWVBcw?oc=5",
-   "summary": "Bitcoin Tops 1 Million Daily Transactions for First Time The Defiant",
-   "published": 1798536505,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798536704,
-   "id": "9dddda1b4ea22199",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "cb5b87bae8f5831f": {
    "title": "Brasil Bitcoin wallets record suspicious $1.83M outflows, SlowMist reports - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50X0NwUU9vQVFuSmVuWjh0cDVwbEh1SXYzR25EeExiTmRGcjM4V0MxQ2p1OVlldGNETThrX0lQbktxZ1R2WFNCVXBmRFVKdjlkSEhyM2dhLUxrZGRKTzVXYjl5Z0M3b3FUZjJHOEpGS1JhVGo2WXA3SjRjVQ?oc=5",
@@ -55,42 +17,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4fdbb420a2222a92": {
-   "title": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRDZvdUdhTmtWV2E1ak9UaGI1OTBYd3JkOXVkYXp5YkFnR01IY09jenNEQzRMaEtMS1F4MGJrUldhMGk4bTJVenN0R1dCNUcwa3dFamcycGRicTE1RlQzUnNjbFZsUWZaQ2o0d0lKX05RWk1McFBCV0N4VlR4dGJNTkZSQlF3a3NWTi0zVWdtaEdvOGdsNUxhZ1NtblJhWUJaajhWZ3FCOEZHSXlEYnByMVoxYkNPSFoyU2dtc0lReTlfNDFIX2c?oc=5",
-   "summary": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now? The Motley Fool",
-   "published": 1798536602,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798537268,
-   "id": "4fdbb420a2222a92",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "a24f39129932817b": {
-   "title": "Govt rules out comprehensive regulatory framework for crypto exchanges - ANI News",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFNKMHpXZExOTnpkVHlxUFFJQ1N1V1Y1TTgxbDhEQ1hPOGFJc1pONF9yakJBZlJIUDQ2S1RSWF9nZWNMWk02bTNlOEdJYVc5YUpHMTJEVEFVcFFycFlpOUF0UWFqOGdsSS1kYV9zUFJpUFhMM1Z6MXFaQm5SMHVSRFc3d2NIOFNSbXNKc2JkT2drb2lzVm8tckYwMjlZdkpRZ2xYU1RuTmcxc09qRFgzOENLSlBOSlNIeHZEUDZLRQ?oc=5",
-   "summary": "Govt rules out comprehensive regulatory framework for crypto exchanges ANI News",
-   "published": 1798536480,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798537268,
-   "id": "a24f39129932817b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -114,25 +40,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "e98841e23c6b0670": {
-   "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQ2U2MXdjUzUzX25zTEZSWGJpU09ZRHM1dUwwOGJ2QTBpcXRFbWR3cENpTVhLenVzN25td3NFM0ozZWI5UFRxbmZJd0JxQlRWaWh5eDFmWWRnTHVpM1ZKelRkZHdERGN6czh2bFNHY0s0bVo2cGVWUkFiN1pDWWMzdzFJaHlHRUhxUXFLRTNQVnV4Ukw2dkVZY2NvamFLYUhPbjFyUGthdUFVT08tcWJQeXljVkNfU3l0Y0gtbC1ObU41ODVCTW4tZ2xQUV9pOU52WVFHYzhmODB2MERuM21wUElaaWNKY2ZOLVZFaDdyeG0?oc=5",
-   "summary": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit The Motley Fool",
-   "published": 1798536602,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798537268,
-   "id": "e98841e23c6b0670",
-   "score": -0.482,
-   "words": [
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "c60c5d109438b876": {
    "title": "Lido plans January governance vote for post-quantum staking transition",
@@ -919,27 +826,6 @@
    "words": [],
    "coins": [
     "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fb80c9a8e03afcee": {
-   "title": "XRP Price Forecast: $0.75 Support at Risk as Exchange Reserves Fall - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1ZoQXdfMWRsSnk5QnhKZmRjaXF5Nm9rMjB4dS12eWVOVC1DamZDZUhmTWRBSVlqQWpBMmM1bDFrdlNOT3hxQldQSTZZclNsTC00WVY0SldoTzdkOS1JeTVuV3VwazJsQ2xZeFRfZFd2OHVkTC1GeWUzWGtXcXRlcGlkRkVfakUyZkhsakRub3B5ZkRjVUd2NFNR?oc=5",
-   "summary": "XRP Price Forecast: $0.75 Support at Risk as Exchange Reserves Fall CoinGabbar",
-   "published": 1798536600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798541465,
-   "id": "fb80c9a8e03afcee",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -22579,25 +22465,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "cb331eeecee260db": {
-   "title": "Cuba tensions, higher oil prices and Fed rate bets - what’s moving markets - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjduV0VFbmlxT3gzenVja1JwZnFleFpoX1RqUWxxVlBtVHdaM1R1ek1PZHhLeXJycTdPY2s1LXBkc0MwVlRVbjIxaUt6emd0X1BpN3hhdlU4RlVOVTl6aHJodlZFa1lUYkFIdlV2R2R2X0ppVVZlT1dnMnlRWnN4OHBpeTBIS2lVRXZsb2hNQ2xITm8?oc=5",
-   "summary": "Cuba tensions, higher oil prices and Fed rate bets - what’s moving markets Yahoo Finance",
-   "published": 1798536499,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798609274,
-   "id": "cb331eeecee260db",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "970c687177159892": {
    "title": "Wallet Sells $6.46 Million in Wrapped TAO in Under an Hour",
    "link": "https://thedefiant.io/news/hacks/wallet-sells-6-46-million-in-wrapped-tao-in-under-an-hour",
@@ -39282,7 +39149,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "952733aeddb98a24": {
    "title": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China - Longbridge",
@@ -45002,7 +44869,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 11
   },
   "392dfb0a88864a50": {
    "title": "Fed minutes signal further interest rate hikes in 2027 as inflation progress stalls - Beinsure",
@@ -45248,7 +45115,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 11
   },
   "92d76002ec63f6ed": {
    "title": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 202 - The Economic Times",
@@ -45492,7 +45359,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 11
   },
   "4de027284cbf0130": {
    "title": "US Stocks Fall As Fed Minutes Signal More Rate Increases - Finimize",
@@ -47188,7 +47055,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 11
   },
   "aa1021697d2f53c0": {
    "title": "Dollar Climbs on Expectations of a Hawkish Fed - Nasdaq",
@@ -47356,7 +47223,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 11
   },
   "604eb2cdd63bf69d": {
    "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now. - The Motley Fool",
@@ -48617,7 +48484,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 11
   },
   "2de719283b24c957": {
    "title": "4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times - The Motley Fool",
@@ -49371,7 +49238,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b372635d987963b4": {
    "title": "Convert 50 SGD (Singapore Dollar) to LINK (Chainlink) - Bybit",
@@ -50158,7 +50025,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 11
   },
   "78c8be4c407ee756": {
    "title": "Ethereum Price Eyes $2,246, but $1,243 Support Holds the Key - CryptoRank",
@@ -51296,7 +51163,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 11
   },
   "24ffb56b9b1b7651": {
    "title": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts - Nasdaq",
@@ -52017,7 +51884,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 9
+   "cluster_size": 11
   },
   "1336861edbb1a7c5": {
    "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
@@ -52097,7 +51964,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4cba84baf2a7685c": {
    "title": "Ethereum (ETHUSD) Confirms Our Price Target – Analysis –31-12-2026 - Economies.com",
@@ -52673,7 +52540,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "670933b2a5fd156f": {
    "title": "BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana - The Defiant",
@@ -55277,7 +55144,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "db84c37af62a0ba6": {
    "title": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes - Invezz",
@@ -56077,7 +55944,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "858754a98ca479fb": {
    "title": "Ethereum Price Prediction: Can Tokenization & Stablecoins Drive ETH to $5K? - CryptoRank",
@@ -56284,7 +56151,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7329ca48ec4e9709": {
    "title": "Where Will Nvidia Stock Be in 2028? - The Motley Fool",
@@ -56402,7 +56269,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d127f752251bb606": {
    "title": "1 P27 to XRP - P27 to Ripple Live Exchange Rate - Bleap",
@@ -56532,6 +56399,235 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "12b94f7c4d9ff75d": {
+   "title": "Why Is Bitcoin Price Going Up Today? - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTHRvNWlTLWpGRk1zMW5VeE9pcmotdnJrX3FCUk9JdmdVLXdwWTBHakFWQ1ZjZUYzNEY5MkNaZDlrVjJxWUlEeTRhZHJDaHBzbnZpQm1hb3FWSjFvYThvd0RxUGwtZHM2NExYQzQwc2pDdjZhbG5PNzdfR25JZzJqZtIBpgFBVV95cUxPSzF1dXFLNnV4aHFVbVVkYU1OM2RqTW5HYXFyYjc0UGJTa3h3Vnh5YWxkb2hkcjg1Tmh3RVBHNG1SWXE5ck91OC05dzBTLUtmdUh4Q0Z2UzZGZ1hqOXdOdFpxNEZUWmNGZGpzTzJNRnlBNzN6SGl6YVJVaXhDYzA1Xy14b2ZjV3JHZVZaQ2t4amd4bHdvWnN1c2tfMnh5OUpXQy05TVh3?oc=5",
+   "summary": "Why Is Bitcoin Price Going Up Today? Coinpedia",
+   "published": 1798690915,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798709489,
+   "id": "12b94f7c4d9ff75d",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9d747c0bad4f3b64": {
+   "title": "Is Wall Street Done With Bitcoin? $7.4 Billion Left ETFs in 2026, With One Catch - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTQ0lvSE82N0tUeXIxcTBfR2JkdWJyTWR1X2dUZmtzYVZ6SC1tNXpIM0lYcjhrYmU5UVZHaGVEeVFTZUluZjF6U1hOYm4yODNWdDU4dE1CQXFITDRXV3hnbTk2ZGxMSm0tY2FLd0R3?oc=5",
+   "summary": "Is Wall Street Done With Bitcoin? $7.4 Billion Left ETFs in 2026, With One Catch BeInCrypto",
+   "published": 1798701700,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798709489,
+   "id": "9d747c0bad4f3b64",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc6b75e9ee930a17": {
+   "title": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTHVMczVNZXdjN0UyUnpydlJURm1nU1dnTzZUdmtJYVVuQ0NPZUtjTnlEWE5wME10bEhxczRvNWVsTS1YNXM0eEJZVWh4TDhLejJXNjRQNkM4b1pMY0FlU0NTVDZkRmI1M2FqRnZ5V3NSWTZHNjdVcDhjUjcyYjlLY1FHUEtTZ1FJZ095RmdlTEtmamR2VjRqWXBabkFEWlVueW1SaVZScGVyYXNxQ3BUMlV2N18yUU5vVGJRX0thdzV4SURWYWxjU1RRZTNWeEpQQUg5X3pWTEp0S1ROb0txeEZYUWdIN19WNmhiMVcxUGUxdmc?oc=5",
+   "summary": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years TradingView",
+   "published": 1798708392,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798709489,
+   "id": "dc6b75e9ee930a17",
+   "score": 0.482,
+   "words": [
+    "rally",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "42585fffa0383228": {
+   "title": "How High Can Bitcoin Price Go After Its 6% New Year’s Eve Rally? - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91czk5cEhLZS13VDBDQW9RSDMzRTR5cTNRdUhQNjFYbl90bXNtOFYxTnd0QWUzQkxqUmM0Vm0wdGExcXA1ajR3ZzVsSTFIeEJNMFRpOGdHcUs?oc=5",
+   "summary": "How High Can Bitcoin Price Go After Its 6% New Year’s Eve Rally? Cryptonews.net",
+   "published": 1798709233,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798709489,
+   "id": "42585fffa0383228",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "7e6d9e7e34338376": {
+   "title": "Base Closes In on Ethereum in Coinbase's $5.45 Billion cbBTC Ecosystem - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTOVFlWnA1Y0xBa1daSFh5RmdjRHpHX25tdTlzV2lzM19SSEpoczVET3c4STJOc1NFQ3NNRlpzYUEzTjliTEV5R1FCOHQ4eG5pWkQzVw?oc=5",
+   "summary": "Base Closes In on Ethereum in Coinbase's $5.45 Billion cbBTC Ecosystem Cryptonews.net",
+   "published": 1798707830,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798709489,
+   "id": "7e6d9e7e34338376",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "152e3654faa8c1c0": {
+   "title": "NEAR Protocol Price Prediction: 9.81% Jump, What Are ETFs Saying? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TMUVXRUdDZzZDaVFDdGZPSzBlOXF5NlhKWkMxQU9DWmxXbTJmTzd2TUhIV0w4SWF2cVI3bmFBR0t3Ri1iUktBdGZERmVWVnVoaldlbDVvTEJUTEF1aUtpWWRlbGczNHh1d3drMnVjRW1mejBVMi0yR2s5RQ?oc=5",
+   "summary": "NEAR Protocol Price Prediction: 9.81% Jump, What Are ETFs Saying? CoinGabbar",
+   "published": 1798708560,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798709489,
+   "id": "152e3654faa8c1c0",
+   "score": 0.635,
+   "words": [
+    "jump"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "74275fe5aa2f8d24": {
+   "title": "Cardano's (ADA) Stablecoin Market Has Shrunk for 12 Consecutive Weeks - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QcHFIRV9Zb2JoUVZ2bXJQYkduN3JGaEZiUnZKVE9iY2k3ODN2ZXRMcnJ0U096WEZlcHdKMldlREl2cDVnZFpoS2VKTEdPMkJhZmJBVHhwOVh2UQ?oc=5",
+   "summary": "Cardano's (ADA) Stablecoin Market Has Shrunk for 12 Consecutive Weeks Cryptonews.net",
+   "published": 1798707830,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798709489,
+   "id": "74275fe5aa2f8d24",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "36efb51b996afc4b": {
+   "title": "Cardano Price Prediction 2026–2030: Can ADA Hit $1? - SunCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRGJxalNBMFE2aU5qVVJHLVBzNDRsY1NvbW9MYkxpZXBvT0EyQzdrS1lTOUsycU83WDR2S09EUUEwYUFmSTJFb1I0cnpSRlRHdWV1U2UwaWtuenZma2Jaa05TR1lLanlYUEJOdzNBUnpSNG53VU5ZRHd1bEVMakZhYTk5V043Y2pjczdUU1NsRExiNHVnSjdUUW1ETkdVNER5eDNyZ2hJZmZyU1NXM2ExUS15Z1hkR3NDUUk0?oc=5",
+   "summary": "Cardano Price Prediction 2026–2030: Can ADA Hit $1? SunCrypto",
+   "published": 1798709151,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798709489,
+   "id": "36efb51b996afc4b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43d4da5b97727a2f": {
+   "title": "Sui Price Forecast & Predictions for 2026, 2027, 2028–2030, 2040 and Beyond - LiteFinance",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFdXprN05hZDUxSTRXYjhCR29IRTB2Rm03WFhNbmVkTGRVOWZ2UnhXSVZna2Z1TlIzdDJ3NnY5OHdqR0Y0WjhfOHRHaC1SRlJaMDBFZ1hBU20tcW9QQjRSa2UxQ2Vyb2JSbFVJLWROeXNTOHlRMHY3VzNkMHg?oc=5",
+   "summary": "Sui Price Forecast & Predictions for 2026, 2027, 2028–2030, 2040 and Beyond LiteFinance",
+   "published": 1798698154,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798709489,
+   "id": "43d4da5b97727a2f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "aaf421bd18b9714a": {
+   "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - KATU",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOTJtQTY4ZnhZdzVfajRfbjJQUUpyX2ZjOGlseVluNk9wUlVsUGY2dHdJRWtLTFJiSkxLSVV2VXo3S243WDNrR3JsaTVuWmN5OElITkt4QnNoWnVpajFXXy1TZ2l4TFZlbmdxVHBpOEZPN3FvNjFoTHpwbXk4OHNtcWZYQ0UwVlRnS2JkanhfY09GYjBnNURMQzc1SG0zazRmV3pyWnBlbjJMTVMyWWZXQk9oYmVWMjQ?oc=5",
+   "summary": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation KATU",
+   "published": 1798686017,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798709489,
+   "id": "aaf421bd18b9714a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 11
+  },
+  "ec91a3c192139fc5": {
+   "title": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZHJ3WFJXVDZnenFVOTRvTzNNMS1LenljSXNqQVBJTldWX2RTSktGcDFSSlh5YVBIQUFmWW4wR00tUlUzTkNBcWV6V0lfSWxHd1hWRmgtbVFOeXgzTzFHdGdZSGlib1hGTzY3SEV3aWE4c2dsM2dvZnJMR09rYVFFelBhZGMxMXo5MVRjazladGM1SjdvQldNdGtEYU15NjB1eW9CTFZrLWYxT3NFeUR2ZXl6Q0RhT3F3endmU0RHaXduUHJTQW1SMmxMaEc2bzl4NkU2WjJHWXRoOEJkNDdtaWM1Vko?oc=5",
+   "summary": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions Anadolu Ajansı",
+   "published": 1798706815,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798709489,
+   "id": "ec91a3c192139fc5",
+   "score": -0.834,
+   "words": [
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "eefe6803e720cadb": {
+   "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WOAI",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGMwVVVKYXZlTHFDc0twTnFhUFpLeXRHbXhYLVl0X2I3UEZGQzBuMFhXQnM0TktUd1pDczR2dXAxR2N6dGJpek5CTk9uVlZKeW9YbGdmTkZjVnVGUGJrcHE3QzhhVnhzVzRSWl8waUlSd2Q4ZHZ0Vk9SZExTVmZibDVFQjVoLWE2eXhOOXVlZmw2NGFzeWJOOTgyR3FmY2l2WldKNFp6TzJ5ckVFbjl4OGZObFJrN2trWnNtV19JTFpIekdHQnc?oc=5",
+   "summary": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation WOAI",
+   "published": 1798667247,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798709489,
+   "id": "eefe6803e720cadb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 11
   }
  }
 }
