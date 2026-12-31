@@ -1,39 +1,5 @@
 {
  "articles": {
-  "102f8228864499d1": {
-   "title": "Hong Kong Links Instant Payments to UnionPay QR Network",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/hong-kong-links-instant-payments-to-unionpay-qr-network",
-   "summary": "Nine banks joined the Dec. 14 rollout. The Hong Kong Monetary Authority puts the network’s reach at more than 100 million merchants in over 40 markets.",
-   "published": 1798538461,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798538514,
-   "id": "102f8228864499d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1d0eac0eccc04dc7": {
-   "title": "No New Crypto Regulatory Framework On The Horizon, Government Keeps Exchanges Under AML Watch - Free Press Journal",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjFTcHZ1ZEJGSWMxTnV6UGtaV1hmVTY3U1hKZGswejdjSS1qTnUzSzNQTi1GcS1lQmJ3U1cwWGtUR0xNeGxTRElUY3pHS0Y4cEJHUWhUV3VhR2VKUU10SGdvV0FuU2E3d1ktVW45TzdLTUtGMzlqM3RlUi1tYU1sRkd0aDRJNGJrYmJZNHR2R21GdWtyZG1vNGE0Nm5hUmFiZmYzczVaZUFCZHpOcmRvdFBRU21RaEZrbVRtQ1dVTHdTcERfZ05hVFV1QjRMUdIB0wFBVV95cUxQWFVUNXFfWGVLVUZsek5IamlKM05HamZzd3ZmUkZJY0lhTk96ZkJNbTYwdldDdG55VFVvX3g5amZVQ0s2anZJREtyUUVnd2FJc3cxNUVSZmhlQWVIaTU4dkp0VXVEY0xsSXlhanB1LU82MDNjZlJhTDFiUUpIVmhXeEVYQWZ1TzF4TXhpQjJwWTZuRUN2ZTc4X0NVRVNRMGVxbm5pY1o5amkzclFrdVZWcTk0T1BpZFUxc3lXYlBGMXp4TEVCSFFxRE96czh6MFJTZUJ3?oc=5",
-   "summary": "No New Crypto Regulatory Framework On The Horizon, Government Keeps Exchanges Under AML Watch Free Press Journal",
-   "published": 1798538019,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798538514,
-   "id": "1d0eac0eccc04dc7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6c684d900af3ee3a": {
    "title": "FCA Poll: 12% Would Let an AI Agent Invest £100 Without Per-Trade Approval",
    "link": "https://thedefiant.io/frontier/ai/fca-poll-12-would-let-an-ai-agent-invest-100-without-per-trade-approval",
@@ -70,80 +36,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "7464f7aa2944190b": {
-   "title": "Singer Børns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it",
-   "link": "https://www.marketwatch.com/story/singer-brns-sells-charming-l-a-bungalow-for-1-3-million-just-2-years-after-buying-it-7125ca41?mod=mw_rss_topstories",
-   "summary": "“Electric Love” hitmaker Børns has sold his California property for $1.3 million—just two years after he purchased it.",
-   "published": 1798538460,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798539076,
-   "id": "7464f7aa2944190b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2c70ead40169d6a": {
-   "title": "Draft Would Give Bitcoin Wallets a Shared Signing Format for Quantum-Resistant Addresses - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU0VaSnpKTDY5aFRyMTIycUdQT0wzYjRUcEJJeTZRdGFhWXlMQmJEeVM5c3l6RTdEX2IzdHhGMFFzZjJkV3FWM2s4cWs5V1FYTV9BTVdSeExXT21ObXBYM0g1Wl9hUV9OQ3JJMm5jQ0xISU9RT2dIRklNMVB2TlBmcGJ2cm05bWh0dmczQTNJeFJSaGNVV1d3VlZkbHo3aFh5cWpjSUtqOFdtb2V5ekFvdDRTbXNMZ2Z2?oc=5",
-   "summary": "Draft Would Give Bitcoin Wallets a Shared Signing Format for Quantum-Resistant Addresses unchainedcrypto.com",
-   "published": 1798538400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798539076,
-   "id": "e2c70ead40169d6a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4e04d0289e03d76b": {
-   "title": "Lido to Vote Jan. 11 on Ethereum Quantum-Defense Plan - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aV2d0ODJaREg3dG9YazJLdUxYVkFucTFCbXoxUnhJdGVCRzV0eWhiNy1KTjJSNHkyVHhwbUxBd3B6X1lQOVNGekUzcHZfblZIeWJERw?oc=5",
-   "summary": "Lido to Vote Jan. 11 on Ethereum Quantum-Defense Plan bloomingbit",
-   "published": 1798537893,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798539076,
-   "id": "4e04d0289e03d76b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e4b286082d5ce0c8": {
-   "title": "Buterin Says AI Cryptanalysis Research Is Making Rapid Progress, Urges Faster Shift in Ethereum Security - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NTlk1TkVSSVZWcFpzRHNjaW9DY3lWYWNDaEpndzVNNHVRUnREYkJhQWNXY1Z5aG51YlU0N2FIM2Y4Z3RZM2xrUHJWQ1kxVVNuWnRxSg?oc=5",
-   "summary": "Buterin Says AI Cryptanalysis Research Is Making Rapid Progress, Urges Faster Shift in Ethereum Security bloomingbit",
-   "published": 1798538163,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798539076,
-   "id": "e4b286082d5ce0c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "88cfe9a5b8829b39": {
    "title": "XRP price at Dec 29, 2026 at 6am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS04ybUtOaG1SWURCMks2OUdfajAyOWFkS2RaV2FDY0tCdkp4REUxU09DYmdpX29sZWFseWxicVdSaUlVNVkwN3NkS1JLMXV2cWlMSXREODZkbmJjckx3ckU1Mks3SlRhVGlRd09GNG5vQnZnclFkelB2aVZMa1ZhNndOb05ybWVuRU12dC1tREJTOGo2TlBRQWNNWmpPUHdGb2gtQUZoSkJBMTVEWUE?oc=5",
@@ -162,61 +54,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "122323d13d553ca5": {
-   "title": "MEXC VVIP BTC Launchpool: Stake USDT to Share 1.1 BTC - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbjR6WEVJeWNLTmFBd0trRFlua19sTVB3ZnFQYTNaaUxLNmJlbTZNemZTRmR6TU52SFZ3akFkckNESFZ6dzRIdkFjUUN6X0lzZTVqSmt3WlBLTkpicWlDT05qZU5hSC1RV2dPZGRUYWE5b2kwdnhGVjF3a2VZOUNYYWRsYXRLZmI1?oc=5",
-   "summary": "MEXC VVIP BTC Launchpool: Stake USDT to Share 1.1 BTC CoinGabbar",
-   "published": 1798538400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798539076,
-   "id": "122323d13d553ca5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "81116d8add04c3b3": {
-   "title": "Litecoin Closes Below $40, Ending 13-Day Run Above Threshold - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIaUVQeG8yVnNScUFWYk51MWo4V0F1UERfaEx4OW9KSzdzSWpPaElzYVhZMW1lc0VBcmJ0YXBBM0M0enRIOVlfRndJN3ZNaVpDVE1KOFZ5RWFBdw?oc=5",
-   "summary": "Litecoin Closes Below $40, Ending 13-Day Run Above Threshold TOKENPOST",
-   "published": 1798538266,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798539076,
-   "id": "81116d8add04c3b3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "737897a833645e54": {
-   "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlQwM0o1YjBkUDFJMnhmLWV6QWE0c0hmNl83YXpHN3BFRWd1S0FCMU5BVjdXOW5zUzRhOFZ5U2h5a0lyeFlQRkNqbmhIOVV3ZUMtRHg4VnlRYTVzeDdtNW1NYUF6c2Rta1p0SU9XR2o4RUdyc0xxTjRoSzZTN3AteVEyb0FBcmoyZlYxaC1qR0ZJSEVQNkVxa0VzTQ?oc=5",
-   "summary": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? The Motley Fool",
-   "published": 1798537982,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798539076,
-   "id": "737897a833645e54",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "2aafe3b2ca7e7871": {
    "title": "What’s Bigger Threat to U.S. Than Russia or China? Federal Reserve, Says Trump in Post - Credit Union Daily",
@@ -305,25 +142,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c8abaa25a95e5463": {
-   "title": "After crashing 41%, is a V-shaped recovery on the horizon for Nvidia stock? - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObFFxRFZ0TUZZS2RWVlpaSFNVOUVaZkV3cEJETGhxQnMyTzNnZXpxdWlLQVQ4ZUlYblNPU0p3QjhRUXZETnh5bDUwZEdUbExsX0pqZVNDWlRhdGsxakhJT3BtV0QwZExoWC12VzU5Z0VrekZQbkNvajRuNGRXbG1QZGFMWlM?oc=5",
-   "summary": "After crashing 41%, is a V-shaped recovery on the horizon for Nvidia stock? Yahoo Finance UK",
-   "published": 1798538132,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798539672,
-   "id": "c8abaa25a95e5463",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -621,27 +439,6 @@
     "BTC"
    ],
    "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c931b7035b26ee29": {
-   "title": "Bitcoin down 44.45% YTD, Gold stalls above $3,500, and why the next Fed hike could test $32K–$38K - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcGxmWjRtNzgtclNmZF9LSDdiejJ1TkZRbHdURHowMW5qRkNvV2QxWDh5c21rSEZGeFBITG00YVNheTJCRF9vQVBOdmlqTmw1VE1IZzhHaXcwaEJOWWFPZW1vczNnQXVGQTFWQ1BYOXpnRF84Y0h5aUJfWUhqOVdNLTdrZnYyNEd6YjdLTm1yeUtxLXJLSmZRV2FqR1RQZXFtZldXZTRvZ01UNTgwbkJKbzg1VDltLW4zdlZKOUMwTlIyT3c2akNxR05keFZmVHg2UWtJ?oc=5",
-   "summary": "Bitcoin down 44.45% YTD, Gold stalls above $3,500, and why the next Fed hike could test $32K–$38K FXStreet",
-   "published": 1798538478,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798542114,
-   "id": "c931b7035b26ee29",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -2319,23 +2116,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "bb6734536fae128e": {
-   "title": "MiCA: the ESMA registry accumulates errors - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSW56OWkzcXNaazV4SEJ4aWU2R3NWaWVrLUQzUHhLNnFrM0tXZnh6TndKaGk5b2paV2dfVjhQb04wNkVqaXU2Z0l6Z3l4T3FZNmotLWJJLVUwRTFyMnZfdzhlTU5UcnBmUGlYX3lxUkc?oc=5",
-   "summary": "MiCA: the ESMA registry accumulates errors Bit2Me News",
-   "published": 1798538419,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798546874,
-   "id": "bb6734536fae128e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4bf006aab5cd8a79": {
    "title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkRiUG92T1R0MzhrR3JhUjVJS1lJZjkwRWIzdFBFX05PN0ZyNFdCdHEzN1Axa1RlTVNZak5BZmZaMUNsT2pheHVZZzBxMzhRclZ4Y2tFTVl3MWhGNm9jMHpzam40a3lFa19VNG1yenUyb0pmTThSLUE5WUZBUXdsZno5M2lNNDhGUFVHS05La2U4c1VTaUNCTllBeVBFS0RheGZwNkF4dXljUQ?oc=5",
@@ -2573,23 +2353,6 @@
    "coins": [
     "ADA"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "99688f3ac153cbce": {
-   "title": "The first Vietnamese cryptocurrency exchange has revealed 16 cryptocurrencies to be selected. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDh5RUUzdmk3NEdvMXpVRUNRWHJWdG0xd2I1bmZSOGJLeFJYcmk3VE1JZDJRbzUwUjJuN3lBOWh4UmxzbWFXZUIzcy1uY3Q0emVObExlSDVOT2tCa1p1QlVaQ1FMLTVXc3I4Ym5IYzh4NExxMUpUNnpyenl3OE5zbFZjVGN1NThMeDlhZnByeTlxREFROEd6bm1zZXpkbG8?oc=5",
-   "summary": "The first Vietnamese cryptocurrency exchange has revealed 16 cryptocurrencies to be selected. Vietnam.vn",
-   "published": 1798538344,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798547500,
-   "id": "99688f3ac153cbce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -8752,23 +8515,6 @@
    ],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9cd0557a307ecb29": {
-   "title": "Trump Calls the Fed America's Biggest Enemy. Here's Why - and Why He Can't Stop Rate Hikes - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXZ1alVnMHMzZTVZRng2N1ozZXd4bWI5MG9Yd1Z2MUI3THVGMGJYajJxdzFXVUg5VkxER2tIbHNkOHhESFpPRTJPU2p2clloN2Q2TFNNcmhITVZIam1iZ2VsZGN1a05oY2ZmdFlzRTRoUzlwZ201OXlYdHZHb1RFZTFZSnVRWXNhWFZDUDNMTUs2MHF5MFc4cjR3?oc=5",
-   "summary": "Trump Calls the Fed America's Biggest Enemy. Here's Why - and Why He Can't Stop Rate Hikes Moomoo",
-   "published": 1798538308,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798562394,
-   "id": "9cd0557a307ecb29",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -25713,27 +25459,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "aa0ea2dd0a584f1b": {
-   "title": "Ripple and Stellar outlook: XRP and XLM eye a bearish course ahead - Mitrade",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTByOFlOYnBobHdUVTBEbTBQVnVuTU1HekRKWk0ycV91YzZiSkx6cExZYW5hck1FaHZHaGEyaThZdktvWXE1U2pJOExIQnQtQ05tcWdWMHkwV2ViUW5RNzFaZ19Ua0tHckNiRjRhYmZEUHJDUFptY3ktem1USUlERjlnZw?oc=5",
-   "summary": "Ripple and Stellar outlook: XRP and XLM eye a bearish course ahead Mitrade",
-   "published": 1798538428,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798621672,
-   "id": "aa0ea2dd0a584f1b",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "492e1e3d15a1fcb0": {
    "title": "BNB Price Today | Live BNB to USD Price, Chart & Market Data - Binance",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sS3kyS0RHQk9NTkRNbnIybUJYTWhCa25RU0VOdndoN1ZHbHdCenRQVDRjWGliaFZfdWc0SXRqRjBQVmpxdnQ1Qnl6QjNoTHp4?oc=5",
@@ -28972,7 +28697,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "77298a7ad93e7a03": {
    "title": "Trump Is Furious at Fed but This Economist Says Hikes Must Go On - NVIDIA (NASDAQ:NVDA) - Benzinga",
@@ -40707,7 +40432,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e27d84ba634bbb0c": {
    "title": "ETH price range on Dec 30, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
@@ -43108,7 +42833,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "2051bb8f73f2bc0a": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -43706,7 +43431,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c3f378a87a5a5359": {
    "title": "Dogecoin’s 19.53% 30-day drop dwarfs its 1.01% rebound - Cryptonews.net",
@@ -45857,7 +45582,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "0c95feb15b6a5761": {
    "title": "XRP price at Dec 30, 2026 at 6pm EST Prediction Market - Robinhood",
@@ -46282,7 +46007,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "47941de1c7335988": {
    "title": "India Isn't Ready for Full Crypto Rules — Parliament Panel - CoinMarketCap",
@@ -49184,7 +48909,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f333343bb45e6fed": {
    "title": "Cardano price on Thu at 12:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -50168,7 +49893,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "433066153930fc18": {
    "title": "Binance Will Support JPM, MRVL and ORCL Cash Dividend Distribution via bStocks - Binance",
@@ -52247,7 +51972,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "0e6822b87f093b6d": {
    "title": "LINK Posts a +7.02% Move With Turnover at 0.80x Median in CMC Data - CoinMarketCap",
@@ -52300,7 +52025,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "af3501a2770028a4": {
    "title": "Costlier Debt Could Squeeze AI Data Center Developers",
@@ -52534,7 +52259,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "06b6a90bee5b8fab": {
    "title": "Dogecoin price on 30 Dec at 1:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -52747,7 +52472,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "fd2d6a4b1d408390": {
    "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -53310,7 +53035,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3c080b0e64c5d056": {
    "title": "Nvidia Stock Forecast: What Would Happen If AI Data Center Spending Fell 20%? - CryptoRank",
@@ -56701,6 +56426,154 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
+  },
+  "fa8d103b9123556b": {
+   "title": "Ethereum Hegota Upgrade Split: Independent Post-Quantum Validator Migration Explained - Phemex",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYjk5NDd1RktpMmlZam54Ym5zeUNfYTdpN2ZRd0JRYVRNOEgzSy1VT09zT2Vmb21XeUt5NnphSmY1UlpWMmYzaGdXcVBVQWw0Q0NfVkY0R09uVWppT2RDTldtWGp2ZGF1RWIxNlZkT3c1SjhZM2xFWFdDM2N0bjhtZ1hR?oc=5",
+   "summary": "Ethereum Hegota Upgrade Split: Independent Post-Quantum Validator Migration Explained Phemex",
+   "published": 1798701035,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798711304,
+   "id": "fa8d103b9123556b",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cea4a4d2d3fcc207": {
+   "title": "21Shares Pulls the Plug on Three More Crypto ETFs With Combined $16.14 Million AUM - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczRBYjVZQzF6dlE1ek9vak4xdFpwYThVTnk3VjNaajhlbUhtZUNkODRFRFFCMTFIVjB6WjdGM0FkR1lRSHlobEJ6MmJLakFnWDNiWmF5MjNOSnNmWTBKRmJxS3BOcm5xQVpndlpyVnN1bTZVcWNqY01RWG94aWRpNWJuRlJhTDZZcWU4c1JlRkMwZU16RE9mZk1UNjljSllCMEZSSWxLV2tHV2pQc2VoYWNUREVKZ05mVFR3?oc=5",
+   "summary": "21Shares Pulls the Plug on Three More Crypto ETFs With Combined $16.14 Million AUM CryptoRank",
+   "published": 1798673643,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798711304,
+   "id": "cea4a4d2d3fcc207",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ee442eac99e9b94": {
+   "title": "Five U.S. agencies warn on the math that protects Bitcoin - roundtable.io",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb205dVZRTjJlNW9HMFA5X0h6ak1oT2hqbjBza3dDdklJa0xoMUFNdjRBWXZpU000UFRqX055cjhZWjBSdVBYd2hhM1h0UWVnZjR5UWFGelpXQWNRc285R0liVXZheUQ1TzB1YU5Oa3VfelB6Tm4xeGRaQ29OTkdQV0lwUUdHb3M4VGJF?oc=5",
+   "summary": "Five U.S. agencies warn on the math that protects Bitcoin roundtable.io",
+   "published": 1798710859,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798711304,
+   "id": "8ee442eac99e9b94",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b957cb6f668467db": {
+   "title": "THUG Price Today | Live THUG Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83OXd4Z2xnbDRBRUdMUzk1Xy1kZjJKaE11Zkp0T2Z6MG0tSUhSQjNzRWVWMDRxUkFPX0YwU0plRV9FZzl0TlFaZXVpQVYxaEVXeWc?oc=5",
+   "summary": "THUG Price Today | Live THUG Price, Chart & Market Data Binance",
+   "published": 1798647180,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798711304,
+   "id": "b957cb6f668467db",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8eee7085edb034db": {
+   "title": "Cardano’s Leios Load Test Processes Data at 30 Times Mainnet Rate - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lczJtYjZuRkdSenlLdUNEWkxQTkh3OFl2Z0d4TmpPaGpaUmFUa3c5SndzVUFkTmV6MXJvTXJ0RHl2d0dVZ1V6REtORGxCLVNvLUgyZzNMTGJwbWc?oc=5",
+   "summary": "Cardano’s Leios Load Test Processes Data at 30 Times Mainnet Rate TOKENPOST",
+   "published": 1798710201,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798711304,
+   "id": "8eee7085edb034db",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0caa9cc05486d3b5": {
+   "title": "Blackpool vs Doncaster: Total Goals - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rRnBod1pOQXBSX0hKbmYyXzZUci1fWnNlaXhGMTk1MWN4X1VZbURUc0N5allua1lfUmRTUDBXR29TMXlfQkJld1VsVnROQl9ZM1JSeXp1RVRHanp5dHJTYlNwbHM2X3lUY09ZRF81TFVXbk5ReHdB?oc=5",
+   "summary": "Blackpool vs Doncaster: Total Goals Coinbase",
+   "published": 1798641700,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798711304,
+   "id": "0caa9cc05486d3b5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1159f7c6338fa814": {
+   "title": "India investigates CoinSwitch over $5 billion crypto transactions - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmpmMTAya3lZNEtjNU83VElYb3dPQU5BdFNuQ212NWtyZUlseTNVcGx0TDJ1Yk00bVNsZXpHTTNwVlo5Y0tXeHVPUHFvakdmcHVTSlJVdmkzRUJiNVlNTmhHcGFzUUlRZEFhWUFsNkVsWXk5OGc3MUtXQlJLWjBKWkppYml3bmh6RXRnV2VBTnNpZFc2TGlJMnhYRVJfQQ?oc=5",
+   "summary": "India investigates CoinSwitch over $5 billion crypto transactions grafa.com",
+   "published": 1798699513,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798711304,
+   "id": "1159f7c6338fa814",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d264aa00a2d55be0": {
+   "title": "Markets fall for 2nd day amid bank sell-off, US Fed rate hike fears | The Pioneer Dehradun - newspaper - Magzter",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV2FwMU1SSDg5R0wzZXRPLU1uMmFza0ozNXRnUFpVWXpubzVoc2d1bEhRTktjMWdDLW1LUTRGQkNETzBocXF6TXdKTnV0TUhDOExld3BkZVNDQXZqS3QwVm5rX2NldDVwM1lvVFl4MmF0OTJyMVhmaW1uVTl0TENZMTRPcHlVNFh6VGNNbVd2YjBjMXRfNW1iWGJpUWJYbUM3YlVIRk5NN2p4SWFjOTFEVnZpSWN2QjAzTU5JRUY2UFBpU1NqSDlF?oc=5",
+   "summary": "Markets fall for 2nd day amid bank sell-off, US Fed rate hike fears | The Pioneer Dehradun - newspaper Magzter",
+   "published": 1798708080,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798711304,
+   "id": "d264aa00a2d55be0",
+   "score": -0.992,
+   "words": [
+    "fall",
+    "rate hike",
+    "sell-off"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
