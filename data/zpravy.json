@@ -1,62 +1,5 @@
 {
  "articles": {
-  "2f542e758e6c442f": {
-   "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
-   "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
-   "summary": "Bitcoin Magazine Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks Judge Lorna G. Schofield gave the Commodity Futures Trading Commission seven days to comply, suspending approvals for contracts with daily trading volume above $1 billion. This post Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks f",
-   "published": 1798573435,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1798573640,
-   "id": "2f542e758e6c442f",
-   "score": -0.885,
-   "words": [
-    "halts"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "39663d5b101b6f03": {
-   "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
-   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-   "published": 1798573260,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798573640,
-   "id": "39663d5b101b6f03",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ec376308a9ba23df": {
-   "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
-   "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
-   "summary": "Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Finance presented its report on virtual digital assets to Parliament on Tuesday and asked the tax board to assess the 30% tax and 1% TDS. This post India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehe",
-   "published": 1798573817,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1798574502,
-   "id": "ec376308a9ba23df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "1644b28a2192ce63": {
    "title": "Lean Code for Langlands Claim Passes Initial Checks",
    "link": "https://thedefiant.io/frontier/ai/lean-code-for-langlands-claim-passes-initial-checks",
@@ -73,23 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "b2a3769e72a9305d": {
-   "title": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection",
-   "link": "https://thedefiant.io/news/regulation/uae-targets-jan-1-start-for-crypto-tax-data-collection",
-   "summary": "Covered exchanges and brokers are expected to ask new customers about their tax residency. The UAE plans to start sharing 2027 records with foreign tax authorities in 2028.",
-   "published": 1798573739,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798574502,
-   "id": "b2a3769e72a9305d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9421f2fde57c59c1": {
    "title": "Bitcoin Supply Aged 6 to 12 Months Fell by 585,000 BTC. Was It Sold?",
@@ -109,25 +35,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "631c4072a1108065": {
-   "title": "XRP Price Stumbles! Can Remittix Become PayFi’s Biggest Player? - TechBullion",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFVMVWpsbW9KQ2puYlNYbm5QZnM4em03REFjQzRtQjdhbnFtRW0yRW1iQUhDcTJvLXRaQjJDeFNCVlI1QW9rOHM5Y2xmTHR1Y0VFQlN4R2RNRmRiRWVISWpwZXd2ODdZbUZEcmJ3cjhwS3hyU1p5MVhveElkZndhOTdQVHVQU2lpUG1UWkxn?oc=5",
-   "summary": "XRP Price Stumbles! Can Remittix Become PayFi’s Biggest Player? TechBullion",
-   "published": 1798573504,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798574502,
-   "id": "631c4072a1108065",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c41d41cb59561ace": {
    "title": "India Panel Says Country Not Ready For Crypto Regulation - Bitcoin Magazine",
@@ -224,27 +131,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 5
-  },
-  "0897d801c8f6d900": {
-   "title": "Kazakhstan Launches State-Backed Bitcoin Mining Project, Taking 10% of Every BTC Mined - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV2FzWnFDSGw1Z0pVZE42d1lSTlBCRDVFMVRJblNnWFZZVzVCNXFqOFNoVVdCS0tEYU5qQ2lyUzlNMEx5SWFuYTduSVNBMDEwTW9PbVNGT0FDQmVFN2dwTVBPcW5BLXVGREJSQ2Y0Y3ZwMFk2eXdSakZxb2pXY3BnMWhkd2gyVlZtX0JmOXEwWDFlZnFsY0Flakk1TWZacFZ3LXIwa0FRc2Q?oc=5",
-   "summary": "Kazakhstan Launches State-Backed Bitcoin Mining Project, Taking 10% of Every BTC Mined Yahoo Finance",
-   "published": 1798573495,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798575072,
-   "id": "0897d801c8f6d900",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "22b424d7a2bc418d": {
    "title": "Bitcoin supply aged six to 12 months fell by nearly 585,000 BTC in 30 days - PrimeXBT",
@@ -2118,26 +2004,6 @@
    "big": false,
    "cluster_size": 23
   },
-  "ecdd2649f79fefcb": {
-   "title": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? - AOL.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xRFpreHdhVXl5YXA0RGQwSHg2WDJYZEM3MUlvWEE4M3N5WHNpUE5UTFo5b2dyRmlEWG0wUklvMWVhOEJvYXQ1czlTN2xPVDNtRU1qbF8xX0hzM0txOHAtOGZtaHNLek1BNnNVVzh4TWVIa1NrSl9WOA?oc=5",
-   "summary": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? AOL.co.uk",
-   "published": 1798573481,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798582276,
-   "id": "ecdd2649f79fefcb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "85f707619942889e": {
    "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027 - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQODZuMHRpVUhDNVJQOGU0OGZibU9VOS1QWFV2RWRiMGZ5aGNCRHVPQkJTQXdMcXM2c3U0aTg2NFY3VnJSbVBDVnJ5ZGMyLTFXM2ZaMEV2SFkzQWZHN2phOUdWRkJsNHZXTU1uaWZtbXYzNlNkWWE5M2E1S0o3ZHMwSF9HSmxxbDdyZnRrQWw3UHNiTUs2UXhQeFNVUQ?oc=5",
@@ -3383,27 +3249,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "dcdfdb21035d057f": {
-   "title": "Cryptocurrency Exchange CEX.IO Halts Withdrawals After Detecting Unusual Activity! - Bitcoin Sistemi",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2czUFlOaXJFTFZDdVFjSUVRT2ZLTHNyT2dmQzJZRFk1UDB4bXhOUjZCY1llRVpNSEt2WFR2b0lqNEFhWUd3Ym5XZ1pLS2dzU3NUV3ZQT25pVzF1cmlvdmxxQndMOW41MlpRWGJMbGhZcUhOY3BPZEI0MXNXdjNNZ1pXTGJVV0R1OWF2LWtFUTJqM2FiVnNNU3ROeUN2RzhaU1NGWGNReWc1OFgxNmlfWXFB?oc=5",
-   "summary": "Cryptocurrency Exchange CEX.IO Halts Withdrawals After Detecting Unusual Activity! Bitcoin Sistemi",
-   "published": 1798573268,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798588913,
-   "id": "dcdfdb21035d057f",
-   "score": -0.782,
-   "words": [
-    "halts"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "feb0cd7e13bf66c0": {
    "title": "Dogecoin price on 29 Dec at 5:45 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyRlNjVU5ZWE5selZUdVZmVW1FY3ZzZmJhSWpyTEdMdjJ5c1h2bTQ1aXByOThnSmN1NkVGV3pfSHJveXpadE1hU3l0cHVWeFlJM0R1UUgwQmRPd0Z4R0J1Qjh3Vk9la29wN2tqSkNLcDZCQWVPSnc?oc=5",
@@ -3460,27 +3305,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7ff5a21776b56bf0": {
-   "title": "U.S. Judge Blocks CFTC Approval Of Stock Perpetuals, Suspending Contracts At Coinbase, Kalshi - Bitcoin Magazine",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0dWFnMXhFYVZ5dkRVN2E1WHZucjF3UHQybWxIWFpSUDNpbk1TNXR0U3l3QVk5VlRCN1BqNDQzQXo4WF9GaU02S2U0ZzZ1V2NCTFFrblRYYm95NzE3U3gwVzlCLWVGeGZXSnBtNG43YkNrbF9CYlFidDZ1dlhvZw?oc=5",
-   "summary": "U.S. Judge Blocks CFTC Approval Of Stock Perpetuals, Suspending Contracts At Coinbase, Kalshi Bitcoin Magazine",
-   "published": 1798573577,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798589473,
-   "id": "7ff5a21776b56bf0",
-   "score": 0.635,
-   "words": [
-    "approval"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "38318ab0d3d41308": {
    "title": "Bitcoin Realized Cap Drops 6.6% as Capital Leaves - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMFMyUnB0VzVHOE9xVEdYaFpOZ3liOGNhdFV5LVpleW5xOWg0azJmel8wd2cycU40azNfRm55LUdQUHBZWWE4Q2kzUUFsS0lITmx2Qkxmb3pXUFhqaHFrY29rQUx6TE0tUjBkZWF4S0o0U3lTZEE5MndPNmR5TmJSYmFEeUxyZnlvT2l4VVlob2pjUQ?oc=5",
@@ -3517,26 +3341,6 @@
     "ETH",
     "SOL",
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "ad63ef30b1fb218e": {
-   "title": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0teWppRDRVbEZEWk16OWQ4T1VxOEZrY1ZIX1BleEJkc1AzVDRiQmdRbHI2cXBtazFNcVBrYmtjVDNXN0NkRm9iaFpJREFGLTd1dXg3aXRRUUU3Ukc4bE1YZGwtY3VhSDhsVkR4Q3YtUGg2M3ViYUE?oc=5",
-   "summary": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? AOL.com",
-   "published": 1798573481,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798589473,
-   "id": "ad63ef30b1fb218e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
    ],
    "macro": false,
    "crypto": true,
@@ -15094,25 +14898,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "e23b912298a6b431": {
-   "title": "Dogecoin price on 29 Dec at 2:45 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfTzhPaE9IRUNza3VJN2FObWRsWDZQbVh1em9PZFJISlNMZ1hqOG5Vd3NYQU9NZUs4VDNBUEtsSWdyVWhTdi13THpPMDRwM3MxcHlZOVJkX1VGNmJBb1duQ2p4LW5oZ0RZZF9PLS1rb0t0dUpqeVE?oc=5",
-   "summary": "Dogecoin price on 29 Dec at 2:45 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798573500,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798635091,
-   "id": "e23b912298a6b431",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 29
-  },
   "0b3dd624c78b67eb": {
    "title": "Vietnam agencies sign crypto market oversight regulation - Vietnam Economic Times",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0hiWjNHcER1aW55aHNQaDhXRFRoUzNNX3hvc3o0TkRxWlNQSWhjYTF3SDRGa2ZqdmpZUy11UmFoQWdPdVJIZmlQUy04Z0dKSXVQRzlDRllubWU0NkhTOXl3LWlkV053akM1VzNydjRjZXloXzhKdnRQWlgxMWluWEVKQXFuM0pHQkRfUQ?oc=5",
@@ -18064,26 +17849,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "a625e4c3d0cec3eb": {
-   "title": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? - AOL.ca",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XZklFM0hVQ0V3bm1SU1hlMDVaX01Nel94YkFMOWphMk1kS3B6TXhQNm5yM05oYU1YeFZIX3FzMHg3VGVIbHpyTWNWY1lyWG8tTzlrV2xNM3lSRk5iVGdzenZhODJ5bHJFWUMzVnpIUUxNUkpn?oc=5",
-   "summary": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? AOL.ca",
-   "published": 1798573481,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798642265,
-   "id": "a625e4c3d0cec3eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "95a2ff90e207e547": {
    "title": "Will Solana Spike 80% After a Rare Bullish Cross? - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TZTk3TFRqWHRHN3dpeWt0ZEpWT0w1OTc0ZTZzTURWemxrdGZNTHJmSVprWU9WdUxLNDlBbTR4NWp0WW9iamE1WWx1SWRHTm93WXZBWVh4UWtGVUdwakN2bzRxTW1MTVVNaXQyNFdKLU96WWd0YTNRQnNn?oc=5",
@@ -19839,25 +19604,6 @@
    "words": [
     "rally"
    ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e9117de8573742ef": {
-   "title": "Ripple Rolls Out 24/7 Corporate Treasury With AI and RLUSD Returns - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GVlFJdUFmdGhIVUJiRDdUV3NZdGFpSDNaLWlNaXBWWUZfcEk2UW52WGxmVnZZa2p3T3NMQ1ZjSk94OUFfVFJTVU5ZWFhrekFLMmRXUkl0Uk9qOUFNTUFrbTVLb2dCcVpOQzM0S2JveXRWSXdMcWc?oc=5",
-   "summary": "Ripple Rolls Out 24/7 Corporate Treasury With AI and RLUSD Returns BigGo Finance",
-   "published": 1798573471,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798646506,
-   "id": "e9117de8573742ef",
-   "score": 0.0,
-   "words": [],
    "coins": [
     "XRP"
    ],
@@ -29697,7 +29443,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "fe5d9acd77c9b754": {
    "title": "The Fed’s Unfinished Inflation Fight Could Define 2027 - Mott Capital Management",
@@ -32221,7 +31967,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "aebd8a034dc660eb": {
    "title": "XRP price at Dec 30, 2026 at 8pm EST Prediction Market - Robinhood",
@@ -32918,7 +32664,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "80aca411d88c89b1": {
    "title": "XRP Open Interest Crashes 89% to Nearly Two-Year Low Ahead of Fed Minutes - CryptoRank",
@@ -39696,7 +39442,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "239d61a0882d96f1": {
    "title": "XRP Price Prediction 2027: Can XRP Reach $5? - Markets.com",
@@ -42971,7 +42717,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "a810ede0246a08bc": {
    "title": "Here's what could steer the Fed away from more rate hikes in 2027 - Yahoo Finance",
@@ -48249,7 +47995,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0abe7ca7b3f7595f": {
    "title": "Cardano Price Eyes $0.28 as Bulls Defend Key Retest Zone - Cryptonews.net",
@@ -53971,7 +53717,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "aded6688e416f4de": {
    "title": "Fed Rate Futures Price Three Hikes by June as Oil Spike Stirs Inflation Fears - BigGo Finance",
@@ -54554,6 +54300,106 @@
    "words": [
     "inflation cools",
     "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2c353902ae96e354": {
+   "title": "Bitcoin’s quantum upgrade could leave your coins exactly where they are",
+   "link": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
+   "summary": "The revised Waystone proposal could make it easier to agree on quantum-resistant signatures. Wallet makers and custodians would have considerable say over how much bitcoin actually gets protected. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798746352,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798746667,
+   "id": "2c353902ae96e354",
+   "score": 0.38,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "481c3c35b8f59dc8": {
+   "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSzJoeXFiRmV6NEJ6RHo0bU9oLWZ6bi1zMklRMUN4Q2F6Rk9LZ09LQlI0M0tDS1ZUZUVGNDdTdGxTSlBXSHNsNGRfUjg1ZVVSTVYyNDFXbHVscVRfRldIMFgzNEJVTk5nNWdPUERTMUhYTU51YlVERmhqeXFvVXJrYU1sRVNZVkhKM3ZMYlFTOHRCMXRldC00UWJOd3dCNUROY05VX1B5dmZaWmtMX1Q2MnBEV21IQU1PTjk4?oc=5",
+   "summary": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges The Sun",
+   "published": 1798740330,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798746667,
+   "id": "481c3c35b8f59dc8",
+   "score": -0.947,
+   "words": [
+    "crash",
+    "plunge",
+    "surges"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "2837cec2749c77bc": {
+   "title": "Binance Resumes Crypto Withdrawals for Polish Customers. You Have Until January 15 - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnZDR2lGTVhzQjZfT20tWUlOYmFHYVFob0E5aVFrY3RJaFVVY1huU2V6alA4R0RMNi13SHhSb0h1dGhaRUMzMkQ3Sk04R21LTE9taTJUTUx2ZFhqRXdMTl8wSEhTd0hNSlJVZnl5Q0VZUE84ZGlfQWVhbTVzcTNnMmp6ZDk4OXJCa0Nfckdmek5JbUh0R2hURkltTjg1Z05obTF4MmZoVXRmWUM3Tkw4eFpwdWpEamlfRXh1UU5aQ2x2d29mWkRCZXd4RzJnaW9fM3J2TFRn?oc=5",
+   "summary": "Binance Resumes Crypto Withdrawals for Polish Customers. You Have Until January 15 WEEX",
+   "published": 1798746196,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798746667,
+   "id": "2837cec2749c77bc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "61dfc3820599d1f7": {
+   "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Macon Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PYnlSM3lsOTByLW5SMnZnOWVPaW42ZThSeExxMDBtTzRwT1VLT2FucTB4ejVpcUlYUXJOcDZkc3ZHLW5xNnpQRExGdmJLZlNiMDBCS2gtekl1RDZ6Z0NJRjJqREhDdDFE?oc=5",
+   "summary": "Traders expect three Fed rate hikes by June as inflation risks rise Macon Telegraph",
+   "published": 1798741380,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798746667,
+   "id": "61dfc3820599d1f7",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f2edc3a1526d0284": {
+   "title": "US yields surge in 2026 as the Fed/Markets gets it wrong - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTGVidmt5RzZ2WXlFS2JzQ215WDVuSU5mYW85RDdwbWV1dFBTNlNxaUY1WGVNTTdxdF80VnI5OVE5Rm56QlVXOXBYWUJONVF3OGg4NzFtWGJrMjVEMU5laVpmYkRMRnRJRUh1RFZJMzBmX2lSWnhTVUZqT2JkdzdQdElzOExNWkl1UjRKaWczZkF3Zw?oc=5",
+   "summary": "US yields surge in 2026 as the Fed/Markets gets it wrong investingLive",
+   "published": 1798744253,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798746667,
+   "id": "f2edc3a1526d0284",
+   "score": 0.834,
+   "words": [
+    "surge"
    ],
    "coins": [],
    "macro": true,
