@@ -93,25 +93,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "46505e6a36b19270": {
-   "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNkw5VlVaZk13VW1ual9kV015TlZCQmNRZ1JUVjkzOFNhSGtKUjBrbldPRkxiZGNqdTNGVTZJcml0cmVzNXptTTdBUmdwd2FfODhvTlIwaGt4S1p5QTRlZEN6WkJNcGd6R2NxZmluZUV1VUtjWWhPQzFZQ3c1czk0Xy1QbDUwLTBKVTJrUG9kczkyXzVnRmljZGdVSTg2RWJreFl2UUszQQ?oc=5",
-   "summary": "Singapore charges Megaspeed over alleged Nvidia chip smuggling Yahoo Finance",
-   "published": 1798512300,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798514471,
-   "id": "46505e6a36b19270",
-   "score": -0.716,
-   "words": [
-    "charges"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "3462eb9fbafae6c3": {
    "title": "Bitcoin Is 449 Days Underwater. The Longest Took 1,177 for BITSTAMP:BTCUSD by EthanCryptoLab - TradingView",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnpzU2NndjRBZUxoY05WbnpORE82NTB6TVNMY1JJdlFTRjhHVC1CdE12OWZuSHlDQ3JIN1hvbVlyMVZmcXJ2SHpRRUVaTWVlVTRFZ3dxYmpxSDZHSXFfUzVZc0NOT1l4QVkxcWVxVjhNZnFTQ2cwZUZ3dm91dmJid0dvWjFScU5JVHhrVVpXVmNjWnVkWjhOUGJqTmZqYTQxeFExbGVtcw?oc=5",
@@ -266,25 +247,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ca6b1b6fd6ef7003": {
-   "title": "2026 December: Ethereum Staking Exit Queue - CryptoQuant",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZZXl5WHAtN3NDdWlfYVdXNGVJUjJTejNiMy13YWlfTTZ4ZHR6VlRBeHBpMkNJclhJaFpLeGljNFIzV0c4T2lKbms0SWRLZHRQcGJZdTNiUWhYcVpPZHRITDdpT2oxTE14VDg1OWdST1VRVEZvdHdZ?oc=5",
-   "summary": "2026 December: Ethereum Staking Exit Queue CryptoQuant",
-   "published": 1798512318,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798516913,
-   "id": "ca6b1b6fd6ef7003",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -6914,25 +6876,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cb1dd7d426664b6c": {
-   "title": "Coinbase Attacker Made 340 Attempts on 6 Platforms: Did They Breach Kraken and KuCoin Too? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQajR3ZkJHM1VDOUNWSzdsRWRBSmR0LWQySUVzNjU4V2M4emNCQklqb01wQ0ZEX2pYUW5EQWJTVHhhakp4ZC1KS3l3N0dfemZiX3NkdFVDLVcyVDlwNFJUZGxTeHBtLVg0UFJYeURaUzE4bkdHeS1mOGZIVF9yeEVlaWZqcWlsT2Y0V2Q0Z0VXRURQekRaYlp0cEtIcGZpWlFwbkxWU3ZCSE9rNTQ0LTFkVHdFQWhjYV9mSTVYczNqWXdNX0QyZlE?oc=5",
-   "summary": "Coinbase Attacker Made 340 Attempts on 6 Platforms: Did They Breach Kraken and KuCoin Too? Koin Bülteni",
-   "published": 1798512100,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798545692,
-   "id": "cb1dd7d426664b6c",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -56044,7 +55987,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "627c3789579fdce9": {
    "title": "Nvidia Stock Forecast: What Would Happen If AI Data Center Spending Fell 20%? - Coinpaper",
@@ -56437,6 +56380,118 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "80b48f818f463a77": {
+   "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
+   "link": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/",
+   "summary": "Offsetting positions across contract months accounted for 63% of the increase ahead of Christmas expiry. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798684828,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798685491,
+   "id": "80b48f818f463a77",
+   "score": -0.537,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9c0ba5a61708176c": {
+   "title": "Variational Opens All New Omni Accounts on Circle’s Arc",
+   "link": "https://thedefiant.io/news/defi/variational-opens-all-new-omni-accounts-on-circle-s-arc",
+   "summary": "New traders can fund accounts with USDC from four networks. Existing deposits and positions stay on Arbitrum until a later phase.",
+   "published": 1798685060,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798685491,
+   "id": "9c0ba5a61708176c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eedc42ae60364f66": {
+   "title": "The dollar just broke out. So why isn't Bitcoin falling? - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzR4SjlZN1E5Q2VmcU1Mb01lV0J0RXhCdFdOOGNWNmVRNHB4V1RQc2ltLVFOZGJxa2Nfd1V4ZF8tb3NFNmxrbGsySDhWS2RiVzFjQ0NmNGZ0d3BaY3hveUNocHk2MmN0Q1dWQlJBY1huTFliZ1ZRYUJzcUhZVUN3N25LZXoySlJoNlJkRkRBMUtaaWpv?oc=5",
+   "summary": "The dollar just broke out. So why isn't Bitcoin falling? Kitco",
+   "published": 1798684427,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798685491,
+   "id": "eedc42ae60364f66",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0c1f45b671624f6c": {
+   "title": "The World’s Most Trusted Cryptocurrency Exchange to Buy, Trade & Invest in Crypto - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9mNVFBcEFSOXk5ZlFrbldpaVpveXRNVkVtcTBodGppcy0wSUYzN1AzU2RJN2FUY2N1Y3FWVjQ3MnRaSkU?oc=5",
+   "summary": "The World’s Most Trusted Cryptocurrency Exchange to Buy, Trade & Invest in Crypto Binance",
+   "published": 1798676800,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798685491,
+   "id": "0c1f45b671624f6c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "382d36398e36de96": {
+   "title": "Bitcoin Surges Over 7% Intraday Past $51,000 to Hit One-Month High - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1g5bi1vYXN1NUVVV3hTekIwSTVJMDBnMEsyOFJhWVNVbGdHaUs3d0luclFsRjlCbFJFakN1emJWSjZUSFFNVnJLOWk4Z1VEU09rSTBjU2pjM3ZQTGFxNGZxTGpKclFlbUs1ODdGZ3JIbVBsRjYtTHRMMEFvblRiNndDZEFpbzZIdGtzQkc5VnBpS2NGc2VoQzEydHI0eXZwaWozYTQ0SVRUaDhpQV9fWWo0QXhIZXQyREM5cDRJZWRiZW8?oc=5",
+   "summary": "Bitcoin Surges Over 7% Intraday Past $51,000 to Hit One-Month High NewsBreak: Local News & Alerts",
+   "published": 1798682762,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798685491,
+   "id": "382d36398e36de96",
+   "score": 0.834,
+   "words": [
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b937f2fc61ba3515": {
+   "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObG50SGRGcHVRQWRvSW1aV3VmSGJQNmhFODBtenFrTjI3d0dqS1c5MUdZQl9OV1d6T29iSXR3eUFzZjEwc2xNUTNRMUJZVHNOQXZIY3VuZlRWUFJ2OTlUNEJDd3VncnBtUTV5RGx1eUhjSXp2Y3lyVTlJQ2NpdGQwczEtUS1JVFNDbllVN1lSNWk1LVplaXN1TVhqc0ltZEhS?oc=5",
+   "summary": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027. Yahoo Finance",
+   "published": 1798685401,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798685491,
+   "id": "b937f2fc61ba3515",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
