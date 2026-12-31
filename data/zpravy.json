@@ -1,61 +1,5 @@
 {
  "articles": {
-  "175fbde4333a7f99": {
-   "title": "Judge Suspends CFTC Approvals for Single-Stock Perps",
-   "link": "https://thedefiant.io/converge/regulation/judge-suspends-cftc-approvals-for-single-stock-perps",
-   "summary": "The CFTC and its chair have seven days to comply. The judge found that the contracts at Kalshi, Coinbase and Bitnomial likely fall under SEC swap rules.",
-   "published": 1798569274,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798569671,
-   "id": "175fbde4333a7f99",
-   "score": -0.716,
-   "words": [
-    "fall",
-    "suspends"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b1e4afe5a47fa120": {
-   "title": "Can Solana Maintain Its Growth Without Meme Coin Trading? We Asked ChatGPT - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM3k1Q3dqNVlZUkVDQUV4M0ZiZ1ZUOE51RDNaX25oMFBSZW53OV9pQzNlXzZ4WGtFSFo2dUdxay12eWMtNkpadUd2Qlp0Zm5IcVl4eUZUNnl2dG1JRlpnNkJxR01vbTVtaTV3dGpTY1M3MEdVVXg1V1A0ZnluZERYX2xjTWZmdHlNS0F3RzR4OElZUmZ2YXBEd3ozdUtwRExKWXpvMDFIVTZzY2VBR3psbklRTGIwWjhOLXYyVHBQbURBOHpfa2xjZC14Nmc?oc=5",
-   "summary": "Can Solana Maintain Its Growth Without Meme Coin Trading? We Asked ChatGPT 24/7 Wall St.",
-   "published": 1798569420,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798569671,
-   "id": "b1e4afe5a47fa120",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "31f013e4ae108978": {
-   "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0lQQ243WlZYeXAtOGRYYmlOM2tyZXVwQnFRZ1V3TW1neUJodVgtemVqeXhsV2tnSEVXaVFvOGh3YzNSMDJGdTRjeGVYVEJWS3A3aERiQk9YZTlSVFF5S1JpeV92bGFaUXNNOXc2bWxoaF8xQjNvZ0RGLUcxbzNyN1Z4NUlaa21VWkhQQTJIMGpDS2pnVHhCaHZjdnlySXJYd0VRb0xaMTItczBDemZicGlzV1RDbUg4?oc=5",
-   "summary": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027 The Motley Fool",
-   "published": 1798569411,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798569671,
-   "id": "31f013e4ae108978",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "c897bc79aad0e9f4": {
    "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
    "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
@@ -416,26 +360,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8d277eb68193b96a": {
-   "title": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcGdKUlVsNk8yMi1JMXFQNkF4bFh4aFRVWUJoODVhUWhiUk5jS0t2X2pPOC1nUlBxUWItNGFKVFlCTWFaT05KeDZEdGRzTnV3eHRFejZvNlR0ZkN1TUt6TXNuNjZzX25XanBBc0RpWmVTTFpZaXhLRjFncXNudWdqc3BXQ2RheDFobGhrQkx5UWMwVU43?oc=5",
-   "summary": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy? Yahoo Finance",
-   "published": 1798569323,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798572070,
-   "id": "8d277eb68193b96a",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "8dc4a7610eea234f": {
    "title": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors - GuruFocus",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnpqQUJ6THR0QWg2bEdwMkE3NWd0Snp6ZDRQVUxyWXkxMVBfQXgzUHpZUU9Pdjk4SHA0RzlSbzUwMnFoODFfQ3NBVUhlcVNNQThMdlRXWnViYVp2LXczQkVLUENQY3VNaVJhUnZwZUtWWjRkcWVWLUJhdi1rNlBtcHhuY1BZNjF6RlY3T0NlMjhudGdqYkVST1laV01SNm5PT2hzcFYydw?oc=5",
@@ -513,25 +437,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3bde3f97160e0111": {
-   "title": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmdIM3p4a2Q3WHRZZ0Zuc0k3eWNRUy1WeUstZERQbTl4YnlramYwV3BZbkYzU3RMcUhTWGNNUHNjbktkU2cxOVhqNjRvSG53UzA0NmxxaEtkU0tsWkk0YVE5UDczeGlCcjR0akI5dzlubVRLMzhjN1Z3bm9aY2IycnR1a2Y2cDk0d0VuRWJpR3FRaTlsQjBXSGpXeVlUQnRfT2x0TUtvSDdycFJFTjRVdEJkODdmLTNTTFpXZkdPUXRoUWM?oc=5",
-   "summary": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors TradingView",
-   "published": 1798569645,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798572688,
-   "id": "3bde3f97160e0111",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "484a7ff0ae453bf7": {
    "title": "Most-Active S&P 500 Stocks Fall on December 29; NVIDIA Leads Volume - ChartMill",
@@ -922,27 +827,6 @@
    "id": "9421f2fde57c59c1",
    "score": 0.0,
    "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c0076a96395bb2cb": {
-   "title": "Kazakhstan Starts Adding Locally Mined Bitcoin to State Crypto Reserve - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlA2UHEyQTZFUGNQVWdmLU1ma0VyVTd3Nk5EVk5VeXM3dzNxb2ktSEZEX0dScDNqV2Z5S2Q1elQ5U3BVcFBDbDVNTzRIeVJPRWU5SHBCSnNGMVVkZVN6cHFuNmpMQlp1UXVyZnFWd1RnSUZ1SjMyVGRvWkhvWTZrRHlKTC10dkdsY3Nxby10U2VWS3V0eWZFM2RYWTM2UFNKeUM5LVln?oc=5",
-   "summary": "Kazakhstan Starts Adding Locally Mined Bitcoin to State Crypto Reserve Yahoo Finance",
-   "published": 1798569300,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798574502,
-   "id": "c0076a96395bb2cb",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
    "coins": [
     "BTC"
    ],
@@ -2485,23 +2369,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d8a2890aaa728ed8": {
-   "title": "ZIOWCHAIN Price Today | Live ZIOW Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EUWtEMmFPWDZLWkFDOThRZktDTzVIUlZoZ3huRmRYOThZMmVhbzRweEs3TGRqcW9lZEJwM1dvaWlfV083SjVuZ1UyM2ZhX0NXVDBzd2h6WHA?oc=5",
-   "summary": "ZIOWCHAIN Price Today | Live ZIOW Price, Chart & Market Data Binance",
-   "published": 1798569240,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798579887,
-   "id": "d8a2890aaa728ed8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "c00d6c774095951f": {
    "title": "Litecoin or Dogecoin: Which Has Historically Recovered Faster From Major Crashes? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSVdYNUxhZ1N5VnZvZlBYNERORnUtSDRWOF8zclVGOE1oZlJlRlhzM3FSMUpsNWZndlNwaDZ0cWpjNFNoZXFZdTd5MDE4LURxUTJiUWdHN0VTcWJoWHVtVVRnMDhCWjdsM3MzcUdrUUwtUVNvOEhQeDNMd2ZtNGQxUzA4R1pqVHV1bWlSM2xZR3d6UDJvck5LY2hDR0RqNS00X0V5aHJJemhERGk1eERWVWVnUmxvR1VWUFVZZjNrWHZWejR3ODlNcDV3d0g2bzlrOUM1Zg?oc=5",
@@ -2654,28 +2521,6 @@
    "score": 0.635,
    "words": [
     "jumps"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09bbe5d54ad3c6b9": {
-   "title": "Ethereum’s Hegotá upgrade could be split to speed up quantum protection - WEEX",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZTNVZU85a3liMEJmV3J4a3ZOWjdsM1JyOG1yS3BQWkFnY1NHLUpZYVh6bkVHOWE3V1ZiX0drd1FhNi1ITTRoZmdlaHdiVDY4X1FHYlNNUkhhR2Y5V2JpbDVteVEybXJHOWxvRWtRU0oxNXNHOU1ucTlmenJ4NDhUZEhvbjY4dm5HNWFmRTE4MjRPLUdTOXlhLXZGV1R5RW01TlJRRVpqN3RjdGgwbEJMNEhnaWkwTGlzcUQyc2hzOTNzbUNiM1UxYjBiN0gtZw?oc=5",
-   "summary": "Ethereum’s Hegotá upgrade could be split to speed up quantum protection WEEX",
-   "published": 1798569531,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798580470,
-   "id": "09bbe5d54ad3c6b9",
-   "score": 0.678,
-   "words": [
-    "up",
-    "upgrade"
    ],
    "coins": [
     "ETH"
@@ -14336,25 +14181,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9d6b68eb2a5969e0": {
-   "title": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkVLdHNYZ3daZHlSMWN0ZWVGZUg4WnozR1NyVUtnSExOQVYxdmRtMTNNSGwzX2x5blNsekJkcmJoa3VYWlJxZHpQOTlmX1lpeTU1OXU1QzVlSzRJQzlROHJwWlhsWE0xWWlPMUdMSXVQck9fM3RvbDZJV2luWENCQ0lHOFNaZVNNemcyQnpvZEZtRWtiMjZhTThkUWFPVjNYd004?oc=5",
-   "summary": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors Yahoo Finance",
-   "published": 1798569645,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798629687,
-   "id": "9d6b68eb2a5969e0",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "44801776e4b89e0a": {
    "title": "Options Scan | PG&E Volume Jumps 1,825%; NVIDIA Leads Single-Stock Trading - Moomoo",
@@ -31368,7 +31194,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "0c95feb15b6a5761": {
    "title": "XRP price at Dec 30, 2026 at 6pm EST Prediction Market - Robinhood",
@@ -37758,7 +37584,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "0e6822b87f093b6d": {
    "title": "LINK Posts a +7.02% Move With Turnover at 0.80x Median in CMC Data - CoinMarketCap",
@@ -37952,7 +37778,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "4e8d9b21f747cfca": {
    "title": "Ethereum price jumps 6% as Vitalik Buterin unveils new quantum defence plan - Invezz",
@@ -46708,7 +46534,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "799f4119f1525267": {
    "title": "United States dollar - BNB (USD - BNB) price chart - Business Insider",
@@ -48467,7 +48293,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d704d7cfd595cee3": {
    "title": "What Does BNB Chain 2027 Roadmap Change for Its New L1 Launch? - CoinGabbar",
@@ -49431,7 +49257,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "237090fbba611ddc": {
    "title": "Convert 1000 TRY (Liră turcească) to BNB (Binance Coin) - Bybit",
@@ -52409,7 +52235,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 4
   },
   "6b20c8fe5a962419": {
    "title": "Dogecoin price on 31 Dec at 12:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -53497,7 +53323,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 3
   },
   "ba91bb5cdaeb2192": {
    "title": "Injective (INJ) Ends the Year With a 131% Surge in DEX Trading Volume - Kriptofoni",
@@ -53841,7 +53667,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cdb9b4da288c762d": {
    "title": "How the stock market has been transformed heading into 2027",
@@ -53939,7 +53765,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "73cc8defd193c363": {
    "title": "Could Ripple’s Banking License Give XRP Access to the Federal Reserve? - 24/7 Wall St.",
@@ -54180,7 +54006,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d2aba3e3636d64dc": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
@@ -54338,6 +54164,206 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "e32b95df9e7fbcb7": {
+   "title": "Better Buy in 2027: XRP, Solana, or Bitcoin? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTRsT1NkbUhmUVZtUzNXRkJJRktxdTVzX1VTQWVEX3REQmRCVnZqS3dQQVdFQmlIcTctUnRjejJwbVRfUlY5TEpLaWtQRUxWM21xU2Zjb1VJNG51OENyS3MtcXhqLWdQYUk2c1lUdFVRN0dnVmhDRWh0YU5KRzhqbWZrZFpfUUN1ci15eDd3dUFQbFNXX2c?oc=5",
+   "summary": "Better Buy in 2027: XRP, Solana, or Bitcoin? Yahoo Finance",
+   "published": 1798716122,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798742467,
+   "id": "e32b95df9e7fbcb7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1e7b2572af21ee38": {
+   "title": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY20wSUROYk9wYXh0b05UN1Joc1VMVXVrNl96OEhmSUV1RERPQUdzTTRHOUFoMHprSGhUdWFmSmExYjl0TDVuMFl2NkVsZmV4VzNQcDlXXzczNFZWRXJsNmFzOW4zRUd1U3dlUjJHNnVOQk90TWR5MVFEak9pdEdhYkZhM2lMTENHY2wxRlk4X2xqSXBlUmtuZjNmYw?oc=5",
+   "summary": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding CryptoSlate",
+   "published": 1798740901,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798742467,
+   "id": "1e7b2572af21ee38",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7ae8fc4b65ae9d21": {
+   "title": "Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3kzNzBSNmtNODlsLVVOdTFmOVNCMk1HM2g5TjVDVGNMQ1RBYUo2RGRKUzhzeF9SSWMtcFl0RWdnN3dnOUF3c2pfTFJRVUN5VWVaN1RoRkhVcWttUmlCakYyV2pzZzhteWd0MWV2NDNaam9TeVVLUDRORG12QjlzRUFaMmNDYURHX0sxSi1DMGwxWG5zSHNZQUFtMlg3M3FlSnJGWTNncEZYSHot?oc=5",
+   "summary": "Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin New York Post",
+   "published": 1798740000,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798742467,
+   "id": "7ae8fc4b65ae9d21",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6067319225f17e14": {
+   "title": "Ethereum Price Forecast: On-chain activity stabilizes as traders book profits - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY3Zfd1Azc0d6NXBQYlNCdWtzbG04cXEtRl9sN0ZHREEtRDdOMXhXSEp6bFlZVGQwdVptUjlaVHJ6R2FkNVJWRWZpaXBsdkxPYm9leWtTQ0UybUEyNFpRZ0RIT0NQdkhsMDNmRTQ2STlmNWpTRnJaR0lXUFFXUF9hSEhpMXp1VTYwUDRlWk56b1J3QUtuZFQ2VFhyNlFMQWFCcFZVUkF5YzRPSi1iNGNSNnRNTUoxamNLZGdEcnRwbUdOdzUzU0NINGQ2cUpvQVc0YWc?oc=5",
+   "summary": "Ethereum Price Forecast: On-chain activity stabilizes as traders book profits FXStreet",
+   "published": 1798740533,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798742467,
+   "id": "6067319225f17e14",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9d9c03e74c1a2cdf": {
+   "title": "Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2xWRFg5WU54cl9yZ0V3R0lyYUpxVFFKam85NFNLLVQ5ZkQyVnlRc3F3RkJQRDMzUUNCQVZfalVWazdFN1dLS3EzcnllV3FCdGxuUnVOYVNrVU00RlN3U2s1RmlwT0Q0d0xrRThvYzZmZFNMMjZNcnI3U3hqd05lNlNldG80dmlUMkdXT2xrOUZ0d0ZYam81NUE5ZHpQZw?oc=5",
+   "summary": "Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments? Yahoo Finance",
+   "published": 1798741018,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798742467,
+   "id": "9d9c03e74c1a2cdf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3d496ad1e87e3d49": {
+   "title": "XRP Ledger (XRP) Upgrade Goes Live at 20:28 UTC, 33 of 35 Say Yes - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SSVd3X1oxY3RUckhiYjVFTzdmU29NRWdWRUpWZDBMdGswT3JoWk9MUUNaclJHd2FlN0Z6Z2p5aEdIRFlMQXR6S2xOemxTRy1UdGttTm5sV1pQQQ?oc=5",
+   "summary": "XRP Ledger (XRP) Upgrade Goes Live at 20:28 UTC, 33 of 35 Say Yes Cryptonews.net",
+   "published": 1798742047,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798742467,
+   "id": "3d496ad1e87e3d49",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "968b9f74aa93030e": {
+   "title": "Public Masterpiece Technology Price Today | Live PMT to USD Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZdWhGdmNEYUdfdVQ4b25vVExRUDBRakpOTTNwY2hkem94bzBic3NRUFZUVWwya055WVJuQUZQczlfWWFJZ3l6SEVvSTZJcUNESlRzSzNVaFpKaXdSTEl0ZFRveUw1RlFpX3dHNA?oc=5",
+   "summary": "Public Masterpiece Technology Price Today | Live PMT to USD Price, Chart & Market Data Binance",
+   "published": 1798715460,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798742467,
+   "id": "968b9f74aa93030e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e07f9e7efb99b2fa": {
+   "title": "Binance’s BNB gains 3.08%, but the daily trend stays neutral - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjY3R1Q0NmxxeWNBbWRRS1RZRmd3ZEctemltNTVhV3RkYm5yODJLS19RYVFJellNT1VndnVXN3VjNEozTmQtQ3F4NDU1aXBMeG9KdWVPWjZWOVM1SFBfc2k2LXRGS0tDM05DR3NmZHF3UURGLWtNSFUyM0ZJd3JGdFUzdHJZSlFYUmQzRXdxcjBnVDRVMlE?oc=5",
+   "summary": "Binance’s BNB gains 3.08%, but the daily trend stays neutral The Cryptonomist",
+   "published": 1798721196,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798742467,
+   "id": "e07f9e7efb99b2fa",
+   "score": 0.537,
+   "words": [
+    "gains"
+   ],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f6347d402443adc4": {
+   "title": "US dollar forecast: Fed set to deliver a dovish rate hike? - Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2V3MmZ6WmNkTHB2aEt6MU83QTZSWHB5d3pEYmdzeTZsdkxwc0NxdDl6b1RxVm02QVlBVWcyWExBT2ZFRkZCX3F3TG1aUGFheFN4X3dwR3dmOFZjVVg5QnRpWnJXVzFlTHNrdGxSaXlHZUFCWjAwUXpUajVqUlRfdGJPdzBTeEhiNmo0bTJIM0RXYTVfd2w5c1pYQ0E1TkVadVE?oc=5",
+   "summary": "US dollar forecast: Fed set to deliver a dovish rate hike? Forex.com",
+   "published": 1798737088,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798742467,
+   "id": "f6347d402443adc4",
+   "score": -0.291,
+   "words": [
+    "dovish",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2cd3a9b91e9e0dc5": {
+   "title": "US Dollar Climbs As Traders Expect A Fed Rate Hike - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYkVkT1p0bDREbEtHb2k5ZTczTkNlSDRRRTBMN2tNMDBfQ2JRanRqSkRmazMtMWEzVHNmSXNOV1lHS3RSdFl4M1l0MXl2Zl9TaGxRMHpfNWxyTW5HNUZKX24xWjdEMHI4UDA4ZVlzU2lxRlNtVXkxNXp2cThRclhqMks5Y093UQ?oc=5",
+   "summary": "US Dollar Climbs As Traders Expect A Fed Rate Hike Finimize",
+   "published": 1798741742,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798742467,
+   "id": "2cd3a9b91e9e0dc5",
+   "score": -0.422,
+   "words": [
+    "climbs",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }

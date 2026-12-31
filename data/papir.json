@@ -16,15 +16,15 @@
    "risk_usd": 18.33,
    "notional": 1189.22,
    "entry_ts": 1798737060,
-   "checked": 1798741881,
+   "checked": 1798742467,
    "reason": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 40,04 $ pod 50h průměrem 40,59 $; RSI 14: 30",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 3.03,
-   "last_price": 39.91,
+   "unrealized": 4.51,
+   "last_price": 39.86,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 18.33,
    "notional": 1175.19,
    "entry_ts": 1798740668,
-   "checked": 1798741881,
+   "checked": 1798742467,
    "reason": "„Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni“; sentiment AVAX −0,57 (3 zpráv za 24 h); trend: cena 5,510 $ pod 50h průměrem 5,637 $; RSI 14: 33",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.46,
-   "last_price": 5.513,
+   "unrealized": -0.4,
+   "last_price": 5.508,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -11496,14 +11496,14 @@
   ],
   [
    1798739460,
-   1834.41
+   1836.95
   ]
  ],
  "next_id": 143,
  "streak_reset": 1798648869,
  "pause_until": 1798735269,
  "equity_last": [
-  1798741881,
-  1834.41
+  1798742467,
+  1836.95
  ]
 }
