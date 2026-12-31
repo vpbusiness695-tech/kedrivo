@@ -1,46 +1,5 @@
 {
  "articles": {
-  "c28c2dee69922afe": {
-   "title": "Buying Bitcoin in 2026? Here's how five major crypto platforms compare on fees, wallets, payments and regulation - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTWduek5FbVF0dHc3RGlLX0lMT28xYUFyUkpFNF96M0duRW8yX2FCWktOSmN2MFpzbXBEVnVWV0NVaEhwbmMyVkpjTzlXa211aUsycEZsYk9mbWkwbjVRd0lhX25FWmZwNEJIOElJWkdNTFl6MWdmZ3VKU0N6MWVNQV94VG0?oc=5",
-   "summary": "Buying Bitcoin in 2026? Here's how five major crypto platforms compare on fees, wallets, payments and regulation International Business Times",
-   "published": 1798515200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798515644,
-   "id": "c28c2dee69922afe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3b8db079f9e414c5": {
-   "title": "One ETH whale may be cutting losses as another swaps Bitcoin for more - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaVZvN2hST1dXQzBUTFhYT2lLQzNEdThueFVLZ3k2Ump5UUwtd3M5QkN3SFR5RHhGX2xSdnlfdmVPQW1rQm5Nam9uekhSUTc4RThSdDBfLTM3WjN2UGFIZTQyV2xneHktZzZNcnVXWjNhQW9pQkVRNmtuOFRHR3JQZXJndmVBNWlaYmpSMV96Vk1CVmxYT3Y3ZkhXNDkyYnVmZnJLS0w2enpUckxpaVlOVg?oc=5",
-   "summary": "One ETH whale may be cutting losses as another swaps Bitcoin for more investingLive",
-   "published": 1798515415,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798516271,
-   "id": "3b8db079f9e414c5",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f1d481173da13a65": {
    "title": "Could Ripple, Cardano, and Solana risk a new bearish leg in December? - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObk1odHJOM1hHUUwzLXd3eExjUXJHVE5VX2tadExyVmlPcjR1LUJpLUQ1YTU0RUtTcWpHZmpDSFN0b3MxV015SnNHaW1ELWY0NmZhNWotSGM5WE9FbWZtYjNuSTVUb1hXcUFzUzRMcmpmbHZUMXowcXBXMUpqaHpuNllzUkxDaDV6ZHdEOXhqNmU1WlBxOS0zQ1hHbmo4allGY3N4YlBuNXpsT0VzeHNNaVlDQzZjVXR4LWZubFBYNjhLdm5BdmFVOXhMRm40d3hpb0FRd25rejVsQ1VqTG1wSlhB?oc=5",
@@ -121,25 +80,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "570dd6106febd791": {
-   "title": "Altcoin spot ETFs: ZEC alone draws inflows as others hold steady - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pNWhJVUtyQnFaU295cGNpa3FRRDR5d3VwbVI2TTdpR1dmV2cwTXRCOXJhVzVES0dHSkNrNmNrRlJVOFl6M19rZmlVdE4yM0JFOWZocTdBMV96UQ?oc=5",
-   "summary": "Altcoin spot ETFs: ZEC alone draws inflows as others hold steady TOKENPOST",
-   "published": 1798515660,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798518087,
-   "id": "570dd6106febd791",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7931b678d7debdd4": {
    "title": "Litecoin Mining: Three Pools Account for 75.9% of Block Production - Kriptofoni",
@@ -21620,25 +21560,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "d9900e5179d5bb82": {
-   "title": "XRP Ledger EscrowBurn Proposal (30.8B XRP): Governance & Technical Reality - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZjE1elVBZnlTaXhvNV9lcmRJQzF2MEVjTTd3c21Pc05QeGMtLWNRZTFfVVc1ZVlQaGx4ZTN1LUFnT2tqb0RIX25paldRN3NTTmxrcG15LThsR045UWFWeVBVV0tCS25ZMEhOSFV2UThSZ0ZqV3lIVnZkZ2kzaUYxcjVOcw?oc=5",
-   "summary": "XRP Ledger EscrowBurn Proposal (30.8B XRP): Governance & Technical Reality Phemex",
-   "published": 1798515417,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798581693,
-   "id": "d9900e5179d5bb82",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dd458511492e8138": {
    "title": "Behind the Blockchain: How Accounting Mechanics Move Money - Houma Today",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSm9kMHZYc0hiY0FRLXd6NFREVkZTMnhLZWt5VEFscUxIRkZ2aGFLcTVVYXJxZVFWVXJmZl9vdkc0aFB1N3FBNlUxdHphVGhIUHliTFBGNUxiNG1BV1U2Ny1Jb2NDbWliLXRQM3UxWjVCSU1POWRIS1JhbzB5dlAtMkdCakhubWlIZldURW9qVDFMQVI3TVVOXzBlZjdJNkM4RUpubzFsWS1jU25zTzhyWUNIOVJ2NWhJZnJvakktNVRlY2JuNVpScU54NkJ4Nl9KVWoxd3YtNTFSUQ?oc=5",
@@ -27286,7 +27207,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "67cb5d5ef8c3fd0f": {
    "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Globe and Mail",
@@ -53404,7 +53325,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ed6d38ffa93b4d66": {
    "title": "What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today? - AOL.co.uk",
