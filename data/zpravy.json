@@ -1,119 +1,5 @@
 {
  "articles": {
-  "e264ff5ce3aac5e2": {
-   "title": "Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership",
-   "link": "https://bitcoinmagazine.com/news/nomura-nmr-agrees-to-sell-laser-digital",
-   "summary": "Bitcoin Magazine Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership Nomura agreed on Monday to sell its entire stake in Laser Digital, a platform serving more than 100 clients, to Marex, with the sale expected to close in 2027. This post Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership first appeared on Bitcoin Magazin",
-   "published": 1798547965,
-   "source": "Bitcoin Magazine",
-   "kind": "krypto",
-   "first_seen": 1798548078,
-   "id": "e264ff5ce3aac5e2",
-   "score": 0.664,
-   "words": [
-    "partnership"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6dba45d606da164": {
-   "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
-   "link": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
-   "summary": "It’s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures",
-   "published": 1798547760,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798548078,
-   "id": "c6dba45d606da164",
-   "score": -0.291,
-   "words": [
-    "lower",
-    "record",
-    "weak"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5decd4de8764576b": {
-   "title": "Binance, KGI and BNB Chain Explore Tokenization - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mejBSN2JMbjRiYS1QdUZ6M0U2SjFWVHpKODhYeGJLOUJlNnlsbmcwc3BxSW1zdVhXLVhtT0xsaW5ucUg4Rk1SWlVjZWpleVJXWnVzNTln?oc=5",
-   "summary": "Binance, KGI and BNB Chain Explore Tokenization Cryptonews.net",
-   "published": 1798547646,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798548078,
-   "id": "5decd4de8764576b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "16015fda67943b15": {
-   "title": "Ethereum News: Can Quantum Computers Break ETH? A Test Begins - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR01PckdJX2hNbW5jbXU4NklzWnU0ZUljeFozWHM2ZF90QzhtQnd2eVJjY2x6MHIwYjhlQ2VoUEQweVJDMDEwclVpZ3J0WThkbm82ZmZaRDVtcldzSFh3NHRaQmlMdnNkTUYyX0ZSQnlhYWczRkRTWWdQMFl2WU0yZWIzUThieDZhRTN6X3M1VTE?oc=5",
-   "summary": "Ethereum News: Can Quantum Computers Break ETH? A Test Begins CoinGabbar",
-   "published": 1798547700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798548078,
-   "id": "16015fda67943b15",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f397258e6e312c64": {
-   "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5",
-   "summary": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips Yahoo Finance",
-   "published": 1798547818,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798548078,
-   "id": "f397258e6e312c64",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5923a34450035f5a": {
-   "title": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1JKdVl0MVZLMzB5YlRmd19GakJSb2ppbEVLblpTTlBhQ0dNb1FfVGR5a2V6X19sTUtyWGNBN1ZQSWtKSE5RZ1pSMzhCeDQzOUhFQzlPZC02NlNJSkROYndxcW01T1RLV3Zsby1qZnlvMlhES253T1RxZl90QUxGYkdWa0RfOVBKcGpNT1UtZjhzMVBrZmk1eS1PQVNzMDc5VUdJN2NmLTdhMFhRaXFMQnhMdVpMTzhYWDV3N2VpUlY?oc=5",
-   "summary": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift 24/7 Wall St.",
-   "published": 1798547520,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798548078,
-   "id": "5923a34450035f5a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "8f82c950d108b2af": {
    "title": "Israel Launches Quantum Sandbox for Financial Pilots",
    "link": "https://thedefiant.io/frontier/regulation/israel-launches-quantum-sandbox-for-financial-pilots",
@@ -171,26 +57,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "66e6ffc7ceeccf2c": {
-   "title": "Cryptocurrencies Price Prediction: Ripple, ICON & Bitcoin – European Wrap 29 December - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTVLb0lZd2FSM3FlUzB5UWJLc0IzamZNU3VTQnIwa1oxTEpTdTJOdUdGelBPakk3MHc4RGdhMjl3Z3N2NmY3bVVVZkV0SkFQM2duMk05ei1XQnpmUzNjY3o3UDB5VUltajlYaUFvOVpqbWZMdmZIWmh1WWVrb2d6V2QxWS1rZFNUY1d0cWg5S25WQklRcmRpVzRvWFJHYWNHM1FmdGQzSDdKdEJhUEhYVzJUT3VDYk5vOXVtNXhSMGZHM2hySUlNRi1wNzl1SC1mZ0JJbXlB?oc=5",
-   "summary": "Cryptocurrencies Price Prediction: Ripple, ICON & Bitcoin – European Wrap 29 December FXStreet",
-   "published": 1798547648,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798548672,
-   "id": "66e6ffc7ceeccf2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8aa3993c3d595a4c": {
    "title": "Only 5 Cryptos Saw Supply Shrink in 2026, HYPE Gained 146% While Others Fell - Cryptonews.net",
@@ -498,40 +364,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ee0a9c5dcfb0edcf": {
-   "title": "Breakfast News: Nvidia’s Road Ahead - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYlhxMFVIRnJmMlFIeUZGTmloaGtIYlI3WC1XMS1jYS1JaGotRHdobkhha0tGVmYxbTJuOTZaa01GRTBFQUVob21sNENBS1ZJQkRIQTZ3ZWZUOVZKZEdaVVdVV0VGdEFILVNKV3hMRWp0U1doOGRCY01yR1NOWEpYZkFwSFVhZ2dkUFlYU3JneU5jc2ZFSnZTV1ZkN29OQQ?oc=5",
-   "summary": "Breakfast News: Nvidia’s Road Ahead Yahoo Finance",
-   "published": 1798547701,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798549309,
-   "id": "ee0a9c5dcfb0edcf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "b169357f35f3996a": {
-   "title": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYVp4N0hxby1SbVRqQW5XY2lSaVJjeHJfY0lueUdGcU4wODZoeEExT3NPM2VTOElndnhpSEhpZUVBYWZBbTFXQW9KYWZ1ZVVDbUVqMkY4aThSbzZMWGtSMmMzUDBLYXhJZ2x3bGNIYmV0aFRmQWw0dlhqbXd3VzNNZVc1YjRXeVQ5b1A0TXg1SHJvQmFWc0VPbnBvX08?oc=5",
-   "summary": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift Yahoo Finance",
-   "published": 1798547555,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798549309,
-   "id": "b169357f35f3996a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "fe31d5a71364fa5f": {
    "title": "Breakfast News: Nvidia’s Road Ahead - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTUtlM1ZfTm5fa3RzS2tIWDhoY3RVVkpoZUcySDlDcGNnWGhucTUxRkRodDFnam95dDBOY0lSWEwwNVNLaEx2Q05ob2FvWWcxMFhTVmJsVm8yTWJtZzhkNjZkWHB5alNWUlY5d3FlNlVaUzF1TDNkTU40UmhHei1WbjNNX0FWSFVnakFOOVZZNi1oQUtiQXNkckI0Nm9ickhQYktWZTcxRzNCTGpPTnVwejRn?oc=5",
@@ -548,23 +380,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "cfbc80b7d950d188": {
-   "title": "US GDP Growth, Inflation and Fed Rate Outlook for 2027 - News and Statistics - IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONy02a1N4RnNGU0hxUzVZbE80NTVHa1c0d2RCb2RBeGhGWEhuWUNoMlEyV1ZNaUl6aGtiRm42UFg3QWNjTFlNUG9RTXozdURvOUNKSlZmYXNpNzJxQUxPNzR2Q1F5SDl4aUJPWXM1bU90V3VSdndtZERheTN4enM4RG5KU0cxOUwtM1J0SmlHWjg5T01YRWFCSzNFNkFqUWZDalVQSUk2Y1lpWC1SQl9RNURn?oc=5",
-   "summary": "US GDP Growth, Inflation and Fed Rate Outlook for 2027 - News and Statistics IndexBox",
-   "published": 1798548054,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798549309,
-   "id": "cfbc80b7d950d188",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7f5f608cbcee4ab7": {
    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
@@ -700,23 +515,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "0b500770afb64aaf": {
-   "title": "Binance Announces Additional 10% APR for ETF Subscriptions - Coinfomania",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMDd0MG5acXdYUmZCMjBVNEoxc3d1TGtaSUZyS2RLSFlvaTA4M0RyX2Q4LTRxUWRSNE9zQmN6dDRwRjN2LTF0OHh2UnN1Y2NwRWozRGcxX1diZDN1bDcyUlphMWhRclVwb2tlT0xLeGUyb0FJMTBBZ01qQ0xHQkM3a3ZIcjlkNzhPUVE?oc=5",
-   "summary": "Binance Announces Additional 10% APR for ETF Subscriptions Coinfomania",
-   "published": 1798547668,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798549870,
-   "id": "0b500770afb64aaf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c7b5a548d7345199": {
    "title": "India not ready for comprehensive crypto regulation: Parliamentary panel - Business Standard",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdXU4YVhtUzFaMzJMbDNSQVFPeDd0NEI0c19aaGg3ZmFWWVU3XzVoMkRjbktubFF4MkdVWkhzUXBoc3hXOUhxQ2ZzMkFyczRybzZPSTlUUGY0VFF3TGFpZW5xQk5ER3gwTGJiak5rM3ZXWHZQbWhEd1BVYzNnT1JQTGt4NFh3Ymg5OWcxdkFlVDBSRE1IUERoRDBWYmlGTWtTZEtpYVVzMHhQY2ViVmdNWTBOSjBKeGVGVU9UUTJxQ1lGU0J5Y2FIb0RUQzZVTmRORnhIT1V2bDJDN05nMmVkWXFn0gHnAUFVX3lxTE85OG9PQjZrRVRITmtSOWpNM2VkNVBOWVMzSThid1hBSGV3N2JWMXJBNEtCMVZ3am1MTmhCanNld1FmazdwTFYxYTFiRUlBUUtvZFFNQlRwX0t4emtwZDdGbUk4TVRqVUUzRkp6TGVpa1U1TUdYZUtqZExRTDBqM3ZucE9QMXdLMHl2TlBwNlVGRzBJeDI3QXIxM3BBSGhuNlBBLVI5SUtGNjRBZ1hrVFRVWWU4c3hRUzl4X1loWmNNRUxDTUZ5NGlLejhFMVJzRkVTYUVEUGkwRzdQNS1Cd3dYaUdhODkzZw?oc=5",
@@ -767,23 +565,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "17560b79a777d0dd": {
-   "title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmU2Vmp4TVNMYVBjTk9WWXpvSHE0SWJ0UHVKVFJPZUlhYklTY1Z4VE9GRUNfdF9HNjhSbXhVUGFYMUFkajJQSzVHQTFLZl9lZGJveVQxSmttYzlpejgyMkIxaHZkaWtHcHlEX1NpbXA2dXN0UVhiMWxxU3pUcTVjOVlqUjdjOFVrR2plRENB?oc=5",
-   "summary": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. Nasdaq",
-   "published": 1798547700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798549870,
-   "id": "17560b79a777d0dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "d1d7f0ab1a338ded": {
    "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
@@ -1816,23 +1597,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "d132b9be254809dc": {
-   "title": "Breakfast News: Nvidia’s Road Ahead - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjV1lZLTM4YkNWbGZLQ3R6X0FKaTVqYVZibzIySWVwLWdVamROTldLRHdiTkQwanE3TmtlRzJoNE04M1BiV28yeGVSdnoxcTJxVUR4eS1zVXVjOGpwaFZDOXBMVVhDWDhjVmVvMTc1ZVRNd0k?oc=5",
-   "summary": "Breakfast News: Nvidia’s Road Ahead Nasdaq",
-   "published": 1798547700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798553497,
-   "id": "d132b9be254809dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "077197813964b91d": {
    "title": "Michael Burry Spots a Big Problem With Nvidia Stock - TradingView",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFIzR2QwemdrMkJMaFlvMG9PQTVpbll1bU9yVHFDQy1IWnhYM3hVdkxicFh3eWRrbERDN19WSDhPZWVrbEZXRXlFaVlINnowNVF3a3I0T1JjdUQwTGNlb3IzWFFaTDk3RzNELW51QmNsWmd6LS1pZVY0d2MxSVZ4V1JhbGFzR1NiN2FKbmJZeVE0MWstZkdMUU1ITXEwUzBwY3VuYWh0eE1wd0FESzg1NA?oc=5",
@@ -1883,23 +1647,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "b893c5f72bceb9bb": {
-   "title": "Breakfast News: Nvidia’s Road Ahead - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVpvOXMxUkN6bll0NHluN1RaNFk0N2NpZ2VXaVhoT0ZXMGVheC1iYjdTTmlfQ0EyN29zUjNITlE5WmlVVVBGZzQtNkMwVElYQ3JMdzRjcVVNNTZEQVFpWmJSeE9aS1d4Zy1oVldweUlPaUp2OGRzMWw3S3ZkRmVzRVpweW1Uak5zaWJzMVVyX2lJZTlvNnlfWTh5UWtTdmFzLVZzSy1MaTBMODZPTi1aS1h1bWlsNlhtY01KTQ?oc=5",
-   "summary": "Breakfast News: Nvidia’s Road Ahead The Globe and Mail",
-   "published": 1798547731,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798553497,
-   "id": "b893c5f72bceb9bb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "f91ead81d7cf3e2a": {
    "title": "Global financial markets in 2027: What lies ahead for the dollar, gold and interest rates? - Latest news from Azerbaijan",
@@ -4162,23 +3909,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d72f8746abcadf71": {
-   "title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSHNRR3ZQNjN5R19EczRQQUo2Z2pHNXhwM210aU95dkxGYW5OQ3Vha2I4RDk0dGtXVzN4Z0xoWkpyQmlsRVhFTHRsWE9xYUpXT202TndaZTUtU3U0a2UtTWdlUXAyWHE5Y0UzQUpTTWRZYVFpMm5GZlRYeWZiVmxZNnFPWFNvem1EbDZXdWxBTHE0QkZmVWc?oc=5",
-   "summary": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. Yahoo Finance",
-   "published": 1798547701,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798559484,
-   "id": "d72f8746abcadf71",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "869ffeb0d15a8bfe": {
    "title": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now? - 24/7 Wall St.",
@@ -7442,25 +7172,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b808c4568561c8ad": {
-   "title": "nxtAssets Ethereum direct ETP (NXTE.SW) holdings - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iTHVxa2ZRY3ZmOUh4dmdJd3U3TklDZ3VtNVh0ZlNUaHJxelFlSlBzbEVXOTBLUlBpTm1Mb29SVkNLckZWUy1IazNIVEpnSWZWS29kNG0xaVlHWHpkbE9NaWpB?oc=5",
-   "summary": "nxtAssets Ethereum direct ETP (NXTE.SW) holdings Yahoo Finance UK",
-   "published": 1798547714,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798567772,
-   "id": "b808c4568561c8ad",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3a8a835d2726d546": {
    "title": "Solana’s old market cap would still leave a year-end 2025 buyer short - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTEhEbDlpTjZ5YXE2YkJUb1dJcHM4QzI2dXFZelhtOGxaamtQTEx6UG5iblBtLWJVOS1qU0J6aDlETWpycThGLUdlQmtUU3BWenhnVC1JaXpfUGpLZDQ4ck85Y3hUMUFVdi1oSTNQb2htX2oxX2ZEX0JfRm12V1A0SEgtWU8zOHlGNUM1RUxzZmdrYnNrZWlqcmsxQQ?oc=5",
@@ -9635,26 +9346,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "3825224dcf5dfed1": {
-   "title": "Anthropic’s ANT Contracts See 78% Volume Surge as Binance Traders Bet on a Decline - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcThwOTZnODE2WU5NMGMzVnV3WGZISnJRZ2FhaWowenFNck85czlCM0NvLVhscFBTMVhtTEZBR1p0SjVhWV9MTXh3YU9lSWR3MFRZbnhQbF8xQ0drOWo5R2doRnZrSUNCN0JNTl9WelY2T3pHazlVc2hzalJHRExhZW1yVUhjbWc1RmRyV01sekxJZ09RYWh6czJLV2hHMDhZdkJBbXNpblVUZWFNNWxOb1NkR2k3Ykx0WWE0?oc=5",
-   "summary": "Anthropic’s ANT Contracts See 78% Volume Surge as Binance Traders Bet on a Decline Koin Bülteni",
-   "published": 1798548041,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798573640,
-   "id": "3825224dcf5dfed1",
-   "score": 0.588,
-   "words": [
-    "decline",
-    "surge"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a21d6984b309d27f": {
    "title": "Avalanche (AVAX) Price Forecast & Predictions for 2026, 2027, 2028–2030 - LiteFinance",
@@ -14005,23 +13696,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "a6fe318145e64336": {
-   "title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTWhOTDRxREtZMGc5Yk83Q1hoY2dGZzU1OE5GdGRiZE5mMW9WQ05lQnp1VjBWVVk2cENYYVNYOXVpWlYxNFpraHVfbVhZbWF5NFd1YUFaZUJFaUtIUXlldkplcEZ3NFBMZkZnVl9SN0FoVDJWMmQ5dFE5UHJGcXV1aFFINWNCZFRFUUg1X3BfcE5HMVJTYmJMZVJpOVdSX3lfcUtvWklUTTIwVXgzQ05NdkpGV1pmMjRqR1ptd3hMWjdveWdLek1mV1J2Ml9YTGZVMnA4c0NTaU9KRGVOWGtlYw?oc=5",
-   "summary": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. The Globe and Mail",
-   "published": 1798547730,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798588271,
-   "id": "a6fe318145e64336",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "0d695371f28fe08d": {
    "title": "Save shuts down after five years of Solana lending - grafa.com",
@@ -23444,25 +23118,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "aaed23b2770fdefc": {
-   "title": "Ethereum ETH (ETH-EUR) Live Price, News, Chart and Price History - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VTkdNZ19pUTVnTnJlZTVDXzFHdERONTI0OHN6Wm1IcmxmRjhLYXhwdTB1ZllRdVhkWlE0SmkxdHVzZGp3WkFFY1lOWExjbE1UY2twMml3?oc=5",
-   "summary": "Ethereum ETH (ETH-EUR) Live Price, News, Chart and Price History Yahoo Finance Australia",
-   "published": 1798547591,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798626688,
-   "id": "aaed23b2770fdefc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "4d82cde0d4157802": {
    "title": "Direxion MU Bull 2X ETF Tokenized bStocks Price (MUUB/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OVmtyeER6REtxMG0xUWQ4US1DQm02QUhnSVllODc4ZVpEYjh2cXBLVnc4cjE0R2kxclBvamVWcnVwelg3cVRwMVpROXJXemsxdU8xd3IzdXE2ZE9HbzNIRVB3YjA2RDZGMmVlbDFnUlcxOG1pXzZzamJyUWhPZlk?oc=5",
@@ -27455,7 +27110,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "636f123768fd26ed": {
    "title": "Current price of Ethereum for Dec. 30, 2026 - Fortune",
@@ -31150,7 +30805,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "20883d619caffb60": {
    "title": "Mt. Gox just moved $1.66 billion in Bitcoin: Could 34,358 BTC put pressure on the price of your crypto hol - The Economic Times",
@@ -39019,7 +38674,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "6e9768577b69b95d": {
    "title": "New York Revamps Stablecoin Rules to Meet US GENIUS Act Standards - bloomingbit",
@@ -39610,7 +39265,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "30175091306ca608": {
    "title": "Fed worries businesses are getting comfortable raising prices - Axios",
@@ -48262,7 +47917,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "ac796c3252d1da66": {
    "title": "BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana",
@@ -52344,7 +51999,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "43d4da5b97727a2f": {
    "title": "Sui Price Forecast & Predictions for 2026, 2027, 2028–2030, 2040 and Beyond - LiteFinance",
@@ -52990,7 +52645,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "c371456ac87dd093": {
    "title": "7 celebrities who celebrated their success by buying homes for their parents",
@@ -53482,7 +53137,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b3de55f15ed7d00f": {
    "title": "Bitcoin Has Flunked Every Test - WSJ",
@@ -53926,7 +53581,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "53794420f001f5e2": {
    "title": "1 P27 to SOL - P27 to Solana Live Exchange Rate - Bleap",
@@ -55468,7 +55123,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "cabc22d1084d03f7": {
    "title": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - The Globe and Mail",
@@ -56482,6 +56137,221 @@
    "score": 0.0,
    "words": [],
    "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8ace0faf03f0ba46": {
+   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+   "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+   "published": 1798720200,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798720877,
+   "id": "8ace0faf03f0ba46",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cabb406c0fb8ba70": {
+   "title": "Bitcoin Edges Up as S&P 500 Slips, Then Jumps Overnight",
+   "link": "https://thedefiant.io/news/markets/bitcoin-edges-up-as-s-p-500-slips-then-jumps-overnight",
+   "summary": "Most of bitcoin’s 6.5% gain from Tuesday’s close came after Wednesday’s regular US stock session ended.",
+   "published": 1798720566,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798720877,
+   "id": "cabb406c0fb8ba70",
+   "score": 0.572,
+   "words": [
+    "jumps",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8c001e4ed15c6d02": {
+   "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
+   "link": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
+   "summary": "Why I’m buying overlooked companies that benefit from AI-powered trading",
+   "published": 1798720260,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798720877,
+   "id": "8c001e4ed15c6d02",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "72785c50f8bc491b": {
+   "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
+   "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
+   "summary": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
+   "published": 1798720260,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798720877,
+   "id": "72785c50f8bc491b",
+   "score": -0.149,
+   "words": [
+    "down"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a6aae57a729c6888": {
+   "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
+   "link": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
+   "summary": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage last?",
+   "published": 1798720200,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798720877,
+   "id": "a6aae57a729c6888",
+   "score": -0.635,
+   "words": [
+    "selloff"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6d0d64079079c318": {
+   "title": "Bitcoin Edges Up as S&P 500 Slips, Then Jumps Overnight - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVUySjRJNGVCb0s0ZmVQTFZYNVBKZU12YldrSjY4aUE4Z21fUzBta25DcjhHN1dfS0hFdEd5OXhzMDJKamNxUEpETXBUbGhCcUNObVFNNTh4UDlYWE9Vd3BsS3NEZ29IdXJZbFpUWUFrUTlUeUdiYkt2dl9HdGJkWW9SUTRKUXlSU3dQd3ZxU0dsaEU?oc=5",
+   "summary": "Bitcoin Edges Up as S&P 500 Slips, Then Jumps Overnight The Defiant",
+   "published": 1798720726,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798720877,
+   "id": "6d0d64079079c318",
+   "score": 0.751,
+   "words": [
+    "jumps",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3897586bf23a8992": {
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019 - LCX Exchange",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjlfQng1dGdEYmZkaWE0YkVGanNxcm9RUlBBU1pNN2JTTmtqd2Y5cGsyY0NYZGdUZDNxTDNVcjZROWZyYVBYUTBpQlQ1N2FFbVNzeV9nQlUzNFpCY214U3VKY0xPOTJWYzhFMlZiSEtCY2V5MkxXLTNZTkVmaGtZSHFNVUFHYVVrSDdIaUk4N21IdjZGMDZBZQ?oc=5",
+   "summary": "Bitcoin active addresses fall 11% in a week to lowest since 2019 LCX Exchange",
+   "published": 1798714505,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798720877,
+   "id": "3897586bf23a8992",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "13b76acdaca5b75c": {
+   "title": "Ethereum Plans Wallet Upgrade to Address Quantum Threats, Allowing Users to Keep Existing Addresses - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTkZKSWtaemNVSmRYT3NQWjlLNkJOX0xqSmR4VGo2YVA1UzdOc1BlNl9MNHRETTlRbjJjMERPRUhVR1AwSFFWNnk4M2RsRVVNajZ4WFRfYXYxRVVVV09GZmdmWmRNX0hzQ3lBN1QtMFhTVlczTlczSldYWFZMQm93U0gwMVNoOWxLUWRxdGllckYtTkgwT2MtVFBpaW1ob3BUU2c5T0s0c0VTNTgzc3ZtSUIzZXdfWWV2bXBybjhFR1pFREljT1Z4ZXkzOTZobXNrSTVHWER6OERuS1hmaHRyTTdqVzdibHpUQjVKRg?oc=5",
+   "summary": "Ethereum Plans Wallet Upgrade to Address Quantum Threats, Allowing Users to Keep Existing Addresses WEEX",
+   "published": 1798720433,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798720877,
+   "id": "13b76acdaca5b75c",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f8a1a7e11c7fc94b": {
+   "title": "XRP (XRP) Price Prediction 2026, 2027 – 2030 - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96eXo5MWtiM3UtdW5nREtMaHJ4OGZvT2l2WkZOTHpidHpUZlpKRDVONlgzUDBtSnhqZDlnZUwxdUZ3ZGRXZEg3NFlpcjRVXzMwOFdqZ20zWGdwYjFVVzR5ZEtnQU9NWVNlYkg1c0xHNA?oc=5",
+   "summary": "XRP (XRP) Price Prediction 2026, 2027 – 2030 Cryptonews",
+   "published": 1798713507,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798720877,
+   "id": "f8a1a7e11c7fc94b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "35d051f1dbc00a31": {
+   "title": "Convert 10 DKK (Danish Krone) to LTC (Litecoin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIRzU2SWJqM2pYVU93RTB1R05HR29PcWVlUWZWbC1oU19aa2xtR1pEU1RpMEJDbVM1bkx5UnZnS3QxcU90eFFmS3JlbDVhOXNOTUNvYzhGZnc0MnM?oc=5",
+   "summary": "Convert 10 DKK (Danish Krone) to LTC (Litecoin) Bybit",
+   "published": 1798675200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798720877,
+   "id": "35d051f1dbc00a31",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9248e61d599f3f0d": {
+   "title": "How high will Bitcoin get in 2026? - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iSDdWOEgtVlpGbGEzUzdONzl1Z3JQa1EweFBWaFZVZWM4ckF4eWNJZ2dqS0F1VUVYUS1kNUI4X1hyWFlFMzd4a185Nkp2NWxJZWdjTXBhbUtfYWtGZG9wOUJQaVdaSlRPYV9yLQ?oc=5",
+   "summary": "How high will Bitcoin get in 2026? Coinbase",
+   "published": 1798706851,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798720877,
+   "id": "9248e61d599f3f0d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
    "macro": false,
    "crypto": true,
    "big": false,
