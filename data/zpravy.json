@@ -1,116 +1,5 @@
 {
  "articles": {
-  "b82c0fe66426d6c0": {
-   "title": "Zcash Holders Reject 44 of 55 Funding Requests",
-   "link": "https://thedefiant.io/news/blockchains/zcash-holders-reject-44-of-55-funding-requests",
-   "summary": "Voters approved $1.77 million, led by grants for voting software and the Vizor wallet, but turned down $950,000 for core protocol work.",
-   "published": 1798580521,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798581071,
-   "id": "b82c0fe66426d6c0",
-   "score": 0.221,
-   "words": [
-    "approved",
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c5f867ab91115151": {
-   "title": "Strategy Pauses Bitcoin Buying, Spends $243 Million on Preferred Stock Buyback - immigration-analytics.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZHluaVZUYWJPdHBuYlNoeVIwLWZOQ01tYzgyWDNuWkJUN0RBR3BGejM5MHR4UlRsZ1pDMkRYcmVuM3lqcjVBSlkxcS1pNFlMUjU0dWlrRTBmOHp3NFljcElYX0EzWDdEbDcwM1ZuOTVYVU5WVzdDcjAzMEZyU1VXU2NETUNya1F5R3VNamF0N2RGSnBLamY1S1BTNjNTYnI3cWlXTkFR?oc=5",
-   "summary": "Strategy Pauses Bitcoin Buying, Spends $243 Million on Preferred Stock Buyback immigration-analytics.com",
-   "published": 1798580834,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798581071,
-   "id": "c5f867ab91115151",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a805348ac04dfee0": {
-   "title": "ETH: SEC Form 424B3 filed by Ethan Allen Interiors Inc. - Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRnN0SkRDVVNUUjFfNVBFSVhHZFI5MG9NUDNEdUtUb1UzdjJleUphR3pIMHl6Zjk0UmhQRVlPa2NobjZjLTN0MDRWQ0JScjZSNTVFc0JrNU9ScGxpYy1MYk12M2dTTmRNVlVEUjJLRjctQVprS2xWZHRUSmhfTk5tcUg0ODNyRjl0RDRzU193akZSUQ?oc=5",
-   "summary": "ETH: SEC Form 424B3 filed by Ethan Allen Interiors Inc. Quantisnow",
-   "published": 1798581001,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798581071,
-   "id": "a805348ac04dfee0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e22db4f4b798afdd": {
-   "title": "What Could 100 Solana Be Worth if SOL Recovered Its Previous Market Value? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYTBBMmxhNUpZUmN5U3dUTFhuTHlHUmZQY00wVWc2QV9QWjJXZ1A0NklSNlR4blVqT3cwMXA2dUE1d0QzMVc5QXlFQ1FLemdZNGRlbW1VOXVYcWRKTFk2bk40QWx6NFZRNXd2ZWdlUVhCT05UcXlDM3BwNFRJUzU4eWVBTUQ5ZzRHYjgtQnI3NW5ZbUEwdEpmREtPYkJ4bEx4WnlBb1duY2FKU1FfemtmZ3BBR0phMGFqUlJqc0cwYV9lTmR4Vk9VaFBtT1Q?oc=5",
-   "summary": "What Could 100 Solana Be Worth if SOL Recovered Its Previous Market Value? 24/7 Wall St.",
-   "published": 1798580580,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798581071,
-   "id": "e22db4f4b798afdd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "af1c8f5452b93362": {
-   "title": "Five Numbers That Could Define 2027 For Credit Unions - CU Today",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSnVIZVczMkc4ZjRraGNSQmx2NGFEZUU0TUVPREtBMlI5UlhyZHhDNXgxaEJZUHZkS1lfOURqZmROMENqbWhLTkRIUm85ekt6SjZ1UUtfV0N3bG93cGlXelVqRkF5Q1lkRlhMNkFUSUY4ZlFMcEZPOXo5RzV2Ujg2QkVZak1XYTdVbFdqaXRHU2p4dkth?oc=5",
-   "summary": "Five Numbers That Could Define 2027 For Credit Unions CU Today",
-   "published": 1798580796,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798581071,
-   "id": "af1c8f5452b93362",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ca5f27b6d4d1f037": {
-   "title": "[Crypto Radar] \"It's Not Enough for Just My System to Be Secure\"... On-Chain 'Quantum Defense' Race Accelerates - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45MkVKeGlGRDJzMW1HMGRsU21lRUNmQlBjUVktdjQtMWRZVGpBT3o2YjlsUWw1dVQwX1BDaWthUkZ2ZGNZbGdUR28yU3FwWDNoWWtHT1Z5ZGdyQkdxYkUydkxOYkg?oc=5",
-   "summary": "[Crypto Radar] \"It's Not Enough for Just My System to Be Secure\"... On-Chain 'Quantum Defense' Race Accelerates 아시아경제",
-   "published": 1798581000,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798581693,
-   "id": "ca5f27b6d4d1f037",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "dd465a9f299553d7": {
    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
    "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -3120,25 +3009,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "9e53e022317658f8": {
-   "title": "ETH: SEC Form 424B3 filed by Ethan Allen Interiors Inc. - Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlhlRG1RZ1lIQmlFdHJESElwenA0NnJlLXpiXzFLSjBtdVh2WlcwazhNWUtwdDZlNWFGOENnUzh2TF9qSW43NGtSLXVzQmRIVmdHdFl3dGZ2UTZLdlE4NkllOElRR3dVNG16R0tqenZuZURicFZwSDJHTnZOTjBrVkpBTGYzWTBfR2N0aEhOUmJ3eFl3Yzk0?oc=5",
-   "summary": "ETH: SEC Form 424B3 filed by Ethan Allen Interiors Inc. Quantisnow",
-   "published": 1798580990,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798602672,
-   "id": "9e53e022317658f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "203fff3889b95f08": {
    "title": "Solana’s Major Technical Upgrade Meets with a Halving of Value: The Divergence Between Institutional Adoption and Price Plunge in 2026 - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPckZ0U0czeE5yTlg3bExueHhQMjBBTF9BVW5aWjEyM2lTYV80cnVETFdqUXB5NF9xbXBFV09TQ0xGOFdYdzN5YWJJWUUyRlJCYU53Y0FyTlMxbGptNDFCdUNSbk0yZjNiZFBkeEdoLXV2amw2TEZmNTlGcHRJX0hGMXZnelVhdWlxeEFacFlZOS1JRzc4LXJuSEk4aC1RUlRyZUE?oc=5",
@@ -3876,25 +3746,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "266502530f1d2e2c": {
-   "title": "Form 8K 21shares Ethereum Staking ETF For: 29 December By Investing.com - Investing.com Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVzZXNGVrREdTT2tUTnlMV250T2NpRldwZzNTY2tfU3VXOEZPenBCN1JaSExFMUFSRWJhOV9YM21oWHBNZkFBU05PZF80dWY4bjItdmlZZmNEOTBzSTVQUTF5SFdGbEowMjNKcWRGSjRCTGpyal9NTGl3SUpXcGJ4SFBsRy1zNjRWZmt1S2hYVzNIQ3JJcE9aUUp1YUFaOWtBR180Z3VqWkF2T3FUUmIzVWFHTTM?oc=5",
-   "summary": "Form 8K 21shares Ethereum Staking ETF For: 29 December By Investing.com Investing.com Nigeria",
-   "published": 1798580555,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798607469,
-   "id": "266502530f1d2e2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "000dab81cabcb0ea": {
    "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup - CoinDesk",
@@ -10365,27 +10216,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 37
-  },
-  "ee2bb2f1466239e4": {
-   "title": "21Shares Dogecoin ETF Announces Closure and Nasdaq Delisting - TipRanks",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckVJeUhYenB1V0tMUDVXMGVEeE5rTDkyWHE5RG9SRFlSak1XOUxPZVp5ZWk5ZmJvWWUweFVJNUh1Rm1lOUxXemotczMwUENBTVZQMFllOTdxa2JvVFpxTXEzb0g4TG1hWE5rT0xIMEJEYTBPdGpQTllmN09aeE5HYTZ6cWdtek0zYnFRM3V3eFl1S2duMDhIZXpfWHFLcm5VQ3ZHaGJhT3k2T2dsTmlvTzdn?oc=5",
-   "summary": "21Shares Dogecoin ETF Announces Closure and Nasdaq Delisting TipRanks",
-   "published": 1798580998,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798629687,
-   "id": "ee2bb2f1466239e4",
-   "score": -0.874,
-   "words": [
-    "delisting"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "25732e82431b3af4": {
    "title": "Four More Bitcoin and Three Altcoin ETFs to Be Shut Down in the US - Bitcoin Sistemi",
@@ -30944,7 +30774,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "78c8be4c407ee756": {
    "title": "Ethereum Price Eyes $2,246, but $1,243 Support Holds the Key - CryptoRank",
@@ -32082,7 +31912,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "24ffb56b9b1b7651": {
    "title": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts - Nasdaq",
@@ -32604,7 +32434,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "94f14c82492149cb": {
    "title": "Bitcoin Just Recovered Above $50,000. Here’s Why - BeInCrypto",
@@ -33671,7 +33501,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "523df2c04b8c2c7c": {
    "title": "US Spot Ethereum ETFs Post $21.9 Million Net Inflow, Reversing Two-Day Outflow Streak - BigGo Finance",
@@ -35010,7 +34840,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6358f485c0793edc": {
    "title": "XRP price is recovering, but one major hurdle stands between it and $1 - Invezz",
@@ -37510,7 +37340,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ec91a3c192139fc5": {
    "title": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions - Anadolu Ajansı",
@@ -39305,7 +39135,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "93ed35ea55103ab8": {
    "title": "Where are Bitcoin, Ethereum and Ripple heading? - FXStreet",
@@ -42126,7 +41956,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "674423b3acbc55f9": {
    "title": "Nvidia stock has more downside than upside in 2027: find out more - Invezz",
@@ -51503,7 +51333,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "1f1f57a0ea5a1f34": {
    "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan - Kitco",
@@ -52631,7 +52461,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "50e239a01b1e82b3": {
    "title": "Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle - 24/7 Wall St.",
@@ -53118,7 +52948,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "328a2e651733a459": {
    "title": "Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance",
@@ -53190,7 +53020,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fec2ff3464c3ad4c": {
    "title": "Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027. - Yahoo Finance",
@@ -53209,7 +53039,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cf1f7b8223355172": {
    "title": "The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Business Insider",
@@ -53350,6 +53180,83 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "0effd72d022f5fb5": {
+   "title": "Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYUgtQ0ZDaTFiY3hIYy1BcjZSQ09lQ3FqazBBU2l1anpVbjlGUUhMXzB0WTNzZkxjU3dXcjk4bWh0Vjc1ZUpEa0VsdmhSRWFROGViamxZMkxwUnBhS2xvR2pzR2RaLTB3SURLMG9PMDYxc3AxTl9LWUtFejQxWjZDY0FuMTAzZEF3akN0NE9HQ01Qbk5kMkNQMkozOTF2UFRXTFlTTERtb2xNUkZtLWpVeWRBNGtzdUVRRHZ6aWFtUVI1OUdMYkFYY1ItTjRQVjNzNVRkNkNqd29hdkNXbUZ4VXJaT3VoeTlCRU0wWmZfVlc?oc=5",
+   "summary": "Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027. The Globe and Mail",
+   "published": 1798752466,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798753867,
+   "id": "0effd72d022f5fb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3916f8be295fb59f": {
+   "title": "Solana Price Forecast — SOL-USD ($62.49) $66.89 Upside Target on $5.4M ETF Inflow and Approved Inflation Cut - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGM0RFVwcVdVbnF0UVhtMDRjMDQ5RTh6RjVIN0lTMHAyZnVCbTB0d3U2WEFMZ0JCY3pTTWtwQUwtRGNLSnNnb3NPMlVQX1VCQkNjNHNQbHBSS3NlNnFXcFRLTG5haEt1bTM3MGpNSjY3NXBmTTZHQUpJM2o2M1B5ZE9qRW91TkZzUXpic1ZvdlZ3S0ltYW5YWDBnSlhjdU1zdzhfZm9VUlpNVnM?oc=5",
+   "summary": "Solana Price Forecast — SOL-USD ($62.49) $66.89 Upside Target on $5.4M ETF Inflow and Approved Inflation Cut TradingNEWS",
+   "published": 1798753737,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798753867,
+   "id": "3916f8be295fb59f",
+   "score": 0.929,
+   "words": [
+    "approved",
+    "inflow"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "f96e618099a793b1": {
+   "title": "2 Stocks That Are Better Buys Than Nvidia Right Now - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUlRPczRlV1E5VjFreXdXempIZzRITll3bWdtTHBSa2NobWFDUnRjemRSV2RKWWgwQXJiQm1yblJrNmhZZlQxUGwwX1ltZ3NtSGhiLUNQeFMxR195NThuV0Fwd3EtNWRxZU12THo3YnlUUEtKSE9jNFlzZVRVczdDMm9oS1k1aDg3dXFlRzZUTFpPNDQ1NGpr?oc=5",
+   "summary": "2 Stocks That Are Better Buys Than Nvidia Right Now Yahoo Finance",
+   "published": 1798722721,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798753867,
+   "id": "f96e618099a793b1",
+   "score": 0.482,
+   "words": [
+    "buys"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ebe9f19a0884a93a": {
+   "title": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1QzYW1vcVhIelViMXZwSnBqR3otdVNaVmhUWW5TRmpSSmhyaG12SmU3S0VNV3dGSVdyU2FYa3NPZWVZaTRVbmpPdGcwUW0yWjFmd0dvN0tKOTc5dEYtbk1GdzZsbmlFZmJLVnB0aXViMEE4OENPblpDcWstazVFLUtjNWx1ZFBfRmNvNjk4XzA1ZmlpUlM0Tl9hNFJ5a0JCZWM3cnNtMTg1MnhaUm9ySFNR?oc=5",
+   "summary": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow Invezz",
+   "published": 1798753476,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798753867,
+   "id": "ebe9f19a0884a93a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
