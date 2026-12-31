@@ -23,17 +23,10 @@
   "ADA-long": {
    "coin": "ADA",
    "direction": "long",
-   "since": 1798635091,
-   "until": 1798642291,
-   "status": false,
-   "trades": [
-    [
-     "papir",
-     138
-    ]
-   ],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798729861,
+   "until": 1798737061,
+   "status": null,
+   "trades": []
   },
   "ETH-long": {
    "coin": "ETH",
