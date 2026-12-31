@@ -1,24 +1,5 @@
 {
  "articles": {
-  "3462eb9fbafae6c3": {
-   "title": "Bitcoin Is 449 Days Underwater. The Longest Took 1,177 for BITSTAMP:BTCUSD by EthanCryptoLab - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnpzU2NndjRBZUxoY05WbnpORE82NTB6TVNMY1JJdlFTRjhHVC1CdE12OWZuSHlDQ3JIN1hvbVlyMVZmcXJ2SHpRRUVaTWVlVTRFZ3dxYmpxSDZHSXFfUzVZc0NOT1l4QVkxcWVxVjhNZnFTQ2cwZUZ3dm91dmJid0dvWjFScU5JVHhrVVpXVmNjWnVkWjhOUGJqTmZqYTQxeFExbGVtcw?oc=5",
-   "summary": "Bitcoin Is 449 Days Underwater. The Longest Took 1,177 for BITSTAMP:BTCUSD by EthanCryptoLab TradingView",
-   "published": 1798514366,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798515097,
-   "id": "3462eb9fbafae6c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f6b0967669dc1b0f": {
    "title": "Ethereum advances scaling and quantum security upgrades - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3lpTE9sTXhGSk1BN2FCUnl0eDFSWEdPM1pneTQ4VWdUWDhlbXRwaDNfSG1Pd3pLQV81aUJLYU1KYnV3UGtKMktBSEFKSTV1WXZJdF9RWW5obFFSNTlwY1NkQjYwalZrbksyMHpIaFVWdFZRSnJnZ1ctRXZtMHdrOXV0WHVKRmZsMlJqcHFB?oc=5",
@@ -199,26 +180,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "8e166815707efab1": {
-   "title": "Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond market bets for 2027. - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzBxd1FlNFoxSTRVV0JKdGlyUXJlZjdoN3lxM1N4NzhoNXBqd2lpdEJSMHQ1aGJYSmpldGotWDJOSU9XUWk3enNwRmgzS0ktaFllVFg0a1M5MU4xenY3N2NPeERuWnowektlakZxaDhJWEMwTXROTG1qdENCRnVzWmhHNWQ2Y0xiNGpLdXpZaUlCeE1acXUxQ0tEWWVVTV9tOHdSTmltTUt5S2ZaN3ZSMQ?oc=5",
-   "summary": "Goldman Sachs forecasts another Federal Reserve rate hike in January, followed by a cut in November, contradicting bond market bets for 2027. 富途牛牛",
-   "published": 1798513928,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798517466,
-   "id": "8e166815707efab1",
-   "score": -0.635,
-   "words": [
-    "rate hike",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "570dd6106febd791": {
    "title": "Altcoin spot ETFs: ZEC alone draws inflows as others hold steady - TOKENPOST",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pNWhJVUtyQnFaU295cGNpa3FRRDR5d3VwbVI2TTdpR1dmV2cwTXRCOXJhVzVES0dHSkNrNmNrRlJVOFl6M19rZmlVdE4yM0JFOWZocTdBMV96UQ?oc=5",
@@ -311,27 +272,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "ec28a67e922c9c62": {
-   "title": "Bitcoin falls below $48,000; Fidelity FBTC absorbs 2,607 BTC in a single day - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLS1yMHVRUm1qV2xjUy14V1AzdnlhcUxEVU56TzV6TU9HVndGYVQ0ZmtwTnRpSzVvZUctN3hnUHhPZEEtOFRIbGcydlZjUUxnb0hlM1lDQk1qb2RWc2FVT2hXSURLMXctT3JvbDZxOXMzejhQOWdWWU5rUWR6bHBVS01xZWFEWnpLQktpcWdhSGhfTDZSc251Z3p5QVZNVmNfc0RnNENn?oc=5",
-   "summary": "Bitcoin falls below $48,000; Fidelity FBTC absorbs 2,607 BTC in a single day Moomoo",
-   "published": 1798514171,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798519271,
-   "id": "ec28a67e922c9c62",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0bd9b9824204d478": {
    "title": "Why Is $50K So Hard for Bitcoin? 7 of 11 Breaks Failed for BINANCE:BTCUSDT by DomicChaina - TradingView",
@@ -6236,25 +6176,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e0cbda8982d06b1b": {
-   "title": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV3plZkV5YTRJeF9lZGdMY194ZVFGZzI1eXZkRHB2cnljSy0tMlhmZHJ0dEp3bjVXUnlqYmNVYS1walFIVjlhNVBRaEl6cXVnbUJDT3k0a056aUl4Mk00VzM3V0NOZ2UyU3RyVWxYaVNoOU9Zc2ljM2xWUFl6MFpIRA?oc=5",
-   "summary": "BNB Standard Corporation Tokenized bStocks Price (BNCB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798514160,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798544471,
-   "id": "e0cbda8982d06b1b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "fa453fa6abe4defd": {
    "title": "Binance Alpha Trading Competition: Trade UnifAI Network (UAI) and Share $200K Worth of Rewards (2026-12-29) - Binance",
@@ -55549,7 +55470,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "92be1f629f2b5e99": {
    "title": "Beat the Clock: Measuring Blockchain Speed in Crypto Commerce - The Stockton Record",
@@ -56508,6 +56429,145 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
+  },
+  "84023710ff7cab72": {
+   "title": "Bitcoin Just Recovered Above $50,000. Here’s Why - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGJCbGozV2RUWGpQa1RZRHRIOHJnYmJyU2s3RnhDcUZtN3pIQ2JFdWpQSk9odjNTSWpkZzl2SzJfOEhhMTY5Y090MTJEdjQ2dFZmb0tMTVRITDRjOFpPM3R5NW5SWjA5TFp6OGJBQXUzV2tsbFk1NVliQ0RzcE05ZDJuRUN2aDZrbTQ2d1R1VGxLZERZYXFuLTdyYTI?oc=5",
+   "summary": "Bitcoin Just Recovered Above $50,000. Here’s Why Yahoo Finance",
+   "published": 1798685400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798687274,
+   "id": "84023710ff7cab72",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b3a980753ddde317": {
+   "title": "Why These 2 Altcoins Beat Bitcoin in 2026 - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GSUswLVVJa21kRDNEZXh6d1o1bFBJRUlaeGo4MHN3R09xbVJCSl93WWFMRzZlaVhYRXh5S1kyWWhuRUxKcmFObUJmV0owMnpFLXNYaE5JOHhSRWFiU0N0RVJxb3ZBdTFWREE?oc=5",
+   "summary": "Why These 2 Altcoins Beat Bitcoin in 2026 BeInCrypto",
+   "published": 1798685401,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798687274,
+   "id": "b3a980753ddde317",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c93adc3c0f2ef3ca": {
+   "title": "Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100,000 in 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOX1N0VXVwSGZOaDVYN2szcTV6N01XZ0NlMkhlZUd6WGtTNVFQQjUzR05tejI1blR0aGNfOGRmd3R0MldlY3AxbVhOWjExaUlXTktsTFJKUkwtMVgyVktJRENiYkNTVTFZTGJSaHl6VTlFZFJvaDdUVFpHbEJ5NDNkeGN3ei1LR2lrN1R2c2loSzRXZnU1eS1uRFlmbWhMY19DWjF3bmRVaUh2X1h2SkJVdWpBNk5XQkwxYktxdFY2QXAtUkFMTFluOEJHWEljeEtFZ0k2RXRIUDVudXpWLWxkeU5wWC1HeXpDazVRQXNQcVdkSFNTWXBWNzZFSHhXZUNhaHB6dVdrdw?oc=5",
+   "summary": "Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100,000 in 2027 TradingView",
+   "published": 1798682040,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798687274,
+   "id": "c93adc3c0f2ef3ca",
+   "score": 0.782,
+   "words": [
+    "rise",
+    "upgrade"
+   ],
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "63a976c3b2939b42": {
+   "title": "Fed’s Hawkish Stance Weighs on 2027 Outlook; Bitcoin Holds $48,000 Support Level - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZEFVVUhaZFU0M0phU0s1a3VlX19pYldKVnd6N0lhb2cyT2VXalVmSHBUV2w0aVRNNGZpb0tDckxrSmdyQXpGOTBiaVBPbGo2cVdxZXdOWTNSUVVwMFlVbU5XS3F0aU00Z0lwQ2h6LVIyUmlSV2lZR05icjVRWEJ1T1ZzS3V4LUE5RjNFWjN0aGllMnhZaWg1QjZLLUUybUl2VmxF?oc=5",
+   "summary": "Fed’s Hawkish Stance Weighs on 2027 Outlook; Bitcoin Holds $48,000 Support Level Moomoo",
+   "published": 1798678706,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798687274,
+   "id": "63a976c3b2939b42",
+   "score": -0.716,
+   "words": [
+    "hawkish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8dd56a2c362a9649": {
+   "title": "Gemini Predicts XRP at $4.75 by 2027: Wild Scenario - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13OVU4NmpFZXl0NjB2RWdOcllSM0JCTVlYQThPN3d0dDdEY3NwYnZsVUxpZGRaMmhBOUxaVlRrZmUwM21wdklIMDF2RVBGcWxPY0tLbmdaWTZSVHR0RXFWcG9KdG1KZUktUzEyN3VkRGVTVTdpNmV6QTRR?oc=5",
+   "summary": "Gemini Predicts XRP at $4.75 by 2027: Wild Scenario Cryptonews",
+   "published": 1798640393,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798687274,
+   "id": "8dd56a2c362a9649",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c6d92da757f8319": {
+   "title": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaV9fWVcteUhnZnRnNTJKMGt4RThLWGxxcHNLSXoxMllIQ2xoUm5zb1FPN0E0N1ZtWmZ2TzJuU00wWjM0dFFGQkV1S253UVBibTZVQ2lra2NGeWdqMlU4eFMyd282ajNMUXNucXZkcm1GdWFDcWcxVk8xYTJ4azFnODRNS0ZHSjJuZEM2NW11VVJDM3lMNUZaM2EtcHhveXpaNXFqeU9WMHhma3JRTE1Z?oc=5",
+   "summary": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027? The Motley Fool",
+   "published": 1798686000,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798687274,
+   "id": "1c6d92da757f8319",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9aede2caa3ae0296": {
+   "title": "Michael Burry sends a strong signal to Nvidia stock investors - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1VHUHJZRVlvUnFDVVB4WDVGVmVyQkxoU1BZZEhDQ1BLOENfYjRGRFY3SVREeDlQRU5lVjNYMVNFMlpUUDNKX0pQZV9PS0gwaWYyS1RKX3RUNEtFRFJsdHRXaGMyUWlQZS1Rc1Y5TFY1YUl5b0dNcFAwQzJqR3FfVnE2MDNLUE5fUERFS3FabnI?oc=5",
+   "summary": "Michael Burry sends a strong signal to Nvidia stock investors TheStreet",
+   "published": 1798686420,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798687274,
+   "id": "9aede2caa3ae0296",
+   "score": 0.358,
+   "words": [
+    "strong"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
