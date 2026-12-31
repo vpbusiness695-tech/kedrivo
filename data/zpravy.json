@@ -1,145 +1,5 @@
 {
  "articles": {
-  "a051bfe7e8d41536": {
-   "title": "Bitcoin bears could predict the selloff correctly and still lose money",
-   "link": "https://cryptoslate.com/bitcoin-bears-could-predict-the-selloff-correctly-and-still-lose-money/",
-   "summary": "At Deribit’s Dec. 31 expiry, that drop from Tuesday’s Coinbase price would pay about $521 against a premium worth $654 at purchase. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798557932,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798558287,
-   "id": "a051bfe7e8d41536",
-   "score": -0.664,
-   "words": [
-    "drop",
-    "purchase",
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cfdd7d86d81d5d6e": {
-   "title": "Starknet Poll Favors Bitcoin Mining for New Chain",
-   "link": "https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain",
-   "summary": "Bitcoin miners could earn STRK using the same computing work. The non-binding poll does not authorize a launch or change how Starknet settles transactions today.",
-   "published": 1798558200,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798558287,
-   "id": "cfdd7d86d81d5d6e",
-   "score": -0.087,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "576c179261fbd1ae": {
-   "title": "Solana Lender Save to Shut Down, Citing AI Security Risks",
-   "link": "https://thedefiant.io/news/defi/solana-lender-save-to-shut-down-citing-ai-security-risks",
-   "summary": "Save told borrowers to repay before Jan. 12, 2027. The lender says users can still withdraw directly onchain after its website goes offline March 1.",
-   "published": 1798558172,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798558287,
-   "id": "576c179261fbd1ae",
-   "score": -0.149,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "220a4f8bb9bc6cd5": {
-   "title": "India Says It Has No Plan for a Full Crypto Exchange Rulebook",
-   "link": "https://thedefiant.io/news/regulation/india-says-it-has-no-plan-for-a-full-crypto-exchange-rulebook",
-   "summary": "Platforms serving India still face anti-money-laundering rules. A 30% tax on crypto gains and 1% withholding on covered transfers remain in place.",
-   "published": 1798558081,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798558287,
-   "id": "220a4f8bb9bc6cd5",
-   "score": 0.197,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "11dfe09b3a626b5b": {
-   "title": "Pi Network Offers 20 Million PI in App Incentives. Will It Help the Recovery?",
-   "link": "https://bitcoinist.com/pi-network-price-six-cents-app-rewards/",
-   "summary": "Pi Network has offered up to 20 million coins for app growth. A weekend price floor has turned into the first hurdle for buyers.",
-   "published": 1798557835,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798558287,
-   "id": "11dfe09b3a626b5b",
-   "score": 0.442,
-   "words": [
-    "recovery",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cd14862fa8ee4c81": {
-   "title": "Kraken Co-CEO Says Stablecoins Changed Wall Street’s View of Public Blockchains, With Tokenized Stocks Next - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kN3FNZEVxbnRJUDNJZTUzYjE4bldRX1BxZGk5ZXBkal9wUFl1TFJxTXZaM3owMVlWZXRZdWtKbFQyQzBkNjZMY2U5ZWc0MUp2WnEyRw?oc=5",
-   "summary": "Kraken Co-CEO Says Stablecoins Changed Wall Street’s View of Public Blockchains, With Tokenized Stocks Next bloomingbit",
-   "published": 1798557927,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798558287,
-   "id": "cd14862fa8ee4c81",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f532515da9b0d8e2": {
-   "title": "Nvidia stock forecast 2027: Can AI chip demand drive a 47% NVDA rally and restore its $5 trillion market c - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVjFTUzNzeWVBNXhTQmNPamx4cFRZeTYwbDc1QmpzamlpaTBYOTZTeS14NV9lSk1DZmRtUVA5VHJaUVlzZ0NWNUl4WmRhMWJsSV9GZHpBMlZ0ejExUmkzM2FXcFhrVkN2RnBBRElyRngyYU9aM1oxRzU3SFpSVVl2bWhxMFRRVGlGSDNnSXRreUxBb3d1ckFZemVOdkdfUXpEYzRsckJCeGJYaVBhTkFuSEk3QVhRRzZyT3JrN3hpRjNQWDY3UmFYXzc4RDQ5enMyM3JKQndNdDI1R0dMTHRkR01FMkUtajhTQzZjYVpZckhiWkw5S0JtUVBVSE9XZDJhM0NaVlduUmhaeWNueklQX3B2ay1YcnpfM2s3TEFOaU8yREt0RW5uMFl30gGvAkFVX3lxTFBmTU9ibUk0RnhWcFNIWTZiUC1fWXhWbENwSzI3Mm05dzZkLU5ocnhNSklBMzBFTHc2cl82OEE2TkpkVkh2TzVIY2NOVm4tQnYzWjhOT2YyMERyM2VfVV9jR3ZtWXFpM2Q4SGswWkVTN0k3bUNwMFd2WmNkMGtaNTVRcHRld1VRSl9jZVR5a1VHZGl1eXBUSHhyQllXSW16T3JxZ3NTNk12bmtQeVBJOTJ5Rk9hZHpJM1FmYTg5ZFlnQm9IUkh1WnJMU1o2b0VxbFAyYTNJTFdJeFV6TG9rUm1OMlF1NkljMjlIcjE5bkxpdGVtQm5KWG56YWM1VThFWkJLQk9oVXdVSlNaRjROOTdNeHpnOHQ4R3FjVkt0aDlMaEhDNjAyVjJma0ZNdmx2VQ?oc=5",
-   "summary": "Nvidia stock forecast 2027: Can AI chip demand drive a 47% NVDA rally and restore its $5 trillion market c The Economic Times",
-   "published": 1798557737,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798558287,
-   "id": "f532515da9b0d8e2",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "095b8829951a86eb": {
    "title": "Italy Drops Bid for EU-Backed AI Data Center: Bloomberg",
    "link": "https://thedefiant.io/frontier/infrastructure/italy-drops-bid-for-eu-backed-ai-data-center-bloomberg",
@@ -153,23 +13,6 @@
    "words": [
     "drops"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "edfb276a2917e0df": {
-   "title": "Binance Sets Two Midnight Deadlines for 13 bStocks. Who Gets Paid?",
-   "link": "https://bitcoinist.com/binance-bstocks-year-end-distributions/",
-   "summary": "Trading stays open when transfers pause. For SPYB holders, one extra letter on a fund calendar can put the expected payment date 24 days off.",
-   "published": 1798558282,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798558874,
-   "id": "edfb276a2917e0df",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -194,59 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "f61738502c5b1b2c": {
-   "title": "BNB Chain | BNB Chain Brings Quantum-Resistant Signatures to BSC Testnet; No Mainnet Date Set - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HUEN6bFhDeW8zRUtHTmV0X216d1l3MlZtbnpxY3hiM2w5anhONi1fd2ZZZFVhWk9BUE9xQ2lpSEM5QkhFZGhpOGpEbi1UUFZEQ250LVNsWUNHUnVZdXJxQkZ5QlY?oc=5",
-   "summary": "BNB Chain | BNB Chain Brings Quantum-Resistant Signatures to BSC Testnet; No Mainnet Date Set Binance",
-   "published": 1798558202,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798558874,
-   "id": "f61738502c5b1b2c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6b36cc5f4bc6e2de": {
-   "title": "Binance to support potential year-end distributions for 13 ETF-linked bStocks - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ldnpheXdVeWFtY1Zkem5raHlWSm9BRXczNzJxYmJLZzRBTEJ1UWR4bVdsWUZpZnpfOFA0Z1BOdHBWVkoxWlZLemtLY0d5dlIzUXY5VTFnOURPR09XdHNDejE3dWFadEVUU1RCQzlBY0tjV1ZnT0pyWE9B?oc=5",
-   "summary": "Binance to support potential year-end distributions for 13 ETF-linked bStocks Crypto Briefing",
-   "published": 1798557771,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798558874,
-   "id": "6b36cc5f4bc6e2de",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9caf9493724b42bc": {
-   "title": "Crypto Predictions for 2027: Seven Rules Investors Can’t Afford to Ignore - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0Z0Y093Y1oxV0M0SmFOdGpuVkUyT256UkRTcmgzRlNNelJEUFpuZ0J4VVAwUXBUYzR0eXhMdE1QOUVaQ1E2VlJZUk9kMVpxRTEwM2Q0MkRsZ3IzS3N4Q1Fpa3NYcDR4eXpPVU1CLWxpdXBHY1BldFh6YlNaNkZNSDBqVGJKYnEzMHJiVTFXY0FDTHFrcXpVaWoxVmxZNkRy0gGmAUFVX3lxTE1SQjI2Q0d2VUhoWnBEVklHdS1LMnJqMHp6SmZSdWp5eTRtcWtRSVRwa0N3Z0xuMGlIRURfMmZqUWdKNVllVERMcVh4cVpNUkktVDZJOE5oN3hZdkJRdFZHSlJCcmstZUppWUswOUlfN3M2Q3g5aGNNZ0lDOWVNZnZMQ2lRQW1rLXJKY2RkVENtQ3JfemtZTklEV0tQYmhYU2xRb2pHaUE?oc=5",
-   "summary": "Crypto Predictions for 2027: Seven Rules Investors Can’t Afford to Ignore Coinpedia",
-   "published": 1798557915,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798558874,
-   "id": "9caf9493724b42bc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d161149e7cb7668e": {
    "title": "India Says It Has No Plan for a Full Crypto Exchange Rulebook - The Defiant",
@@ -303,27 +93,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8e4ccca73565abbb": {
-   "title": "Bitcoin bears could predict the selloff correctly and still lose money - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeHpycnd4T1NySjNDeUhjOTFFaGd3enQ3QVJlbWpJRHVoTXFnZzVZMW9rQXQzSzdDVEFhMF9GUkJTWVB3bGZHSGlLMDZRZUFmTW5VWkFDUGFRRlFzR2ljWGlCQUxSc2wyNFlEaHdwUnNYem5zR2Fwa0h5NmRBcjBKVnVvZlFRZkFEVnU5Z2Nub29qLUFDMmVWNWJNaw?oc=5",
-   "summary": "Bitcoin bears could predict the selloff correctly and still lose money CryptoSlate",
-   "published": 1798557932,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798559484,
-   "id": "8e4ccca73565abbb",
-   "score": -0.809,
-   "words": [
-    "selloff"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "902baabd4e467c68": {
    "title": "Starknet Poll Favors Bitcoin Mining for New Chain - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSm56cmNYQ1QwMEY0emFGN1JaVWRfY1NNd1pudnk3VmVDOTMzMGY1bHZJYjQ2Y2RJWEFha1lwaGZsQUV0T1NsNy13djh0T25QWHZpbmZ1NzhtU1pDVk1XZTZUVE82Z3dDTkdyNm1IYklUb3lJRURuNlJsVTh0enNCSUVqWmFSTFREY1ZVNWVvcTlkUQ?oc=5",
@@ -357,48 +126,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e2737780131065c8": {
-   "title": "Kazakhstan’s Crypto Reserve Gets Bitcoin. The Power Bill Comes First - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVHp2cjM2MVloVEFMb1E5VmZRSmtWN1ZwdDlXZGN4d2dqSERSRjBwWWlBMV8xWTY2RWpCNnNiVHFoVkd0YVM3Ml9DUHhEYVppalNxV1hxOTFxRUVPSXdZUVJERTl0OXhaU1l3ZjZ0Z0F6VWlDZmF3V0dlRGY2b21yT2NyeTNlZ1V6WUhmaW4xWXRQZWxrMV9qQWRjNS00VnJlbU84S0FydmRWQTFNbEg2elJwZUhJUHhyWHlrQVFfX3FxbGs?oc=5",
-   "summary": "Kazakhstan’s Crypto Reserve Gets Bitcoin. The Power Bill Comes First TradingView",
-   "published": 1798558067,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798559484,
-   "id": "e2737780131065c8",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "48815d317dced606": {
-   "title": "Bitcoin Briefly Falls Below $48,000 After Failing to Hold $50,000 - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UeExmd0w5NEFWYlZibTFLRS0zdEZ2R2JCbWlrVFZCTi1jV0tIbVVnb3RmSi1uU2ZucklTb3pEUVlXMTdiYWVWZUE3T2NseDloVTRiYQ?oc=5",
-   "summary": "Bitcoin Briefly Falls Below $48,000 After Failing to Hold $50,000 bloomingbit",
-   "published": 1798558192,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798559484,
-   "id": "48815d317dced606",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -529,25 +256,6 @@
    "id": "e0de163196ac5158",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2ce7d87db556cf88": {
-   "title": "Nvidia stock forecast 2027: Can AI chip demand drive a 47% NVDA rally and restore its $5 trillion market cap? What investors need to know - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVjFTUzNzeWVBNXhTQmNPamx4cFRZeTYwbDc1QmpzamlpaTBYOTZTeS14NV9lSk1DZmRtUVA5VHJaUVlzZ0NWNUl4WmRhMWJsSV9GZHpBMlZ0ejExUmkzM2FXcFhrVkN2RnBBRElyRngyYU9aM1oxRzU3SFpSVVl2bWhxMFRRVGlGSDNnSXRreUxBb3d1ckFZemVOdkdfUXpEYzRsckJCeGJYaVBhTkFuSEk3QVhRRzZyT3JrN3hpRjNQWDY3UmFYXzc4RDQ5enMyM3JKQndNdDI1R0dMTHRkR01FMkUtajhTQzZjYVpZckhiWkw5S0JtUVBVSE9XZDJhM0NaVlduUmhaeWNueklQX3B2ay1YcnpfM2s3TEFOaU8yREt0RW5uMFl3?oc=5",
-   "summary": "Nvidia stock forecast 2027: Can AI chip demand drive a 47% NVDA rally and restore its $5 trillion market cap? What investors need to know The Economic Times",
-   "published": 1798557737,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798560104,
-   "id": "2ce7d87db556cf88",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -1947,23 +1655,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a802dda396eac22c": {
-   "title": "4 Reasons Nvidia’s Biggest Fan on Wall Street Cut His Stock Target - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
-   "summary": "4 Reasons Nvidia’s Biggest Fan on Wall Street Cut His Stock Target Barron's",
-   "published": 1798558160,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798564871,
-   "id": "a802dda396eac22c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -24418,26 +24109,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "87c81b7f9cf6b2fe": {
-   "title": "Elon Musk Says Superintelligent AI Arrives in 2027: How AI Agents Could Reshape Trading, and Why Solana, Robinhood Chain and Litecoin Could Win - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZUkNOMHpJLVRQWlNIZzROamRiME9DOHVjWUk1STh1OWJid3BqRlZYMzJEdi1HeVREY1hj?oc=5",
-   "summary": "Elon Musk Says Superintelligent AI Arrives in 2027: How AI Agents Could Reshape Trading, and Why Solana, Robinhood Chain and Litecoin Could Win Howl.Link",
-   "published": 1798557922,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798641675,
-   "id": "87c81b7f9cf6b2fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL",
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "078773680a456312": {
    "title": "Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It. - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWFVZlQ5d2YxYWdVUF9zRVphVE9yWngxQU1IaE1UdTk4dXJ5ZndYS2VMREJTaXg2RFlwdFJaNkkxUnFPelhRdE1PVUdDMjBaUWdSVEticEdZOGc2OTRqaVRHYmZtcHVQMzVoVkNieWhRQ1d5XzRCSU9OY0VYeGV5UGdldnpIa3V4OWlRQVRtUTFHMHlldzJCbzV5SQ?oc=5",
@@ -30679,7 +30350,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4547c41c512f0d49": {
    "title": "Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga",
@@ -31270,7 +30941,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "245827d37c05a031": {
    "title": "XRP price at Dec 30, 2026 at 3pm EST Prediction Market - Robinhood",
@@ -32340,7 +32011,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2adaa3d0b44f1968": {
    "title": "Bitcoin and XRP Hit Record Lows Relative to 200-Week Average: Is the Parabolic Rally Era Ending? - Koin Bülteni",
@@ -46926,7 +46597,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "2d2be82b69b1de19": {
    "title": "1 XRP to P27 - Ripple to P27 Live Exchange Rate - Bleap",
@@ -46945,7 +46616,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c1b9da27c9373cb2": {
    "title": "Ethereum Whale Moves After 7 Years, Sends $4.62 Million in ETH to Binance - Koin Bülteni",
@@ -53169,7 +52840,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0572b504bfe43738": {
    "title": "Gold Seen Rebounding to $4,000 in 2027 as Fed Rate Path and Weaker Dollar Shift Into Focus - BigGo Finance",
@@ -53590,7 +53261,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "31d49469664da3af": {
    "title": "Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump - Yahoo Finance",
@@ -53683,7 +53354,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "02c3814ff0f4a02e": {
    "title": "Was 2026 the Beginning of the End for Bitcoin? - Benzinga",
@@ -54517,7 +54188,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2fc597fe34e961dc": {
    "title": "Strategy Could Hold 37,000 More Bitcoin Without STRC: K33 - TradingView",
@@ -54988,7 +54659,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "a901dc20d6aa0832": {
    "title": "Your ‘Safe’ NRG Stock Now Falls With Nvidia - Trefis",
@@ -55328,7 +54999,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0afbd7062c45c02c": {
    "title": "Gold or Bitcoin? The Crisis Hedge Debate Through the Eyes of a 70-Year-Old - Yahoo Finance",
@@ -55497,6 +55168,201 @@
    "kind": "makro",
    "first_seen": 1798730465,
    "id": "67173f711fdae870",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0617aceb1a60f38d": {
+   "title": "Bitcoin (BTC-USD) Today: What the Cryptocurrency’s Latest Rally Tells Investors They Should Watch Next - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcW1YTHJsSDA2azg2WElwem9fUFBKMkh2akNySHowTVJ2dXg2Y0E5emZDYXQ3WFJqNDBBejZFY1NOU3I5emU4emU5dWFKcWt1Qm9sUk1SNGc2d2dsSUk2WEFpUGxsWnJ0Z3l6c19QcGxYWjBXb1N3bG1xOUkwcElUNzJ3RUg1Mms1VGV1bl9GTWpUdVhrcW9hRXNEWDdURDB0YmJV?oc=5",
+   "summary": "Bitcoin (BTC-USD) Today: What the Cryptocurrency’s Latest Rally Tells Investors They Should Watch Next Yahoo Finance",
+   "published": 1798730064,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798731092,
+   "id": "0617aceb1a60f38d",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "704284ec5ab22fe3": {
+   "title": "Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYm9oSmdUY2JQbExLU2VLTDRNUEhibTdFQzdsMUxtUVo4bFU3RzhMeDRoalotTzJZZGtOdkQ2TGt1anV3VkhQc2N2dkZzS3NEemZDcl82MUdkdW4zVmJ4d2lOQ1FsZE1zNFdtc1IzamRMV0x1a0JQLVVvMmZXSUFRdG5wVXoyTERJeHRQWnBVZTQwblZPZHRJNHBiaENzMjEtc2VKMllKR1VpUzJreHVNeTdPWEs?oc=5",
+   "summary": "Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD) Seeking Alpha",
+   "published": 1798730304,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798731092,
+   "id": "704284ec5ab22fe3",
+   "score": 0.782,
+   "words": [
+    "rise",
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f827c532f84f5008": {
+   "title": "Bitcoin Could Struggle to Sustain Rally -- Market Talk - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNE44UVd3czRVNHgzdUI3OHJLLVRNdVRoQkpHZW4tZ1hjY21ZT1VSdGc2OG9udDA2bDAzbHppRVFvbzhTZ1dVMi1QQnhvTmxjN0J0a3l4a05xRTJINkVVV3hTR085WWFCd1N4RDZvZ2dKdk5PWVBGVkRXMVRvNGJDNThyNHV5Ml85eHp1NXpDYkI1YUxVRnhiYzZhNA?oc=5",
+   "summary": "Bitcoin Could Struggle to Sustain Rally -- Market Talk Moomoo",
+   "published": 1798725107,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798731092,
+   "id": "f827c532f84f5008",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50128074014800f4": {
+   "title": "Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPejNnS1FMWTNqaHFvdUlUWlRlX2N6cTlvSlFKejlDclc2YWN3V0Vjb25oM3BhZlp2VjM2UkJBTUNBNEVHemFQckhZQmNtTEQwYWw1M1N2UVB4cHd4Z1g2NUlmWTFGMEVEWDhnVmsxdU5QbDNvdnF3SXh2Tzd0T3g5MFpJZ0loenMzQ296TVMwWjhLR0ptQ3JlQ1h1T3hPdmkwOFpfaS1NTzdZMWpOcVE3SkRBYUxQQkQ2TXMtSEV5YnkyOFRJdHNYbERBeVZxTDdWNGF5OEFzaEQwWGotTVVXVmo4WXNpWDgyX0hMa1pYVVYzaVFqVjNrVW5sTmkyaTA?oc=5",
+   "summary": "Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K. The Globe and Mail",
+   "published": 1798728659,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798731092,
+   "id": "50128074014800f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6a5e704ffada3ba4": {
+   "title": "Cardano price Today at 10:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oWFhxVnY0WTdsbXFpRzYxTXZHT3I5cGJUNWtXMW02WFVPQTBIRjhDYXdnVGFUenJHeF9oLUJQQnRZakU1TnNUZjVOVlYxMXBzUlNGWDA3ck1nQXR6bm5SYVdBX1h5NGwtb1YySFdLZ2JfVVZ3SWc?oc=5",
+   "summary": "Cardano price Today at 10:30 am ET Prediction & Odds - Cardano OG Prediction Markets",
+   "published": 1798730394,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798731092,
+   "id": "6a5e704ffada3ba4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 45
+  },
+  "ac7889c9702643ef": {
+   "title": "Bitcoin’s Waystone Proposal Changes: Why Keep Existing Signatures as an Option? - Koin Bülteni",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFlUQkViMTBJLVJpMUtjZlh6YThJU3o0Mm9MOUJSdHR5bm13dTNtUTBNdUpzN0lqd005Q08xQWRPeGxLN3Nwc1FNMjNDX3pUcEZVT2s0RnkzbFhyUC1kXzlOUWxFME9iX3NJQk5TMDh5RDJ2NjEtYUJqWFI3bDJvb3hOa1BPclVKNXFxQ2hmcmdPVzFzdGpRbUQ2YTB5NVozZFpVem9LQWlhQzg4MDE5RF9TVnE1dw?oc=5",
+   "summary": "Bitcoin’s Waystone Proposal Changes: Why Keep Existing Signatures as an Option? Koin Bülteni",
+   "published": 1798666210,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798731092,
+   "id": "ac7889c9702643ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e4c55985959f02d": {
+   "title": "Crypto in 2026: Bybit India Head on Market Shifts, Regulation, and 2027 Outlook - The Crypto Times",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTZGR3p1WE5iRThCVk02Y21RYnVwMzU0dEtKMlVZdmlLTk5ESlF0V2dxY01oRm96bmlxTlZtZFY0R1lnYlZkenlrdDJ2c2ZjS1ZVSXl0NHdFZHhjSlIxbEkweTFVbjNGeW01YjU4UWhzQ20zQnNsWU1scFhaSUpxbXE4Tm5ZQXVFZ3lJSVBBUWJXa3Z5ZHVGa29Vb0JnX2VESW1RWlpTMmJCUXBJWFFONEVHb0FCZw?oc=5",
+   "summary": "Crypto in 2026: Bybit India Head on Market Shifts, Regulation, and 2027 Outlook The Crypto Times",
+   "published": 1798725600,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798731092,
+   "id": "9e4c55985959f02d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "77415e188126c1cb": {
+   "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOSlBtVTdKOGlsblV3dHBxUF9SYnJETzFhOVdkR3R4Q3VPMmxNSHhDQUlNNm1oRGdPM09qYUdpVExtR1R3Um9XbVdfRlU5dC1OYnlVQzg1UENobkZRUVpheWRUOEk2YlpJakZuUVBJcVlTZUdQbWQwTHk3aFgxYVR3MDB6cWRBNXgwRWJIZUlfZGRwanN6c1pXampUU3Jlc1dJa0FXREJsdFhBSXBTSV8yVkZtaF81OEN4MkpYQ0RhNEZsRDZfWTJBcHFWTUJnWktIcDh5bU40STZXUHNtOHhXbkotWjJSSVQ5bExJQXB5YWJOanoweVVGVEUwRzJxZGZwNVZQMlBXV1NHS0FhWF9LNk9ka0dMdVhmSFA4aVZoNm5uM3AtZmhtRGs5M00weEk?oc=5",
+   "summary": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175? The Globe and Mail",
+   "published": 1798730020,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798731092,
+   "id": "77415e188126c1cb",
+   "score": -0.751,
+   "words": [
+    "down",
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "37dbb86fe3768f5a": {
+   "title": "Fed rate hike fears drag gold towards worst annual loss since 2013 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRVpvWU1Sdk45WjNVY3M3NDExbXp5Q0RJTVVmNFhsaTA1QnNHZERlTVcydHNPSV9JZ0s4QV9NWWFSSzJGQ2tkdmFmdE1aTWJpbWkyRHNmUkF4RGs3R3NQdkJUbjF2bFltRG9HYms1M2o3bGs0aEZJdFptc3RUMFhkOGFEd1lZY055N3pIanlUYWd2NmdXNHpseFRFVVlEZzVncnhjN2NoWjhqU29aZDVVYnc1TUVucGVOdjdJblVKZHhFZVJfTTJrQm00LTNtN3luY1E?oc=5",
+   "summary": "Fed rate hike fears drag gold towards worst annual loss since 2013 TradingView",
+   "published": 1798724607,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798731092,
+   "id": "37dbb86fe3768f5a",
+   "score": -0.929,
+   "words": [
+    "loss",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 3
+  },
+  "47e1df01bad656f5": {
+   "title": "Prediction Markets See Two Fed Rate Hikes Next Year as Most Likely Outcome, at 31% - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96RDlYYktDeG1tdnVkTUpjd29fLWdWUjZoRkZOR0ZzaU8tMTNUUHdrck9yX2JFSVZTbXpib3pHMlBJQ01tOEd6OVJLVk8ydHRZbkNlcA?oc=5",
+   "summary": "Prediction Markets See Two Fed Rate Hikes Next Year as Most Likely Outcome, at 31% bloomingbit",
+   "published": 1798730413,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798731092,
+   "id": "47e1df01bad656f5",
    "score": 0.0,
    "words": [],
    "coins": [],
