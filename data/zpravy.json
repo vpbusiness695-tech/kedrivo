@@ -1,102 +1,5 @@
 {
  "articles": {
-  "d591d836cc06f97c": {
-   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-   "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
-   "published": 1798579513,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798579887,
-   "id": "d591d836cc06f97c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c0d0623761331c35": {
-   "title": "Ethereum Splits Hegotá to Speed Up Validator Key Switch - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TVGktbGYtUXFVdHMwMnZHZzVWMEVIN0RpXzBDUVU4WUdJQzVWQlN5R3ZCVU9LWnVBSTBsbnRYNmpKTnhmQ3EwWlNNT2YtVXRnMHJJT18xckFTZw?oc=5",
-   "summary": "Ethereum Splits Hegotá to Speed Up Validator Key Switch Cryptonews.net",
-   "published": 1798579684,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798579887,
-   "id": "c0d0623761331c35",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "77163b21bf824a2e": {
-   "title": "$23M in Ethereum (ETH) Still Sits in the EtherDelta Contract - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hY01ZTndmdHkxMU1RZy1lTExwS0Y0RUNRMlh4ZUtUd0RsbmVNRWhGUVJWTk5DSUUxSDZNVXhoYS1Sb1VvVzBXeEdmVVdEUVNiemVoNTNQeFFJdw?oc=5",
-   "summary": "$23M in Ethereum (ETH) Still Sits in the EtherDelta Contract Cryptonews.net",
-   "published": 1798579429,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798579887,
-   "id": "77163b21bf824a2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c7fb8056b702546f": {
-   "title": "21Shares Dogecoin ETF Announced Transfer or Voluntary Withdrawal of Listing - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMDRxZGo3V0FldjVULVh0YWsxVjh5azNVeWRnNFM3WF9QbGViMWdEeW9YZ3h6UTRZTUwyZ18zWVpRREZKeXIzc1ZKU2x3RDRjSEVicG5PNnU3RV83YUFUVGtzTlFyM2JNQjdTRHBDTS0tUklzWENLNy0zSFdzSlNZdS1xa1MxSkdmdTd0d1laLXR1UDdmWFR3MWRIay1aOC1JQ3JrSXNNVmRGakJCUHpFcEN6dGloUVlxTGw5R19DZGhsb0tWWU9WRi1tNjN1N0tKZDFF?oc=5",
-   "summary": "21Shares Dogecoin ETF Announced Transfer or Voluntary Withdrawal of Listing TradingView",
-   "published": 1798579286,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798579887,
-   "id": "c7fb8056b702546f",
-   "score": 0.537,
-   "words": [
-    "listing"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "e1b57e395216477d": {
-   "title": "Form 8K 21SHARES DOGECOIN ETF For: 29 December By Investing.com - Investing.com UK",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORFF3RjFKSUpLNGk4Zl9ITjdkaEZlLUFURC1tZ3VLMkUwaXNlSlV1NW5rN09NZFQwR0lJXzc2cjktSWVNQjQ0UlRYc0VBejdfS3JFYU5kTHhfc1VWcnBybUZfRGRQWDQ0cDd5QjV6YW4wN2hhZ240SXVmTUM3NjIzeC1mWUhIVDhaTUk1MnB3T2RHQUV1Q2hYekNaam5iRHkxSHE4ekJwWkNlUQ?oc=5",
-   "summary": "Form 8K 21SHARES DOGECOIN ETF For: 29 December By Investing.com Investing.com UK",
-   "published": 1798579560,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798579887,
-   "id": "e1b57e395216477d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "cc98e5814b1f98fb": {
    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
    "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
@@ -366,27 +269,6 @@
    "words": [],
    "coins": [
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c526cf4136365129": {
-   "title": "Brazilian Crypto Exchange Brasil Bitcoin Faces Suspected $4 Million Security Breach - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjhoaTNVcFVTQmR5T0I0M0J6WkZNdjhvZVU0aFhiVXpONGMtUXFzZ1dKOTZ2UTNWQThkSzdaZGRtd1cyekJLQnZaWC1hS3BreXJlSmRVUEdDQWd3Y2Nsb1VfdW1lcldwNFAyXzcyMklFTTJ5NWY4dlc1eFRVT0JNVDV3?oc=5",
-   "summary": "Brazilian Crypto Exchange Brasil Bitcoin Faces Suspected $4 Million Security Breach Kriptofoni",
-   "published": 1798579320,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798581071,
-   "id": "c526cf4136365129",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -1849,29 +1731,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "ee177ccae3a6a7e5": {
-   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUGxpSVJPZzd5QUJZU2lkaE5ubk5hRVowMlZCbVRFSzRmYVdwQnhkSnlmdEpwSG1qR0g1eml5aXFtc21vTnhWZDhud3pzZHpzZ3I4ckExRVozM080ZklvMjJiMXcyZklCQWZrS3p1NVdhMlFLRVcxaG5pV0dxR0pHd3Uzb3plcjNhdTBqbUNEeUZSb2Exd0p1eVJSd1BvZXZ4RC1NRw?oc=5",
-   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
-   "published": 1798579421,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798589942,
-   "id": "ee177ccae3a6a7e5",
-   "score": 0.291,
-   "words": [
-    "crash",
-    "recovers",
-    "surges"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
   "b7eeadfe4c8545a9": {
    "title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations - CryptoSlate",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRWNXN0g4enlGMEc4UWJ1UVNvUVU1MnhaV1FncDBrbHhjdy1Dd3Y3cU8yYjhYZGU4ZDItZ2o0UDVSbzRQblB1ZzZzeko2aXRGc2pDcDJHSkx4ZlV3UC1QNk9sZVBqaFFPYjZDcHZnUjl1Z1FSa3RtaUZIX1JFUldKUW4zZnZYSy13eE1kT3hnOGFQdTZPQWRkam1sNkdLT2ZKNmhMTDRhM1Y5dUlpZ0VMX1ExNk5hUVRk?oc=5",
@@ -2817,25 +2676,6 @@
    "big": false,
    "cluster_size": 19
   },
-  "accb921795600758": {
-   "title": "1 SHIB to LINK - Shiba Inu to Chainlink Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6SEQ2RG1LNm9tQ3JEcHJlcjdqN1JFMDB2WXVDVmlmUnFDT1V6MDNuOS1Ed3QwMEM1SVYzbkVqUDZpRDQwX3dSNU5oUGdSWFU4ZnRFclp5eTFGdUxH?oc=5",
-   "summary": "1 SHIB to LINK - Shiba Inu to Chainlink Live Exchange Rate Bleap",
-   "published": 1798579776,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798596674,
-   "id": "accb921795600758",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6ca7a3d0ea4123a0": {
    "title": "Goldman expects one Fed rate hike in 2027, belo... - Pluang",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0J3bXQtWU5MalY3ZnoyWVBYLUZTSFU0RC1FSnBRRm5sR0pqSy1FSG1Sdk82QjVKUGlhNHJiSkZUMmZUNWh3OFktQ0ZJRnNKUXVkcl9YQTZ4d20zUS1OaUExZVhINGlVU0s3YURjd3JGUUhmN2sxd2cxNWJqY1k4NWkzbTJ2eFU5MjE2MDZUQWlTaUQ3VFJfWGVsNkU0cTFVVHpsVU0wc3JhVlU?oc=5",
@@ -3742,23 +3582,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "0829c8249f20eac7": {
-   "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2VCNDBGWDV0akt3M1RIMlJxa25NdmRxSVoyNXJFNldZeUdxem1uODhwQjk5MTZ4Y3A3bVo4YUhFOEc5RlBVSG1wLW9RRlV6dXd2dUF4U0N6bGtUeG5FN3JWeV9lSkRMSnR5RHBNd3JkSW8yaWw5aHFQUFdfQ3NXNFUxMm80QW1UQ2V3d2s2ZDJjQktUYnNhYWRLSGVmUQ?oc=5",
-   "summary": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters Yahoo Finance",
-   "published": 1798579803,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798602672,
-   "id": "0829c8249f20eac7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "2da0ca01dd24fabf": {
    "title": "The $87.5 Million Coinbase Hack and the 26 Minutes After the Alarm",
@@ -14842,25 +14665,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 39
-  },
-  "542364dd5db3065f": {
-   "title": "Dogecoin price on 29 Dec at 4:30 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80Q1FXcTg2WXVhZFlOX28yekd4bHNxUkUyUVJxVllSb1pSN1A2WXpBR2c3Y05Dc01PR2lOMW9mQzdVT1FxRThtRGxrSFh2MWotMmp5SnFqdk05UDdTVlZBVzNfT2M3YUpITFB3czdPN0tNeHMzU1E?oc=5",
-   "summary": "Dogecoin price on 29 Dec at 4:30 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798579800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798639870,
-   "id": "542364dd5db3065f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 24
   },
   "e1ad7d8f2f7c0717": {
    "title": "21Shares closes Ethereum, Solana and Dogecoin ETFs despite zero-fee offers as investor demand remains weak - Business Upturn",
@@ -31524,7 +31328,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 6
   },
   "78c8be4c407ee756": {
    "title": "Ethereum Price Eyes $2,246, but $1,243 Support Holds the Key - CryptoRank",
@@ -32662,7 +32466,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 6
   },
   "24ffb56b9b1b7651": {
    "title": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts - Nasdaq",
@@ -38090,7 +37894,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 6
   },
   "ec91a3c192139fc5": {
    "title": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions - Anadolu Ajansı",
@@ -38126,7 +37930,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 6
   },
   "a16ab5241f7bcc4b": {
    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report - The Block",
@@ -39885,7 +39689,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 6
   },
   "93ed35ea55103ab8": {
    "title": "Where are Bitcoin, Ethereum and Ripple heading? - FXStreet",
@@ -46805,7 +46609,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "f532515da9b0d8e2": {
    "title": "Nvidia stock forecast 2027: Can AI chip demand drive a 47% NVDA rally and restore its $5 trillion market c - The Economic Times",
@@ -48932,7 +48736,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e5150d7252ee0e1b": {
    "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick. - The Globe and Mail",
@@ -49876,7 +49680,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "2c76bb238633ed77": {
    "title": "Fed rate hike fears drag gold towards worst annual loss since 2013 - The Korea Times",
@@ -50622,7 +50426,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "68ef784943329159": {
    "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick. - Eastern Progress",
@@ -52083,7 +51887,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 11
+   "cluster_size": 6
   },
   "1f1f57a0ea5a1f34": {
    "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan - Kitco",
@@ -53698,7 +53502,79 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 2
+  },
+  "328a2e651733a459": {
+   "title": "Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15VE9ZWG4wbW96enF4UVBBb3c4ZF9iM1BFTnhfQTlKWkpqRG00djVDRV9FSzF2eG1yRkZUUThOWHVibTlHZ251dzJvazM5bzR4ZzRDY3pNM0FKY2pER0FTV0RtVnUtVjlhN1JfdEttVWp3ZDE2b0E?oc=5",
+   "summary": "Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk BigGo Finance",
+   "published": 1798746900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798752684,
+   "id": "328a2e651733a459",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
+  },
+  "33b50b287ea40a49": {
+   "title": "Is Nvidia Stock a Buy Below $145? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPczdVUXFCSW5INW5qY0l1bEtxd2tCVjlLWl9qeTRfMXc5dS1NOUd1dTNoWUxVY3A5cE5YSGNrTHRBSW1VU1hLZzc3aUFSUkVRRnJUbTIydDhqamd1OGFQSnhBcVJIZXNyQ0NsdFQ4X1R3eXhlcV96Tkk2R2VQN0ZoR1NHVzdFMDZuWWNfRjN1U2g1REpKSWc?oc=5",
+   "summary": "Is Nvidia Stock a Buy Below $145? Yahoo Finance",
+   "published": 1798732202,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798752684,
+   "id": "33b50b287ea40a49",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5cf938495ecf9bc0": {
+   "title": "Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ3lVOEQ1NGpfSnUwcXFQcEdYdnNLVFBsYWE2VDV6THNLWHNseEZKX2YxZWR4RVBrYjk4UkIxLTZYRDR2X3RxU2lQUUlVR0NXY3d5ZlNBenFJeTVVZmxxa3BKbDg0Tld0RU1lU0kxWFQ2T2VSNmE2eEdNY1hVb2xtWVRwYnNDaU1JSzdxVnhCcTRCUWtBZEFTV3NvNlpSRTA?oc=5",
+   "summary": "Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry Yahoo Finance",
+   "published": 1798751234,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798752684,
+   "id": "5cf938495ecf9bc0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a471654c5bce1ac": {
+   "title": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdTFtNWV1TVkxa1dvdDdHUnR1VXpQYWtlWTRqOElPWTc0Z1NidWhWZVdSMHo4S3RIbmxkQzRFTVRCVG1zTVo5WXExMC1uYU96NFFCbmk0UjVUdDVIWERtTHFvb0E2NXloRVpJSXg3MFNCVTg4eFREMFVUeUVrZF9vQlNjUVpycmN1VG5vNGk5Q0dJR09vTllqWTlPOWJZUTRaWmo3RWZCLUZQWmczVDc5bVVn?oc=5",
+   "summary": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow Invezz",
+   "published": 1798752514,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798752684,
+   "id": "2a471654c5bce1ac",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
