@@ -1,42 +1,5 @@
 {
  "articles": {
-  "e8590adcc46d0a0d": {
-   "title": "US Producer Prices for Electronic Components Jump 47.8%",
-   "link": "https://thedefiant.io/frontier/technology/us-producer-prices-for-electronic-components-jump-47-8",
-   "summary": "The St. Louis Fed’s FRED blog cited demand for memory and graphics chips from AI data centers as one factor in the rise.",
-   "published": 1798544507,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798545061,
-   "id": "e8590adcc46d0a0d",
-   "score": 0.572,
-   "words": [
-    "jump",
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "12438df0eeb9d957": {
-   "title": "Crypto Regulation: South Korea Plans to Let Banks Test Blockchain - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQelNpRVlSalRQMzJVdFNTOUNhQ21FbUhQbERMWDlnS2Vnc1pKRzIyM29jdmMyNGJIX2JSWEpVQm1VdHB3eWttWUs1c0NmWDRUSk9lTHlpV2JZQ29NVkE3aWR2R3FDSjktRkp5NklyeHA0dUFwbERsRFg0RWFzZ0RFZFc0VXBSdldmd3hNUFRDZ0lRY2xSWFRDUGZGVm1TWlpuYUNZeXgtaXhzMXVTdkJmbS1PclozU3B0YUt0ZkJuMldaUQ?oc=5",
-   "summary": "Crypto Regulation: South Korea Plans to Let Banks Test Blockchain The Market Periodical",
-   "published": 1798544829,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798545061,
-   "id": "12438df0eeb9d957",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2d02df3d61f76daf": {
    "title": "Bitcoin’s ‘Lost Decade’ May Already Be Half Over — Why Benjamin Cowen Is Buying Despite $35K Risk - CCN.com",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3ZmNnUzM3lVU0daNHlQb3lsTEdWUXZvOC0tSjItUzE2azAxQmZ0cnl3cUNhc3ptZm1CM3JoRl9oZF9qMmRtS2lNNFVhblhKRlpuMnh3UlVUVy1yeGluenEtUmJYT0E2VzFiNnI2WWlGeHBqWE8wdmJ3TGRiclFPNGFwbGw0TDhyWG51RzNR?oc=5",
@@ -55,114 +18,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e12f0b3d4756c259": {
-   "title": "Wall Street Firms Cut 2027 Bitcoin Price Targets, But All Six Remain Bullish - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZU1ZMGMwSnl6UUJERkYyVS1Penh5T0V2Q1dlX0FSZVhqZ1cxVldiZHlOcjVCWmxvbHVLNVgwOVNaaGdWaTViOXZ0ZDlWZUVwUjBGc1VSM01IU1UxRFBlMUotZlJ5NGhBSGdMRjdKaFpXTm5wc2poSkt5QjZmSE5HUVFOVjlEZkFaVWhYbHBSa1k3X2ZVdHpmbzJFUTRoN3Z6LXR4Q0xlTHpnSkNkZS1UeUd3?oc=5",
-   "summary": "Wall Street Firms Cut 2027 Bitcoin Price Targets, But All Six Remain Bullish CoinCodex",
-   "published": 1798544880,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798545692,
-   "id": "e12f0b3d4756c259",
-   "score": 0.716,
-   "words": [
-    "bullish"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ac1321f92d5cb521": {
-   "title": "Solana Says Stablecoin Transfers Topped $6 Trillion This Year, Network Uptime Held at 100% - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40Q2U3TTNkZUY5Si1zQzNqQnIxS09UNjYtc21VbFl6Z3l3TnFGT1N2cEZvdVh6OHhVdHRBaDA4TW5NcFh0bGJrZG13Z1o2bUUtVHNxNA?oc=5",
-   "summary": "Solana Says Stablecoin Transfers Topped $6 Trillion This Year, Network Uptime Held at 100% bloomingbit",
-   "published": 1798545020,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798545692,
-   "id": "ac1321f92d5cb521",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "949a6b757097db54": {
-   "title": "Govt has no plans for comprehensive crypto regulation in India | Crypto taxpayers rose to 6.92 lakh in FY26 | Inshorts - Inshorts",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnZHcWdERWtQSWxPdDBmSHdEbDg1Vnk1aHJvd1dJcEhtUVMxVmRmRXM4ZEtLYktXX2tWVlJfSW9Bc1JSV0pOSzJNX0tsLW14TmI3VHhVWllXTlQwdjl4YXpIUE9tZzN2RnljYTlQdS05SF8ta1JTQy1YOGo3dWp3bGJ5OG92cmZVVDdab0pySmlUaFkydjBwRUF2aERyTXB5MVpKM3JmWVHSAa4BQVVfeXFMTWp5RUVMeWZBN0lTdjJzN1Y5V3psOUxXN2FvZWxYTlZJd1kwc0oyS2Mxck1uR1ZpenNIdGxiRWRUamNoR1ZzeG5WSDZSbG9KOF9sUXBXWVJJOG1LYVlQXzBwdmp3cWJINmNKdHIzVnE1S2FYbUg3Y3dJSW41R09ENkhESm5mcmFweXF3X1VROHY3dzFJZlQ4UGE5S1Z2UW1JeUk5MU1Ta0k1ZExkNzlR?oc=5",
-   "summary": "Govt has no plans for comprehensive crypto regulation in India | Crypto taxpayers rose to 6.92 lakh in FY26 | Inshorts Inshorts",
-   "published": 1798544885,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798545692,
-   "id": "949a6b757097db54",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7dedbdca77e54997": {
-   "title": "India panel seeks review of crypto taxes driving users abroad - NewsBytes",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcklZSUN6bm1FWHNNLVFIbWhmbDFBSVhmdkhfdVFKQXQwTS10MWVYbmoyc3ZWa0p5Z0xwSUY1bmVBNE16NWFwT3lDSGQ4ODEwd2lsbmdYWVp5dUpldVFNbE9qRlNwczZYclRyX05SR3FOVTJQX2NTazJWelFNM1ZXRXFJbmNKb2l6Z0pJX1BDN2s4SjJqZlhOMXdpcndEWjdRZVZMVkgtaGdjRDl0Tnc?oc=5",
-   "summary": "India panel seeks review of crypto taxes driving users abroad NewsBytes",
-   "published": 1798544909,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798545692,
-   "id": "7dedbdca77e54997",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c9ffd593972c774c": {
-   "title": "What's Going On With NVIDIA Stock Tuesday? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakgtUERoNXB5Z2ZUOUoyb1V6TXNmalF4X3RpaGh3MEt6VDBtaDhXcThtZFRILV91NXAzMWFjUno4RzR3UjlaRENkdFVrREp2TGZPRzBhZlNSdXJ0WlhPNkt6VTI5d0tGLWhsMloxR2dubFJJaXdReDM3WjZQeEZkMTkzRlZtaUxKeU00dk93U180ZTdZVUxyOWxOYw?oc=5",
-   "summary": "What's Going On With NVIDIA Stock Tuesday? Benzinga",
-   "published": 1798544885,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798545692,
-   "id": "c9ffd593972c774c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "98f4e8e52efac425": {
-   "title": "Should You Buy Nvidia Stock Before Jan. 5? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTjh2bnFLVVpfYUF4US11WF9GRzF4QnI0Uks3bmtoN2V6ZE9tN2ZyX3pmQmhyTlhYY0FEMUZHZFV3TnlVSTEtckN2RW1CU3pKVVh5b0R5cXcwT3RXeXFhV2hUM1h0NWpCdjBlTkU5VVNqMmFTUENxN1BkNmtVbGo2MXYtYkVCSEh6b2dLa1Q1aUNTTVZtZXpNZlFJQUM0RVMycDZWblRXZHFtbjA2R2lFNTJzWFRNYi1fbDJv?oc=5",
-   "summary": "Should You Buy Nvidia Stock Before Jan. 5? The Globe and Mail",
-   "published": 1798544526,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798545692,
-   "id": "98f4e8e52efac425",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2812456e354e74d9": {
    "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
@@ -673,25 +528,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a9f8f2877c50de8": {
-   "title": "XRP Ledger Post-Quantum Vote by March: What Holders Should Know - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRldCYlR6WGJRSGhJbUJfTW4yVm95S0tTRHQ0b2hQbEcxREtMSHRhR2NzdFhTNGtsck1tRTFoR214WEtNQUJ2N3NLdG5RY1o1ZmZ4amNEdDg2Wk5hVVhmX0pvZ3dfMk82aHlPLWFPVEUxcHg0S1czRFJheGFubkg1LVhDZjZCTXRVRnhv?oc=5",
-   "summary": "XRP Ledger Post-Quantum Vote by March: What Holders Should Know CoinGabbar",
-   "published": 1798544700,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798547500,
-   "id": "2a9f8f2877c50de8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -1210,23 +1046,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "41b05c068eaa2ea2": {
-   "title": "Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblFSWkpIbzNTNHlZWHBTUkxZTnhlY01WcEdOeWM0TzExZFFReTJtdlVpX1Exdm1taUNWWkhXRVZkdkRGU0psWS1TR3duMUJCWG52cHpzNG9ZbWFvSzQ0eXdOMEZDU3U2YlNTckJpUTFQSHRZZVlhUzVvd2ZqR0g3aWlGVllEbTZtR0ZuVThnc08zeXJyVkNKQllxUHo?oc=5",
-   "summary": "Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose Yahoo Finance",
-   "published": 1798545028,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798548672,
-   "id": "41b05c068eaa2ea2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1879,23 +1698,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "823fe76c1c086aec": {
-   "title": "What's Going On With NVIDIA Stock Tuesday? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDk2eVBSMW82WjliUklfX2NadHhiODFoR19TMGstQ0p0SmpiVlVpVHJ6WVVFSVZzWEhaekhrUkoxa2IzT3lsZ0xBWU16V1BuS2tCZkhKcDRYd0NiRVQ0VUdjV29yTlJHeEtPYk9TYnpESVlDc3ZwM052S3FPRW5DSjRQdTJwYUxDRFBDc2ZZZTgwdnNsRm0zb3RyZlo0OHI3Unc?oc=5",
-   "summary": "What's Going On With NVIDIA Stock Tuesday? TradingView",
-   "published": 1798544885,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798549870,
-   "id": "823fe76c1c086aec",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "d1d7f0ab1a338ded": {
    "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
@@ -10034,23 +9836,6 @@
    "coins": [
     "ETH"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2de267f6775d4bad": {
-   "title": "Ghana Makes Crypto Licensing a Major Regulatory Priority for 2027 - Tekedia",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQakszWWhCWGQtTUM1dGF2NWVnQUVndDl2MFJHV0FGRjI0WWlkYm1zMHU0aHNUX3hyZmptTkN0VDlfZWhJU2pEb05Qc2daMm5udXYyUWpuandHMTdJbnQ1S3REWkNuTXhpNjRtWFFuRkFBS01uX1dKNEs0c2M5OEhZTmdGYjJGZ0ZQTUY5YU9iRGhRZWZH?oc=5",
-   "summary": "Ghana Makes Crypto Licensing a Major Regulatory Priority for 2027 Tekedia",
-   "published": 1798545013,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798571481,
-   "id": "2de267f6775d4bad",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -39687,7 +39472,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9c3cdb09185a1d81": {
    "title": "XRP Burn Crashes 76% in 2026 to Just 231,739 XRP - Cryptonews.net",
@@ -40398,7 +40183,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6e9768577b69b95d": {
    "title": "New York Revamps Stablecoin Rules to Meet US GENIUS Act Standards - bloomingbit",
@@ -40989,7 +40774,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "30175091306ca608": {
    "title": "Fed worries businesses are getting comfortable raising prices - Axios",
@@ -43378,7 +43163,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0c95feb15b6a5761": {
    "title": "XRP price at Dec 30, 2026 at 6pm EST Prediction Market - Robinhood",
@@ -47723,7 +47508,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "41af104e93007318": {
    "title": "FOMC minutes: Despite unanimous December decision, a jumbo Fed rate hike was discussed - Scotsman Guide",
@@ -48510,7 +48295,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "8e7c23a8c804efe9": {
    "title": "AVAX: a +4.47% Day and a -1.53% Week Point Different Ways in CMC Data - CoinMarketCap",
@@ -49768,7 +49553,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "0e6822b87f093b6d": {
    "title": "LINK Posts a +7.02% Move With Turnover at 0.80x Median in CMC Data - CoinMarketCap",
@@ -51507,7 +51292,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "597d0e8dda6ed45d": {
    "title": "NVIDIA Tokenized bStocks Price (NVDAB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -52615,7 +52400,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c6f213b4abe9b1eb": {
    "title": "Internet Computer (ICP) Hits 328 Billion Transactions, Few Are Transfers - Cryptonews.net",
@@ -55427,7 +55212,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "20dbb8e44e7a406d": {
    "title": "Fed Minutes Leave Door Open to a 'Big Step' Rate Hike; January Hike Odds at 85% - BigGo Finance",
@@ -56771,6 +56556,116 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8d9773e6a40b783": {
+   "title": "Anonymous Cat Price (ZCAT/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnWjQ3dFRyTlNQMC1EX19hbWFPdTVDcUVpR3lsNjVCaUxpRjZCczZMM0JZbzEyTWlBbXVzSjRpUG5TRUk2S2tuWjlGdGlnNF9DaGZJM0pCX09Mdw?oc=5",
+   "summary": "Anonymous Cat Price (ZCAT/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798685580,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798717864,
+   "id": "d8d9773e6a40b783",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "adeec74cb8a4af50": {
+   "title": "FIGHT price today, FIGHT to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMM1QtZ1lKcmFaaUxtUXJJR0NOaHd5QTdSblI2MWo5OUdEandLQ0lQa3huZnlOUEY5ZEtDR2d2RnFRbEQ1R2JzbWgyYVM1YVAwTDdUal9DbnktZw?oc=5",
+   "summary": "FIGHT price today, FIGHT to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1798715683,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798717864,
+   "id": "adeec74cb8a4af50",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c59978682f6f5ae5": {
+   "title": "Bitcoin Down 44% in 2026 Through Dec. 30 as VVV and HYPE Gain - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zeVQ0Rk9nTHVJS0hsQmxrYVM4NHY5UWR0M2pCbFVUdDd3ZkxXSGZkTFdRbVQ3bUJuQjFtT2taUEl4M3N2aWxiRzlQS2NSNHhFYldPNk93U0tuUQ?oc=5",
+   "summary": "Bitcoin Down 44% in 2026 Through Dec. 30 as VVV and HYPE Gain www.tokenpost.com",
+   "published": 1798715070,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798717864,
+   "id": "c59978682f6f5ae5",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f4b1ba054d7cc63": {
+   "title": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rcUZ2eUFtNWctWk1sUHFxNFR6SmtyV3Y3QnAzYzZLal93NzA1a2g5T0dGTlFmTWctZlNzcFhfSTNRUHk5ZXhIM3REa3BBTnlSanpabmlUTXgxZnNmSE13?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to USD (United States Dollar) Bybit",
+   "published": 1798675200,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798717864,
+   "id": "8f4b1ba054d7cc63",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "cabc22d1084d03f7": {
+   "title": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZHVqQzdLNnN4ZWJHWE9rUUJ1Y3U1SDY2Sy1SRDEwT1RMbVBRdTFTWTZ3eFRNeDJKTlZ3M3RDNHp4QXl0aVEtZ2xPeDhfa2doNWhZT3BOdEc1djdkd3FZSHJ3TFJPYk1DeVRfeVg2OWs1ZXp4YWMzZ25QajFRaFU1OTdsLUhGVGRJRG5SRDl5bDdfSTkyRS1aS2pDLUJjbmdzdlFNYUdHbjVPakNldk5lYnhOeTZIWm9ldzJ0a3BqOU5vVm1jcU9kcWJBXzdaRGMxS1Mzd21LRERkNTA?oc=5",
+   "summary": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 The Globe and Mail",
+   "published": 1798712584,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798717864,
+   "id": "cabc22d1084d03f7",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8607b7facb1f0cb2": {
+   "title": "Fed signals potential for more rate hikes in 2027 - Fox News",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KanpRd3JVSzhGQWRoLVVaam52WjZjSzM1V1RRQ2VHcnRBdkltam9GZmk5QVppMGk4MDV5RlU5QjdOc1FZVHhudWRMaGROVllnNjRhb3Bn?oc=5",
+   "summary": "Fed signals potential for more rate hikes in 2027 Fox News",
+   "published": 1798716911,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798717864,
+   "id": "8607b7facb1f0cb2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
