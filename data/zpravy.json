@@ -1,77 +1,5 @@
 {
  "articles": {
-  "bf2254825da983c8": {
-   "title": "Dogecoin price on 29 Dec at 10:45 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yc00tYVZJR0hYSGVIM3RRZEE4NXJ0Z0x6cUhIMF9leVBYOVlZSTUtMmxib241a2lReDhhTlhTek1Ob25NMGFTMllpU25kUTNxMVZWWWlfb3B0VnBNemR4eTlGanFBT2xQRzhMbFhkQ1dhSjd6cW5z?oc=5",
-   "summary": "Dogecoin price on 29 Dec at 10:45 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798577130,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798577485,
-   "id": "bf2254825da983c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 27
-  },
-  "82e8f9ba091089db": {
-   "title": "Cardano price on 29 Dec at 10:45 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZOGZBWlQ4T0VFWVVVTWpwMGY5OFBvdGRiTVpZdHh3NlZ2al9XTTI3SHZtQjdnQmVrQmFJTkRBRG84RWdmb2tvc3Y4d0Jya3B3dzRhUXNkaTdCUVdQSEFGMVlkZy1kRVpKaW8xMno5RXo5MF9tWkE?oc=5",
-   "summary": "Cardano price on 29 Dec at 10:45 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798577131,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798577485,
-   "id": "82e8f9ba091089db",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 27
-  },
-  "e0950087e3799851": {
-   "title": "Parliamentary panel flags gaps in India's approach to crypto regulation - The Hans India",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSGx0OTV6dTRtYnl2dE5HNGE1bEVTZXpGc21OaVluamVObnpGSVJuNU1qZXhJRXl2X2FPOWEyODhnQkljc25YSHcxVU9XLXU3NlJZZUpVMzBqRkltSDZIUVJBeE9WWFJRUW15cHA4ODU2RWY0ZHk2ZlJBY29nUUYwdHNoNUx5UjhIZnZoWWVjUHE1THNpYnVHS3J3LXVJbDlNMXM1T2VISmJnUGI1S3Y0b2V2S0xTN0JDV3lucmpDSjFwbFpHN2VXMNIBzgFBVV95cUxPMTQwbmthQXRQWDVXdjU1cFRZUjFuMzd1bWNSM3pvNmc3ellhUHp1Y0FUYk5sdkRRbWlIQXJnMVhVRWlXNGVmWU9CdkJCM2xvczBEN3h2WXFaT3NBVkNMUmdnNmtkc2JfU3lCaENxNm9EOXZRX0tQVWRXencxSktUR1Y2QWVOemxWTFlyY1VBc0lQeE5HVmthWUpYR2pyRjdWWVhnVXM5cHN5b0NxcExYUWVjOTNTUFhOREI1anRQYWxIcEQ4RC1yd0RSTi1yQQ?oc=5",
-   "summary": "Parliamentary panel flags gaps in India's approach to crypto regulation The Hans India",
-   "published": 1798577246,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798577485,
-   "id": "e0950087e3799851",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5aa82d46d20ae2e9": {
-   "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNU1yczYtR2tUb2MxVU1vbkVqNTdBQkxjWVhYSy1yT3YzakdsYloySUFzMEt1eGN0RkRhNlpVSktsZTZidUZsRGxHenlid2MxVzBlbkpLLVkxdXAyY2F5WHRBVy1PaXJqVGo2V2dwUnV3d2pyRnZVemhMR1hodG40WmtQb2hSanpheGY3VVV6R29vSFBObDVfTjFTMkVTaGtSVUVab2NwNXp2UFhYamg4bGNUSGo0b1pfbENSY1YySVI2ZVFBUkRONlM4XzRwYlhHendWSVFGTUM1Mk50dWhjUGNxV204Y3o2MVRFVzQydGhQaXpMSnc?oc=5",
-   "summary": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? The Globe and Mail",
-   "published": 1798576997,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798577485,
-   "id": "5aa82d46d20ae2e9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "6da11765c9e0604d": {
    "title": "What Would $1,000 Invested in XRP at the Start of Every Year Be Worth Today? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOG8wZnBISGIwbDBqdnlKaXVaZU5YWTN2a3dnWlo2TWpIZTcwQzZkdWh6T19hckdSN1Q5SGJfODl1cFlLbXZrRjhGVG9aZXdZUW9TOWpRY19Kb3BlM1FCZUk3YXI3clVTbFQzODZIcVNScjNROVNxNGxjTEY5LTVLekNQX3RodGxSUXFFQ2ttdkw1b2lyUHFmTFJmVXFGSVEtb0QyUHIzNm83amZTQWhqQ2h6YjgwaE1wYU1Femp4S2pKelBqRExNQVRWWFY?oc=5",
@@ -109,23 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5db8ebc60cdeb8c5": {
-   "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdDF0Y2ZtNDVZb1N3Q04xYktYc3lZbGZMdWtieUw4TXJ2S3F5SUdCbVRrektQcGtEZTZDLWhhV0dOUUJkX3RKQUpaMXQ5cUtqdXVPRmdoSHBSSVFsX1RNeXlmdE1CZy01SWdKbkIyQTFtdTRLUHo5RFBQTWNycV8yNmJjODM5N2w1eU1pT1FBakRKSG9waGZKcWdEN2NpcWs3ZExRN2xoNHBlc1ZUbWVDVkJOYjk0RnRuQ09ONlg0ZlB1ZnI2NVY4aVNvS2RDQ3hQd2poMkkxLV9aNkZyQVhfZTZWeVQydHhMaXhr?oc=5",
-   "summary": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030? The Globe and Mail",
-   "published": 1798577236,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798578098,
-   "id": "5db8ebc60cdeb8c5",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "7565a10a97272094": {
    "title": "BRICS Bank Plans a Distributed-Ledger Financing Platform",
@@ -671,28 +582,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "81d150247056deb9": {
-   "title": "Dogecoin Eyes $5 Breakout as Price Tests Multi-Year Accumulation Floor - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0ZiTHZWS2ktZS1GVERyMzhmZkp1NTIwTDFUc2s5M0lwaGE2MDJQdi1JS0g5WmFiZWJKNWRwZWVadk5XQVRRTDJSeGk5WFptTXlTXzhDSURubUIxcnJoOGtqM2pCUEpnNVdLaG1GNmhCTzVvTkVqX0JJcjJYQ0RUMWg4em9YZGxoVjBCVmxtOVJqRG8zZnJ2YmR5N3hBVlJtTU56aFFxMGc4Q3c?oc=5",
-   "summary": "Dogecoin Eyes $5 Breakout as Price Tests Multi-Year Accumulation Floor CryptoRank",
-   "published": 1798577141,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798580470,
-   "id": "81d150247056deb9",
-   "score": 0.905,
-   "words": [
-    "accumulation",
-    "breakout"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9940cc5b4d7e4044": {
    "title": "Litecoin price Today at 4:45 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -2736,25 +2625,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "656cc252cf65ef3e": {
-   "title": "1 CRO to XRP - Cronos to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxNVlycWFJaDBhWDl1ZnlVczhZOWR6b1NwdThLcjdVYXJUdkk3OEtCLVV4dWJKLWRIb0JKdWtoNGNmSVVkbFprUkFOM3R3TzhIOEFqTTJaeUdjNG5oSlVxTGhZTzdJdGc?oc=5",
-   "summary": "1 CRO to XRP - Cronos to Ripple Live Exchange Rate Bleap",
-   "published": 1798577345,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798592501,
-   "id": "656cc252cf65ef3e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "81d4865ff9422165": {
    "title": "Euro edges higher despite ECB pause signals, Fed hike bets - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNHQ0ZjJiTlV6dmpyR2lZUkh4cDY2NHBaNi16XzBuaC1yU3pHeDZIYTZoQVpPZzF2MkZ1UHVLUkNlOU0yamJpdmFlLWRqcUROWkJjTTFQZTdkR3hYemVWZDUtM1BNcXJIeTFJc3lBQmVkY1VMUHVadFRLSTNTUV9IQkp5RENEVm41RnRQUExJSjVSc0FXSkdsTnpfakh6Z3BRUUE?oc=5",
@@ -3467,25 +3337,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 19
-  },
-  "799782805bc1406e": {
-   "title": "The Meme and the On-Chain Machine: Dogecoin’s Dual Identity - Hattiesburg American",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU1VEbjdvdzM0eFBIczF5RHBGLW9Pem5qQXNreklMaXBoUVdFUVVqTHhIU2JKVXV0cTZQTk96MGFZWmJBMDBWcjE5QUVmTjNxOGpDbnBpRU5RRGxCcnFoc3EyRlNwTUg0bXFLRjZhTmxxSG9KTnBwb2VsSGpGNkdxcFdVSElYTnJJSTVSRTA3Y0MxU0dFY20wazdHLTA1T2JYQzZQajcybDNudVVFQk1UT0F0dnI2QlFoZUxIU1JtR21pRkRkZ2hFUUdCYURZSldGMW0yRDAwQXREZjIxUFRENjhRa0dfQQ?oc=5",
-   "summary": "The Meme and the On-Chain Machine: Dogecoin’s Dual Identity Hattiesburg American",
-   "published": 1798577400,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798596674,
-   "id": "799782805bc1406e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "accb921795600758": {
    "title": "1 SHIB to LINK - Shiba Inu to Chainlink Live Exchange Rate - Bleap",
@@ -4919,25 +4770,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f8b4168324cd1d79": {
-   "title": "🥛 Who owns Bitcoin now? 🔑 - Milk Road",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wNXAwdk1zUTE5aW1hRV9nTUJtQXlNVzRsdmw2U29VWXQwRy1vM3F1bjIyaVVJX2FQbGhQTzFGbk0yMlhVYk95NmFSZkdvWDRlbTJwcURoXzd3cVE?oc=5",
-   "summary": "🥛 Who owns Bitcoin now? 🔑 Milk Road",
-   "published": 1798577297,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798606269,
-   "id": "f8b4168324cd1d79",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -25822,23 +25654,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "2051bb8f73f2bc0a": {
-   "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ekJ6UlFKU2poaFhIS1oyakluWndNWG5jRS1WTGJQakJONXR0eUIwMmlzTFNmWFVjdW5JSzZiMFpMLVVtSzBHQ0VQUnR1WXRIcmtGdWtn?oc=5",
-   "summary": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798577160,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798662688,
-   "id": "2051bb8f73f2bc0a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "8c51054228fdfaa4": {
    "title": "Dogecoin’s 61% Fall Leaves Bulls a Six Cent Test for 2027 - TradingView",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc2JOUDlXQ29Dei1FbXZJVlpzVlN3WGV5YWpYUUVEcVJ3Q283Q3QxTjk0MFp5Q3NuX0U1MEhWRU5MQlAxMVJpMVpMdFdsbjZ6WHhGOTBPcWJKSEhGZFV5NWZtdWVxZmM3d2Z0cEdna0Z1VmRKX3JtZmc5TzJCNlh0aGl1QkNJTUg5RWRFMXdMMkZPOVhTODM4WHVWUS16SWswTDRQTlpCWkxvVTJ4dkUxNWxhOGY?oc=5",
@@ -40654,7 +40469,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e7985c0eb13b721a": {
    "title": "XRP News: Is 14,185 TPS Live? Test, Price, ETF Flow in Brief - CoinGabbar",
@@ -41305,7 +41120,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6a2681de2a97de17": {
    "title": "Zcash News: One Big Grant Fails, ZEC Crosses a Key Level - CoinGabbar",
@@ -41928,7 +41743,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "02ef6e3014742cfe": {
    "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more - Yahoo Finance",
@@ -47743,7 +47558,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d18ebf3b0e284274": {
    "title": "Dec. 31 Was a Target for Ending the Fed’s Account Pause",
@@ -47836,7 +47651,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "19532b1ddd63566f": {
    "title": "Justin Drake Doubles Down on Tornado Cash Warning, Says Its Cryptography Is 'Burnt to a Crisp' - unchainedcrypto.com",
@@ -50477,7 +50292,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2eb6f8d6d974b9ca": {
    "title": "Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap - TradingNEWS",
@@ -51817,7 +51632,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "968242b8a8b00ef4": {
    "title": "Dogecoin price Today at 11:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -52072,7 +51887,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 6
   },
   "11b1f19d2349d7f2": {
    "title": "Polkadot (DOT) Faces Crucial Vote Involving Over 2 Million DOT Today - Kriptofoni",
@@ -52144,7 +51959,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "a0271c1a15c09c2c": {
    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
@@ -52337,7 +52152,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "fb485e9666d01e55": {
    "title": "Student loan interest discount deadline arrives as Fed signals possible rate hikes - cbs19.tv",
@@ -52650,7 +52465,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 6
   },
   "d53a7aae0747e457": {
    "title": "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm - TradingView",
@@ -53101,7 +52916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fe595e358ecb74b9": {
    "title": "Gemini Predicts How Much of XRP’s Lost Value It Could Recover by 2028 - 24/7 Wall St.",
@@ -53873,6 +53688,141 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bf3e491bf96bd7b9": {
+   "title": "Two Zcash-Linked Stocks Outpace ZEC in Year-End Rally",
+   "link": "https://thedefiant.io/converge/markets/two-zcash-linked-stocks-outpace-zec-in-year-end-rally",
+   "summary": "Cypherpunk already holds and mines Zcash. HeartSciences’ exposure hinges on a proposed merger with miner Fortitude.",
+   "published": 1798750092,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798750283,
+   "id": "bf3e491bf96bd7b9",
+   "score": 0.604,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16495c42e67b8166": {
+   "title": "Bitcoin May Still Be a 'Falling Knife, Michael Howell Argues - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTNPOXlRVThSWVpGVlRBajhOcTB6a0Y0SGkyekhvY1ZxMlBEb0hmYnphU05BdjR6RkpiVmF0NHA4LWR6RnQzeTVjbWRpd1lCdzhqOFlIQWFoMzJzNmY0VzJUVS1naW9NTmZWUWM4RzVUanQyTXZlaWlnZWEzVlRvVi1mLXpHWUhaQmdkMzJuM0xEVl83b1RtTDNscUxIXzQyOVhGNkJCWHdKby1WMjdGTmxWN29rU2lL?oc=5",
+   "summary": "Bitcoin May Still Be a 'Falling Knife, Michael Howell Argues TradingView",
+   "published": 1798745410,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798750283,
+   "id": "16495c42e67b8166",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "299b370847f8a6e2": {
+   "title": "Bitcoin Closes in on Waystone/Hashstone Cryptography Upgrade Resolution - Gizmodo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ19TTTFkMTdJaGxGSG5Kakp1UGdXX1psdzRzXzVBTVZ5bmNDZUtYLXlXUWlHMDIxMV9KTEJ6d05WUks2emdfWEtjYXBOTDV3aXNvUFAxdzRJMm04Mk1FeVA3OEVoRXRZN3RNaHZDZi1Sdk91SHdoM01wREdKbktscnFmUUZnTnd5ZllVWkRVUGp4RGxBdHE1M043VmVwM0dZZUZNQjRZalo?oc=5",
+   "summary": "Bitcoin Closes in on Waystone/Hashstone Cryptography Upgrade Resolution Gizmodo",
+   "published": 1798744997,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798750283,
+   "id": "299b370847f8a6e2",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5a31c72da3d6631": {
+   "title": "Ethereum Plans to Retire Legacy 0x00 Staking Credentials - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44al9fanZvdGxMdThRWmhEa2NQU052TkZ0RVFaSXczY01RbU0zbTg0TnhjeWstZktDRk9JdjRXRTlWOVJOczRxQ25jTlVubm5wd0lXRDNMWDFDdw?oc=5",
+   "summary": "Ethereum Plans to Retire Legacy 0x00 Staking Credentials Cryptonews.net",
+   "published": 1798749861,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798750283,
+   "id": "b5a31c72da3d6631",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "aa66682460c51ed7": {
+   "title": "Could Vitalik Buterin’s Quantum Upgrade Make Ethereum Safer to Hold? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPU0lLRVNtT2lRYTVJYk4zaG83MlJ5WTB5WGZEMjRfWVVqSDdLTEhSNGh1dzBsQ1U1MnVoY3RhcHlsZTNJbk0xNlN1YzhDd1dfU0JIdXZvLUU1dG1CTldTN0paZmR0aGgxQjA5QjNSdFRvWHlRNHVJaHR1Mm1CWmFNWFVMWkRYVWpSSkR5cTE3UFI3RmEwY0Yzdmk3QjhBWUpBbHlGOUlJekZrU05tVnF2Z3ZYTDA5eDFUemFraGZLaExOTWQ3T3RQaUZFRHc5VXgtbEFMUm9nd3ZCd1IxQS1zd19LZ2dMTWlMWkk5Q2tYcWtGUQ?oc=5",
+   "summary": "Could Vitalik Buterin’s Quantum Upgrade Make Ethereum Safer to Hold? 24/7 Wall St.",
+   "published": 1798738980,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798750283,
+   "id": "aa66682460c51ed7",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "55d5b6c545cd1477": {
+   "title": "Dogecoin (DOGE) Transactions Jumped 8.8x on 956,000 Tiny Sends - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ib2lrTEhST2dVZ1FvQllUOXUyZmxJVlRRQTFsdV9ianB5cjBNMnd1eEEwQTRxRC1ydHBKaE5lZ0JYcGZFblF2YjVqVkV4R1lHSGQzTXdtTnZ5dw?oc=5",
+   "summary": "Dogecoin (DOGE) Transactions Jumped 8.8x on 956,000 Tiny Sends Cryptonews.net",
+   "published": 1798749869,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798750283,
+   "id": "55d5b6c545cd1477",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "080acbec1d04fa4c": {
+   "title": "The Fed was expected to cut rates at least twice in 2026. It hiked them 2 times instead — and signals more for 2027. Here’s why - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uM05OeE9EY2hyUGZjM1F0ZGtvSlpaS2dnam9hTV9OSEFtVDk2UG5UN1lyNUtaN1NCX0lrWEVIdXQ1c3NmOG1iUnJhdkx2dmFQWG95d1Z1VXpXMElsTmpnTnZwTmpjMm51WVNqQ095ZFRJWVg5c0ZuR0s1Vmc?oc=5",
+   "summary": "The Fed was expected to cut rates at least twice in 2026. It hiked them 2 times instead — and signals more for 2027. Here’s why AOL.com",
+   "published": 1798739100,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798750283,
+   "id": "080acbec1d04fa4c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
