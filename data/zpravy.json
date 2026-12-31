@@ -1,41 +1,5 @@
 {
  "articles": {
-  "04efb9292dcba9a1": {
-   "title": "Swiss Franc struggles amid interest rate differential - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXMtUGJPRlZRbnZnUUhYSFhfZWw3RXY2MG5IaC1zbnRlem9jblk3SVNsanpNZFo0VTVsU01FcGJReDc1N2w2T01KTV9rV0hIQ3FYbHlGbHhyVUlyTURXVmRuNWpwWmN6R1R0emdUU0VueTVUN1ZDcWVWbzFVZl9JcERWOVQzMkJPOWlQYVVVb2FBeVZHbzM5NVhKckg?oc=5",
-   "summary": "Swiss Franc struggles amid interest rate differential FXStreet",
-   "published": 1798526879,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798527076,
-   "id": "04efb9292dcba9a1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aa7ed7c0968b54f2": {
-   "title": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFdZTElUclBWM3F4NFZPVFBXVFBRUFBUSnVIU2hWcEZzeXZ1WWZXXzhEajZvcjNjLWhoVko0dDlmYXlobGgzUndvQWVTell3UUVwY1BQY0gxdnZIcUV6TGMzMTY3TER3NTZ4MGEzN2ZPUm9UTkpQdjlRb2JCakR6M2tUZEM0elQ4cHRnclpFTUhOT2FWai0xMlBnaw?oc=5",
-   "summary": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On? Yahoo Finance",
-   "published": 1798526496,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798528275,
-   "id": "aa7ed7c0968b54f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "46fccea4b286540a": {
    "title": "Bitcoin rebounds above $49,000 after selloff but struggles to hold $50,000 - PRESS Insider",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0hxM3NVclVNcVc2aEoyQzNURVJsUmdmbnd4VVlvZ1BBR3ZjZ3JTSjdMTzBvLTdqTmpaTmFfemNhN2FkWUVPQ3ZBMENrLVJwMURGOVlKeHBpaTRzZzRLdFBzNDMwOENwbS1uX1cwNC1Eem52RUJHXzdTN2FoNFZkYkJnSUw3dw?oc=5",
@@ -2758,23 +2722,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e5371b897a6baaa4": {
-   "title": "NBU investment coins: prices, returns and investment prospects in 2027 - Курс України",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTm1wQWZjYnVhVXo1cVRXUURCMjl0NXZjX21ON2dVdEEzWVBmamxCa3RtVU9GYWdRT1dqa1Z5ZTFlM2RVTEh5QUpMSDRxemxpd0ZTd25CYlVBakdXOUpvM1REZ2xJeGtiZTZFdGFjc2JEY19hMFJldFR5amdUZHlYOF9EUE5mWWN5TWxLY3BOc1pDUHpEMVVKRVhUYVBUQy0zWF9VTnpvYkRnM1FVY1lv?oc=5",
-   "summary": "NBU investment coins: prices, returns and investment prospects in 2027 Курс України",
-   "published": 1798526580,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798539076,
-   "id": "e5371b897a6baaa4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -28459,7 +28406,7 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "b8d704c7108fb06f": {
    "title": "Grayscale Ethereum Mini Trust ETF (ETH) stock price, news, quote and history - Yahoo Finance Singapore",
@@ -53475,7 +53422,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b9edaa10d62d55ae": {
    "title": "Fed minutes point to more rate hikes in 2027 as US inflation stays elevated - www.dukagjini.com",
@@ -55912,7 +55859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "af3501a2770028a4": {
    "title": "Costlier Debt Could Squeeze AI Data Center Developers",
@@ -56725,7 +56672,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8d52b2a3bdec9542": {
    "title": "Will Solana sustain its gains amid ongoing buyer support? - Traders Union",
@@ -56862,6 +56809,84 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "38599ad23cdb16db": {
+   "title": "Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-tops-51000-as-quantumsecurity-compromise-fuels-yearend-rally-5108469",
+   "summary": "",
+   "published": 1798698779,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1798699892,
+   "id": "38599ad23cdb16db",
+   "score": 0.604,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4509538d389077ae": {
+   "title": "Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwb1ZXWUZkODlyd3dndUVGWElUQ21OUVYyNGhFcEJjWFQ0UG1tdmI4SHJQTEY5ZjY4V1JnaGtNOFAtaThWNkVvdF9tQUY0LXUxejVZWDlfOVFPQjdlTjhfYnVza0tNWk9Jems5UW9RYVRfdjY5aG5HQU1lUQ?oc=5",
+   "summary": "Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% Crypto News",
+   "published": 1798699020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798699892,
+   "id": "4509538d389077ae",
+   "score": 0.988,
+   "words": [
+    "gains",
+    "jumps",
+    "surges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce864f7f4d457874": {
+   "title": "India investigates CoinSwitch over $5 billion crypto transactions - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYUNvRVRVYjA3TkFPNG9PaWViY25nRmZ0YVpmVWVnUkU5Yy00TU5fdFVHYzRVT05mS2lLUF96MUpGaXlTTEI3cHlYLU9vWmJwZzFkUVlpOVFzQ213U2QyOWtZSUQ5WmI3ZkxlcTdWZUFzRmJySXJwOWpIc1VrVWRxaEgwLW9iXzJRZVJpZFFkQ1Bic1U1dzRKRHRCRW93dmJzNnN4S0RKYmtHdVgxWTZWc1UwSHJ0OEVrS3hYSjdyR1pNUWxVTmpBT2FhUVhXcXN4eExLODZkTTQ0MW5OMXhpaDJR?oc=5",
+   "summary": "India investigates CoinSwitch over $5 billion crypto transactions grafa.com",
+   "published": 1798699390,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798699892,
+   "id": "ce864f7f4d457874",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3c080b0e64c5d056": {
+   "title": "Nvidia Stock Forecast: What Would Happen If AI Data Center Spending Fell 20%? - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQkdsWVZDUDVCbHBTRk1rYXlndnpzWl95T0dpVU0zSzh1QXFKX0ZXcmJ2YlR3em9rZ1k5c1ZBYm5ORHNBWWNVbFdWOGdrYmJvR2RSS0hmYWd4bjhHMnZkendySWhMdDd0cVRCR003bGRzX1FmZEJqZHM4LTlRX2VKRVRPVk53Nnd6NFRWNm42dGZpQkNyVDhqOHY3NmY1VXFjZ0xQMFpTNk5MVHVkTDZBLUNB?oc=5",
+   "summary": "Nvidia Stock Forecast: What Would Happen If AI Data Center Spending Fell 20%? CryptoRank",
+   "published": 1798684454,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798699892,
+   "id": "3c080b0e64c5d056",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
