@@ -1,26 +1,5 @@
 {
  "articles": {
-  "62707ad03c4904b6": {
-   "title": "Bitcoin Eyes $45K as Yields Push Higher - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnp0Z2NRME9UV2d6VUJVQUFHZjkyc0FFV2dpdnlTUGtydTRTOU1PWEpEZzh0bHdhOGlJakUtYzhjd1IxZ0gzVGg3MnM0M2FaeDcwOWVlVDI0TlhfLUxsWkNGQ0dwRUpVSGxGOVRPZzF1c0xOSzc1bDFlSU5VZWFPd0VpTU5wOVNEdklHaHdDRW9Qdw?oc=5",
-   "summary": "Bitcoin Eyes $45K as Yields Push Higher Briefs Finance",
-   "published": 1798586520,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798587640,
-   "id": "62707ad03c4904b6",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a00b63661745bef8": {
    "title": "21shares to liquidate three US-listed crypto ETFs - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN2Q5aEdaS3FBYlRmZHhXSlBtUEZpa05MZGh6VmFLSFFNbUFOLUNvTWpHdm5zdjhSV1VuNTlBWlhjVnZXRERTdUdUNWRiRDlSV1o2V0dhSlBOakZ5MW52TlJKU1VIT2pUdFFNQmJTTVNaQ3ZEY3VnaGljVHk0RXdQRXB1aTBSUQ?oc=5",
@@ -54,23 +33,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "bd0c762bc2a04940": {
-   "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkdUb3ROZ28yaldVMmxJUTg1ZlJnbzNETmNDU3gxOUZReno4Y2UtdlFmcmZNcUZkNFBUd1RPUnpFU21JOEdxdVZVR1JobzRQSHhkME5sTnVnNG1ERW1RelVqUHFXU3hHbmJ2SVMxUE9uNW1teldFRVVtWEdqeHJUQUpfYkJjUUNhX2w4Q1haWENsbUNfUUdyTA?oc=5",
-   "summary": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027 Yahoo Finance",
-   "published": 1798586702,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798588271,
-   "id": "bd0c762bc2a04940",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -387,23 +349,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "17241c6812dc224e": {
-   "title": "Indian Parliamentary Panel Says Country Not Ready for Full Crypto Rules - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTGxiZ3NrdEhqR3pUNTk1ZzR6V0JjQW1MM2VwekxDRlItV081SkNUUFB5RmNNWmR1VWRWd2hLSDh2RHRrM2lvTzRDTUtjWmZCLXRwbHNZNEJCZ0wtVW1SYkJIbGZ3cENEVlpENnVUWHhBdkt6UW9haS1lMHZnaF9IamFVWHRkVjNMbG5nYUFENHk3Zw?oc=5",
-   "summary": "Indian Parliamentary Panel Says Country Not Ready for Full Crypto Rules Briefs Finance",
-   "published": 1798587000,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798591265,
-   "id": "17241c6812dc224e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "127d8128f1c17095": {
    "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - The Defiant",
@@ -53076,6 +53021,43 @@
    "id": "c6f25ed33fa7782c",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8b7f37f06891d87e": {
+   "title": "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
+   "link": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+   "summary": "Two testers reported that edits unrelated to their requests left their computers. Tibo Sottiaux said OpenAI has disabled the feature. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798759802,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798759886,
+   "id": "8b7f37f06891d87e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75b3a49caac19d4b": {
+   "title": "Jensen Huang’s Intel Bet Is Up Nearly 150%. Investors in Intel’s August Stock Sale Are Down 40%. Why Nvidia Got the Better Deal. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVHgxMHdFakIzTkkxb1pNQVV1LXM5eGFQX1lkcVhXYWRob0pRLW1zbFhPYVoxRmVmTVpHMVViSlJqNHFzMDJ3UEk2VmY4eWNhcWJibTFnZUpQb2xYQk5ORktpZFVQX3dfMUxHR0JBWWRTOGV2RWM3OURKaElWV2NtV2FLV0tCMk5ZdVhqODN3Q3d6VmpxcXMwNGtR?oc=5",
+   "summary": "Jensen Huang’s Intel Bet Is Up Nearly 150%. Investors in Intel’s August Stock Sale Are Down 40%. Why Nvidia Got the Better Deal. Yahoo Finance",
+   "published": 1798735151,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798759886,
+   "id": "75b3a49caac19d4b",
+   "score": 0.0,
+   "words": [
+    "down",
+    "up"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
