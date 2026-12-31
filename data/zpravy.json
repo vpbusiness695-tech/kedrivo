@@ -1,80 +1,5 @@
 {
  "articles": {
-  "1b69910fe548ef22": {
-   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
-   "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
-   "summary": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
-   "published": 1798519012,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798519271,
-   "id": "1b69910fe548ef22",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "e6cb8eb42cfc099e": {
-   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining - The Block",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVTRYTGZEbG93bDRKWVVuaFFORkpKUk1rQ25fT1RjcnBRYzlNVkdzMzhYN0g3aV9iem13ZDltRHFiY0JjbmNxVFBFM0xaUDZfNEp5di1wbHNpVjVyMEZhajYzLWV4Qzhrdjh6UWg4SE8zekVicWNRREM1UjJNbk5wV1dKN1g5dUlrdTBjamFKTHNhSkxzdXdGYUp2VQ?oc=5",
-   "summary": "Putin signs law imposing up to five years in prison for illegal crypto mining The Block",
-   "published": 1798519012,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798519271,
-   "id": "e6cb8eb42cfc099e",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "32116da53e561a9c": {
-   "title": "Gold Slips As Persistent US Inflation Raises Expectations Of Further Fed Rate Hikes By Kedia Advisory - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTDA1elhCeHpnQVFyQm02bmxobmc1eVVmTVBfRnFWN1JCZnB1ZUI2RWlQVFhGREZ0NXIxaEZFMmFPekFET1VvSWJ6a0FLSDVvRE01b0JiaFJrMGMyemQ2X3loc1hnaGNCeDFfd2FyRGNuMnNVRlJudXJsNHhIajczUURSQlhyRTBmc05CbXlUUUZQT3EyZDYyR1RHVnltSHRPZ2hRVFJwWUgtbmJYWmJRSHZMOEREMXFOWXZQUmFqQ3JCZTk5cUtzQVk3enc4RHdaUTVOZw?oc=5",
-   "summary": "Gold Slips As Persistent US Inflation Raises Expectations Of Further Fed Rate Hikes By Kedia Advisory Investing.com India",
-   "published": 1798519061,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798519271,
-   "id": "32116da53e561a9c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a7c67d3425c5041f": {
-   "title": "OpenAI’s coding agents expose a blind spot in how companies measure AI adoption",
-   "link": "https://cryptoslate.com/openais-coding-agents-expose-a-blind-spot-in-how-companies-measure-ai-adoption/",
-   "summary": "Cheaper models and staffing changes helped push down the dollar value of researchers’ daily use, OpenAI says. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798519254,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798519874,
-   "id": "a7c67d3425c5041f",
-   "score": 0.401,
-   "words": [
-    "adoption",
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "8bda91577b875526": {
    "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWhzN1RvTTl2ZlRScnpEMjdkeUhraHg1aWJEOXpaYUZ2blJlXzE1YzJFVDFTaGpVTXJhcVlnOFJVd054Tm8tT21GMk9Fa3RWQlBybkE5a0JEZXMzQW9EYWdrdGJuZ2d3blU3RjZiOGMyNEpRUmgxdVRyS0xraXo2RnZacEpUTWZxN1NMZTRMdHRBM2wyeDNVNjdjTU1GMElCUkNYdThHYkhRMlpj?oc=5",
@@ -27949,7 +27874,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "7c69f1c020818356": {
    "title": "Convert LAPUTA to EUR — Ethereum Origins to Euro Converter - CoinCodex",
@@ -28066,7 +27991,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "62949fb4391e7341": {
    "title": "Stock Perps Block Raises Questions Over ICE’s Hyperliquid US Plan - CoinGabbar",
@@ -29129,7 +29054,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c65a76d0443a41f5": {
    "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail",
@@ -31414,7 +31339,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "774440aebb658030": {
    "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - The Motley Fool",
@@ -35594,7 +35519,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3c1cdde88ca1d578": {
    "title": "Bitgold POCP Upgrade: New Protocol Could Restore Minting - CoinGabbar",
@@ -37483,7 +37408,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "772ec3478000b65f": {
    "title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations - 24/7 Wall St.",
@@ -47222,7 +47147,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "45570a3cd8be2575": {
    "title": "Cardano price Today at 3:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -48145,7 +48070,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5897fb251236f204": {
    "title": "Dogecoin price 2026: down 61 percent, loser of the year - CryptoTicker.io",
@@ -49880,7 +49805,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "392dfb0a88864a50": {
    "title": "Fed minutes signal further interest rate hikes in 2027 as inflation progress stalls - Beinsure",
@@ -50126,7 +50051,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "92d76002ec63f6ed": {
    "title": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 202 - The Economic Times",
@@ -50315,7 +50240,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3af59697b359a4f6": {
    "title": "$13.5T Giant Adds XRP Bonuses For Security Bonds - DailyCoin",
@@ -50370,7 +50295,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "4de027284cbf0130": {
    "title": "US Stocks Fall As Fed Minutes Signal More Rate Increases - Finimize",
@@ -52066,7 +51991,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "aa1021697d2f53c0": {
    "title": "Dollar Climbs on Expectations of a Hawkish Fed - Nasdaq",
@@ -52234,7 +52159,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "604eb2cdd63bf69d": {
    "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now. - The Motley Fool",
@@ -53495,7 +53420,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "2de719283b24c957": {
    "title": "4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times - The Motley Fool",
@@ -55036,7 +54961,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "78c8be4c407ee756": {
    "title": "Ethereum Price Eyes $2,246, but $1,243 Support Holds the Key - CryptoRank",
@@ -56174,7 +56099,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "24ffb56b9b1b7651": {
    "title": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts - Nasdaq",
@@ -56601,7 +56526,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "082da72f80e5c829": {
    "title": "XRP price at Dec 31, 2026 at 12am EST Crypto Prediction Market - Robinhood",
@@ -56807,6 +56732,95 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "73bd53f45f709225": {
+   "title": "🏆Bitcoin’s 2026 Reality Check: 🤯 Wall Street Didn’t Quit Crypto. It Rotated Into AI! - Longbridge",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uSVRKS1RtRVVESG5vVEJpMFJpTHNpUUYxdDlSRnJETWNidUZnb20xRG5TV2szWjRRNFBHNXVtLW44eThtOFhDVGU4UmF5NEs1Q0RNeGpMZFpXNTdS?oc=5",
+   "summary": "🏆Bitcoin’s 2026 Reality Check: 🤯 Wall Street Didn’t Quit Crypto. It Rotated Into AI! Longbridge",
+   "published": 1798681982,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798692070,
+   "id": "73bd53f45f709225",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "6fbcae317a153ed4": {
+   "title": "Bitcoin's Six-Figure Days Are Behind It - TalkMarkets - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE01TF9GQ0JqVndBX1RnSFJONURrMGhvMnlkQ294SG1aUURyWjVmY0RiT3ltMktYWnd3RktZ?oc=5",
+   "summary": "Bitcoin's Six-Figure Days Are Behind It - TalkMarkets Howl.Link",
+   "published": 1798685400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798692070,
+   "id": "6fbcae317a153ed4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4145f8c3b1824753": {
+   "title": "Iran's Central Bank Takes Oversight of Crypto Exchange Trading - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqYkRkNnV5TjJ2MFlTdnBnbkl1Nmdnb2hZNTZpaTZvLWN0M1BQUUJkbXRKNmt6bjE1dU1xRk9QOUhUa3lNaXQ1MnYwWTUybVlDQ1ZIREd0TGtPUGc?oc=5",
+   "summary": "Iran's Central Bank Takes Oversight of Crypto Exchange Trading TOKENPOST",
+   "published": 1798679100,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798692070,
+   "id": "4145f8c3b1824753",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b81d35ac922e1421": {
+   "title": "MSFT,GOOGL,META,NVDA,AAPL,AVGO,LLY,AMZN,WMT,TSM | stock prices | quote comparison - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYy01NExxRHZ4Qk1ka3Raa05iMl9YQU41bmFCNXpLZFZkQlhCcE9TX1ItMXZLVnhwcVJZOElndzMzV2NXWGVOLThRRkVfYlBERDlCWkN6czlkWGJBSHp6dzZhQnpxU2hjRkY3dmY5R0tzaGVJU1Z0dGFGazVWRV9odm1SUGpXTW1uN0JXcQ?oc=5",
+   "summary": "MSFT,GOOGL,META,NVDA,AAPL,AVGO,LLY,AMZN,WMT,TSM | stock prices | quote comparison Yahoo Finance UK",
+   "published": 1798677773,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798692070,
+   "id": "b81d35ac922e1421",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1154bd9528248e85": {
+   "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - KOMO",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ2xCbzNHbk5NOE5tVENvZFlncHE5bmZ1WGhWWUdJSVhXOXpNNEtsc3QxajNSUV93dlZPZ2FCYVhNVF94NE1DYmloZTJXQmFfY3c0Q0ZNN1JkOWwxZTM2RnpiQ0xJWjlqZDRxNEhqZkY0WVpCSWQ1VHNUS3dJZ2NHUkJ3aUFhRE1zd2lMdjF4SUJUZEpEc19mN25nYWpFQklzeWozMVpOdVVwOWhoOWdWOHplNVYzTXFGT1FNMA?oc=5",
+   "summary": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation KOMO",
+   "published": 1798665791,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798692070,
+   "id": "1154bd9528248e85",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 9
   }
  }
 }
