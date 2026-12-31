@@ -1,48 +1,5 @@
 {
  "articles": {
-  "e205d43645e0df00": {
-   "title": "Scam Sniffer Flags Suspected Theft at Brasil Bitcoin",
-   "link": "https://thedefiant.io/news/hacks/scam-sniffer-flags-suspected-theft-at-brasil-bitcoin",
-   "summary": "The crypto scam tracker reported more than $4 million in outflows across 15 blockchains. The exchange has not publicly confirmed a breach.",
-   "published": 1798534436,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798534710,
-   "id": "e205d43645e0df00",
-   "score": -0.97,
-   "words": [
-    "breach",
-    "outflows",
-    "scam"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "d9c687d3244e8fab": {
-   "title": "CertiK Links Swerve Exploit Wallet to About a Dozen Hacks",
-   "link": "https://thedefiant.io/news/hacks/certik-links-swerve-exploit-wallet-to-about-a-dozen-hacks",
-   "summary": "Two of the incidents involved losses above $1 million. The wallet sent what GoPlus identified as the first transaction in Monday’s Swerve Finance exploit.",
-   "published": 1798534428,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798534710,
-   "id": "d9c687d3244e8fab",
-   "score": -0.967,
-   "words": [
-    "exploit",
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "0b335d8fab7e0947": {
    "title": "Musk Disputes Report of Nvidia Chip Discounts for SpaceX",
    "link": "https://thedefiant.io/frontier/ai/musk-disputes-report-of-nvidia-chip-discounts-for-spacex",
@@ -74,28 +31,6 @@
     "down"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "693880758cd68920": {
-   "title": "Veteran Options Trader Tom Sosnoff Calls Bitcoin Rally A 'Contrarian Play' For 2027, Sets ‘Made Up’ Year-End Target - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQjVDVkdSTEJ6amkwNV9QZ2NaNFQ5b0YyRERSU3pSX3plSVdub2p4b3ZzNTJLemhFVzcyeWhiWFp6eUR5ZVRrMzVoTkRRaDZyOThvclFTU1RfdXBOT3JGektaRk50dWFsaUdRMkMxYXlLYXJzNzhlbWZjd2IxU0QyOS1YV0dEV1EtUF9FcjhKSnQwSmttTzZkTHVNMU1UbFA3?oc=5",
-   "summary": "Veteran Options Trader Tom Sosnoff Calls Bitcoin Rally A 'Contrarian Play' For 2027, Sets ‘Made Up’ Year-End Target Yahoo Finance",
-   "published": 1798534315,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798536076,
-   "id": "693880758cd68920",
-   "score": 0.855,
-   "words": [
-    "rally",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -264,23 +199,6 @@
    "big": false,
    "cluster_size": 20
   },
-  "236e54e77226bb6f": {
-   "title": "Sentinel P2P Withdrawal: Why Must KuCoin and MEXC Users Act Now? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWlphUm9rbmRwOHl2NHUyeHNISXFKLTdBRjBvRVFoeFdRakdLVzgxeURQcjYzMXZIVkE4S0tlSHVpc0czYkI0YW52QXEyc0NtVmsyZm1yWTVMZEU3OC1MU25ZZmtkTkR2LTFfbExVTnRoek0ySFFsSWM5Xy0xcDZWbTFmNFRzT3BhZ2JV?oc=5",
-   "summary": "Sentinel P2P Withdrawal: Why Must KuCoin and MEXC Users Act Now? CoinGabbar",
-   "published": 1798534800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798536076,
-   "id": "236e54e77226bb6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "68fa4cd41e99c0fd": {
    "title": "Litecoin price on 28 Dec at 11:45 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yYmlxS1pwcGJ6RXdRZVRvU3hjUWRaX3Mydzl6OTRGU3FtNzROQ3VRdG1IVmR2dTR1N2RGMENUanpmOXdLbmFSZGFPUS1QZ0ViU1RuUlR6a2M3R080a1I5Xzl3Qkw1MGNXMVk1YWZvbG16QWF0YUU4?oc=5",
@@ -314,25 +232,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "554de2a6f91ba429": {
-   "title": "Cuba tensions, higher oil prices and Fed rate bets - what’s moving markets - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWZzOFY2MHFudmxBd3ZITGNrN1pnX210RnlyVGtoTk5qWE90TEZfQkxENjBzdjhiVE02SGxCM3N6UTY5cVVFS3l5VnBqbjNZT2h4YVg1QVdCb2JrNG9jQmJyWGhtdGpFOUJJLWhyWjVJTWVvMUhodVg4cVRDLWdfbjhaa3RyRTZfVDE0cndCbENZdnJBR0VWcllxcmdvYk5xNUtmRFc0WDJGRHFtSXlMSU5wZjNWS1F5VWlpbmM1Umw?oc=5",
-   "summary": "Cuba tensions, higher oil prices and Fed rate bets - what’s moving markets Investing.com",
-   "published": 1798534810,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798536076,
-   "id": "554de2a6f91ba429",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -934,25 +833,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 27
-  },
-  "87f63fbd3196db7a": {
-   "title": "Ethereum Detail in Binance Wallets: What Happened? - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11YWpYNkpvalM4TDYzZm9Ta3FYOTBfRXlBaUxzeVNnSmZNb0JYM0kzdmJkWmZtd3R2U1JTQVpuTHlnQlBsTHd4TGFwR2lCVEp0LWdDUGsyNXJGR1h1UEMxbExHZndMNlRjU3BuLUwtV3pLQXlxTk1ZZ3ZNcw?oc=5",
-   "summary": "Ethereum Detail in Binance Wallets: What Happened? Kriptofoni",
-   "published": 1798534907,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798539076,
-   "id": "87f63fbd3196db7a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "122323d13d553ca5": {
    "title": "MEXC VVIP BTC Launchpool: Stake USDT to Share 1.1 BTC - CoinGabbar",
@@ -27111,7 +26991,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0b226d8eea6a0a74": {
    "title": "Dogecoin price on 29 Dec at 11:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -30609,7 +30489,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "83fc697b9ad279fa": {
    "title": "Ethereum validators can stay online and still miss a block reward starting Jan. 7 - WEEX",
@@ -33216,7 +33096,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "772ec3478000b65f": {
    "title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations - 24/7 Wall St.",
@@ -46004,7 +45884,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8a4ce93b33f5eb2f": {
    "title": "Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - 24/7 Wall St.",
@@ -48062,7 +47942,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c43837f3fcd1c162": {
    "title": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead - Nasdaq",
@@ -50911,7 +50791,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "710a02c18282dc3e": {
    "title": "3 Cryptocurrencies That Could Double Without Returning to Their 2025 Highs - 24/7 Wall St.",
@@ -51131,7 +51011,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2396e1a64027b612": {
    "title": "Police warn of ongoing Bitcoin scams in Englewood - Yahoo",
@@ -51965,7 +51845,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b2456ea8706730c3": {
    "title": "XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia",
@@ -54072,7 +53952,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f7f2572a9699406a": {
    "title": "Ripple [XRP] 2027 Outlook Explained: How High Can XRP Price Go in 2027? - TradingView",
@@ -56322,7 +56202,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b5b4323fd52084a": {
    "title": "TRON Sets Jan. 25 Deadline for Mandatory Node Upgrade",
@@ -56339,6 +56219,313 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "90a69f489de41573": {
+   "title": "Alibaba’s Qwen Audio 4 Live Alpha Tops Customer-Service Test",
+   "link": "https://thedefiant.io/frontier/ai/alibaba-s-qwen-audio-4-live-alpha-tops-customer-service-test",
+   "summary": "The alpha completed more simulated tasks than Qwen Audio 3.1 Realtime Flash, but cost more in a separate audio test and ranked lower in blind caller preference.",
+   "published": 1798707481,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "90a69f489de41573",
+   "score": -0.075,
+   "words": [
+    "lower"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62b239c54191c96e": {
+   "title": "Bitcoin Price Forecast: CryptoQuant sees BTC reaching $84K in 2027 as bottoming continues - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNXNwY1lMSEZuQ2JaS3VlWFdCSFc1TEJpenhES0pDcE9WREdNazF4ZUpYekhkR2NSSWx4U0pEVWFfOHEtalpkRGJBdzdsc2FRQWl1WXBVWWdPVjZva0wwdzQwdjRjRFpsVkpjczAtcEtGQWlyTFNFdGtuSUtTcU9aaHhUdS1KdHBTb1hzNkpiTTYwdjJkTGt5RHFhYnhnWk9RcldpYkVNQVdWVERmclhDa1R6eVJTX05nY0p3MUJybTVvT1Izc2JMdGUyZWQ0Ql91dGdmd2Y5Q05XR2xOZXhYdQ?oc=5",
+   "summary": "Bitcoin Price Forecast: CryptoQuant sees BTC reaching $84K in 2027 as bottoming continues FXStreet",
+   "published": 1798703630,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "62b239c54191c96e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "70a2b19c5b228c54": {
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSFBBUVU0d2EtRERQM3dyTm9ZZlk0cUJpd2h1QjZ4T01PcUVJNWdQNTNFVUhIQWgwbUNJZlM3RE91Z3hRZE1sbVgxLXZzcUlsQmVZcUNTNEtIZHRHY1JVLVFrZFZZNzVmN0VBeXZhUTJvS3RnTUo1Um13aWVKMVhiT0JMOTYyZUFCek5FWFQ0V2FFWUthMHBsQ1U5NndMeHBjU3JDdzZoNEVSNUgzdkR5dFFsYXZ2Yk1JMV9xWnZULTEwanA5NVNaM2FZZw?oc=5",
+   "summary": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 TradingView",
+   "published": 1798706309,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "70a2b19c5b228c54",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5336ef944fe8d6d8": {
+   "title": "From Bitcoin mining to leasing AI computing power, when will IREN (IREN.US) “mine” free cash flow for its shareholders? - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT0IyX0VvaWVrR0NSTEFEbmt6bFlSNEMzRkkwbTlHREVFQndUTWRCOXR3YnZHQjVkNE96TzFwaWhtY1BwRFF5S0RLXzltMjJCeTNMMUtpSmY1UUFHTHA3cVFtWXMtdnZ1MUxCdDhCRmZOSWh6SC1CS19ybjlwTkRoTmFjVnBzb0p0RVk0MngxN240LVIxZm9ZOHRFRHpsNGhnMlNxUUFn?oc=5",
+   "summary": "From Bitcoin mining to leasing AI computing power, when will IREN (IREN.US) “mine” free cash flow for its shareholders? Moomoo",
+   "published": 1798706466,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "5336ef944fe8d6d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7dce9568c31e5c9b": {
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ob3IyZFJESDVHMHdwMGxJRFB0ekN0ZkY5eXRWR3RNb0lMUndZS3A0V21wQ3JOQmxZZEdReUkzMWhzOUR2RWxwckxWQ2ZTQmpOQThVQUxUNEw?oc=5",
+   "summary": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated Cryptonews.net",
+   "published": 1798707251,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "7dce9568c31e5c9b",
+   "score": -0.782,
+   "words": [
+    "liquidated"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f4fb91bdccf9880d": {
+   "title": "$1.2B in Bitcoin transactions uncovered as Cambodia charges North Korean - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03cjF1SFB2RGtkSDM5WnZZVERMaTJoem1OczFuUVkzRW54ZWpVYjdRZmtEYVZVTUdzUlcwZVBWUzhOWDlYWEl2cjFNMms4LXRhTnp1Uk1DdDlpTU92MkhqOVFaS05PcTRrUnpJZGpiY19jb01ySmVSUw?oc=5",
+   "summary": "$1.2B in Bitcoin transactions uncovered as Cambodia charges North Korean Crypto News",
+   "published": 1798697100,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "f4fb91bdccf9880d",
+   "score": -0.716,
+   "words": [
+    "charges"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1684c79b6b28c933": {
+   "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVZhYzhIdndnTkVpUmxQYU02X0x5WnVWbl82ZW1mRkM1REdVV1FNMHQ0YkZmdGsxTWJyZFhsY1VOYU5QMFJSemdtc0dNeTFSc1hOajYxQnRLVnIyMGY2X2h2dHZOTXJ2UVB2SUFXVjRMZnZFeng2V1Y2SHNqU0RJekxGSEpPdE1ZRklQbG1NYjc3QXJIT05lWHFHWkVHWTFzLVdsOEVnZ01jRjFFRUtUbGx5bWtGS0d2RHhR?oc=5",
+   "summary": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges The Sun",
+   "published": 1798705296,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "1684c79b6b28c933",
+   "score": -0.947,
+   "words": [
+    "crash",
+    "plunge",
+    "surges"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 3
+  },
+  "239d61a0882d96f1": {
+   "title": "XRP Price Prediction 2027: Can XRP Reach $5? - Markets.com",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04MVVkQ0Y5ang4OWpFRUdlTkEzN0M1VXBLM1djdm9NX1Bnc1N2Z1h3Vk1oYmg5VVNrM1I4Vk5qSG1DY3N2R1NZU3NmMl9lZ2hfWDVNZkJqblB0bDNhQnlBRjdJblAzOVNXZVE?oc=5",
+   "summary": "XRP Price Prediction 2027: Can XRP Reach $5? Markets.com",
+   "published": 1798646460,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "239d61a0882d96f1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "dd75379621ccb242": {
+   "title": "Binance Word of the Day 31 December 2026: Answer and Clues - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeTJCZnJRcXdnRlJwYzNOSm1DQ29Ra1pkcmsyV2lnaU9NVVhub0h4d0hiQnJxYWpHaXowOUNERzFrc0gtbkZLZDhoMVhSQTZGaG1IYXlab0s2MEFGanpIUEJJSGNYQ3d2WTlZYlZqR3B0bENxY2JPa2tpS1pqTDFlbWtwRzFkNlRlS3U0?oc=5",
+   "summary": "Binance Word of the Day 31 December 2026: Answer and Clues CoinGabbar",
+   "published": 1798637400,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "dd75379621ccb242",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bbe52285f32ac047": {
+   "title": "BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rUEZMc0c5XzZobzNXdzFuSnFyZmx1MjFKQ0l5TDQ1dWNJNlpYZlkwSWV1akxNeHpybnFFbHp0N0hsNE55Q1Z3YVgtTERnVFYxMVNOaVp3WE1jU01B?oc=5",
+   "summary": "BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds Cryptonews.net",
+   "published": 1798706677,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "bbe52285f32ac047",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4d9beebbdb6c1f1d": {
+   "title": "Litecoin (LTC) Active Addresses Just Doubled to a 2026 High of 490K - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10Z1R6SXVkd2VlVmduYnk4cmJMUFZUR2V0QVpGWlBENHJwNWJoNmxBcEpsdTlRbnpFSm9VMmFaektVT1RMNFZFODhyRHl6cHY3OUZtbk5rSGxQZw?oc=5",
+   "summary": "Litecoin (LTC) Active Addresses Just Doubled to a 2026 High of 490K Cryptonews.net",
+   "published": 1798707271,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "4d9beebbdb6c1f1d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8216615a4cf22fcf": {
+   "title": "Canary’s XRP and Litecoin ETFs Move to Cash Fees Jan. 1 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04VUFDQmtFNEpRYjRTVWRqVV9oUkdIaTFocWNmem5iYVFleEIzUnJud1RnSlRoUW9BeHp3MVU1Z1BQVXlYbDZHZHhlZTBfMUJ3N1pHbHBiSThmZw?oc=5",
+   "summary": "Canary’s XRP and Litecoin ETFs Move to Cash Fees Jan. 1 Cryptonews.net",
+   "published": 1798671850,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798707709,
+   "id": "8216615a4cf22fcf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd0c0a69305e630a": {
+   "title": "CLARITY Act and the future of US crypto rules in 2027 - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UMTU2RWZ0NVFaTW1aRlZHZ1VQb1BlSUZFSDQ2ZHFvN25XY3BVZnZMZHBVWUNVTXd0WnhSazl6WEc5S1Q1UnBRNmp0S1lBNFlmTjBNNFhsaWxydzBVRTYyRnZzYw?oc=5",
+   "summary": "CLARITY Act and the future of US crypto rules in 2027 Crypto News",
+   "published": 1798707368,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798707709,
+   "id": "bd0c0a69305e630a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e14d4b8d18ad21e5": {
+   "title": "Hong Kong and UAE Begin Crypto Tax Reporting Rules on Jan. 1 - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkMUh1bjRaMUpjVjh5Ym5hRXBlWS05dXByaTRMa3BvQ056Z2sxdUw2Wl9mVFNQR3VYYUNuUE80RGhQS3hfTTdEREl4Vk44ZDNnR0liTGZ3SlRucW8?oc=5",
+   "summary": "Hong Kong and UAE Begin Crypto Tax Reporting Rules on Jan. 1 TOKENPOST",
+   "published": 1798701682,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798707709,
+   "id": "e14d4b8d18ad21e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9576a3845781e89a": {
+   "title": "Fed officials saw further rate hikes in 2027 as inflation remains elevated, meeting minutes reveal - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEVzUURjOXVYNGFCUUYyYURjejVCVnlxLTVuZ1JmZ0FlZUlaVjQ0ek0yalJiMVRqQjR1MGpqa09kOXlvNTJQT3NMN1pyRkNGV3ItYjFsVjB1bFVjMkxfZEg1dDRsTEt6UXgxR2U5amowS3RVRF9JYkI4WVNacXl0UXpMNGIzdGNlZDlpd2xNTHE0dGwyYlNPejlmMHBucnk2WlBGQXJQM3ZDazM0clJCZ0R6U2hjOE15c2JCUHdjUTAydHp5QXJrLXVfNmlGRUN6TzB6QlBIYWNNcTROeVhsWVJmSFpmTEhXdVpmRTU3MXhWM1JSVmxKZklxTXg3Z044VHp4Ym1xelBwOU1vdUxrWnRySk1XUdIBmwJBVV95cUxOdWthM2ZsUXEycTBZVHNDVjBCamFvQTF0LWxXYTl6ckxVNEVWUGJ2b0U4d0ZBTEt2RW1NWUMyRFgxWkZzdmNGX1lXSGtQT2NXSFhNRXZMNHlTSmN5TFFtZ3dKQWpfbldEWlA2Y1FWb0NZdHhfSVFITXZWYmI5RDFibVFLSmFQRFVrYzJ5ajBhYjdqOEpTeXg5MHY1TlhkNEpVVG9za0lwSy1IVEN3MXAyTXVURUd4ejhxZHBEVWN0RTNSNnNUYU5xd2RHb3dHeFNnMG10YjRrdkY0OWxVcGxmaTZDcjd6a0U5Wkg5UjRQSnRTSG52Nk5pdWRrV1ZoN04wT0lJRXR6VHZvcHBsMGhuTFh6emE4dlNZY3JN?oc=5",
+   "summary": "Fed officials saw further rate hikes in 2027 as inflation remains elevated, meeting minutes reveal The Economic Times",
+   "published": 1798706632,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798707709,
+   "id": "9576a3845781e89a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b7df7abc36e0153": {
+   "title": "UOB sees 2 Fed rate hikes first quarter of 2027 before a pause in second half - Longbridge",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xU21YMEgxRnd4bE9uZ1ZEU0I1Q2dya2dzTnQxUXhNWFRIdFU2Z3dpdmdfTzdRejNJdGxKNGlrQ3k1eDhKbDU2MHI4U3d6ZktxZXc?oc=5",
+   "summary": "UOB sees 2 Fed rate hikes first quarter of 2027 before a pause in second half Longbridge",
+   "published": 1798696458,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798707709,
+   "id": "1b7df7abc36e0153",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
