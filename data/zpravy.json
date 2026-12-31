@@ -1,26 +1,5 @@
 {
  "articles": {
-  "d33af69770c4cbfd": {
-   "title": "Musk’s Secret XRP Agenda? Researcher Drops Truth - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jVkNNSGlkamxSVjF1S3BscWZFN2ZLdENHWmVieU0xTmw4SlhLeWluWWNrUlJFSDBHTkhwVU1lM3N5U29aVC1DalpHMnVwdmktMGtqRjhlZmRQb1MySDhEaHpaQlFFaFdzeVRycENqZ0ZDRXpwbkZBcA?oc=5",
-   "summary": "Musk’s Secret XRP Agenda? Researcher Drops Truth DailyCoin",
-   "published": 1798575900,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798576137,
-   "id": "d33af69770c4cbfd",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d1f2126eb58d22f5": {
    "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
    "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
@@ -38,25 +17,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "321f46e2010dabd7": {
-   "title": "Google traces Gemini 4 code theft to an employee credential vulnerability",
-   "link": "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/",
-   "summary": "Google found no signs of unauthorized access to customer data but has yet to say how much code the attacker copied. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798576231,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798576868,
-   "id": "321f46e2010dabd7",
-   "score": -0.572,
-   "words": [
-    "vulnerability"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "fd79de01fb51de2e": {
@@ -78,90 +38,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9b91f19d606e0fa2": {
-   "title": "Bitcoin outlook for 2027 faces Wall Street liquidity risk - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QeFZaQ0JJYUlWeGpzU2pQdm5jb3ZzSngwZUp6cGdGRFpHa2R3RWUwSmZjZGlkMEkwR2xac1N3SzFnc1RDQ0g1R09YVzhEdzVfTnZVUUdOZmVBUlFBazR2aTIxd1VMZkI3ZVRKZ2ttd1dsZTNzc3VR?oc=5",
-   "summary": "Bitcoin outlook for 2027 faces Wall Street liquidity risk Crypto News",
-   "published": 1798576205,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798576868,
-   "id": "9b91f19d606e0fa2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a6b768c0d8612f9e": {
-   "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOTFZOUnFCYmJacGVMU2x2NlpfdlJvbFY4SjZwektoNWVSZ2ZfdTF4TWVSOFpNR3ZxQkhuQnV6X1ZHNm9OTGJvaW5la1VsQURPMTFJYmwxWFNlamtuakFSQkhtZHA2VEZYMTQtS2lUQmFvVzZ1MlVNYnVqRFBoXy1jVklkZ21lYkhMcGl2YnFFX1FLY3hsbmhQaHVfUnREaDNhRWdITFhjX3JlalNyUWRlT011Y2hjTjYtVnN1b2FFbm1DVjNuQjZ5dW9QcEp3MldFSkhMcU91REoxQ1VES1RfTmZXc3Z5LThCTW8tYldFekdDZTFET3QtN2VrQ0NicTl3aUt5WTdpRk5yQ2Y0NFRheXBWeG5rVW9vb2UtTk04d3Y?oc=5",
-   "summary": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? The Globe and Mail",
-   "published": 1798576211,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798576868,
-   "id": "a6b768c0d8612f9e",
-   "score": 0.678,
-   "words": [
-    "gains",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
-  "7c3948b8fcebeb70": {
-   "title": "Bitcoin Fails at 50,000 as Wave (4) Ends, 45,000 in View – 29 December 2026 - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeFBhQU9WN2I2SmpTbkZqaDNPTENPNlFKSzR3N3VYNUMxR3FxcmNIQ0VpNXRLNVBDU2dMUk8wZFNsZG9KYnNidVRLZTRuTkdYOFV5NVBxZ2VDTGdkVnRjZTN2ZE95WmxIUlBKV2EyLXlGZWxUSVliTHZQRDFnTWw4MTVMcERxVE1lQldCRTU0VDZOWER6enR2dEpB?oc=5",
-   "summary": "Bitcoin Fails at 50,000 as Wave (4) Ends, 45,000 in View – 29 December 2026 FinanceFeeds",
-   "published": 1798575834,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798576868,
-   "id": "7c3948b8fcebeb70",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9dcc15e52a26bbbc": {
-   "title": "Solana Falls 56% This Year Despite Landmark Upgrade, Broader Wall Street Adoption; Still 81% Below Record High - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLWjlSaWNkMndCVkRtLV94eWRQLUxDVFJBSVNUSkRFUTBfUWtVbDBJNTNwRTVVTUZiZ1BkZkhsbXgzTDE0Tm5QUV84a0pWZzFEQ3BPZQ?oc=5",
-   "summary": "Solana Falls 56% This Year Despite Landmark Upgrade, Broader Wall Street Adoption; Still 81% Below Record High bloomingbit",
-   "published": 1798576091,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798576868,
-   "id": "9dcc15e52a26bbbc",
-   "score": 0.97,
-   "words": [
-    "adoption",
-    "falls",
-    "record high",
-    "upgrade"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "ced95fdcb55baa68": {
    "title": "How Long Have Cardano Investors Typically Waited to Recover From a 50% Loss? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYlc0M29iUTNtbmZXTzdvMGdwTWlqQVItUlZrdjFuRUlEYlhPWERrbmFOSl9jN0ZlczVqR3dnNXJvYkJuajZCYTBLRjdqVmVBckVyMGZPbkR1UGtvSkg5MVlrMHZ6bUhLc045UmJJeEdyOE5RaE9JWkVvMjF1TmJsaDdfMzN2SXRGb2xCdFI2S1RqMFBCWTF4UENxYmdaS2NnQWsxTkVZbFpqdS1ldUdpaHNJMmNDQ0s1cEpDOUVqV0hmVTlycUI2YWE2TEhBdw?oc=5",
@@ -177,28 +53,6 @@
    ],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dc8bb1adeccfe886": {
-   "title": "Kazakhstan Launches Bitcoin Mining Project to Strengthen State Crypto Reserve - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QaUdyVDhlVjhzSG9XWEp1UzNET013S0ZoRlJUWndlWlFXV3BMbWZmNmU0NlhBT0RYMTNLcThfWUtPNTc3WERQZUZnU0gtYnhZWkZ5R3lPMmlETFZuMFdkbmYwc1d1TkNTUUUtMzJjVXd0RzBXdGNoWUx1RWwxdkk?oc=5",
-   "summary": "Kazakhstan Launches Bitcoin Mining Project to Strengthen State Crypto Reserve Kriptofoni",
-   "published": 1798575780,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798576868,
-   "id": "dc8bb1adeccfe886",
-   "score": 0.678,
-   "words": [
-    "launches",
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -314,23 +168,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "c40acc1211716fe3": {
-   "title": "Winter is Here Again, Especially for Crypto - Carson Group",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbUFzUXl6a3o2N2p6cTdHMXBYbG1NeW5oa0J3NDZFaTRJd29jRWNkalc4aWRzRDB6dmtLeTgyVnB2dkRxdF9GWXc2MEVDdmpYaUR5S1FIU0hZVUk3dVA1RENqeU80LUVmTW1VOERmT1h3QkN1MGR1clk4ZVdUeW5peVJTX3BYQTM1bFE1TTJ3?oc=5",
-   "summary": "Winter is Here Again, Especially for Crypto Carson Group",
-   "published": 1798575782,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798578098,
-   "id": "c40acc1211716fe3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6da11765c9e0604d": {
    "title": "What Would $1,000 Invested in XRP at the Start of Every Year Be Worth Today? - 24/7 Wall St.",
@@ -578,23 +415,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 24
-  },
-  "94add3aacb6178b7": {
-   "title": "Nvidia Stock Is Trading at Just 15 Times Earnings. Why $5,000 Could Double by 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRDhYbWhsUXNWd3lXVW9jd0FMclkzSTFFMGxqZGk2QjVVMHNDQi1xdUJVZ1BBYUZycnN1cHBzLVV2V2JDYUxnNjA4VkxZLU05LU9KbTFFY0g1bDRMVFFEUmdxVXFlZk5NU2pJTmtwZWVURXJTVGdpT2tHNlZ6MWJiVGQ5RmFhT3hhZXAzMnRGTW9ocnFUckxfRUpCMk1Kb2dLTFBndDFRSmI4QldMeUNlX2NCN2RlcWw1ajVhRFQ2bUpZLXlGcFBJUHhsX05aU3c1WDFleWs0UQ?oc=5",
-   "summary": "Nvidia Stock Is Trading at Just 15 Times Earnings. Why $5,000 Could Double by 2027 TradingView",
-   "published": 1798575938,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798578679,
-   "id": "94add3aacb6178b7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "0d2b7bf5d6031dd5": {
    "title": "Nvidia Stock Is Trading at Just 15 Times Earnings. Why $5,000 Could Double by 2027 - GuruFocus",
@@ -2450,28 +2270,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "dd13225a596f6fc5": {
-   "title": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQSzlySlNoNUdIcy14V3pWRVVJMEhQTFFkanFOa1AzSS00cU1aalRmNWdsRzYzNTVfR0NEZndWRXNzeHI0Z0hFZV9TMDRWSlZBdExJVHBFWVV5U0JZOXI3MlM3SkthS1BwaEtQNkhLZEc4ZE1mWWNoQS1QNXc5ZGJxMXoxNGJ1T3FkSWlmbExPZWE5c0RKMmVXOXdGVnpaQmhDczZEYzEyXzM3OC1vUFU4X1dBTURYcHhwQjRIcDMtckVkVXNhMno0M19ueGJ1Ny1JSVV1Z0IwMXdwN2FqSUlQVlZlRF9GYVlUZTZlRzdPRVo3eHFHUDZBRnVSY3hwSHV1OC1FMmlNSzBKamZDY2pGV3lLS2JjZUVwVzdkZ3FfV2c?oc=5",
-   "summary": "The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? The Globe and Mail",
-   "published": 1798576101,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798588271,
-   "id": "dd13225a596f6fc5",
-   "score": 0.678,
-   "words": [
-    "gains",
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
   "11f1597f8400d71b": {
    "title": "Ethereum has just 8 days before it pauses a key penalty - Yahoo Finance Singapore",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdldxY2NEaHItSVFOTkV0YUg5UnRMUWpwbnhnWUx4amVtQXFWbzhia2FCaEVzZGViWnZEZUJHQVg2SUlmUWRZZlRBRjFkRUZfa1BqdVMtYlg2YldBUjFEWlF3SVhHbWU2VmdWSHJQNndCS1R5Vl8wRDlGNDYyQXBQc2R3?oc=5",
@@ -4092,25 +3890,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "f920f97ea39dc21b": {
-   "title": "Solana Switches to Alpenglow Consensus: What Changed on Mainnet - Ventura County Star",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSkduWUt2VVdPc3FnWU12ZUs1ZloxRWp5NFBKMW1nMlUxVE0yTlFUQS1lVTM2MHpwSEl6V2hmc3hYd3MwQ3BIU1JEWnFCQTVtcTVabzhnMUpWc0J0WlNQS3pGQU1EbGx2S3ZKOTBHNnhHY2VSZGVEdlV4bEs2UkJTdkplSURyY2xTaElMWjRtcW84c3h4eks5ekIwVFhlMUFSdW9SaTg4LWM5V1hSV1JmNC1VLWdyUjVZZUR3UDBUZk5SanVyVHBiVzhnTFhNRG0tMndiLWlPTGJOVjA?oc=5",
-   "summary": "Solana Switches to Alpenglow Consensus: What Changed on Mainnet Ventura County Star",
-   "published": 1798575900,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798597891,
-   "id": "f920f97ea39dc21b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b559e9b0d87ffcde": {
    "title": "Solana Price Today, Historical Data & Market Cap - Bleap",
@@ -13532,23 +13311,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9fa74a60f1211fc4": {
-   "title": "Nesa Price (NES/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRaTFvamIwZ1Y1aU5OemdJNlA4VUYtemZGQXRnR0RfcE9yNTdnbHlYTGlGaVJUaFQzb1Q1bmpPcXk4UWNQcUgtS0xIQmFGa3czcnc?oc=5",
-   "summary": "Nesa Price (NES/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798575960,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798633889,
-   "id": "9fa74a60f1211fc4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "6638787c44ed45e3": {
    "title": "Better Quantum Computing Stock: Nvidia vs. Alphabet - Nasdaq",
@@ -27521,7 +27283,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "69316a7a68d1b126": {
    "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show - Bloomberg",
@@ -27728,7 +27490,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "aa474a93157feced": {
    "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - The Motley Fool",
@@ -28271,7 +28033,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "d3cd9ff5f81d945f": {
    "title": "Fed Officials See More Rate Hikes in 2027, as Consideration for More Increases Linger, Minutes show - NewsRadio 740 KTRH",
@@ -28957,7 +28719,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "478d396cbfc57778": {
    "title": "US stocks fall sharply as Fed signals further rate hikes - Anadolu Ajansı",
@@ -29398,7 +29160,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "25ecec16fc84d85c": {
    "title": "Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data - The Motley Fool",
@@ -29564,7 +29326,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "ad82058a6e147020": {
    "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
@@ -29914,7 +29676,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "14737ed16f308b53": {
    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
@@ -34616,7 +34378,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "ea5e8cea4bee0e16": {
    "title": "Zcash (ZEC) Whales Make $23 Million in Fresh Withdrawals - Kriptofoni",
@@ -44608,7 +44370,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1c4dd18611bb6082": {
    "title": "The Fed Expects To Miss Its Target Until 2029 - Why Wait To Raise Rates? - Seeking Alpha",
@@ -54095,6 +53857,23 @@
    "words": [
     "down"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b569da220bcefb2a": {
+   "title": "Draft Would Route Onchain DNS Imports Directly to ENSv2",
+   "link": "https://thedefiant.io/news/infrastructure/draft-would-route-onchain-dns-imports-directly-to-ensv2",
+   "summary": "Registry operators could claim their domain endings in ENS with two DNS proofs instead of individual DAO votes, subject to a 14-day veto window.",
+   "published": 1798748970,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798749096,
+   "id": "b569da220bcefb2a",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
