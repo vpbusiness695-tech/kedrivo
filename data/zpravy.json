@@ -1,81 +1,5 @@
 {
  "articles": {
-  "13193362147e790e": {
-   "title": "Strategy boosts net Bitcoin per share by 77 sats without buying any BTC",
-   "link": "https://cryptoslate.com/strategy-boosts-net-bitcoin-per-share-by-77-sats-without-buying-any-btc/",
-   "summary": "Buying STRC below its stated amount added an estimated 24 satoshis per share versus retaining cash, before preferred dividends. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798534215,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798534272,
-   "id": "13193362147e790e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8f9bf7a19881bb9d": {
-   "title": "Chinese Police Warn of AI Attacks on Business Payments",
-   "link": "https://thedefiant.io/frontier/ai/chinese-police-warn-of-ai-attacks-on-business-payments",
-   "summary": "Police urged companies that suspect a breach to disconnect their payment links and ask their banks to stop pending transfers.",
-   "published": 1798534249,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798534272,
-   "id": "8f9bf7a19881bb9d",
-   "score": -0.422,
-   "words": [
-    "breach"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b059b3b6b57869a8": {
-   "title": "Trade Futures & Win This December: Complete Tasks to Share 200 BNB in Rewards! - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMHB2Z2tQbVlaNmMyckUwX3JHUERMNFpyUC1ORXlsTVZ4U3E2UmxTRmxYV2ZmODR1c3FJczFIRXFQTl82UHdJTFJqZVlNNDZHcy1jZnY5b0E5WVFnU2ZvOUtLR211aFBRMzM3c1owOVV5MGVVWHZNTllDaHR0cktFQVM2T3VIczg?oc=5",
-   "summary": "Trade Futures & Win This December: Complete Tasks to Share 200 BNB in Rewards! Binance",
-   "published": 1798534040,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798534272,
-   "id": "b059b3b6b57869a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "02873f82dd786fe6": {
-   "title": "Kazakhstan to Hold Some Domestically Mined Bitcoin in National Reserves - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySTBaTC1sZDRsTklUQ1ZHM1B0VlJYT1NFVDFIMUZwaFRLYVBTb0FMSFpIajgydDlDSURiVTktNEQtZm1xYi1iZE0wTE5xRWR3TEdaWg?oc=5",
-   "summary": "Kazakhstan to Hold Some Domestically Mined Bitcoin in National Reserves bloomingbit",
-   "published": 1798534029,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798534272,
-   "id": "02873f82dd786fe6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e205d43645e0df00": {
    "title": "Scam Sniffer Flags Suspected Theft at Brasil Bitcoin",
    "link": "https://thedefiant.io/news/hacks/scam-sniffer-flags-suspected-theft-at-brasil-bitcoin",
@@ -118,25 +42,6 @@
    "crypto": false,
    "big": true,
    "cluster_size": 1
-  },
-  "d3577c18ac47cad0": {
-   "title": "Strategy boosts net Bitcoin per share by 77 sats without buying any BTC - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNmQtRVZxZUJVd0RUNzA3dDZ1a0JTX2NsMllNeDFLUkt2WVlJZ2tvT3FuaG8xT0wwcVktU2dRZ1g1a0J4LWdNOEMtOFg3QXZKcHYxcFQ0VXFTbjlyZVB0cUotaXZoU2xGNEZSWmdMYTRTR1NYckxhbFU4MEpncnphN0VCeVMwVFZnVzJjc3hpSFJqem9YbHkyYWV4Y1o?oc=5",
-   "summary": "Strategy boosts net Bitcoin per share by 77 sats without buying any BTC CryptoSlate",
-   "published": 1798534215,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798534710,
-   "id": "d3577c18ac47cad0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0b335d8fab7e0947": {
    "title": "Musk Disputes Report of Nvidia Chip Discounts for SpaceX",
@@ -1934,25 +1839,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0875f7bb01bc3047": {
-   "title": "LBank Review: Is It Safe & Legit to Buy Bitcoin and Crypto in 2026? - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2xtOER2S2xvSFoteF9RY2JJMHhFNUxJMTVnQkhQeHZjZkJaa3NZY0VuWWphRU9PTDlGamZ5NTlScGlMZ1V1NWxaalphUGRIelYyZjdyczlJNTlXMmxpVzB1R0JLcG5DdEpKaFluR003T3BwY3k2UXV4RW9iU21IODRNMXhwbGpTV1dlMmI5VmdheEk?oc=5",
-   "summary": "LBank Review: Is It Safe & Legit to Buy Bitcoin and Crypto in 2026? Decrypt",
-   "published": 1798534186,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798543277,
-   "id": "0875f7bb01bc3047",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -5662,26 +5548,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "b8d5a03d5c1496b0": {
-   "title": "Gold Falls More Than 1% as Stronger Dollar and Fed Rate Hike Expectations Weigh on Precious Metals - Tekedia",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZEFhNzZpcVMxX1ZETkZURm9kUHM2a0FBYUExcFRqRkxaRDBnWWNiOW9HWGdzREcwWUxkZHh1UHl0UWsyYjEtZGdTNWo5cHI1WmJSc3lndmFGQ3pINzROejdYcUdsaHZFUzNwUW1Ub0FNTTJZZWlCRHhLNDl0VmtReksxcE1tdEVLeDlCaWgxR2xyU0k2SnpabU8zQXF0dGgyemdWeXlPRU9zQkNvMFNpR05ZM0RyelpuQUlPSGd1OA?oc=5",
-   "summary": "Gold Falls More Than 1% as Stronger Dollar and Fed Rate Hike Expectations Weigh on Precious Metals Tekedia",
-   "published": 1798533692,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798552269,
-   "id": "b8d5a03d5c1496b0",
-   "score": -0.947,
-   "words": [
-    "falls",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "72b6b3694b5d8999": {
@@ -26696,7 +26562,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c6d7874264ed9a85": {
    "title": "Solana DEX Volume Falls 76% From January Pace - The Defiant",
@@ -26717,7 +26583,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "3844370f9cf3a1c9": {
    "title": "Best Online Casinos Canada 2027 – Top 10 Highest Paying Sites for Real Money - Houston Press",
@@ -27245,7 +27111,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "0b226d8eea6a0a74": {
    "title": "Dogecoin price on 29 Dec at 11:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -56432,6 +56298,47 @@
    "words": [],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dac931006d32acc5": {
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+   "published": 1798706309,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798707068,
+   "id": "dac931006d32acc5",
+   "score": 0.291,
+   "words": [
+    "inflows",
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b5b4323fd52084a": {
+   "title": "TRON Sets Jan. 25 Deadline for Mandatory Node Upgrade",
+   "link": "https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade",
+   "summary": "Antisthenes changes how nodes download blocks. Stricter rules for validating signatures in blocks and closing the remaining Bancor pool operations require onchain votes.",
+   "published": 1798706516,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798707068,
+   "id": "6b5b4323fd52084a",
+   "score": 0.38,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
