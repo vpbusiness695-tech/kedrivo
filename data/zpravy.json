@@ -1,145 +1,5 @@
 {
  "articles": {
-  "cdaa93f6ce7347ed": {
-   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-   "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-   "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
-   "published": 1798571763,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798572070,
-   "id": "cdaa93f6ce7347ed",
-   "score": 0.149,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "c42a63641e81c023": {
-   "title": "One French bank breach accounts for 92% of $254 million in tracked bank thefts",
-   "link": "https://cryptoslate.com/one-french-bank-accounts-for-92-of-batcoinzs-254-1-million-breach-tally/",
-   "summary": "Crédit Mutuel Arkéa says some funds went to crypto platforms, but its final loss remains unresolved. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798571739,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798572070,
-   "id": "c42a63641e81c023",
-   "score": -0.782,
-   "words": [
-    "breach",
-    "loss"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "65bd1b93859ed0a0": {
-   "title": "Ethereum has just 8 days before it pauses a key penalty - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQXpnUXhsMTZEQkZEQ0o4dUoyY2F4V0FhZEhuZUFvTWotRkQtWGpmXzZPMmZxSUpIR1NvLU9UeGlDU1lWTEdWSWVZN0VPTnV3RmkwWkRsVnFRNFdEMHlJLWF2bkhaSnVwaUxZdXpsOGx6eXNFM1J2dnhhZ09remxmRG5VbEJQQkNlT2h2TVNmbFFRYUl6TW04Sm9Qd3k?oc=5",
-   "summary": "Ethereum has just 8 days before it pauses a key penalty TheStreet",
-   "published": 1798571700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798572070,
-   "id": "65bd1b93859ed0a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "e14ced3eb59c24a1": {
-   "title": "What Is UGR Crypto? Gold-Revaluation Pitch Draws Warning - Bitcoin Foundation",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPelVmdmdmOW02ZFlLQTUya1haNkZnckFLZTZ3d2g3enBMREhKQmR5Wl91ZG16c2RZS1ZsNHk5N3I4UGIwTk9RNTJCSl9RVmdvX3ZtV1B0N3c3REJVY1poZ3dEQ3dYdUpyTW5UcDZhZ09vQWNkY2xrYzVQLVhIbGRQTUNLaEQ1VmNmaDJIQ3dhWWE0Wm9WeEFDN01iYUExZE9MTXc?oc=5",
-   "summary": "What Is UGR Crypto? Gold-Revaluation Pitch Draws Warning Bitcoin Foundation",
-   "published": 1798571664,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798572070,
-   "id": "e14ced3eb59c24a1",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8dc4a7610eea234f": {
-   "title": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors - GuruFocus",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnpqQUJ6THR0QWg2bEdwMkE3NWd0Snp6ZDRQVUxyWXkxMVBfQXgzUHpZUU9Pdjk4SHA0RzlSbzUwMnFoODFfQ3NBVUhlcVNNQThMdlRXWnViYVp2LXczQkVLUENQY3VNaVJhUnZwZUtWWjRkcWVWLUJhdi1rNlBtcHhuY1BZNjF6RlY3T0NlMjhudGdqYkVST1laV01SNm5PT2hzcFYydw?oc=5",
-   "summary": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors GuruFocus",
-   "published": 1798571559,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798572070,
-   "id": "8dc4a7610eea234f",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8e0f96b2d1f63258": {
-   "title": "Crypto Liquidations Hit $258 Million. Two Hours Later, Bulls Had It Worse",
-   "link": "https://bitcoinist.com/crypto-liquidations-258-million-bitcoin-magma/",
-   "summary": "Short sellers took the bigger hit at first. Two hours later, Bitcoin bulls had tipped the balance while MAGMA shorts came within $2.1 million of Bitcoin shorts.",
-   "published": 1798571629,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798572688,
-   "id": "8e0f96b2d1f63258",
-   "score": -0.604,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "c676b718fb09db99": {
-   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KdFlHTXROTkhSZlplU1R2V2huREVtakNnZVlTRE9hYzl0UmltU3dqT2g1SmxrSTN5YXZFV2doVFliUEhweXFieHU2eDdLdzEzSF9lc0RoWllQdXZFRVRhV3Z3bnM2bGdzR2NIVThKOG12UVR0X0IzNF9uSmY?oc=5",
-   "summary": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State Decrypt",
-   "published": 1798571763,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798572688,
-   "id": "c676b718fb09db99",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "1808aa35e3398f93": {
    "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
@@ -200,25 +60,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "cb952f36a5e3243d": {
-   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaDNoa0RfVzFyUnZUdS1Pb0lzNXpuWGptNmNiUmw3dDlBeXFyWDd1QWlpWjBxVlBlYlg1LVhPOGZHNHdBbzFZTWI5d3RtRGJUZldITU9pd3g4dXhtdjJNWnBodVdVN1pySm1rUHdvdXY4ckRFbDhLcE9MRFFEcTVEQk5jSV8ydUhRUWNpZ1E5MVpIVFplekhkaUdn?oc=5",
-   "summary": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State Yahoo Finance",
-   "published": 1798571763,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798573273,
-   "id": "cb952f36a5e3243d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "f6f0ed1f2339b480": {
    "title": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin - 24/7 Wall St.",
@@ -495,26 +336,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3e71928c41db82c3": {
-   "title": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMnZPdW1WQWRCZDRkWk5tNF9xSG9vcGIxWXJEckNfMmFIWWxNR0tNdUl5TEU0elVVbDhIOGduZzNKdXVQanJrX0NTREhTT2IzbHNfckJ0OTJEbWR4UnpKVW9lb1czMzFmckdsaUVYRUx5V2FtUXQ5YUFUMkcweENpeklQUEE4NGpZaHU5VjYzcXVsalRlWUlhSzZkaWRNaWZ3bEpjbkNkNzNuOXNMdlFBczN0dlBWVEJwcG5DdmsxYkFBV1YzcXc?oc=5",
-   "summary": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? 24/7 Wall St.",
-   "published": 1798572060,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798574502,
-   "id": "3e71928c41db82c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "631c4072a1108065": {
    "title": "XRP Price Stumbles! Can Remittix Become PayFi’s Biggest Player? - TechBullion",
@@ -1166,25 +987,6 @@
    ],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2e0c0efaee82043f": {
-   "title": "Avalanche (AVAX) Receives Major Proposal to Change Its Staking Reward System - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HaENQTVJ1ZFl6VjdFNFJBdmFpNkRPNE15ZjhhWEdYbk0yUzNoM215bGNkLXU2LWQ1OTZvajJjRTJKbjhXMk9LYWdJWkk5RXJiS2VreF83QzM5Vjg3M2JWOEhydkVqSG55WTM0X0dnY1pFbnBaem9GSg?oc=5",
-   "summary": "Avalanche (AVAX) Receives Major Proposal to Change Its Staking Reward System Kriptofoni",
-   "published": 1798571591,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798576868,
-   "id": "2e0c0efaee82043f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
    ],
    "macro": false,
    "crypto": true,
@@ -2167,23 +1969,6 @@
    "coins": [
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "abbb4f9fb74d4690": {
-   "title": "Binance Hits 340 Million Users. Is That 43% of All Crypto Holders? - NewsBTC",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10eXVlNzdlZDlCT1V4dlZENWk2SFowb0pyVFJLbEFNT2VfeHBXSm9aSlpOVFowamhMUDR6MDBoMmtlN19PTjdzY1VOR3pfN1FOcklUZlZIbllLUW1GSVE0Q3AtUi1id9IBa0FVX3lxTE14RFdZdDhKOGowNGNrdXNVeDhJdE90aUZ2M005ZnB0R09KaWtqN3JSUGgtX3AyLVE5UFhVM1Yyd1lSRXlVSHpVWHhGMlk3NkMwVy0xcGZsZjB3eDV6TTlYYTBXaHBqZ1hNaXpr?oc=5",
-   "summary": "Binance Hits 340 Million Users. Is That 43% of All Crypto Holders? NewsBTC",
-   "published": 1798571499,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798580470,
-   "id": "abbb4f9fb74d4690",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -26035,7 +25820,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9eaf8e7f4cbeb8ac": {
    "title": "Fed minutes show nearly all officials see more rate hikes ahead - Quartz",
@@ -26052,7 +25837,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "19b88fcf0e2ac2c2": {
    "title": "Fed minutes signal more rate hikes, heightened inflation concerns - The Korea Times",
@@ -27884,7 +27669,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "53e204a9603344ea": {
    "title": "Fed Minutes Turn Hawkish: Most Officials Favor Further Rate Hikes, Some Back a Single Move of More Than 25 Basis Points - BigGo Finance",
@@ -28752,7 +28537,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "140c479bc0c006b9": {
    "title": "Fed minutes point to greater reliance on repo operations for money market pressure - Yahoo Finance",
@@ -30870,7 +30655,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "078db705951d2e5f": {
    "title": "Waystone developers allow standalone secp256k1 in proposed Bitcoin quantum upgrade - PrimeXBT",
@@ -40051,7 +39836,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "739c481659850236": {
    "title": "Morgan Stanley Sees Fed Raising Rates in January, March and April - bloomingbit",
@@ -42881,7 +42666,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b2c9bef6517b1f58": {
    "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WZTV",
@@ -44083,7 +43868,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "02ef6e3014742cfe": {
    "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more - Yahoo Finance",
@@ -45227,7 +45012,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "cabb406c0fb8ba70": {
    "title": "Bitcoin Edges Up as S&P 500 Slips, Then Jumps Overnight",
@@ -45552,7 +45337,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c10ae361382fd8fc": {
    "title": "Autopay Obtains Latvian MiCA License as Poland's Legislation Stalls - TOKENPOST",
@@ -46227,7 +46012,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 2
   },
   "1c4dd18611bb6082": {
    "title": "The Fed Expects To Miss Its Target Until 2029 - Why Wait To Raise Rates? - Seeking Alpha",
@@ -46464,7 +46249,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "bb414fab9435af8c": {
    "title": "Americans are stuck paying higher interest rates — but is debt paralysis costing you money? - Yahoo Finance",
@@ -47616,7 +47401,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cd0569951f83b610": {
    "title": "Could XRP Squeeze Shorts? One Data Point Says 'Yes, but...' - Benzinga",
@@ -47652,7 +47437,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "f330dc10dd018c82": {
    "title": "BNB Chain says real-world assets hit $6.6B in distributed value - Crypto Briefing",
@@ -54299,7 +54084,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a0271c1a15c09c2c": {
    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
@@ -54318,7 +54103,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8ebbe05f43a36ee1": {
    "title": "Solana Closes Its Worst Quarter Since 2022 as Network Fees Fall 68% - PrimeXBT",
@@ -54492,7 +54277,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "fb485e9666d01e55": {
    "title": "Student loan interest discount deadline arrives as Fed signals possible rate hikes - cbs19.tv",
@@ -54566,6 +54351,263 @@
    "crypto": false,
    "big": true,
    "cluster_size": 6
+  },
+  "816fbdbd6c28001e": {
+   "title": "Datadog Breach Exposed Partner Data, Report Says",
+   "link": "https://thedefiant.io/frontier/technology/datadog-breach-exposed-partner-data-report-says",
+   "summary": "The intrusion was into a Datadog system, according to a security notice the company sent to a partner on Wednesday and The Information reviewed.",
+   "published": 1798744771,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798744873,
+   "id": "816fbdbd6c28001e",
+   "score": -0.716,
+   "words": [
+    "breach"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3cdb9f4616b50117": {
+   "title": "Coinbase Files to Add Expiry Dates to Stock Perps",
+   "link": "https://thedefiant.io/converge/regulation/coinbase-files-to-add-expiry-dates-to-stock-perps",
+   "summary": "The exchange would give 58 existing contracts a December 2036 expiration, including those with open positions. The filing does not lift the court’s stay.",
+   "published": 1798744685,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798744873,
+   "id": "3cdb9f4616b50117",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e972ac1241b8d8f6": {
+   "title": "US Gets Option to Buy Stake in Air Traffic AI Firm: Report",
+   "link": "https://thedefiant.io/frontier/ai/us-gets-option-to-buy-stake-in-air-traffic-ai-firm-report",
+   "summary": "Air Space Intelligence already has an FAA contract worth up to $876 million to modernize how the agency manages flight traffic.",
+   "published": 1798744452,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798744873,
+   "id": "e972ac1241b8d8f6",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e76dbd1b81daf842": {
+   "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments - The Block",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMzNiUUlQLXg2YkhFTEJ5U2FQV3VHOE1HWTBSNi14Mkc3NWxzbmJUQno5b2R5dWtXTjF0anc1cGNmUGZGeDZjTUtDX0wyZ1p3VmZ4RzNuZmVKWFBxblVPMzhoaXhveUFWeEs2SWozNFFVaU4yeGRXaGl6UnVUdFRkX0NlU3pJQnM1X0phSmxoSVR3Nm1URk54bW8yX1RGLWFZdVlFUlFZandPeG45cGxBRGp1YUVMVmVyeUtOejFVeWtpUDRESjBQMEduTWNNM0xPWVR6d21qYjVHbnN2amt6NTkzaFpQdw?oc=5",
+   "summary": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments The Block",
+   "published": 1798743698,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798744873,
+   "id": "e76dbd1b81daf842",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "aa11f99da8589459": {
+   "title": "Bitcoin Plunged 42% In 2026. Then Crypto Thieves Stole A Record $10 Billion, And AI Could Make Things Worse In 2027. - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tN3h6UjhPc3o5cmZjYW9WQ054X1ZwbXZ0WFpYNGVRUmZJendHTjlUUzdsM3FxS1RoOFhaN0lGMHEtb2RqVXlvLXV5UE82X0djUDFEUFdjS29jZkt2cWlNOXZuTXE5RUpPdzRnVUV1eGlPbjVyeXBjZGhn?oc=5",
+   "summary": "Bitcoin Plunged 42% In 2026. Then Crypto Thieves Stole A Record $10 Billion, And AI Could Make Things Worse In 2027. International Business Times",
+   "published": 1798742581,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798744873,
+   "id": "aa11f99da8589459",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "85049fdaf822b426": {
+   "title": "Ethereum Price Prediction: NSA Statement Could Help ETH Recapture $1.8K - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSk1yUnhHeVZZRHQzLWRFMFdKVFEyZzZVSXFWQl9yRE9KR3lFMDh6SkZWZ3RhLWNYMHZIb20zOVVLcERuTGxLeExfUUcxdWhuRXdZalNTWURVd1JNeGl4ZFMtSlotUmNjODJOR2xPTjhrR3p1UDhLZmtCZDhJdFE5VFc4blNsaUNOZGZINHJQM1FYQQ?oc=5",
+   "summary": "Ethereum Price Prediction: NSA Statement Could Help ETH Recapture $1.8K Yahoo! Finance Canada",
+   "published": 1798726157,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798744873,
+   "id": "85049fdaf822b426",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d8faa047468450c2": {
+   "title": "Justin Drake Urges Privacy Protocol Withdrawals, Warns $500 Million May Be at Risk: 11 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZWJEWVpaWEU3VkloalpIbnVNbERxM1RPRzZ6c2hPUWNGNWRsbU9fMUUzcTZxbzhmMEVoSjlGMzJqS1VkOEE3SU1hSm9aMG5UUmtueDE5ZHcyTERMZWM1OEc4dmhtV1FCWk56dXliS2MtcGJORW5TOEx1b0NMeUZad2laTC13bE9Kb0Uxb1FpTXlUa0oxRno5d2FZXzkyYTVubU92ZkxtcDJmSF9FTno5a2F2alh1eGM4MHpwek1ZYm5odzY3ejAwYWcxMDRLa0V6Mm0tZWJ4cHNCTjZRSWhPSmxyOWNWY3NGaGc?oc=5",
+   "summary": "Justin Drake Urges Privacy Protocol Withdrawals, Warns $500 Million May Be at Risk: 11 outlets compared NewsCord",
+   "published": 1798741220,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798744873,
+   "id": "d8faa047468450c2",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ea8cc68d9aa31f7": {
+   "title": "Binance Wins Full License to Operate in Bhutan’s Gelephu Mindfulness City - Coin Edition",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaWxIR3FoOVpySzljXy1kcWFMMWNxcE5NYVVueWxYTlh6ZS1pUWEzYTVBWHB2ZC1qWEJFN1hJbWtVNzhxcXlYQ1V6Yl9hN2RYSWhnbV9meV84YWthcnllY1pid0x6R1lsQUpacGVUcXpIMmQ4VXFvdWdaemEwZ2x3WFBiUTBRbDRnU3o5UzhJYW84TGdIeUI4NzhoTWdxSXhVLUNheDl5WGszWWFBWkw4R2p6WlE?oc=5",
+   "summary": "Binance Wins Full License to Operate in Bhutan’s Gelephu Mindfulness City Coin Edition",
+   "published": 1798744265,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798744873,
+   "id": "3ea8cc68d9aa31f7",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bdf2b964cc3dc7db": {
+   "title": "Crypto Litecoin LTC/BTC Chart 4 hour - Finviz",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnelFha1lBX01uRVhrcXBNQk5HeGhOX21rQmFCZzBWMjdza3JkZ2FYVkRlMlNKYmNnRmRheEROc3RzeTlkM0dsOTNCXzNRQ2RSUmVxOWRfSGo?oc=5",
+   "summary": "Crypto Litecoin LTC/BTC Chart 4 hour Finviz",
+   "published": 1798728901,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798744873,
+   "id": "bdf2b964cc3dc7db",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4c5f934558d30589": {
+   "title": "Latvia draws Polish crypto firms as MiCA licensing deadlock persists - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0p4emRidXU0bERQaURJVVQ2QWoyYmhNR280MU8zeVJBUERFM05kTnR0NThBeGJIbDlYNjY3Uk1nT29XSzVLRWxqSzV3R0s5RzJhVDFPc0VoMnZQZXNDUFV5dlp4cHNiUHJaWURxbGE1WHpvRGEzTDZtbHI5dmhPWWlTMTlEUFU?oc=5",
+   "summary": "Latvia draws Polish crypto firms as MiCA licensing deadlock persists Crypto News",
+   "published": 1798722427,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798744873,
+   "id": "4c5f934558d30589",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "a3d4ff4220dc4b8a": {
+   "title": "EXPLAINER: Is Cryptocurrency Legal In Nigeria? What The Latest Regulations Say - LEADERSHIP Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ0dmazJpVVlGNGNfSkxGVnc1a0dUYUFqRE14bGgwX3czZklaNWMxWjdxaTM4bVQ0TUlDa1NzMjBpMWVPeHZnbEpNZFJ5WGc4dlBXbzFWOEtGWmdtUWE2bFFoV3ZraU5Nb1QwdEFBb3NvRjFteDl1eDhNc1JXR3lpaWpXN2Q5QWs3OFoxUXlWT0lzLUlyYnY0ak1Lcm95V251?oc=5",
+   "summary": "EXPLAINER: Is Cryptocurrency Legal In Nigeria? What The Latest Regulations Say LEADERSHIP Newspapers",
+   "published": 1798735868,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798744873,
+   "id": "a3d4ff4220dc4b8a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "417e2d7160613179": {
+   "title": "Is Nvidia Still the Best AI Stock to Own? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc2xKSVM0alpqWTBXcDFBYlhzbGliV0daR2pyYlNaNnhfRmZjdHVNbk1zR0J0UTQzbkpDSk41ejlBQzYwd3dNeFpLMm43WE5SVkhGakJ6dGdMckdnZkw2UWIzVXhzcF9zdXBobjJLdmcwNUZHZFpSeVoyR2t1UmRuMFdZWEdaTldLcXRpdnVVd2ZoekUx?oc=5",
+   "summary": "Is Nvidia Still the Best AI Stock to Own? Yahoo Finance",
+   "published": 1798743302,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798744873,
+   "id": "417e2d7160613179",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9bc828f11099e8b4": {
+   "title": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQzV5RlhIWFJnMXdreFBKSzk3UDBDVTIzSlQ0Q2kzNkZQSUtza3J6T1BFNm44NjVjOU51SUhzSHd1ZlpiaDlPeGpPQU0yZmNqZFhwcUVXUEtpbHJFNERUZUp0UjhLb2ZFTmQtbjhnYnptZjdtbFVUdl9XVGtJSmhrUEZzWXQ4clh0bmpoaWt0d1NsdjFBZGRBeEs2dlM2WmxjRHE1UHdGNnlEeTF1THdRS2lMR19zM0R3ZTJMam9POGd1YzdMM1B1SndaTlh3TTcyYjgyWFphTVg4MDNhdU5wU3BjTE9hcUljQWc?oc=5",
+   "summary": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era The Globe and Mail",
+   "published": 1798738405,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798744873,
+   "id": "9bc828f11099e8b4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "d53a7aae0747e457": {
+   "title": "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaHNjbG9oSkFQTUJjUHBGMF85MmI5S1p5STBvQ1hlTF9LbE83LS1TQ3B0RDRkQVZzTzI3Mlp1dWxlbU1QY2htaGpQdTdxWi1RX1hHeWJoN044Nzk1ZWdLVTdXbktjNFdoNFZBd0NmcXNwSzl0N1RKMjlaeUl5N3VRZWE3eVNFVFhWeFdNMVBEWlZmN3h0SWdmWVgtZ3FKb1pDMk45VWliWEx5Y3lHMThDbnljeWJ0RVh4NnFfaENKY3p0YjhldGtoSXBoY1ptR0U5V1c0cnVVNUttUGJIcTFEcUlRQVF5VlBXSzNaejFiZmlrbTZIQjZVZy01S1RxUDQ?oc=5",
+   "summary": "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm TradingView",
+   "published": 1798705875,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798744873,
+   "id": "d53a7aae0747e457",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
   }
  }
 }
