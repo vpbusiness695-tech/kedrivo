@@ -111,8 +111,10 @@
    "direction": "short",
    "since": 1798747871,
    "until": 1798755071,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-long": {
    "coin": "DOGE",

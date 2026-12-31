@@ -61,10 +61,10 @@
    "weight": 1.0
   },
   "Google News: ethereum": {
-   "n": 15,
-   "avg_r": 0.537,
-   "target": 1.269,
-   "weight": 1.269
+   "n": 16,
+   "avg_r": 0.441,
+   "target": 1.221,
+   "weight": 1.221
   },
   "Google News: Fed rate": {
    "n": 2,
@@ -85,5 +85,5 @@
    "weight": 1.0
   }
  },
- "day": "2026-12-31"
+ "day": "2027-01-01"
 }

@@ -1,5 +1,5 @@
 {
- "next_id": 430,
+ "next_id": 433,
  "items": {
   "273": {
    "coin": "LINK",
@@ -17872,6 +17872,326 @@
    "closed_ts": 1798642265,
    "tracked": true,
    "trade_id": 420
+  },
+  "430": {
+   "coin": "AVAX",
+   "direction": "short",
+   "quality": 78,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 13.3,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, síla sentimentu 13",
+   "entry": 5.53,
+   "sl": 5.5973169689308255,
+   "tp1": 5.429024546603763,
+   "tp2": 5.395366062138351,
+   "tp": 5.395366062138351,
+   "sl_dist": 0.06731696893082492,
+   "qty": 513.9796198171277,
+   "notional": 2842.3072975887167,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment AVAX −0,57 (2 zpráv za 24 h)",
+    "trend: cena 5,530 $ pod 50h průměrem 5,634 $ (−1,85 %)",
+    "RSI 14: 43",
+    "ATR 14 h: 0,0449 $ (0,81 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
+   ],
+   "reason_short": "„Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni“; sentiment AVAX −0,57 (2 zpráv za 24 h); trend: cena 5,530 $ pod 50h průměrem 5,634 $; RSI 14: 43",
+   "news": [
+    {
+     "title": "Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlFHVjhwckRtVzVVQ1NNR1FsNmhRdTlFblFqQk10ZFFaaFluMjNMa1hTdlg5dnllQS1wUllUMExhNUpfbWJZTVRfMzhkajdWZ0tLSlZHM1ZmazZJOGNVR2tXRXpwa0ZEQ1oxaHdPb1JENmJwWFBtejlnWGlLbjZMU2c5TjM?oc=5",
+     "source": "Google News: litecoin",
+     "score": -0.874,
+     "count": 1
+    },
+    {
+     "title": "Ethereum’s Share of USDe Falls as Circulating Supply Grows - The Defiant",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3h1Z19CbVc5dXdtY0JlZFBvSHNDbG45S3o2QlpMRnN5MU1kWEotZFR0R20wcXpERW0yWlFKR3E0TEp4TFpIbE9JQ0p2WFA4WkNmTW5lRy1PMW03NVpUQ3ZDOG00YUV1WWdBbHNpRUJSOXdqVS00eGttN1ZKYVIwdHdTUXMzazJ4OVp4SFFJQjlLSVpk?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.459,
+     "count": 2
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,597 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,634 $.",
+   "ts": 1798758095,
+   "valid_until": 1798765295,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 5.6341756,
+   "rsi": 43.10977770191901,
+   "signal_type": "zpravy",
+   "atr": 0.04487797928721661,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 67,
+    "winrate": 37.3,
+    "winrate_low": 28.3,
+    "kelly": -0.3318,
+    "why": "pásmo vráceno do fáze A (ztrátové 1381× po sobě)",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.2",
+   "news_source": "Google News: litecoin",
+   "news_title": "Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.3 ATR – neshortovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2842.31
+   },
+   "id": "430",
+   "status": "novy",
+   "auto": false,
+   "messages": [
+    7852
+   ],
+   "checked_ts": 1798758095,
+   "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>78</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 13\n\nVstup: <b>5,530 $</b>\nStop-loss: <b>5,597 $</b> (1,5 × ATR)\nCíl 1: <b>5,429 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,395 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 67/50 obchodů)</b>\nPozice: 513,97962 AVAX ≈ 2 842,31 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlFHVjhwckRtVzVVQ1NNR1FsNmhRdTlFblFqQk10ZFFaaFluMjNMa1hTdlg5dnllQS1wUllUMExhNUpfbWJZTVRfMzhkajdWZ0tLSlZHM1ZmazZJOGNVR2tXRXpwa0ZEQ1oxaHdPb1JENmJwWFBtejlnWGlLbjZMU2c5TjM?oc=5\">Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni</a> (Google News: litecoin, −0,87)\n📰 <a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3h1Z19CbVc5dXdtY0JlZFBvSHNDbG45S3o2QlpMRnN5MU1kWEotZFR0R20wcXpERW0yWlFKR3E0TEp4TFpIbE9JQ0p2WFA4WkNmTW5lRy1PMW03NVpUQ3ZDOG00YUV1WWdBbHNpRUJSOXdqVS00eGttN1ZKYVIwdHdTUXMzazJ4OVp4SFFJQjlLSVpk?oc=5\">Ethereum’s Share of USDe Falls as Circulating Supply Grows - The Defiant</a> (Google News: ethereum, −0,46, 2× zdroje)\n• sentiment AVAX −0,57 (2 zpráv za 24 h)\n• trend: cena 5,530 $ pod 50h průměrem 5,634 $ (−1,85 %)\n• RSI 14: 43\n• ATR 14 h: 0,0449 $ (0,81 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,597 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,634 $.\n⏳ Platí do 02:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (AVAX short): 5×, úspěšnost 20 %, průměr −0,53R\n🥈 Druhý nejlepší: LTC short se skóre 71\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
+  },
+  "431": {
+   "coin": "LTC",
+   "direction": "short",
+   "quality": 71,
+   "components": {
+    "shoda zpráv a trendu": 30.0,
+    "síla sentimentu": 6.3,
+    "RSI": 10.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 30, RSI 10",
+   "entry": 39.98,
+   "sl": 40.45186885071826,
+   "tp1": 39.272196723922605,
+   "tp2": 39.03626229856347,
+   "tp": 39.03626229856347,
+   "sl_dist": 0.47186885071826323,
+   "qty": 73.0880498651053,
+   "notional": 2922.06023360691,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment LTC −0,54 (1 zpráv za 24 h)",
+    "trend: cena 39,98 $ pod 50h průměrem 40,66 $ (−1,67 %)",
+    "RSI 14: 38",
+    "ATR 14 h: 0,3146 $ (0,79 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
+   ],
+   "reason_short": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 39,98 $ pod 50h průměrem 40,66 $; RSI 14: 38",
+   "news": [
+    {
+     "title": "Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPajhUbm4xdnlodGJ6WG5rQ2JfYjZGUkYwZTV0RDVZU3NWdlVVUUhfWkNzLWZ4OW5GQk12XzdLYTdTVG5lYVE2UFpFckF0TVdEUmlwODZHZVJyaF81RFZCRnNfc3J1UzN1Y2VzbzRfVXNWNFFYbWNKLXNxZmdTbnQwc0JGSQ?oc=5",
+     "source": "Google News: avalanche",
+     "score": -0.537,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 40,45 $ nebo se hodinová svíčka uzavře nad 50h průměrem 40,66 $.",
+   "ts": 1798758095,
+   "valid_until": 1798765295,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 40.658704,
+   "rsi": 38.43756645841399,
+   "signal_type": "zpravy",
+   "atr": 0.3145792338121755,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 1.0,
+   "sizing": {
+    "factor": 1.0,
+    "phase": "A",
+    "bucket": "70–79",
+    "n": 67,
+    "winrate": 37.3,
+    "winrate_low": 28.3,
+    "kelly": -0.3318,
+    "why": "pásmo vráceno do fáze A (ztrátové 1381× po sobě)",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.2",
+   "news_source": "Google News: avalanche",
+   "news_title": "Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni",
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.3 ATR – neshortovat altcoin"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 1.0,
+    "notes": [],
+    "risk_after_pct": 2.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 2922.06
+   },
+   "id": "431",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798758095
+  },
+  "432": {
+   "coin": "ETH",
+   "direction": "short",
+   "quality": 67,
+   "components": {
+    "shoda zpráv a trendu": 26.2,
+    "síla sentimentu": 10.0,
+    "RSI": 6.0,
+    "zisk : riziko": 5.0,
+    "riziko trhu": 10.0,
+    "volatilita": 10.0
+   },
+   "why": "shoda zpráv a trendu 26, síla sentimentu 10",
+   "entry": 1605.67,
+   "sl": 1622.6564491267338,
+   "tp1": 1580.1903263098993,
+   "tp2": 1571.6971017465326,
+   "tp": 1571.6971017465326,
+   "sl_dist": 16.986449126733767,
+   "qty": 1.0028692487922721,
+   "notional": 1610.2770667082877,
+   "risk_usd": 19.3015,
+   "profit_tp1": 14.476125,
+   "profit_full": 33.777625,
+   "rr": 2.0,
+   "size_factor": 1.0,
+   "reasons": [
+    "sentiment ETH +0,10 (46 zpráv za 24 h)",
+    "trend: cena 1 606 $ pod 50h průměrem 1 619 $ (−0,85 %)",
+    "RSI 14: 51",
+    "ATR 14 h: 11,32 $ (0,71 %)",
+    "riziko trhu: 🟢 Nízké (24/100)"
+   ],
+   "reason_short": "„Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin c“; sentiment ETH +0,10 (46 zpráv za 24 h); trend: cena 1 606 $ pod 50h průměrem 1 619 $; RSI 14: 51",
+   "news": [
+    {
+     "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVZhYzhIdndnTkVpUmxQYU02X0x5WnVWbl82ZW1mRkM1REdVV1FNMHQ0YkZmdGsxTWJyZFhsY1VOYU5QMFJSemdtc0dNeTFSc1hOajYxQnRLVnIyMGY2X2h2dHZOTXJ2UVB2SUFXVjRMZnZFeng2V1Y2SHNqU0RJekxGSEpPdE1ZRklQbG1NYjc3QXJIT05lWHFHWkVHWTFzLVdsOEVnZ01jRjFFRUtUbGx5bWtGS0d2RHhR?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.947,
+     "count": 2
+    },
+    {
+     "title": "Ethereum to phase out legacy 0x00 validators, soon ban creation of new validators - WEEX",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONTBKVmxtR3RSUi04SVU5SVNhbUwxZGsyRWt5X0JkZWdZbjRQakVGMjhCTVZjVXlqOTFLckNRa0psOTFlUTdJODZUREd5SU03ZElieW16NlZfLVIydU9BOXQyS1VMZDg3OW42QnNtMTBzOElZeldwQjFhdTR0WEJ0QjdQcW1Edk5zZ3hhUmtPMF9CQmRwSjNBRFM1YlBoeExRWURKRmpTbzBtY3U0UzhhTXlGM1R5UUctc09VLTVoTVNJcWRtX2xPVWgzYlBVb0xhUzVMRw?oc=5",
+     "source": "Google News: ethereum",
+     "score": -0.905,
+     "count": 1
+    }
+   ],
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 1 623 $ nebo se hodinová svíčka uzavře nad 50h průměrem 1 619 $.",
+   "ts": 1798758095,
+   "valid_until": 1798765295,
+   "paper": true,
+   "trend_ok": true,
+   "sma50": 1619.4588,
+   "rsi": 51.20839382642377,
+   "signal_type": "zpravy",
+   "atr": 11.324299417822512,
+   "base_risk_usd": 38.603,
+   "normal_risk_usd": 38.603,
+   "market_factor": 1.0,
+   "quality_factor": 0.5,
+   "sizing": {
+    "factor": 0.5,
+    "phase": "A",
+    "bucket": "60–69",
+    "n": 26,
+    "winrate": 30.8,
+    "winrate_low": 18.3,
+    "kelly": null,
+    "why": "zatím neověřeno – 26/50 obchodů",
+    "signal_type": "zpravy",
+    "min_n": 50
+   },
+   "sizing_phase": "A",
+   "capped": false,
+   "config_version": "v6.2",
+   "news_source": "Google News: ethereum",
+   "news_title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.3 ATR – neshortovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "portfolio": {
+    "same_dir": [],
+    "factor": 0.5,
+    "notes": [],
+    "risk_after_pct": 1.0,
+    "risk_limit_pct": 4.0,
+    "notional_after": 1610.28
+   },
+   "id": "432",
+   "status": "novy",
+   "auto": false,
+   "messages": [],
+   "checked_ts": 1798758095
   }
  }
 }
