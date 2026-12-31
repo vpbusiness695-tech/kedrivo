@@ -1,104 +1,5 @@
 {
  "articles": {
-  "7b847f3c06148df7": {
-   "title": "CEX.IO Halts Withdrawals After Detecting Unusual Activity",
-   "link": "https://thedefiant.io/news/cefi/cex-io-halts-withdrawals-after-detecting-unusual-activity",
-   "summary": "The crypto exchange says deposits will remain pending until processing resumes. Its status page still lists account logins and trading as operational.",
-   "published": 1798572852,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798573273,
-   "id": "7b847f3c06148df7",
-   "score": -0.501,
-   "words": [
-    "halts",
-    "lists"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "117ded9b96694791": {
-   "title": "Bitcoin Price Prediction: Rally Hits Exhaustion Phase as BTC Rejects Move Above $50K - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLXIwMk9TWHJCaHFYVmdiRkRKUnFIUUJpQ2tWbWVwLWJfSk43SWZhN1JUMUpBdWw5R2Z4VjE4MFVwQ1MyZFdZSnRvUDFuQ3d6RG5YcmhnVFVlZGk0VVhGa1FacVVSRjVSNUdoUEwwMTRuUThSaElGV1h5bnQ1SENUNVZjQWdvc0U2MjJpbXBXUEVIV2liQ2xZVFo1cmlIbWF3R0xWU01XWDc3TzhXTXJFajU0OGhGcFE0dWdfanEtZFN3LXVJc0xKc0xtaGpYQQ?oc=5",
-   "summary": "Bitcoin Price Prediction: Rally Hits Exhaustion Phase as BTC Rejects Move Above $50K FXEmpire",
-   "published": 1798573223,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798573273,
-   "id": "117ded9b96694791",
-   "score": 0.149,
-   "words": [
-    "rally",
-    "rejects"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f6f0ed1f2339b480": {
-   "title": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU29WcTBGNE9mTHBPeVlITjlPY3oxMEh0UEVLR0xzMnI4SjB0ZkZKc3RDM0gzSzBGaGtyZW1BSFlJUU1NcFNvMTdhc2thbnhTWXBoWFBxYVM1OVVDOXAxNy1zME5rMUEyZC1qSzlwNkFuVnJtc0pnRW9nVnEwRWl5c1RxVlNwVVVoVnF1ZUZMUTVmaUNSaE0yc2dTc3VfckcyY2lhZGp2UkdkVldQc3gyeTgtcHkxbmUwWVlrWktEbGVrbDNsLXFR?oc=5",
-   "summary": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin 24/7 Wall St.",
-   "published": 1798572720,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798573273,
-   "id": "f6f0ed1f2339b480",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "67328b1a7221bf09": {
-   "title": "Ethereum has just 8 days before it pauses a key penalty - roundtable.io",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNWhWWXl3WkUyWkdlc1FkRVRhTkY3NTVmQXNLanhjcG5lRDZnakpxc1cwSnhRV0VVUlowSmhQLUVQVjlCa2w5WWswazFuTnNvN2pGRWhBaVBVNDFZS2p4VGJ1VlRBbkZFdFpjU05qNnBtRFQ1UEV5OFVDa0VqVUZqQ3lBa1cxSmR0M0E?oc=5",
-   "summary": "Ethereum has just 8 days before it pauses a key penalty roundtable.io",
-   "published": 1798572812,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798573273,
-   "id": "67328b1a7221bf09",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c31ff25a7fce9c0b": {
-   "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemxQVE1mdEUzUVVuMnFqQk1GdnN2dGNhOVpMNDVXdHlTdUxkY3gxcmpLQjhIRjNCTXJEdzNSTFRHbC0yd1htTlVZVW83YVVWWmVoQ0JuU1U3Smp6UXFiN0JqaFBjMHlGSUVCaW1ySHFzemQ0THM5ZnB2Y190aU1HRA?oc=5",
-   "summary": "Fed Minutes Will Offer Clues on Possible January Rate Hike Barron's",
-   "published": 1798572840,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798573273,
-   "id": "c31ff25a7fce9c0b",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "2f542e758e6c442f": {
    "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
    "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
@@ -135,43 +36,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "b71efe9fd6104227": {
-   "title": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTVRcF80TkNMVEdSamdUUmNOS1Q0WF9HRlotSFU1UlV3SG1BaDlMc1RHZ01mYmFzVFQxa3BEOURrdmVuVGpqSzdLeE9YcXZGQjhxUVJaZjRIdHZSd0ZvRFhLNTJ5YmJjMEQxTnpCSEtTSTNZX1poWF9VT0N3RllIZXFUaDBsM2ZfSG9USDd0SEZnU3o1SERReW40MzFaLWNYVC1Dc243UkJkdFJNMG5uR3pR?oc=5",
-   "summary": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals? The Motley Fool",
-   "published": 1798573142,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798573640,
-   "id": "b71efe9fd6104227",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "41ad23d88840f2f0": {
-   "title": "US stocks slide as AI regulation fears, Google Gemini code breach and Fed rate hike bets weigh on tech... - Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM1lidWxxcXFlTzJZcjVqR1NVZkdrQXhyUlk1dWhrT1N3elB4SDBhbWtfdFptTnBheXNYaWVlNHVuNHpGd2t3dWtUNk9HVWl0Wl9TLWozaHB2UXhOb1dVWTJ1VUIyTHlWYnNVNkdHbFZmMXhPWkNuNUZkQnBJUXhqZFNpY1JsemxSMUxnclB1RTBWLWJXc0ZyTS1WaG9odkhBQ1B0S05EOVQ3RVliR3RtRXJYbTFXUTJQYWJ6ek5lRVM3bFFQTEJ2NG5Ma2NwcTBaLXFyY0pDSmo0ZXQ5UHlpSmU3cnJjVFk5eVBIb25RdmVMdU11QXpHMdIB_gFBVV95cUxPZ1JpT0wxWU5zaHB1S1BKOWxpLTZ4S3UydXU0bWVzdHVNMFR0ajJORlBJaVNCWjRyV1N2NVdWWDZqaFZ2WnpTd1hTbjFOaE92WkluSXMtYW5VbkppMUVaTVZNTWxSLWZYRThxeXNBTDZaZlJZM3pEZkZhTUtjSC11Sy0xUU1sd1FNYjExVl9hRTZ6SDV5RFpEeFczVHVoOG1jdDVxVjBqQUE0VjVFREVIUGktaDA2bVYwNFFjSEl0aWUydEtyc3hGUGdIN1ZCRVZhdk5JYU5xV2JtS0k2a0o2bWxVOXNiZUJISzZOVFFJR1pkZXdHZ2FVRkxxdkxidw?oc=5",
-   "summary": "US stocks slide as AI regulation fears, Google Gemini code breach and Fed rate hike bets weigh on tech... Moneycontrol.com",
-   "published": 1798572981,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798573640,
-   "id": "41ad23d88840f2f0",
-   "score": -0.988,
-   "words": [
-    "breach",
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "ec376308a9ba23df": {
@@ -236,25 +100,6 @@
    "kind": "krypto",
    "first_seen": 1798574502,
    "id": "9421f2fde57c59c1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "54511236a4d14ad7": {
-   "title": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVDlJdlZwRVM0enRoSWcwTkMwVGptbnhreFlXQkhOZ09LajZ2VmtibG01cWhrc3A3VFVvU2RZWUd4TzEwMlJjRmZDTGlOTXotVWN1eHZrNlNDdXdJU0pQYWRUSGtVRU5rVTZqMDRSOGtfUWlhcmxDaE90dUhGZFBKOUNhakxzSWc0blNVc3hLaWlwaXFjc21NZWo0VQ?oc=5",
-   "summary": "Saylor’s Strategy Spent 10 Times More Buying Back Preferred Stock Than Buying Bitcoin Yahoo Finance",
-   "published": 1798572761,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798574502,
-   "id": "54511236a4d14ad7",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -513,23 +358,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "335194cc0ff499a0": {
-   "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbENyMGZya3p3WTBwcDVlVUdDejNIZnB0UFBOcThsWnhMakZnbFh5QXo5aDhacE9tLTg5RXVVR2NNemhNcE05N2thZ2ZqV2JjX01lS1FGRldKLVRmbmVJbi1RTl91VUhWWkFSUEp2QTBsQXM2WFNBVHhnclJMOThIZ1RyMi1LaVVfcHlTRUVNT1pCUENUM2xBWk5pR2dJdkk?oc=5",
-   "summary": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout Yahoo Finance",
-   "published": 1798573137,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798575072,
-   "id": "335194cc0ff499a0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "cf57db080114ea36": {
    "title": "Gold falls 1.4% as US-Cuba tensions, rising Treasury yields and Fed rate hike bets weigh - Moneycontrol.com",
@@ -980,25 +808,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "db74f58406d4cfa3": {
-   "title": "When Will Bitcoin Price Hit $100,000 Again? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVJGWVl3RDVEbUVxemF1WnVZdnE3bnJweXZUaDhkTEpEWEhET1hyWnFmbmJGVmE1d081cFR6ak9hc0hxYzNEMU10Q3ZKSFZDU0pkWUhHcGJSOWRBYU9tSDgwakd0VjVsVjhSWjNBcGNRd25kYi10bzlIMllBYktjdnRJcXhEQVHSAYwBQVVfeXFMTldpOGJWNThJZlJscmQ4SzlWMl9PdXdQVEsyVFVOeHl2TDRia0VWbmpPLUV1TWJDdXJrQjdCWG5XaEtuV29MZElZdC1FdGFCRlF6aVo4cHEzUk9PTDVmSkcxUHI1RUgzd1BYVVkyYnhtTW9XUEprTUJRc3dYaUdYeGlKMDJ0c0hCMUJHaEU?oc=5",
-   "summary": "When Will Bitcoin Price Hit $100,000 Again? Coinpedia",
-   "published": 1798573216,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798577485,
-   "id": "db74f58406d4cfa3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "188e6187e6dfec2e": {
    "title": "How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean",
@@ -9569,23 +9378,6 @@
    "kind": "krypto",
    "first_seen": 1798617702,
    "id": "dd3276f03ea58a66",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bb2ebd0b81a7d689": {
-   "title": "First Since the 2022 Bear Market: What Does Glassnode Say About a Bottom? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWhIYVA1a0g4SGRtWkJ2ajZoa1FpWG9ZQzA1dk1KTnUzWW4tUE5vdnR0SE4wQWhIQXhtdGFSTDEyTmhkMXlqNlRVMXF1X0lIZFhQUWpDYzRBNXRFOXMyZDNCS1dSeVY1RG4zR29YZ3pWQ2pXWEZGaWRUdHlZUjFldUd2bFBCd0ZkdDRIcWQ2LThmTDZ2OFcwMDZtYlRWMjJOUHBjQkR4SnpVX09IaWJr?oc=5",
-   "summary": "First Since the 2022 Bear Market: What Does Glassnode Say About a Bottom? Koin Bülteni",
-   "published": 1798573237,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798617702,
-   "id": "bb2ebd0b81a7d689",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -37265,7 +37057,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "fd2d6a4b1d408390": {
    "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -39518,7 +39310,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "45e56fed0529426e": {
    "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick. - Yahoo Finance",
@@ -42460,7 +42252,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e7985c0eb13b721a": {
    "title": "XRP News: Is 14,185 TPS Live? Test, Price, ETF Flow in Brief - CoinGabbar",
@@ -42549,7 +42341,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 12
+   "cluster_size": 1
   },
   "93ed35ea55103ab8": {
    "title": "Where are Bitcoin, Ethereum and Ripple heading? - FXStreet",
@@ -43111,7 +42903,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6a2681de2a97de17": {
    "title": "Zcash News: One Big Grant Fails, ZEC Crosses a Key Level - CoinGabbar",
@@ -43588,7 +43380,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "33bc26efe2be11a3": {
    "title": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -46079,7 +45871,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "e22c217dfb86aa13": {
    "title": "Morgan Stanley sees 3 rate hikes in 4 months – Citi expects Fed’s push-pull with tight financial conditions to persist in 2027 - MSN",
@@ -48178,7 +47970,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d2591fa01a11bbe3": {
    "title": "Binance Founder CZ's New Year's Joke! \"I Won't Buy Any More Crypto for the Rest of the Year\" - Bitcoin Sistemi",
@@ -48719,7 +48511,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "394e3d767b354474": {
    "title": "Convert 10000 USD (United States Dollar) to BNB (Binance Coin) - Bybit",
@@ -50481,7 +50273,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "38fbc64e4f4f9275": {
    "title": "Ethereum Researcher Urges Users to Exit Privacy Pools as $500M At Risk - CryptoRank",
@@ -51237,7 +51029,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d85a37de8b80fd43": {
    "title": "Ethereum's share of RWA transfer volume fell from about 80% in January to 14% in November - PrimeXBT",
@@ -53878,7 +53670,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 3
   },
   "11b1f19d2349d7f2": {
    "title": "Polkadot (DOT) Faces Crucial Vote Involving Over 2 Million DOT Today - Kriptofoni",
@@ -54614,6 +54406,155 @@
    "id": "bc5cf3fb3512eff0",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d61d06b9d7a7932b": {
+   "title": "Lido releases alpha of pqkeygen for post-quantum Ethereum validator keys - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43bWhwQ2c2VWUwZHZ2Y3ItX3FGQTN5WGZTNnN5bFEyQkFxWnJESE1VdE9PN01WeEhUNUNjMlpGc3NjaU9RbWhuUEs3T2tIeklxc3puc0lfdUIwUQ?oc=5",
+   "summary": "Lido releases alpha of pqkeygen for post-quantum Ethereum validator keys Cryptonews.net",
+   "published": 1798745952,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798746060,
+   "id": "d61d06b9d7a7932b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "1cf7c126121cc16a": {
+   "title": "312,232 ETH At Risk As Ethereum Prepares Major Validator Changes - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQS1pN1BDY0w4cGFiVnMxeGJ4N1RURWdVWTJDeGtVYThRakN4SjN6OEJnbTA5N3VJODhhdGZRTTFPdHQ4R0ZSRFJHMHlyY3VUT2xuZTFmbVBMaFNhYTFnTkFjTHhKN200akd3cXl5TTMtbXpPUHUya2RiczZMVVJKNnFWY3dLVEZrX3pyUmNsWXZGYzVmUnphM0tmRQ?oc=5",
+   "summary": "312,232 ETH At Risk As Ethereum Prepares Major Validator Changes Cointribune",
+   "published": 1798743900,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798746060,
+   "id": "1cf7c126121cc16a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "62b7e51fdadb8bb8": {
+   "title": "Coinbase Says Solana Deposit Bug Did Not Affect Customer Funds - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWV0bWxjNHJkYTZUdk5IVlpfV3h0cFRNOUR2Q1REWTdVZ0o0bFVPNVl5YXdMU3l4eXd6MG9kX2NJOTE2b3hMdEZVX2FMNzNBSWJQWlR3RmkxcGQzNlNVTzZ0LWZCRUFxLU01T3haUUx2OVgwQWMxd0l5Wm1rNDJ1N3VDZU0wd29VSEZBZEhocE1UYXpMZHBhamptSW9sZkNqSFp3M1NDdkszdk1qdVV3ck9pbU1jXzVkbE54NDE2cUtyQQ?oc=5",
+   "summary": "Coinbase Says Solana Deposit Bug Did Not Affect Customer Funds WEEX",
+   "published": 1798745117,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798746060,
+   "id": "62b7e51fdadb8bb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0847c872012c2dd7": {
+   "title": "Vitalik proposes decentralized governance using private information - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2tmeXdPMzdJb3lHOVFVcGN5Rko0SnZ5LTdRcERNYXgzSER2RDN4bGhuU214bWRwS3Fqc1AwbHktVXlwdWNaTDktazNDVFZHeWZtUWl2c0Z4dThwak85cGs0SmhVRHpNNGFlN2d1OEJnd0FvdHhjU2t4QjVvdzlhUzNPckxEc0FPa3c0clVXLS1VcExkZ3A2c28yRWpFaWtYVFp6Q3NFM0FGOVhLbVJSWW13NGNlWVNFLUpEcDg4Uk41bzg?oc=5",
+   "summary": "Vitalik proposes decentralized governance using private information WEEX",
+   "published": 1798745117,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798746060,
+   "id": "0847c872012c2dd7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5ac1ed1612bf2ce2": {
+   "title": "Just In: XRP Ledger Set to Activate Payment, AMM and Escrow Fixes Today - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR0xIdjFSbkNxQTQxSlcxNkR5ejZqeUVLdE1QU3lXaDhIazJBOTZ4NHVrR2VqUkxkWmV4eXIxTUNqRTVJWjNTRDZWd1NmVmNNS3NwNkxnaTZZZjBLZUdqeHhvOWNrcmtJc2FmZWVMdHRGbTM0eFZKc3V5d1N4RWRLancxRld3aVQycUtN?oc=5",
+   "summary": "Just In: XRP Ledger Set to Activate Payment, AMM and Escrow Fixes Today CoinGape",
+   "published": 1798739781,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798746060,
+   "id": "5ac1ed1612bf2ce2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "59d9f04ff5953002": {
+   "title": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers (NVDA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUhybWRFaUlEMlhBcWg3ZDNiVV9fclFjSzB3WHQxa3RqRmtBd2RsNVVpWThXV0pncmNTTGM5X1dNRWRVVlY4UzdFcGhFVGw2UDhTei1VLW1Ec1gyVzA1NXRFNlhJeFRZYWpCX1ZmcG8zeFQ0ZDQ3QVJFU3J4UUFMSHZHTmk0U2w5TEdiR3Vza3hsdjFEVmpZSTlub1NtMnpaT3BuVVVwWjVVVW8?oc=5",
+   "summary": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers (NVDA) Seeking Alpha",
+   "published": 1798745827,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798746060,
+   "id": "59d9f04ff5953002",
+   "score": 0.635,
+   "words": [
+    "approval"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b480296af1e498c": {
+   "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WJLA",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQal9QZDEzOU1fM0hPd3pEOTdSZ29ac1FYcHZocGt3dzlTSnluLWxpdkpWakZ3V1U2dHZ6emp3MUJWZlotMWxld3lKakJ2MG1UV1RWZEt5RXlDRVRiRkFCdzIxb3FvWjdHZS1mNG1xaGdzdFF1X0hrUDFJRU5YU01VM2NCcmhtdmNQU0MwbnVTWDB4NE1wM1FtaTl6enhDVmdIY1R3eThoeElCemJTYm5CNDZJcXBRNHc?oc=5",
+   "summary": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation WJLA",
+   "published": 1798683473,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798746060,
+   "id": "0b480296af1e498c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 12
+  },
+  "1f1f57a0ea5a1f34": {
+   "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjE3bXJ5R1hudE5sRll3cGMxNjBMOXRKZnJjWXM4anIwVzV4QWhua1oyRGZfVkQ1eGszcTVjUW1kcGFEZUloRU8teTRudWRkaHJMaFZEc2ZOejh3NVE0ai1YN1pnenJ3QldvZGVIOHIxX0JsS1c0ZDVXWWg1S1FyYnhTNXlFT0tGa2M2cjdKSDFyUnFpcGZ1cFF0WFJaSnpGUlFXZmpxWUhlZ1lJUTRWb3JIUmU2NEtpdVhSTHFB?oc=5",
+   "summary": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan Kitco",
+   "published": 1798737057,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798746060,
+   "id": "1f1f57a0ea5a1f34",
+   "score": 0.891,
+   "words": [
+    "inflation cools",
+    "rise"
+   ],
    "coins": [],
    "macro": true,
    "crypto": false,
