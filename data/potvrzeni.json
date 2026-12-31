@@ -6,7 +6,12 @@
    "since": 1798746060,
    "until": 1798753260,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     143
+    ]
+   ]
   },
   "BTC-short": {
    "coin": "BTC",
@@ -116,13 +121,15 @@
    "direction": "short",
    "since": 1798737060,
    "until": 1798744260,
-   "status": null,
+   "status": false,
    "trades": [
     [
      "papir",
      141
     ]
-   ]
+   ],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-long": {
    "coin": "DOGE",

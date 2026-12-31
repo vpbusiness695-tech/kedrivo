@@ -16,15 +16,15 @@
    "risk_usd": 18.33,
    "notional": 1189.22,
    "entry_ts": 1798737060,
-   "checked": 1798746667,
+   "checked": 1798747301,
    "reason": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 40,04 $ pod 50h průměrem 40,59 $; RSI 14: 30",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.36,
-   "last_price": 40.0,
+   "unrealized": 5.4,
+   "last_price": 39.83,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -51,8 +51,8 @@
      "why": "BTC za 4 h -4.7 ATR"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 36.66
@@ -72,15 +72,15 @@
    "risk_usd": 18.33,
    "notional": 1175.19,
    "entry_ts": 1798740668,
-   "checked": 1798746667,
+   "checked": 1798747301,
    "reason": "„Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni“; sentiment AVAX −0,57 (3 zpráv za 24 h); trend: cena 5,510 $ pod 50h průměrem 5,637 $; RSI 14: 33",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 0.24,
-   "last_price": 5.505,
+   "unrealized": -0.4,
+   "last_price": 5.508,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -112,6 +112,62 @@
     }
    },
    "base_risk_usd": 18.33
+  },
+  {
+   "id": 143,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1589.94,
+   "sl": 1607.984163299068,
+   "sl_initial": 1607.984163299068,
+   "tp1": 1562.873755051398,
+   "tp2": 1553.851673401864,
+   "tp": 1553.851673401864,
+   "qty": 0.4518232476622276,
+   "qty_open": 0.4518232476622276,
+   "risk_usd": 9.16,
+   "notional": 718.37,
+   "entry_ts": 1798747301,
+   "checked": 1798747301,
+   "reason": "„Ethereum to phase out legacy 0x00 validators, soon ban creation of new validators - WEEX“; sentiment ETH +0,11 (47 zpráv za 24 h); trend: cena 1 590 $ pod 50h průměrem 1 616 $; RSI 14: 34",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -0.5,
+   "last_price": 1589.94,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum to phase out legacy 0x00 validators, soon ban creation of new validators - WEEX",
+   "fees": 0.359186,
+   "slippage": 0.143674,
+   "funding": 0.0,
+   "funding_ts": 1798747301,
+   "trailing": false,
+   "atr": 12.029442199378712,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 9.16
   }
  ],
  "closed": [
@@ -11501,9 +11557,13 @@
   [
    1798743072,
    1833.44
+  ],
+  [
+   1798747301,
+   1837.34
   ]
  ],
- "next_id": 143,
+ "next_id": 144,
  "streak_reset": 1798648869,
  "pause_until": 1798735269,
  "equity_last": [
