@@ -1,24 +1,5 @@
 {
  "articles": {
-  "1808aa35e3398f93": {
-   "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
-   "summary": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates CBS News",
-   "published": 1798572554,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798572688,
-   "id": "1808aa35e3398f93",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "7b847f3c06148df7": {
    "title": "CEX.IO Halts Withdrawals After Detecting Unusual Activity",
    "link": "https://thedefiant.io/news/cefi/cex-io-halts-withdrawals-after-detecting-unusual-activity",
@@ -98,59 +79,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "382e438f4ec8bd5c": {
-   "title": "Finance panel seeks crypto taxonomy, warns against sweeping regulation - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR2RpaTk1Q1NXeVV0cFEybE9EaTlNMThUMnlsdlBSbjlFb1BqQXVDckVfa2FwcURaVmhEWXAyeXVNWTlHN3Utems4dUpWRE9BUDhYUXVzYjM1VXQ0M0dnRFBkZzlHUmctT1VjVWF1RW4tQzQ1cGRvVHd4MUltUy1JSjIxWmtnU3lqcC16Wm55M3dhUGdMaVBaMEdNUy1NbkVQUDJNZGw2TmI0dEU1RHNmS2xHWXpRYU1wa3NibDZMYTc2NGJxVEVUTTZ0YmpmSWJHUGNfSWM4ZHdWa0U10gHiAUFVX3lxTE5vQ2RIWEVFQWRfNTBZWXdjNFU1Q0F4S1VDNVVPUERhSWdqYXp0dHBkUTNfZmtMaVBoSXdnZXFobmlLcFdjM3E3UU42MmJpcUdHRUNyd1BIeUpyWlpra2RneGplUWtJYnZLLXFtNmNuUnhVZmNhYTN2dlJOVUdBTHJEZk51S1ZhSENNU09vc2RzR2EwSTBBVGlna0Y4aDNZLXlNaG0wVE5tVkp4cUJHdXE0QXFXMWRaZGdwVjZadkp6VUdVV2pJbWFvOEUzX0lqQ0U0ZWNXT3l0aVlPNGZUU0tPdkE?oc=5",
-   "summary": "Finance panel seeks crypto taxonomy, warns against sweeping regulation The Economic Times",
-   "published": 1798572414,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798573273,
-   "id": "382e438f4ec8bd5c",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "01e2434550d0a481": {
-   "title": "India shuts door on crypto framework as finance ministry and lawmakers align - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kRmpSOERQQTI2RDF5QTZmQnpVanB6OFJlWUNzS3BEbVN4b0pEUnBzUk1mb3JjZVdKTW5IWmtZRVpVb1ZadXRXWlRyc2JmRDJpbWlUcW13ZkVXVXI5R3QxREoySmFWdDdxeUVJam1BalU0SG5LTUE?oc=5",
-   "summary": "India shuts door on crypto framework as finance ministry and lawmakers align Cryptopolitan",
-   "published": 1798572645,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798573273,
-   "id": "01e2434550d0a481",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "147a9b431ac9848e": {
-   "title": "Crypto platforms must obtain permanent ID to report transactions to I-T Department - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ0p1ZE1BVmlBUEh3Zk5MaVJUYkIzZ0F0Ql9Pb0UzemktSzBGeUZleUN3M0U5UExVVFNsT1JpbjVVdlFaZXJ1VWVDQVBSWXBuTVFhNTVXTWlhOTZ1YlJQamRycUF1M19PWVVPQlp1bV9XMFRtZW51M0dtd3V1TVVkRVZYNXZlVW9ES0d4MGQ3SDZPMDE4OGJKekdIQTFwV2lVRlBtazJ5eU5IZW0yVGpMTzlzMDJzRW56SWVpYU1CMmwzVVZkYnVVUEhLMnRVdTAzYzNiZnJaMmMwUXZ2ejY2WUpTbWd4NS1EcGlPZGxB0gHzAUFVX3lxTE5YdmlQRlJkZlVKRkJxQjdaOENIOVRXblFrTHUxaXVkVnozMVFxV1dhNGRwaFg1eWppa1c4Z2MxTExMczZobkFteTM4d2dyRXJCbVNiVjJfQTBEczE2dGhhbFdBRmRRTFN2ZmNyR1UycVVCRVdZVGdYa3Btb0NWWHhIb2szNndfc3BpY1ZoYThDeGVCV0ZaVGF0NjFuWVZhRlVLd040SEd0WTNuVy1LdnRaV2ItOElZaFphQ3dGblJxMUJFRTR2ZF9keGZobjI4TGhHUVc3dHBWQ2Q5dzZhTjQ2enBOLTFPVVVib3lRY1hpYjVhZw?oc=5",
-   "summary": "Crypto platforms must obtain permanent ID to report transactions to I-T Department The Economic Times",
-   "published": 1798572583,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798573273,
-   "id": "147a9b431ac9848e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c31ff25a7fce9c0b": {
    "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
@@ -1331,26 +1259,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "5e6683dff2ffcc8f": {
-   "title": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXA1X1N4cTFHT2huemMzczlhOUdVdkdvaWhPUm5vNGxqeWNKeHFqUGx4NW9ZSXBXWW5OYS1DS2VhRGpPY2hCb1lIQ3V1SW51ZG5TVFkzM2w2TFJ0WUxqSzNJNS1ZQTZ6eFBaNm5JVlhVMlpBVHFxMlFjYy1xZTRISjNZRnhUdUhIaTdObWpTVjhQUQ?oc=5",
-   "summary": "Could 5 Ethereum or 10,000 XRP Eventually Become a Six-Figure Holding? Yahoo Finance",
-   "published": 1798572090,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798578679,
-   "id": "5e6683dff2ffcc8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "3793f83d6ce81da2": {
    "title": "Initia Shuts Down L1 Network, Will Open Ethereum Asset Claims in January 2027 - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXSHdrQ2hQMzhiVEV4eXROSWp3VXg5T2I4cGtuOXROX3lJdEV6QXNEaU9LeXNpR1dqd19jYk5XUWtPTHozWG9lcXBxMEtmY2Mtb1NFR0V4V0RrTUhyY0NzTm1YSEh1akR6anpOc0R3Qm9QZEZSaVE?oc=5",
@@ -1425,27 +1333,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "64a81fb0b79b7270": {
-   "title": "Solana activated its Alpenglow upgrade and expa... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmJRVTZVYTdfS0lyb1I4TVJ2NzlHOTQyVjZZUllMTlVSako5VEVFMHdsRldNY3RKdnpDNHFiREloUlg3bGR0UkNOMmhXaFFyZFVyNjRSRDZWNnB0QzhwcGIxdkdPUzdhdzNraXF0c3dBZmNRTjR3eHBmcVlkbFo2WlMxVmFuUGw0cnkzNg?oc=5",
-   "summary": "Solana activated its Alpenglow upgrade and expa... Pluang",
-   "published": 1798572252,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798578679,
-   "id": "64a81fb0b79b7270",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -10765,27 +10652,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "a13721d87a5e867e": {
-   "title": "Another Cryptocurrency Exchange Hacked, Platform Access Suspended - Bitcoin Sistemi",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbElMQk9PZU1qTHE1QmV1YTZ1WXhvVHR3RWx5X2JHWGVETUN5bXp5aTIwMjJORTdlb0Q3TlIwaWtxc1NDOWdIcjE3TkZiNzhXRlhkbDZQMUZPR3BFY0gtMXhoM0otb3BOY2I2bHlWWmJ3cERoOGhsbTBwN090TlJpNjBmRDl6OUszZ2pBQVhDdl9wZGt0bDlGMjB5OA?oc=5",
-   "summary": "Another Cryptocurrency Exchange Hacked, Platform Access Suspended Bitcoin Sistemi",
-   "published": 1798572136,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798621298,
-   "id": "a13721d87a5e867e",
-   "score": -0.954,
-   "words": [
-    "hacked"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "eb57efd010e5afe2": {
@@ -26339,7 +26205,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "fd523b665faae63c": {
    "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? - Nasdaq",
@@ -26356,7 +26222,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "feab82b8df2006e7": {
    "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - TradingView",
@@ -27669,7 +27535,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "53e204a9603344ea": {
    "title": "Fed Minutes Turn Hawkish: Most Officials Favor Further Rate Hikes, Some Back a Single Move of More Than 25 Basis Points - BigGo Finance",
@@ -36899,7 +36765,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "0e6822b87f093b6d": {
    "title": "LINK Posts a +7.02% Move With Turnover at 0.80x Median in CMC Data - CoinMarketCap",
@@ -37260,7 +37126,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3ff20960ec2e7cdb": {
    "title": "11:11 | Fed rate hike signals, US copper tariffs, delimitation commission and more - LinkedIn",
@@ -43313,7 +43179,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "a810ede0246a08bc": {
    "title": "Here's what could steer the Fed away from more rate hikes in 2027 - Yahoo Finance",
@@ -46249,7 +46115,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "bb414fab9435af8c": {
    "title": "Americans are stuck paying higher interest rates — but is debt paralysis costing you money? - Yahoo Finance",
@@ -46828,7 +46694,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "0572b504bfe43738": {
    "title": "Gold Seen Rebounding to $4,000 in 2027 as Fed Rate Path and Weaker Dollar Shift Into Focus - BigGo Finance",
@@ -47249,7 +47115,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "31d49469664da3af": {
    "title": "Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump - Yahoo Finance",
@@ -49340,7 +49206,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "47e1df01bad656f5": {
    "title": "Prediction Markets See Two Fed Rate Hikes Next Year as Most Likely Outcome, at 31% - bloomingbit",
@@ -51550,7 +51416,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "6b20c8fe5a962419": {
    "title": "Dogecoin price on 31 Dec at 12:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -52694,7 +52560,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a09e52d2fd931214": {
    "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
@@ -53868,7 +53734,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "591c67c87e2ce881": {
    "title": "Pump.fun Figures Show 6.6-Fold Rise in Average Daily Perps Volume",
@@ -53978,7 +53844,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "fd7af12f88a372af": {
    "title": "x402 Price Today | Live X402 to USD Price, Chart & Market Data - Binance",
@@ -53995,7 +53861,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "ddfcea99cb945d10": {
    "title": "Arm Holdings PLC - ADR (Derivatives) Price (ARM/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -54012,7 +53878,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "11b1f19d2349d7f2": {
    "title": "Polkadot (DOT) Faces Crucial Vote Involving Over 2 Million DOT Today - Kriptofoni",
@@ -54350,7 +54216,7 @@
    "macro": true,
    "crypto": false,
    "big": true,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "816fbdbd6c28001e": {
    "title": "Datadog Breach Exposed Partner Data, Report Says",
@@ -54608,6 +54474,151 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "e7b0ade7fd58e363": {
+   "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+   "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+   "summary": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
+   "published": 1798745462,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798745486,
+   "id": "e7b0ade7fd58e363",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c343ec729b207a3": {
+   "title": "Ethereum Hasn’t Decided Izar Plan for 0x00 Validators",
+   "link": "https://thedefiant.io/news/blockchains/ethereum-hasn-t-decided-izar-plan-for-0x00-validators",
+   "summary": "A draft of the upgrade would leave ETH locked for validators still using legacy withdrawal credentials. Stakers who still have their withdrawal keys can update now.",
+   "published": 1798745312,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798745486,
+   "id": "5c343ec729b207a3",
+   "score": 0.197,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b68b44ed08bd2142": {
+   "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+   "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+   "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+   "published": 1798744860,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798745486,
+   "id": "b68b44ed08bd2142",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5dc2366aeaf99906": {
+   "title": "Ethereum Hasn’t Decided Izar Plan for 0x00 Validators - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazBmcHRuMV8xcjhyNmVxMlRKa3ZKNmFKYWdmQV9pZW1RODNETTQzaDRqSkt2cG9aTURFMmZCd3hPRlZiZ3NTZzRja2dLeFppMk1VZm9Zbkg2VlRsbFZvZkppbFljN3FvRUVLWllSanF5N3lrWlllMXJOUzh2X1FKUTZjdjhXS2JzWEU5WXVoNUc4OTJuUDV3?oc=5",
+   "summary": "Ethereum Hasn’t Decided Izar Plan for 0x00 Validators The Defiant",
+   "published": 1798745326,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798745486,
+   "id": "5dc2366aeaf99906",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "48ab4c9c4b7caf35": {
+   "title": "NVIDIA & D-Wave: 2 Explosive Tech Stocks to Buy in 2027 - Zacks Investment Research",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRDR2Zy1fUGIzM2k1ZTV3RllLdDRWTUNLUldFSnRhVTRvRFJId1ZPOTRwaTlabTlQd2FTYlRnSUtzUlgxVzRDWWZRUk1SVVBuNmMwZGJYNjZ4blRabnAwSEp4TnBFOUxpVFpOUFBFNHdnSGtReENadWxvQmxUZkRxWnZqeFJBYmlMVUNVaVd0blpxNklnZk9OSQ?oc=5",
+   "summary": "NVIDIA & D-Wave: 2 Explosive Tech Stocks to Buy in 2027 Zacks Investment Research",
+   "published": 1798745437,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798745486,
+   "id": "48ab4c9c4b7caf35",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f5bfcc3cfa6513e2": {
+   "title": "Fed signals interest rate hikes - Nonstop Local News Montana",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTWpXVU1mVlJyUnBfMk9jbmxiQ1I2TXIwcmQzSWRwbHBFQTlLN19kRDBEbm5UV0J5TUVFQ3d1QjFIXzhycGhabFpqNU5NdnBEcFY3X21zZEZaQnd5M2hoNWRjbmhpRUxCLW9HRHpkTDIzbF9Oei1QNzBSSS1GenN4dTZhR1o1cXFTUnJoQk1oN0RQQnkyeEFDQVdNblljSkNxN0JGYzNjQnVXUlJjb0NoeHg0akRVbklRd3ZoSg?oc=5",
+   "summary": "Fed signals interest rate hikes Nonstop Local News Montana",
+   "published": 1798742280,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798745486,
+   "id": "f5bfcc3cfa6513e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ccd4e0997a0648be": {
+   "title": "Fed rate hike fears drag gold towards worst annual loss since 2013 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQjlQc1ZzcXdrczlXaVpiWUpMZWhicXlISE5HNHdOdVFxMFIwZzNSQmFwR21uNWh5ZVFpdGtIeFJNOEJMSUhHQ0cwWS1LbE9yZGU1cERGTWJXMktZdnZ2cTRIa3VZcWowdWlMLU9LNXJqQmJfSHlIemw2V2hqdnZsZ1NtU2VRUHA1eGpRLWR2X0M1SVlwbVRESkZCalRzbzFZRURpVDlfMzlHOTExOHdRRVY1RTBHZzQzTW1TNUlQZDh4YmI2dGE3ZmhTMU1IQ3VlekE?oc=5",
+   "summary": "Fed rate hike fears drag gold towards worst annual loss since 2013 TradingView",
+   "published": 1798743637,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798745486,
+   "id": "ccd4e0997a0648be",
+   "score": -0.929,
+   "words": [
+    "loss",
+    "rate hike"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 7
+  },
+  "bc5cf3fb3512eff0": {
+   "title": "FILE PHOTO: Traders react to the Fed rate announcement on the floor of the NYSE in New York - The Daily News | Texas' Oldest Newspaper",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTkJueGVtWUNhY0FaQnJZdnRkRTRSQUFCeFI5Ymh3ZnVjQnlLRVF1Y0hUVXprcFRUOHJ1R1paOG9JUmZXUTMwVmZxbTRraW1heEtBbU1CaS1zRFJqTXFRcjJVZjZocHNkNWVTVkkwZGlBRTk0QUdKNGd5X2NfOWh1RTJGTHprQllMd0M2SkdsbWUyZUZVX0lXYnBsemVYS3psQ2VhUG1FLWJoRlhfelRqSW1kV2Z1dXhhYUxIUFNYWHRTYllFWURQVkdYRVJvNDdQNEFfSExjODZvVDIyZG9HRExJZXNCM2ZKcm5kNGtOZFRaRmctNGY1em9ocGpLU0hZRmxR?oc=5",
+   "summary": "FILE PHOTO: Traders react to the Fed rate announcement on the floor of the NYSE in New York The Daily News | Texas' Oldest Newspaper",
+   "published": 1798744966,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798745486,
+   "id": "bc5cf3fb3512eff0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
