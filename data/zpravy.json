@@ -1,41 +1,5 @@
 {
  "articles": {
-  "b93530fb61408288": {
-   "title": "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
-   "link": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/",
-   "summary": "Ireland’s rules show how one withdrawal can raise two annual totals while the exchange keeps the wallet address on file. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798513843,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798514471,
-   "id": "b93530fb61408288",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fe30c50a1f125109": {
-   "title": "Lite Strategy faces Nasdaq minimum price deadline - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWQ0YTJuWTFMeE1NN0VFaEt3d3Q3ZDVRaVNWejNiVWlteXQzMlVCaFFrcmg3T1FVNlNlbTlhdmEwQUJrU3VDanNmLVNmX2JUb0FJQnhYMWY5cDJvaTUxMGtKNldBejBBTzVJVHpHMnZCQ21iVjBBLVliXzNfdkxXOVRfb1RQSUdJdmZTdi1PQ2toNTBzWmZzNk5uc0NQMUotSm9HenJnZkw3RUd1OWFZRld4dw?oc=5",
-   "summary": "Lite Strategy faces Nasdaq minimum price deadline grafa.com",
-   "published": 1798513760,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798514471,
-   "id": "fe30c50a1f125109",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "3462eb9fbafae6c3": {
    "title": "Bitcoin Is 449 Days Underwater. The Longest Took 1,177 for BITSTAMP:BTCUSD by EthanCryptoLab - TradingView",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnpzU2NndjRBZUxoY05WbnpORE82NTB6TVNMY1JJdlFTRjhHVC1CdE12OWZuSHlDQ3JIN1hvbVlyMVZmcXJ2SHpRRUVaTWVlVTRFZ3dxYmpxSDZHSXFfUzVZc0NOT1l4QVkxcWVxVjhNZnFTQ2cwZUZ3dm91dmJid0dvWjFScU5JVHhrVVpXVmNjWnVkWjhOUGJqTmZqYTQxeFExbGVtcw?oc=5",
@@ -645,27 +609,6 @@
     "BTC",
     "ETH",
     "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c278711a3361b63": {
-   "title": "Ethereum (ETHUSD) Regains Its Recovery – Analysis –29-12-2026 - Economies.com",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX0hmTzNqUWVUY0lLQm1IQ0tDMGM0eDRqbE9lYk4yd2R4ZmgzbnRJaFpsTXAxdWp4UG42bldDc2t6UkQwY1FMOVdKYUtFWDYyTjc3M3B0anFQLVNPM0VOelc2a2JSbW1idk5MQlRBRzRzVlpkcGZDajMtRWRvcVdtaXNiQzZZdVlfT1ppUjgwa3ZjYlZDRVAxNGQ1c2RsM0RraUY4Wm5GSW5WM3c3eThCUF92bEEzOVJyMXdiaF9WeGYwRHBz?oc=5",
-   "summary": "Ethereum (ETHUSD) Regains Its Recovery – Analysis –29-12-2026 Economies.com",
-   "published": 1798513594,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798521664,
-   "id": "8c278711a3361b63",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -5388,23 +5331,6 @@
    "words": [
     "record"
    ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c66774c7f0fd4de2": {
-   "title": "Trump Blasts Fed as 'Most Dangerous Enemy,' but Wall Street Bets on Rates Hitting 5% Next Year - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81bXZ3a2tOQmprb29LZGVBMm93QUs1TnNRbjFyeWdwQVNkdFExdnJXZjBUNzF2eW9yVjBISUZVRkJXSzFkTHczSzZ5Vm9FTWhfV3VSRC1ubXBqNnJ1UE90bDVpbUxpSE42NHpPWGJYcFFOTHBQSmc?oc=5",
-   "summary": "Trump Blasts Fed as 'Most Dangerous Enemy,' but Wall Street Bets on Rates Hitting 5% Next Year BigGo Finance",
-   "published": 1798513500,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798541465,
-   "id": "c66774c7f0fd4de2",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,
@@ -15855,23 +15781,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 46
-  },
-  "286c15856aa6704f": {
-   "title": "Lite Strategy faces Nasdaq minimum price deadline - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZkhaTlVsMXdsZ3BtZVlFQWZMMWRETjVheTZmTDAyMHRjSldKMHBaTUVadlVkRzNTSEJ0R3VDT2JPTEZlR0hPSGRlM3pXblJ6c3hrc0x1SXZGbV9rdmpMZWhKS2ZrRDIybTNMcUlTQTNQWFZSSzZCYzBlak1aNzlyZmVKMlpyRFZLQ1IwWW8yNm42RDlNVEhVczB3cTJMMV9BZ0hMZ3FLaTJpaXZQOURFTFhhZENDSU1JREZ2Q0NzZ2NnbDUwZllXdHZjZ3YyUQ?oc=5",
-   "summary": "Lite Strategy faces Nasdaq minimum price deadline grafa.com",
-   "published": 1798513760,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798566069,
-   "id": "286c15856aa6704f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "ac20566d7cb85cd5": {
    "title": "Parliamentary Panel Seeks Crypto Investor Protections but Advises Against Full Regulation for Now - The Policy Edge",
@@ -26722,7 +26631,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "cca13e44d98d0520": {
    "title": "Chainlink price on 30 Sep at 5:30 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -27593,7 +27502,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "c2d3ccedec769389": {
    "title": "Top 3 Price Predictions: Bitcoin, Ethereum, Ripple – Bullish momentum fades for BTC, ETH, and XRP - www.tmgm.com",
@@ -28360,7 +28269,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "6ede613014643d3c": {
    "title": "Bitcoin Has Been Cheaper on Coinbase Than Binance for 98 Days: What Does the Record Streak Say About US Demand? - Koin Bülteni",
@@ -29570,7 +29479,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "b25d5d79eaf3f50f": {
    "title": "Gold steadies near five-week low, heads for worst year since 2013 - سانا",
@@ -29875,7 +29784,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a87d5f433abce7e1": {
    "title": "XRP Ledger Passes Major Quantum Security Test - TradingView",
@@ -29968,7 +29877,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "90c9ae3a4889348e": {
    "title": "Coinbase Confirms $87.5 Million Loss From Solana Deposit Bug, Traces Attacker’s Earliest Tests to May 2025 - FinanceFeeds",
@@ -30283,7 +30192,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a4101fed7f902df8": {
    "title": "Litecoin (LTC) Price Prediction: $39.62 price sits below key moving averages as Binance order flow turns mixed - blockchain.news",
@@ -30606,7 +30515,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "c2f4245ca102d5aa": {
    "title": "XRP Ledger Clears Quantum Security Test, Awaits Validator Approval - Coinpedia",
@@ -30665,7 +30574,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "4007fa98b32b3718": {
    "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -31715,7 +31624,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "e4c97b161f2c41a3": {
    "title": "XRP Price 2027 Forecast: Can It Rise From $0.75 to $7? - European Business Magazine",
@@ -33031,7 +32940,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "70f303ed223ae78b": {
    "title": "Binance Coin buyers confront overbought readings at key resistance: weekly analysis - Traders Union",
@@ -34239,7 +34148,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "63c52eef472a3f30": {
    "title": "XRP Price Slips Below $0.75 Ahead of Thursday’s XRP Ledger Upgrade - FinanceFeeds",
@@ -35573,7 +35482,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "e94c0a6bbceea6e0": {
    "title": "Cardano price: Dijkstra mainnet proposal window emerges - AD HOC NEWS",
@@ -37171,7 +37080,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "843fac16a47e36b6": {
    "title": "牛来 (Niu Lai) Price (牛来/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38602,7 +38511,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "0a530b42af730fc3": {
    "title": "Cryptocurrencies Price Prediction: Dogecoin, PI & Crypto – European Wrap 30 December - FXStreet",
@@ -39950,7 +39859,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "b1efc6f4ae493246": {
    "title": "Abraxas Capital withdraws $142m in Bitcoin from Kraken and Binance - Crypto News",
@@ -40348,7 +40257,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "b8108ca985128cad": {
    "title": "Three Oldest Wallets Held 94.1 Billion XRP in 2013: What Happened to Them? - CryptoRank",
@@ -41244,7 +41153,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "eaa94e85fb2a621a": {
    "title": "Bitcoin nears $49,000, Ether approaches $1,600; analysts flag volatility amid ETF outflows - The Economic Times",
@@ -41826,7 +41735,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "49920d5a768d597f": {
    "title": "XRP Has 35 Trusted Validators: Who Is Watching Them? - Coindoo",
@@ -43701,7 +43610,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "252f68e19035ef69": {
    "title": "ServiceNow Tokenized Stock (Robinhood) Price Today | Live NOW to USD Price, Chart & Market Data - Binance",
@@ -45118,7 +45027,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "b2235320176bc2f6": {
    "title": "Cardano price on 29 Dec at 5:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -46378,7 +46287,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "b39f76c912336636": {
    "title": "Cryptocurrency Investment Channels Continue to Expand, Risk Control Is the Primary Prerequisite - NAI500",
@@ -46751,7 +46660,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "2aeaa2fc99e52b85": {
    "title": "21shares to close and liquidate its Ethereum, Solana and Dogecoin ETFs - PrimeXBT",
@@ -49657,7 +49566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f7150249f180ed72": {
    "title": "Shopping on the internet with bitcoin: a guide to the process - Burlington Times-News",
@@ -50002,7 +49911,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "e85f0c0c39e7d093": {
    "title": "Fake Solana Deposits Cost Coinbase $87.5M on Christmas Day - CoinMarketCap",
@@ -53203,7 +53112,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 21
+   "cluster_size": 20
   },
   "7b4b435c0c7b7a9d": {
    "title": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason - The Globe and Mail",
@@ -53671,7 +53580,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d74cd56cd683b73c": {
    "title": "BTC, ETH, XRP Gains Lift Global Crypto Market Cap To $1.79trn - MarketForces Africa",
@@ -55433,7 +55342,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "8c582f3e43907d98": {
    "title": "Fed officials signal more interest rate hikes in 2027 - Finance & Commerce",
@@ -55678,7 +55587,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7dee1c55bebbb9c8": {
    "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WCTI",
@@ -55996,7 +55905,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5c5025e4cb1ba10f": {
    "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning - Yahoo Finance",
@@ -56430,6 +56339,173 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f954df436c9f5398": {
+   "title": "Viral Post Claims Satoshi Mined Bitcoin With a PlayStation 3. Is It True? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VM2FKTEZmaEJ1YjQ0cExtaFFhZTFQRTdKeTczZUVUbGJLdXRVMHRqQy12eXVOVWstQ1pkcWs4S2U1TDVmTGtZazhzbGdUdlhjMHNCUjd3MzdvQkVCM3R4THZWa3VkTGZzR0ozRw?oc=5",
+   "summary": "Viral Post Claims Satoshi Mined Bitcoin With a PlayStation 3. Is It True? BeInCrypto",
+   "published": 1798685401,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798686667,
+   "id": "f954df436c9f5398",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "0aefaf68fc5793cd": {
+   "title": "What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today? - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BUlF5VW9HRGc0SUIyRWQxcUNSUjMzbWJKTnZwQ3VsbmQxdnNMWWljdXpyc3I1MTQ3bUs2bFZxX2ZSS2dVUWZmLWlJZFBBRER0Y1JkUHZIakZwTk96Y01Ta0RyN2tHZ2NnVkdpNks3ZE5wNDRDdF90VW9UcnRVZkE?oc=5",
+   "summary": "What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today? AOL.com",
+   "published": 1798663377,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798686667,
+   "id": "0aefaf68fc5793cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "60bc2189f1ca81ef": {
+   "title": "Minswap Pauses Trading After Liquidity-Mining Wallet Attack - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10TmE3c0JJdTNJU2YtYXo0a3hvSDZ0MElZaUtuNDcxQzFkODBUOHB1SVRIM0pVNVBKTlQ0aGpuUnZHZVpqVVhjNk9WWFRxYWY1WUlCeEhDVlVRVTg?oc=5",
+   "summary": "Minswap Pauses Trading After Liquidity-Mining Wallet Attack TOKENPOST",
+   "published": 1798678740,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798686667,
+   "id": "60bc2189f1ca81ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "df7d07094fa24a6c": {
+   "title": "Convert 0.001 AVAX (Avalanche) to QAR (Qatari Rial) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1scG95RnNUSTNaWFFLZnBNNjZQajBQODBURGVHY2swYnkxSThneE16MUNQMkI5bTZlamJLdThyZ09hMVVJR25FaDYwOXRiY2tsY0liQmFxNkRPX3c1Rk45Ng?oc=5",
+   "summary": "Convert 0.001 AVAX (Avalanche) to QAR (Qatari Rial) Bybit",
+   "published": 1798662360,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798686667,
+   "id": "df7d07094fa24a6c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "877b97dfda103f19": {
+   "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXenZuSGdyS0FkZWl2UExfZ09XZjZDLXlveURlbWE0VjFRUENYWng1aDdYaUcxLW1kbGphQTYweVJjVWVzenVRbVVGY3V6ay1veWc1aA?oc=5",
+   "summary": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin Cryptonews.net",
+   "published": 1798624156,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798686667,
+   "id": "877b97dfda103f19",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cae2e89f7bdcb8e2": {
+   "title": "India panel pushes cautious path for crypto regulation - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2hFbXlzTTBsOEx1Mm5iWGRjMlRXcll3TENjX1FBS1VJTUVSSHEwbzQ5ZlVHQktscE1meE53di11aDR5bzlqOVVBTjlzd2lHXzFDSHFUOHZDRDhEODkyMlN5enYyS25GVW02Sk1mV0J1VjJwVUJYMFlXSUstRzg4TVc5YzdvUktubFE4cnZwSk4?oc=5",
+   "summary": "India panel pushes cautious path for crypto regulation grafa.com",
+   "published": 1798680311,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798686667,
+   "id": "cae2e89f7bdcb8e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "e8c0ae721e02d939": {
+   "title": "New York DFS tightens cryptocurrency listing rules - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaHV6aVlDZHVnOFMtczN1YXlBSVl4R2l5M3V1cURfVWcwbkdPWWx5Q1BwZ0dsZnBBanVqMDBuVWJVa1lHQUF0MndpUGI4Z1k5Uml0WmNiaFFkc0FhejZtdS1IWVVwNE5udUg1b255XzYzelN6YjV4XzEwS1R6azQ0REsySktIUzV5em9F?oc=5",
+   "summary": "New York DFS tightens cryptocurrency listing rules grafa.com",
+   "published": 1798674546,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798686667,
+   "id": "e8c0ae721e02d939",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e16db2b7b4c55bcf": {
+   "title": "Minnesota orders crypto kiosks removed by December 31 - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEpoTzZwWE1Rem45YmljS1FNRXpqRzRXYVBOaDZxVWhQbzcyeTNjM1luOXc1bnJabzR4VjN4alZCMGo4Qi0ybGJzM1FRU2MwS1hhUUt4RXF3VlZOUmtPRXFuS2dYUFg5bENJeHlKZGd3V0puOG9ObGx5ZGY5ZUdiUWJWZTZ0SGVMcWM2Nktaaw?oc=5",
+   "summary": "Minnesota orders crypto kiosks removed by December 31 grafa.com",
+   "published": 1798679111,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798686667,
+   "id": "e16db2b7b4c55bcf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ae85271bd6940fa0": {
+   "title": "Vietnam ministries tighten oversight ahead of crypto market launch - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX3ZES3lDVWFBbFlaT2RCZXNZTzRuVG1OQ01WZGVsS19VaFVtNzNGbVlxX3luMExPNDdHNUo0LUt6UnBMaDdGZmRYTDJBRUtrd1pFcEVBZTB1MHZwX0poS2lIS3l1UlRqRG5jb2RnQS1sa3FFd2NuSWIxbmI0SVRaN3o4RDdoRHVjRTNMa2l1QzAxa3lhSVhlOHlGNm1vcHF6?oc=5",
+   "summary": "Vietnam ministries tighten oversight ahead of crypto market launch grafa.com",
+   "published": 1798681811,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798686667,
+   "id": "ae85271bd6940fa0",
+   "score": 0.358,
+   "words": [
+    "launch"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 2
   }
