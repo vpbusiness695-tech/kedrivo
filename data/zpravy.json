@@ -1,24 +1,5 @@
 {
  "articles": {
-  "7931b678d7debdd4": {
-   "title": "Litecoin Mining: Three Pools Account for 75.9% of Block Production - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYMWJlZ1ZLYVQ5RUQ2cS1FT1pEWXBmYm9fUmQtM1psWWo4c3Q3TTdXdWEzV09COEprdTZjVWdHZ3dJcnctVzRfN1VlT0tZQWVKX2FYdldsY1BEY0hYV1YxYVBydG52Y1Y2ZEN0RVRzRWN1VGo2cXc?oc=5",
-   "summary": "Litecoin Mining: Three Pools Account for 75.9% of Block Production Kriptofoni",
-   "published": 1798516839,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798518087,
-   "id": "7931b678d7debdd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "16f5c6b32254dd7c": {
    "title": "What Consumers Should Know About Paying With Cryptocurrency - DelmarvaNow.com",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUktqSEFnZGhRQ3hRT2kzX2tBc1NUNUQ1Y3JBYUh2U1RKdmVGYjlWcWN3cm5TeXpKSFRRRDJjZkdqWERuUkFCMlhWamFDTE9WaTV2MGZfajMzSXV6UlRrVUZCYThCLUlJMzhSaERWbFN4RFNyV2VLaGRKMV8tTExRRURnLVFEUnlzWmNESWpRUlN6WFNsUC13TUJHc3ZDWDB2MnhSTFdYdU8tVmYxdmFESF9jb0R3NmsySzgwWF8xM1ZWdl9BN0Z1aEdCY1MxU3otazRLZkNReUNqbmdsUmc?oc=5",
@@ -222,23 +203,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "091fc22eb29a3e33": {
-   "title": "Unlicensed Crypto Platforms Face Fines as Vietnam Reportedly Grants First Licence - Regulation Asia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdm5RaHNvTk02VVY0MkRBSnI0SzZtVmN4R2tEZEE2Wm9aYnRUbWxJR1doWmlzWV9SNTVZVzNCdnY4ZGMyM0Z1TldKUTI4dlNURFBpUGJ3bnFTSUdYWTVER1VVdzFoOVdoSkpjSWVpNGpiWFAtZ0hmenRHRXlDY1FiTzhYVnJ0VjM1TWNBV3NnaWRMRnE4a3F2Y0dKX1BsbXY5dzlRcVhCc0gzN2o5cHNuXzBKVGtCNXNNQ0JaYjVIeXdUUQ?oc=5",
-   "summary": "Unlicensed Crypto Platforms Face Fines as Vietnam Reportedly Grants First Licence Regulation Asia",
-   "published": 1798516849,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798520521,
-   "id": "091fc22eb29a3e33",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1885,29 +1849,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "9bb84ea90ae119d1": {
-   "title": "Top Altcoins Price Forecast: Could Ripple, Cardano, and Solana enter a fresh bearish leg in December? - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc2JqbFBzVzItZG15Z1gtU1hBaGFRVE9DTFhibjI3SzZxRDl6T2RCemU1Y0VuMEV3Vm5CS3k5TkNvR1FUWUE2a3licFNDRVctQzBMbkcwSXJXMWF0TTdfQXU5cXprZUljZXpXcDZtajZSS2EwbGxkb3FyeDFaSzhtenNZdUNqUlYzN3RURk9HXy1peVNLVzR3bW01V1V4d2ZmUTl0OE5VMWJUNkFETnVFQURtR1VrbW9rQ3NvcFQ2WlZmZXdFaks0SzBlMHJqbVotSmxrc1NtcTNCVWRnY3FVM2xDTllMdmd3cTVFdTFB?oc=5",
-   "summary": "Top Altcoins Price Forecast: Could Ripple, Cardano, and Solana enter a fresh bearish leg in December? www.tmgm.com",
-   "published": 1798516679,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798530691,
-   "id": "9bb84ea90ae119d1",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "ee1e3feba9c37910": {
    "title": "XRP price faces a 24% downside risk despite a massive token burn proposal - Invezz",
@@ -6496,26 +6437,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "0d348b4a6c461d1c": {
-   "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOM2N0bE4yQjVWSzMzaG91VTlhYnlTZ3pYS2FlSHJ2R3Z1UjFlc05lbHhjNDZxZEs1NFJBZk1aUExSdFUxakZmYS1DTlZfMTNtN2J4TTVzRXMwODFlTmllY3VhY01pdDhWaUNSbGVoRmlzeGNrbUZIVjNmNnhGdjdFLTVDOFhTVU9Ta214d2tibHFpbS1PV21WT2tHdnhZbUtOVEIwRE02VEpYYW1iZS1tdVg1RDBkVHRIVVY1YVppSGhqMVJ2ZFBmeG5iTFJjaXJKMUYzelVlc1R1VzY1cGFtUjduOUp3Z2hzbVhmVFJlRVI4SHU5WURpWWsxQlhNZzJtakd5eTBzaEg1blJfVXBIbjRzMXJaZw?oc=5",
-   "summary": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030. The Globe and Mail",
-   "published": 1798516804,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798545692,
-   "id": "0d348b4a6c461d1c",
-   "score": 0.0,
-   "words": [
-    "down",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "84b330fb4c98706c": {
    "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027 - The Globe and Mail",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQlU3OXJYX1ZWVUdEemZUNkMzRVNoOU5nZkQyWlowMzU1Y0xMTGYwOWt3WF93ZXdabmxUT0lUYmxUcG5PZmkzOXVSeEVZRTlsTlZVdWFyWXlFZGVIZEoycjRPRGNKajdOYUpTZVE2N0ZwSGVNQTNkX3VBRFhDdEd5d0Y5M1NEUWxCYjQwTkNNSlJkLVhLV3NhazFYdlB2T0RHa2U3MjZ1cHVvTENjT0dOb2dXVVl1V3N5S3hpSGpHNGthaEhyTEI3aWNxdW40d1BHSGNwUHlya2FxWFY2SFhMM0JPXzlfWENoVkE?oc=5",
@@ -7066,23 +6987,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "46d147da2c2cabaf": {
-   "title": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92SlY1YjM5LXpGb1VncGkwbjdMTDlaTjNibDA5cnp5clYwRHdxeU1scGl3Sml2NDh2c2pYQzB2bE5LekloTTlaZXlSSHEtRWFUWTI3ZUkyU1cyYmRpdVFwbG1Jb3ZXWHE4VGNsczhrNA?oc=5",
-   "summary": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch BeInCrypto",
-   "published": 1798516800,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798546874,
-   "id": "46d147da2c2cabaf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "c9d29e8943389f06": {
    "title": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right - Yahoo Finance",
@@ -26072,29 +25976,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "b218e04e7d525077": {
-   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk a new bearish leg in December - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVjQ1MXY3Z1ZZOWY5NmVWSktNb2gtV2taWk5sRUJJSlVTSlNnOERzSkJJWlgyVHhJQmQ3QTZBV2ZiMFFhX1lBa3RCUGo4X3EzYVBfRDlkcHpERmhuT3RwZzhKVTRzdUx0LTRFOEYxSU1Ob18yYmIxOVJWNldDMS16Z1FfTHBVVV9oZ2ZUWDhUQTdjSXRucTU0RmY0c2w2VFdJQTZUbTRmdEs0ZTBndHMwbnViV2E0UGNfOHZMbFY4WDJvNGhhZTRGRG9FSUFWY1ZFSl9GQk9pb0pqQ3h4MFFwaktmdVFmeXhIWVE?oc=5",
-   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk a new bearish leg in December www.tmgm.com",
-   "published": 1798516558,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798602672,
-   "id": "b218e04e7d525077",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "85e8f929798f800c": {
    "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’ - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQ3E5NGNDT0tRcEU3QVBPbWU0V1R2cWdwT1F0VWJERHVLbl9JMzBlcVRKaVR1NTJGLUJfRXBHVy1MdGt6ZndIRWNFVzJ4X2lUSXpIb3BrY2paNlR6dmNLc2JOWUpwZmREUXJsZFVzTUdOY2RXRWNvN0U0TnctTTVaYl9YQng4Tko3ajNzenUxbE5OWWxwYUcxMFpJa3ZuTmRhWjZEdGltQVRqcm1LUFhqajB1cnFQRGZYc1pmX01mODNnMERYdmdXd2hvalBtZlFxVnNoS2U5V2h3cUNBZjhyTVJURW8?oc=5",
@@ -41383,7 +41264,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "646e7c4bd339891a": {
    "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026 - CoinDesk",
@@ -42269,7 +42150,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2a2686a3cfe52328": {
    "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
@@ -42807,7 +42688,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "aaaa6972f71faf65": {
    "title": "Aave V4 Deposits on Avalanche Reach a Record $675 Million - TOKENPOST",
@@ -43275,7 +43156,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "39d864ec3919b10b": {
    "title": "XRP price at Dec 30, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
@@ -56229,7 +56110,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "c93adc3c0f2ef3ca": {
    "title": "Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100,000 in 2027 - TradingView",
@@ -56679,7 +56560,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8fefdd3734769248": {
    "title": "Fed officials see more rate hikes ahead—and some say a larger increase could be justified if inflation does not cool - Latin Times",
@@ -56696,6 +56577,125 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "ea6a53763a11f71f": {
+   "title": "Why These 2 Altcoins Beat Bitcoin in 2026 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzZFQ1M4RzdiLUNSOTg2ZFhTU3J4LWt6cWd4UnBMWU9XZGZGNHlLS050bHNYckEwRjFfVVZLYUNwZGpJcUZtOGlwcFo3V2NnTE5HMlVtYmp4LWV1dXQ2S1VZeVJfRlpRdVNFcVdiT2k4WnBjMWNycThubnlOSWRRcWZJaUtyTlZITUNONlo2b3VvYmRoT1JB?oc=5",
+   "summary": "Why These 2 Altcoins Beat Bitcoin in 2026 Yahoo Finance",
+   "published": 1798686960,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798689698,
+   "id": "ea6a53763a11f71f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "13f403794bc638b0": {
+   "title": "Top Altcoins Price Forecast: Can XRP, ADA, and SOL recover? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOEJFV2lQX3Y2anJNYnpQcWkwSFFVOTRJQm9DRG83dGd0ODVOOWw3ZlRwYnktczVUUlYtbzNQdU90UmE3NFVGcF8xQlpOU1NiQ1Q5ZEJBRHZ3a1ljaEt4aHdNdnBJNDhYS215UnZoUWQ4WUdDMmhkT0o1cm9mYl9UNFFvSVNzMDJ2SFdPekNMUWRScUZnQ2pYdm5CMENrN3Q4Qnc5cW15MWIzQk9yS042bkFfS2hYUkg4by1BWUp5QVZRblFnX3NNUUhhWGo3X2JmSTVJ?oc=5",
+   "summary": "Top Altcoins Price Forecast: Can XRP, ADA, and SOL recover? FXStreet",
+   "published": 1798688588,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798689698,
+   "id": "13f403794bc638b0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b52e980091e183a": {
+   "title": "XRP Open Interest Plunges 89% to Lowest Level in Nearly Two Years - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEMmVzanRtOFN0LS1QWkNtbWRNT1VCYXFUbVhrRk9ucFRNOHFqajBsLU1rczl4eWlRQzVobnB5b1Q1V2lyVHdOWG9uNWZ4UWpNN2FYWg?oc=5",
+   "summary": "XRP Open Interest Plunges 89% to Lowest Level in Nearly Two Years bloomingbit",
+   "published": 1798688850,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798689698,
+   "id": "6b52e980091e183a",
+   "score": -0.874,
+   "words": [
+    "plunges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0f1f224b198bd943": {
+   "title": "Altcoin spot ETFs: Eight assets post net inflows, led by ZEC and SOL - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50ekVwdHlTQTZ6RXpzRzVURFlUMU9rQ1o0WTBMY09GVlc5STg4M2FuNHFNZUV2Z3FNTE5PLW9Sb1pxb3dVOHBIVnNvcC10RVhlbkxaNWhyVlNxQQ?oc=5",
+   "summary": "Altcoin spot ETFs: Eight assets post net inflows, led by ZEC and SOL TOKENPOST",
+   "published": 1798688400,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798689698,
+   "id": "0f1f224b198bd943",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "efd701e974de33f3": {
+   "title": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUxEeDhCUU5qVmNuY0puTDRNUk9oNlZ3Z3U0STA0UDV6bDVzUmZmdm5MZkxjbWkxMnFVdG5JejNzTGNpUE94WVdyeVVGTUN5LTM1ZHdMWEx5R2JFQUdkcTY1d1NGQl9HREFnc2xWZnFCanNOWFkzaGczanJnX2pISUpxbFotUFo3OHBrUXVjVjgxdXVT?oc=5",
+   "summary": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch Yahoo Finance",
+   "published": 1798687876,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798689698,
+   "id": "efd701e974de33f3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b074094e5da1169": {
+   "title": "Federal Reserve interest rate hike odds and inflation outlook for 2027 | FOX 10 Talks - FOX 10 Phoenix",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90R0I5emktaEhYN2ZoUklQVXRxY2tvd1FHMncxd29xM1hPa1paTElWbmhRMVhyYW9yWjBoUkk4cmU5WjU1M0pJY1ZhUWlldVAzOV90cGdmTVNEb29fOE9Eam5vaDdJZ9IBa0FVX3lxTE9IaktObTd1UWtLZzNyWUVmRldJNkZNOU5GRzZRdkp1TWhfVE1oa19md3FMU2R5LU9POUNzSTVrOGtVeUpYMDZCbW5yM3VtMkVFV2hyYW1GUkJOak1GQ3NDMG9NenNFSHItU25J?oc=5",
+   "summary": "Federal Reserve interest rate hike odds and inflation outlook for 2027 | FOX 10 Talks FOX 10 Phoenix",
+   "published": 1798688667,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798689698,
+   "id": "2b074094e5da1169",
+   "score": -0.635,
+   "words": [
+    "rate hike",
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": true,
    "cluster_size": 1
   }
  }
