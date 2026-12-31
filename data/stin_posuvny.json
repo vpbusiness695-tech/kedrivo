@@ -16,15 +16,15 @@
    "risk_usd": 18.33,
    "notional": 1189.22,
    "entry_ts": 1798737060,
-   "checked": 1798737060,
+   "checked": 1798737685,
    "reason": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 40,04 $ pod 50h průměrem 40,59 $; RSI 14: 30",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -0.83,
-   "last_price": 40.04,
+   "unrealized": -2.61,
+   "last_price": 40.1,
    "sign": -1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -17656,14 +17656,14 @@
   ],
   [
    1798735284,
-   1522.79
+   1521.01
   ]
  ],
  "next_id": 242,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798737060,
-  1522.79
+  1798737685,
+  1521.01
  ]
 }
