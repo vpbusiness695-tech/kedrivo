@@ -38,23 +38,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "7fa2dccc55168add": {
-   "title": "Nvidia Rental Plan Could Lift Valuation Past Chip Controls - NVIDIA (NASDAQ:NVDA) - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMTlaeHdxYi1ZUmlyMUpQS3NBbWRJclg5bU5WUGhDMDV0S3lFcFVqOHVOREY5QzcxQlVEZWU1WEs0clotWlFHTUJVaWV4OHlNSlNseEg4R3lMZVh1bUU1bmljeUdjZGdhYkVSTWdoSFBjVF9pcnVRTmIxaUUtX3RIcG1mUUozS2ZmdmRZWk51cmFSWDNxajI3VC14a2JkSHZHemMweFhTVkdoejNYbFQ3dkM3NlNqT2RYTnFYUjhSZEZobFJSajJkeVY3ZGNCQQ?oc=5",
-   "summary": "Nvidia Rental Plan Could Lift Valuation Past Chip Controls - NVIDIA (NASDAQ:NVDA) Benzinga",
-   "published": 1798518072,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798519271,
-   "id": "7fa2dccc55168add",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "32116da53e561a9c": {
    "title": "Gold Slips As Persistent US Inflation Raises Expectations Of Further Fed Rate Hikes By Kedia Advisory - Investing.com India",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTDA1elhCeHpnQVFyQm02bmxobmc1eVVmTVBfRnFWN1JCZnB1ZUI2RWlQVFhGREZ0NXIxaEZFMmFPekFET1VvSWJ6a0FLSDVvRE01b0JiaFJrMGMyemQ2X3loc1hnaGNCeDFfd2FyRGNuMnNVRlJudXJsNHhIajczUURSQlhyRTBmc05CbXlUUUZQT3EyZDYyR1RHVnltSHRPZ2hRVFJwWUgtbmJYWmJRSHZMOEREMXFOWXZQUmFqQ3JCZTk5cUtzQVk3enc4RHdaUTVOZw?oc=5",
@@ -1950,29 +1933,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2e0b84c81ab2e58d": {
-   "title": "December Price Forecast for Top Altcoins: Ripple, Cardano and Solana at Risk of Another Leg Lower - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON29wel9rVkRxYU9jQlRHVFkwUUxDWGk4czRlZkRRTmlhQTdyMC1mZHJMbndLcUtpUVBDNndnQkZDXzFpQ3ltRFA4djhvN0ZnSDlOYVQ4WDFITmRGRjFVZFRqTG9XNXRwM25TSThjYndfZ1ItT1QzOUF5YmRlN1k2aHdwc3VSeTJqY0YwYkVIWEtjOUxBa01EX2N0YkdWRVV0Zl9WYkRpSTVtSkZua1RDNmdibGF2U1p0Z19PLUxUVGkwVTdBNWxJNGl4d3FJMkRNWmpRRE5LMWFESGJyeDU5WmJjZ2h3MnVkRXNr?oc=5",
-   "summary": "December Price Forecast for Top Altcoins: Ripple, Cardano and Solana at Risk of Another Leg Lower www.tmgm.com",
-   "published": 1798518480,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798531297,
-   "id": "2e0b84c81ab2e58d",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "SOL",
-    "XRP",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "08f5b7bf59e5a4c9": {
    "title": "Volatility Shares Sets Reverse Splits for Four Crypto ETFs - TOKENPOST",
@@ -49206,7 +49166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "526a1d39cace3d83": {
    "title": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - Nasdaq",
@@ -56826,6 +56786,27 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "d7ed560a6fe7cc96": {
+   "title": "doge.gay Bridge Dead: $4.9M Lost, No Confirmed Recovery - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbzlMRFEwb0tDZzBXYndVVFdrSUpZbVhCeWs1VnFjSmJqTFBpUHB0RWo0T0JCNEFQQl9MNWhUbFExRGhvdjJRZ0tXMVZHZFRXVkFYR0tHV3p0aHdwRWIySU1SaHdjR25ZeHRiRlQ4Q19feXF2RlJkMnNoa1JNM2Rzei13eVRiQ0JuY2FMRDUwaS1BNC1UQ2RDTnlIYWY?oc=5",
+   "summary": "doge.gay Bridge Dead: $4.9M Lost, No Confirmed Recovery shattered.io",
+   "published": 1798690702,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798691497,
+   "id": "d7ed560a6fe7cc96",
+   "score": -0.397,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
