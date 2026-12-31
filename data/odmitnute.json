@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 422,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1597.75,
+   "sl": 1615.5850205553052,
+   "sl_initial": 1615.5850205553052,
+   "tp1": 1570.9974691670423,
+   "tp2": 1562.0799588893897,
+   "tp": 1562.0799588893897,
+   "qty": 1.9220432951939632,
+   "qty_open": 1.9220432951939632,
+   "risk_usd": 38.6,
+   "notional": 3070.94,
+   "entry_ts": 1798758095,
+   "checked": 1798758095,
+   "reason": "„Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin c“; sentiment ETH +0,11 (44 zpráv za 24 h); trend: cena 1 598 $ pod 50h průměrem 1 619 $; RSI 14: 45",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": "432",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.15,
+   "last_price": 1597.75,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "fees": 1.535472,
+   "slippage": 0.614189,
+   "funding": 0.0,
+   "funding_ts": 1798758095,
+   "trailing": false,
+   "atr": 11.890013703536804,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.3 ATR – neshortovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují short (sentiment +0,11), skóre kvality 35 < 60"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -29672,11 +29731,11 @@
    -429.2
   ]
  ],
- "next_id": 422,
+ "next_id": 423,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798758095,
+  1798759259,
   -429.2
  ]
 }
