@@ -16,15 +16,15 @@
    "risk_usd": 18.33,
    "notional": 1189.22,
    "entry_ts": 1798737060,
-   "checked": 1798755065,
+   "checked": 1798755660,
    "reason": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 40,04 $ pod 50h průměrem 40,59 $; RSI 14: 30",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.1,
-   "last_price": 40.15,
+   "unrealized": -4.99,
+   "last_price": 40.18,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 18.33,
    "notional": 1175.19,
    "entry_ts": 1798740668,
-   "checked": 1798755065,
+   "checked": 1798755660,
    "reason": "„Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni“; sentiment AVAX −0,57 (3 zpráv za 24 h); trend: cena 5,510 $ pod 50h průměrem 5,637 $; RSI 14: 33",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -9.99,
-   "last_price": 5.553,
+   "unrealized": -10.63,
+   "last_price": 5.556,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -112,62 +112,6 @@
     }
    },
    "base_risk_usd": 18.33
-  },
-  {
-   "id": 143,
-   "coin": "ETH",
-   "direction": "short",
-   "entry": 1589.94,
-   "sl": 1607.984163299068,
-   "sl_initial": 1607.984163299068,
-   "tp1": 1562.873755051398,
-   "tp2": 1553.851673401864,
-   "tp": 1553.851673401864,
-   "qty": 0.4518232476622276,
-   "qty_open": 0.4518232476622276,
-   "risk_usd": 9.16,
-   "notional": 718.37,
-   "entry_ts": 1798747301,
-   "checked": 1798755065,
-   "reason": "„Ethereum to phase out legacy 0x00 validators, soon ban creation of new validators - WEEX“; sentiment ETH +0,11 (47 zpráv za 24 h); trend: cena 1 590 $ pod 50h průměrem 1 616 $; RSI 14: 34",
-   "quality": 71,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -6.33,
-   "last_price": 1602.84,
-   "sign": -1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: ethereum",
-   "news_title": "Ethereum to phase out legacy 0x00 validators, soon ban creation of new validators - WEEX",
-   "fees": 0.359186,
-   "slippage": 0.143674,
-   "funding": 0.0,
-   "funding_ts": 1798747301,
-   "trailing": false,
-   "atr": 12.029442199378712,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -0.9 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 9.16
   }
  ],
  "closed": [
@@ -8803,6 +8747,68 @@
    "gross_pnl": 12.2,
    "pnl": 9.94,
    "r": 0.54
+  },
+  {
+   "id": 143,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1589.94,
+   "sl": 1607.984163299068,
+   "sl_initial": 1607.984163299068,
+   "tp1": 1562.873755051398,
+   "tp2": 1553.851673401864,
+   "tp": 1553.851673401864,
+   "qty": 0.4518232476622276,
+   "qty_open": 0.0,
+   "risk_usd": 9.16,
+   "notional": 718.37,
+   "entry_ts": 1798747301,
+   "checked": 1798755065,
+   "reason": "„Ethereum to phase out legacy 0x00 validators, soon ban creation of new validators - WEEX“; sentiment ETH +0,11 (47 zpráv za 24 h); trend: cena 1 590 $ pod 50h průměrem 1 616 $; RSI 14: 34",
+   "quality": 71,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 1602.84,
+   "sign": -1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum to phase out legacy 0x00 validators, soon ban creation of new validators - WEEX",
+   "fees": 0.722448,
+   "slippage": 0.288979,
+   "funding": 0.0,
+   "funding_ts": 1798747301,
+   "trailing": false,
+   "atr": 12.029442199378712,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.9 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 9.16,
+   "exit": 1607.984163299068,
+   "exit_ts": 1798755600,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -8.15,
+   "pnl": -9.16,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -11568,14 +11574,14 @@
   ],
   [
    1798755065,
-   1812.42
+   1808.06
   ]
  ],
  "next_id": 144,
  "streak_reset": 1798648869,
  "pause_until": 1798735269,
  "equity_last": [
-  1798754334,
-  1821.38
+  1798755660,
+  1808.06
  ]
 }
