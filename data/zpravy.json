@@ -1,292 +1,5 @@
 {
  "articles": {
-  "b35445e68544b25b": {
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
-   "published": 1798566109,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "b35445e68544b25b",
-   "score": -0.96,
-   "words": [
-    "hack",
-    "halts"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
-  "88a0a11ff883e018": {
-   "title": "Ethereum Splits Hegotá to Speed Up Validator Key Switch",
-   "link": "https://thedefiant.io/news/blockchains/ethereum-splits-hegot-to-speed-up-validator-key-switch",
-   "summary": "Lido’s community staking technical lead estimated that some of the protocol’s node operators might have about a week to submit new keys. Izar has no activation date.",
-   "published": 1798566567,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "88a0a11ff883e018",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "aeff9ec2c7870883": {
-   "title": "SoFi, Paxos Reportedly Seek GENIUS Act Approval",
-   "link": "https://thedefiant.io/converge/regulation/sofi-paxos-reportedly-seek-genius-act-approval",
-   "summary": "A pending application alone won’t let a company keep issuing payment stablecoins in the US when the law takes effect Jan. 18.",
-   "published": 1798566509,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "aeff9ec2c7870883",
-   "score": 0.462,
-   "words": [
-    "approval"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b720c83d8f57caba": {
-   "title": "1X Starts NEO Robot Deliveries to Friends and Family",
-   "link": "https://thedefiant.io/frontier/technology/1x-starts-neo-robot-deliveries-to-friends-and-family",
-   "summary": "1X plans to start shipping its home robot to approved developers in 2027 but hasn’t announced a date for wider deliveries.",
-   "published": 1798566489,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "b720c83d8f57caba",
-   "score": 0.291,
-   "words": [
-    "approved"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c50ccc82d640f2c9": {
-   "title": "Aave V4 Deposits on Avalanche Climb to $675 Million",
-   "link": "https://thedefiant.io/news/defi/aave-v4-deposits-on-avalanche-climb-to-675-million",
-   "summary": "USDe and Tether’s USDt accounted for about 93% of the 30-day increase. A risk review found that a single position supplied nearly all the USDe in its market.",
-   "published": 1798566470,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "c50ccc82d640f2c9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1261dbac2919eab3": {
-   "title": "Kazakhstan Says Mined Bitcoin Is Bound for State Reserve",
-   "link": "https://thedefiant.io/news/regulation/kazakhstan-says-mined-bitcoin-is-bound-for-state-reserve",
-   "summary": "Approved miners can buy power under 10-year contracts and owe the reserve 10% of their rewards under the program after eligible electricity costs.",
-   "published": 1798566312,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "1261dbac2919eab3",
-   "score": 0.635,
-   "words": [
-    "approved",
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4698e32a2ada2ce0": {
-   "title": "China’s Offshore Yuan Stablecoin Curbs Date to February",
-   "link": "https://thedefiant.io/converge/regulation/china-s-offshore-yuan-stablecoin-curbs-date-to-february",
-   "summary": "A notice in force since Feb. 6 requires Chinese regulatory approval for offshore yuan-pegged stablecoins, even when the issuer is based abroad.",
-   "published": 1798566246,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "4698e32a2ada2ce0",
-   "score": 0.245,
-   "words": [
-    "approval"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8ac1a7a06d9dce75": {
-   "title": "Court Filings Detail OpenAI, Anthropic Safety Claims",
-   "link": "https://thedefiant.io/frontier/ai/court-filings-detail-openai-anthropic-safety-claims",
-   "summary": "A former OpenAI researcher questioned the scope of the company’s Hugging Face breach review. Four states are seeking independent safety certification for high-risk AI models.",
-   "published": 1798566222,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "8ac1a7a06d9dce75",
-   "score": -0.422,
-   "words": [
-    "breach"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "706ea6df76b3287d": {
-   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XeFBYc1g3elpTRDhOQzlDUHh3OHBqUFlaR2hCcXAwckgzV3NUUDJwTkx6U2xWZ3U1RDRtUVdkYm5MV3ZmNWRCOXJSMktNaUluUXBfaTdDTms?oc=5",
-   "summary": "Bitcoin faces $45K downside risk as US Treasury yields climb Cryptonews.net",
-   "published": 1798566330,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "706ea6df76b3287d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "73f381fc6bd196da": {
-   "title": "Dogecoin price on 29 Dec at 12:45 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WOEpMa1M3bzB3Zl94bXJfX0RiMWFmWjkwYnM2N0Raa3dXVEF4M0N2bVJZdmE4emxOMG1PZjJDZXNFX1htQnJObWhieWdZWU1wOUlyelBJeUotLWVrcTBVakpKYlFYek1tY2w3Zm1WMVNkMXBvY21F?oc=5",
-   "summary": "Dogecoin price on 29 Dec at 12:45 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798566300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "73f381fc6bd196da",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 34
-  },
-  "1298aa988f68cea4": {
-   "title": "Cardano price on 29 Dec at 12:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vclpxUklSbmgzdk9CRlhHQ1FOcDhNcGY0ZVhDdGVyQ0VlRllhX0RZZ281dk5lSUp6LVUwbTE0bEp5SS1YY1BCb19JNGhVbEU0QkJGN2I3eVBsOVBQUEktTkVUNk1VYXdlVC1nYUpDU2diZFQyN2c?oc=5",
-   "summary": "Cardano price on 29 Dec at 12:45 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798566300,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "1298aa988f68cea4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 34
-  },
-  "0f6063c3c968147f": {
-   "title": "Litecoin price on 29 Dec at 12:45 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11cjNqMXpmQzJYdDE4c0xvYjA0NTNyY0dvUmhzZWg2THhXRV93WGV5OS1FV2JzQjVBak5YWDB3bmE0em1sZWgwak9Hci1ITDRsYVIzc3QwS3hwT05EYW5ENzlHNEQ0Y2xhWTdzaWVmRjRGV2NWdEtn?oc=5",
-   "summary": "Litecoin price on 29 Dec at 12:45 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798566300,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798566670,
-   "id": "0f6063c3c968147f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 34
-  },
-  "1425d9e5bbf446d9": {
-   "title": "SoFi, Paxos Apply for US Stablecoin Issuer Licenses Ahead of GENIUS Act Taking Effect in January 2027 - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jNFhaSk1ZXzBYdWE0czNtd0FhRVNSMW5ROHA1MXJzNFBySkMyVHd3aGdkOUNCVzdVU0J4ZVROX1gzRkhrRkV1T0RFNllvZHJZRU1kbQ?oc=5",
-   "summary": "SoFi, Paxos Apply for US Stablecoin Issuer Licenses Ahead of GENIUS Act Taking Effect in January 2027 bloomingbit",
-   "published": 1798566444,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798566670,
-   "id": "1425d9e5bbf446d9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ece78e2b50058c2e": {
-   "title": "Nvidia Bull vs. Bear: What Has to Go Right (or Wrong) for the Stock in 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZnpJam9sRElsMTA2WmoyaUV5SmxERS1TWlVfVG5ST29RV1A1ZElzWm83S2RicTcweTVTcUhhRkFyQnBBOU1HVVF0LVBib1dwNWo0UlJhR1A4RkItazROYnhGdFltRFNFRE9YNWJNMW1PeFZsZUNPWENaamw1dmFhUnZYRWhSQzVZbjMwNGZfVm1JR0pXYXJLWkZJcjhHbUFQT1MtWVIwSG0zNlZkcnpKVVItMUxJYk93MklFdG5ZNm5ZeTBTRGVuWmY0Mi11MmNZSXkwVlU3aE5ITTB2WERZenFPT1hZcDhVVklocC1UTQ?oc=5",
-   "summary": "Nvidia Bull vs. Bear: What Has to Go Right (or Wrong) for the Stock in 2027 The Globe and Mail",
-   "published": 1798566273,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798566670,
-   "id": "ece78e2b50058c2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fc837df310a07bac": {
-   "title": "Goldman Sachs throws a Fed interest-rate curveball for 2027 - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZENlLWxySlJwTTRKYWlvdjFlaS0yRWt0VGpvLXF1Yk1tUlMtTmlraXZxLXRHNjZTcGZLMkJhdkhtTGJtbXFicGRyeEVfY0FrVFQxQlozbmxXYXVTcV9HOVZ0dzIwSmx0cEVweDVNU0lucHU5NnVHZFVKTVg4STQwZXF3?oc=5",
-   "summary": "Goldman Sachs throws a Fed interest-rate curveball for 2027 TheStreet",
-   "published": 1798566420,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798566670,
-   "id": "fc837df310a07bac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "28d25b5b29201cdc": {
    "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
    "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
@@ -317,25 +30,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9d3e5ff6dc20485f": {
-   "title": "What Would Cardano Have to Reach to Make 25,000 ADA Worth $50,000? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkxCNHAtSVJobko5YnpaYVNCU0F2SDY4OGl0dHNCWmhQRUsyV2RPbVhkYUt2ZVV6MUJpQVo5YWZ6bEU2eFBZMjcyUW5iekk3UTNlcWlEMWJSckpOd093LW5QUEFzbDQ4UWZaYUFOZFNQRGQ1SDZ6RzdCNm5CTFh2U2Zmek9Cc1BsRWw2Sm1DOEo1Rl9JM2lSWHVPRENQQTVZX3JVRzFVMG1Ka2ZydjZjV2p2Qjh0dVJmTHhFcGp3?oc=5",
-   "summary": "What Would Cardano Have to Reach to Make 25,000 ADA Worth $50,000? 24/7 Wall St.",
-   "published": 1798566540,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798567300,
-   "id": "9d3e5ff6dc20485f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -382,26 +76,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1902da4eb53a891f": {
-   "title": "Nvidia: Why I'm Finally Leaning Bullish - With Reservations (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0xlX196MGx1MGdaMVEzSFcyVTJkVzBTWTVvNjhGb3h5VXlRUFBPV2MwUVdzdEdvWUVSOXZYYXBsN3RJRXQ0aERzX1VuM01aeXJaR1VvX2pCMnI1UFlVdGtXWDNIU1VxcFB1Y25hNzNTZXNlZXgwaXV2UHliZzZ4QmhDOE5pLXpqRGN3bWZGcWswRzFYbWhxMGFnRTlkdUVsVVJTYUxZOGJQd0plaWRjSw?oc=5",
-   "summary": "Nvidia: Why I'm Finally Leaning Bullish - With Reservations (Rating Upgrade) (NASDAQ:NVDA) Seeking Alpha",
-   "published": 1798566376,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798567300,
-   "id": "1902da4eb53a891f",
-   "score": 0.905,
-   "words": [
-    "bullish",
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "94e4fe322c6758ec": {
    "title": "Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In? - 24/7 Wall St.",
@@ -538,28 +212,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "b3c8b4025bede85c": {
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMGlpSkppb1diS0RLNGUyQW1jSkh5UkJaZ0hsUVFwWVdEOU9jQWRuNnNrcHhOOFhQMjVBUnVDRF8xSlEtbnotWm1PWFVMTWM4emxzR3JJOUMxekhPaEdielQ0Nkl3VzkwZ2JMWG9TdmlRMnFSeENnM3Zxc3NoN2VoR3VpSG9VQTJGUWFmWmtUOFIxYmxqV3NsWkR6M09TR0ZaTlV2akF6amszRGFzVUcxQU9QMjI3SlZXaWx5N3dRcl96MzhPV29ya1BRN3VQcDZLZ1VF?oc=5",
-   "summary": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack TradingView",
-   "published": 1798566109,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798567772,
-   "id": "b3c8b4025bede85c",
-   "score": -0.994,
-   "words": [
-    "hack",
-    "halts"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
   },
   "4d1f902dd10e98b5": {
    "title": "Bitcoin Capitulation Paid Off After 6 Months, Not 3: VanEck - Benzinga",
@@ -719,25 +371,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "93bec05c4402a966": {
-   "title": "Cardano price Today at 1:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSjhYREZmbDkwUFdZMWc5TW9CeF9MQkJDUEw1MktPTUtUTVNVbnN0d0Nza3ZWOFlfZFh4MkRLTGVSUXJPU2hyajhQck9RMlFsOUdYTkdfRGFWZF9DY2hieF9SLWxySU5NV2pPazdDbzVtU0ly?oc=5",
-   "summary": "Cardano price Today at 1:00 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798566651,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798567772,
-   "id": "93bec05c4402a966",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 34
   },
   "e9c59df873db59f1": {
    "title": "$10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030? - 24/7 Wall St.",
@@ -1440,25 +1073,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "9def1d9017d73dcd": {
-   "title": "Federal Reserve raises interest rates, citing persistent inflation - Mahomet Daily",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5",
-   "summary": "Federal Reserve raises interest rates, citing persistent inflation Mahomet Daily",
-   "published": 1798566399,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798570731,
-   "id": "9def1d9017d73dcd",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "4dceb214ac000b39": {
    "title": "US 30-year mortgage rate falls to 7.46% as home loan rates are expected to stay above 7% in 2027 | Hindustan Times - Hindustan Times",
@@ -2299,27 +1913,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "49b539de5aeb14d9": {
-   "title": "Save to Shut Down on Solana: When Must Users Repay Their Loans? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHV5N041ZElYTWdzMFF6a2JNX3Zjakd6RHFBQm5OcllxOEw5OGdGbmtMUERSYzRyRW9BWGxRN2RDMlM2bThuNWxQT0JZWDRXX3JTN0hoUWh5aHp1TU52WDByN2tsWUlHU3RqLWU4TFpVaGI0WDdlQldJY0FfWHo1N2VHUWQzbFl4WXRMelFmUDJOWGNnM25SVE5QR0c1SUhDaWc?oc=5",
-   "summary": "Save to Shut Down on Solana: When Must Users Repay Their Loans? Koin Bülteni",
-   "published": 1798566272,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798573640,
-   "id": "49b539de5aeb14d9",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b71efe9fd6104227": {
    "title": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals? - The Motley Fool",
@@ -29176,7 +28769,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "45570a3cd8be2575": {
    "title": "Cardano price Today at 3:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -30099,7 +29692,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "5897fb251236f204": {
    "title": "Dogecoin price 2026: down 61 percent, loser of the year - CryptoTicker.io",
@@ -32269,7 +31862,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "3af59697b359a4f6": {
    "title": "$13.5T Giant Adds XRP Bonuses For Security Bonds - DailyCoin",
@@ -48456,7 +48049,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1b5bd4532396176f": {
    "title": "‘Crypto’s Elephant in the Room’: Bitcoin Experts Weigh Quantum Threats, 4-Year Cycle and a Potential $150,000 Rally in 2027 - TradingView",
@@ -49090,7 +48683,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "4d88b5881554e228": {
    "title": "Key facts: XRP ETFs hit outflow record; Ripple may release escrow XRP; Ledger fix may activate - TradingView",
@@ -50630,7 +50223,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "5b5f8573811a77db": {
    "title": "Solana rose 5.6% from its Dec. 24 opening price to a Dec. 31 observation as U.S. spot funds drew inflows. - Pluang",
@@ -51259,7 +50852,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0abe7ca7b3f7595f": {
    "title": "Cardano Price Eyes $0.28 as Bulls Defend Key Retest Zone - Cryptonews.net",
@@ -52670,7 +52263,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fbbed2d7345ea0e0": {
    "title": "US Stock Perpetuals Freeze Heads to Appeals Court",
@@ -52728,7 +52321,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "69b001230bec9cc5": {
    "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes - CoinDesk",
@@ -54706,7 +54299,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "ffe05d4cdcdb6086": {
    "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
@@ -54979,6 +54572,273 @@
    "id": "27db7f732ebfc85f",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "920c271b2533988e": {
+   "title": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
+   "link": "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
+   "summary": "Including Micro futures reduced the gain outside reported spreads to just 0.3% in bitcoin terms over Christmas. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798739107,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "920c271b2533988e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f753f4b6e85bb3e6": {
+   "title": "How AI and Quantum Fears Crashed Bitcoin in 2026 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcjBlU3ZzS0pZdXE5ZnJoelNUU1NFd3RWVmlpcmhRVnVEMjBWZldwZF8tVEI1Snc1TmxUMkZMWHduVlBLdnJqeHJUS2lldzA5Zy1uT05oUzhQUTRtcFoxaThxV3g0SWlNVTE0dVVLUURjc2NfRkFseHNUbFFfaEx1dlZ1YV9mQUo4eU5Iemw3OWNBUG5HeWhTNGF3WThnZw?oc=5",
+   "summary": "How AI and Quantum Fears Crashed Bitcoin in 2026 Yahoo Finance",
+   "published": 1798732863,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "f753f4b6e85bb3e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "85bc9f764c644ff3": {
+   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSmR5RWZnajFkOVFEOWs3TEZxNHpGb2pGVUFhRExxa0hxMmRFS3pOOExGalZBRmtSaDZhXzFJcTlhdmxUaGNIejVXSXVWcGZiM0g1VHlWaFh5a1J1NGRMaGFjblN1WTZTUG1CTDNQVGF2dE5ralA3SkdxZ3VjOUI4YkZUcURSTFRxSmE4RWRJbXlyazdZaGZadUstQ1FRNlR6cEdZbC13NWx0dlNEX3VQNDF6bE1VbWJCQ2V2eV91ZnpVbXRINWtoYlI3TzA0clk?oc=5",
+   "summary": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session TradingView",
+   "published": 1798738321,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "85bc9f764c644ff3",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "08daaf680f429873": {
+   "title": "BitMine Stock Edges Up as Bitcoin Surges Past $50,000 - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGtsaFhXcl83T2s0UHdkYTZ6dWswNzJIYzVfMUgyZXUzcjAzTGkyc2VhNnV5M0Z4TkVNbUNBaUg4QlFnc2ZFbS1MdnY0VENHS0htcTlXVTdpaFZDd3pub3FlQXZFSkwtLVdkRDZJWHBqOU1wSGZuTkhyRmNXcmVOSUVzaUlQaDJEaGxILXVVRjRRdEpfbUowd284eHVEb042NzRRZVhmQ2tUelEtQVBJeTl3?oc=5",
+   "summary": "BitMine Stock Edges Up as Bitcoin Surges Past $50,000 Benzinga",
+   "published": 1798736039,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "08daaf680f429873",
+   "score": 0.891,
+   "words": [
+    "surges",
+    "up"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e5094b1e45db7bd5": {
+   "title": "Could Vitalik Buterin’s Quantum Upgrade Make Ethereum Safer to Hold? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd2hXX05fanNNM0Q3WFJ5b213SFVXYmVuOHhhZHVadjd0YmpDVEl0UkQzTFdzeV9sVVFTUEMyV3JXYzk5SlpJd2RVamJqME9DRVExR1FENUEybVk5RVcxTV9VNlN4SWdTZ2doTGExYU5wVDl1VUdTcVNldWt4c1o1czBIZzVwa0FkUU9UZExnY0ZLREFNNDFLeWdDdHBtd29hR1FMMXQ0WkhjLVdjMnk5bGNVX1BzRThSMFRxMFVvZk96WEU?oc=5",
+   "summary": "Could Vitalik Buterin’s Quantum Upgrade Make Ethereum Safer to Hold? 24/7 Wall St.",
+   "published": 1798738980,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "e5094b1e45db7bd5",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2eb6f8d6d974b9ca": {
+   "title": "Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1dSZFpJOGNURVdKTF9JUFpkZWJDSVFXamd0SE9GVk9aSDFqOHptLUhJWUNSZnlHWnh6WEJJa0RQczJSM3BDeXpUMTgtYWo4eEM5VnZST19SUmNyV3lwRm5Vcm1HQTZiVWUxbm1aRkxGYlFXeEZlaHctWFRwTGozYXU0elFtTTNXQ3lDY0g0eVpqaEdCUnQxWlBwQXVhYTh0bFdvR3dNZWRmQTVZeHc?oc=5",
+   "summary": "Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap TradingNEWS",
+   "published": 1798738765,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "2eb6f8d6d974b9ca",
+   "score": 0.635,
+   "words": [
+    "inflow"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b312a3e6e2eb76b7": {
+   "title": "21Shares TSOL Liquidation: Staking Delays Ahead of Feb. 4 - Tokenist",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlNBeWl1bTcwUXZVeFdOSE92c09YdGFFeWVFT25IU256T1M0bDJnbnhzNUdsOFBaaTE1NGt1bkhQQi1zQk44Q210S1VHcExnNnVETnB3UUlGcmlsNWhmek5oNE5xZlAxWUNoV2dsQmJueXNrVXNSakRyLUJhdE5zNFY4M3ZRT3VfOGJTNGNCMUdOd180ZVdob0lDaUw?oc=5",
+   "summary": "21Shares TSOL Liquidation: Staking Delays Ahead of Feb. 4 Tokenist",
+   "published": 1798710943,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "b312a3e6e2eb76b7",
+   "score": -0.874,
+   "words": [
+    "delays",
+    "liquidation"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "de5d8989ffe5bbeb": {
+   "title": "AI News Network Price, AINN Price, Live Charts, and Marketcap - Coinbase Australia - Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Oc2VYY1F6V2EyV25PRVUyU1JibklONDFWRm5KQkE3SDRabE1kM1ZMeFZ3Y2hGbHo3b1pGYTRjcXVYQmwtbVNQRFRrN2lLU1BRZkJwNGRpcXlrb1IxSUViNW1JU2VWdS1UOG9JdkhRWm9qa0tjS3lF?oc=5",
+   "summary": "AI News Network Price, AINN Price, Live Charts, and Marketcap - Coinbase Australia Coinbase",
+   "published": 1798723468,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "de5d8989ffe5bbeb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "dad68fce707d26a4": {
+   "title": "Solana-based perpetuals exchange Velocity shuts down and returns user balances and insurance fund stakes. - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRG9GcUlpX01sRXlFSVBNQ2tiTGp5WkptcHZOTmMxbVctWHM2akUxTXF5UU13Q0c0dFpWY2xCZ1dmNEdLOVlkemt6TjBxWXBINENQLTdLc0FWUl9qREFlb1AtTGUzRmlDanVUSW5vek5FWVFTTTdhVEExZV83dlc0ZHZGaUNUbVdjdlJXYnN5c0hSWXg3M0RMN2Utdw?oc=5",
+   "summary": "Solana-based perpetuals exchange Velocity shuts down and returns user balances and insurance fund stakes. Pluang",
+   "published": 1798716237,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "dad68fce707d26a4",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c92f24f1e272852c": {
+   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0pJNWNodzRxRXQxbTdqc0NTRmRyb1ROOUhMVU5iU1ExU1pudnRuUFV0amNtSW1uNk1HSXRlNmRuc3lndTZGLVBHRm12amVSdC0zYUJEeU1qYkdrallwaTJULTVGM1lFcFdIci1uX1VhRWxEWTF0bUVmeTNLd0p0ekRxc1Z2QlNDelAxelUzS1hleHBwNUFCZ0l2NmxYaFlIOHFCdQ?oc=5",
+   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
+   "published": 1798721220,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "c92f24f1e272852c",
+   "score": 0.291,
+   "words": [
+    "crash",
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "da4b76b4e3dda2db": {
+   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcV9RbkVUemRmUWRDM1oxTmdpS2VQZjBzRjBHbmg0ZTU2bFUzYU5ReHNGaWhiZjl1a1RFRlh0YjdWbFl2R0NOMU02US1GOVZXd2lZT3Y2Y0Jld0IybFJ3RG5rbE5sa2lTUlZKVXVGNDhuLVRGdVM5QmdOekJFejMtZ0xSVExvRXBmSTI2UERuT0VCV3NxQzZwb19POTJuNGFSS2ItZA?oc=5",
+   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
+   "published": 1798721220,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "da4b76b4e3dda2db",
+   "score": 0.291,
+   "words": [
+    "crash",
+    "recovers",
+    "surges"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "ba92a9734a409b5b": {
+   "title": "Cardano Price: 3 Levels Shape Rebound Prospects - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEUtYm53R0xrcVFSQmVybkxPSU1IX3lmZDN3b3dpcE9Hbkl1N2UzS2ZBTndyTE5QZXlyNVlDOU9NTkpVR0NEdTJ3MDdFQ3FJTFBGWEUyX2hzVXBaR3JhUGhsZ3NZSGgzRGhMSHlmZS02WENCZjlQcEs0eFNQbU9KTDVCSTJRRFFDX05VOVhNeE5PSUtCZ1FOclQ0bm9UR3JkQ0E?oc=5",
+   "summary": "Cardano Price: 3 Levels Shape Rebound Prospects The Cryptonomist",
+   "published": 1798738810,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798739460,
+   "id": "ba92a9734a409b5b",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "554647a3802bd6b6": {
+   "title": "Average US 30-year mortgage rate rises to 7.25%, the highest level in six weeks - kare11.com",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOTBYWHhYaWdySmRWYWl1cDlxZFVaRjBMVFdhRWZXeW44dnZtOXVib0lSVHdQWVlNMy1RWFNmamVUbXBfcEtVLWF2Vm9qY3A0WGs2SEdLYzBxQ2dodFRNMFVaT2RKcnNmTVVqaF94M0c0cWhUSmRTMk1EMWpmQ1hsWDhZRkNuWXc5YWZaSmJIcmJSS0pnYUxyb2x2M2hNVmZsdXVicDdOZ0daYTBFNmIxbjQ2WWRfLTVvLTNUaEs3TlpLQlRmdXdIT08xZmhYbjlsMUF1VXdIdkxOOFV4QVRsMm5pU0RTUFB6cWNIVjdfMmhLUnF4MFlFWXhNaEZnSlRjR1BrZU4wZw?oc=5",
+   "summary": "Average US 30-year mortgage rate rises to 7.25%, the highest level in six weeks kare11.com",
+   "published": 1798739065,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798739460,
+   "id": "554647a3802bd6b6",
+   "score": 0.482,
+   "words": [
+    "rises"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
