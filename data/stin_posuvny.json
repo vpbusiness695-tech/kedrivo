@@ -2,86 +2,29 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 241,
-   "coin": "LTC",
-   "direction": "short",
-   "entry": 40.04,
-   "sl": 40.600651051325286,
-   "sl_initial": 40.600651051325286,
-   "tp1": 39.19902342301207,
-   "tp2": 38.91869789734943,
-   "tp": 38.91869789734943,
-   "qty": 29.70088258097063,
-   "qty_open": 29.70088258097063,
-   "risk_usd": 18.33,
-   "notional": 1189.22,
-   "entry_ts": 1798737060,
-   "checked": 1798822898,
-   "reason": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 40,04 $ pod 50h průměrem 40,59 $; RSI 14: 30",
-   "quality": 62,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -11.6,
-   "last_price": 40.41,
-   "sign": -1,
-   "kind": "stin",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: avalanche",
-   "news_title": "Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni",
-   "fees": 0.594612,
-   "slippage": 0.237845,
-   "funding": -0.222659,
-   "funding_ts": 1798819200,
-   "trailing": true,
-   "atr": 0.3737673675501893,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h -4.7 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 36.66,
-   "orig": "papir:141"
-  },
-  {
    "id": 245,
    "coin": "XRP",
    "direction": "long",
    "entry": 0.744935,
-   "sl": 0.7396507506954036,
+   "sl": 0.7499157506954036,
    "sl_initial": 0.7396507506954036,
    "tp1": 0.7528613739568945,
    "tp2": 0.7555034986091926,
    "tp": 0.7555034986091926,
    "qty": 2883.9910321302245,
-   "qty_open": 2883.9910321302245,
+   "qty_open": 1441.9955160651123,
    "risk_usd": 18.24,
    "notional": 2148.39,
    "entry_ts": 1798795882,
-   "checked": 1798822898,
+   "checked": 1798823468,
    "reason": "„XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Fin“; sentiment XRP +0,36 (18 zpráv za 24 h); trend: cena 0,7449 $ nad 50h průměrem 0,7448 $; RSI 14: 58",
    "quality": 66,
    "trend_ok": true,
    "suggestion_id": null,
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": 16.89,
-   "last_price": 0.7513,
+   "tp1_hit": true,
+   "partial_pnl": 11.43,
+   "unrealized": 22.13,
+   "last_price": 0.7539,
    "sign": 1,
    "kind": "stin",
    "signal_type": "zpravy",
@@ -92,8 +35,8 @@
    "sizing_phase": "A",
    "news_source": "Google News: XRP",
    "news_title": "XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Finance",
-   "fees": 1.074193,
-   "slippage": 0.429677,
+   "fees": 1.617004,
+   "slippage": 0.646802,
    "funding": -0.038313,
    "funding_ts": 1798819200,
    "trailing": true,
@@ -113,7 +56,9 @@
     }
    },
    "base_risk_usd": 36.48,
-   "orig": "papir:145"
+   "orig": "papir:145",
+   "tp1_ts": 1798823220,
+   "trail_best": 0.7552
   }
  ],
  "closed": [
@@ -15189,6 +15134,69 @@
    "gross_pnl": -8.1,
    "pnl": -9.09,
    "r": -1.0
+  },
+  {
+   "id": 241,
+   "coin": "LTC",
+   "direction": "short",
+   "entry": 40.04,
+   "sl": 40.600651051325286,
+   "sl_initial": 40.600651051325286,
+   "tp1": 39.19902342301207,
+   "tp2": 38.91869789734943,
+   "tp": 38.91869789734943,
+   "qty": 29.70088258097063,
+   "qty_open": 0.0,
+   "risk_usd": 18.33,
+   "notional": 1189.22,
+   "entry_ts": 1798737060,
+   "checked": 1798822898,
+   "reason": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 40,04 $ pod 50h průměrem 40,59 $; RSI 14: 30",
+   "quality": 62,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 40.41,
+   "sign": -1,
+   "kind": "stin",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: avalanche",
+   "news_title": "Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni",
+   "fees": 1.19755,
+   "slippage": 0.47902,
+   "funding": -0.222659,
+   "funding_ts": 1798819200,
+   "trailing": true,
+   "atr": 0.3737673675501893,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -4.7 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 36.66,
+   "orig": "papir:141",
+   "exit": 40.600651051325286,
+   "exit_ts": 1798823460,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -16.65,
+   "pnl": -18.1,
+   "r": -0.99
   }
  ],
  "equity": [
@@ -17990,14 +17998,14 @@
   ],
   [
    1798822271,
-   1492.24
+   1490.98
   ]
  ],
  "next_id": 246,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798822898,
-  1492.24
+  1798823468,
+  1490.98
  ]
 }
