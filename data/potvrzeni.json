@@ -20,8 +20,10 @@
    "direction": "short",
    "since": 1798812662,
    "until": 1798819862,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798815600,
+   "confirm_price": 48956.1
   },
   "ADA-long": {
    "coin": "ADA",
@@ -66,16 +68,20 @@
    "direction": "long",
    "since": 1798806683,
    "until": 1798813883,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "DOGE-short": {
    "coin": "DOGE",
    "direction": "short",
    "since": 1798807862,
    "until": 1798815062,
-   "status": null,
-   "trades": []
+   "status": false,
+   "trades": [],
+   "confirm_ts": null,
+   "confirm_price": null
   },
   "AVAX-short": {
    "coin": "AVAX",
@@ -112,8 +118,10 @@
    "direction": "short",
    "since": 1798814470,
    "until": 1798821670,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798815600,
+   "confirm_price": 39.72
   },
   "DOGE-long": {
    "coin": "DOGE",
