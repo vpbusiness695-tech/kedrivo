@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3070.94,
    "entry_ts": 1798758095,
-   "checked": 1798779061,
+   "checked": 1798779700,
    "reason": "„Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin c“; sentiment ETH +0,11 (44 zpráv za 24 h); trend: cena 1 598 $ pod 50h průměrem 1 619 $; RSI 14: 45",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "432",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 11.53,
-   "last_price": 1590.7,
+   "unrealized": 12.82,
+   "last_price": 1590.03,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 3435.07,
    "entry_ts": 1798763486,
-   "checked": 1798779061,
+   "checked": 1798779700,
    "reason": "„Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Storie“; sentiment BTC +0,22 (99 zpráv za 24 h); trend: cena 49 164 $ pod 50h průměrem 50 338 $; RSI 14: 37",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "433",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.99,
-   "last_price": 49172.4,
+   "unrealized": -1.22,
+   "last_price": 49147.1,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -29806,14 +29806,14 @@
   ],
   [
    1798779061,
-   -420.66
+   -417.6
   ]
  ],
  "next_id": 424,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798778464,
-  -412.55
+  1798779700,
+  -417.6
  ]
 }
