@@ -1,85 +1,5 @@
 {
  "articles": {
-  "1292626c7c4ba49d": {
-   "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges",
-   "link": "https://thedefiant.io/converge/markets/blackrock-s-bitcoin-etf-options-rival-four-crypto-exchanges",
-   "summary": "IBIT made up roughly half of the open interest in Glassnode’s comparison, putting a single US-listed product on par with four crypto exchanges combined.",
-   "published": 1798591163,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798591265,
-   "id": "1292626c7c4ba49d",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "7304ba6bc1cc2e09": {
-   "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/21shares-to-liquidate-ethereum-solana-and-dogecoin-etfs",
-   "summary": "Trading in the three US funds is expected to end Jan. 28. Investors who keep their shares will be cashed out at the funds’ Feb. 4 net asset value.",
-   "published": 1798591146,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798591265,
-   "id": "7304ba6bc1cc2e09",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
-  "417735218cbf1939": {
-   "title": "Solana Price Prediction 2027: Can SOL Recover to $150? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGZZLVFONXlTaXhCdTh6SFVwU2k2blh2d2U4dXZ4ZnZ4VFFDUVBVU1lab2gxUW5aZ0RWRVdqVlZQVFZBSGMtVHhkRWFJbVlLRlVtaXJwaUtMUDJDZGUzYjBzUnJGQmJhRUptRzRCZ215WDFhSmtYblJSUnV0d0VGZ29CMHNrdw?oc=5",
-   "summary": "Solana Price Prediction 2027: Can SOL Recover to $150? Coinpaper",
-   "published": 1798590949,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798591265,
-   "id": "417735218cbf1939",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fb197fb71096fd04": {
-   "title": "Dogecoin Price Prediction: Can DOGE Recover From Below $0.05? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUlR1bk9jc1JVdHN0NFhJaWI0SElmZ1FMX3ZnQ2o2V29Fd1lSX1lTS0h6ODlXbHQ2MjJhTDZ1Ym5PN3g2NHdjdDZKbEFycE96Q21kdHFBSGZVRklMTURlY2RTUWtld1VVZVlWUG8taFEwR2lBMURQRnQ1bGxudGFFSDJmNFdndVV1bzFQczR1QQ?oc=5",
-   "summary": "Dogecoin Price Prediction: Can DOGE Recover From Below $0.05? Coinpaper",
-   "published": 1798590949,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798591265,
-   "id": "fb197fb71096fd04",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "127d8128f1c17095": {
    "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1BPZzA5UmN3VFByQmhnQU5pWkZoSWlrU0VqZjV0WE51bGY4bjh1bERYT1BUWEd0dDBaWHFjM200MHZRTUFpWC1xbV8wNGUyOWIzZjVZMWtuNi1UaWNQejNPSFV2V0M0RF9nXzVrZjlFV3V5VlREZ1E0SUZnUFFuczVyNWpqZ1Nrd2dtYWFPRWxxNUEwSVc1cUszbWVhUGEzam5USXVTcmg?oc=5",
@@ -134,25 +54,6 @@
    "score": -0.221,
    "words": [
     "lower"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "57eda7357cf284e4": {
-   "title": "Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates - The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVRvd0pQT1BrbHZVbERxV3I4N2dKQW96Ny12RDhjSHVxQy04SFpuMWw5NTZWd1EyaTBoQndWbW9nM2FoRU0wcDZzWUlqUE9PRWVpdzBYVzJhSmJrMlJTNkgwV3F6WjM1aFBRX2RQd1c2NXY4VjdIRTRMWUNRenhUc1VjWG1RVVVKQ0U1NlNoNzhzWnBmbTQzbm0zeDBaQUJ0X2E2MmxLUjM0NlZobzk0U1hObEo0TDRIaEttTmhEOS0xUl9LTU1CRmpn0gHQAUFVX3lxTE9wWXB5M2lfellzS2cyZlkzRUhXeVZ0YUZLZDZJQ1E2Q0pyajRGc0dQTHliVGJUZ1l5c1B2cWVyanVyOEFPV0h3SnNTcnh1Q3VGUnVCS0kzdmFnaUpGZTlfOTk4clhXYnZzbWViN1hzSm9iem94T3loQXBrQXJVM1hpbVdodVRscFJfbUZjR3JuZERKNm56SW5LT0MwdnRQZ0dVRHB5bFR6SnRmNVRLckZXS1lQZXJyYzBWLXVrVXZCc2dnTDNTZDZtNFlzLXlwMjA?oc=5",
-   "summary": "Why Goldman Sachs expects US inflation to fall in 2027 and when the Fed may cut rates The Financial Express",
-   "published": 1798590960,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798591884,
-   "id": "57eda7357cf284e4",
-   "score": -0.422,
-   "words": [
-    "fall"
    ],
    "coins": [],
    "macro": true,
@@ -449,25 +350,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f1297ad414bee0c8": {
-   "title": "Bitcoin (BTC) - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNLU9YSXlVUGt1bWttNGl5emRkRHdxTG52YThZYjRQeEc5ZWswM2pUdkw1N2pMb18tbDRwOFVrNEFURUxlU1JmR3VRYU0yMFBEdExKNkMySi11Nk9TYXo3MHhhX18zWWFnZlppZXdwVGdKLXdaTFZNZUVncXM4OXIyLUt6NEpsSlk5eWxVblpEZFZBS2pyLUZOYUxZVld0UW9XcmlaeDZ1a1VHdzRmak4tN2tIMG1paWM3ZmVYN3dTbThjZFlpQWhWTGcyVDNyTGtaRXo4YnhTUnNIWUQzbzN6SDExZGhDY0Z4cVpvT2FFSFZPVUgzVTA1eVQ1U3lWZ3ZxMUhnM1dRQ1pYTGg3Z3c2YlpqRDZ0UnVncEZjajJxTzFMR0NPc3VCYktWZw?oc=5",
-   "summary": "Bitcoin (BTC) Moomoo",
-   "published": 1798591080,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798594870,
-   "id": "f1297ad414bee0c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c96ad2bbacc25f0a": {
    "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027 - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTliRlcyekN2dGJiYmJnb2xzY2N0ZFN4VnhtNG5teHlPcHdGY0x2SllSbGpBT1Q2Q3NGMkRDd1VKbnc3QmRDbjBYcGxIVUFsVnM2ck1UczFTbmpVQXk0WGFBSE1NY1BobFVTWC05WXRvb28tM2F4X2lRUjhkVHF6ajlhSjBadElhWXlWdU91UF91RXZha29UNk9MU3Q?oc=5",
@@ -543,29 +425,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "6b6bc0062eab615b": {
-   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUJnWXN3dG5kXzUxZzN5ckxrUXNZTWhEV0gxRnNDcTdfOE1LNVdfakRQcllvTXBIUjJCaWdWLVQ5R3ZvbVVmRnZ2SllTNElVUU56ZHJZZkZfQ3cyXy1ENEZsb25ZMjE5T0RjMGxkTjNobU5UMWhZanctTVdUZ0ZyRW9YQ191OWhsMGNLMWVzR2N6bUtKNXJ4WDk3NE0zaERHUUZSTw?oc=5",
-   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
-   "published": 1798590919,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798595476,
-   "id": "6b6bc0062eab615b",
-   "score": 0.291,
-   "words": [
-    "crash",
-    "recovers",
-    "surges"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
   },
   "e350d71d98b3cf9b": {
    "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
@@ -857,25 +716,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2c455fc39b8d8135": {
-   "title": "Brazil to Impose 24-Hour Delay on Crypto Transfers Over $10,000 From January 1, 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObkdwaUJNRFFFUmF6cnlwSVFHNG12V3pWQUlGZjg0WWl6VXAxelZoRkwzSF9HRVJyVTI2eUVURXlrMkJPbnFSNUhobTRqa3ZjLV83WEJuNkFmZFV4bzRNRlltUVJIcS00eDhuOEQxdTBmcmlXRWZaOEpnVmo5WVptZV9vVjB1OEdIUzZBcDYzRjVUbG5VNi1Vbk9ZbklBd3FWZTBVVmF0LVAtTFIxRk12TlNacVdzOXF6X3BDX0ttbm1jWU5Tb0lyU0xHMVpOTnRNWTNSZS1pYm9RdzhOWkE?oc=5",
-   "summary": "Brazil to Impose 24-Hour Delay on Crypto Transfers Over $10,000 From January 1, 2027 TradingView",
-   "published": 1798590960,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798597891,
-   "id": "2c455fc39b8d8135",
-   "score": -0.422,
-   "words": [
-    "delay"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b3bc1248206b39e7": {
    "title": "Gold heads for worst year since 2013 as iron ore and oil extend commodity downturn - Yahoo Finance Australia",
@@ -29911,7 +29751,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "8e7c23a8c804efe9": {
    "title": "AVAX: a +4.47% Day and a -1.53% Week Point Different Ways in CMC Data - CoinMarketCap",
@@ -32898,7 +32738,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "597d0e8dda6ed45d": {
    "title": "NVIDIA Tokenized bStocks Price (NVDAB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38181,7 +38021,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "adeec74cb8a4af50": {
    "title": "FIGHT price today, FIGHT to USD live price, marketcap and chart - CoinMarketCap",
@@ -38198,7 +38038,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "c59978682f6f5ae5": {
    "title": "Bitcoin Down 44% in 2026 Through Dec. 30 as VVV and HYPE Gain - www.tokenpost.com",
@@ -41697,7 +41537,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f330dc10dd018c82": {
    "title": "BNB Chain says real-world assets hit $6.6B in distributed value - Crypto Briefing",
@@ -46063,7 +45903,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "b6938e5ef76ef1e3": {
    "title": "Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations - Vocal",
@@ -46298,7 +46138,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ffe05d4cdcdb6086": {
    "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
@@ -46634,7 +46474,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "08daaf680f429873": {
    "title": "BitMine Stock Edges Up as Bitcoin Surges Past $50,000 - Benzinga",
@@ -48762,7 +48602,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "bdf2b964cc3dc7db": {
    "title": "Crypto Litecoin LTC/BTC Chart 4 hour - Finviz",
@@ -53176,7 +53016,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 5
   },
   "c4fa6f8801981b07": {
    "title": "TermMax price today, TMX to USD live price, marketcap and chart - CoinMarketCap",
@@ -53193,7 +53033,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "40ca509193869ef7": {
    "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes - Cryptonews.net",
@@ -53270,6 +53110,80 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "7083da1fbea14dd7": {
+   "title": "River AI Releases Its 2.66 Trillion-Parameter Model",
+   "link": "https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model",
+   "summary": "River-1-Base is available for commercial use under River’s own license. The full download takes up 5.32 terabytes before developers load it into memory.",
+   "published": 1798763488,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798764070,
+   "id": "7083da1fbea14dd7",
+   "score": 0.075,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ebdafc33b4d4370e": {
+   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vaU1sNC15Rmx1bmd6cVdUbXVDQWZ6TnoydFBmbDBZSk5HYkNKQkxaVkdkX0psSGZCcXcxUndJTU9QelB0MXBLRFJMQ3ZrMU5qRkR4eE5TSG0?oc=5",
+   "summary": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session Cryptonews.net",
+   "published": 1798761905,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798764070,
+   "id": "ebdafc33b4d4370e",
+   "score": -0.422,
+   "words": [
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bacf04e1427ceb2f": {
+   "title": "Binance Asia Pte. Ltd. Receives Full License to Operate in Gelephu Mindfulness City - Binance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDZnRVltcHJNdmppVnBOSVAybVZiRWk5TEpOa0xNa0tpajBtV1c0ZmVyek5JY0FxTXRvTXV6SXRIMnBndnltVGV6X2ZLQnBWQTE1MkNzOWpPZVlnMkZkcnZhMEJvekpqWmZPeDN6RGpZMkVhelBySlRCQUdGV1gyVlRkTTJZV3U3ZFltWmtVb0I?oc=5",
+   "summary": "Binance Asia Pte. Ltd. Receives Full License to Operate in Gelephu Mindfulness City Binance",
+   "published": 1798723154,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798764070,
+   "id": "bacf04e1427ceb2f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "90059a08a726caa0": {
+   "title": "Ghana Regulators Require 70% Cold Storage for Crypto Custodians - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YQTZSR014UWdzSHpjaFhtOHZ0cDlsUHlVZGNQYjA0OEFyYlY4VHgzZEdXSDF0bmZ4cHRZRUpDWnFZR0lpUVFxbGRvRVpMY2dyVXJITS1uMnNKR2M?oc=5",
+   "summary": "Ghana Regulators Require 70% Cold Storage for Crypto Custodians TOKENPOST",
+   "published": 1798762320,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798764070,
+   "id": "90059a08a726caa0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
