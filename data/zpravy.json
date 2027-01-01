@@ -1,44 +1,5 @@
 {
  "articles": {
-  "e350d71d98b3cf9b": {
-   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-   "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
-   "published": 1798595658,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798596110,
-   "id": "e350d71d98b3cf9b",
-   "score": -0.691,
-   "words": [
-    "ban",
-    "purchase"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
-  "6726da99780c2fdf": {
-   "title": "Ethereum Pauses Automatic Attester Slashing Starting Jan. 7 - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDBoN3U5eFZWMzEwRnJzR2hkdFNQNkZqbXYwcHRSWFR5Wm1maGlzRVdmV2hRejNkYW1XMHVvYnc2OEg5cXl0MVVKYWVnN1gwMzNpZnNxYTRLNDBreHdqUHN3R2Q3NG9DQy1mUmJGQUVITldmMUV6R1FaaGh5c2wxSkk0RmR4SmNEcU9MTHA0Zw?oc=5",
-   "summary": "Ethereum Pauses Automatic Attester Slashing Starting Jan. 7 Briefs Finance",
-   "published": 1798595520,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798596110,
-   "id": "6726da99780c2fdf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "117734a5679460b3": {
    "title": "Solana consolidates despite Raj Gokal leadership buzz and governance change - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR3B2WTFMMGYyRFJyRG10RTBoMWNwSk5yMTM5b0Q4c3RmbVdoWW5vNk5odW51M05IM1VHeGN1V1liLTRiZnZBQUhlbVFIa0N1eDlKTFFfYkdpelJEamNmX29nbDBCWDZTNlhWNnRJbm0xaWZmREpwZ2ROVmdoR0ZLdHpkWkVUZTVwVi1sM2lPU1BUd1ZmZ2hqRmlrdDRkQQ?oc=5",
@@ -175,23 +136,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b3bc1248206b39e7": {
-   "title": "Gold heads for worst year since 2013 as iron ore and oil extend commodity downturn - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVjBhQ0syS1pzbXVYZ3ZNWXNObnVwcHViRi1fSk5YeHY5Vy1pY0FIVU1RLXpCX2xGYUVOejI2WlUyWXkyNmlEa251NXFWY1lzeWY5dTZad3VrWHNyWkZtWi1ubTZCYTJOejhsck9scXFxZkVUQzVqMTZUeFBncGNuUUlR?oc=5",
-   "summary": "Gold heads for worst year since 2013 as iron ore and oil extend commodity downturn Yahoo Finance Australia",
-   "published": 1798595700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798597891,
-   "id": "b3bc1248206b39e7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "7bf180b40472159a": {
    "title": "Gold holds steady as markets await Fed minutes for rate clues - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWHJLSUp2VF94UVh6RVM2R3pWRnZFVUJ3dmtVd1JVbGFLQ194eFJDazZ5ZTQxU3hqMnFnU0RtdmFnVHpKbmZmSHdJRXVaTnhWV3U4UE5rUjZ3OFR1cnRXamdaQjFLQjY0OGhZLUFBWkhTakh0aTJjUWExeXdMNGFUNEY0N0pNSG9neUc2RlQwcHZUSWpNZ043c0dIdl81WHhTTkRPY0VpSVRodE5vaC1aY1dmU3RVWG00NW9nRWJEc1Nvdy1XRFN5dUl2b2xHYlhMeF9WUjExONIB3AFBVV95cUxQZnNqbXJueldPejZHc0lyQTM3N3g0Rl9EZ2dDaE5nVzNVcUFJM3Z4QTNaTThQZ241eWR6NGhiVTlZRHZBQWtSTFB4ckl4ZEcwTlhRWi0tdS1Eb1RacHNmREJydk4wRmszb1VoZVRjVGkwZm9GNmE1TmFYVW5JR29mX2M0T0VuUU5LS2xrc0xfNFVfQTdiNlI4S3ZZdThRQkVUUHV0ZXdZdEh5aVQyNmFrZC1JRVZIVHRxNW5kVEg4SDE2M0NIOWJfRXFoa3lxVXVCa1QybkZ4cGdieV9D?oc=5",
@@ -208,23 +152,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "83b381eab6b17e5c": {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:72b9e1cfe094b:0 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWOUF0N2dpeDNSU3RsOGoydGwwQ3hhNWZIa0twaG5mMEJJV09jc185eVUwaFYwWnQ3VnJ0R0dnUU5aX3hwdVJUMHE2SHJrVTRSbkpJbENDSE1HR3hCTy1jN0hVWFo0Z2M?oc=5",
-   "summary": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:72b9e1cfe094b:0 TradingView",
-   "published": 1798596060,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798597891,
-   "id": "83b381eab6b17e5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "1d5e9028ff379e9c": {
    "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
@@ -53121,6 +53048,78 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ef48cbf61a1fded0": {
+   "title": "🚀Bitcoin Soars Above $72,000 - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMTEQwak1tQk14QjA1c1hkMTh2UXVqVzg2VzBLUFN6UW8yTkZFRjJiOUhhMy10Ukp5UE9BUlhIdGlvcmpVeTNZVnhvaFVhbXdEMTUzdzdrcTdVVGho?oc=5",
+   "summary": "🚀Bitcoin Soars Above $72,000 The Defiant",
+   "published": 1798763902,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798768892,
+   "id": "ef48cbf61a1fded0",
+   "score": 0.834,
+   "words": [
+    "soars"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0afb47b7f1a79e14": {
+   "title": "Which Altcoins Could Lead the Next Crypto Bull Market in 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1ktekVGcGFZZmtFSng0Q053VXJydFFDLVlKYVFEZFdXdTM0NEtzVHJuTU0xTUkwdTZWaGQtNzdtVXM5MFVqdm83SnZiZjJlN05zaEpjS1hmS3BXYjBfZ1hvbERsUXBWaS04WGRuUHhualpOSFk0dlJrWnNicFF4bWRUY2xyb1N1MVVzaGFlQzBjWE45RTg3aWxaRW5Cd1RCcjBIWHoyQW1KTXdMYUR3NVpDazlUVWN0NXZqVg?oc=5",
+   "summary": "Which Altcoins Could Lead the Next Crypto Bull Market in 2027? 24/7 Wall St.",
+   "published": 1798767780,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798768892,
+   "id": "0afb47b7f1a79e14",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56fcc64e0ce1bbff": {
+   "title": "StarX Network Update Changes KYC Rules as New Contract Nears - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDRZVlNWOGFJeXA5TnJHMDdlTFA2M3BPdGU4NWpzOHJsY2xfX3V2WFZVcVZrOHVKcEtMa2pIbjE2dzlrYUZ5ZExhekJIejk2aVhfQmdqOFNDV29kaWRwTVBURHNYVXJmaHkwMTNZNkV3WUlKSEMwRUNLYUhianNzZ1hpRGFZM0NOQ0ZBWDVjdw?oc=5",
+   "summary": "StarX Network Update Changes KYC Rules as New Contract Nears CoinGabbar",
+   "published": 1798717800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798768892,
+   "id": "56fcc64e0ce1bbff",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "178787fbcb4b4893": {
+   "title": "Romania Gives Regulator Authority Over Crypto Service Providers - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qVENnWDM3eGkyQjlzajBsTGpZVUZneXN6RVpReS1MYmViOC1zR1Y5SmpScXZQb201eGlnR0NwV2htR3QtWXVXOWFxTWk5QURFTGs1V0MzR2NocGs?oc=5",
+   "summary": "Romania Gives Regulator Authority Over Crypto Service Providers www.tokenpost.com",
+   "published": 1798767540,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798768892,
+   "id": "178787fbcb4b4893",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }

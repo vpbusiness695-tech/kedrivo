@@ -10,7 +10,7 @@
  "navrh-DOGE-long": 1798018874,
  "navrh-LINK-long": 1798237278,
  "navrh-ETH-long": 1798330274,
- "navrh-DOGE-short": 1798456870,
+ "navrh-DOGE-short": 1798768892,
  "navrh-BNB-short": 1797447061,
  "navrh-AVAX-short": 1798758095,
  "navrh-LINK-short": 1798034491,
@@ -4085,5 +4085,7 @@
  "zpravy-bcfa31bee5e7e4f1": 1798763486,
  "zprava-bcfa31bee5e7e4f1": 1798763486,
  "zpravy-ba7b56f4bd3fbe4b": 1798767089,
- "zprava-ba7b56f4bd3fbe4b": 1798767089
+ "zprava-ba7b56f4bd3fbe4b": 1798767089,
+ "zpravy-ef48cbf61a1fded0": 1798768892,
+ "zprava-ef48cbf61a1fded0": 1798768892
 }
