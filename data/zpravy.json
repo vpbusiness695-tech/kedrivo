@@ -1,43 +1,5 @@
 {
  "articles": {
-  "f5ce64245909b0f3": {
-   "title": "Which US Crypto Rules Can the New Congress Undo in 2027?",
-   "link": "https://bitcoinist.com/us-crypto-rules-2027/",
-   "summary": "A stablecoin issuer can start a bank transfer on time and still leave you waiting. For Kalshi customers, a judge could decide which trades stay on the screen.",
-   "published": 1798604544,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798605087,
-   "id": "f5ce64245909b0f3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "62a5728b843e5d65": {
-   "title": "How Bitcoin Could Capture up to 10% of a $600 Trillion Global Asset Market - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xSnpRT3haU1ZLMkQ1MGZVbDhWMDJzcnRDelZkREJpc3o2LUdGV3llTFp3TzVjdktUT09RQ3Bib2wzZnduR1lwZHNLVXVDdno4RXBFcU54VnU?oc=5",
-   "summary": "How Bitcoin Could Capture up to 10% of a $600 Trillion Global Asset Market Cryptonews.net",
-   "published": 1798604657,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798605674,
-   "id": "62a5728b843e5d65",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1a0184203cbc65f9": {
    "title": "Coinbase’s Conor Grogan says 20,800 more Bitcoin may belong to Satoshi Nakamoto - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UNVoyRGRIT1Z5eVJKZ3VQb0M2QlRjQUI5bWdqUEx4bzRibUczTHVQV2dwNFc4ME9JZ3FobzhlSW1UNUtVQ1B3VF9FWVAtcF9xMkwzeHZEbHk?oc=5",
@@ -143,23 +105,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "98ad937af9dbc198": {
-   "title": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWVR2S29IMlJtVGpPd0diMTdlMGk0Ync4M3h4UTl3bEpjSlNDU3BueTVjU0FhVzg2T2tBZjUxN1Q3ajM3S18xbGNYTXVrWDZ3aERSdU9NemhyWkY0cVh6MF9LaUc5Q0ZQdmJrTjFYUExLTXdMS1ZEdnBwN2p3VFVtQTJrbUFXSGhoSnNZTXRQaE1LZXQ2MURqYUZJaW9GZFdrUFBaM3hycGFUVW15OU9IZXpadTd5amhwUV9wLTNIbFlLb0wzQW1BRWg1cnd0UndFdnpMQi1CZllOa2NKNDVyWHNZaUNKa3dXNHg1S01RQi1ac1hxdGhMZzhJU2g5QQ?oc=5",
-   "summary": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China TradingView",
-   "published": 1798604520,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798606269,
-   "id": "98ad937af9dbc198",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2a5f748f9394e8f4": {
    "title": "Strategy’s 12% dividend stock lost investors 12% in just four weeks",
@@ -1066,23 +1011,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "38d6f13085b5ceae": {
-   "title": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaVZjdGt0OGFGYnpLZ0JZVUNCQ2ZZaFBrWmU5NU1FRjhCd3ljY0JRa0JDa05TMjNDb2NvQ0lEU1M5NFNyTVNpc213VlIwdkJfbTFxRnd4WGIwNzhmSHVxc25FTG1qZUJXWUVEX1RVVkhvT1ZHQVQzMTBmTHN3dk9ST20ta2FrMHFoN01Oc2t3Y25sRE1XeEE?oc=5",
-   "summary": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China Yahoo Finance",
-   "published": 1798604520,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798611092,
-   "id": "38d6f13085b5ceae",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "f18590c4aefb615a": {
    "title": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name' - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcnBjSEpZTzUyY2FRVHVPS1dFMnZFbHNpWnJJZXpWVUdqQ1dUdWlMdVYxejJNbXNuZzJhUmcwZmhvWXVsY0k0Sk90aVRIR2tUUlNXTS1TNkVoMGQ4NUxtM3kxMVh2QVVRN2VlN1J1ZTJYaDNuaHEzVllOMXpMbWZvek1uZ3BJX2wyVmVRcUxmZGl0ZkNyLUs5LQ?oc=5",
@@ -1391,25 +1319,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4c160c151ccc16b8": {
-   "title": "North Korea Stole Record 9.3 Trillion Won in Crypto, Seoul Says: 33 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLUhhZWQxS3l4d2pnbnYxOWlZQ1lQUXVIR1FNNnc4c0JZeVlZbE5ub3IyMVlJQWJhWWdnUEFuQm5ZUGQ4VXpBTWVMOEtmZkJMTktVem4xRVY2cnVyTmhQdHdraExxX0dfMlZuQ085ZWZJd0xqYjJYWDhGcmtfV3JnajBtVngyLVRZdHlucjdNNzcyNXJreFdURzlrbEpaa3ViUE9XM2hRT0ZEZlhpd1R3OEVtTm5tbW9YcE1OWWVhWDA2cVV4UnE5dDZvOTRvc3lf?oc=5",
-   "summary": "North Korea Stole Record 9.3 Trillion Won in Crypto, Seoul Says: 33 outlets compared NewsCord",
-   "published": 1798604803,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798612287,
-   "id": "4c160c151ccc16b8",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "3989503db1166113": {
    "title": "Cardano price on 29 Dec at 10:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -8338,28 +8247,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "b6f73345fbc7acb1": {
-   "title": "Coinbase Says Attacker Exploited Solana Deposit Flaw in $87.5 Million Loss: how 9 outlets framed it - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc05RVTV5TE4wNEs4R1dBTVU0NC1uZ0M5MXBiOGdsd2MzbDNZVW10MjdFZF9yc2xncVNfT2h5VWRPb0ZWZUdJUXhqaXRqX2N0dWlNcXZTMHNuT3RMMzNJd1BHV1BISFpTSFpZQ0djT2xXSF9odkhJdDU0U0RRWHBYd2ZISGNzYno4TkJZY0FBYVVXbWVTSGFuNFhFRUlYdWQ1MmN2aDRQOUNZQXFEUC10TjVmcXBvM0ZyR1J3bnMwODlZQmtoWnRFcTdHeDc1cDZTbjFhb1VwTWo4SUVQU05r?oc=5",
-   "summary": "Coinbase Says Attacker Exploited Solana Deposit Flaw in $87.5 Million Loss: how 9 outlets framed it NewsCord",
-   "published": 1798604975,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798636271,
-   "id": "b6f73345fbc7acb1",
-   "score": -0.981,
-   "words": [
-    "exploited",
-    "loss"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "f38d0024cd2cbf2d": {
@@ -35787,7 +35674,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "94ae07c814040922": {
    "title": "Waystone Authors Will Let Bitcoin Users Keep Current Signature Curve in New Addresses - unchainedcrypto.com",
@@ -51878,7 +51765,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "3f43a78d3a206435": {
    "title": "Litecoin price Today at 10:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -52538,6 +52425,84 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
+  },
+  "eaa9a2d571b6361f": {
+   "title": "Lido releases post-quantum Ethereum validator key tool - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV0cwLTd3SU9CZThpblNjZ3NDWmthVGpIUXJOV1VsTXJFUUlsc0M3MFZlbTNCNzEwTmwyblFRQ2NBWXBjVC1fNWNzTTNCcGpTdENmd0ZZZ183Q2dBSVZtS0JhelpQSzlXazRJZDVMcEFQUGhHWWh3MkxMVFZWcEVHUFhqM3ROR2lkaXVVbmZ5T3pMQTFmVG1sekVZT0JvQldITXNuRGItN2dlT0ZlazFWMWd3bER6cHhzX1JSaENSVFhRcE10QS1lTHpzYWZiM1RDTnhfag?oc=5",
+   "summary": "Lido releases post-quantum Ethereum validator key tool grafa.com",
+   "published": 1798771958,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798777883,
+   "id": "eaa9a2d571b6361f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "79e667677857358b": {
+   "title": "Crypto's Center of Gravity Shifts From Dubai and Singapore to New York as Wall Street Tokenization Becomes the New Growth Engine - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iUklVT2UtVzVNTTVYRjRjcHBPNnAzY3dZY2JhUW1CNElqQjNvTTgwdUFWdGRuSy1GalZqb0xCdVR1YTVOOWlDYWNaWkM4UkdrdWZGM2NUR0U4a2JCNjdld3BoSDBiX1kzeHhlMWw5cHBsaFdwZ3c?oc=5",
+   "summary": "Crypto's Center of Gravity Shifts From Dubai and Singapore to New York as Wall Street Tokenization Becomes the New Growth Engine BigGo Finance",
+   "published": 1798734300,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798777883,
+   "id": "79e667677857358b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c78a6c78ff9b2fa9": {
+   "title": "Solana ETF Faces $6.5 Million Exit as Token Slides Nearly 49% - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOWd4VFN0YmRwTFhKREx6WnVxajFkeGs5LXRmOGU4dHNndEV1UHg4eHNnZUlWN2M1aWJscjFUb2ZnSXpGN0NiN3FOZVNwOGQzNWNSRVVPNkxjOHhrN2dKcER3ZkdYaU14ZmdSZ3ZRNjI4QWN4NDZIYnpTdFFBTlZlbGxQUFdfS1Z6REJreWZRdVlEYUJkY3A1V1Q4WHBKS2JOTGhyN3ViX1NWQQ?oc=5",
+   "summary": "Solana ETF Faces $6.5 Million Exit as Token Slides Nearly 49% TipRanks",
+   "published": 1798711462,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798777883,
+   "id": "c78a6c78ff9b2fa9",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "09c0c3da91c976aa": {
+   "title": "Solana ETF Loses $1.18 Million as Quarterly Slide Tests Investor Conviction - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRDBnWlpHMDNlZkdBT0l0ZG1uTzVsYXBMd080RHpCQlVqcmNJdWhHWHB5MjhjN2pLMF9kQzZIY3VoNVFiNVZZMFhkMzd1R1NLSUlvZTc0YnRTZ1JBUDhNY0R1eDU4dkE3dElkcGdZUFJ2am13LVozYXRIQ05JR0ExUU1yNC04VG10LV96Vk5Yb3ZhdEtZQ3ZsVy1Ed2l2bXFoOHZnejktb2xZVG1kTG9HYUV4TUNaVG9fYVF6VFZ3?oc=5",
+   "summary": "Solana ETF Loses $1.18 Million as Quarterly Slide Tests Investor Conviction TipRanks",
+   "published": 1798711450,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798777883,
+   "id": "09c0c3da91c976aa",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
   }
  }
 }
