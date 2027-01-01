@@ -2,64 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 423,
-   "coin": "BTC",
-   "direction": "short",
-   "entry": 49164,
-   "sl": 49647.33176513096,
-   "sl_initial": 49647.33176513096,
-   "tp1": 48439.00235230355,
-   "tp2": 48197.33646973807,
-   "tp": 48197.33646973807,
-   "qty": 0.06986972152925716,
-   "qty_open": 0.06986972152925716,
-   "risk_usd": 38.6,
-   "notional": 3435.07,
-   "entry_ts": 1798763486,
-   "checked": 1798801288,
-   "reason": "„Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Storie“; sentiment BTC +0,22 (99 zpráv za 24 h); trend: cena 49 164 $ pod 50h průměrem 50 338 $; RSI 14: 37",
-   "quality": 74,
-   "trend_ok": true,
-   "suggestion_id": "433",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -33.24,
-   "last_price": 49608.0,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026 - TradingView",
-   "fees": 1.717537,
-   "slippage": 0.687015,
-   "funding": -0.188489,
-   "funding_ts": 1798790400,
-   "trailing": false,
-   "atr": 322.221176753977,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr nad 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "na BTC se nevztahuje"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "zprávy nepodporují short (sentiment +0,23), skóre kvality 34 < 60"
-  },
-  {
    "id": 428,
    "coin": "DOGE",
    "direction": "short",
@@ -74,7 +16,7 @@
    "risk_usd": 19.3,
    "notional": 1830.87,
    "entry_ts": 1798788069,
-   "checked": 1798801288,
+   "checked": 1798801876,
    "reason": "„Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning builds ahead of 21Sha“; sentiment DOGE −0,15 (5 zpráv za 24 h); trend: cena 0,0465 $ pod 50h průměrem 0,0466 $; RSI 14: 56",
    "quality": 68,
    "trend_ok": true,
@@ -132,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 2397.28,
    "entry_ts": 1798788069,
-   "checked": 1798801288,
+   "checked": 1798801876,
    "reason": "„Why Is Crypto Market Down Today? Liquidations Rattle Bitcoin - CoinGabbar“; sentiment BTC +0,05 (80 zpráv za 24 h); trend: cena 49 488 $ pod 50h průměrem 49 711 $; RSI 14: 55",
    "quality": 64,
    "trend_ok": true,
    "suggestion_id": "437",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -10.13,
-   "last_price": 49608.0,
+   "unrealized": -11.55,
+   "last_price": 49637.3,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -190,15 +132,15 @@
    "risk_usd": 38.6,
    "notional": 4547.63,
    "entry_ts": 1798795882,
-   "checked": 1798801288,
+   "checked": 1798801876,
    "reason": "„XRP Price Prediction 2027: Can XRP Really Rally 1,960% to $15.61? - CoinGabbar“; sentiment XRP +0,34 (17 zpráv za 24 h); trend: cena 0,7466 $ nad 50h průměrem 0,7448 $; RSI 14: 61",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": "438",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 36.28,
-   "last_price": 0.7514,
+   "unrealized": 37.5,
+   "last_price": 0.7516,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -27461,6 +27403,70 @@
    "gross_pnl": -33.56,
    "pnl": -38.24,
    "r": -0.99
+  },
+  {
+   "id": 423,
+   "coin": "BTC",
+   "direction": "short",
+   "entry": 49164,
+   "sl": 49647.33176513096,
+   "sl_initial": 49647.33176513096,
+   "tp1": 48439.00235230355,
+   "tp2": 48197.33646973807,
+   "tp": 48197.33646973807,
+   "qty": 0.06986972152925716,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 3435.07,
+   "entry_ts": 1798763486,
+   "checked": 1798801288,
+   "reason": "„Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Storie“; sentiment BTC +0,22 (99 zpráv za 24 h); trend: cena 49 164 $ pod 50h průměrem 50 338 $; RSI 14: 37",
+   "quality": 74,
+   "trend_ok": true,
+   "suggestion_id": "433",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 49608.0,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026 - TradingView",
+   "fees": 3.45196,
+   "slippage": 1.380784,
+   "funding": -0.188489,
+   "funding_ts": 1798790400,
+   "trailing": false,
+   "atr": 322.221176753977,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "na BTC se nevztahuje"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují short (sentiment +0,23), skóre kvality 34 < 60",
+   "exit": 49647.33176513096,
+   "exit_ts": 1798801380,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -33.77,
+   "pnl": -38.41,
+   "r": -1.0
   }
  ],
  "equity": [
@@ -30262,14 +30268,14 @@
   ],
   [
    1798798882,
-   -621.74
+   -627.11
   ]
  ],
  "next_id": 431,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798801288,
-  -621.74
+  1798801876,
+  -627.11
  ]
 }
