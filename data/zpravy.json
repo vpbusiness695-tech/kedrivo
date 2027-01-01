@@ -1,143 +1,5 @@
 {
  "articles": {
-  "1d25480b4764767e": {
-   "title": "Oracle Arranges Up to $15.7B for OpenAI Chips, Report Says",
-   "link": "https://thedefiant.io/frontier/ai/oracle-arranges-up-to-15-7b-for-openai-chips-report-says",
-   "summary": "Broadcom would provide the financing, The Information reported. Oracle disclosed a matching credit line secured by the equipment, with no borrowings outstanding as of Nov. 30.",
-   "published": 1798613102,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798613476,
-   "id": "1d25480b4764767e",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e05e4e3a48d7d3df": {
-   "title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3dRUWtoSnNXVGxhTGdob281ZVItMUdlbU9md2JPS0ZvQy1lNWR2OTJHcmxsUXVjUzEyT0hGZldxS2VvRjBQZ0VmcGZuenc2U1BBaExPTlFTckp2dzBBckplT1RiRlB1bzJZWldBQ3pnNkhLZzdEYy1rd2ZNX3ZpT0JTRUJ6ck1zX0lwZVkyR0NqaFFybjlZd2E5cGJlQ01WRkRURE96bHQ5RmotQzdWUnl4cFB0dlZo?oc=5",
-   "summary": "Bitcoin slips as Treasury yields top 5%, ETF outflows return Investing.com",
-   "published": 1798613283,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798613476,
-   "id": "e05e4e3a48d7d3df",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
-  "c1a39d8e269a13dd": {
-   "title": "Ethereum Staking on Coinbase vs Ovallo Fixed Yield - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZMFl3NUtTUnhhOG45QWRrRTh3WmFPcTdtT2RHclQ4OE9mQzllRTZkVTl6LVFGZDhCOFJkYl9HSHhhVWREOEVGOUVmOVhHeG1SSXdnRkxXVVh6WkxPWUpfLWRRbGhMRzlmeUhTbmxQOEI5aEwtY2FIdUY1S3gzQQ?oc=5",
-   "summary": "Ethereum Staking on Coinbase vs Ovallo Fixed Yield FinanceFeeds",
-   "published": 1798613099,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798613476,
-   "id": "c1a39d8e269a13dd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cb7e9a7bf1a2dbf3": {
-   "title": "Solana price outlook: Range-bound with buyer support near $59.54 support - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa09tNG1FZmlDdnNfd3hWR3BKRzd3Q2hMRlJWclJ4eUE2Y0ZJZ2t0N1dLdlpMb2dxcGdZU3Z5MUZydWhKb3lvenc0WWFmT1l6czdkWldDYVNNUWJoMkdrVmZxN0V0ai03Sjc3ZVpGTEpNbUUwSFlwQUxXZWpDQlh6Wm15RGpkWUhxcXZiUGxqQkFrR1BILWViMlgtZTJGT1Bo?oc=5",
-   "summary": "Solana price outlook: Range-bound with buyer support near $59.54 support Traders Union",
-   "published": 1798612901,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798613476,
-   "id": "cb7e9a7bf1a2dbf3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dfad26d5802db435": {
-   "title": "Parliamentary panel says crypto not regulation-ready, urges strong safeguards - FlipItMoney",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnh2dTFqZWhIWGFFTmxyNTFtb29WdG9qd0ZLSHMta2xhbGJzVG55ay1aQTVZalZtOEFoRGVpQ05aZnpCel9CclNXUGZ6ZU5waFZOQkFTQlpyRktKdEl5bHB1b1dKSmViRHAtNndYQThZdDNOeHZBa1ppWTdtUDRlUW1aMHhEVnVFWG9ja0NGWGdUSGV1RXUweXZnaUtYMlNEaE1QX1lR?oc=5",
-   "summary": "Parliamentary panel says crypto not regulation-ready, urges strong safeguards FlipItMoney",
-   "published": 1798613244,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798613476,
-   "id": "dfad26d5802db435",
-   "score": 0.358,
-   "words": [
-    "strong"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4fcd757c3f234679": {
-   "title": "Goldman Sachs predicts US inflation drop by 2027 and forecasts Fed rate cuts - FlipItMoney",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1RfbzBWMFlSY0k2Mmc0NkhJMVByN1hPN1hKWFI0MlNBOFFMZGtrcThjcjYtWkk4U3YwNjN0VXlES1pqYlk5djR5VS1ZbVl6WEV1cTdwUThXRHc2cnR3VEY0MTNCYUF4NXIxYmZoRVBNakxMUk9xZTB4RjV5dTZsVG1sVVFVX1JmcFpaM2JyX2dtLUpIY1FpMkRoRERZSi13aDdNb1N3?oc=5",
-   "summary": "Goldman Sachs predicts US inflation drop by 2027 and forecasts Fed rate cuts FlipItMoney",
-   "published": 1798613241,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798613476,
-   "id": "4fcd757c3f234679",
-   "score": 0.537,
-   "words": [
-    "drop",
-    "rate cuts"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5bcb460a7a4feb52": {
-   "title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
-   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108",
-   "summary": "",
-   "published": 1798613019,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1798614100,
-   "id": "5bcb460a7a4feb52",
-   "score": -0.537,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 3
-  },
   "9319b1e9b2b3ed07": {
    "title": "Fed Minutes Today: How Many More Hikes in 2027? - FinanceFeeds",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85bmc5WWFndlZVeVhCWGZDNUl2Tmc3RWtSVXlwR1BUNllXVXpnMjEyTzFhUEcyYTFvUGtGbWN3MGw0OFczOUtSRFVPRFc3SmFTWFJyelRjVnUxUE9YMlJpTDdFbEFHZm1uU2RwcWpUT0E?oc=5",
@@ -173,27 +35,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "57bdcf57bc7e0146": {
-   "title": "Bitcoin Rises Ahead of Fed Minutes - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOTVhaDlETk9TQjIybWRMdE5FVDdvbEdwTjNvZ0tsbVNDVVZ2TnRjclFPOE00NjBqNlBSUWtneVZfaWplczV1dl9kWG9QaWVfbWJrLVA2UzNja2ttVHpJcjVwZDVQZHgyc0FkOWVxOXFrNUFrR20xSFllMGlKTEFrZUxoUVBrWE1KRzlfSU9tNEI?oc=5",
-   "summary": "Bitcoin Rises Ahead of Fed Minutes marketscreener.com",
-   "published": 1798613171,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798614586,
-   "id": "57bdcf57bc7e0146",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "4ad69e8273939e69": {
    "title": "XRP price at Dec 30, 2026 at 3am EST Crypto Prediction Market - Robinhood",
@@ -1054,27 +895,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e492e4d5eac74fc6": {
-   "title": "Bitcoin Rises Ahead of Fed Minutes - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTNybWRfd1dza2pBcWZ5eW1KTElIUUtuQlRkc0pLWkNmUUl0TE1YN05NNC00YzR2S0o0MmpwckRlY1loTFhOWDZhem5kNXVVeW9EZGJybDJrZ3BLY3QxTVRtN0Q1bS1yRmhlYVlIQ3FMa2VUNElCY2hMWTJYbjgtZjBmbUo?oc=5",
-   "summary": "Bitcoin Rises Ahead of Fed Minutes Moomoo",
-   "published": 1798613098,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798618870,
-   "id": "e492e4d5eac74fc6",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "6e64861dcd76ade4": {
    "title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return - Yahoo Finance",
@@ -51096,7 +50916,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "591d2e2c4b6f78b1": {
    "title": "ETH price range on Jan 1, 2027 at 1am EST Crypto Prediction Market - Robinhood",
@@ -51341,6 +51161,116 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1c0b6f047ea43bdd": {
+   "title": "Ghana Sets 70% Cold Storage Floor for Crypto Custody",
+   "link": "https://thedefiant.io/converge/regulation/ghana-sets-70-cold-storage-floor-for-crypto-custody",
+   "summary": "The rules took effect Dec. 31. Firms must also hold at least as much as they owe clients, in the same crypto asset or currency.",
+   "published": 1798786197,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798786261,
+   "id": "1c0b6f047ea43bdd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f618ee95a2a513d3": {
+   "title": "Cyber Hornet S&P 500And Ethereum 75/25 Strategy ETF (EEE) Seasonal returns chart - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kaVRSM3E3SFpqd25Ta18tdFdOM1hKZlNZd181SEMxRktCaDNsSXdDaW5lVjNrTU1ybG83bEh2QS1fWGdEUFljMHlKbHZFOEN3ZWlyLUN6cmRUTjgwc3dLZA?oc=5",
+   "summary": "Cyber Hornet S&P 500And Ethereum 75/25 Strategy ETF (EEE) Seasonal returns chart Yahoo Finance UK",
+   "published": 1798769071,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798786261,
+   "id": "f618ee95a2a513d3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "46eb2cb83806461b": {
+   "title": "Musk Talks Again?...\"How Much Is Dogecoin?\" Tweet Sparks Price Surge (Summary) - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTUlxMHZSUXRBcElydGRPRUJRZ0Z4c1dlbFJZVEVQQWw0cnBBODN4VEs1cmU2YWZMVVc5Q1J3YXo4T3cySXEwY081OEZMdGVZcTJ5MEY0bHFKUlQtaXJYZlduVjVHdTFnSWFPNUNwTE1ZQzFWZ1YzbXNBWHdyVWFsTmJBWE14Mjd4TGp4MlZsNGdRd3hKSHBEQUFLc0czcWtzZHZnLUJoa2xHVTRsNDlTZjZZSGZxLTJveFRjOU1RMF90aUc4anJtZTFsa2xDNHBVbGlF?oc=5",
+   "summary": "Musk Talks Again?...\"How Much Is Dogecoin?\" Tweet Sparks Price Surge (Summary) 아시아경제",
+   "published": 1798763664,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798786261,
+   "id": "46eb2cb83806461b",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9ea34ed4ee9d36b1": {
+   "title": "CleanCore sells nearly all of its 463 million DOGE holdings for about $33.4 million, shifts to AI data center business - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMjZXbG5veXU4QkxQOTVyR1M0TzZ6SEFvQ2JIRnNmN2hqd3lRSUNPVmFTUXp3ZUhOYVF6YWRPb3NLajJyLWdsdms5ckJqc1VUeVBYdl9aV1FobnVJZWVuYXB6S2ZYN3RsUEx3aEpsdl9US0YwSXdWN2cweHZhMDV1NFhOLXVpVzcyZVlaWE1tX3pSdUkyeFFMSXVPV0ZKWk5Bc1hfQWtTanNBdnl2enN6ckZDU3Z1azlpZHF6dUZQVk83SnVsc1V1ZnV4MFotVWEySnpabXNlUVhSSE1KOVM4d1JqMEl0QUxIdTA2MVN3U3F5cFVSZFA2OGxHTDdOaElXUkJZ?oc=5",
+   "summary": "CleanCore sells nearly all of its 463 million DOGE holdings for about $33.4 million, shifts to AI data center business WEEX",
+   "published": 1798753258,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798786261,
+   "id": "9ea34ed4ee9d36b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ec53bbfececc570d": {
+   "title": "EU crypto users: what the January 1 DAC8 tax ID deadline means for your account - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQUtRcm1RRGVJaF8tQTc4YWNqSDlqUnQ5SnhtUlRVRjBQMmhmVVluM1U3T05WeTNxREVXX1R3anhQMEJyOFZhekQ3NFlYeHNybW9YaGZLZ0lWRG8xOEE4dkRJWHlTbHRSa0lLS0RWVFV5RHB3aG9uTHZOcDU3ejNrODJPWEsxSTc2SnFKWlM1TkRnNnFDaGZNcTk4T19pcXp5a3E4SWI2akJvYjgzcEJaWXdCak5IR1BPZ0d0SFRVTF9LemhGWEVYNjROTFFRa1pIaFZ6eUt3?oc=5",
+   "summary": "EU crypto users: what the January 1 DAC8 tax ID deadline means for your account TradingView",
+   "published": 1798704395,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798786261,
+   "id": "ec53bbfececc570d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ab5d0a0bd4bcf7d7": {
+   "title": "Latvijas Banka sets cyber, AI and crypto supervision plan for 2027 - The Fintech Times",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQemJEQ0h1VHVfS2FYLTFXN19ueTZrNzEyRUp5amV0Y21JU0d3Wk8zX3Y5ZjZnUll6M0YtMEVrRW1RQTljSEozMlczeTNQWjdrdlVtUTdvTnBHanJqQnVfVXVNS3BpcEpGakRoR3otbG5rbjFUWERKZEd5WFdKQktFWkx2WkpNbllIakJ4am96aXNwT3ZMUkNQbVZLT2JRNUdTaFE?oc=5",
+   "summary": "Latvijas Banka sets cyber, AI and crypto supervision plan for 2027 The Fintech Times",
+   "published": 1798704122,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798786261,
+   "id": "ab5d0a0bd4bcf7d7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }

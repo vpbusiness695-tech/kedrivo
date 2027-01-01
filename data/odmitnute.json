@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3070.94,
    "entry_ts": 1798758095,
-   "checked": 1798785660,
+   "checked": 1798786261,
    "reason": "„Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin c“; sentiment ETH +0,11 (44 zpráv za 24 h); trend: cena 1 598 $ pod 50h průměrem 1 619 $; RSI 14: 45",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": "432",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -12.61,
-   "last_price": 1603.26,
+   "unrealized": -14.72,
+   "last_price": 1604.36,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -74,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 3435.07,
    "entry_ts": 1798763486,
-   "checked": 1798785660,
+   "checked": 1798786261,
    "reason": "„Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Storie“; sentiment BTC +0,22 (99 zpráv za 24 h); trend: cena 49 164 $ pod 50h průměrem 50 338 $; RSI 14: 37",
    "quality": 74,
    "trend_ok": true,
    "suggestion_id": "433",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -19.86,
-   "last_price": 49413.8,
+   "unrealized": -19.48,
+   "last_price": 49408.4,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -116,6 +116,64 @@
    "base_risk_usd": 38.6,
    "source": "neplatny",
    "reject_reason": "zprávy nepodporují short (sentiment +0,23), skóre kvality 34 < 60"
+  },
+  {
+   "id": 424,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04628754,
+   "sl": 0.04672095085095001,
+   "sl_initial": 0.04672095085095001,
+   "tp1": 0.045637423723574995,
+   "tp2": 0.045420718298099995,
+   "tp": 0.045420718298099995,
+   "qty": 77435.70612336382,
+   "qty_open": 77435.70612336382,
+   "risk_usd": 38.6,
+   "notional": 3584.31,
+   "entry_ts": 1798768892,
+   "checked": 1798768892,
+   "reason": "„Billy Markus Says Goat Simulator Developers Rejected Dogecoin - TOKENPOST“; sentiment DOGE −0,62 (2 zpráv za 24 h); trend: cena 0,0464 $ pod 50h průměrem 0,0469 $; RSI 14: 54",
+   "quality": 75,
+   "trend_ok": true,
+   "suggestion_id": "434",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.51,
+   "last_price": 0.04628754,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Billy Markus Says Goat Simulator Developers Rejected Dogecoin - TOKENPOST",
+   "fees": 1.792154,
+   "slippage": 0.716862,
+   "funding": 0.0,
+   "funding_ts": 1798768892,
+   "trailing": false,
+   "atr": 0.00028894056730000293,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h -0.9 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují short (sentiment +0,33), skóre kvality 31 < 60, jen 3 zpráv za 24 h (plná váha od 5)"
   }
  ],
  "closed": [
@@ -29810,14 +29868,14 @@
   ],
   [
    1798782662,
-   -461.67
+   -463.4
   ]
  ],
- "next_id": 424,
+ "next_id": 425,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798785660,
-  -461.67
+  1798786261,
+  -463.4
  ]
 }
