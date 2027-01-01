@@ -2,64 +2,6 @@
  "start_capital": 2000.0,
  "open": [
   {
-   "id": 428,
-   "coin": "DOGE",
-   "direction": "short",
-   "entry": 0.04641318,
-   "sl": 0.04683720408843154,
-   "sl_initial": 0.04683720408843154,
-   "tp1": 0.04577714386735269,
-   "tp2": 0.04556513182313692,
-   "tp": 0.04556513182313692,
-   "qty": 39447.2212405226,
-   "qty_open": 39447.2212405226,
-   "risk_usd": 19.3,
-   "notional": 1830.87,
-   "entry_ts": 1798788069,
-   "checked": 1798810862,
-   "reason": "„Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning builds ahead of 21Sha“; sentiment DOGE −0,15 (5 zpráv za 24 h); trend: cena 0,0465 $ pod 50h průměrem 0,0466 $; RSI 14: 56",
-   "quality": 68,
-   "trend_ok": true,
-   "suggestion_id": "436",
-   "tp1_hit": false,
-   "partial_pnl": 0.0,
-   "unrealized": -15.96,
-   "last_price": 0.04679,
-   "sign": -1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: BNB",
-   "news_title": "Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning builds ahead of 21Shares ETF liquidation - blockchain.news",
-   "fees": 0.915435,
-   "slippage": 0.366174,
-   "funding": -0.183587,
-   "funding_ts": 1798790400,
-   "trailing": false,
-   "atr": 0.0002826827256210265,
-   "shadow_rules": {
-    "A2": {
-     "ok": true,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +0.0 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě"
-  },
-  {
    "id": 429,
    "coin": "BTC",
    "direction": "short",
@@ -74,15 +16,15 @@
    "risk_usd": 19.3,
    "notional": 2397.28,
    "entry_ts": 1798788069,
-   "checked": 1798810862,
+   "checked": 1798811459,
    "reason": "„Why Is Crypto Market Down Today? Liquidations Rattle Bitcoin - CoinGabbar“; sentiment BTC +0,05 (80 zpráv za 24 h); trend: cena 49 488 $ pod 50h průměrem 49 711 $; RSI 14: 55",
    "quality": 64,
    "trend_ok": true,
    "suggestion_id": "437",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -7.41,
-   "last_price": 49552.0,
+   "unrealized": -8.48,
+   "last_price": 49573.9,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -132,15 +74,15 @@
    "risk_usd": 38.6,
    "notional": 4547.63,
    "entry_ts": 1798795882,
-   "checked": 1798810862,
+   "checked": 1798811459,
    "reason": "„XRP Price Prediction 2027: Can XRP Really Rally 1,960% to $15.61? - CoinGabbar“; sentiment XRP +0,34 (17 zpráv za 24 h); trend: cena 0,7466 $ nad 50h průměrem 0,7448 $; RSI 14: 61",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": "438",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 36.28,
-   "last_price": 0.7514,
+   "unrealized": 43.0,
+   "last_price": 0.7525,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -27467,6 +27409,70 @@
    "gross_pnl": -33.77,
    "pnl": -38.41,
    "r": -1.0
+  },
+  {
+   "id": 428,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04641318,
+   "sl": 0.04683720408843154,
+   "sl_initial": 0.04683720408843154,
+   "tp1": 0.04577714386735269,
+   "tp2": 0.04556513182313692,
+   "tp": 0.04556513182313692,
+   "qty": 39447.2212405226,
+   "qty_open": 0.0,
+   "risk_usd": 19.3,
+   "notional": 1830.87,
+   "entry_ts": 1798788069,
+   "checked": 1798810862,
+   "reason": "„Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning builds ahead of 21Sha“; sentiment DOGE −0,15 (5 zpráv za 24 h); trend: cena 0,0465 $ pod 50h průměrem 0,0466 $; RSI 14: 56",
+   "quality": 68,
+   "trend_ok": true,
+   "suggestion_id": "436",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": 0.0,
+   "last_price": 0.04679,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: BNB",
+   "news_title": "Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning builds ahead of 21Shares ETF liquidation - blockchain.news",
+   "fees": 1.839234,
+   "slippage": 0.735694,
+   "funding": -0.183587,
+   "funding_ts": 1798790400,
+   "trailing": false,
+   "atr": 0.0002826827256210265,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.0 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "exit": 0.04683720408843154,
+   "exit_ts": 1798811100,
+   "exit_reason": "stop-loss",
+   "gross_pnl": -16.73,
+   "pnl": -19.12,
+   "r": -0.99
   }
  ],
  "equity": [
@@ -30280,14 +30286,14 @@
   ],
   [
    1798810307,
-   -628.13
+   -625.64
   ]
  ],
  "next_id": 431,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798810862,
-  -628.13
+  1798811459,
+  -625.64
  ]
 }
