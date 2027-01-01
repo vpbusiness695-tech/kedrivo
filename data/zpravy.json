@@ -1,81 +1,5 @@
 {
  "articles": {
-  "1d7fc8fc48cafd27": {
-   "title": "Why Is the Save Solend Shutdown Happening and What Is the Deadline? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmtuRHNxY2JmRC0tVU52c1EtTkZlb29vY00wWDRWZ3hxZzlqTG05Nlo5S2JYNFd4bEVjT0JxeU1oVkZPLU9uR3Q0NTNqVnBJVW9JWnEzNTRBanpPbXRMWWtXM2Y5V01FaTdyeGxid1pOT21HNnpFXzlhbjFqaWNwTldn?oc=5",
-   "summary": "Why Is the Save Solend Shutdown Happening and What Is the Deadline? CoinGabbar",
-   "published": 1798605900,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798606269,
-   "id": "1d7fc8fc48cafd27",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2fa34af19d18427e": {
-   "title": "Chainlink (LINK) Now Guards 71% of the Oracle Market, $27B in DeFi - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPMDlrUm9DWm5TQ1VfTFUwR09jNkNJekFRWkQtM1dQRXZrQ0ZSd1lOMnV2WExtYmVnZjUxVGdJMHlBREdkVGVOM01NbjFhQU4wbXFYMA?oc=5",
-   "summary": "Chainlink (LINK) Now Guards 71% of the Oracle Market, $27B in DeFi Cryptonews.net",
-   "published": 1798606130,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798606269,
-   "id": "2fa34af19d18427e",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2a5f748f9394e8f4": {
-   "title": "Strategy’s 12% dividend stock lost investors 12% in just four weeks",
-   "link": "https://cryptoslate.com/strategys-12-dividend-stock-lost-investors-12-in-just-four-weeks/",
-   "summary": "STRC posted losses in 13 of 18 overlapping four-week periods ending Dec. 1 through 28, even after accounting for dividends. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798606254,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798606901,
-   "id": "2a5f748f9394e8f4",
-   "score": -0.173,
-   "words": [
-    "losses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f1a6dbf79e7947fc": {
-   "title": "BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZXFneERIMUZoMWdBZlZuRVlWVWh5ZjlwQ2xHaHBYSmFCaUY3bjZTYUVheW5XNXh6UGdZRzJ6dlkyY01pWlBsSHA0aFRpcE92VnlvdzQ5MTBSMVFnNUF2RmZjTG5rZE9sMGNONnBOUVl3TGp5Q3p2c0RMdTZ2SEszczJEQ3Z5cl9kVWprbG5BdmRuNlgtdTNQajlScG1fajJHSFFnNERhUHNEU1pyQi1pU01BZmFXVVU4T1ZISkZn?oc=5",
-   "summary": "BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% CoinDesk",
-   "published": 1798606200,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798606901,
-   "id": "f1a6dbf79e7947fc",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "f33a812083a4194c": {
    "title": "Bitcoin heads for worst year since FTX collapse over encryption fears - Financial Times",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWZZNmFZUDBmNVdLb2NfY0VDbmtYb2RZeGNYVmpDaEJzTjZyTGNaQzJ0NDNQbHZ0VUFrRldVM0g5TlFfUjhXam10RmRJYTZVR0NqV2tSekZXQTVPSkc3dmFQejF4Y1gyd3Fqdl9iZVNtOTVucTdZbWVIVHhlREdYbDA2emQ?oc=5",
@@ -95,27 +19,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "07a440909b8d0f67": {
-   "title": "Where do BTC, ETH, and XRP prices go from here? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ3hoSWJrOHR1cXFJTDBIdmVmQ2FjSTFfQ0ZVcXotVks5T2RVQm9fazc0amdBbDVUdnNtQ3hsd3gwVlN4S01tNHhzSTJZZUhCYlFOdnhJeTJ6T2lYdFgxN1IzbVJrSHE0YVFiaVVBVFhyMGxseTZYaWFoRnlsQzFoN0ZyLTFiVUVfdFQ0VFVFYXg1OEswWDREbE1CTWVLQ0xTM2hnekZjS0hJRGNKODlPZjQyME5SaTJ3UmpNXzRMUnlRS09TZG9DSTZicnpjUFFtOVZHYXlZa09JVXBHOU5v?oc=5",
-   "summary": "Where do BTC, ETH, and XRP prices go from here? FXStreet",
-   "published": 1798606163,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798607469,
-   "id": "07a440909b8d0f67",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "000dab81cabcb0ea": {
@@ -484,23 +387,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "43e9d7330d227088": {
-   "title": "Aave Froze Two Tokens. $477 Million in Loans Stayed Open - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wV2dtRC1fRGtwZnoyaVpOTGhvT1M2bjBJcnFGX1hyQS1PUEJ3R1VDb0tVWDNBTWVLOHkzVmRrbUVuOTV3aHgtNTZDOFFMRTZSMXF0blk2dFJSRy1LN3FXZXJwU2Z2TEJJejJRX016S2YwcmZWZ24zLXdmd0c?oc=5",
-   "summary": "Aave Froze Two Tokens. $477 Million in Loans Stayed Open CryptoRank",
-   "published": 1798605774,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798609274,
-   "id": "43e9d7330d227088",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "776e8093cc2f5b8e": {
    "title": "Ethereum to Suspend Attester Slashing on Jan. 7 to Guard Against Quantum Attack Forgery Risk - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hLWpUcTNUblg0c2VzOVFuLV9Nb3BYQU5MSDFEVzRvbVJwRnFwbC04elMybXA0S0oxY2tBaFNYeEl5R0d3V0FycnFxX0JodmctWTRlRzIyd1lMWHVfZkhEemFVeDdtVm5xMWxfdWtZOWRIdUlNRUE?oc=5",
@@ -746,27 +632,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "aa2281d86beaafb8": {
-   "title": "BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcDVvS25IdHgtZTBtdm9ZQVU1dnNUeGM2RVgzLXlSWUllTnZGY1JLRGdKR3c5SlR4cllBYmIycE9GMWtzWWtRSC1jQUxVcENsUUZVdHA1dDItOS03UlhHN2FLRXlOZmNlY3BOZGlTNm1HeHdjX1czaXZuaXcwNkFEMHJ3azEwbTZQclVFV3lsdXQyWlUxdWRfZHByX2MtbGVxZ1JVWHJfaEJVNlFnWW9NNGxZd0VxN1J4UVU3MHdUWHhDdw?oc=5",
-   "summary": "BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% CoinDesk",
-   "published": 1798606200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798611092,
-   "id": "aa2281d86beaafb8",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "0e20f5ce9aa90cdc": {
    "title": "XRP price at Dec 30, 2026 at 2am EST Crypto Prediction Market - Robinhood",
@@ -1962,25 +1827,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "42576caec569b5e1": {
-   "title": "1 SOL to SUI - Solana to Sui Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zTFlQbDl3NVhaVjlSZW1qZTN3T0xOUW43SGk5SkFBUEZ5VWRNUW0xYXFrU0p3bkNnX3EwaV9VbkRPTEYwSW9YM01HSGdESVk5N09vc0UtN3ZBNUljWlZkMUMtanl0VUtkVmc?oc=5",
-   "summary": "1 SOL to SUI - Solana to Sui Live Exchange Rate Bleap",
-   "published": 1798605882,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798615882,
-   "id": "42576caec569b5e1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "a87d5f433abce7e1": {
    "title": "XRP Ledger Passes Major Quantum Security Test - TradingView",
@@ -5355,25 +5201,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6efd411a6df70b0f": {
-   "title": "PearlBridge Bridged WPEARL (Ethereum) Price in Euro (WPEARL/EUR): Live Chart & Market Cap - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50dGY5RkNFeUZ5R1BYSFBoZ1Q5Ry1FbGlUNzgwam0wLXM3cEFST1VBM2txRjZPQnFEY3drTW1tclBoRVRaYkJaWHZYaTEyemtSaTU5LTBfb1Q?oc=5",
-   "summary": "PearlBridge Bridged WPEARL (Ethereum) Price in Euro (WPEARL/EUR): Live Chart & Market Cap CryptoRank",
-   "published": 1798605671,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798628500,
-   "id": "6efd411a6df70b0f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -48735,7 +48562,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "72788e52739c4be4": {
    "title": "Android Fake VPN Warning: Whose Crypto Wallet Keys Are at Risk? - Koin Bülteni",
@@ -50399,7 +50226,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "398a7b648c5856da": {
    "title": "Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential - Yahoo Finance",
@@ -52251,7 +52078,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0676ba9ee4e66a53": {
    "title": "Dogecoin price on 31 Dec at 8:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -52270,7 +52097,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "eaa9a2d571b6361f": {
    "title": "Lido releases post-quantum Ethereum validator key tool - grafa.com",
@@ -52429,6 +52256,42 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "36f872c21c5f7d3d": {
+   "title": "Upbit Plans Three New Listings on the Final Day of 2026: USDGO, POPCAT and TURBO - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2OURFdkRSUVZNaWp6eWFSX0I1d0hWam51Zzc5dWNlRmVZV29tT2U5UjZMTlBGWHFFOVh2d0d4TW42N1BwcUltR284U3dLcU5HZjYySkU4bw?oc=5",
+   "summary": "Upbit Plans Three New Listings on the Final Day of 2026: USDGO, POPCAT and TURBO Cryptonews.net",
+   "published": 1798707230,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798779061,
+   "id": "36f872c21c5f7d3d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "61bbc4ac159be0b1": {
+   "title": "Dogecoin price on Fri at 12:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54bzJsY095WVU5cHNmWmVQZ1pORVpWdXN6Tzd3U09veGtXLXNoY1ZEVGFwdEo0aXhQRFRncFo5ekp4RjlVRlVwYmtjYlpvaW8wd29kMjBjenB0cFRKYmQzUDlCalEwa0xKVFN0OVVFbDVYR1FiYmc?oc=5",
+   "summary": "Dogecoin price on Fri at 12:00 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1798776371,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798779061,
+   "id": "61bbc4ac159be0b1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
