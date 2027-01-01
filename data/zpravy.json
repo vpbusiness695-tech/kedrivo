@@ -1,64 +1,5 @@
 {
  "articles": {
-  "c1e10876a42da885": {
-   "title": "When Coinbase Could Need a New Bitcoin Perps Clearer",
-   "link": "https://thedefiant.io/converge/regulation/when-coinbase-could-need-a-new-bitcoin-perps-clearer",
-   "summary": "CME is asking a court to classify certain crypto perpetuals as swaps. Coinbase’s clearing partner, Nodal Clear, is authorized to handle futures, not swaps.",
-   "published": 1798648894,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798649478,
-   "id": "c1e10876a42da885",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a39cb97fdbfae568": {
-   "title": "Berea resident conned into buying $23,000 in bitcoin in cryptocurrency scam attempt - Cleveland.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUUxtNVRaQ2F6TEtZVThOaFIyMk1tMWFFeGh0cVNWdEsyQXB1ODBENmY3VDdsTkc0YUZoQ2RHLXV0SFF4NU8zajJsUXlaMHJrdjVTVEhYMGl5SkJzS0NPTzc5bmozUml2NWhnRHpxazAyTkNNSVNDMjlEeFNSMUZhUkhwUHdaSnVJOWVGNXdJQ3RqWlRaeTRwVVZwckVhcHJhU01vd0UtcnJzTDFLNHZzdHVhUnM1Q2N0NE41SFBSWWUyXzRLektPbDVR?oc=5",
-   "summary": "Berea resident conned into buying $23,000 in bitcoin in cryptocurrency scam attempt Cleveland.com",
-   "published": 1798649040,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798649478,
-   "id": "a39cb97fdbfae568",
-   "score": -0.874,
-   "words": [
-    "scam"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "06e4f338330e92f9": {
-   "title": "When Coinbase Could Need a New Bitcoin Perps Clearer - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTklyN1hDYXpFUVhRNDB5a3Zka0JnWng3RTdlVWs1NklyUk1Pc0tNSXpBTzRha3drcXg1ZFRxeTlpTWtwRkNpUXFFbmhCN3kzYldtUno2dXhQanlkc0JfNDdiZXdNN2dJYW1GOTlBdU9BcFpyV1BiX2ZyNjJYc1lJaHhVWTRjTTBiTjRRczE5eEFEZ1Awb2J2c0t3?oc=5",
-   "summary": "When Coinbase Could Need a New Bitcoin Perps Clearer The Defiant",
-   "published": 1798649138,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798649478,
-   "id": "06e4f338330e92f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "57bafd096e115c82": {
    "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
    "link": "https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
@@ -142,42 +83,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0c5d0bff7ad79140": {
-   "title": "26% of tokens beat Bitcoin in 2026, Grayscale finds - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5X3N5OU9WS2UzMDg3R3lJOUNkd1BQQzAybnpzM0JCem5rLVZQeU4tZFM3c051YXpDc0trVFQzQlNkSkFGSUtMRXc5U2M5aFRMTUJhWjlBbnhqNWZrenVjMTNfNHd6UQ?oc=5",
-   "summary": "26% of tokens beat Bitcoin in 2026, Grayscale finds Crypto News",
-   "published": 1798649322,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798650101,
-   "id": "0c5d0bff7ad79140",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "392a5eed639f9aaf": {
-   "title": "US stocks slide for third straight day ahead of the release of Fed minutes - Boston Herald",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jbGI5bjZIcVc4c1JCZmoxVTVtNm9xU2ZrTlpNZkxzUG0zNi1ROXctZkZkel9EdlhMbFhGSThZZ2k0cDBHUnJkSHdlRXQxT3hXYVNQaFdjczlGT3pWSmUwcVJiZE03M0Rfd0RpMktRaS0zNXdmQ2M2d05n?oc=5",
-   "summary": "US stocks slide for third straight day ahead of the release of Fed minutes Boston Herald",
-   "published": 1798648875,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798650101,
-   "id": "392a5eed639f9aaf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "75c996e904a5ca97": {
    "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
@@ -566,23 +471,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "ebfcd200b5aeec8b": {
-   "title": "Warren, Brown to lead crypto oversight in Senate - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc0ZwRFdJWEhhdERMa2t2Z1E0ZHFnRU1PWjR1SEtySXUydjhIMVdqbDNiZTZnTVFqZ1RWd04taDBSbDRsZGNZcGhvQW9iLXRSTEVLNXdkZnhXS2l6VnpmSFJGeWpwVnJpa3JjMVRfdG10dmlYSEk4YnVISVNKeURUUzg1NjdQNzBZ?oc=5",
-   "summary": "Warren, Brown to lead crypto oversight in Senate CoinDesk",
-   "published": 1798649021,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798651894,
-   "id": "ebfcd200b5aeec8b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ddb4741eff68942c": {
    "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout - The Block",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbHBCQlo0TG0zTEFiYUlmNUZqOW1nZWo0N0oxYlBCQzZOMHhzelJocFNCNG1rdDdGTTBGeGlLMGdlN2ctZmMxTXZzdFdGNUQzWU1tY0d3dWluWWtFdmZ6ZkF2aG5JNWdPNkJURTBXZWhOZWtjRHkzRjBqVzZiX1g3N0RUMmhjbW42R3JudGhRZFp0bzN1VHZjM3dEUG1yMTNEQWY0dDdzYlZIX2JuY09XZWZjNWJ4aGxaaEZ0UncyOHRMQlgxd2x2TFdidHBRMFIzRFYtaFRsbXg?oc=5",
@@ -901,23 +789,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "fa70fd8f26db3a9a": {
-   "title": "Warren, Brown to lead crypto oversight in Senate - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNlJ3YXBQRXJmQjc3VVpxS1Ffd3E2WnN5Y2tSM01fSzdpRm96Y1ZJR29SSHR2R0ZEQ3I1R1d3bHEzX0hmazRyQkdzSnJhMWVYYXZIXy1velhaNWEzLWtXVGdCWlBwMHltZk93WnhROXc0WXVlNVJWcHlqbTM1YlZzVTkzbHI1UXB5?oc=5",
-   "summary": "Warren, Brown to lead crypto oversight in Senate CoinDesk",
-   "published": 1798649021,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798653073,
-   "id": "fa70fd8f26db3a9a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "75c960d8ec445a1c": {
    "title": "Companies Have Shifted to “Token Minimization” on AI Bills, per Dan Niles. That’s Bad News for Nvidia and Anthropic - Yahoo Finance",
@@ -26568,7 +26439,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "c942a206bdcc9d87": {
    "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target - Yahoo Finance",
@@ -26585,7 +26456,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "5f0d21a9f881af12": {
    "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027. - Nasdaq",
@@ -27695,7 +27566,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 1
   },
   "1bc1819762ea3f31": {
    "title": "XRP price at Dec 31, 2026 at 2pm EST Prediction Market - Robinhood",
@@ -43941,7 +43812,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "802583e25061f65c": {
    "title": "Solana price on 31 Dec at 11:50 pm ET Prediction & Odds - Solana - OG Prediction Markets",
@@ -44463,7 +44334,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e2afa2b2eeb84574": {
    "title": "HELOC rates 2027 forecast: Prime rate at 7.00% & home equity borrowing math - AOL.com",
@@ -45494,7 +45365,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b9ab4a539400336b": {
    "title": "Polymarket Reports Disruptions to Some Deposit and Withdrawal Services Due to External Provider Issues - WEEX",
@@ -46539,7 +46410,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7f97cb59bd26aa86": {
    "title": "Bitcoin Bears Could Fuel a 'Marvelous Squeeze' in Early 2027: K33 - Benzinga",
@@ -46829,7 +46700,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d055c4f611c0773b": {
    "title": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027 - Yahoo Finance",
@@ -46865,7 +46736,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6f39e97ed57f2ef2": {
    "title": "Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026",
@@ -46996,7 +46867,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "c8e757537303d30c": {
    "title": "Bitcoin Extends New-Year Weakness, Briefly Falls Below $49,000 - bloomingbit",
@@ -47112,7 +46983,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "a7f880e42fd756fa": {
    "title": "Wall Street veteran warns Anthropic stock investors about Nvidia - Yahoo Finance Singapore",
@@ -47150,7 +47021,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "76da03fab94b1101": {
    "title": "A trader just placed a $11K bet on a June 2027 Fed rate hike - Quiver Quantitative",
@@ -47209,7 +47080,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "8ac5feb0a4aa7047": {
    "title": "Dell, Sandisk and Micron Stocks More Than Double in 2026",
@@ -47400,7 +47271,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "bb13e0430d64d70d": {
    "title": "Dogecoin Sheds 84% of Its Value as Hyperliquid and Zcash Break Into Crypto's Top 10 - BigGo Finance",
@@ -47498,7 +47369,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "129f32875c82117a": {
    "title": "Avalanche price on 31 Dec at 10:45 am ET Prediction & Odds - Avalanche - OG Prediction Markets",
@@ -47534,7 +47405,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "b7cada83e99e2314": {
    "title": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Nasdaq",
@@ -47589,7 +47460,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0e1e3c0ad2c792aa": {
    "title": "Bitcoin Mining Difficulty Posts Its First Annual Drop",
@@ -47610,7 +47481,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 5
   },
   "40def87ee0fc9871": {
    "title": "Bitcoin vs. Ethereum vs. Solana: Who Is Moving Faster on Quantum Security? - Coinpaper",
@@ -47708,7 +47579,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "65233614a3077846": {
    "title": "Binance Wins Bhutan License Ahead of Jan. 1 Account Shift - Cryptonews.net",
@@ -47907,6 +47778,393 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a2686a3cfe52328": {
+   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+   "published": 1798815060,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798822271,
+   "id": "2a2686a3cfe52328",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "707ae1bc7b0eddd3": {
+   "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk5pYnBCb1VwRU5BNDlOT1NVeUdNM1JiZlEwdjM0TWpfdkRWVlN1blFNdGhobl96QlRzUHZ1X3Z4MC0xbUcyUVlWdlR4bFBySi0ycTl0TjBYSElIQ0FQZ0M5VzJGUWV0VWNXZHMxb1NsMmFFQ2JBY0V3ZDdjT2NvVWlvcFVVT2c?oc=5",
+   "summary": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check Decrypt",
+   "published": 1798819264,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "707ae1bc7b0eddd3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "b1ff5250b5d7f4d8": {
+   "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaGJLQmVEdEFlQzlMdEhBUGRVZmdhYTJMcVgxSER1aks5TW1YclJaWkFGa2ZmNTA4MGpVYkxlYlhZVUhfcUI4b1FSdElueWRCcEhxc3labHg2d3pQNnhoeVVsczBLLWlkUFFwZEtDV181SVozMnpkclpaZ0dqTng0RnY4Sm4tb1l4UG5ZVmVQb2JicmdpREhiN2k5ZndDRWQwc3huNTh3ZHR0MHhjMmJrX2RCOUxacDhTeHQ4am1OV0U5NkR6MDFyNTlsbUJxVGNJaWR1YldXcnFsUFAx?oc=5",
+   "summary": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry TradingView",
+   "published": 1798820053,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "b1ff5250b5d7f4d8",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "fbb1a0350a6a101c": {
+   "title": "Bitcoin Ends 2026 Down 43.7%, Its Worst Year Since 2022 - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXp0SVc1b2VpQlRCdTZYcklsS0FxZVBLR21RMDlpemZBQUZFNzlmdjRDM19TSXJweUpJRVRMZFBuWFk1Z284OHp2SGE2YmR2NDVUMEwwVnpnRVBuWk50LXpieGsyOUVhWWwxNXdqNkxxVVBucU1LZk5IUVV3UEEzVURwME8tN1dIMmNhUg?oc=5",
+   "summary": "Bitcoin Ends 2026 Down 43.7%, Its Worst Year Since 2022 Cryptonews",
+   "published": 1798820786,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "fbb1a0350a6a101c",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "43aca8319ea35b59": {
+   "title": "Bitcoin development hit a 17-year high in 2026 with 1,140 contributors - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmZ1SHN2LTAzR2NONUNuR1JHV3U2SHRRS1V5anVIQ2tkYzB0NmhMWHN0NU9VZVlhckVNRU9RTjVOVENfNWMwdEt6RnN1YV9oaHdoMmtxdTcxSGhFcHNNd2Z1RFdRbFNiS1JhMXhDWTg5OG84N2dtYTJVZVowM19vbjNaNnFPaUdTSHVBWW9iUFhsTHJXNUUzOFFIYw?oc=5",
+   "summary": "Bitcoin development hit a 17-year high in 2026 with 1,140 contributors PrimeXBT",
+   "published": 1798819317,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "43aca8319ea35b59",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "2c148e02894c29cf": {
+   "title": "Bitcoin Mining Difficulty Posts Its First Annual Drop - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjNINE5lLXJVTmxMNl8zVFJIT09mWjhvVmJRZXMxWXZYYzlCaF9CTnlRUnRGZmJvcVpOa05PWkpGQnVMZ3lpUWtsVHhXLW5zVDlWUHg2QVcyM045eEcxRTh6Q0xjWEV3TGFib0c3em5BZmUtbVJUWDg0U19aMktXN2ZyUk1CUU1fNU1XXzNJWENVTTN4aVA4?oc=5",
+   "summary": "Bitcoin Mining Difficulty Posts Its First Annual Drop The Defiant",
+   "published": 1798821966,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "2c148e02894c29cf",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "4af81267464eb084": {
+   "title": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HYVh1bzl4bkFWT0JvcWhFRkZrUExtOFFaVG1PX2pDVGpHamtnV1NUd0x4UmtTS2ZKd0E0dUl2RGFLUVNyMXRCcjBadFA2cXZkYWRjWjRFSUdSZlNQQ2FvUmpxY3hvZjVORk9tcXdHbjFpWUU?oc=5",
+   "summary": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper CryptoSlate",
+   "published": 1798821028,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "4af81267464eb084",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1f6b8cdaae8ea913": {
+   "title": "Bitcoin Core 32.2 fixes multisig files older wallets could not open - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaFQxaVdNbktaYnF2VnEwN3pMTzNEU3lnSmc1TDhrTVNYNE55TDBmYUwycmxPM1Vpdndib2ZpQUhfQWxWUURRbFRaWDRhYUdHQVdlMHQwMHd4b2prbnFTSTVkM1NKaGVhNjQ4cFBYclZ0eTZhMWI2MWlmalRnalJUSVNSRTlZQ3l0bk1DUmZwOUs4Mk1taVJuRmRIcG4wNEFDdG1tclNySnUwcnlqZzNLWU0yeWJCN0dpZV9lYkFWSDE0cDJvbHcw?oc=5",
+   "summary": "Bitcoin Core 32.2 fixes multisig files older wallets could not open TradingView",
+   "published": 1798820520,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "1f6b8cdaae8ea913",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a48ad03367e76da6": {
+   "title": "Bitcoin Likely Bottomed, but Its 2027 Climb Faces Hurdles: CryptoQuant - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRDA4N0FnX3prVXVXQ0JobkRETmRZcC0zQ1Vfem5fNzVlU3JtUEZXUVFlaFEyTGhrSUFTVHJZREpYQUtzOU9yc3VIVkRJb3NMS19KbmVMV2NKVW5CSjdOM0tQRGxoVXlEOE91SEJNV1M1OTEtelZuRm1uZjIzMHBueHZ5TS1rc0RDVVpVQmV4RXBvMERMbjFoXzVKV0NKdFRZc2ZENW1rOXpCcXc1al9aYmN5UGdmY1Jvbi1BZlVETV9SenNGdGFmRHln?oc=5",
+   "summary": "Bitcoin Likely Bottomed, but Its 2027 Climb Faces Hurdles: CryptoQuant Benzinga",
+   "published": 1798821006,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "a48ad03367e76da6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "97f73e3b31755450": {
+   "title": "Bitcoin Outlook for 2027: Cowen Reviews 2026 Wins and Mistakes - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0M3dzVlTnhjOTVEZDVraF9RZnRCdnhibEVZVFd6d2N1d2VGemt4OFAtcE92MF9sNkVIT0NEYnpzSERjQUd6LVlHMlIyX1ItR1FsLVI0ZWxPNDBvSGc4LWxIRl9YcUUxVnNNY0ZmQy15ODJpT244SDF0VDZrUWMzbGYtZy1vaDI4Y0YyQ1pUX0JjTjk4S0xZOdIBmAFBVV95cUxPS0M3dzVlTnhjOTVEZDVraF9RZnRCdnhibEVZVFd6d2N1d2VGemt4OFAtcE92MF9sNkVIT0NEYnpzSERjQUd6LVlHMlIyX1ItR1FsLVI0ZWxPNDBvSGc4LWxIRl9YcUUxVnNNY0ZmQy15ODJpT244SDF0VDZrUWMzbGYtZy1vaDI4Y0YyQ1pUX0JjTjk4S0xZOQ?oc=5",
+   "summary": "Bitcoin Outlook for 2027: Cowen Reviews 2026 Wins and Mistakes Coinpedia",
+   "published": 1798816633,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "97f73e3b31755450",
+   "score": 0.635,
+   "words": [
+    "wins"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca31207158274cdf": {
+   "title": "Bitcoin Mining Difficulty Falls 14.6% in First Annual Decline: 5 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSXUzQzdnSlU1cVB2b2xacEtSZFFBY2I2WTJMMHNRa3ZNa2cyanhiWFp3ZVhLU0pTRkpDZ1Q2bnNPclFKUl9tbFNyWEVHSGFTS2VkMUFyR1IzUXlpYjJYTi0wOFVKOTF6ZUJCS3VsLW5RMVZvSVh2ZjNzRW5SQmQ1VFlWbWVhSTVNbENKR0IwX3BzV1k3azBTRUpBQnJfMW9oTjA4N1BheFBVLTExUGNLMFplWHoyaTdoWG5tN1paeTdLX01IeGRONEhGdXJvdw?oc=5",
+   "summary": "Bitcoin Mining Difficulty Falls 14.6% in First Annual Decline: 5 outlets compared NewsCord",
+   "published": 1798820808,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "ca31207158274cdf",
+   "score": -0.809,
+   "words": [
+    "decline",
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5d23f2e593117436": {
+   "title": "Ethereum launches post-quantum testnet with 200 nodes - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wMUhXVVZTaWNhLXU1S1ZaRkVLRGx6TTZzbWdGWk13QUNPdjJoVXlMSWtRZC1VSTBlWWw3VU5OSXBuZHBUS1g1YTI5VkRQaG56cjJOZWtpZVBkemJYcEMtM3NJb3cwQ0pkUm9pbEdWX0tqYWNjMkZEZA?oc=5",
+   "summary": "Ethereum launches post-quantum testnet with 200 nodes Crypto News",
+   "published": 1798822031,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "5d23f2e593117436",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a85074b3bfa7299": {
+   "title": "Ethereum price on 1 Jan at 3:15 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81a0lvTzJheVg2VHUwMnJqdWRvLVZmMVh4UGZZWi1MdlZjWkljYXJOTHQ3LTJOWHFrbGJPME44TXJ2cmhyUlR2UktDalhsYkx2SE9kTnZfTWZmbHBCV2VBUl9TeTFuT0hVN1pGNlNQUXFucWdi?oc=5",
+   "summary": "Ethereum price on 1 Jan at 3:15 am ET Prediction & Odds - Ethereum OG Prediction Markets",
+   "published": 1798822142,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "3a85074b3bfa7299",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "da69b71d69993ff1": {
+   "title": "Ripple is accelerating its quantum-readiness ro... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIWHMybnVxLXBoN2QzUVlUc1RFaUtoN0Z5N2J2dV80eG9kQTZ2NnpiVUJnVVhGdVYxRk5LNC1DX2hpZ2Fvd2k2Ql9WT0lXZUJRbENkMEpzbDRWOVFKNUplRV9Tdk9KNVFPeHpiSXp0d3NvREhTbWZtY2hHWWxELVE?oc=5",
+   "summary": "Ripple is accelerating its quantum-readiness ro... Pluang",
+   "published": 1798821830,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "da69b71d69993ff1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3147a5ce0088e1c4": {
+   "title": "21Shares plans to close Dogecoin ETF with only $1.2 million in assets left, offering a lesson to holders waiting for ETF news - Siam Blockchain",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdjFsdWxfYzFROFVyLUUxXzZtMV9kTDBoODAyNEFRSUhBRmpRSUdDS3VMY0tmdFM0RlhyeHY1S2k1OTVicXJmUHFpMkhmTndLMTdKTnpjZEF0TzdWeWd5Zml2UVZXYnBmR0NfdTZwcWh4S1dsY0poR3JIMldRWmIwZGpKQ2FnMXVlUnI5NWxYUWRZcjJTTk9ucA?oc=5",
+   "summary": "21Shares plans to close Dogecoin ETF with only $1.2 million in assets left, offering a lesson to holders waiting for ETF news Siam Blockchain",
+   "published": 1798780255,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798822271,
+   "id": "3147a5ce0088e1c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e04f8cf997ceeeba": {
+   "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWW5MOThpRmFxaFJNQzdvYjZaMk9kWUlOZTRwc0NFU1pYaktCZGdYc1JzY2IwUFQ3MTlkdEF0aXVOTHZibXNmaXJ5QWdIb18waGlGb3U0SjN0UkZSZHg1aVVzWG1wbHVVMDh2VXVSRmZadGpZcnd5REdyN000QWlfeU43d0xrT3RWbmZrVXp3ajZzVFJFdkxkRDhR?oc=5",
+   "summary": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors Nasdaq",
+   "published": 1798820400,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798822271,
+   "id": "e04f8cf997ceeeba",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "bc46b21d70c57f67": {
+   "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaHRzZU52T0RsSFpkYzNNVzdLdnRucm51TS1fOEM4ZTBnSjVKc1pucWJxNUpNdmp3UmRNYUdpTE5yUU1wRDV6WG03WFFQaUloY3UwX090MENORlBfbndDR3l5VVRBaXR0VEEzRTlsRVlDS29RbWdxaFV0c2xNdXc2WTdJdWtBU2xOVVpQN0Z0X0VzSmdybmZn?oc=5",
+   "summary": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year Yahoo Finance",
+   "published": 1798819071,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798822271,
+   "id": "bc46b21d70c57f67",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1d5bc7994e6ebbb3": {
+   "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMDNSUi1XOHlHM1JNOGpDeHMtYXJjUnkzODdBN2R2cDhTY2U2NUFybWs4WjFVS0ItcmVwUTRacGVRMjdHdVhhcHpmTzhqdGU3bzRJOGptNnI0UVExSlBuYzktMzhjYWEzNUNZZ21GSzA5RnZYVXN4bXcwc0RlYy1XYUZxZ1A3ejF4eDdQN2M3TlhhdEpuRDVYMTdZNVM2TEhCR3RUdEJETWJyUUhFcmplUExOVWpIQ2EtRGR2VWd1S19hZw?oc=5",
+   "summary": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors WEEX",
+   "published": 1798821331,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798822271,
+   "id": "1d5bc7994e6ebbb3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "c5cfc62e50a110e2": {
+   "title": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPckltMEtJN0VjWkdtYXp3UUtEQ0VWSjRkdzg4dGp3X2dNRzRqeEN2ZE12Wk5aRXl3WjFnbmhKUENEaVFmVnhyajktM2VTMHhmcXBfOVZ5aFN3OC0zQlFEclF6aDYwd29pRHUyX3cyS01pVDZqZGxyVjdMd1I1V25tdlgwaWVQNHA4ckNqVEpKMjVKcVdRajZncTI0SUthaEhkQi05SkRDTTJEUVFYR3RPZGxoZGFtYmxQU1MwMmNmV0xkeUE3Z3d6LUhYczBGRkJvRDJjMDZOUm8zVkZlYXVHN3hHcnNRUXVQMnc?oc=5",
+   "summary": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia TIKR.com",
+   "published": 1798819059,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798822271,
+   "id": "c5cfc62e50a110e2",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bbaac0478dec45a6": {
+   "title": "Nvidia CEO Jensen Huang Faces Tougher 2027 as U.S.-China Chip Curbs Take Effect - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHlpRDE3WnF2VVdmWXItQndnZTJ4c2NjMjUzWHFlS2lybHYwNWJ1UVFucWM3N1NiVEZYNlp1M3pNcHFyTk5DQVpNRVlocFk4VVY0QXpZaHhDU1hjaElzUmZyYjdxLWdLbjJpWDRUc0JpY3AwOTJYQmFxS3lscVRJeEowc0xOSjdSeG1ua21DRW5YQ1BKazE5R1lZeUJJbEpsR0ozbEFZR3BRa1Vr?oc=5",
+   "summary": "Nvidia CEO Jensen Huang Faces Tougher 2027 as U.S.-China Chip Curbs Take Effect TipRanks",
+   "published": 1798816355,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798822271,
+   "id": "bbaac0478dec45a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
