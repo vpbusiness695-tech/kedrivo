@@ -91,16 +91,6 @@
    "confirm_ts": null,
    "confirm_price": null
   },
-  "XRP-short": {
-   "coin": "XRP",
-   "direction": "short",
-   "since": 1798566069,
-   "until": 1798573269,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1798570800,
-   "confirm_price": 0.748
-  },
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
