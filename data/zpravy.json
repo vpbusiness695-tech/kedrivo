@@ -1,100 +1,5 @@
 {
  "articles": {
-  "7632f6ce8720d74c": {
-   "title": "21Shares shuts down Solana ETF after $100 million in net outflows",
-   "link": "https://cryptoslate.com/21shares-shuts-down-solana-etf-after-100-million-in-net-outflows/",
-   "summary": "Farside’s figures show how heavily Solana ETF inflows favored BSOL, while TSOL holders face a week between trading and valuation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798638058,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798638072,
-   "id": "7632f6ce8720d74c",
-   "score": -0.422,
-   "words": [
-    "down",
-    "inflows",
-    "outflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
-  "1a569c97776b60ce": {
-   "title": "What's Going On With Nvidia Stock on Wednesday? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDIxT1JOUnY2SnhXMWNPb0xaRWFXNERYMkNKTXBDeDZiWEI4N1JTRjlRQ2l2U1FuSTdSZFl2eFZfZFhsb0dVVE5pTlUxQ1BNSU95VVAzMFRBUG1KS1BuUktqUFN3M19NZWRiRzByYzlwX3F0UlQ4bWFRaGY4eVpwbHlBSjV5WDE1ZTZlWWdOaDNJMTBXeFFsZGdrazBMYV9keDBBN3FvOVdRTTZZ?oc=5",
-   "summary": "What's Going On With Nvidia Stock on Wednesday? Benzinga",
-   "published": 1798637563,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798638072,
-   "id": "1a569c97776b60ce",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "c37339fbcdf83c62": {
-   "title": "Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation - A2Z Taxcorp LLP",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGZvWUlyY1hVUmVsdVRtQVVfWC1TVmVRZ3NlZklWYTY2SllEQUlHMVpZaHBILTVvSkxURm82Z1JNQ0dCOU54SUZLX0pFdnVDQjloR18zNlhsN3ZNZHNWNzQ0ejhxNDdVaEFrX0xCcEpaTWFBa05YcUlZbzhTeXd3VWVmdFFsQXVYdFdOVG5RMExoeVRCNjdnYy1neHl0WGNTQWg2SVI3blJiT0NEZi1neFlxUnZSSzRVRDFDbE8tNE9zWWJGS2FmUQ?oc=5",
-   "summary": "Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation A2Z Taxcorp LLP",
-   "published": 1798637961,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798638671,
-   "id": "c37339fbcdf83c62",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "772ec3478000b65f": {
-   "title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcTJXWVkzdHhOSTZNV1NjeFVPa3JBcnZqU21FaHNDSWlmUjNBT294aURPQXRxZnV2WXprUGl1a0JOSDRtbXdPZmx6N2RSc0JMN2IweDluX1pDVFRDVHBiMnJrdnAtcWkyMkJFM1pQRTVOUW5SaXdZN1VYb1hfMnVwX1ZJVXYzcGM4eWpuWjgwaExtd2w5X1luTnEwYkdnNUlDSHJhSmREQVZ5LVlDQll3Um5sMkEtRkhXMi1LMTdFTDVhbkp4aEN2Z1NESQ?oc=5",
-   "summary": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations 24/7 Wall St.",
-   "published": 1798637820,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798638671,
-   "id": "772ec3478000b65f",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
-  "b8fa37c259d816d2": {
-   "title": "Carrying credit card debt or a HELOC? Why your interest costs could rise in January after today's Fed minu - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQlRmSFdhbE83cmlqLVdzMm5XSHE0cFhQemJmNHI5VWR1d292UjZwdGswZ1ByeFlhemNwODJQMWl3d0ljSXlhN0RUQlU3WGNUR3Roc0RUU3pYSUZjOEQ0bkI3RS16X1owZVNUektKdzVJUVNfLVNuVzdZaUNjTGV0SENlUmx4UmZUZExPemZtM1NjQS0zRDltTmhPQVZBcERkSnRKNTRFUFdWZ0VLVkFxQWtZYlloREt1b3UxTU1pNnY2dTIwTl9TT21BaWxvcGRoZTI4NTA3RExSVzVGSXhUY1F0cXBJRFdCNHdyUkhoYlNFTGZyRmhSTWNRVjZZMjDSAYQCQVVfeXFMTjFoc2p6NF9HY0RIUEMzVTduaHlfX2RzbHdEOFJmTURkOW1yV0VqaUwxTjdBdmlVY2ZvX05GRkJrRXdXSE9ZZ2NIZWp0QkJjaUgyN2p0SHZ5dlNuRlRCdkRnbmRKNjJrZUtnWmhlMFlMUjR4dHNGMWM5bno1ZVhtODk5ZkVkNTE4cjZ2ems2MGIxTmZzMlhINFViUHdVUjNIWnZQem9ablJTaWNwOHYxQzVNV2xMVm9sMTFmV1ozcjNNS083Tlk1TVJvY2dUQk5uQnR0eUxHcG4ydVFOT3BubHQ0MV90RU00RV9KZnM0aUI0TlpBenFCS0doS1NlWjIyQXZLSmM?oc=5",
-   "summary": "Carrying credit card debt or a HELOC? Why your interest costs could rise in January after today's Fed minu The Economic Times",
-   "published": 1798637802,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798638671,
-   "id": "b8fa37c259d816d2",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5372d43e438acc91": {
    "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
    "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -225,27 +130,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "980c572925d8fab9": {
-   "title": "Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU1FnMXE2MFYyejN1am44QnUtR3E3UmthU3UzYW1aaU1QNi1tTUlqelI2RlFGakpBdEoxbG5iY2JteEJZSVQwRFViUGF2YXJNZnYwdXFmcDdXR2lvZWJ6dVhTZFZRTS1LaXl2alhFT3h5RzNBdkRSRld1Rk5ua0ZsSGxCM21CenotUDB6dWlMeTI0RjFfY29SbA?oc=5",
-   "summary": "Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity Yahoo Finance",
-   "published": 1798638002,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798639870,
-   "id": "980c572925d8fab9",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "99bd10ae893f07f9": {
    "title": "Bitcoin to $2.86M? Tech Boss Outlines $60T Scenario as Kazakhstan Builds National Reserve - CCN.com",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1Rtclg2VEZza2JfbWVVWTJHNEhDT216SUNSMU4xQ1NFX3BjUDNoanpYRXhlOTl4YkpvN1k4YkNiQXFnREd6S05scWNDVklQTkU3M3FQaVlHb21sWnJVaW14UEZKYTR5bVA0QlRaWGdCZU11MGhGdERrN20tVnpmQWlXS3RpSkFNcmV1d1dlTU1IYmo5U0F5ZnB5QUJWMlo2?oc=5",
@@ -285,28 +169,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "bae86fc7861bb719": {
-   "title": "21Shares shuts down Solana ETF after $100 million in net outflows - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORlIzSmN1VDlwV0xHNFc0Z3M2a2h6ZXVVcWdDZWktOVhLRGhnNG5ycTYzYnlFakhHSTFaYkEtUmo0ZWRDYnJ3d0lJZjRCTmVzaXFpak9WMXhKRHhkR0xZRmRmeXlHMi1uVFpfUWJ1Mm5qbkZmc0ZuTkQ4cFl4ZEhQcExvTGtpMmZ3SVFqcVQzY0hRMnM?oc=5",
-   "summary": "21Shares shuts down Solana ETF after $100 million in net outflows CryptoSlate",
-   "published": 1798638058,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798639870,
-   "id": "bae86fc7861bb719",
-   "score": -0.809,
-   "words": [
-    "down",
-    "outflows"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
   },
   "77c72590cd0a07a3": {
    "title": "XRP price at Dec 30, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -1079,25 +941,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "1c2c2c552ba5917d": {
-   "title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQVdlQWpRdHFsNlBYYVd1RXZQOENVWUxsVVB0YkJ1bC1FSVZTYWlYY0luT2VEUDRwaWxrNDhhb2otSjRCTXB5aWZxNWRIX0VERF9fbS1tTnIySzBQZWVYY3NETjdhWmJGWktOZXJNR1BrQWRXVUVVNVo4emxUU2ZaQktmSUFTbTFIUGJxOWJzeTlycXFZM0E?oc=5",
-   "summary": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations Yahoo Finance",
-   "published": 1798637854,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798642265,
-   "id": "1c2c2c552ba5917d",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "3a7a56e10bf51b53": {
    "title": "Nvidia: Why I Just Doubled My Position Before 2027 (NASDAQ:NVDA) - Seeking Alpha",
@@ -1888,27 +1731,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "44616ebcff428a26": {
-   "title": "XRP Open Interest Crashes 89% to Nearly Two-Year Low Ahead of Fed Minutes - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbkhQMVRNM3hOX3pWU2dNNUYyR0pUaDN0UXV6MmJxMTJTOElvUTRVMDJrN3IySHI4cDdVaDNZRENrb0tzVWh5WTlMVUVCWXBOUFg4UmxPWEJRbGVNYVBTbzdCRUZERVRaTmFZUU5MQXRER1FIdWE2ck1sc1hQc3E3VkFRaklNRWdxakZZdXR2YmpXeFM2N3RLbjh5djUyUQ?oc=5",
-   "summary": "XRP Open Interest Crashes 89% to Nearly Two-Year Low Ahead of Fed Minutes Coin Edition",
-   "published": 1798637856,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798644694,
-   "id": "44616ebcff428a26",
-   "score": -0.929,
-   "words": [
-    "crashes"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "05f2d7e023b0cd25": {
    "title": "Highest temperature in San Diego on Dec 30, 2026? - Coinbase",
@@ -31230,7 +31052,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "28456af4a6c445b0": {
    "title": "Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands - Yahoo Finance",
@@ -31877,7 +31699,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c942a206bdcc9d87": {
    "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target - Yahoo Finance",
@@ -31894,7 +31716,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "5f0d21a9f881af12": {
    "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027. - Nasdaq",
@@ -34771,7 +34593,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9bc828f11099e8b4": {
    "title": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era - The Globe and Mail",
@@ -36694,7 +36516,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "328a2e651733a459": {
    "title": "Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance",
@@ -36766,7 +36588,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "fec2ff3464c3ad4c": {
    "title": "Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027. - Yahoo Finance",
@@ -37002,7 +36824,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0f949695749475b9": {
    "title": "BNB Chain vs Crypto.com | Blockworks Intel - Blockworks",
@@ -44940,7 +44762,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "f700995d3ad82154": {
    "title": "Federal Reserve worries interest rates have stalled - Yahoo Finance",
@@ -45229,7 +45051,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "616c65ab636805e4": {
    "title": "Can Dogecoin price reclaim $0.10 in 2027 as ETFs close? - Crypto News",
@@ -47612,7 +47434,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "996c73807b1213a3": {
    "title": "Dogecoin price on 1 Jan at 5:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -49347,7 +49169,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d79d141334f998c2": {
    "title": "Crypto Market Value Drops 6.49% to $1.80 Trillion as Bitcoin Falls - www.tokenpost.com",
@@ -49443,6 +49265,351 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e65665b6b8989da8": {
+   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+   "published": 1798810383,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "e65665b6b8989da8",
+   "score": -0.537,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "16f22a76952e8644": {
+   "title": "Bitcoin’s January History Is Unkind After a Red Year: Here Is Data - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMFJ1dVBWSWpQOERGT2NQbjFKZWhEWFZuOVZGclBRU0VZS1B6TnFRUzBYR1FUUmJrT1lFYmJ3VWVaenhuVHZVdjEwVkFManJWS0JFSHJpNnQyOWNqM09TSXU5T0M0V3Z6SUtEXzNJUzZUUUJ1ZmZWWTMwMGNXM2ZLRjRoeXVTZ3JFa0plTWFGOEhsSlBoNE9uTlJwenNJUktMaU5NdHpYUW91djhSVm9aRXFlLWM3Ri1XRmd5Xy1mWjU?oc=5",
+   "summary": "Bitcoin’s January History Is Unkind After a Red Year: Here Is Data TradingView",
+   "published": 1798803926,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "16f22a76952e8644",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1b2f590718d56ad7": {
+   "title": "Bitcoin Core fixes a bug that could leave a multisig payment one signature short - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWV0QzlSekhIUVRkNVVWMEVwUUxvYUJlWFgzcXJaQVhiRlBRQXBhbF9fQmZ1TkxOdlVfQ3dJOEozbDJqdlFiaTY2SlZod3JkZlBJa0gzUnlRcVJlV213dGRLYzh4blVueDdVZHZNY0plYUs5TkN0V3ktYU4yb1NJNDgxcnZsWXNwU1VGNUxNcGVhYzdqc1pzM0Zlb2dwNGVwQjYycDduNHo?oc=5",
+   "summary": "Bitcoin Core fixes a bug that could leave a multisig payment one signature short CryptoSlate",
+   "published": 1798810226,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "1b2f590718d56ad7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "80c690e48fd023ad": {
+   "title": "Bitcoin Ends 2026 with Worst Performance in Four Years Amid Interest Rate Pressures and Quantum Computing Concerns - صحيفة مال",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmhmRXVWb0M4TTkydUF4dzdNTEtRODAwcjlZQ3Iwem5BVFg2Ymk0X3U1QXRUU09WekVvNFlKR0t5LUxEZlNSOGZoNFBUVkNzNGVYVUlrYW1DQUt3ZVhBM3lFYnVreEVOc2xMc3h5RXZuTkQ4bktMUjdtbjIxdmllQ3FaSHVxU1dlX2FjblpPZFJXeHg3V0p3c1J3?oc=5",
+   "summary": "Bitcoin Ends 2026 with Worst Performance in Four Years Amid Interest Rate Pressures and Quantum Computing Concerns صحيفة مال",
+   "published": 1798810049,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "80c690e48fd023ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "499e12e3086c2bb4": {
+   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTERqT2dUTkdVdG42cThtNm5pSDhLcG0welA1dVV2RmtIcUpqc0hYVDNWaW1wTHdKUlFIMU1yNFlaa2s4WnVidktTTng4dmZwcWJzTnlCVTI2ZmtVT0ZGbW1ROEhwaWs3ZExnVTZuNFJDX2ZZOTUyRE1vSnJxZTNrSlJOajdTQXNRbWdiWGRySmRqVEpTMTdDaEIzYndya0U4eVhIY1Rfc0xGQXV1VWhzR0VPUlR5Mm1iMExjYVM3RS1vTXdmcmZYN0pPU1h5dw?oc=5",
+   "summary": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B TradingView",
+   "published": 1798810383,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "499e12e3086c2bb4",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f632f9f86f6b5523": {
+   "title": "Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs' — claims pools could be drained in days, BN254 hashing 'cooked, even burnt to a crisp' - Tom's Hardware",
+   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNNmxLOGgxQmVMNnVhR3RvTXhiS0pLUFRSWmItdGRNWC0xTjh0N2dhaVZSOU50VEl0M0FMOEdlaU5WZGMxRDRQYlZHQ2xyV0tNd1BTRlBzS2F4SE5TcFBNbUdYN3ZBQlZHNDlwYmVobHpMenRUcDFPN2NGc3liLUxoU3haUk83UmZyNVdTQkRmRTFqUFR1RDdRWm9lNzF3Mlp4eC00Ynk5RmNrLWt1ZWFGZDQ4VWFoaWZ1UHAzeVgwMXFJSFU3RVl3SzN0SmlVQk90b28wMWpPUzVZeXNFSHpFRTRacEpkUVJaakJHWlMzMWhoUjZwNUlXVnhzekxydUpoeDNLdjZmQUZaRzNxcDBTMXJSSG5kWFhaYmQ5WnRaS0VIZWgtbXFQT3RTTi12RFpnZ1pFMW4zNEY2SVNqOUh4V0swaUp2S3RTN1FrSTkzRXlvVk5lQXcwY1I2SnpDMko3ZGJmV3Vn?oc=5",
+   "summary": "Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs' — claims pools could be drained in days, BN254 hashing 'cooked, even burnt to a crisp' Tom's Hardware",
+   "published": 1798809600,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "f632f9f86f6b5523",
+   "score": -0.975,
+   "words": [
+    "drained",
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1ac53a0677618d71": {
+   "title": "Ethereum Whales Buy the Dip After 47% Drop in 2026 as $1,660 Test Looms - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWU04ZnR6TjJGanE0cFcwRDJmdWU5d2tOdkl1aUprVmxzZV81ZUxTT1BNR3RWUTRsTjVLb0tLRzVRRTVidko3S2tvMXBGbVdjajBmQ0trdEVZSTZDdTVkUDJhMnB5M0lDdENZcXlORXhGUlNCVGkxZHRMYnhpdnBPUFNMVENWN3NsaUVMTGt1NkhMQWwzV05Pd1Fzcnc2Z1E?oc=5",
+   "summary": "Ethereum Whales Buy the Dip After 47% Drop in 2026 as $1,660 Test Looms TipRanks",
+   "published": 1798810094,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "1ac53a0677618d71",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e9458151e5be63a": {
+   "title": "Solana seven-day volatility and neutral indicators signal consolidation: weekly outlook - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQck5sVXYycnJucU1ndU1fTHRSR3R4dXpZQm5wOHpVMUVWZFF2eFh5T1FrTGZPZWRGRHFfVEw5S2N6SElYY1czSTZwOGV0YlhqX1dvN1VfalV0NGliUGVNUXFQdVZjUDNvRk9YUnc5TkxnVHdFRjhSTndjdGFsbVJrd2otOWRWTkVGdnh5VjlhWVI3dkU2bWRuNnpTbHpYQQ?oc=5",
+   "summary": "Solana seven-day volatility and neutral indicators signal consolidation: weekly outlook Traders Union",
+   "published": 1798810591,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "9e9458151e5be63a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a55bf47a3ca88c5": {
+   "title": "XRP hovers near $0.75 as 1 billion XRP sits unclaimed in escrow - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPck9pbzVTMG4ydjFHLWhMeG95cm9MQnppbVM3RmxPOENKbXN3NEdZXy1hMFVUcEdrOFhHRGg1WFIxdzF5eDNHam10WkE5YmY5NklBVlQxLWs0NE9idS05V3RLbzFxQmJiUDJJWG5Kdmp5a0xOYjJBVC04Qlh3a3dYWDQyS28wek9OMlAyVUdfeTlkZw?oc=5",
+   "summary": "XRP hovers near $0.75 as 1 billion XRP sits unclaimed in escrow PrimeXBT",
+   "published": 1798808512,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "1a55bf47a3ca88c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c2645bb264d73b6d": {
+   "title": "Cypherpunk Technologies Tokenized bStocks Price (CYPHB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EY2xITjJkY01helhoTDVqeUh2aDlsanZPYnB6TkVPN0M3TDhFYkloNE45dHpxSVFmYWttWnB0Y0hfUTN5MjVmRlRqc2tJdklYc3dxMHNCSmFzeG1CWjVYMGQ2SGloUEF5UXdDQllYSFB0aWQ2SVBIUmY1U2NTcTQ?oc=5",
+   "summary": "Cypherpunk Technologies Tokenized bStocks Price (CYPHB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798752780,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "c2645bb264d73b6d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "6d9ad048de42e31c": {
+   "title": "Dogecoin Is 94% Below Its All-Time High. Why Are Investors Still Buying? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDdFTTF1SnJoUFZpMXE4WHlXUUlvUHdUQXVaR1p5UldmRkhVcklXZnd6WlYxdUtId09hei1YOW0xc3RyeDc1MEJ0UXBvel9yY0xvNnFRY3hvNndjaElXSF9XclJLWXJrY3hlcVc2VVA1YnZaaUU4S2Y2T2Z5QWFxb2pKckJYUUlmT3ZiZVRYVnBpQlRfRHIw?oc=5",
+   "summary": "Dogecoin Is 94% Below Its All-Time High. Why Are Investors Still Buying? Yahoo Finance",
+   "published": 1798810081,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "6d9ad048de42e31c",
+   "score": 0.905,
+   "words": [
+    "all-time high"
+   ],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "70d72f226fe95ef5": {
+   "title": "Dogecoin (DOGE) Mining Concentration: Three Pools Produced 80.8% of Blocks - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPelM1VWFwS1h1dUxJc01ZMEtKS1ZWVmlodU1HajhPalBnRkpYRllnMXc3eS1ia19FOGxvekZNM2NmSUZ1VHgtcFlndXlCakl0TjZDWDlJUVJuZVV1S3ZmMnBTc0dnTWFST1N4WmpQQjRVSmNiV2diZlVDNldvQmJRTzZR?oc=5",
+   "summary": "Dogecoin (DOGE) Mining Concentration: Three Pools Produced 80.8% of Blocks Kriptofoni",
+   "published": 1798809360,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "70d72f226fe95ef5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46b06c877a62bbe0": {
+   "title": "Ethereum News: Why Are Whales Moving Their ETH as 2027 Begins? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONllkX0x1My1DWk5qLTh4NzJoRGREcUpKRHlNMEl1R2IxbUdzMWdtanNvNHBCallaRXFUeEt6VTJ3a0JpTWJ2T1RoSFU2ZUtiY0JHODlkNzBnOTd2U25jUG8wTFJVT2VaU2t2bE94aHNOcnpObHRsdTI2cndoWWlQZQ?oc=5",
+   "summary": "Ethereum News: Why Are Whales Moving Their ETH as 2027 Begins? CoinGabbar",
+   "published": 1798810200,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "46b06c877a62bbe0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "968983a3fcc12801": {
+   "title": "Litecoin weekly forecast: Sellers remain in control with price consolidating below key averages - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdlphQ1d4ejVieWlzQlZ5RTN3Z24wLW4wREdFWERMT1M2LURHQllkUHpTXzlTb0liZ3hGWjhLTHRid28tTlJndlhscjlNaTFNRzZ3Z1RzV0hOMWJtRFZNbF9XdTIzSTBUYnlBMTVSbDBVQk9vMC1uWmhRVkhfZG9yRERGRFIwaG1MN0NTSlkxbXZtWjlqUGRFelpRQzJEZTI3?oc=5",
+   "summary": "Litecoin weekly forecast: Sellers remain in control with price consolidating below key averages Traders Union",
+   "published": 1798810237,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798810862,
+   "id": "968983a3fcc12801",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dad5689f3e99e098": {
+   "title": "Florida Caps Crypto ATM Transactions and Requires Fraud Refunds - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GZERXWWdpYlpKOG9SSkpCelhyN0RBODFCS0RwZ0hkTDZVV21IazRPQ0ZxbDhXV0dNZUpaSmdkbFdJMnRYbW5wTGJLU0hHeUhFZGkzOEVrNmd6RXc?oc=5",
+   "summary": "Florida Caps Crypto ATM Transactions and Requires Fraud Refunds TOKENPOST",
+   "published": 1798809379,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798810862,
+   "id": "dad5689f3e99e098",
+   "score": -0.905,
+   "words": [
+    "fraud"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9525c481a115d276": {
+   "title": "Is Nvidia Stock a Buy Below $145? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTEh0QUNLOVVtS3NsSzBfdW93a2lMdDI5dGJjNlJ0NUdyWWdPU1pUUjNLU2gyZy13eGRlS29BQ1FGVTFIOEtleHRLemRRVmY5dEVRb3R0NFlMYi1hSExpMTZHNlJnU3dDbXhSWkFfVDl4NnAycnlUMmtZdWJrODlYRGVYYWU5X0VfQ1lsRnhDYkdUM2I4QkMxUHBXQm5DSExIT05ZX1Q0ZW1rTzVhY1NIYVlHRzRsYlE?oc=5",
+   "summary": "Is Nvidia Stock a Buy Below $145? The Globe and Mail",
+   "published": 1798732375,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798810862,
+   "id": "9525c481a115d276",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e19a8058ef31f98a": {
+   "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target - Eastern Progress",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQR3p4QzNIaWZQZllvb2NKMTN2ak9zUVlYWDV2TVNQOWFNM3MySkpwOXNNcUtNRTN1S3FQa1kzNGN3RmlaX2otVndZTDlTX1JTY1Ruc0dRQmpYMUpQUUJMV2V1UG9GOGJsN1NqbGh1WllLVl9MVHFNd3Z2ZmFTQ1JuemRaTEFkNXF3TmJweXBzNWZqck1mZ1dLS1J4WUZtb2ZudDRad1lZNk43VGF6WWdDUTZNVkg0dHBkbTNVdGJSdXRoeS1ZSmdXMmlyZ2Nac1lHV05zeWxQdFZWaEMzSDRXY1ZhTXA1eVE?oc=5",
+   "summary": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target Eastern Progress",
+   "published": 1798736701,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798810862,
+   "id": "e19a8058ef31f98a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "e2afa2b2eeb84574": {
+   "title": "HELOC rates 2027 forecast: Prime rate at 7.00% & home equity borrowing math - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHJrS1BXRWF3UjUybk80SUNsSC15YjVYaEJtWUZDSEdSelB6YzZtc2pZWjRpemRmaVEtX3BzWGZfekxiRWVKV3V0LTlqWGZrcVU3Vk9ENy1zbDIzRGZVYUFpNlRSSjNXeVNUTTVsWVhITm9NY0xzOExfSlpSMnJtcg?oc=5",
+   "summary": "HELOC rates 2027 forecast: Prime rate at 7.00% & home equity borrowing math AOL.com",
+   "published": 1798808188,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798810862,
+   "id": "e2afa2b2eeb84574",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
