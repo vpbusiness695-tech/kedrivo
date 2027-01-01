@@ -1,174 +1,5 @@
 {
  "articles": {
-  "fb132b7dece094fd": {
-   "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
-   "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
-   "summary": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
-   "published": 1798658030,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798658473,
-   "id": "fb132b7dece094fd",
-   "score": -0.537,
-   "words": [
-    "war"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "1a2a8a841d89d915": {
-   "title": "Canadian Banknotes in Circulation Rise C$3.3B in a Week",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/canadian-banknotes-in-circulation-rise-c-3-3b-in-a-week",
-   "summary": "The increase followed Governor Tiff Macklem’s advice to keep cash on hand in case a cyberattack disrupts everyday payments.",
-   "published": 1798658263,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798658473,
-   "id": "1a2a8a841d89d915",
-   "score": 0.291,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "15029ff0ff2a5dbb": {
-   "title": "Bitcoin price tests $49K as markets brace for Fed minutes - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rUGIwWkZEQnJhQ2drOGRVZ2ZCQjZrbDR3a2JULVgxQWU4TUJoZmszTHBQckR0T0NLNDRxY0kxblBMUlBZR2x6Z2hTb2EzUzZJZmJ1eFR0eU4?oc=5",
-   "summary": "Bitcoin price tests $49K as markets brace for Fed minutes Cryptonews.net",
-   "published": 1798658137,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798658473,
-   "id": "15029ff0ff2a5dbb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "98a2bc6d256c9c48": {
-   "title": "Bitcoin Price Prediction 2027: Expert Forecasts, Major Catalysts and Key Levels to Watch - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBERDZpNVhvdnduQ19BT2J0TUZfMUZOTVlfdUpseGxtTW0wWEc5S2ZKeDZEVTYwX2s5RkJiRzdESlBRSVZ6d0ZjdWVTVTVOUHQ1TDJmSGlyWlI?oc=5",
-   "summary": "Bitcoin Price Prediction 2027: Expert Forecasts, Major Catalysts and Key Levels to Watch Cryptonews.net",
-   "published": 1798658136,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798658473,
-   "id": "98a2bc6d256c9c48",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7a6452449cdbc230": {
-   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0QjNxUFpnR1FfOE1YVUJpVVd5c2hNckpUVHRHb1p5cEJ5N3VILUtwcVZDU1hrb1hValRWR21WZkQyMWFfY3M1bl9vOTc3TFBGcWg3dS1DSTQ?oc=5",
-   "summary": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play Cryptonews.net",
-   "published": 1798658373,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798658473,
-   "id": "7a6452449cdbc230",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6300e5537165f01d": {
-   "title": "Ethereum Price Prediction as January 7 Upgrade Targets Future AI Threats - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TZVROX2g4T1JzQS11Mk5ib0Z1S1VRXzI2RWluVzE1V1pxODlwR3lVQzBLWktWakNxN29WclhLSHUxV09LNXBRS1dEXy1CU2V3dVEwU2laQUQxdw?oc=5",
-   "summary": "Ethereum Price Prediction as January 7 Upgrade Targets Future AI Threats Cryptonews.net",
-   "published": 1798658136,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798658473,
-   "id": "6300e5537165f01d",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ddeec7484c1fb049": {
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
-   "summary": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show CNBC",
-   "published": 1798657949,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798658473,
-   "id": "ddeec7484c1fb049",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "578ea8e99b2906a8": {
-   "title": "Fed Minutes Reveal \"Almost All\" Participants Favor Further Rate Hikes - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSUs2NUg0cjBiR3dscFBPb3BlYnRrcmQ4Z21QVG43ZllRMDJsWDUzdWJpZi04N0xscm9fOG56dGx6SE4waFlLdHA1RVB6cnpvTE85cWJ4NV9IaGRkV0pDQU1FeFJCZGhtWUNBVlNmNF9SNWR1MWJoclNzVnZLaEZsSmxuRWNYWGQtbWF1R1hhRmpWV1M3a24wdEpaWE92UnhW?oc=5",
-   "summary": "Fed Minutes Reveal \"Almost All\" Participants Favor Further Rate Hikes Nasdaq",
-   "published": 1798657980,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798658473,
-   "id": "578ea8e99b2906a8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8f2810360a7644ee": {
-   "title": "Fed Officials See Case for More Hikes, Minutes Show - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPblNTck1yLVZNWmZxRkRYNnV1a25neHJuc0d5R3JwRHc3NEJJZkJNVHNNMm00NFB5NjhaaVdoR2JFd1g2MEJ3MVBULXlyb09YT09qaGR1UjF1aHBUeGhMWUkzX2kxbTZOQVFwQ3NodXo3MURWcVV3SUxyM28xNlNPRUFfQ2lXMnpvYWN2eWlR?oc=5",
-   "summary": "Fed Officials See Case for More Hikes, Minutes Show The Defiant",
-   "published": 1798658406,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798658473,
-   "id": "8f2810360a7644ee",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "54ca04302963d9af": {
    "title": "Baseten Opens Applications for Security AI Program",
    "link": "https://thedefiant.io/frontier/ai/baseten-opens-applications-for-security-ai-program",
@@ -296,42 +127,6 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
-  },
-  "19b88fcf0e2ac2c2": {
-   "title": "Fed minutes signal more rate hikes, heightened inflation concerns - The Korea Times",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFN2WnAtX2tHZ1RSN055OHBIMklNYTk4R0FGWE13SlF5ODQzUktwOWJ2NG1NWFAxS05wU0w1cklqeHRjOWVSdGk4a2phc2FZdWZFNDBEczZQLU1VSTJXYzNsN2thbzBOVHp2bFk3VEkySm5zUmVlSTRwVWc3d3llM0RYV2pVcWk3YUltbmQ1b3lvcW1sRU1RTkJ2enkxd0wxd3d0MzZ2cmpoUUV50gGyAUFVX3lxTE9mUFZkS09heV91Ni1zY0M2ZExtSUNZb01QWVZ0d0tmd2twbnlxYmltZmJNX1lZTVc4TXZpTmVxc2hWeGFSMzRrNE5BSDVIdkNGbjZFcGg5eFNjWFdWU0xHVXRZbklVT2FwMDFLU0wyckxJTWFlSzBrcExEOEI0SEF3OEdCQmtHWWlCQUpHT3F5SGt4X1JyVzhheENKaXlieDRmRkMyb1JPbHFNVFV3SHhoNUE?oc=5",
-   "summary": "Fed minutes signal more rate hikes, heightened inflation concerns The Korea Times",
-   "published": 1798658100,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798659094,
-   "id": "19b88fcf0e2ac2c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8135975a75a873a6": {
-   "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNWHVmWE1obVhTX1JoRDVSYkNqWjk2b1RuOHFhNDFyRFRmZS1UVVQ0NUpQOWJZcE9Camd3ejZkVS1aZ1RJMTRfQ0ZiN2ZWck1FRDQzTU9FQ05xTU5LSmQ5Z1dXaFRpNkI1b2NoOVBPQXFSM1I4bC1QX1NNYWZyS0ZKWDdvWDVuOUIxRmMyaU4yc1MzaXlCb2lQVXFIUmwtME53TmZzZGw3STJudXZMMTJpbFk2VjBzLXlBNXRxMGJVRHVWX3c4UXg1RzQxSzlCRXRqNDV5YWk0UW5fMFhERVV6Y0xRak5wUUstRG8ydTY1cFlZYmw2eHByNXVTYUpLcGdsVlFORERfMWUzaXNLZWFPSW1R?oc=5",
-   "summary": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key Stocktwits",
-   "published": 1798658400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798659094,
-   "id": "8135975a75a873a6",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
    "cluster_size": 3
   },
   "92bbfae1554d1e3a": {
@@ -628,25 +423,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "feab82b8df2006e7": {
-   "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbm5aazlHNzBnR1ctR0JYSkNoMzZES1p6aE5qZkRPaTlIUmE3a2dJWHZzQWVsWE9BN2tyaHJRaEU5T2hHcjl2SVpZeWVrdm9DSlpQdDVxLS0tVHllSVJNemtjZzdnR1RSNFNwcC0yalJnRVN0TWxURlQ4S0dhY0duUVA0OFI5amdTOTJxWVFkWUtQa1pxSGl1VnNtUVBHSnpJTWlIMVhLd043TmhaQlFCVnJjQXU1ZElEdTBjLTJsUDhVcFNEenZySkMtdGlKMzU5U3lWR2J4MFdtZVFtUEdkQ1dqSkwxdXR5Yjk0Z2htd2pRSW01V09QMTVQdE82X1BPa0k0TWdHQ015RUVIdUE?oc=5",
-   "summary": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key TradingView",
-   "published": 1798658379,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798660275,
-   "id": "feab82b8df2006e7",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
-  },
   "39b722e358551adc": {
    "title": "Most Fed officials expect higher rates in 2027, minutes show - Business Day",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT0ViMHpHWC1GdGFZZUZ2SVFmNmVISm93X1Z2c0R0RWdsNUpkSEpMZW9jSmV5OXZ5aVVVc2hlRjVkVXZtSUp1Sjk5ZEc5NFN2MEVZcjJGdGJ5ZThOREZSZ293WC1aQVhDWWwtc3VjQlNSMVNIR1Nsc0p1SHViQXdsQVZKWndPNHRJd3RnWEp1TVdSTDlpV09lN3p0bTVIWnVGRFNBMlRBNnVwTTdxR2NBbF92Sk1Kc0k?oc=5",
@@ -665,23 +441,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "4008ec3b593f3e87": {
-   "title": "Euro tests 1.0600 as Fed minutes signal more rate hikes ahead - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2Y2VkVwWll6a1MyN2N5Z2FEbmpkbXY1cXJJdFNBb2E1elRQXy1ZNUt6d3QxaEF2Mm43Z3VuMlRObVJCQ0pYLUgwVjlscmQ5Wm5PZTBhMGgzVi1NdDNTV1pydVVocDNrUHgtdWpoTG54UGxPQWVPN3M4QTd2emtWVkY1eEYyNy1kcElia05BR19mU3pvVmw4VzV6cl9qMFk?oc=5",
-   "summary": "Euro tests 1.0600 as Fed minutes signal more rate hikes ahead FXStreet",
-   "published": 1798658014,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798660275,
-   "id": "4008ec3b593f3e87",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "9a8b624de1995f2a": {
    "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -4759,25 +4518,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "85b24e4a8fa3e724": {
-   "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd1JBUm9GVzlvWjI2TDBaYjhZWWNEdEEtalBKUmJIY0dUeWpHQlpKOVBMd0FzcEQ5U0tCd0FkdGpFVE90Qjl4aEFUcXluYlE0Qkw2akpyVDlDNlZzSE5SSFdpS29OcUh6UDd1cmpMQ0RkVFIyTWxOTDRPXzNsMXMtMWZtYkVIVWxtRll6QWQxNHZ5X2NVVXhoclpocFdvOGV2R2pn?oc=5",
-   "summary": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key Yahoo Finance",
-   "published": 1798658379,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798672885,
-   "id": "85b24e4a8fa3e724",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 3
   },
   "34afb05114a3e270": {
    "title": "Fed Minutes Show Nearly All Officials See Further Rate Hikes In 2027: 23 outlets compared - NewsCord",
@@ -11720,23 +11460,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "7b9b8c849a26f694": {
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wTw?oc=5",
-   "summary": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show CNBC",
-   "published": 1798657949,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798705887,
-   "id": "7b9b8c849a26f694",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "4ffa5aea471df4f7": {
    "title": "Vitalik Buterin details plan to switch Ethereum wallets to quantum-safe keys - Coinspeaker",
@@ -29002,7 +28725,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "dcbc838940875f32": {
    "title": "Chainlink price on 31 Dec at 9:15 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -29567,7 +29290,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "6275eb8d8485e702": {
    "title": "Gold Faces Two More Fed Hikes: Can Low-Cost Miners Absorb More? - Crux Investor",
@@ -31258,7 +30981,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "3625d2c9fb61e6bb": {
    "title": "Nvidia Stock Ends Worst Year Since 2022 as Analyst Warns of $95 - TradingView",
@@ -32043,7 +31766,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "572f7d14fdbe25e0": {
    "title": "Cardano price on 31 Dec at 12:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -32062,7 +31785,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "784f9a9369030450": {
    "title": "Romania Adopts Emergency Ordinance for MiCA Crypto Licensing - WEEX",
@@ -32387,7 +32110,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "550e3a4fd6b431df": {
    "title": "ADA at $0.12: Price Movement and Turnover in Focus in CMC Data - CoinMarketCap",
@@ -32425,7 +32148,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "341235678c4cad65": {
    "title": "India not ready for comprehensive crypto regulation, says parliamentary panel; flags lack of safeguards for customer assets and seeks CARF decision for 2027 - PropNewsTime",
@@ -32537,7 +32260,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "0676ba9ee4e66a53": {
    "title": "Dogecoin price on 31 Dec at 8:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -32750,7 +32473,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "7d68df27b4c3ac14": {
    "title": "Is Bitcoin Too Cheap to Ignore at $49,300? - Nasdaq",
@@ -32906,7 +32629,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "d9405215caea232e": {
    "title": "AI Labs Enlist Outside Auditors Under White House Pact",
@@ -33035,7 +32758,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a117e2fe9ae97c6f": {
    "title": "Binance Asia Full License Bhutan: New User Terms Take Effect Jan. 1 - CoinGabbar",
@@ -33071,7 +32794,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "1851f1ea5b3f460f": {
    "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -33790,7 +33513,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "84b66c19faaa8050": {
    "title": "Bitgold Mainnet Migration: Full Completion Expected Before April 20 - CoinGabbar",
@@ -34144,7 +33867,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "6eec90cbc1b6d722": {
    "title": "Litecoin (LTC/USD) CFD Trading - ThinkMarkets",
@@ -34294,7 +34017,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "6fadf80f0c76bb41": {
    "title": "Dogecoin price on 31 Dec at 1:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -34313,7 +34036,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "c768c8f0c19279df": {
    "title": "Crypto price predictions 2027: Dogecoin, Venice Token (VVV), Near Protocol - Invezz",
@@ -36954,7 +36677,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "5d6efd805ee295fd": {
    "title": "Canary's Litecoin ETF holdings rose 143.4% in 2... - Pluang",
@@ -37405,7 +37128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "8155a6a2c9644aa6": {
    "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide - The Block",
@@ -39126,7 +38849,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "996c73807b1213a3": {
    "title": "Dogecoin price on 1 Jan at 5:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -39145,7 +38868,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "2f45677669705f49": {
    "title": "Convert 0.01 USD (United States Dollar) to DOGE (Dogecoin) - Bybit",
@@ -40764,7 +40487,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "802583e25061f65c": {
    "title": "Solana price on 31 Dec at 11:50 pm ET Prediction & Odds - Solana - OG Prediction Markets",
@@ -41155,7 +40878,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "6d9ad048de42e31c": {
    "title": "Dogecoin Is 94% Below Its All-Time High. Why Are Investors Still Buying? - Yahoo Finance",
@@ -41607,7 +41330,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "2406829838db291f": {
    "title": "Convert 1 DKK (Danish Krone) to AVAX (Avalanche) - Bybit",
@@ -42317,7 +42040,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "b9ab4a539400336b": {
    "title": "Polymarket Reports Disruptions to Some Deposit and Withdrawal Services Due to External Provider Issues - WEEX",
@@ -42964,7 +42687,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "f3ede626572c0456": {
    "title": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market - The Motley Fool",
@@ -44321,7 +44044,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "129f32875c82117a": {
    "title": "Avalanche price on 31 Dec at 10:45 am ET Prediction & Odds - Avalanche - OG Prediction Markets",
@@ -44994,7 +44717,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "da69b71d69993ff1": {
    "title": "Ripple is accelerating its quantum-readiness ro... - Pluang",
@@ -45626,7 +45349,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "27adc8d90750d784": {
    "title": "Dogecoin Down 84% as Hyperliquid and Zcash Enter Top 10 - TradingView",
@@ -46379,7 +46102,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "6f209327c4f967e4": {
    "title": "Cardano price on 1 Jan at 12:30 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -46398,7 +46121,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "137dbfcaa7555e07": {
    "title": "Coinbase director’s Bitcoin ledger links 1.117M BTC to Satoshi Nakamoto - Crypto News",
@@ -48168,7 +47891,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 24
+   "cluster_size": 25
   },
   "2e9c83d6418e9d25": {
    "title": "Why Ripple’s $752 Million XRP Unlock Took Nearly 12 Hours - BeInCrypto",
@@ -48241,6 +47964,136 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7584fe640fb10b0d": {
+   "title": "TON Targets March for Post-Quantum Consensus Upgrade",
+   "link": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
+   "summary": "TON Core aims to roll out the upgrade on testnet on Feb. 28. The March 31 mainnet target depends on security and performance checks and validator approval.",
+   "published": 1798830896,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798831264,
+   "id": "7584fe640fb10b0d",
+   "score": 0.691,
+   "words": [
+    "approval",
+    "upgrade"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e721d3b21da351c3": {
+   "title": "XRP Ledger Tokenization Reaches New Milestone as MPT Count Surpasses 600 - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZQUh5ZERGT3J2dzlmb0xRNEJOZlJYWDVFMlVrVlNYYlkyeXlsajZhcHRRNkdSRHp2cndyN2pWcXVTYVR4dnBKcVZsZE51YVU1TUxHRXc2UW0tOW54SklSMWVxdTUwQTMzbUVoV0NNbjdvaW5fRU1sSUFDd0p5NWM?oc=5",
+   "summary": "XRP Ledger Tokenization Reaches New Milestone as MPT Count Surpasses 600 Kriptofoni",
+   "published": 1798827660,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798831264,
+   "id": "e721d3b21da351c3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b82e1fe8305e6cdc": {
+   "title": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5reEw5bndyQWRFMmJjQUZXd0tFeDgyM0ZPaFpYOWpzZFBKc2tkYTNJMkQwTVJZeFIyUFZyX0tNNm5yT1FPRm9TdGMwWm9XVHNwOWpaU19Hbk1XVWpqeXE5aDQ2Nm5Gd3lKS1liQWxtOA?oc=5",
+   "summary": "CrowdStrike Tokenized bStocks Price (CRWDB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798794480,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798831264,
+   "id": "b82e1fe8305e6cdc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f421d333ef86a1f5": {
+   "title": "Dogecoin price on 1 Jan at 9:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wOGRwTEEtWEc4Zko2U1FBVjBiS2hhMlNqaHBiaGQycUlnVlZ6VjRXMlZaVW5wNXNkRmN6NzV4Z0M4UVFvNkdlSVZwc0pwWVRvX29pSW9QWjZHbEJKQW5kd29Ib2RqaG1LemNFQzVwM0NzdTF6?oc=5",
+   "summary": "Dogecoin price on 1 Jan at 9:30 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
+   "published": 1798813800,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798831264,
+   "id": "f421d333ef86a1f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 25
+  },
+  "3a434076ff0ff11c": {
+   "title": "Chainlink fell nearly 5% in seven days to about... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQWk0VERMblk4TExVZkpEa0ZXeFYxNlFqSTloaFJjeS15QUF0NXo2b0h1Y1FLWFN4anQ2Yi1QUkxFdGZVRmItWDFuanZ5bEpuVVE2WkljWmRWaGdnazI2OXlVSjg3VUZkaUR0WURsQ19jenpQWUhaRG5mOWFDbklHWm1JRG1Pd0NWMmlNOTRsMnMteUpN?oc=5",
+   "summary": "Chainlink fell nearly 5% in seven days to about... Pluang",
+   "published": 1798830906,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798831264,
+   "id": "3a434076ff0ff11c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ff44068c2684efec": {
+   "title": "Crypto Currency Investment Apps - Quick Video Editor For Android - App Store - www.lorena.sp.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb21DZFRqMU1rb0lyQ0hlZ0RkSzZlazJfWk50SERrTFRXWUxLRHQzT1VhYTlXMEUxcGt5Q2p1bDBMRWVfblNSRHNQRV9ETjBERVlwOWVDRUc1Q05iZkptM2NSRGNoWTVHZGhWMFNRcTR1dUp0d0JtWFFiemFkS1FkTHpFalJGVlVsQ3RTanlkSzBua3BrVmVuRFlfd2g3d2I5T3Qw?oc=5",
+   "summary": "Crypto Currency Investment Apps - Quick Video Editor For Android - App Store www.lorena.sp.gov.br",
+   "published": 1798806895,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798831264,
+   "id": "ff44068c2684efec",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "02d65a618c95f669": {
+   "title": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZkhHQW0yUmJrbmZrUXkwYlN0WFFYeXVGR1ktdW5JZmlVVF9XY3llNGJ3amZHMnM4d0tKOGpGT3Q0THh2OUxOU2ZXcGM0ZjBDTnlFa20tcUEtcFhDZXpPWHlSaF8zTnlTcHB2MzgwSUFGOWVleFI2MEs3QkljNlEwSUw3NGVyTFNrSFJmbTJqUEp0SHZtUUZlWko3bUtUQlM2T0Mtb2o3RjFUaC1pZUZHZFpzdVBDalBXYTcyVFUyQ2ZwN0c0SzBjTlc2NzlGWG1QbWFLbjN3?oc=5",
+   "summary": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES Stocktwits",
+   "published": 1798811165,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798831264,
+   "id": "02d65a618c95f669",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
