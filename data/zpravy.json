@@ -1,63 +1,5 @@
 {
  "articles": {
-  "9b3767a5d923948f": {
-   "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
-   "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-   "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.",
-   "published": 1798656364,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798656668,
-   "id": "9b3767a5d923948f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9ad4184cdc79fe76": {
-   "title": "Claude AI Predicts Dogecoin’s Price if Bitcoin Stays Below $50,000 in 2027 - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVXFxYVZEMXU3ZkltV3lJQ1BhUG5Za19wOFlEcHhQX0pKdHRrem5QeDNOWkNMb2RyMkM2bm5vUkRkN29na0l5RmxUcUlsSVlmNkdzd0Y5WGdsWHlxeTZWSFJVT1ZRLTl0S3BhRjNmYUgyUWkyQkJZb2VsdnpPNHVyMFRYdFNjbmFaOHlTZHBxSGJVS2pkTkxpTHVUOFdzZkE5cmV4UmtLM01RWVBjS185ZWxrMTZuWVNWVDNOZS1NR2lsRDhacWh0WmFB?oc=5",
-   "summary": "Claude AI Predicts Dogecoin’s Price if Bitcoin Stays Below $50,000 in 2027 24/7 Wall St.",
-   "published": 1798656120,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798656668,
-   "id": "9ad4184cdc79fe76",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "43d2993bdc0a5148": {
-   "title": "Frankencoin warns 72 Ethereum wallets over ZCHF approvals - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11eEd0Y0dWdVptaFRLWjJhR0NrQ1Z6dmlJVWtYbEtxT0RnanZ3aUllZmlhU09wOVM5My1HbklvekxmbDFTajVJTk9VTlctUmxhUlN0TnBlRWdSYXZ2bWxHVU9RZzJGaXo0cWU0cGJoWTdvS2s0SlE?oc=5",
-   "summary": "Frankencoin warns 72 Ethereum wallets over ZCHF approvals Crypto News",
-   "published": 1798656454,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798656668,
-   "id": "43d2993bdc0a5148",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "edb9b79037a1e581": {
    "title": "Ledger CTO calls out AI researchers for “never showing the evidence” behind cryptography claims",
    "link": "https://cryptoslate.com/ledger-cto-calls-out-ai-researchers-for-never-showing-the-evidence-behind-cryptography-claims/",
@@ -1069,23 +1011,6 @@
    "words": [
     "jump"
    ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5472d15c34c8908b": {
-   "title": "İşbank Group's Crypto Expansion Becomes Official - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NVTNsd2N1ck1jVmg0WnAxc2l0WlFFelNWd2ZhNW5mcEVDaXVFUUxTa0FJUDVNRXktdEZ1VVBEbWxjV0sxY1dOaW42TWM5TWNqdzBIMVNoMGoyZTlCR21zaFk0NHBtLWItVEtHZ19WOU9GdHoxX0xvN24xaXlldw?oc=5",
-   "summary": "İşbank Group's Crypto Expansion Becomes Official Kriptofoni",
-   "published": 1798656349,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798660275,
-   "id": "5472d15c34c8908b",
-   "score": 0.0,
-   "words": [],
    "coins": [],
    "macro": false,
    "crypto": true,
@@ -2372,25 +2297,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d91e21cdf4d58303": {
-   "title": "Buterin Targets Fast Rollout for Quantum-Safe Ethereum Accounts - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSWZQQml4UzZzSER6MDc4TDNHaXIwZi1JWnI1aU9tek1XX1NHeW5jZFY2NUZGS1BQeTd5Ml9FQVlobW4zcGRYSlljeW5vODQzWF9IZ183MFE3Znp1VmZLdjVYVGdHWk4zRzdfTzh3cWRsYjEzN25feG93WmYzYmlWOWlFRE9Ldlc2a1pvRXJ4QVpvb1RjclgxaktscjBYLTd3a0diNUhBeVdYdFpoNzZ4LXN2eVhkS0FDeEs4Tmd3?oc=5",
-   "summary": "Buterin Targets Fast Rollout for Quantum-Safe Ethereum Accounts TradingView",
-   "published": 1798656186,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798663882,
-   "id": "d91e21cdf4d58303",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c3f378a87a5a5359": {
    "title": "Dogecoin’s 19.53% 30-day drop dwarfs its 1.01% rebound - Cryptonews.net",
@@ -9903,28 +9809,6 @@
     "outflow"
    ],
    "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9be570556e1c5119": {
-   "title": "Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZGFyQ21iZGVPcG9TdFNNSE41UWRfYi1wa1QtRkZqd2x1VWNZUThOZmtZeVhnUkhYRzlwQW8tWVFCcU00ZlY3VEdsLVFfajlvejhlWGFONXN0eFlHa0h5UFplbVlwbzJqMmZyS2J5UHRENGppbUhUQWdpVWJHSENUTkhPVW9vbnd3YjJJUy1jcUF6bDB4bnhYYkpRODZzTTVhTnREa0ZxOVpOeTZidXI5UXlNYzl5YWNDZnZwWGp0NWdZU21i?oc=5",
-   "summary": "Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era NewsBreak: Local News & Alerts",
-   "published": 1798656334,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798695666,
-   "id": "9be570556e1c5119",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "BTC",
     "ETH"
    ],
    "macro": false,
@@ -29362,7 +29246,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "11f91f57a1de4632": {
    "title": "Dogecoin price on 31 Dec at 9:15 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -34436,7 +34320,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1c0b6f047ea43bdd": {
    "title": "Ghana Sets 70% Cold Storage Floor for Crypto Custody",
@@ -48358,6 +48242,85 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
+  },
+  "d4edb17cd4af9f00": {
+   "title": "Ethereum researcher Justin Drake urges users to withdraw funds from privacy protocols, warning that about $500 million in assets are at risk - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQOVZ6MWhvM054QUFoRklIOXV4SGlTQmJRbjBIMVZ2QllwVFM3bzRNTjJ6YWZfRGJLZXlUTWdXOTF2QkdIQVZYNVBoNVlPNzk2R3Z4Q2NTbWlEejdGeDV4Q2lCV2tfNzRMRXZhUkZNNExUaVJVbVM0ZnVlaDluaDVSZUo1YWRaVGx0Vy1JZFYwME10TnkwUzRBVHU5d05CSUlzeVJhbHc4SDZlLTZ3WGNZSkRTOGtUMFR6dnRWVVM0UW5NTHlIZjBLTTlNZkFWWkVIX3hpVWdlZnBfaVVhU3VjUkdFX1lLUk9hMC1VLUhEZll4bU1ncjNfa1lod3pOWUxrYVFCNXczaTM2V2VXdGFEcTZ3WHd2UVVOOUpaeFp6azlEQQ?oc=5",
+   "summary": "Ethereum researcher Justin Drake urges users to withdraw funds from privacy protocols, warning that about $500 million in assets are at risk WEEX",
+   "published": 1798829217,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798829464,
+   "id": "d4edb17cd4af9f00",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a12cdc39d811405e": {
+   "title": "Chainlink price falls 5% as $1.4M short squeeze looms - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tQjFmS2N6ZWhZbGh4ZDd0RDBHdk0tTE5BcHNKSjNDeUJaSzhnWlMzUG83akpiSXA5dlplYVFUd0pLQnNJU3BNRk1NbFVZY3BVQlhvanRhNXBXVWFpcXpkXzhHbllYRkRWVTlfZ1lTNUwzaE1RUlE?oc=5",
+   "summary": "Chainlink price falls 5% as $1.4M short squeeze looms Crypto News",
+   "published": 1798828871,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798829464,
+   "id": "a12cdc39d811405e",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7235b24848b0c134": {
+   "title": "Hong Kong expects more rate rises, higher cost of funding in 2027: analysts - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUDNmeTNuU2FfcXplUUs3U3pfcUY2RFhtOGFOdlFLNmRCUFhYY1VucEEwZjBCdUl6V1RGdXBpLUJvYkV0RGVfa3R3bDJ5MlRHMVI4Vm9wQW1XeEQ1QzVzcjN2N0RLM2tfS1dBT0VoUmxEcFNiRmJRQmU4c1d6eFRSMjI0Y1I1YWx0V1dfNlFqVVhKZERuT2FyZ2xkX2lDdFVPbmZta0pjQkRCUWJJWDVybEVsODRBb0g40gG4AUFVX3lxTE1QM2Z5M25TYV9xemVRSzdTel9xRjZEWG04YU52UUs2ZEJQWFhjVW5wQTBmMEJ1SXpXVEZ1cGktQm9iRXREZV9rdHdsMnkyVEcxUjhWb3BBbVd4RDVDNXNyM3Y3REsza19LV0FPRWhSbERwU2JGYlFCZThzV3p4VFIyMjRjUjVhbHRXV182UWpVWEpkRG5PYXJnbGRfaUN0VU9uZm1rSmNCREJRYklYNXJsRWw4NEFvSDg?oc=5",
+   "summary": "Hong Kong expects more rate rises, higher cost of funding in 2027: analysts South China Morning Post",
+   "published": 1798785009,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798829464,
+   "id": "7235b24848b0c134",
+   "score": 0.635,
+   "words": [
+    "higher",
+    "rises"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9a82fb33b9373e38": {
+   "title": "Financial experts examine possible bond-equity reshuffling in 2027-News-Radio Taiwan International - Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yZUtkaXkwS3lLNWFiRmxwbUhHbG9EMzZUMVZFdE9PYTg0RVE5eExnSnRTc2hRdVYzOVJFYmVQeWZHZ3JfWENzSlBJVmg2aXhSazNfLTljQU0tdHlY?oc=5",
+   "summary": "Financial experts examine possible bond-equity reshuffling in 2027-News-Radio Taiwan International Rti 中央廣播電臺",
+   "published": 1798799729,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798829464,
+   "id": "9a82fb33b9373e38",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
