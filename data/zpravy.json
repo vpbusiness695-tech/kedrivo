@@ -1,60 +1,5 @@
 {
  "articles": {
-  "dc65249646956229": {
-   "title": "Bittensor Co-Founder Reports 91,000 TAO Recovered",
-   "link": "https://thedefiant.io/news/hacks/bittensor-co-founder-reports-91-000-tao-recovered",
-   "summary": "Const pledged to compensate users for funds that could not be recovered. He said about 159,000 TAO had left the network, which was still paused Wednesday morning.",
-   "published": 1798637169,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798637494,
-   "id": "dc65249646956229",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bf222cf7cfd17cdc": {
-   "title": "Why this strategist favors Nvidia and Broadcom despite tech fears - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnNvTzQtaTktNVlkMm93Zk9sV1FvZ1Q1RG9xX1RfSWFMYVRUbjFLc2VkTnNJM2RiLWR1WjQ3a3FXQ1VPckozSlZyRTBnWmREX09Edm1FZEloQ2UwYzBHdWZ3eUFWOFlpSjVodTl1Ymo2bkJPcmY3aFBuelBQMjNSc3Jvcm9YUEdzYzBhcm1ta2E4X2hhVEZtbzNhUXBJNnVMTV9r?oc=5",
-   "summary": "Why this strategist favors Nvidia and Broadcom despite tech fears TheStreet",
-   "published": 1798637100,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798637494,
-   "id": "bf222cf7cfd17cdc",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8ca46b5137f9f9f1": {
-   "title": "Gold slides to lowest since November amid strong dollar, Fed rate hike expectations - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSGdIZFNlaTVfZUhQUEptdGZYZmVKVERLR0l6SW9xWXNrUFItMnExMGZSbjRsb1k2ZXlsV2ZzbmZrSDE1NXliLXRJYzc1RUQ3emE1YzhIZmpQMDRnUVFFdEFWcEJFb2pnNkFQSENyemxtelRQdEc3bXhoYkVqcEl4XzEyZFJlSGRRckY3SmF6aFFXQVlNRmFPc1lBWGoydw?oc=5",
-   "summary": "Gold slides to lowest since November amid strong dollar, Fed rate hike expectations Crypto Briefing",
-   "published": 1798637245,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798637494,
-   "id": "8ca46b5137f9f9f1",
-   "score": -0.891,
-   "words": [
-    "rate hike",
-    "slides",
-    "strong"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "7632f6ce8720d74c": {
    "title": "21Shares shuts down Solana ETF after $100 million in net outflows",
    "link": "https://cryptoslate.com/21shares-shuts-down-solana-etf-after-100-million-in-net-outflows/",
@@ -78,25 +23,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "7799f0a7c0f33f59": {
-   "title": "If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNWJhb2RseE44V2tRMkhpZW9Ed2xCRjhzX3VWdFBpdmJ6aDNkZlFQZ0kzMFhtSkEzOVpmVzdXNk1jQ0Z6YzF2cTlfM2wwT1laS09FVFBoOXB3UU5uZDlwVUhSeDc2S2lNYzUtcTBxN1V6MUw0WU92d0txTk9NQnM1SlNjLXJKYUdWUk1ZS3psaVdzcXpMaVhTdWs4RGN6QlVGbHJ6YnF1Nk03MjJ1VFFReG5Ick1ReDBRZ2VsQVFwVmloYlNhZGo4Y1RKang2YWRBWVFlZEl4NmRDWmc?oc=5",
-   "summary": "If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown The Motley Fool",
-   "published": 1798637402,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798638072,
-   "id": "7799f0a7c0f33f59",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "1a569c97776b60ce": {
    "title": "What's Going On With Nvidia Stock on Wednesday? - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDIxT1JOUnY2SnhXMWNPb0xaRWFXNERYMkNKTXBDeDZiWEI4N1JTRjlRQ2l2U1FuSTdSZFl2eFZfZFhsb0dVVE5pTlUxQ1BNSU95VVAzMFRBUG1KS1BuUktqUFN3M19NZWRiRzByYzlwX3F0UlQ4bWFRaGY4eVpwbHlBSjV5WDE1ZTZlWWdOaDNJMTBXeFFsZGdrazBMYV9keDBBN3FvOVdRTTZZ?oc=5",
@@ -113,23 +39,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "e3c57142c1deb958": {
-   "title": "Nvidia Could Double Even After Growth Slows, Demmert Says - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZU1WRm4wbFhtOENkcjJzNVFPQS16NnR1cllUU0FTX2RiTjVuSWNKU1U2Uk5qcy16WDZEbi1QWUlfYVZtZ2JyZlVuangxQWN4TXNwSFlCV0otMHZrZE1NTHRlS29pVDRkX1pfRFZWdWItTTZmSDlNenY4WFBaeDFzRHdLaVo?oc=5",
-   "summary": "Nvidia Could Double Even After Growth Slows, Demmert Says Yahoo Finance",
-   "published": 1798637100,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798638072,
-   "id": "e3c57142c1deb958",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c37339fbcdf83c62": {
    "title": "Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation - A2Z Taxcorp LLP",
@@ -398,27 +307,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "281406bf282b4667": {
-   "title": "21Shares to Close Three More Crypto ETFs Tracking Ethereum, Solana and Dogecoin - Hokanews - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1STmRiSFhFbFFCUVFQWVpCVk5rRGFMajdhMjM3UHpzby1EZ2pWS1QzVWR1cDltZlZkRExR?oc=5",
-   "summary": "21Shares to Close Three More Crypto ETFs Tracking Ethereum, Solana and Dogecoin - Hokanews Howl.Link",
-   "published": 1798637160,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798639870,
-   "id": "281406bf282b4667",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "77c72590cd0a07a3": {
    "title": "XRP price at Dec 30, 2026 at 10am EST Crypto Prediction Market - Robinhood",
@@ -903,27 +791,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d501c1da9cfb2459": {
-   "title": "21Shares closes ETF for Dogecoin, Ether, and SOL in the US - CoinSpot.io",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2tySmVfQVdmdGtFcWhrRV9faV9Wai1TSHY0c2NkbFltR1pya0ZiUDRjT3EyNS1MeTAzbDVwX21LbjBJUGZ5LVhuc3ZqRjVSVE5fMGdDTktHS3RxcWFPamhJQmtLOGFXZENXbWtJYTdOeVlSU2hPYlY1bXBzX3JpTHo2VENNM0px?oc=5",
-   "summary": "21Shares closes ETF for Dogecoin, Ether, and SOL in the US CoinSpot.io",
-   "published": 1798637334,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798641675,
-   "id": "d501c1da9cfb2459",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9376fc906b901208": {
    "title": "Chainlink says more than $16B migrated to CCIP in 2026 - Crypto Briefing",
@@ -1924,25 +1791,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c2d577d01813b0fa": {
-   "title": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes - investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbno0ZzJLakpqeEU2SFdlYk1VUzlabFo1dm1NU0hVX29QUS1YZmloRUhpZHJHMG9GdWVjSzBVUEhJSVlCMVBTVk1hdWRRbmRxdDNwOTJRN2hFRksxYzV6V0VqZ01ZUXRKekNvZzViMGFRYXdoR1N1dEVXOWd2eXREOFpqZzJmS2RiMUlxUFk4MEdoQzRFZUhwSkhCNm9SV2R5NkJ1NHFXTExrZw?oc=5",
-   "summary": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes investingLive",
-   "published": 1798636951,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798644071,
-   "id": "c2d577d01813b0fa",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "714a9f429c14f096": {
    "title": "Upcoming Fed Minutes a Key Catalyst For Bitcoin -- Market Talk - Moomoo",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORlhZYU1pT25rLW45N1VoeXRSU0xwQlJJWVNpb2FmWmNKRzQ5RlZwU0NjRGtuV21aRFBnb09nd3g1eWFacFA0Z2E0V0xFSFc0R0FfZElZUE9mZlZqeWRkbzNKcS1RVldLVnhwVDA4N3g5cWEydUNSM19iQzR3d3FmU0Rlb0YtMU5icGFlRTB2V0E3QVNpVDBmWDhjMnFSQTNiMGNvY1dB?oc=5",
@@ -2560,23 +2408,6 @@
    "kind": "makro",
    "first_seen": 1798646506,
    "id": "20a22774dd9b0734",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ebaa9764299d6fe0": {
-   "title": "US CHICAGO FED UNEMPLOYMENT RATE FORECAST FOR DEC. IS 4.02% VS. 4.03% BLS ACTUAL FOR NOV. - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdWN0c1V0enZJT21CMXdoU1RsNzRpVGpCMjhIT0JkaUFtMHE5Q2FhQ3NyMVZkTVJPU25ES0lRMkttendqS0pPcDhBZldPQkRyLUE0Z1lLRkJ3azRrYk9LNW1CYlVjMHdOaXp5aUpVUzg3d1Zja1V5LVZtWnRNTFBONEtycG1SUHlwQ0JIM3hhaEFUcDVPTWdEeWFrYkx4OEhZSjhDQVJuQVlVeWxFYlJfcGhWU0t2TVQyWElfM0REbkloZ0tlTnBuNFFjbVJ5SGppRklQNGg5a01YQlE?oc=5",
-   "summary": "US CHICAGO FED UNEMPLOYMENT RATE FORECAST FOR DEC. IS 4.02% VS. 4.03% BLS ACTUAL FOR NOV. TradingView",
-   "published": 1798637400,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798646506,
-   "id": "ebaa9764299d6fe0",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -7174,25 +7005,6 @@
    "coins": [
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8943c528a65338e8": {
-   "title": "Bad day for Korean crypto as Upbit loses Naver deal and Bithumb CEO faces trial - Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WUFhVRy1RSE04Y01qMWwyWjZXcDhaVWF6Q0lzWUd0MEkxa0pkLW9MUVptWGNEZjNMVkZPYmN6dGI2SFVFd0I3c1JSLXdUY1ZtbzRoa25VZFZ4WVpFOEhMRW5KVDREVHplVnN0WjZMR3k0dDBGS1BJWnRjdw?oc=5",
-   "summary": "Bad day for Korean crypto as Upbit loses Naver deal and Bithumb CEO faces trial Cryptopolitan",
-   "published": 1798637427,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798659094,
-   "id": "8943c528a65338e8",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -20538,23 +20350,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "dd75379621ccb242": {
-   "title": "Binance Word of the Day 31 December 2026: Answer and Clues - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeTJCZnJRcXdnRlJwYzNOSm1DQ29Ra1pkcmsyV2lnaU9NVVhub0h4d0hiQnJxYWpHaXowOUNERzFrc0gtbkZLZDhoMVhSQTZGaG1IYXlab0s2MEFGanpIUEJJSGNYQ3d2WTlZYlZqR3B0bENxY2JPa2tpS1pqTDFlbWtwRzFkNlRlS3U0?oc=5",
-   "summary": "Binance Word of the Day 31 December 2026: Answer and Clues CoinGabbar",
-   "published": 1798637400,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798707709,
-   "id": "dd75379621ccb242",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "bbe52285f32ac047": {
    "title": "BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds - Cryptonews.net",
@@ -49629,6 +49424,25 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc6cdc7df6e19c95": {
+   "title": "Bitcoin Core fixes a bug that could leave a multisig payment one signature short",
+   "link": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
+   "summary": "The desktop wallet again creates files older co-signers can open. External signing software still needs to read the newer format. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798810226,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798810307,
+   "id": "dc6cdc7df6e19c95",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
