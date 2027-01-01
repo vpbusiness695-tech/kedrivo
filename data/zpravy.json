@@ -1,71 +1,5 @@
 {
  "articles": {
-  "c8b8e4024b887f87": {
-   "title": "Freenet 1.0 Promises App Compatibility, Not Anonymity",
-   "link": "https://thedefiant.io/frontier/technology/freenet-1-0-promises-app-compatibility-not-anonymity",
-   "summary": "The Christmas Day release commits to keeping apps on the redesigned peer-to-peer network working through updates. The original code lives on as Hyphanet.",
-   "published": 1798627734,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798627869,
-   "id": "c8b8e4024b887f87",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8ae4beed5711ede2": {
-   "title": "Crypto Today: Bitcoin, Ethereum, Ripple – Relief rebound fuels bullish hope - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSjQwSE1nVDJSdERaUkg4eXlVdTNtVEctTjdiZDNPcUo1RHU1QXNTS3lnNWZ0dW55eTZNR3QxZWFieDhXal9DSXQ2TWtTUmxBUGlvNlhmQmtFYWZ4NFF5NTNhTmNsQm4wTmhFYS05d2tudmlzOFhJRHpjRERmQmt1NlRTbEpXTU5CYnBMaWtoR210TVQtaktFZDRZV09kdTM2M2NsMDJVWm53cFBBRHQ4UU40RWxtN292S3QyV1pKcVhKNnZPWUdQSHo3REVGVHJQNXc?oc=5",
-   "summary": "Crypto Today: Bitcoin, Ethereum, Ripple – Relief rebound fuels bullish hope www.tmgm.com",
-   "published": 1798627320,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798627869,
-   "id": "8ae4beed5711ede2",
-   "score": 0.929,
-   "words": [
-    "bullish",
-    "rebound"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "4d0cd39f61f63b52": {
-   "title": "Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbDNRZTZHRlRfXzhwWWZSRjI4cjE3QmdwUmhPTEhKMFU0eFFJRE1GXzVxVFFKMjlpa29GcXFKNUJaSVI5Y21MTk1kaVhtOWtiUll1VFBLX2VadG9URU9lckFSSjE5SC1EeWNDM0xsaUtYZ0tDR0ZwanJEWXE4WHJMVjhKWTU4S2hrOXRHbGRKQlVnMUFrak1zdEpaeDdHT2ZBR0dlMktFT004UnBlQ29Hb0dmOVU2Zld3bGdxSUQ2cG41WktSMlFVbkZXRkRuU1IxdHJR?oc=5",
-   "summary": "Crypto Today: Bitcoin, Ethereum, Ripple – Bullish Hopes Rise on Relief Rally www.tmgm.com",
-   "published": 1798627319,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798627869,
-   "id": "4d0cd39f61f63b52",
-   "score": 0.984,
-   "words": [
-    "bullish",
-    "rally",
-    "rise"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "6a2f5e26c4d49989": {
    "title": "EU Signs €25 Million Deal to Test Quantum Keys in Orbit",
    "link": "https://thedefiant.io/frontier/technology/eu-signs-25-million-deal-to-test-quantum-keys-in-orbit",
@@ -219,27 +153,6 @@
    "big": false,
    "cluster_size": 24
   },
-  "63c52eef472a3f30": {
-   "title": "XRP Price Slips Below $0.75 Ahead of Thursday’s XRP Ledger Upgrade - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTGJQcFNNdnh2VGxZQUVlRWN5OFRyemdvdnJkZ0xnSlhpX2Z5V2E1ODVOYUhXbS1IOFdqajhLNUc1UHJWbkhNUzVRb1d6VVhnZkVYc0x2bEFuOUpYd0V2VnRqOU1wQXlHVEhGdGwyWTFMMGlILVR2czRhM0VmOFFOZndhMDhnU3J4TVhwcWhlVHlpMWJX?oc=5",
-   "summary": "XRP Price Slips Below $0.75 Ahead of Thursday’s XRP Ledger Upgrade FinanceFeeds",
-   "published": 1798627515,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798629064,
-   "id": "63c52eef472a3f30",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f272d0d014ff3a08": {
    "title": "21shares will close Ether, Solana and Dogecoin ETFs, 21shares says - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPemgzenpLY0dLYUlGalFUaVlRS0xfeXAwVlNOenRtRmZTdHNMMWtDelJfT3VNSThuZUpGaEc2ZDdvZTV5SEczQWdiZTlNNFBEaTlpNGE4ZXhhX0laR2pKdnNXRTh0enoxYVJfNVFUNEU1MWEydXpjNG9CVGszelhwOGVlVHNORXZ0eWlaZg?oc=5",
@@ -389,30 +302,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ef2e5b2afd123477": {
-   "title": "Crypto Today: Bitcoin, Ethereum, Ripple – Relief rebound fuels bullish hope - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdnZsWjcyRnp1MVQ0b1A3VDAwOUc1VUg4eURYU2FvS1JuUU1VYmljSktERVh0S1hzYkhxcVFWbXhBSExILVpfYVVQZXZBT1VBU2RXQ1BIOWY1TjVLYVdUelh6bUJrR21RRkw2ZTVONnFVbTNqQW9sSTZqTlRHemtERy1WUURCYzFhWnBXOGh2bE4zVW10TE55RWhiQ05weEVfb1ZDMm0zQWNLNU1CWXJOcWgyaTVtOXhtSlNYMzE2VFA3NnZrVjNadnRnTVdLNGljR1pqZzhB?oc=5",
-   "summary": "Crypto Today: Bitcoin, Ethereum, Ripple – Relief rebound fuels bullish hope www.tmgm.com",
-   "published": 1798627316,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798629687,
-   "id": "ef2e5b2afd123477",
-   "score": 0.929,
-   "words": [
-    "bullish",
-    "rebound"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "d28cacfa5f14efc1": {
    "title": "Dogecoin price on 29 Dec at 3:45 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -976,23 +865,6 @@
    "kind": "krypto",
    "first_seen": 1798632103,
    "id": "ca31baddd1977d10",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8315f64409b5729e": {
-   "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXhBenFTOTJZTFFKTk1VV05ib0ZacjJQTmlreGI4LXpiX0FRRXM2Wk5wS2t1TS1lTUNSbDZtbEpoSzFqeGpVcmg2QTJJMmdmVlR1b2JuLWN6UXBOOEx4TXpyNzRfUnM1RTYxVzZmOTczdjlPLW9yanV1VmRNZkpQYmVsWXg2NzdLRkdBQ0UwNVdvb2liazVfRHJhQkhTeXlPSHA3Mk5KSTJ4dw?oc=5",
-   "summary": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? Forex.com",
-   "published": 1798627327,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798632103,
-   "id": "8315f64409b5729e",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -12539,23 +12411,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ed377f4c5054bd2e": {
-   "title": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNWVEV29oSXloVzBHMk9UZ1JYNTRLQ0cteG5xZlo1ZF9yYjl0elp3U2lVNnRnMkVEdnpYall4SUdoc2QxUjQwalR0SG5sek5DQk9TLXh5b3ZLdw?oc=5",
-   "summary": "1win Token Price (1WIN/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798627620,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798662688,
-   "id": "ed377f4c5054bd2e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "8c51054228fdfaa4": {
    "title": "Dogecoin’s 61% Fall Leaves Bulls a Six Cent Test for 2027 - TradingView",
@@ -29519,7 +29374,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "13b76acdaca5b75c": {
    "title": "Ethereum Plans Wallet Upgrade to Address Quantum Threats, Allowing Users to Keep Existing Addresses - WEEX",
@@ -37061,7 +36916,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "2c76bb238633ed77": {
    "title": "Fed rate hike fears drag gold towards worst annual loss since 2013 - The Korea Times",
@@ -38471,7 +38326,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a0271c1a15c09c2c": {
    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
@@ -38664,7 +38519,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "fb485e9666d01e55": {
    "title": "Student loan interest discount deadline arrives as Fed signals possible rate hikes - cbs19.tv",
@@ -38977,7 +38832,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d53a7aae0747e457": {
    "title": "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm - TradingView",
@@ -40921,7 +40776,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "5cf938495ecf9bc0": {
    "title": "Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry - Yahoo Finance",
@@ -41848,7 +41703,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "73576e05523d03fa": {
    "title": "PVARA Teams Up With FIA and NCCIA to Go After Crypto Scams in Pakistan - TechJuice",
@@ -45543,7 +45398,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "2f9d63ee8cea24c0": {
    "title": "Litecoin price Today at 11:15 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -48482,7 +48337,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "a7dea834254a4de5": {
    "title": "Claude AI Solana Price Prediction: $190 Peak in 2028 - Cryptonews",
@@ -49206,7 +49061,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c6e71b1ed10e6a4f": {
    "title": "Solana’s tokenized RWA market reached $3.55 bil... - Pluang",
@@ -50414,6 +50269,157 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4cecfe2b269e67a7": {
+   "title": "Seoul Police Probe Bithumb’s Crypto Lending, Reports Say",
+   "link": "https://thedefiant.io/news/cefi/seoul-police-probe-bithumb-s-crypto-lending-reports-say",
+   "summary": "Investigators have questioned officials from the exchange and a partner company over who actually supplied and controlled the loans, South Korean media reported.",
+   "published": 1798800428,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798800660,
+   "id": "4cecfe2b269e67a7",
+   "score": -0.462,
+   "words": [
+    "probe"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8dc8f6275e6e76ba": {
+   "title": "California’s Ban on AI Companion Toys Takes Effect",
+   "link": "https://thedefiant.io/frontier/regulation/california-s-ban-on-ai-companion-toys-takes-effect",
+   "summary": "The four-year moratorium bars manufacturing as well as sales of physical toys for children under 16 that include AI companion chatbots.",
+   "published": 1798800410,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798800660,
+   "id": "8dc8f6275e6e76ba",
+   "score": -0.762,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "0397859f3f86d85a": {
+   "title": "Sykka Launches Virtual Card for Direct Stablecoin Spending - CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa1J6b1ZpMUpaMjVMT0lpdWlEYjNJdkctaG9MTmlXTjRsN2Yyd0VLekMtTm4weDRwMnZlU2xHaDlZRkVvV0NKdDV3NE5WVlFyY0FGZTF3ZDBZRUxsWlJES2RUdnpxby1iVHd4R1d2a0pVcDhHc29feU9ESkh2cXlTSVNjQUpOSmQwM1ZZcDdxd2NyNWh1ZGYwOGtLTTJsRzJySlVLSmk5V0J4WjNDdkNIbg?oc=5",
+   "summary": "Sykka Launches Virtual Card for Direct Stablecoin Spending CoinDesk",
+   "published": 1798800097,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798800660,
+   "id": "0397859f3f86d85a",
+   "score": 0.358,
+   "words": [
+    "launches"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "98c15ddd6fcd86f4": {
+   "title": "ETH price range on Jan 1, 2027 at 6am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNjM3ek5MVk1qWWVUZ2FZa0dwWjJYTEFqSDF0T1pRenZWbVNiak9zMTNDRjlTZC1kNWtHU2ZJYW1fWGdqQWtlWUd2T0x3Y05ZZlJBdUNaQ3R5OWZIUGItOW5abGZNMGxhMWFUbEJ0SFNNcnpXRXdERmsxeXo3MjkyUnhzU2M3YnU4Y3Bkd0x0UWZIRnk3Skhfc09hb2FNejZTRHk5QXQwOWJ3cndJV3Ywek5xcF8?oc=5",
+   "summary": "ETH price range on Jan 1, 2027 at 6am EST Prediction Market Robinhood",
+   "published": 1798797856,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798800660,
+   "id": "98c15ddd6fcd86f4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "70e70d29f97050c0": {
+   "title": "Solana SOL (SOL-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KLVhubXk2SG40ZW5XNWlSY2gtenFkd1NUejMyMUhSS0NRR1JqR0ZNbHM5c0NGMFUtSFBXZFA4MHJIX0NwUjhwZHFGemZvdEVEOHhteW9n?oc=5",
+   "summary": "Solana SOL (SOL-CAD) Live Price, News, Chart & Price History Yahoo! Finance Canada",
+   "published": 1798787104,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798800660,
+   "id": "70e70d29f97050c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "efeed2b3c8bfaf30": {
+   "title": "Dogecoin needs to more than double to reclaim $0.10 as two US ETF sponsors exit - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ05YZnMwb0ZYeFh6Mm9OLUduckRMZ2JYanVsRS1vWUR0aVYyeGFfNTlhc2R1bFdOOXhDZkNISW1yeVlaUDhydXl1NWRGYVIwd3h3Vm44V0gtSnh1R2lDWHdCMXgtRV9obUJDQnlWUjFCRmRqLTUtRm1keGVzckE0aXF4WUhXQUx2RlBVQmJUQXdWUndqbkVvQWRVNS1NSVYzZlNVZ2dVRQ?oc=5",
+   "summary": "Dogecoin needs to more than double to reclaim $0.10 as two US ETF sponsors exit PrimeXBT",
+   "published": 1798797768,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798800660,
+   "id": "efeed2b3c8bfaf30",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "edce0724d332db31": {
+   "title": "Relay Protocol Halts Services Across All Chains Following Suspected $10.9 Million Exploit - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uSzlWSzA1QzBvbEd3el80MDQ2OHVzWnNRcnA1aGk5UDBIUEtQem5fdng2UFdUbmJEM3JSN2hXRl9PQVN4UkhOajlpRlpCaHFmbFNwSldNbVJsTDlxek5ocGdhRkVXbkhscnN1MVdEV3dScmdu?oc=5",
+   "summary": "Relay Protocol Halts Services Across All Chains Following Suspected $10.9 Million Exploit Kriptofoni",
+   "published": 1798798656,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798800660,
+   "id": "edce0724d332db31",
+   "score": -0.994,
+   "words": [
+    "exploit",
+    "halts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "edcd5cdcddd44f61": {
+   "title": "Fed December 30 Minutes Could Mean Bigger Rate Hikes in 2027 - Here’s What It Means for Retirees - FinanceBuzz",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HTmpKR1pBTWRPdXJQWkU5VnRDS19IbUMza2lrSlVDMExMNUJsN0ZVRktCVGplZ0ozM0J4a3RUWEw0MWkzaFgtbFhYUDNXMHZnc3hTUXNpTm9aNlJ4a1NOby1MTGxCM2RSZm00QQ?oc=5",
+   "summary": "Fed December 30 Minutes Could Mean Bigger Rate Hikes in 2027 - Here’s What It Means for Retirees FinanceBuzz",
+   "published": 1798799700,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798800660,
+   "id": "edcd5cdcddd44f61",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
