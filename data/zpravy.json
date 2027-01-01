@@ -157,26 +157,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "26010f0773a74d0c": {
-   "title": "Aave Cuts LINK Deposit Cap to 6.8 Million on Ethereum Core - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqQnd1S3Rza1JTZHhfMUc3WjVud1hjelpJRmlUQ1RWajhUZXEwVllMVXJscnV2Y3pnbEFYS3o4LTk3UzhhaFUtRXNSUTBSWFdKZU9VbVRPMnZrNVU?oc=5",
-   "summary": "Aave Cuts LINK Deposit Cap to 6.8 Million on Ethereum Core TOKENPOST",
-   "published": 1798600440,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798602090,
-   "id": "26010f0773a74d0c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "9baf33c73bb5f9f8": {
    "title": "Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA) - Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2FhclZfaE9fdi1tTV9WTHJia1o5YUZ4bl9yUzRtNGZweGd1VDBFODdvcjZER3NvanlnRE54NzgxU2lVZWV6N3EydnVLOGJ4WnVQYUJQOUpHQU8zaEJhUGo1RXZLZ3VLY0R0LW9RUm4xYlNCUlRQZmFpNmZOLWlnSHZoVTFyTTNTbFBiUVJn?oc=5",
@@ -495,27 +475,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "616cd5a0619ce91c": {
-   "title": "Bitcoin Holds Above $48,000 as Market Awaits Breakout -- Market Talk - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeThhQlIxQ3c1czNZQWNZODM4c1FwOHZockhEZXFYRUFJUUY3TnlJaVE2WVdoYjBiM21YZGdqaDJLR2UxQl9VZzk5alJHWnpBYjlGd0Q1Z29HOFU4a05FQ2RjZVNTbHlFR1B0MHBBX0gtU3E2M2t2aVdqSjdjRmI4RlFLaVZtSHJlaTJveVNKRWQ4V3kxQmQ5VzRTT3RhZjRFTmFER2JTMUV0YXM?oc=5",
-   "summary": "Bitcoin Holds Above $48,000 as Market Awaits Breakout -- Market Talk Moomoo",
-   "published": 1798600730,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798605674,
-   "id": "616cd5a0619ce91c",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "c21255970740a725": {
    "title": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back? - TradingView",
@@ -52869,6 +52828,63 @@
    "coins": [],
    "macro": true,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d328b665cb6ba289": {
+   "title": "Nonprofit Bitcoin wallet shuts down over AI security concerns - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJNVzdXcl8wb1J3QVE4NFh0cU9nYmRINnM5Y2ctRFNuclczNlQtcnRZTGN1NkFpYkxWT3kwQndLY2YxcGNrTmx4UTJDNFRrSzZLS0RjbmlxaUVDMXdCZFFSNkZhcnFMX0dTRExBR2J2dmwxY3BsVWxMZDBxQVplYmpVS3A0U09YcjZOaFNMM1duV1dadnJGM18tMTE3a2FvclE?oc=5",
+   "summary": "Nonprofit Bitcoin wallet shuts down over AI security concerns Yahoo Finance",
+   "published": 1798729200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798773668,
+   "id": "d328b665cb6ba289",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "45e8f4a43095c831": {
+   "title": "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jdW1Gb3NLRUhYaHRMckU4N0pKM1VwZG0zeUhyMWt5aFd3MXBOMTVyTmxSMzJGMUxvdFVnUVR0VlVQcndUbUx2S0QySk5keHAwSnpxQlhLcGZ3VnZMcDdMajN4dmYteV90?oc=5",
+   "summary": "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far BeInCrypto",
+   "published": 1798766752,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798773668,
+   "id": "45e8f4a43095c831",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "69a23c0d03db088a": {
+   "title": "Polymarket US short-duration crypto markets top $1 billion in volume in six weeks - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UMW00Um4wdW4yNGhFdlRLN09Sc2Z6d3ZwQnNRbkNmYU1mM1QxTjZLbldEU1V5ZEdnRmR3WUxYU01jMFA1LVlydHZZSHUxbm5PQmtrS2JEdW9YUHNZUHptOVlSU3diM2pVWEpFaGtTTEdKNUtlczc2WWYxTVNyUQ?oc=5",
+   "summary": "Polymarket US short-duration crypto markets top $1 billion in volume in six weeks Crypto Briefing",
+   "published": 1798773251,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798773668,
+   "id": "69a23c0d03db088a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
