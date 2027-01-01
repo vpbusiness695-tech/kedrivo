@@ -1,41 +1,5 @@
 {
  "articles": {
-  "1d5e9028ff379e9c": {
-   "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
-   "link": "https://www.investing.com/news/cryptocurrency-news/changer-stablecoin-wallet-launches-industryfirst-wallet-score-for-all-users-after-15m-global-installations-5107037",
-   "summary": "",
-   "published": 1798597934,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1798598493,
-   "id": "1d5e9028ff379e9c",
-   "score": 0.245,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "a455e45e496380bf": {
-   "title": "United States Dollar Index softens below 107.00, Fed Minutes in focus - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNXFOWFFWcVF4XzZVS2NDeDNtd0NPamZaanNGaE1KRWR4MnNfQUNyM2lsOGNnZ1JEbGQyUUw1ajZKYkZ1TGZOU3ZHa3JSemZ4MHY5MHhvclZZNzMtY09YSUlaTDlSU2hSOXlwcDVHWkpYak5TUnhBS05KTjNRdG9oSkt4OEpSc3BjNDVsUlNidDdrcmhWMzJZUGdfV3J1ZVgyTmpzMnMtOTk3XzlZOTM4?oc=5",
-   "summary": "United States Dollar Index softens below 107.00, Fed Minutes in focus FXStreet",
-   "published": 1798597988,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798599065,
-   "id": "a455e45e496380bf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "12dc159a59921068": {
    "title": "XRP price at Dec 29, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHRaRmdMQ1VxYWllUTVheGMtRVRwSEJXMGhKdGdRclg3SEJYeU03a2JBUzFPR2REN1NJUnFfREZUbkxKdHZRYkxBcFoyckxKazVQWDBYb01OYjRsUk5qZXhCRlBVUjdwWVU5ZWpVZEgzN2dCb1c3UjQtLXdHT3czQmRQS0w0blJUNGpRVnBON25hXzdYZ0tpblJmS0NNMUtDS1REWHBtQ29RS2M4MFRR?oc=5",
@@ -368,25 +332,6 @@
    "big": false,
    "cluster_size": 5
   },
-  "7dfbe8977e4ab52a": {
-   "title": "XRP Perp - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lQ0l3S243RW4zeURDeTJiM0JzelBDT2lReXVzMGJOOGNmWGFyT3FMblRaNnd4QTljNlF1dGp4ZnpfZw?oc=5",
-   "summary": "XRP Perp OG Prediction Markets",
-   "published": 1798598078,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798602672,
-   "id": "7dfbe8977e4ab52a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "85e8f929798f800c": {
    "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’ - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQ3E5NGNDT0tRcEU3QVBPbWU0V1R2cWdwT1F0VWJERHVLbl9JMzBlcVRKaVR1NTJGLUJfRXBHVy1MdGt6ZndIRWNFVzJ4X2lUSXpIb3BrY2paNlR6dmNLc2JOWUpwZmREUXJsZFVzTUdOY2RXRWNvN0U0TnctTTVaYl9YQng4Tko3ajNzenUxbE5OWWxwYUcxMFpJa3ZuTmRhWjZEdGltQVRqcm1LUFhqajB1cnFQRGZYc1pmX01mODNnMERYdmdXd2hvalBtZlFxVnNoS2U5V2h3cUNBZjhyTVJURW8?oc=5",
@@ -478,23 +423,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "7268d54909cf2975": {
-   "title": "🥇📉 GOLD HOVERS NEAR MORE THAN ONE-MONTH LOW AHEAD OF FED MINUTES 💵 | FinSquawk on Patreon - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wSEpIT09uX1VjQzF4cTdJTUlrbFdHXzIyaHVCVWt5emlCSWZzUXJyelVIWjlHUEFtS0tn?oc=5",
-   "summary": "🥇📉 GOLD HOVERS NEAR MORE THAN ONE-MONTH LOW AHEAD OF FED MINUTES 💵 | FinSquawk on Patreon Howl.Link",
-   "published": 1798598074,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798603305,
-   "id": "7268d54909cf2975",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "bd7131efd05c7cc0": {
    "title": "Fed rate path to shape commodities in 2027 as gold, silver look to recover: Peter McGuire - CNBC TV18",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlVJS0JTZi1INnR6VDhsbFRWVlgwVF9HWHpCbUtReHNWUzVWWW5QcHlMV2NXQUZScWpGa0FFNHNfODhNb3RSWU9YaFRsaHI3UUVZbWVEcTRtc1hSc3I2WkJod05wbF96OVM4WnpveE9rcUsxQkd5UmotM3lmRnd2M2daWGxvNDBEYzVGQ0t2clVYYVhzOHU2eHphM3RZdDN6UmRaQ0VYUGN6ZDU5QVEwMHNQQnNQWmZEUkZ6ZnFDTdIBxAFBVV95cUxQaDJLMzZCeXJSeGNBQkZfVTlfRkJZZGY3T3ZQeDlaZGZmb2t2Z1FIWklRSFRqQVVQRy1uN094QmVSdEpkM1ppQzFVTW9mcEQ4V2tWMjU0TDl3VEN4MkpmSHJQZmI5aDdVZktTS1VyenU4QjE4M21UR25JaU9QbmJzRGJQRjEwekVPRldTR1V6V3NuRVJ3SGpIWllNTUh5UUc3TGh3VHl0MmtpdEhWTV9uMGx1aUdEVFlldGszNU9pM0dGajlw?oc=5",
@@ -574,25 +502,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 20
-  },
-  "cca13e44d98d0520": {
-   "title": "Chainlink price on 30 Sep at 5:30 am ET Prediction & Odds - Chainlink - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WaTN6c0oyU20wT2w4MmZrTVNnZ3A5T3V1RXRYbVg0UHpfQUV0SjdaUDFxajJTT2xIa09IbUNIUW5rck5RLWYxeUd0RTh0VzJfdWE1SGpiQVZVT1V6TGFVVlhHWWxUVFJCdnFXd1U1WGx2UFgwbE5F?oc=5",
-   "summary": "Chainlink price on 30 Sep at 5:30 am ET Prediction & Odds - Chainlink OG Prediction Markets",
-   "published": 1798598011,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798603870,
-   "id": "cca13e44d98d0520",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 27
   },
   "a61790144a5a5586": {
    "title": "India Has No Plans for Comprehensive Crypto Regulation, 30% Tax and 1% TDS to Continue - CAclubindia",
@@ -3063,23 +2972,6 @@
    "words": [],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c3db405a8fb1bd0d": {
-   "title": "The Colony Price, COLONY Price, Live Charts, and Marketcap - Coinbase France - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZV3huZzJUUDk2MlNKbUJCUWthNlZyOHN2MVdvTWh3WUk2ZF9oYlNyd3NlN2hpRmxzSUpHelk1RXptcHBsVDMzUE5UTEV0cVVyQm1kZ3VkcmtfWlVfOWhrR2dxY0FzbUlMUGplazhMM1M?oc=5",
-   "summary": "The Colony Price, COLONY Price, Live Charts, and Marketcap - Coinbase France Coinbase",
-   "published": 1798598300,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798615882,
-   "id": "c3db405a8fb1bd0d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -19584,23 +19476,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "45eddff67b79d483": {
-   "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeEV0MkFiR1hhNUFxUGViSlRuY0xUWUFzLWlzdWgyRXN6dU5mS0E4NlpqQXNfcHk2eUFVWjZnNG02MWRKeVVvRWNKVmFfN2pYM2pWRGdhLWNvWVNadlM1VWdUaUNIUHFXdnVlSHY5b2lPTkdyMkdGUUE4R1U5TGNtQ196Q3pfaGJLRUVYc1QteW1LX3JhVFFKWXVJQXJoOWh4cDNqb1ZiandLMzZleHJydXRGZ1lqVTRWd3JFdng1Ty1nQmtIZEF2MXBWM0xmZTRiYU94NUtxM2ZOWWJNbktvaGdtRGNYR0dCY251R2thTzh2WEN5eWc4?oc=5",
-   "summary": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax CryptoRank",
-   "published": 1798598053,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798660904,
-   "id": "45eddff67b79d483",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "64293872e0bf7be0": {
    "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’ - The New York Times",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9PSE56OWd3YWJFZzFWWUdrQXpKX3pvd1JzTFRqVnFfTGJ6c0RIZXhFYXJFeVdvMkVDWkU2bVhqNVk1eU9uMXFPSHF2QkV2dEkxaHFHaERYT0labV94bmMtbUUwUHg5TWRTdk8tWHBMTTRiOGlfX19pMTF3cFptU2VR?oc=5",
@@ -22229,25 +22104,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "75695f4c120814f0": {
-   "title": "Form 8K 21SHARES DOGECOIN ETF For: 29 December By Investing.com - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQWFDUHJaWHRvY0pIMHZjczRyd2E5UE9tTDJWalJCSl9ZbC1JRnlkRGc2alVLUm1KckRUREtaeG9LOHdreUljOVVQVmRKSjVieG5NRjNsZjJRaUIyS0JEc2c4WGV6N1NLLVY1eWFrdGlUV2tBN2JjVjgzMFFpdFJ1TFNOVWluZXV5blQxc3ZmRUlKTlpJUnByZWxNTkxVYmZDc3NzNEx0MDNXQQ?oc=5",
-   "summary": "Form 8K 21SHARES DOGECOIN ETF For: 29 December By Investing.com Investing.com India",
-   "published": 1798597966,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798666288,
-   "id": "75695f4c120814f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0cabb0fd730abc86": {
    "title": "21Shares plans to close three more U.S.-listed crypto ETFs as demand remains concentrated in Bitcoin products. - Pluang",
@@ -27888,7 +27744,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "754c70b95582a808": {
    "title": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
@@ -31586,7 +31442,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "ca6c90b6ca6384da": {
    "title": "Can Bitcoin Fall to Zero? James Thorne Has an Answer - Cointribune",
@@ -38725,7 +38581,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "799f4119f1525267": {
    "title": "United States dollar - BNB (USD - BNB) price chart - Business Insider",
@@ -45514,7 +45370,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "ba91bb5cdaeb2192": {
    "title": "Injective (INJ) Ends the Year With a 131% Surge in DEX Trading Volume - Kriptofoni",
@@ -46493,7 +46349,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "e07f9e7efb99b2fa": {
    "title": "Binance’s BNB gains 3.08%, but the daily trend stays neutral - The Cryptonomist",
@@ -48510,7 +48366,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "1176da0c4c7cbc4d": {
    "title": "Crypto hacks 2026: $9 billion in losses, but no record without Binance - CryptoTicker.io",
@@ -51792,7 +51648,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "c4fa6f8801981b07": {
    "title": "TermMax price today, TMX to USD live price, marketcap and chart - CoinMarketCap",
@@ -52846,6 +52702,84 @@
    "words": [
     "listing"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9cf25f825b927598": {
+   "title": "Bitcoin at $150k by End-2027? Polymarket Traders Put It Near 8% as a Quantum Fix Sparks a Year-End Rally - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qMEpfdTlHSEx5dXNDWkVkQjJuSGFIYVlEYW1JX2RLbVVwR3gzcXd6X214aTNJTU83UWFmNzBBY0I1dFdEZFhwTWdsUHpzQ0NVc1pIM3RfMEl0Yy03OE1FSkFCZU5CbkhIdzRLOFV5dUFCTkNSR3RqTA?oc=5",
+   "summary": "Bitcoin at $150k by End-2027? Polymarket Traders Put It Near 8% as a Quantum Fix Sparks a Year-End Rally shattered.io",
+   "published": 1798731944,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798771273,
+   "id": "9cf25f825b927598",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fbaa48684eadfe81": {
+   "title": "BitMine Caps Off the Year: Ethereum Holdings Reach 6.116 Million Tokens, 5% of Supply, With $6.31 Billion Fiscal-Year Net Loss - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yc2ZpYklrX050Tl80cURYSGxRUEFMbFhYNVFvVEFOUHVwREtOVDI4QllMMkZvN0FzQlVhWFBwWEZxRHdtNEZFekVicGJSc3ZlUXE3dlZFU3FDaFVKcTVGa2xnbVRzRmNPcXViQTRpQURpM0hGbkE?oc=5",
+   "summary": "BitMine Caps Off the Year: Ethereum Holdings Reach 6.116 Million Tokens, 5% of Supply, With $6.31 Billion Fiscal-Year Net Loss BigGo Finance",
+   "published": 1798770300,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798771273,
+   "id": "fbaa48684eadfe81",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "297a2e1d223808fc": {
+   "title": "XRP Price Today | Live XRP to USD Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmTTdLUEs2WjdPWkx3M25MUW1tWnd4cmlkNVp3ZW1iczlUQTlvTkE1cjVQWmdhSFNQaVBSQ0ROSTd4YjVtQlhBV0tTamt2V1gw?oc=5",
+   "summary": "XRP Price Today | Live XRP to USD Price, Chart & Market Data Binance",
+   "published": 1798761012,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798771273,
+   "id": "297a2e1d223808fc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 6
+  },
+  "c9fcd72e5deac502": {
+   "title": "Nvidia Has Fallen Nearly 28% in a Year, but Wall Street Still Says Buy - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4TUs5UHgtQl8xTzBHeThLc0o2Z0RPeTNUMDlYemluaU9ocUMwMU4xdk5kXzdzNy1ucm54T05oQWUtXzZXTzlmY19ZMmNET0IyR1JiOQ?oc=5",
+   "summary": "Nvidia Has Fallen Nearly 28% in a Year, but Wall Street Still Says Buy bloomingbit",
+   "published": 1798770117,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798771273,
+   "id": "c9fcd72e5deac502",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
