@@ -1,22 +1,5 @@
 {
  "articles": {
-  "dd3276f03ea58a66": {
-   "title": "Coinbase Reveals How Hackers Stole $87.5 Million in Just 34 Minutes - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRzNnQzV0bDlmOHhpRkRUZUNOcVJjbEJzNjA3NG00VklSX3lyTzlmVTg5bzFmRHFDeGxoWDREX1JDWW1WR2VISzNCOXZ4UFVyLXVkM09fS3o5c1Zoa01vdzhlcElBcS1mVzBtZTd0S1JtYWt2Y05LOFN3TmRsSlExSVdTYXN2UnhUdWJtb0Q0LXhubm9vV21ITVpn?oc=5",
-   "summary": "Coinbase Reveals How Hackers Stole $87.5 Million in Just 34 Minutes Coinpaper",
-   "published": 1798617383,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798617702,
-   "id": "dd3276f03ea58a66",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6fb72acea107224e": {
    "title": "MARA Foundation Questions 117,000 BTC 'Whale Accumulation'",
    "link": "https://thedefiant.io/news/markets/mara-foundation-questions-117-000-btc-whale-accumulation",
@@ -32,44 +15,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "814f3054ba128806": {
-   "title": "Bitcoin Lost Nearly Half Its Value In 2026. What Comes Next? - Forbes Middle East",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQczBGR2xmOEN3c2ttZXRwWlphR3Y5ZFNmemRTV0szeU1fOU55TC1hV0NGeklYQlVEQVY2S3phcmpJdjJQQ21WRjBpX3YyREhIVXJWcEVnUmNMNGJXSlNuR0hJWUZ5dFNwTEFwME96TWJYcVVXczdyRUxOd0JLQm4zNmNZZ0lxclV6a1BjbTJfRkwyWTlnbnJ3aWN3eVhLWmhfZGY5R1E1OEE4WjV2ck44UEdPNzZXUnFRdC0yWE9wbmRVc2dzUjdFem1jZTlmTHlmZ3pTLWxSWGV4a2dpaGJEX0ZCNVU?oc=5",
-   "summary": "Bitcoin Lost Nearly Half Its Value In 2026. What Comes Next? Forbes Middle East",
-   "published": 1798617651,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798618281,
-   "id": "814f3054ba128806",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "189efd3a09c8dfd5": {
-   "title": "6 Best Ethereum Layer-2 Networks to Use for Cheap Transactions Heading Into 2027 - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdFV3OGlDYjZTNHg3Z3oxTUVjZk5MUlQ1WktrVDNIVEJEMzRiRG5EbEJyX1BmaHBnbGQ1WkZwTnJUV3ROUDBaaERUOGRvTW9BekVGSVdZVFZkczJmSENNWkx1VHFfaWpsWmpoMC1nQ3Bfd2hxRnA2d0VJTHE0NUJLM1dmcUxmb0M2NHRJWEdoR0pMRk9wQzZkSkJkeEo0S25VTmxrdlRfcWtxQQ?oc=5",
-   "summary": "6 Best Ethereum Layer-2 Networks to Use for Cheap Transactions Heading Into 2027 FinanceFeeds",
-   "published": 1798617527,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798618281,
-   "id": "189efd3a09c8dfd5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -264,25 +209,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "325f9db1c20e1239": {
-   "title": "Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0lST3NQeVNpUmpUcEx0amREbEZ1VGhadXNiMTJmbFhBTjIxTnVmRlV0RGU0TS1BWWttNEUwSUZIS3JLekZFT01nWDNVRWRKMmQ4TUVoSEtSNEZ6N3pIYXZlcjZWeFVrSG0zc05DOUM0MGg0T0hJc1pLM1JtUzlyTWtsWmtBbXo1aDcyQldLTDJ6aUZTT2R5MDlnZGkxRGNVNVE?oc=5",
-   "summary": "Ethereum remains below $1,600 despite whales accumulating 537K ETH Invezz",
-   "published": 1798617643,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798618870,
-   "id": "325f9db1c20e1239",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "4e4aac3cad797f1c": {
    "title": "Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save to Shut Down - FinanceFeeds",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY0J2RS1rbGUzWFNMU1ZLMlBrY04wRWdkWEdaampUOW5MY0N6SzRNOU5rekdRZ1JVWGRBNnZhUE00R2dqeGI2Z3RNa2M1WFdydExkNGVTZ1VybXMtNF9rSkJ5eEJmeDhkdUFtSzcwYmFFWWdnb3VnVGxBR2NEOWZuTkprSHVsT1RHeUM3SjBqR2ZrVGRaWmhaUkJHR1VKZnJmR2tNSHRyamJfZw?oc=5",
@@ -430,25 +356,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d68683287c2e9d61": {
-   "title": "CASE STUDY | A $5 Billion Investigation Reveals How Money Moves Through Indian Crypto Exchanges - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYTZKWnVKODNDaVFHQXRsOHJOYV9WVk40XzN3dzFTSHBGNllkdVJFd1pHZGY3cl94UUxoTy1yazMyMm5kbGdXXzFTQ2dRQXBBalhhNUkwMW5meTBjYnRwVjhrODduU3dvSWV6WHpFZXJhSEgxdV81UVZXZlRCWVctQnJINA?oc=5",
-   "summary": "CASE STUDY | A $5 Billion Investigation Reveals How Money Moves Through Indian Crypto Exchanges BitKE",
-   "published": 1798617600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798620064,
-   "id": "d68683287c2e9d61",
-   "score": -0.635,
-   "words": [
-    "investigation"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1054,23 +961,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "73564fcf9d17f9a2": {
-   "title": "Gold and Silver Price Forecast: Metals Slide Ahead of Fed Minutes - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdE1ncERiQTJjME55RzJxamlkYUxTOGZkUVBFaXpLYk5hdDNpNU9kLTBYelZRT1NSamVuSUF1RmpKU0M0RHU4aVF3QmVqOEJVUzJQQ1V1NFBRb2gyUDRSZGwyZmhFd3ZHazh5OWJrT0Y2cTcwUEc5SUNQMEh0OGlYcml2SnVWTTcwRjRzdllJLUYxUXE4LUlGOXIxLVptbUM5aXFlal9mc1pxV3l3THJkRTg5UEFtQQ?oc=5",
-   "summary": "Gold and Silver Price Forecast: Metals Slide Ahead of Fed Minutes FXEmpire",
-   "published": 1798617200,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798622473,
-   "id": "73564fcf9d17f9a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "c446e9ddce62e321": {
    "title": "Gold Could Rally In 2027, But Record High May Be Out Of Reach - Forbes Middle East",
@@ -5768,26 +5658,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "e2c97e5b21bd177c": {
-   "title": "1 BNB to ADA - Binance Coin to Cardano Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxWmszNkx2QzI3VTM2WUNFMXFjVDZQQ3J2YTF0ek1EeWxIaW9hN0hQcUVLTzNleG5SV0pqUUZEY2xLR0xUa1VGR3Z1OUFFd2FBaG5NMFNnY05xZw?oc=5",
-   "summary": "1 BNB to ADA - Binance Coin to Cardano Live Exchange Rate Bleap",
-   "published": 1798617495,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798638072,
-   "id": "e2c97e5b21bd177c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB",
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
-  },
   "57aed668be1a2c08": {
    "title": "Stellar (XLM) Sees $240 Million in Stablecoin Growth as DEX Trading Volume Slumps - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNmJXS3hHSU5kelFHdGt4bnh1RmV2TC1oclB5a01MSDZ5b25NamJSRTNvRTBpOGFkb3UzdlJvaF8tYVZtLXg0R1RNT1BjWndyeUtzSHFuTkdIS0xMd1dSNXp0V3ZPLUJXOVJJMGtac1pWMjhKYl9Nd2lpMTJWXzQ5enlKVTdqUQ?oc=5",
@@ -5944,25 +5814,6 @@
    "words": [],
    "coins": [
     "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "5f17eeb4b9ae2668": {
-   "title": "Ethereum remains below $1,600 despite whales accumulating 537K ETH - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkl4XzFWVTh3akdPYmFyejNZblNIbHN4MmVpcDhsbGh1VzZqUXo0WERIOXdXNEJpVDZZUGl6ak5EdEEwS3FZQXp1NDMtZXkzNll1Q3dEZXlsTEdMWXFqWGhLLTd4b0c1VWxsRm9sMUZrOHkwSzhKQlFxckJKMENfY0VtVDUtNGxya0xlM3psQnMyc3JjOEtNdFhoZWxVZTY0Z1phNEJJa0M5ZVliVmI0YjllQlJlNWtiVENKNDAxbw?oc=5",
-   "summary": "Ethereum remains below $1,600 despite whales accumulating 537K ETH TradingView",
-   "published": 1798617540,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798638671,
-   "id": "5f17eeb4b9ae2668",
-   "score": 0.0,
-   "words": [],
-   "coins": [
     "ETH"
    ],
    "macro": false,
@@ -16897,23 +16748,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "22803a898b035578": {
-   "title": "Tread.fi Price (TREAD/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wT0NXSnJPbUZHMjVyZHhqc016VTBTTV9BS1hSaDB6Z1o0RDJQVWdGc1pMX3ROVHk4cDh0MUFnUU00ZktacW5hYUExTnVjQzA?oc=5",
-   "summary": "Tread.fi Price (TREAD/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798617360,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798665073,
-   "id": "22803a898b035578",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "c4870d67f6e3f681": {
    "title": "Dogecoin price on Dec 31, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
@@ -30520,7 +30354,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "b2c9bef6517b1f58": {
    "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - WZTV",
@@ -42461,7 +42295,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e7b0ade7fd58e363": {
    "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
@@ -48039,7 +47873,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "3f43a78d3a206435": {
    "title": "Litecoin price Today at 10:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -48717,7 +48551,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "79e667677857358b": {
    "title": "Crypto's Center of Gravity Shifts From Dubai and Singapore to New York as Wall Street Tokenization Becomes the New Growth Engine - BigGo Finance",
@@ -50847,7 +50681,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9a44d9ebabdb87a1": {
    "title": "Bitcoin short liquidations hit $20b in 2026 despite 67.6% drawdown - Crypto News",
@@ -51170,6 +51004,82 @@
    "score": 0.0,
    "words": [],
    "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "09f8b32d8a25e307": {
+   "title": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzN6N29jLWJLbklzQ3dIYVJqaEU5SW9vVUl6N3RpYVJfM3VzRHpBWE9tMlkySk04TUdBenU2TzRfdEs4Qi02cVVYRmpVZF9vSHlhUDRnVDhJcjRzRnlRZGVjTmFTOFBXTWJHbVgzTUVOaGFsUTRVMnFEZmRVZTJxZXRkSU9KY0I4NzJXVFNXRFFfVzRaY3c?oc=5",
+   "summary": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. Yahoo Finance",
+   "published": 1798789981,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798790494,
+   "id": "09f8b32d8a25e307",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a550a4852073048e": {
+   "title": "Lido releases post-quantum Ethereum validator key tool - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNem1HMFNsVUxkQ19OUjY0NXF2Z3l2VXp0R2hXcF9hcXFMU0dqMHpjY21MX1ZDTXl3TWxnMlNac0pqeERDei1XZWhCeUNNdkFnVkNLXzhqd0NKMHJEUnlUQlJydkNvN2dXTzZ4eVhwSDFlZXY0YVpRdnJnaWlfcUZZZUdtZE1YZzBjWjlYcDJxUWQ?oc=5",
+   "summary": "Lido releases post-quantum Ethereum validator key tool grafa.com",
+   "published": 1798772114,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798790494,
+   "id": "a550a4852073048e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "af5c4fea8db013ec": {
+   "title": "Ripple Has 180 Days to Meet a Key GENIUS Act Requirement for RLUSD - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0ZPWk9xRFk2VVoxZ1NHbDE3TzM3MnRJdU1mZXNqOVAzb25rMTdicHB2RlNOVV9KanFoRmhQTGt3bEdSYVJYejN1LWtfdGRDdGRnczVSNzBjX1laQmdnc2VOR3VnenZWQ2UtMGNVRWpuc2V0ekJQakpDVXRPRmxPNmIySGhmdG9SUjRua0FDR2ZRWWtkREhSa2Fn?oc=5",
+   "summary": "Ripple Has 180 Days to Meet a Key GENIUS Act Requirement for RLUSD Coinpaper",
+   "published": 1798789947,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798790494,
+   "id": "af5c4fea8db013ec",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d3459432f71578e7": {
+   "title": "XRP price is recovering, but one major hurdle stands between it and $1 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xVTFMaGtNWWliYS1uR1hfbmRCNlNLMEhPQVJndDkzazBjMFRZa2FfYzVsOWw4VTV1RUJvdUVLVUJkNllJTmY0UXhIczN6UTl0WDdXeXRlUERPQ3c?oc=5",
+   "summary": "XRP price is recovering, but one major hurdle stands between it and $1 Cryptonews.net",
+   "published": 1798709233,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798790494,
+   "id": "d3459432f71578e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
    "macro": false,
    "crypto": true,
    "big": false,
