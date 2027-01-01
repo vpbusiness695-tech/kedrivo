@@ -17876,11 +17876,11 @@
   "430": {
    "coin": "AVAX",
    "direction": "short",
-   "quality": 79,
+   "quality": 81,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 17.2,
-    "RSI": 7.2,
+    "RSI": 9.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -17901,12 +17901,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment AVAX −0,49 (3 zpráv za 24 h)",
-    "trend: cena 5,480 $ pod 50h průměrem 5,625 $ (−2,58 %)",
-    "RSI 14: 35",
-    "ATR 14 h: 0,0380 $ (0,69 %)",
-    "riziko trhu: 🟢 Nízké (21/100)"
+    "trend: cena 5,490 $ pod 50h průměrem 5,626 $ (−2,41 %)",
+    "RSI 14: 37",
+    "ATR 14 h: 0,0391 $ (0,71 %)",
+    "riziko trhu: 🟢 Nízké (20/100)"
    ],
-   "reason_short": "„Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni“; sentiment AVAX −0,49 (3 zpráv za 24 h); trend: cena 5,480 $ pod 50h průměrem 5,625 $; RSI 14: 35",
+   "reason_short": "„Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni“; sentiment AVAX −0,49 (3 zpráv za 24 h); trend: cena 5,490 $ pod 50h průměrem 5,626 $; RSI 14: 37",
    "news": [
     {
      "title": "Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni",
@@ -17925,7 +17925,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 5,537 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,625 $.",
    "ts": 1798758095,
-   "valid_until": 1798776092,
+   "valid_until": 1798776670,
    "paper": true,
    "trend_ok": true,
    "sma50": 5.6253046,
@@ -17939,12 +17939,12 @@
    "sizing": {
     "factor": 1.0,
     "phase": "A",
-    "bucket": "70–79",
-    "n": 67,
-    "winrate": 37.3,
-    "winrate_low": 28.3,
-    "kelly": -0.3318,
-    "why": "pásmo vráceno do fáze A (ztrátové 1399× po sobě)",
+    "bucket": "80+",
+    "n": 48,
+    "winrate": 41.7,
+    "winrate_low": 30.7,
+    "kelly": null,
+    "why": "zatím neověřeno – 48/50 obchodů",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -17973,7 +17973,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3268.79
+    "notional_after": 3193.97
    },
    "id": "430",
    "status": "novy",
@@ -17981,18 +17981,18 @@
    "messages": [
     7852
    ],
-   "checked_ts": 1798768892,
+   "checked_ts": 1798769470,
    "text": "🎯 <b>Nový návrh: AVAX SHORT 📉</b> · skóre <b>78</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 13\n\nVstup: <b>5,530 $</b>\nStop-loss: <b>5,597 $</b> (1,5 × ATR)\nCíl 1: <b>5,429 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>5,395 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 67/50 obchodů)</b>\nPozice: 513,97962 AVAX ≈ 2 842,31 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlFHVjhwckRtVzVVQ1NNR1FsNmhRdTlFblFqQk10ZFFaaFluMjNMa1hTdlg5dnllQS1wUllUMExhNUpfbWJZTVRfMzhkajdWZ0tLSlZHM1ZmazZJOGNVR2tXRXpwa0ZEQ1oxaHdPb1JENmJwWFBtejlnWGlLbjZMU2c5TjM?oc=5\">Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni</a> (Google News: litecoin, −0,87)\n📰 <a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3h1Z19CbVc5dXdtY0JlZFBvSHNDbG45S3o2QlpMRnN5MU1kWEotZFR0R20wcXpERW0yWlFKR3E0TEp4TFpIbE9JQ0p2WFA4WkNmTW5lRy1PMW03NVpUQ3ZDOG00YUV1WWdBbHNpRUJSOXdqVS00eGttN1ZKYVIwdHdTUXMzazJ4OVp4SFFJQjlLSVpk?oc=5\">Ethereum’s Share of USDe Falls as Circulating Supply Grows - The Defiant</a> (Google News: ethereum, −0,46, 2× zdroje)\n• sentiment AVAX −0,57 (2 zpráv za 24 h)\n• trend: cena 5,530 $ pod 50h průměrem 5,634 $ (−1,85 %)\n• RSI 14: 43\n• ATR 14 h: 0,0449 $ (0,81 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 5,597 $ nebo se hodinová svíčka uzavře nad 50h průměrem 5,634 $.\n⏳ Platí do 02:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (AVAX short): 5×, úspěšnost 20 %, průměr −0,53R\n🥈 Druhý nejlepší: LTC short se skóre 71\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798768892
   },
   "431": {
    "coin": "LTC",
    "direction": "short",
-   "quality": 68,
+   "quality": 70,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 6.3,
-    "RSI": 6.5,
+    "RSI": 8.5,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
@@ -18004,21 +18004,21 @@
    "tp2": 38.97775525372222,
    "tp": 38.97775525372222,
    "sl_dist": 0.4161223731388899,
-   "qty": 40.880219652158594,
-   "notional": 1627.4415443524338,
-   "risk_usd": 19.3015,
-   "profit_tp1": 14.476125,
-   "profit_full": 33.777625,
+   "qty": 81.76043930431719,
+   "notional": 3254.8830887048675,
+   "risk_usd": 38.603,
+   "profit_tp1": 28.95225,
+   "profit_full": 67.55525,
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
     "sentiment LTC −0,54 (1 zpráv za 24 h)",
-    "trend: cena 39,81 $ pod 50h průměrem 40,71 $ (−2,20 %)",
-    "RSI 14: 35",
-    "ATR 14 h: 0,2634 $ (0,66 %)",
-    "riziko trhu: 🟢 Nízké (21/100)"
+    "trend: cena 39,88 $ pod 50h průměrem 40,71 $ (−2,03 %)",
+    "RSI 14: 37",
+    "ATR 14 h: 0,2664 $ (0,67 %)",
+    "riziko trhu: 🟢 Nízké (20/100)"
    ],
-   "reason_short": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 39,81 $ pod 50h průměrem 40,71 $; RSI 14: 35",
+   "reason_short": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 39,88 $ pod 50h průměrem 40,71 $; RSI 14: 37",
    "news": [
     {
      "title": "Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni",
@@ -18030,7 +18030,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 40,23 $ nebo se hodinová svíčka uzavře nad 50h průměrem 40,70 $.",
    "ts": 1798758095,
-   "valid_until": 1798776092,
+   "valid_until": 1798776670,
    "paper": true,
    "trend_ok": true,
    "sma50": 40.701006,
@@ -18040,16 +18040,16 @@
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
-   "quality_factor": 0.5,
+   "quality_factor": 1.0,
    "sizing": {
-    "factor": 0.5,
+    "factor": 1.0,
     "phase": "A",
-    "bucket": "60–69",
-    "n": 26,
-    "winrate": 30.8,
-    "winrate_low": 18.3,
-    "kelly": null,
-    "why": "zatím neověřeno – 26/50 obchodů",
+    "bucket": "70–79",
+    "n": 67,
+    "winrate": 37.3,
+    "winrate_low": 28.3,
+    "kelly": -0.3318,
+    "why": "pásmo vráceno do fáze A (ztrátové 1400× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -18074,11 +18074,11 @@
    },
    "portfolio": {
     "same_dir": [],
-    "factor": 0.5,
+    "factor": 1.0,
     "notes": [],
-    "risk_after_pct": 1.0,
+    "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 1703.55
+    "notional_after": 3378.22
    },
    "id": "431",
    "status": "novy",
@@ -18086,7 +18086,7 @@
    "messages": [
     7859
    ],
-   "checked_ts": 1798768892,
+   "checked_ts": 1798769470,
    "text": "🎯 <b>Nový návrh: LTC SHORT 📉</b> · skóre <b>71</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, RSI 10\n\nVstup: <b>40,00 $</b>\nStop-loss: <b>40,47 $</b> (1,5 × ATR)\nCíl 1: <b>39,29 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>39,05 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 67/50 obchodů)</b>\nPozice: 72,78867 LTC ≈ 2 911,55 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPajhUbm4xdnlodGJ6WG5rQ2JfYjZGUkYwZTV0RDVZU3NWdlVVUUhfWkNzLWZ4OW5GQk12XzdLYTdTVG5lYVE2UFpFckF0TVdEUmlwODZHZVJyaF81RFZCRnNfc3J1UzN1Y2VzbzRfVXNWNFFYbWNKLXNxZmdTbnQwc0JGSQ?oc=5\">Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni</a> (Google News: avalanche, −0,54)\n• sentiment LTC −0,54 (1 zpráv za 24 h)\n• trend: cena 40,00 $ pod 50h průměrem 40,67 $ (−1,66 %)\n• RSI 14: 39\n• ATR 14 h: 0,3160 $ (0,79 %)\n• riziko trhu: 🟢 Nízké (24/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 40,47 $ nebo se hodinová svíčka uzavře nad 50h průměrem 40,67 $.\n⏳ Platí do 02:20 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 89×, úspěšnost 38 %, průměr −0,11R\n🥈 Druhý nejlepší: AVAX short se skóre 78\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798766468
   },
@@ -18325,24 +18325,24 @@
   "434": {
    "coin": "DOGE",
    "direction": "short",
-   "quality": 82,
+   "quality": 84,
    "components": {
     "shoda zpráv a trendu": 30.0,
     "síla sentimentu": 18.7,
-    "RSI": 8.2,
+    "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
    "why": "shoda zpráv a trendu 30, síla sentimentu 19",
-   "entry": 0.04594287,
-   "sl": 0.046379793582755006,
-   "tp1": 0.045287484625867486,
-   "tp2": 0.04506902283448998,
-   "tp": 0.04506902283448998,
-   "sl_dist": 0.00043692358275500894,
-   "qty": 76967.48587933806,
-   "notional": 3536.1071979812637,
+   "entry": 0.04610993,
+   "sl": 0.04655908929704072,
+   "tp1": 0.04543619105443891,
+   "tp2": 0.045211611405918554,
+   "tp": 0.045211611405918554,
+   "sl_dist": 0.0004491592970407234,
+   "qty": 75099.0787416979,
+   "notional": 3462.8132638441784,
    "risk_usd": 38.603,
    "profit_tp1": 28.95225,
    "profit_full": 67.55525,
@@ -18350,12 +18350,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment DOGE −0,40 (4 zpráv za 24 h)",
-    "trend: cena 0,0459 $ pod 50h průměrem 0,0472 $ (−2,62 %)",
-    "RSI 14: 36",
-    "ATR 14 h: 0,0003 $ (0,63 %)",
-    "riziko trhu: 🟢 Nízké (21/100)"
+    "trend: cena 0,0461 $ pod 50h průměrem 0,0472 $ (−2,27 %)",
+    "RSI 14: 41",
+    "ATR 14 h: 0,0003 $ (0,65 %)",
+    "riziko trhu: 🟢 Nízké (20/100)"
    ],
-   "reason_short": "„Billy Markus Says Goat Simulator Developers Rejected Dogecoin - TOKENPOST“; sentiment DOGE −0,40 (4 zpráv za 24 h); trend: cena 0,0459 $ pod 50h průměrem 0,0472 $; RSI 14: 36",
+   "reason_short": "„Billy Markus Says Goat Simulator Developers Rejected Dogecoin - TOKENPOST“; sentiment DOGE −0,40 (4 zpráv za 24 h); trend: cena 0,0461 $ pod 50h průměrem 0,0472 $; RSI 14: 41",
    "news": [
     {
      "title": "Billy Markus Says Goat Simulator Developers Rejected Dogecoin - TOKENPOST",
@@ -18372,15 +18372,15 @@
      "count": 1
     }
    ],
-   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0464 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0472 $.",
+   "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 0,0466 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0472 $.",
    "ts": 1798768892,
-   "valid_until": 1798776092,
+   "valid_until": 1798776670,
    "paper": true,
    "trend_ok": true,
-   "sma50": 0.0471790574,
-   "rsi": 36.326292301181795,
+   "sma50": 0.047182398599999995,
+   "rsi": 40.74364575313807,
    "signal_type": "zpravy",
-   "atr": 0.0002912823885033393,
+   "atr": 0.0002994395313604823,
    "base_risk_usd": 38.603,
    "normal_risk_usd": 38.603,
    "market_factor": 1.0,
@@ -18422,7 +18422,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3536.11
+    "notional_after": 3462.81
    },
    "id": "434",
    "status": "novy",
@@ -18430,8 +18430,9 @@
    "messages": [
     7883
    ],
-   "checked_ts": 1798768892,
-   "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>82</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 19\n\nVstup: <b>0,0459 $</b>\nStop-loss: <b>0,0464 $</b> (1,5 × ATR)\nCíl 1: <b>0,0453 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0451 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 48/50 obchodů)</b>\nPozice: 76 967,48588 DOGE ≈ 3 536,11 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oUEtQMnZEemxQS3ZvaUVyLURRdnduc3k5UDVmWjdTQWtBWGtPbnotQkpWWDVYSnI2RGJoYjdzRkFlQzBfRkh5bm5jYUttQTJialJwWVJB?oc=5\">Billy Markus Says Goat Simulator Developers Rejected Dogecoin - TOKENPOST</a> (Google News: dogecoin, −0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUZXSTd0cGktTGNnMTRLR1BQUDhnbEZGS3Y5NmZZZ0NrZTVEbWpIWDZkOGlFWHMyay1rcUgtbGs4Z1dib2tFYjUxY3NsMC1HbHZIcFF2Rm5tZ1lBRjZUWlA3LUFIb01ldVhWaTJKM3VVT2hkZGlyRGQydTZBS0gzUWdxS09RLXF5?oc=5\">Dogecoin (DOGE) Transaction Count Falls 23% Ahead of the Final Day of 2026 - Kriptofoni</a> (Google News: dogecoin, −0,54)\n• sentiment DOGE −0,40 (4 zpráv za 24 h)\n• trend: cena 0,0459 $ pod 50h průměrem 0,0472 $ (−2,62 %)\n• RSI 14: 36\n• ATR 14 h: 0,0003 $ (0,63 %)\n• riziko trhu: 🟢 Nízké (21/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0464 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0472 $.\n⏳ Platí do 05:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (DOGE short): 11×, úspěšnost 45 %, průměr −0,05R\n🥈 Druhý nejlepší: AVAX short se skóre 79\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "checked_ts": 1798769470,
+   "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>82</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 19\n\nVstup: <b>0,0459 $</b>\nStop-loss: <b>0,0464 $</b> (1,5 × ATR)\nCíl 1: <b>0,0453 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0451 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 48/50 obchodů)</b>\nPozice: 76 967,48588 DOGE ≈ 3 536,11 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oUEtQMnZEemxQS3ZvaUVyLURRdnduc3k5UDVmWjdTQWtBWGtPbnotQkpWWDVYSnI2RGJoYjdzRkFlQzBfRkh5bm5jYUttQTJialJwWVJB?oc=5\">Billy Markus Says Goat Simulator Developers Rejected Dogecoin - TOKENPOST</a> (Google News: dogecoin, −0,72)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUZXSTd0cGktTGNnMTRLR1BQUDhnbEZGS3Y5NmZZZ0NrZTVEbWpIWDZkOGlFWHMyay1rcUgtbGs4Z1dib2tFYjUxY3NsMC1HbHZIcFF2Rm5tZ1lBRjZUWlA3LUFIb01ldVhWaTJKM3VVT2hkZGlyRGQydTZBS0gzUWdxS09RLXF5?oc=5\">Dogecoin (DOGE) Transaction Count Falls 23% Ahead of the Final Day of 2026 - Kriptofoni</a> (Google News: dogecoin, −0,54)\n• sentiment DOGE −0,40 (4 zpráv za 24 h)\n• trend: cena 0,0459 $ pod 50h průměrem 0,0472 $ (−2,62 %)\n• RSI 14: 36\n• ATR 14 h: 0,0003 $ (0,63 %)\n• riziko trhu: 🟢 Nízké (21/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0464 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0472 $.\n⏳ Platí do 05:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (DOGE short): 11×, úspěšnost 45 %, průměr −0,05R\n🥈 Druhý nejlepší: AVAX short se skóre 79\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "updated_ts": 1798769470
   }
  }
 }
