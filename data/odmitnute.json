@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 4547.63,
    "entry_ts": 1798795882,
-   "checked": 1798818662,
+   "checked": 1798819294,
    "reason": "„XRP Price Prediction 2027: Can XRP Really Rally 1,960% to $15.61? - CoinGabbar“; sentiment XRP +0,34 (17 zpráv za 24 h); trend: cena 0,7466 $ nad 50h průměrem 0,7448 $; RSI 14: 61",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": "438",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 8.81,
-   "last_price": 0.7469,
+   "unrealized": 17.44,
+   "last_price": 0.7483,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -37,8 +37,8 @@
    "news_title": "XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Finance",
    "fees": 2.273813,
    "slippage": 0.909525,
-   "funding": 0.0,
-   "funding_ts": 1798795882,
+   "funding": -0.081099,
+   "funding_ts": 1798819200,
    "trailing": false,
    "atr": 0.003522832869730878,
    "shadow_rules": {
@@ -30301,14 +30301,14 @@
   ],
   [
    1798818662,
-   -626.77
+   -618.14
   ]
  ],
  "next_id": 431,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798818061,
-  -626.77
+  1798819294,
+  -618.14
  ]
 }
