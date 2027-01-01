@@ -7,8 +7,8 @@
    "weight": 1.0
   },
   "Google News: litecoin": {
-   "n": 13,
-   "avg_r": -0.119,
+   "n": 14,
+   "avg_r": -0.182,
    "target": 1.0,
    "weight": 1.0
   },
@@ -19,8 +19,8 @@
    "weight": 0.919
   },
   "Google News: avalanche": {
-   "n": 5,
-   "avg_r": -0.512,
+   "n": 6,
+   "avg_r": -0.592,
    "target": 1.0,
    "weight": 1.0
   },
@@ -37,8 +37,8 @@
    "weight": 1.0
   },
   "Google News: XRP": {
-   "n": 12,
-   "avg_r": -0.271,
+   "n": 13,
+   "avg_r": -0.15,
    "target": 1.0,
    "weight": 1.0
   },
@@ -61,10 +61,10 @@
    "weight": 1.0
   },
   "Google News: ethereum": {
-   "n": 16,
-   "avg_r": 0.441,
-   "target": 1.221,
-   "weight": 1.221
+   "n": 17,
+   "avg_r": 0.356,
+   "target": 1.178,
+   "weight": 1.178
   },
   "Google News: Fed rate": {
    "n": 2,
@@ -85,5 +85,5 @@
    "weight": 1.0
   }
  },
- "day": "2027-01-01"
+ "day": "2027-01-02"
 }
