@@ -1,81 +1,5 @@
 {
  "articles": {
-  "77fbcf8091bca3b1": {
-   "title": "Samsung Shares Head for Worst Quarter Since 2000",
-   "link": "https://thedefiant.io/frontier/markets/samsung-shares-head-for-worst-quarter-since-2000",
-   "summary": "The stock fell about 35% from its September close, even as Samsung's latest earnings showed record profits for its memory business.",
-   "published": 1798602193,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798602672,
-   "id": "77fbcf8091bca3b1",
-   "score": 0.149,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "51fb0cc816e3ccd0": {
-   "title": "Bitcoin Daily Transactions Top 1 Million: Separating Runes From Fee Demand - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeHNTOC1GR1lyMDV0WVU1aEJnV3hoRDRFb3h2TklqTV8zREVYZ1FjVXNLa213VjBxb3FqTHIyTmpQY0VsUU1OeFVpbFJGQWM5b1ZxSk03eDZDWDBhUUxQQVZtT2FHbGRqS0t1Zl9uX1czVmh5NnRBWG9zYVYzcmNsbG04dUZRQQ?oc=5",
-   "summary": "Bitcoin Daily Transactions Top 1 Million: Separating Runes From Fee Demand Phemex",
-   "published": 1798602490,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798602672,
-   "id": "51fb0cc816e3ccd0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2da0ca01dd24fabf": {
-   "title": "The $87.5 Million Coinbase Hack and the 26 Minutes After the Alarm",
-   "link": "https://bitcoinist.com/coinbase-hack-solana-deposits/",
-   "summary": "The alarm went off at 07:53 UTC. By the time Coinbase credited the last fake Solana deposit, the attacker had withdrawn about $77 million.",
-   "published": 1798602368,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798603305,
-   "id": "2da0ca01dd24fabf",
-   "score": -0.848,
-   "words": [
-    "hack"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "67d917774d0759cb": {
-   "title": "CBN’s Virtual Asset Office Signals New Era Of Crypto Regulation - LEADERSHIP Newspapers",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRlp2NTBkSFV4TFBZMXpfRkV3eEZtb2Q3RHQyTG5nNExFajRyeWR2dG00R3NxbVdmZERkNndHVUJrZjJuemZNeVZrMzF3UUgxRWVFaHA0YXVBdHBjM3pfSmhwd2ZaWXBuVnFoSVo5TXJPSlR6Z3p1ZTlSRVJVNnY3LWlOOXZ0cXdERzVKYzZR?oc=5",
-   "summary": "CBN’s Virtual Asset Office Signals New Era Of Crypto Regulation LEADERSHIP Newspapers",
-   "published": 1798602602,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798603305,
-   "id": "67d917774d0759cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "a5941599d025453a": {
    "title": "Further Fed rate hikes could be a policy mistake, warns Global Economic Advisors' William Lee - CNBC TV18",
    "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPZW1mejVNaUI0Z2VwdWYwYmYzbEJlOEkxRUg3ZWN1dVUxTFdPdDhSZGFKMGJlb2Fnc3RLclk0eVIteGZLMGFmS3FHMnY3c0RhQTRtTU9IVzRSY3RJZWMyYVlJYUxWNlZQNG9Tdk5Ob0xlZWR4N2g2NjVDMmdOSzVHRl92SldZTXRnSFhFNFpWb1AzUEEtRE9ZOXNESVZqZTVzSWsxSlNFMHNhM2hkY0hNOWQxNU9jMmc5SUQ1eUhGMzZyN2p1Qnk2a2txcHRiV1Vna0Iyb05SQTN4Z0NYVWhYbTBQUHZGQ1Q0eVNIaExZN1FVZHZld09VbFgzRVU1VWxpZHNGc3RqWUFNNk90RTZkX0FxYk5CTnJYaUVQM01iTl9zR0tNeXJTTHRuQW5xYUxTa3BCaE1FVk9WZFhNd0hNeVdHNVRfSmMyUWwxYjNLZ9IB1AJBVV95cUxPSDJXS3Y4bC1LLUJQYzE2eGhpZHl0UXdMZ2gxRnB0VXhTZzdQR1hHVVdscGh1WUhGNkpyWUwwV2xSRjV6LXNJT0pEXzlmMjI5OEloLXpkZkx4ek85VTdDQ2xoZGQtNzE4YzZMSy1SYWFZaFV3TzR3QnE1Yk1TRjFnMVI1QjA2MURTNmxWcnBqeXRPRy1wNFdrT2dHMk43S3dFdnFScG9yb0VzSmpqWWI1UV92eTg2WWhBOHZzQU5OVUpOYzQ2RTNyQUhuZVpYQU45TEhmWVdPeHZVbHVvNUpjNzJCUENJUThnWUNsX0tJM2RkT2dLaTFXVFlTSEVXT0lJQkVPakpqSk8tX0hmM211VkltcmllNkJyMk5nN0NtTmV3UkR1TVRKUkN1QVVRMzJZcXNGWG16bFIxa2s5UzZmQWotd3p4c1h6aFEwRGdnWGpXaUU2?oc=5",
@@ -94,23 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "bd7131efd05c7cc0": {
-   "title": "Fed rate path to shape commodities in 2027 as gold, silver look to recover: Peter McGuire - CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlVJS0JTZi1INnR6VDhsbFRWVlgwVF9HWHpCbUtReHNWUzVWWW5QcHlMV2NXQUZScWpGa0FFNHNfODhNb3RSWU9YaFRsaHI3UUVZbWVEcTRtc1hSc3I2WkJod05wbF96OVM4WnpveE9rcUsxQkd5UmotM3lmRnd2M2daWGxvNDBEYzVGQ0t2clVYYVhzOHU2eHphM3RZdDN6UmRaQ0VYUGN6ZDU5QVEwMHNQQnNQWmZEUkZ6ZnFDTdIBxAFBVV95cUxQaDJLMzZCeXJSeGNBQkZfVTlfRkJZZGY3T3ZQeDlaZGZmb2t2Z1FIWklRSFRqQVVQRy1uN094QmVSdEpkM1ppQzFVTW9mcEQ4V2tWMjU0TDl3VEN4MkpmSHJQZmI5aDdVZktTS1VyenU4QjE4M21UR25JaU9QbmJzRGJQRjEwekVPRldTR1V6V3NuRVJ3SGpIWllNTUh5UUc3TGh3VHl0MmtpdEhWTV9uMGx1aUdEVFlldGszNU9pM0dGajlw?oc=5",
-   "summary": "Fed rate path to shape commodities in 2027 as gold, silver look to recover: Peter McGuire CNBC TV18",
-   "published": 1798602534,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798603305,
-   "id": "bd7131efd05c7cc0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "145dffe095fc5e63": {
    "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
@@ -248,23 +155,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3fedc855b7a01a1e": {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:724c852d9094b:0 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBeU8zZmNLMFN1Y2lIUElzNzJjcVBscm9JZ09WRFZTZTBITV9xRFlRY05JQjZ6RXpPSzBQaEp1ZFl4R2NqN3hLT2U1TG9PWkdpRzZaRlYtT0lIMGpxM1AtNE5RMDNSaTA?oc=5",
-   "summary": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:724c852d9094b:0 TradingView",
-   "published": 1798602660,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798605087,
-   "id": "3fedc855b7a01a1e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "62a5728b843e5d65": {
    "title": "How Bitcoin Could Capture up to 10% of a $600 Trillion Global Asset Market - Cryptonews.net",
@@ -599,27 +489,6 @@
    "coins": [],
    "macro": true,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "23beac636e6f0d7d": {
-   "title": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOby03SWRPdmtUei05Y1JmZFlDUnRVTDFzSGlkcXE1Z0U4am8yOXp3Z216LWFmNGpzSWJKVVVjY2RDcGtsYTd4Z1ZXcDVVUExtZU1LQlFDaUdId3E5ZlM2dV9uZWlScDhZOHBleHFEbW54dS1YaVRvZmpWMG9FQ1JwNXkxX0NHNHFfeE9hZnRtLWNtYzRUd1NvbGN3X2JzYkFW?oc=5",
-   "summary": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back? Yahoo Finance",
-   "published": 1798602447,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798608071,
-   "id": "23beac636e6f0d7d",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1090,23 +959,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "3c1739550ba5c6c3": {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:6d657d9a7094b:0 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYZUNTcHhlUWxFQnB2WHA1MGE4ZFgycm5qTGFnY29tYnFkc084eHRCY1BvQV9ieHJnb0d0dWhEUmdiSkNINW1aVVlEX3dDd1haMWU5bGFwSG5wRjBpN2JtamRlQ2ptUk0?oc=5",
-   "summary": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:6d657d9a7094b:0 TradingView",
-   "published": 1798602480,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798609874,
-   "id": "3c1739550ba5c6c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "8800462a42542cd1": {
    "title": "Wallet Sells $6.46 Million in Wrapped TAO in Under an Hour - The Defiant",
@@ -4448,42 +4300,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "067784c315805358": {
-   "title": "KraneShares STAR Market 50 ETF Tokenized bStocks Price (KSTRB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX1Q4WDhYSExiTVRmRHdUVXdsZGxXUWZNU3JWVXdQUEZIRU9zTWsxWkktSGVRdUc3SnNqaE1SdUwzdmxCVEtiWTJTWEUxNmRTWDNLSDFCVUtXRm4wZFJ3Q01OVEhMNlJGMUhoYmQ1ZE5zUnhZeWNQSDI3WDZFdWZNRHhKNFZYdi03?oc=5",
-   "summary": "KraneShares STAR Market 50 ETF Tokenized bStocks Price (KSTRB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798602600,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798623093,
-   "id": "067784c315805358",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "99e91d4817838c50": {
-   "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMGREWFF4cXRZR3ZSV29aVFNkVjBYN3RNQ3V3a1h0SDg0dnFPUUh0TWZGNjJ2VXQ0a3BmYnE4cnYzbEFLaDhKeWUxWUNLd19uZDREc21LRWJhLVVLbzgzQjB6SW1DaGNYeFNJTFAwaHlUZlZrWFBYakVsdk1WQ1R2Z0dFNXhBbEpHaDlwYmdBZE81VzdMUm9pamptSEdOZTdqdlItRVV0SEQ0QjIybS0yeWtOSC1XQ3UtQ0VXNVlLZkZTdXpWdjhtN0g5Skl4b0NHLXfSAdcBQVVfeXFMT2ctcEI0MGdlNkxrc3FjUGgwbnJWQl9TYzJEODYxa2xpOVFtdHNCUmxtN2x3TUVLNDdUOURmdGl6WjRjV3BzWjhJZGFhU0lEV0tEbVhIa25UVS1sdlFTb1hWWHNrYWtSb3dkMUtiRlNhOUJINWMzbEcxbHdUd1llWXRRSXRpRTEyeE5LM1VubnVkQmhIS2ZHU0VaV0ZwWjlsanRWYTZ1ZTIyVDNSVDhOaVM1UjhvVS1Mb2FNV2hCWXowWm9Ha2p5Z2dKSC1JcS1YYzZWRzBxdVU?oc=5",
-   "summary": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul The Economic Times",
-   "published": 1798602604,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798623093,
-   "id": "99e91d4817838c50",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "b6aa0ecdbe231796": {
    "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027 - The Guardian",
@@ -19621,28 +19437,6 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
-  },
-  "4f27b6a3dfdc52c0": {
-   "title": "VVV Hits All-Time High After 89% Rally; Arthur Hayes’ Buys Up $255,000 - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY01RNDlpT1hyazNTLVZxbXJVUmM4Y05fZ1dXalBKWHBCYlVfNlB2cF9Vd2NoUmwyQ1M4NmZaeTRLazkzV3BVRTBteEtxOF9qb3hHdWlXYnFiYWtiSHo5WFhsbEcwRUlSVDM3Q2Y0T2kxQlZRRE9fNDJ6RGFfUVpoVkJzSGR2cnNLdzFPWkg2UUNoWnRFQWZmcXNlQUlsUjlKT1MxNm1CTQ?oc=5",
-   "summary": "VVV Hits All-Time High After 89% Rally; Arthur Hayes’ Buys Up $255,000 Koin Bülteni",
-   "published": 1798602472,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798662072,
-   "id": "4f27b6a3dfdc52c0",
-   "score": 0.997,
-   "words": [
-    "all-time high",
-    "buys",
-    "rally",
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
    "cluster_size": 1
   },
   "2c7d4e6b4601a5f7": {
@@ -52689,6 +52483,29 @@
    "score": 0.0,
    "words": [],
    "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8191572c648f881e": {
+   "title": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana flash signs of recovery - www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaTFESkJBeWIzOWJiRFNtaXZwWEZobGVMWmExcWVmTXJKQ0VPaVp1REdoVTFkVjdZN3JzcEtmS3dzMWVUeWVmVWJKeXJkcUhPbk9hUDB6d1A5T3p0MDE1bjh1QU1ucVFPcDh4aENCQnVvdmNLODJuZlVmNzZFZTRyT2lLcjdld01VYkVuUEw3M2JScERsdGVVaXJNNEE0b3FnS2hhVnhNcmJyeUVOSlBHWEFCSDFwOVRDa1hEX29zTklUdTgtT25Gd3ZDSE9LTnpxX3A5MHZ2bVVLb1E?oc=5",
+   "summary": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana flash signs of recovery www.tmgm.com",
+   "published": 1798689322,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798775469,
+   "id": "8191572c648f881e",
+   "score": 0.537,
+   "words": [
+    "recovery"
+   ],
+   "coins": [
+    "SOL",
+    "XRP",
+    "ADA"
+   ],
    "macro": false,
    "crypto": true,
    "big": false,
