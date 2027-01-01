@@ -1,166 +1,5 @@
 {
  "articles": {
-  "b02f353000649b12": {
-   "title": "vLLM Details Image and Video Serving on Google’s TPUs",
-   "link": "https://thedefiant.io/frontier/ai/vllm-details-image-and-video-serving-on-google-s-tpus",
-   "summary": "The alpha plugin has been tested on versions of FLUX, Qwen-Image, Wan and LTX-2. It supports up to eight Ironwood chips on one host.",
-   "published": 1798661799,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798662072,
-   "id": "b02f353000649b12",
-   "score": 0.075,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d4fad7f1562efdd8": {
-   "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
-   "link": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
-   "summary": "“Sometimes I wonder whether wealthier Americans should trade places with people like me.”",
-   "published": 1798661700,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798662072,
-   "id": "d4fad7f1562efdd8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5897fb251236f204": {
-   "title": "Dogecoin price 2026: down 61 percent, loser of the year - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jYUVpSHQ4R044eV91QlM5M1BaRW1tS1hxZ1RSNVJJWC1JUVE5ZTNIQ252ajl2OTgtUnBUTy1zUzRuaHl4eVFiRVF6MktHUWRaZ29MTERhemVVQTA5S3RFSkw1TDJzVVlzWHZ2Y1E5WFFjS244SERSY093?oc=5",
-   "summary": "Dogecoin price 2026: down 61 percent, loser of the year CryptoTicker.io",
-   "published": 1798661901,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798662072,
-   "id": "5897fb251236f204",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0ac878d7b35d79c4": {
-   "title": "Sui at $2 or Cardano at 50 Cents: Which Is More Realistic? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZVVvWkZiUmVfd2VpWC1CUHVWTUNkUGI1b21ZczNBYUxaODRxVXNuN19FX1dKdEZzc0ZZZ3EtbUM3cEM1dDhVR1BndUJQbmJrNy13TDdVT1UzVzB6R2UxRW1JeWRUemdKUkNKX0QtNlFseWszUS1ySVdQclJFdGVYMDNMcVZpNXVmS3NzNlc2WkxVVEJaY2xIY2NQOFBXVEJGNW5fV0I4LURSNjBDWXI2a0ZSSEtORUhsNEd5ZTBNR044WV9CblhqaXdVUVR1bHRDZDQwX0FYdVJyalJnT1EzaFlycw?oc=5",
-   "summary": "Sui at $2 or Cardano at 50 Cents: Which Is More Realistic? 24/7 Wall St.",
-   "published": 1798661880,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798662072,
-   "id": "0ac878d7b35d79c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "6e9768577b69b95d": {
-   "title": "New York Revamps Stablecoin Rules to Meet US GENIUS Act Standards - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mMWVZTWN4WDhyT2x0RVlFWWhXRTNpeHRxdnJPUjhySndrbTBGWHRkZHRkWS0xTjlwOEwxVmgwbW1QOUd0enNTc2Z6SFhmTmJaVzRYcA?oc=5",
-   "summary": "New York Revamps Stablecoin Rules to Meet US GENIUS Act Standards bloomingbit",
-   "published": 1798662016,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798662072,
-   "id": "6e9768577b69b95d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ab8b6a3503e4c2b1": {
-   "title": "Should You Forget Anthropic and Buy Nvidia Instead? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYzBWX1FlNUhXYzVVVnZiVUktbi1qMlQzeGtMVTFlWGNpdHlmR3RkY1JRQ1Z3YXBDVTl3Y0FPSkJnLXpiY1J5S0lPT095c0c3RWs2NlVma3pHN25kYi1KNlJiU1plQ0NaQW1GbWhkQUZJNW5sVWJGc2JleTZwb2hIb1FsWDd1Sk1yc3Y2U1RmeHhUalpta3prUQ?oc=5",
-   "summary": "Should You Forget Anthropic and Buy Nvidia Instead? The Motley Fool",
-   "published": 1798661642,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798662072,
-   "id": "ab8b6a3503e4c2b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "8d34b96c964eec44": {
-   "title": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmNjV1ZpNFd4QkJ1RklRRjQ3NDQ1Mnl4b2wwUTZWOXNoU0NyUDFnY1Fsc21iVmdUc3RRc3VTRWpHV3RWMURMd3Rfa1NfeU5FUnhDbWgybTVobzBIbTVyR1VVSl9CdUk3ZzM3VTdDRHJVMnFJclpDc1F1aEFlYU1Jb3o5SUdWUnJwcXgxQnlJS2kxYW1wcDBfYm9fRjJ6Zw?oc=5",
-   "summary": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test 24/7 Wall St.",
-   "published": 1798661700,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798662072,
-   "id": "8d34b96c964eec44",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "10f060dfea8d0143": {
-   "title": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0h4QWR5d3pzcGFPa01NZkV4Q0I0OGJFOF9UbUdiUmJTQkhwa3BWMzM3V0I2Y3hWbTUybnItWnJQNEZGXy1ZazVtNDBoOENsbHhHZW9VYUlCTW5pVlpjaUFucnAtZVdtSmJfX0h6eHltbzZxY0s3YmRvdGlHbmxkakJmNTc?oc=5",
-   "summary": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027 Fortune",
-   "published": 1798661700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798662072,
-   "id": "10f060dfea8d0143",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4aec915a3e03b8b8": {
-   "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-   "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
-   "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
-   "published": 1798662060,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798662688,
-   "id": "4aec915a3e03b8b8",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "50fa416f91f91dcb": {
    "title": "James Talarico joins Senate Banking after Bitcoin vote - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zUmpZdG1MTFYxdTZlMXpNbVlJeG5YRDNpamNMOEs0S0Y5bVF1WFI3VXdIQVB3QzNzSG1pT2FWRUlKTmkyMWE4TEpLdGtDMUNoc1EzX1RMNVhuMlR3M1FTXzlMc1R0S1NSaGRNT2VKZUFyUlhv?oc=5",
@@ -177,82 +16,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8c51054228fdfaa4": {
-   "title": "Dogecoin’s 61% Fall Leaves Bulls a Six Cent Test for 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc2JOUDlXQ29Dei1FbXZJVlpzVlN3WGV5YWpYUUVEcVJ3Q283Q3QxTjk0MFp5Q3NuX0U1MEhWRU5MQlAxMVJpMVpMdFdsbjZ6WHhGOTBPcWJKSEhGZFV5NWZtdWVxZmM3d2Z0cEdna0Z1VmRKX3JtZmc5TzJCNlh0aGl1QkNJTUg5RWRFMXdMMkZPOVhTODM4WHVWUS16SWswTDRQTlpCWkxvVTJ4dkUxNWxhOGY?oc=5",
-   "summary": "Dogecoin’s 61% Fall Leaves Bulls a Six Cent Test for 2027 TradingView",
-   "published": 1798661887,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798662688,
-   "id": "8c51054228fdfaa4",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b5393f448ed0bf8f": {
-   "title": "Sui at $2 or Cardano at 50 Cents: Which Is More Realistic? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcmpZRGpvNDlIYUtTTENwcy01enljMjZ5U04zaDNYNFJwOU5kN043eHhOdzBzbmZkMERxY0lNTlZuUkw0b2FWY19zci1tcEVGZGJjWTc3XzdMS0ZlLXc0a3BuMEpua1F4d05hVjJiZW91aVdJTVZ0aERtV28xUEsyRDcxTXhoTENWOFk0ZTVNaExPaHJXUFRNWWJNT2h2RTRlS3hxWFRrdW1Db191OExYbXdlQS0?oc=5",
-   "summary": "Sui at $2 or Cardano at 50 Cents: Which Is More Realistic? 24/7 Wall St.",
-   "published": 1798661880,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798662688,
-   "id": "b5393f448ed0bf8f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "921c1871b01b8967": {
-   "title": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027 - Fortune",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkE5RnRQdEZyMmdXeW5EZEtidTVSajZRR0R4UU1EZkhtaVZ5WDdpUjd1dm1raDZaeC1nOXJad21xc2VRc1VaV012Ui01NWZ6ZnlIZWtWcVpNVTBLQnYwMFB2S0VpcWlLdXFpeXM5eWpYODRCaVV5UnRBRWpobHdCT1lNMnBzdw?oc=5",
-   "summary": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027 Fortune",
-   "published": 1798661700,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798662688,
-   "id": "921c1871b01b8967",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "350efb1a54c08227": {
-   "title": "Hawkish Fed minutes reinforce case for more rate hikes (US10Y) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXFSSUFXOFM5bnVrOFZTWFV2dFRBZWpzTk1fc194R3NkUzhhdi02OXFmazZSNk1tVnR1TXRVVU10Q0lCcmltTmxWZzUxVW94bGQxVlpOb1F6SVhLb0wyLTdMQVBxbndVUjBnM09UcDhGN0ZERnNFNzF0Um1xcUtmTFFtVTZ5dUE2clhtUUVLbUVlal8zVFVB?oc=5",
-   "summary": "Hawkish Fed minutes reinforce case for more rate hikes (US10Y) Seeking Alpha",
-   "published": 1798661999,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798662688,
-   "id": "350efb1a54c08227",
-   "score": -0.716,
-   "words": [
-    "hawkish"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -297,25 +60,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "180439b471e09607": {
-   "title": "Synergy Network’s Quantum-Safe Coin Launches Stage 2 Presale Following a 158% Price Increase",
-   "link": "https://www.investing.com/news/cryptocurrency-news/synergy-networks-quantumsafe-coin-launches-stage-2-presale-following-a-158-price-increase-5107796",
-   "summary": "",
-   "published": 1798661704,
-   "source": "Investing.com krypto",
-   "kind": "trhy",
-   "first_seen": 1798663272,
-   "id": "180439b471e09607",
-   "score": 0.245,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "55f8873e898538cc": {
    "title": "Bitcoin Could Hit $88,000 Before Summer Slump, Analyst Says - Benzinga",
@@ -507,23 +251,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "526a1d39cace3d83": {
-   "title": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUUxLc2xJT211b3Fqbkp3ZGllQXdhQU9rNGU3R0diMkRSRkZTeXFCUGs1NU9pZGl1UGZzSVJZRWtLLUNzNWQ4R0pUdnJwODI2ZFJWUEhER09wd1dpQW1jX0pYS1h1VnQ1cGc2ZlUtLVlRMU9uZDJIdnVHRTZZbU5UTnI5enBWWWd1bXhCS3NUTHMtaEZLUmtZd3REdmRNZFdoUGplVjV6UTRlMUg5NXBxdE1mc3JMV21ETnc?oc=5",
-   "summary": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 Nasdaq",
-   "published": 1798662000,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798663882,
-   "id": "526a1d39cace3d83",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "1fc9de4ba400f5a6": {
    "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027. - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbk0zamg5cUo2Z0ZrblMzQkpRQ2piV0pGeWhBQVMxcDN1OWhTeElmaG0tMVBjYlhrbVZqNVZQRnJEbFVnYVhYcFMzQ1ZzT1ZkbWFGdmFCRDVyanlRYjJJMkN1UG85ZkhBM1VLMHQ5QmJtdGxGczBaV09PRTBHOTh5aWpWaHR0ZEpNcVk1ZTRsSGxGWjRxMVAwMmxvUHBSZXBKRkVBQVBVZ09IXzd3TGE0Zg?oc=5",
@@ -540,23 +267,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 7
-  },
-  "1f09be5726113eb7": {
-   "title": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0ozeXRQalNmemJoRGFYa09XaThVT3MwSlZOdE5hTlpoQXNjZS1BSV82ZzgtZl8tNzRvbnNxN2ZzQWJQTi1rNmF4MmZvaENwdHJ3UlRTNnpZNjdUX3hGeFJuQmlsWW4taHh3MlRxZkZ4bDFvaWZ5Tkk3THVsUU9lNUN1c2lJN21tNHNRNC1mdk93Vm8zc2FjN2VEWQ?oc=5",
-   "summary": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 Yahoo Finance",
-   "published": 1798662002,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798663882,
-   "id": "1f09be5726113eb7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "ed46d3c61c09cea9": {
    "title": "Fed minutes show nearly all officials back more rate hikes, some weighed bigger moves - CEO Economy",
@@ -1072,25 +782,6 @@
    ],
    "coins": [],
    "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "52868d01d2dd47dc": {
-   "title": "Dow drops below 50,000 as AI trade faces fresh doubts - Honolulu Star-Advertiser",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdGVqdGtZY2VZMHNuSnhUTkdzMXNoM28tMVcza2RkS3oxQzVDQkxudXFuN21IaHFIRk5NNjY1Y2gzRXB2aFY4X0tTUUZwemNkVXEwTkszV1A4WXBRUmtIR3hCdkhPemRpSEdwM0VkMlg1eHhpRnNMLUFNWS1ZdVdvV0dLWkJDZExEZ2g4ckJPNEF3Y29uWGxoSmZ6UFBVNDFySXJUTnVWVkZvWm9CQ3c?oc=5",
-   "summary": "Dow drops below 50,000 as AI trade faces fresh doubts Honolulu Star-Advertiser",
-   "published": 1798661938,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798665675,
-   "id": "52868d01d2dd47dc",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [],
-   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -2715,23 +2406,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "507094c37ef70ebd": {
-   "title": "Meta Tech Ventures Limited (METATECH.BO) latest stock news and headlines - Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WU1VjOWw2YjIxRVZQLXFmeVctanB6MGN6bGM2VzZXMGlINUNPaV8yWl84Zl9BRzMydTNxWEFFYkZ2T01wc29SRWpGM2d6d1lwQW9XOXBINVozQmFnUGRiZk1B?oc=5",
-   "summary": "Meta Tech Ventures Limited (METATECH.BO) latest stock news and headlines Yahoo Finance Australia",
-   "published": 1798661681,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798671076,
-   "id": "507094c37ef70ebd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "a8b92ed2d0c89ef4": {
    "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027. - The Globe and Mail",
@@ -7962,27 +7636,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e62d0979af432d33": {
-   "title": "Dogecoin’s 61% Fall Leaves Bulls a Six Cent Test for 2027 - NewsBTC",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSG5iTTJNc1RCVjRULURTSDlWbW1HLXpTRTJnU0pGXzVxaHNZTVlzcnNScGdPcXVkancyMGVGRHZCRDhuVVVJdkFGTGtncUhSZDhGeTVLcEVEUFpybzE3OXN2THQ1bnMzY0RnNVpfbTdjWC1qSW1YX1FIWFhKYk4xT3BqU3YyZ9IBiwFBVV95cUxPTnJOTEVwVDduVGp4eWVSR0VmOFVnVDFKMkh1NE5aRTJ0dFA0UDJ3NVRzbkdJZjVQbDNmUXpyRmFodmg5R3UyRUpQczVYNlRoRFFrT20wSEp1dl9yai1VQ3lLdDRtamhGNHR5NmNUUF96UGVna0pITld0a1pHakRjcTBFWWpVSGVXV3JR?oc=5",
-   "summary": "Dogecoin’s 61% Fall Leaves Bulls a Six Cent Test for 2027 NewsBTC",
-   "published": 1798661887,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798697480,
-   "id": "e62d0979af432d33",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "04d1123e2a0f3c32": {
    "title": "Cardano price Today at 4:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LQTRmeGZtRGNyNjF1a2EtVkl0QS1sWGxkc1hOYW8tQWRYSkdMWGFlbVcwWkZHQ2dIRG90V2pmRl9kaHI2QjctcHNoeFpWRlZvSElITHgxaHY4WDg3X0gtRW5pZXUxVm9iLW9ad2hUOEJRTlV0?oc=5",
@@ -9712,25 +9365,6 @@
    "kind": "krypto",
    "first_seen": 1798705285,
    "id": "af4670e3d86e8362",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "53fdda62d12b218d": {
-   "title": "Ethereum remains below $1,600 despite whales accumulating 537K ETH - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3UUpvNDBsWWVGUWFXc2ZGSXZrel9fbGtBRUVBYkFDQ2U2YUc1Wk9yUWdCdktnRnU4SUlOd25mT2VyUDhRdzdQQ3FRX0NVNjUzb0RQZWxxTFVtdw?oc=5",
-   "summary": "Ethereum remains below $1,600 despite whales accumulating 537K ETH Cryptonews.net",
-   "published": 1798661947,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798705285,
-   "id": "53fdda62d12b218d",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -25408,7 +25042,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a19e4b2f659fc2cb": {
    "title": "CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path - Yahoo Finance",
@@ -25612,7 +25246,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "be2f56c28204613a": {
    "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End - The Motley Fool",
@@ -38158,7 +37792,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8a887ccee9882564": {
    "title": "Crypto Businesses Barred from Downplaying Investment Risks Under New SEC, BoG Rules | Ghana News - Modern Ghana",
@@ -42092,7 +41726,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "a7f880e42fd756fa": {
    "title": "Wall Street veteran warns Anthropic stock investors about Nvidia - Yahoo Finance Singapore",
@@ -42514,7 +42148,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "b7cada83e99e2314": {
    "title": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Nasdaq",
@@ -43206,7 +42840,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "bc46b21d70c57f67": {
    "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year - Yahoo Finance",
@@ -43242,7 +42876,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "c5cfc62e50a110e2": {
    "title": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia - TIKR.com",
@@ -43538,7 +43172,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "c170ae4734a34d2d": {
    "title": "'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk. NVDA Sank 27% in 2026. Here's What It Means for a 64-Year-Old With $200,000 in NVIDIA - 24/7 Wall St.",
@@ -43933,7 +43567,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "d4850a87d33389a4": {
    "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - Nasdaq",
@@ -45888,7 +45522,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "4844cda5495b4ad1": {
    "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA - The Globe and Mail",
@@ -47345,6 +46979,212 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "bb4cc2dba6d2a824": {
+   "title": "Grayscale's 2027 Crypto Outlook: Bitcoin to $100,000 Is a Long Shot - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWEhmT0JVSUdIWFNVendwR1dFS2lsWjB1emw5MDFITW1XV1VxOHJESFJJMHhpQmxreWN4WkZfZ0d4NnEwaTFFMnktU3B2Qks1LV9wbUNESG1WV3FITnhqNmRwQ2RNeXVCbDk4eEpJUFkyTVNTUW5Gc2E4N2tYRlVuRlVZaXBxQWNDV2RWVXl0MFNLb3BESXdodXNvSUhmU3prdVpOT2pqVVFxZkQwNl94T0lpMURKVDdTdFIxNUYtUjF2Q2M?oc=5",
+   "summary": "Grayscale's 2027 Crypto Outlook: Bitcoin to $100,000 Is a Long Shot Benzinga",
+   "published": 1798834506,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798834864,
+   "id": "bb4cc2dba6d2a824",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "57b770002502dd65": {
+   "title": "Bitcoin likely to remain down - Newswav",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53SkNGVmVVM1dmUHdUbTZTZWg5bGV5OHp1ZDNCWDNnZmdmcTBPQUFuak9rTzd2a1FHY1hUaXUzTFprZGx1SDhaa0ZMNUttckE5cmp3dXhOOW16ZWpZUDh6TEtYZkd0dVpNNjR4ei1FOXNLUUNlbVNaNUx3?oc=5",
+   "summary": "Bitcoin likely to remain down Newswav",
+   "published": 1798819500,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798834864,
+   "id": "57b770002502dd65",
+   "score": -0.221,
+   "words": [
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb0e7efb6872fe33": {
+   "title": "Ethereum Validator Migration Before Heze - App Developer Magazine",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oRUNKWWlxbVlNTF9TckFUTnVta2RJZ1dmQWEzdENKQ3BOTnY0WUhGN0NSemxuUzlXYjFSaFRFVldvRkJjSlk4VWZoUGFzUHJGaEduX2xXaG5VY2M3N21xR3ZqelEyc1g5UXlsdzFIbTBBMFNDTG5iMEgtOHVFd0E?oc=5",
+   "summary": "Ethereum Validator Migration Before Heze App Developer Magazine",
+   "published": 1798833624,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798834864,
+   "id": "cb0e7efb6872fe33",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "983a6357ef3f5f5c": {
+   "title": "ETH Futures Contract (Jan 2027) Trade Ideas — COINBASE:ETHUSD04F2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTURPeDR2Q0RVb1dVNmt2ZDdmdEt1UXltQjdwcFNsVVNibVZUd1FLMVp5TUx3cHFYdC1KQlRFZ0JObTQxNmkwOVdsQ3FRejhGb0V5Q2pEaldXemRXb2FpZzdZLUdtX3duQUI0Q2tRVFJiQjQ1VEdqQklhdThpMm9hMDVOS0pOVWRtbDc4?oc=5",
+   "summary": "ETH Futures Contract (Jan 2027) Trade Ideas — COINBASE:ETHUSD04F2027 TradingView",
+   "published": 1798819471,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798834864,
+   "id": "983a6357ef3f5f5c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f2351db1d8968e43": {
+   "title": "IRS Eases Withholding on Foreign Crypto Staking Rewards, Lifting Potential Payouts for Ether Staking ETF Investors - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuWFIwc3otbVlnN3RoTGdjNHlzbkRDeU1xTzJfTXpCeW5hRUZ4R3FFZk1lTzJ1ejVCOXpuck1hVmVaZzJCZ0pkRTFPYmVkUUlRYkFScQ?oc=5",
+   "summary": "IRS Eases Withholding on Foreign Crypto Staking Rewards, Lifting Potential Payouts for Ether Staking ETF Investors bloomingbit",
+   "published": 1798834326,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798834864,
+   "id": "f2351db1d8968e43",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d677b8ea202290c": {
+   "title": "US Justice Department Seeks Forfeiture of $8.06 Million in XRP, Bitcoin and Tether; 89% Seized From Binance - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fMHcxcFRLeWh3Y0kzc2dKTGpjNEFKNjR2VTJSb0c5SXhxcFRicTNWUUl6S2dVQUtPaTNVWExVaV9uNGhBYzJURWZ5dXFjNUE4SGNtQQ?oc=5",
+   "summary": "US Justice Department Seeks Forfeiture of $8.06 Million in XRP, Bitcoin and Tether; 89% Seized From Binance bloomingbit",
+   "published": 1798834243,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798834864,
+   "id": "7d677b8ea202290c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "68125d1fa687028c": {
+   "title": "Stellar (XLM) Just Beat XRP Ledger by $1.6 Billion in 2026 Tokenized Fund Growth - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yMkxOQzlFRGhQV3Y4clVmdWZXZmVkb0UxaDRGaFlzTDRoTTEzV2FfOU9RaEdyeUpmaTJoSmdqWGdqUTJzaVc4ZmtGUnBjX3RXbWhGcnZuNXN2dw?oc=5",
+   "summary": "Stellar (XLM) Just Beat XRP Ledger by $1.6 Billion in 2026 Tokenized Fund Growth Cryptonews.net",
+   "published": 1798797702,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798834864,
+   "id": "68125d1fa687028c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "07a7fc9cbb594532": {
+   "title": "Ethereum Staking Exit Queue Surpasses 1 Million ETH - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaXhiM2lTV0lLRllCVFlXWmNvQTJqNVM4WE45VWtZX3ZlU3RELXFFeTZsTHNKbEtnSGowSUFaeHkwLUtDdjRYRkpfX2xfR05sbmlOakp3Ty1vWGV1MUs5RjdMbG1abXNvdGNUWFlOdHVUbHRxX00zNk1Zb2dIeGlBRnJB?oc=5",
+   "summary": "Ethereum Staking Exit Queue Surpasses 1 Million ETH Kriptofoni",
+   "published": 1798833000,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798834864,
+   "id": "07a7fc9cbb594532",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fdfdcdc46e76666f": {
+   "title": "Download Buy Crypto With Credit Card For Android Free - App Store - lorena.sp.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOXg0Y1BvVVpLRm1FQWh4RXVfQ1RKVk5tTWkwMFpQcjZFU0pCZEwzQkNFT3R0MC1nR0VkLXlzb1UxVTJNbkp6bUVhdlpVRjFybnhja09TSE4xUDl6cE84YW5VTG1jMnJ3MHYyR1d2WTZlSXJDaEtWSDd5M2t4NVhZakhfNW8tenJsVmE2cHZZUFhKNkxBZHhvd19SUlFIX1NuYnItYThiUlQtRmlRRkdyaS1CTjVnZUFCWFhnQlljeFVsTG9ZcFhfaDlKdHlrSEw5bHJiSThfdjZHbjZqV09LQXYybw?oc=5",
+   "summary": "Download Buy Crypto With Credit Card For Android Free - App Store lorena.sp.gov.br",
+   "published": 1798817624,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798834864,
+   "id": "fdfdcdc46e76666f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d1a7e28a888e230d": {
+   "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNzNia2dTOG53SHQ3c3lNZ3BIWFhWd0k0Wk53WGszTGNwTDBLVVNELVp6V1REYmR1NmRvZFRVTVE5NEtBbTZuZmZoTUVJc0Y4TzRfWTJrcDZhWWttMjFjSXBlaFJxYmdvT2J4aHp6TUo0SkI1Y1FCN3p3TzVrYmZnY3JOTXFiVjFHdDZwVVYyUnM3aWVkM2xFVk5pWWhOZW5ISG02YkdjRURLOGRhVDBhQkoyZDZPQV9nYjVubzROOXVZOTEybWNNRV9wMXBjRk9YdDdOMmRpbWctSWlOWkJfOWpPUEdLWThIdFBKNmh4VW1MYS11aVB3?oc=5",
+   "summary": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback MarketWatch",
+   "published": 1798749300,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798834864,
+   "id": "d1a7e28a888e230d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "8576177806883c9d": {
+   "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdzlwTTRYZDNkbmxTN0NVdjYzNVhsSXVxSlB6bzh0SWNpaDNiUEROaDRFaUtRWEhZZHR2UXJuVi12TG1fWEM4YVhKVDZXS0o2QUpIa1BQVkFLSkdlUm95bFNBb3kxdVZ6aHRQMDJaN2dXaFB2NEVlbWdZRm5vZ1p3MmVpd3FLY1U?oc=5",
+   "summary": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors AOL.co.uk",
+   "published": 1798820403,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798834864,
+   "id": "8576177806883c9d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 8
   }
  }
 }
