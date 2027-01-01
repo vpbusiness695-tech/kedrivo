@@ -1,22 +1,5 @@
 {
  "articles": {
-  "d4e0dc9d038d36e6": {
-   "title": "What AI’s ‘Perfect’ Parking-Lot Scores Really Measured",
-   "link": "https://thedefiant.io/frontier/ai/what-ai-s-perfect-parking-lot-scores-really-measured",
-   "summary": "In DrivingBench’s Tesla tests, Gemini finished a course that six driving-tuned models couldn’t. Its successful runs across both layouts lasted 26 to 49 minutes.",
-   "published": 1798627010,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798627161,
-   "id": "d4e0dc9d038d36e6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c8b8e4024b887f87": {
    "title": "Freenet 1.0 Promises App Compatibility, Not Anonymity",
    "link": "https://thedefiant.io/frontier/technology/freenet-1-0-promises-app-compatibility-not-anonymity",
@@ -31,27 +14,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "55446c1efed4fc05": {
-   "title": "Solana Lender Save Is Closing, Saying a Team Its Size ‘Can’t Keep Up’ on Security - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmxSSVptVWJnZGhJczcxTmVTVWJuYjd5eFJGQUtGcXJQZjYzbnZUSzFzYjIwaVN4VmFmMzcxdVpFM1B5UTZaeVRuWnFtQU43aE1qNW8tTGZzNzhyUGhPWWJ3QWxLbjdxdU1oX245OVFrdVYyUnFfWG9LZGZDZ3BBcVBaQ052R3Z3Z3Vfc2dHWkRrWHlBU0NNa3JFNXphX3F0Q1RsWlh4UlV5QQ?oc=5",
-   "summary": "Solana Lender Save Is Closing, Saying a Team Its Size ‘Can’t Keep Up’ on Security unchainedcrypto.com",
-   "published": 1798627200,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798627869,
-   "id": "55446c1efed4fc05",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -118,29 +80,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b763f2c965e57882": {
-   "title": "Can Bitcoin, Ethereum, and Ripple sustain their relief rebound? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUURPaF9DZnNsTUFhdFY1MlJXRzh5anNFdlQ5SEplSk5rUXJKZGJfOUNtQXVQVWpUVVpwR0ZXZDU3QjRySEpqaFZQa3RLOUxTWTJLaVFwVlpjUmx0YjdyQ0EzMWJkWk82VldDNW5VQ29MWHBRczZOWDluaks4d1ltdEw1Vnc4MWk5cmIyZ3BSUm12TlFUZTVza1FDcjRuSVlkMkQwM01wWUlKRE8tU3RuYTJlYlZqem1jajE4ZXlyOFc4NW9HNTlOb1B3?oc=5",
-   "summary": "Can Bitcoin, Ethereum, and Ripple sustain their relief rebound? FXStreet",
-   "published": 1798626951,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798628500,
-   "id": "b763f2c965e57882",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -955,46 +894,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 2
-  },
-  "19cce0563112e746": {
-   "title": "205% XRP Ledger Surge: Payments Volume Spikes Toward 600 Million - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbk02aHZCNjhXM0dvTGJ0TWxCUXJzVG91VWVFNHFVLVRRN3J4VTFZZG01RVkxbk9EM2c0RXFfMlpDdDRYRnFzWWxWQnF1dXBDMm94eEMySk5UTEhzbEVzWnNneFlQaGRsS2NINmNfVnRlQlhBNzF2dzdfQXUtQ2RyR2ZneDk2Y0cxekFZNkp6bjBrSjZtZ2NDa3FOT2x3SFpZMzBHSWxnb0tyR3J1Z1czRjd6MV9PTFN0SkNHWA?oc=5",
-   "summary": "205% XRP Ledger Surge: Payments Volume Spikes Toward 600 Million TradingView",
-   "published": 1798626900,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798631472,
-   "id": "19cce0563112e746",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "20f9f4617cc0c82f": {
-   "title": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiWkF0RnYtZTUyd3BIVU9LRExrdWM3QWNZUFBkYnJhM2YwVkYwZUNPRUlJWTFTMl9lZndLamxGNGlpR2FLQnNXSHhQUVY3V2ZQUlFQcHpYVWIxaXQxN244?oc=5",
-   "summary": "Convert 0.001 BNB (Binance Coin) to USD (United States Dollar) Bybit",
-   "published": 1798626900,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798631472,
-   "id": "20f9f4617cc0c82f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "489e40c880335d7e": {
    "title": "Brazil Crypto Transfer Hold: Will Your Money Wait From Jan 1? - CoinGabbar",
@@ -6667,23 +6566,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "9732371c8f056131": {
-   "title": "24 Hour Crypto Recap: Here’s What Happened in the Market - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnNtSXgyS3ZtODVBLU5GZDhVZ3EzMC1iY0JLVnpNU0tlS3JKLXdNQTZBWWxPQTRjSWVscV81eV9zVEd3WVZ3M1cxT3Fac2g1YUxoUHd2X3dVdm9DUGZFWmVFN2RIWFFOZlY2QWxFZU04a1dpOEtIRDF0OWx6eWJaMG8tUEJ1YnNackN6dDlyczZUUldDUF85X01qNTA?oc=5",
-   "summary": "24 Hour Crypto Recap: Here’s What Happened in the Market CryptoRank",
-   "published": 1798626817,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798647687,
-   "id": "9732371c8f056131",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "2f3c9f9b2df8a3c7": {
    "title": "1 MONERO to XRP - XMR to Ripple Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxR0VBeWw0NnB2Mzc2MWpMZUc4R3ZqRXdabElaN25IMl9fc2ktckI2VlFUR0VZbTNDQ2xJU2tYcnozajlNcUxjQ1RlejU5UkdRbzJ4Y0ZLS1JfWnFVUnloQ3dJZw?oc=5",
@@ -8897,25 +8779,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "2cbff6d9af4235ed": {
-   "title": "Binance to move funds from nine hot wallets across six networks after $6.34B hack - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrSHpxZUFHVFZNdGJ3MWFzUDdFQlNDSHhmbEljaWFkVWtvWWoyQURkOFJQbTNWRzczTXBkMzBpTkNoQ21rMmhIbjB6Z25MQzVlTm5RM0R5ZHJlTTRlRFdtXzFQWjM0Vm13c0J2aS14Sk9BOG5EcWs2N0YwVFVrdw?oc=5",
-   "summary": "Binance to move funds from nine hot wallets across six networks after $6.34B hack Crypto News",
-   "published": 1798626938,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798653073,
-   "id": "2cbff6d9af4235ed",
-   "score": -0.954,
-   "words": [
-    "hack"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "e3bee75e52b9f1c5": {
    "title": "Dogecoin (DGEUSD) Price Forecast & Predictions for 2026, 2027, 2028–2030 and Beyond - LiteFinance",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmdZc00tNE84NkFqcC1MenFZUFozdUpjTnF1b3VpSVB4aG9WbkJ4YVJtMnhjbWJKeGRmNDJhZ3RLSnhTLU12ZmxaODRoX2QwOUxWYVprZXFybEVWQlpXMWtld2xiNEVJb2FHRWpBU2FzRC1STDExTXJ0MVhqbC15aTdfYw?oc=5",
@@ -9634,25 +9497,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 46
-  },
-  "89344e76494c8113": {
-   "title": "Upbit Adds This Altcoin to Its Warning List: Deposits and Withdrawals Suspended! - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORTI3UVVnT0ZaaE1RdzdnVTVHTDJYRll5NnRnMEZNUG1peUl3RndfT1lQNG5UTkQ1ZnNxV0lwQTZsd0RtZHpZZWFNdV9JUnF3UXVQNnJtZHYwYWljdjhFVW1idkUwYkRrdFJ2S29LWE9oZDBvekVRbEh1V2VReXNmUDdVV1VWT1ppaldDbU1ENF80bllMMWZIUHJ4czF2WnNYQ0lYSUNEUU42U1MwdjA3cFpscl9ILVVu?oc=5",
-   "summary": "Upbit Adds This Altcoin to Its Warning List: Deposits and Withdrawals Suspended! Koin Bülteni",
-   "published": 1798626904,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798655489,
-   "id": "89344e76494c8113",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7861ec49285b129c": {
    "title": "Polkadot (DOT) Implements Key Staking Decision, Raising Minimum Election Threshold by 165% - Kriptofoni",
@@ -16253,25 +16097,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "6eb8c31521598ec6": {
-   "title": "Bithumb Issues Trading Warning for This Altcoin: Deposits and Withdrawals Suspended! - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX05sTmlSeHZzbl9Eb2NBVnQ0aWdtdUg0MWlDdGcxQ2s4bXBtZkg3V3hoMXVrVm5zR1VFY1puVVN5V0FQbGpfVmhLTFJtSEtad094dEVPVmpDbmdNek1mME54bVJybnpnN3VHWXFmRTUxX2wxWktSR3hPY1NuYVFDTTEyTldfRmx5RHBzRC1vRk1uTHU0b05TZkNJX2tPSU8zS0d2UWYtN1RfNVl2WGF2dWlxSGxmNE1ZdkFOUFNRakI?oc=5",
-   "summary": "Bithumb Issues Trading Warning for This Altcoin: Deposits and Withdrawals Suspended! Koin Bülteni",
-   "published": 1798627225,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798671693,
-   "id": "6eb8c31521598ec6",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "30adafdeb9bb7bef": {
    "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - KPTH",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNFd5SEFFemY3ZGNxYi1WdWxVdHl4eFZTcW9FUnR6cGNNRHhhV3dmUmJhcmxScV9HUUFYXzFDNXhPSVNPcE9OVWk5V3VLeEpvRnUxQTZlcDdCUFA4WGZfTUtJVkJUWmwwLUhmWjEyNHI1ckZZRlQxNzlfQkVQVmV1RWVHVHVNSFRET2MtbldsMVFHQTluR0JJbkJhWWJONzNBSXVzUFFOR0ZmTDIwcFpWZ3ItTUdzSmlBc1pTNGhHTHJtNEE?oc=5",
@@ -17697,27 +17522,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "de858c040b69d0e7": {
-   "title": "Solana Captures 92% of Stablecoin Lending as Monthly Volume Hits Record $21.87 Billion - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQb1FLcEU2eFYwTTJIMXllSW5CRFNoTXlYRjJ4R29sQ3ViTzlHNlNVQl9OXzJ6UlUzdXdBNnVVU1l2dVBQbC1Tdkd6aWc3SDY5aWdfdkh4Zk90T2hEbkdkSGZzMWEtWmp1S3IwSHR5d0lwMDBOX3c?oc=5",
-   "summary": "Solana Captures 92% of Stablecoin Lending as Monthly Volume Hits Record $21.87 Billion BigGo Finance",
-   "published": 1798626878,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798676467,
-   "id": "de858c040b69d0e7",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -27767,7 +27571,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "583512308df7074c": {
    "title": "SBI Holdings buys $2.15 million more in XRP treasury firm Evernorth - PrimeXBT",
@@ -40915,7 +40719,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "fc9926489019757d": {
    "title": "Ripple (XRP) Master Account Pause at the Fed Is Due to End Dec 31 - Cryptonews.net",
@@ -43499,7 +43303,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c4fa6f8801981b07": {
    "title": "TermMax price today, TMX to USD live price, marketcap and chart - CoinMarketCap",
@@ -46143,7 +45947,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9eb7f5ab05b5162a": {
    "title": "Bitcoin News: Can 2027 End the Two Year Losing Streak for BTC? - CoinGabbar",
@@ -49614,7 +49418,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "616c65ab636805e4": {
    "title": "Can Dogecoin price reclaim $0.10 in 2027 as ETFs close? - Crypto News",
@@ -49918,7 +49722,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "7034f4c63cba4e95": {
    "title": "Dogecoin would need to rise about 117% from $0.... - Pluang",
@@ -50534,6 +50338,80 @@
    "id": "5fb50873ee6af676",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d0c67c325bf564a5": {
+   "title": "XRP’s $1 Comeback Test: Can Ripple Turn Utility Into Price Power in 2027? - FXLeaders",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNm5RN0pZSUNodFZTYmFydF9tNngzTldidlRCaE9JV19INXhsRlFkM0UyemtORGJmeUgyX2REdUNZZDJHOXREd2xienQ5eVRkV1ptTW5EQUw0eHJPUWtVSEsxWHVzZ2F3a2tyTEowWFVhbGI2WHpQMVNoMXY4VHluZmE3R3BOWlJjbzhFMDl2M1hWSWQtVEJQZDRHeWo3cllaYVBhSWMteXhtMGVWdXBsbnV3?oc=5",
+   "summary": "XRP’s $1 Comeback Test: Can Ripple Turn Utility Into Price Power in 2027? FXLeaders",
+   "published": 1798799765,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798800055,
+   "id": "d0c67c325bf564a5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34caace521ae8e3c": {
+   "title": "At current burn assumptions, XRP supply could r... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQazg3NkhxYmZnVUQ0YmN4cEJIMEo3NDBpU0JKSDlXa1o3ektBcndQX0lkTGRLZFg1d1lnNk41RkxCMmFaN1RzdkFSSGJTcUtheHhWeVV3XzNTaHFNdGxOSlo0ZmpNMktzTFUzNWNFTVhVRURzRWxMVklZc0hwTWhVNg?oc=5",
+   "summary": "At current burn assumptions, XRP supply could r... Pluang",
+   "published": 1798799703,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798800055,
+   "id": "34caace521ae8e3c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c200d98c236f67ca": {
+   "title": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLLUtHNkV0VWtyS3dwb2VYN0hVdEs2cXZOWlRJQmk2aDZCRmNXRmxWd1NybXg0UU1SMWJrT2hmc1hPU2lEbGhsVlV4QzhJRmswa0U4?oc=5",
+   "summary": "ConConAI Price (CON/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798726080,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798800055,
+   "id": "c200d98c236f67ca",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "4dfe6b19f16b25f3": {
+   "title": "BANANA Price Prediction: Can the Rally Extend in 2027? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MOWpjSEFxeVVIMW1lZ2NCWEgzZ2M4U1ZGUks0enFqMkdvcFVoZ3BJZWJSZmdaSmNFUUhfV2lZTXpGVTVIZVhmUmN6OVlxX0I5dGo5Y2E3UElYR0g0cTJDaWJpbw?oc=5",
+   "summary": "BANANA Price Prediction: Can the Rally Extend in 2027? CoinGabbar",
+   "published": 1798799280,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798800055,
+   "id": "4dfe6b19f16b25f3",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
