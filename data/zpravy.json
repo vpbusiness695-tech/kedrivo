@@ -39,25 +39,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5bf5134e5d7b4986": {
-   "title": "Australian Dollar declines below 0.6500 ahead of Fed Minutes - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmxocHk1YXhpcDU5emJRc2tpQzdGT1FLa2RZRE93YTlCVDdSWnJjZURjblVJN25BTV9Pc1djNTdNSUQ3bmpHcFl3dWs1N2dvYi0xTG1HMEUxaF9Ed1BZSjNlN0VWV3N3UVVRT2ZZTDdYWkdxb3c0cl9xcjFiejNUc0FDWi1qLUN2Q3dySVM3Skh0REJLakduU1NUVEo0dVB1ekZiMA?oc=5",
-   "summary": "Australian Dollar declines below 0.6500 ahead of Fed Minutes FXStreet",
-   "published": 1798594893,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798596110,
-   "id": "5bf5134e5d7b4986",
-   "score": -0.482,
-   "words": [
-    "declines"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "117734a5679460b3": {
    "title": "Solana consolidates despite Raj Gokal leadership buzz and governance change - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR3B2WTFMMGYyRFJyRG10RTBoMWNwSk5yMTM5b0Q4c3RmbVdoWW5vNk5odW51M05IM1VHeGN1V1liLTRiZnZBQUhlbVFIa0N1eDlKTFFfYkdpelJEamNmX29nbDBCWDZTNlhWNnRJbm0xaWZmREpwZ2ROVmdoR0ZLdHpkWkVUZTVwVi1sM2lPU1BUd1ZmZ2hqRmlrdDRkQQ?oc=5",
@@ -2958,25 +2939,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6433c340e3509e1a": {
-   "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR3RFUlB1cDlDS1YyMjBwcENYYkZoRUplR0trSFQ0MFhxVGxmemJWM2h5Z1B5YXRwRDlDOTlaVXRpZmU3eEkzT25MNU1rQ1RidW9DdUtHMnR5RGFCRVdkREhiSzhOcGFxNXh2T1hCSGJRZEFYdTVYZjlLb3o5eGpNc0JFMDNRdG01TGlXUlE0Y1RqeDFhYlpSSGVSeC0xNkU?oc=5",
-   "summary": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges The Defiant",
-   "published": 1798595024,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798613476,
-   "id": "6433c340e3509e1a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "e05e4e3a48d7d3df": {
    "title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return - Investing.com",
@@ -34354,7 +34316,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "ec91a3c192139fc5": {
    "title": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions - Anadolu Ajansı",
@@ -36149,7 +36111,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "93ed35ea55103ab8": {
    "title": "Where are Bitcoin, Ethereum and Ripple heading? - FXStreet",
@@ -48347,7 +48309,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "1f1f57a0ea5a1f34": {
    "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan - Kitco",
