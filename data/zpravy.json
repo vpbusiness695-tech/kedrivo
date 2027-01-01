@@ -1,79 +1,5 @@
 {
  "articles": {
-  "881b6ad4f6c04297": {
-   "title": "Ethereum’s unaudited quantum-resistant feature hits mainnet at over 570,000 gas per use - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JOURjc3ZNWUhlU2JBUnljWE5ITmVPdUc0UlpuN1psVzY1dWFpM2E2RlhBWndHYVM5Z3l4VjBwWUF4dkxDdG9zVWNZSC1Sc3ZseU9DMjZ4cDViZw?oc=5",
-   "summary": "Ethereum’s unaudited quantum-resistant feature hits mainnet at over 570,000 gas per use Cryptonews.net",
-   "published": 1798659584,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798659673,
-   "id": "881b6ad4f6c04297",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f1b5323ec01c6dbf": {
-   "title": "Why Is Nvidia Stock Down Today? $108 Billion Less Value - FourWeekMBA",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tRml0SE9leFpaVUw3Nk9BcjNyX3BUTGxoTkoyeUtBSnA4MVFHdVBYdzdSeFVNQ0N2bXBYamZ1dWszZl9hT3o2Rm1IQ2swU2ZBRmdzMEtvMUphQWdaTkotQ3B1OVRQWWFGSkk2QU9EYkpzUTdXSUNBZXFsNTM?oc=5",
-   "summary": "Why Is Nvidia Stock Down Today? $108 Billion Less Value FourWeekMBA",
-   "published": 1798659287,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798659673,
-   "id": "f1b5323ec01c6dbf",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "20dc6bacb61c51a6": {
-   "title": "Some Policymakers Favored More Aggressive Action to Tame Sticky Inflation, Fed Minutes Show - International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYXE2UWxlSmlOLTczcjM0NmJHRDFiWGQtZVRDdThwOHlmOHFwX2tNeGVtSGNYV0JJb09jOFNuM0M3U3k3TmhyQWlmRVNMU0g2ZzhMY0doaUttVVoyb3BzUDk0SmtrbXAySUZPdUdqdGNYeEYtMGktNVVvbTNrLXZBQzlzanlidDdNd05zSy04X0JCLUk?oc=5",
-   "summary": "Some Policymakers Favored More Aggressive Action to Tame Sticky Inflation, Fed Minutes Show International Business Times",
-   "published": 1798659408,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798659673,
-   "id": "20dc6bacb61c51a6",
-   "score": -0.635,
-   "words": [
-    "sticky inflation"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c09ce56e0b032653": {
-   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-   "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
-   "published": 1798659507,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798660275,
-   "id": "c09ce56e0b032653",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ef97e10cc7549e9e": {
    "title": "Why OpenAI’s IPO Tax Boost Could Come Later",
    "link": "https://thedefiant.io/frontier/ai/why-openai-s-ipo-tax-boost-could-come-later",
@@ -260,27 +186,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 50
-  },
-  "354b4cd739427359": {
-   "title": "Cardano’s ADA Decline Nearly Triples Cost of a $1 Million Bill - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4YmdmTmZ6dnU1MktjV2xMMU53RHhfSG5sZE45OUR5R3ptXzZUNEZqb1lzeS1pWHo1cVRZQnBuNEc0aEVUMzhVMVBaQm52ZENSNmRaVEZlaXFnZw?oc=5",
-   "summary": "Cardano’s ADA Decline Nearly Triples Cost of a $1 Million Bill TOKENPOST",
-   "published": 1798659471,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798660904,
-   "id": "354b4cd739427359",
-   "score": -0.482,
-   "words": [
-    "decline"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "f85933dd4099085a": {
    "title": "India Signals Crypto Policy Shift With Calls to Review 30% Tax and 1% TDS - Cryptonews.net",
@@ -502,23 +407,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "af3414b4b575958a": {
-   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVDBfR0ZodWFYWDRfSFRhMVltOUlOTFdINFljc2xUVHpITzdZWjlpbzJITlBwSkJ2em4xZGVXdzk0QlR4Zy1UWGNGbmZJczZSUkJVajVUTmtTUlhveXJIYzh2VnQzcV9ySlpieXl2T3JhR0dxeWkyN1NJUUM3R1BFR0c5TUdfcGJmWngxZG5QMl9ROVB6aGw0UTZTbmVySUY0b3A4MXJXVE4wd25acmp6aEk5dEtXRHYwTlp1WUtMZGlXMU5faFE?oc=5",
-   "summary": "New York overhauls stablecoin rules ahead of GENIUS Act rollout TradingView",
-   "published": 1798659507,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798661477,
-   "id": "af3414b4b575958a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "ed7b24884646d810": {
    "title": "New York Lets Approved Firms Self-Certify Eligible Stablecoins - TOKENPOST",
@@ -1788,25 +1676,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 6
-  },
-  "69316a7a68d1b126": {
-   "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM29YblNwSkZZdmJQSlhXUU1HRTNKWlg2c3Mtd25PUkdtVU1Oa3F1RFhoYkIxNm13dWh3MkIxTFozLTl2UGRyXzROdjFPdG5VZ1ZoVTlUUXk2RHE3Z2dXTzVtUG1ZRU9xSTdqNTROeFZYdVpEUVR6d2JNMXlXUUhJR2lwcDBNd3RTeFM0OEtPVHkzRFN2QVlYUGRyMWQwZzZrTGdIMnVGV1l3WkRweU1N?oc=5",
-   "summary": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show Bloomberg",
-   "published": 1798659150,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798665073,
-   "id": "69316a7a68d1b126",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
   },
   "7b6c96c19d68ebc5": {
    "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets - FXStreet",
@@ -8685,25 +8554,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "30a4562ef46d11a9": {
-   "title": "How Perceptions of Bitcoin Shape Digital Transactions - Pensacola News Journal",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdGZMOFl2MXZLUEl4cHNCeUg2LU9kZ0xzbUxzeVN4N0tiUXdaZ0pXcTk0bXdpeTNJcS1VRGVMS3VBTExsUFhKR1lXMlQ1dDY5WUlzVUptV3lpQ0dqamtqOVlZNjBnWG5qVkw3S253c0t3R0EzVmlneUtrWlRXVnZKRkJaSk9yZ0hrSm1KRjVkZ2ozbko4cTNFQ3FpYkpHcjlycUVwZ1VoOU5CNGdaN2h3eVpmWlRIcTJZQ3pZY0FWSVpwZ0I4NE5iOW5mRQ?oc=5",
-   "summary": "How Perceptions of Bitcoin Shape Digital Transactions Pensacola News Journal",
-   "published": 1798659660,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798695666,
-   "id": "30a4562ef46d11a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7bc99c795e7d76ef": {
    "title": "Corallo Backs Bitcoin Draft’s Standalone Signing Option - The Defiant",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSnhPMXlkSVVVR1gwUVE4bmFDTmlkT2l0bmVELUJtRS1oNUs0anVRYTlrSlJRdlJxTVp2LXlkS0h1dHl5QzBQaXV1MDBHMk1MUFlmZWtxS3Y3RWU0UDJoY3JvVkdhVm96ZTgtQ2Y4Wk1IOUNLbk1vakRNUHF6RmNsT082NVlHajUydUtZaGk2X2ZHZk9RdHc?oc=5",
@@ -14975,28 +14825,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1a16484a6aecaa75": {
-   "title": "Solana falls nearly 50% in Q4 2026, worst quarterly performance since FTX collapse - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tcGs4dHZoN2RWaGRVbVhtTHBmSUJncVVqeWJvenljbk5KQTRsZnAzRFlyMXBmZ2ZIMkZqMUU0NU5Pd2pNOHJzQmozTGJvVVhuVF91TThvYw?oc=5",
-   "summary": "Solana falls nearly 50% in Q4 2026, worst quarterly performance since FTX collapse Cryptonews.net",
-   "published": 1798659570,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "1a16484a6aecaa75",
-   "score": -0.978,
-   "words": [
-    "collapse",
-    "falls"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "3cb67f06f3137861": {
    "title": "GraniteShares 2X Long INTC ETF Tokenized bStocks Price (INTWB/USD) Today | Live Price, Market Cap & Chart - Binance",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlhmckk5Q3hmY3FfekFVbDQ1aXA2MjRhZWZDWXFrWWgtbm5ObVlpdWg0ODJRSmxKVS02OV9obDQ3eGo2cTRLSk9GZm9scldiNVpWempwTzZLemwzZDJMVWotQjFyLUxXdzlFWEV6OEJNcHd2ODRlZE5FTW1iTHJpdThfYzBMU2lG?oc=5",
@@ -18337,23 +18165,6 @@
    "big": false,
    "cluster_size": 26
   },
-  "bcb0c75e6fcd3fbd": {
-   "title": "Invesco QQQ Trust Tokenized bStocks Price (QQQB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HSUZyeVIyYnJ0cGp3aXhiMFdzRWY0RGp6S2hNRnJSc1EzOUxYQ0xoYk1BZkFhNmJnc1RSXzZNeGI1bWY0UU5CU2ViYlhsUlNwUFBnb1g1TGlFOXJTbVVyNEhOVVc2VUNjRG5XSE1nejFpcWRyRkdz?oc=5",
-   "summary": "Invesco QQQ Trust Tokenized bStocks Price (QQQB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798659540,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798726264,
-   "id": "bcb0c75e6fcd3fbd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "3f10a608fd9cc340": {
    "title": "Crypto in 2026: Biggest Winners, Losers and Power Players - DailyCoin",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jQ0xCaXVCUWpJX0lXT0JQUXdhN2dPZnFha01iZlNCWTV0TmVUYktKVlV4M09LSTYtRm5OZEgyZHpyVENBd0pzWGEyVnQ1U29WNnQ2OGZpQ0lfb2luOVBsYmlqNEpOeWxaai10RlRB?oc=5",
@@ -21275,23 +21086,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4c1851a5f8026514": {
-   "title": "Fed Minutes Reveal Further Interest Rate Hikes Are on the Table - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmVvbzBSQzhCb1RXRkNYQ05jUGFvSlo3WkdiVDNlMDVoOWoxcFZ4Rkt4WFJYOWFILTR1Yk5oWmlCVWRJZ05pdF8tcmUyLUtVTjA0ZU5HbVRZcVZ1Q2FaUmhDTXd6Xzhxc0g1YllzelNhWWR3WGNYNjBJVVJ1Q1REXw?oc=5",
-   "summary": "Fed Minutes Reveal Further Interest Rate Hikes Are on the Table Kriptofoni",
-   "published": 1798659143,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798733468,
-   "id": "4c1851a5f8026514",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -31302,7 +31096,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3f43a78d3a206435": {
    "title": "Litecoin price Today at 10:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -31980,7 +31774,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "79e667677857358b": {
    "title": "Crypto's Center of Gravity Shifts From Dubai and Singapore to New York as Wall Street Tokenization Becomes the New Growth Engine - BigGo Finance",
@@ -34474,7 +34268,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "af5c4fea8db013ec": {
    "title": "Ripple Has 180 Days to Meet a Key GENIUS Act Requirement for RLUSD - Coinpaper",
@@ -42513,7 +42307,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "543efde4a85b47ae": {
    "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft - Nasdaq",
@@ -42712,7 +42506,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "f0668d46908d4b33": {
    "title": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - AOL.com",
@@ -42729,7 +42523,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4c296aa52c9b13e1": {
    "title": "Dollar Edges Toward 20-Month High as AI Rally and Fed Hawkishness Boost Greenback - Vocal",
@@ -47947,6 +47741,133 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "7654824c2ff92ba0": {
+   "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
+   "link": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/",
+   "summary": "Grayscale already expected staking rewards to escape US withholding, so any extra cash depends on what brokers previously deducted. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798831809,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798832479,
+   "id": "7654824c2ff92ba0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b5613691af47b5a3": {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "published": 1798825500,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798832479,
+   "id": "b5613691af47b5a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6c75386f972d7280": {
+   "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmdqdnRZTU1fakxBSU8tNkNyalBOWEdfRGNZd3YtRmN0VmdiRzRpdDNvSHR6LWJ1cUdIblJzX0xoTDl2c0pnVkNweHFxLUFzYXVkaTUyNVNPY1FOcFFwZjBTZ1FpQlBLXzk0a2pQZ2lZTXNDNFZNMlhrQnltSmVkUnFjNm5tZzZTQXZISVZuMWstVTdxMHZvV2VUamdPdWNQZDdRT0pqR3ZyMTJlaDBz?oc=5",
+   "summary": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout CryptoSlate",
+   "published": 1798831809,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798832479,
+   "id": "6c75386f972d7280",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3878b1e9dda244d5": {
+   "title": "Ethereum ETF outflows end as U.S. funds take in $21.9 million - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tcHJncnNEMHFNYmtoLTQtWVNLMnFYbVIxdnVTdHl6TUVvOWl4NG5PYXY3Mng5VjdoTWRiNWc4S3NEekd0em1wVEQ3LVNUOWFQWGlfdDJ1M1Bldw?oc=5",
+   "summary": "Ethereum ETF outflows end as U.S. funds take in $21.9 million Cryptonews.net",
+   "published": 1798762730,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798832479,
+   "id": "3878b1e9dda244d5",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "42d706e13ee7b6e5": {
+   "title": "Algorand, Stellar & Sui Race To Unlock Quantum Door - DailyCoin",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA0Wk1tckF3d3VHMHdYTWRaQ1NMMmpDbUc5ZnB6OVZTNmhpdF9TQ0NqT1RvZGRhWWNCTWlRZ090M1M1QktvV2EtcVBfTEFOSENzbFl4anlqeXZUWUNuTGNIY29ya1ByLU5LX2luOW1MZGRtZU12WDQ4dVNsWQ?oc=5",
+   "summary": "Algorand, Stellar & Sui Race To Unlock Quantum Door DailyCoin",
+   "published": 1798832100,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798832479,
+   "id": "42d706e13ee7b6e5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "330ac687d58f93e7": {
+   "title": "Where did Jensen Huang's $126 million Nvidia stock donation go? His foundation and a donor-advised fund - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkFCdk5NbGhvSlZSVWJZVkhyZmJEdm9yTTVlUHFNNE1kcVNVS3M3SkNPTUt3cm55VWN5X0t5em5YSkFOQ09ISlA1TVJoZ01yY1dEMUxQa01FR242R0M2UlozR1loQWh3bEgtR3VPVGR2VW5iQk9DMWRqMXQ3cjlJU2Jtc2pzU0J2QmlYZUdPRGE4QmZpWlRxTVpFZ0pJeThVb2QxM2ZYYzFhX0VRdUJoVHNmYmt1RVFJQ0pVLTVUVmhSN0NPalE?oc=5",
+   "summary": "Where did Jensen Huang's $126 million Nvidia stock donation go? His foundation and a donor-advised fund Nacionale",
+   "published": 1798831620,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798832479,
+   "id": "330ac687d58f93e7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25a34526b22308dc": {
+   "title": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNU1YWEh6SnpPdHlrd19DbUp5dGRTaV9jU1N6S01PMHBiRUxqcUZzdHRGQ2I3eVdsWjVrZUtTQVZfN1ZycVRSUlVfZ3FORG51d3FHNU9pQkNXY2ZhTzlvRGc1bkNEWmNHNXpVaGduSms2WldSVE42ZXJydDhSdUtBTlhrZUF2WElCcGdVVlZFSVFOQWtiUWFaRkFiMFJiVjZNcjQ4Wm1LRUxTTFdIdm40NFRKbkU4bHlpZ2hEaHM5ZkpVZlAyamRrRUdMWQ?oc=5",
+   "summary": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue WEEX",
+   "published": 1798817500,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798832479,
+   "id": "25a34526b22308dc",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
