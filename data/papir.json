@@ -16,15 +16,15 @@
    "risk_usd": 18.33,
    "notional": 1189.22,
    "entry_ts": 1798737060,
-   "checked": 1798798882,
+   "checked": 1798799506,
    "reason": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 40,04 $ pod 50h průměrem 40,59 $; RSI 14: 30",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 2.37,
-   "last_price": 39.94,
+   "unrealized": 3.56,
+   "last_price": 39.9,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 18.24,
    "notional": 2148.39,
    "entry_ts": 1798795882,
-   "checked": 1798798882,
+   "checked": 1798799506,
    "reason": "„XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Fin“; sentiment XRP +0,36 (18 zpráv za 24 h); trend: cena 0,7449 $ nad 50h průměrem 0,7448 $; RSI 14: 58",
    "quality": 66,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 10.22,
-   "last_price": 0.749,
+   "unrealized": 9.35,
+   "last_price": 0.7487,
    "sign": 1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -11742,14 +11742,14 @@
   ],
   [
    1798798882,
-   1808.76
+   1809.08
   ]
  ],
  "next_id": 146,
  "streak_reset": 1798797000,
  "pause_until": 1798883400,
  "equity_last": [
-  1798798263,
-  1807.97
+  1798799506,
+  1809.08
  ]
 }
