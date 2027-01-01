@@ -16,7 +16,7 @@
    "risk_usd": 19.3,
    "notional": 1830.87,
    "entry_ts": 1798788069,
-   "checked": 1798804895,
+   "checked": 1798805460,
    "reason": "„Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning builds ahead of 21Sha“; sentiment DOGE −0,15 (5 zpráv za 24 h); trend: cena 0,0465 $ pod 50h průměrem 0,0466 $; RSI 14: 56",
    "quality": 68,
    "trend_ok": true,
@@ -74,15 +74,15 @@
    "risk_usd": 19.3,
    "notional": 2397.28,
    "entry_ts": 1798788069,
-   "checked": 1798804895,
+   "checked": 1798805460,
    "reason": "„Why Is Crypto Market Down Today? Liquidations Rattle Bitcoin - CoinGabbar“; sentiment BTC +0,05 (80 zpráv za 24 h); trend: cena 49 488 $ pod 50h průměrem 49 711 $; RSI 14: 55",
    "quality": 64,
    "trend_ok": true,
    "suggestion_id": "437",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -4.79,
-   "last_price": 49497.9,
+   "unrealized": -5.27,
+   "last_price": 49507.8,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -132,15 +132,15 @@
    "risk_usd": 38.6,
    "notional": 4547.63,
    "entry_ts": 1798795882,
-   "checked": 1798804895,
+   "checked": 1798805460,
    "reason": "„XRP Price Prediction 2027: Can XRP Really Rally 1,960% to $15.61? - CoinGabbar“; sentiment XRP +0,34 (17 zpráv za 24 h); trend: cena 0,7466 $ nad 50h průměrem 0,7448 $; RSI 14: 61",
    "quality": 72,
    "trend_ok": true,
    "suggestion_id": "438",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 27.74,
-   "last_price": 0.75,
+   "unrealized": 25.0,
+   "last_price": 0.749552,
    "sign": 1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -30272,14 +30272,14 @@
   ],
   [
    1798803082,
-   -624.59
+   -627.81
   ]
  ],
  "next_id": 431,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798804895,
-  -624.59
+  1798805460,
+  -627.81
  ]
 }
