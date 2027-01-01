@@ -1,64 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 145,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.744935,
-   "sl": 0.744935,
-   "sl_initial": 0.7396507506954036,
-   "tp1": 0.7528613739568945,
-   "tp2": 0.7555034986091926,
-   "tp": 0.7555034986091926,
-   "qty": 2883.9910321302245,
-   "qty_open": 1441.9955160651123,
-   "risk_usd": 18.24,
-   "notional": 2148.39,
-   "entry_ts": 1798795882,
-   "checked": 1798823468,
-   "reason": "„XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Fin“; sentiment XRP +0,36 (18 zpráv za 24 h); trend: cena 0,7449 $ nad 50h průměrem 0,7448 $; RSI 14: 58",
-   "quality": 66,
-   "trend_ok": true,
-   "suggestion_id": null,
-   "tp1_hit": true,
-   "partial_pnl": 11.43,
-   "unrealized": 22.13,
-   "last_price": 0.7539,
-   "sign": 1,
-   "kind": "papir",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 0.5,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Finance",
-   "fees": 1.617004,
-   "slippage": 0.646802,
-   "funding": -0.038313,
-   "funding_ts": 1798819200,
-   "trailing": false,
-   "atr": 0.003522832869730878,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +1.7 ATR"
-    },
-    "A4": {
-     "ok": false,
-     "why": "trh na zprávu nereagoval"
-    }
-   },
-   "base_risk_usd": 36.48,
-   "tp1_ts": 1798823220
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 3,
@@ -8940,6 +8882,69 @@
    "gross_pnl": -16.65,
    "pnl": -18.1,
    "r": -0.99
+  },
+  {
+   "id": 145,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.744935,
+   "sl": 0.744935,
+   "sl_initial": 0.7396507506954036,
+   "tp1": 0.7528613739568945,
+   "tp2": 0.7555034986091926,
+   "tp": 0.7555034986091926,
+   "qty": 2883.9910321302245,
+   "qty_open": 0.0,
+   "risk_usd": 18.24,
+   "notional": 2148.39,
+   "entry_ts": 1798795882,
+   "checked": 1798823468,
+   "reason": "„XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Fin“; sentiment XRP +0,36 (18 zpráv za 24 h); trend: cena 0,7449 $ nad 50h průměrem 0,7448 $; RSI 14: 58",
+   "quality": 66,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": true,
+   "partial_pnl": 11.43,
+   "unrealized": 0.0,
+   "last_price": 0.7539,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Finance",
+   "fees": 2.16172,
+   "slippage": 0.864689,
+   "funding": -0.038313,
+   "funding_ts": 1798819200,
+   "trailing": false,
+   "atr": 0.003522832869730878,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.7 ATR"
+    },
+    "A4": {
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
+    }
+   },
+   "base_risk_usd": 36.48,
+   "tp1_ts": 1798823220,
+   "exit": 0.7555034986091926,
+   "exit_ts": 1798823700,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 26.67,
+   "pnl": 23.68,
+   "r": 1.3
   }
  ],
  "equity": [
@@ -11773,14 +11778,14 @@
   ],
   [
    1798822271,
-   1800.2
+   1801.75
   ]
  ],
  "next_id": 146,
  "streak_reset": 1798797000,
  "pause_until": 1798883400,
  "equity_last": [
-  1798823468,
-  1800.2
+  1798824063,
+  1801.75
  ]
 }

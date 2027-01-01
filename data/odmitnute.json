@@ -1,66 +1,6 @@
 {
  "start_capital": 2000.0,
- "open": [
-  {
-   "id": 430,
-   "coin": "XRP",
-   "direction": "long",
-   "entry": 0.744935,
-   "sl": 0.744935,
-   "sl_initial": 0.7396507506954036,
-   "tp1": 0.7528613739568945,
-   "tp2": 0.7555034986091926,
-   "tp": 0.7555034986091926,
-   "qty": 6104.728121892166,
-   "qty_open": 3052.364060946083,
-   "risk_usd": 38.6,
-   "notional": 4547.63,
-   "entry_ts": 1798795882,
-   "checked": 1798823468,
-   "reason": "„XRP Price Prediction 2027: Can XRP Really Rally 1,960% to $15.61? - CoinGabbar“; sentiment XRP +0,34 (17 zpráv za 24 h); trend: cena 0,7466 $ nad 50h průměrem 0,7448 $; RSI 14: 61",
-   "quality": 72,
-   "trend_ok": true,
-   "suggestion_id": "438",
-   "tp1_hit": true,
-   "partial_pnl": 24.19,
-   "unrealized": 46.84,
-   "last_price": 0.7539,
-   "sign": 1,
-   "kind": "odmitnute",
-   "signal_type": "zpravy",
-   "config_version": "v6.2",
-   "costs": true,
-   "max_hold_h": 24,
-   "quality_factor": 1.0,
-   "sizing_phase": "A",
-   "news_source": "Google News: XRP",
-   "news_title": "XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Finance",
-   "fees": 3.422817,
-   "slippage": 1.369126,
-   "funding": -0.081099,
-   "funding_ts": 1798819200,
-   "trailing": false,
-   "atr": 0.003522832869730878,
-   "shadow_rules": {
-    "A2": {
-     "ok": false,
-     "why": "denní závěr pod 20denním průměrem"
-    },
-    "A3": {
-     "ok": true,
-     "why": "BTC za 4 h +1.7 ATR"
-    },
-    "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
-    }
-   },
-   "base_risk_usd": 38.6,
-   "source": "neplatny",
-   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
-   "tp1_ts": 1798823220
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": 2,
@@ -27481,6 +27421,71 @@
    "gross_pnl": 27.88,
    "pnl": 24.58,
    "r": 1.27
+  },
+  {
+   "id": 430,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.744935,
+   "sl": 0.744935,
+   "sl_initial": 0.7396507506954036,
+   "tp1": 0.7528613739568945,
+   "tp2": 0.7555034986091926,
+   "tp": 0.7555034986091926,
+   "qty": 6104.728121892166,
+   "qty_open": 0.0,
+   "risk_usd": 38.6,
+   "notional": 4547.63,
+   "entry_ts": 1798795882,
+   "checked": 1798823468,
+   "reason": "„XRP Price Prediction 2027: Can XRP Really Rally 1,960% to $15.61? - CoinGabbar“; sentiment XRP +0,34 (17 zpráv za 24 h); trend: cena 0,7466 $ nad 50h průměrem 0,7448 $; RSI 14: 61",
+   "quality": 72,
+   "trend_ok": true,
+   "suggestion_id": "438",
+   "tp1_hit": true,
+   "partial_pnl": 24.19,
+   "unrealized": 0.0,
+   "last_price": 0.7539,
+   "sign": 1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Finance",
+   "fees": 4.575853,
+   "slippage": 1.83034,
+   "funding": -0.081099,
+   "funding_ts": 1798819200,
+   "trailing": false,
+   "atr": 0.003522832869730878,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.7 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "papír: pauza po 3 ztrátách v řadě",
+   "tp1_ts": 1798823220,
+   "exit": 0.7555034986091926,
+   "exit_ts": 1798823700,
+   "exit_reason": "cíl 2",
+   "gross_pnl": 56.45,
+   "pnl": 50.12,
+   "r": 1.3
   }
  ],
  "equity": [
@@ -30306,14 +30311,14 @@
   ],
   [
    1798822271,
-   -588.74
+   -585.46
   ]
  ],
  "next_id": 431,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798823468,
-  -588.74
+  1798824063,
+  -585.46
  ]
 }
