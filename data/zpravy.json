@@ -1,64 +1,5 @@
 {
  "articles": {
-  "3d225b8a238ffb53": {
-   "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
-   "summary": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development.",
-   "published": 1798645248,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798645274,
-   "id": "3d225b8a238ffb53",
-   "score": 0.38,
-   "words": [
-    "beats"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "61125875392c2a6b": {
-   "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
-   "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-   "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-   "published": 1798644780,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798645274,
-   "id": "61125875392c2a6b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "69448b50c36e2ccb": {
-   "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRzBkZWVvWElkalU3M3Mwc1F5YkVIQTl6MUt3Y1hlT3V0Vk80TkFzcFFmbWFSQTdiSjZBVEhLU2hLd29fRGtjUFI5SVlHVnl0VEFyandER1ppTnNXSXdnSVJtUlpNN1pldjFfYTJEVENzNTc0ZE5rM1JHVnhlcjBpTXR6a19uSVpNbVE4Rk5BZFE4TFFhdWJ6ZGtId19DUzBURVNCUHdfUWt3S2dqd01feXpybm53WlkwbVl3WFk5aVRPck1aRG1aZ0RvTklqdkxBdDFObG0waGhuWHQwMHFNaVBBMG1NWkplOXFwUmYxVmRYZkxDU2JR?oc=5",
-   "summary": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details The Block",
-   "published": 1798645248,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798645870,
-   "id": "69448b50c36e2ccb",
-   "score": 0.537,
-   "words": [
-    "beats"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "565e0894018cd589": {
    "title": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ1NNdEcxSWZfNlBrMUVESFd4aFR4Y05EZS1saW80ZTJLcmJVZnI1YVI4UHJHQkVuRnJZbk42Qm9ScTZ1LUQzeVFFdi1UdW5JSG9DNEZnYWFxNWFEdDdaOEEwQzdnV1J4cDcwcWdwemxuUmpxOWI0ZkIwT0xfY3NTZGxDWENGQ0F6SVlTWXpYN3dyQ3hsNzNoRzhuZE5LWjBTYi1icTRoYUVaZFJ6WFlCZGtYazNlY0hjWjBZTkl6TUI2Zy1xaUJYRmlEYUxLbWx5Y2xOVTZwckhDNkQtZWM0QnJCZzB1cEE?oc=5",
@@ -97,27 +38,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "4f4d38c762f01f5b": {
-   "title": "XRP Price Eyes 2027 Rally as Open Interest Hits Two-Year Low - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGJITjBZLVBUWGllUUVPR1p2WjQyWHk3X0UzVUNQV2hmQ21od202RGZ4ZFlLekd5Q1NOMGd1WnNFbkhOdUFFSnQzSkhqWDZXUWFLZk5NUGdBd0JUYThIbFIwNE9qQ0RNbWFBOGUzaWtQMkNVRkZ5Rk9QX2hHZUVTclBYNlhiZ0hUMVhtbnhrZ3hDZ9IBlwFBVV95cUxNdW9QdXdPV3JLVXBnSy1WTWY4Z01Hb3ZveGRQc3NiQ19NTjBiYU5wUnFwTXBZbGFRS1VUQ09lT0pzOUFlWmg4YjFGNWRpcmoyU2RlV0ZHY1FCaTc5T2o4RFdmZGhLalhMUUlKVEkzTmdIdjBublJvRnpja0pySnRTSXZrUENJc3ZCdmtLYm93ZVlOekVGSmlr?oc=5",
-   "summary": "XRP Price Eyes 2027 Rally as Open Interest Hits Two-Year Low Coinpedia",
-   "published": 1798645015,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798646506,
-   "id": "4f4d38c762f01f5b",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "25d61c949acbc76f": {
    "title": "India's ED names CoinSwitch operator in $5B offshore crypto forex probe - MLQ.ai",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaDRSazc5TWV3TFNTUHBYX0wtVWlmYXFiR1NLQThuMUpHUlJVenBZWlM0eHZuM01sc1NFbVFBOGhmVjZBU1R2cFhJX2R0MWR3bk5OQ0dENkU2dkJla1gzajJYVFJhMWNHblhlTUxTZXVnNkNUUkFoZC1oV2tBanhSTnZIeXlDSzBZVEUxd0RvSmlrVDRHTXZnOGVRem96dW5KM2t3?oc=5",
@@ -134,23 +54,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "20a22774dd9b0734": {
-   "title": "US stocks and Treasurys mixed ahead of the release of Fed minutes - Pottsville Republican Herald",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MblQ1eHE3N3lNZTRGVjdCMTFGQU5UV2YxeWo3OTlsaVJ4SC1hU3l1c2E4NllYRWNRVUVSV0NDUHJLNWVEbHdjbXpRY1phWnl2X0s4cWVERGNlRk5UZDgyLVlTMFZ4R2ZoTmtEdDhCMngzRzZQYjB1SnQtVkF2Rk0?oc=5",
-   "summary": "US stocks and Treasurys mixed ahead of the release of Fed minutes Pottsville Republican Herald",
-   "published": 1798644746,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798646506,
-   "id": "20a22774dd9b0734",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -2669,25 +2572,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "50657ece669504dc": {
-   "title": "Cryptocurrencies: Bitcoin Still Stuck Below $50K - Advisor Perspectives",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1I5WXFYTndKYTlLZlVYamp5b2xNM3pia251YWxvMlZBXzhMYk5zaFh5c2xfMVN6eUxUSDdWTDQ5cTgydk5sc1N0M3ZBa3FkZE1OaE9OcHdzYTAtNjZxVkh5WWhZOFZacnZ5MnhFQzc2bU5CdVNPc3hMNnpkNXFTdzQ2alh1YXpJQmtIcEpsLVJ1TE45U3ljWWZRREZDUDctcnpGTkNGQlRFbVRR?oc=5",
-   "summary": "Cryptocurrencies: Bitcoin Still Stuck Below $50K Advisor Perspectives",
-   "published": 1798645099,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798654874,
-   "id": "50657ece669504dc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7c05d0b3e44b53fb": {
    "title": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. - The Motley Fool",
@@ -5491,25 +5375,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0a9ec9020d0a0fb7": {
-   "title": "Convert 100 USD (United States Dollar) to LTC (Litecoin) - Bybit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MNklrWlNtVjBuSzlybHBUYnRsQ1o5amN5X2dneHpUZjU3Q3N1a2xfaE14dTQ5NGd0T3pPNkgzVkVWTkZ5TDl6cHFHaHdaWFYxakJfaGFJSWRHN1Bj?oc=5",
-   "summary": "Convert 100 USD (United States Dollar) to LTC (Litecoin) Bybit",
-   "published": 1798644960,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798662072,
-   "id": "0a9ec9020d0a0fb7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "6e9768577b69b95d": {
    "title": "New York Revamps Stablecoin Rules to Meet US GENIUS Act Standards - bloomingbit",
@@ -9257,25 +9122,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "3aff2b53f27438d6": {
-   "title": "Using Dogecoin to Learn What a Crypto Wallet Actually Does - Las Cruces Sun-News",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb2RlRzRyRnRpVzV4V0x2aTdUOGR4T0MycE56NVFzYUZoVjIzdEpTSnk5aTFFMkJ0OUxkcVJES3hpdms1eWF3RG4zc21LWWxuVTNDcFVSaEpwRGQ2NDBTcVVWejdHWEsxekZEcHRZZ0JtUHBUYWpIcHRJQ05fVUVydEV6V1VCRzJINUpJcVhISkhxME0wSnptUVl2YkJzOVBrYjNSZ19mTEdoTkdIWUJzRmhtUXNvenRBbV9EVk5YSW12OWxSMXhERG13bG1IYTF5Sm5vODBtOXBna00?oc=5",
-   "summary": "Using Dogecoin to Learn What a Crypto Wallet Actually Does Las Cruces Sun-News",
-   "published": 1798644840,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798672885,
-   "id": "3aff2b53f27438d6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "7b4b435c0c7b7a9d": {
@@ -15943,23 +15789,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 50
-  },
-  "5760ac5425110afe": {
-   "title": "Dan Ives Sees ‘Black Cloud’ Over Nvidia Stock Ahead of CES 2027. Here’s Why - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTGlWS3dzSmhmaFQyd2xyN0NJSEdDSkpnXzZyeklyakFoaXJoSk1IS0lvN1BTSE5lVE91Tml1LXNyMU8tVFhlZnRUUGt0UkFVbk9sQmduRGZWZ19NNnhYY2lOY2JVMXpTLThMTnlDNDlhc2N6eHZJb3llWEVzSnk4dlRYeFFNcURoWmRTWm90QU80bDdz?oc=5",
-   "summary": "Dan Ives Sees ‘Black Cloud’ Over Nvidia Stock Ahead of CES 2027. Here’s Why Yahoo Finance",
-   "published": 1798644888,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798702873,
-   "id": "5760ac5425110afe",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "d302ff775bf2c722": {
    "title": "Gold heads for biggest annual loss since 2013 as Fed rate outlook weighs - سانا",
@@ -28131,7 +27960,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3ca489b86edee6ce": {
    "title": "Bitcoin Price Forecast — BTC-USD ($50,895) $54,700 Upside Target on $350M Short Squeeze and $53.2M ETF Inflow - TradingNEWS",
@@ -28279,7 +28108,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "a1a7b5e9cc9bb6ef": {
    "title": "Lido releases alpha pqkeygen tool for Ethereum post-quantum validator keys - PrimeXBT",
@@ -34635,7 +34464,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "280530ad8ad73363": {
    "title": "XRP price at Dec 31, 2026 at 7pm EST Prediction Market - Robinhood",
@@ -44113,7 +43942,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "23f21a242a634947": {
    "title": "What Is TACR Crypto? Solana Token Gains 8% - Bitcoin Foundation",
@@ -46017,7 +45846,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "8c9271a33b645df5": {
    "title": "Ripple’s RLUSD Market Capitalization Holds Above $3 Billion for Two Weeks - TradingView",
@@ -48234,7 +48063,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "89fce1780683a664": {
    "title": "Tokenization Market Diverges as XRP Ledger Grows 28.3% While Polygon Shrinks 37.7% - Kriptofoni",
@@ -48323,7 +48152,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "543efde4a85b47ae": {
    "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft - Nasdaq",
@@ -48389,6 +48218,173 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "abcdc15b65a8f087": {
+   "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "summary": "“He has given them until March 2027 to move out.”",
+   "published": 1798817520,
+   "source": "MarketWatch",
+   "kind": "trhy",
+   "first_seen": 1798818061,
+   "id": "abcdc15b65a8f087",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d6bc8c0e940534c0": {
+   "title": "Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdVNWcU9rNFc1STk4aG5GUnJaMVVZc2x4azNGRk9EMklLWEhMNHNpbmd1alk2R0MzWXpYWXF2VXMxdXZXMHlxWlZDSnlzZnV6MVNWYU1aVmZuM2hoVXR0V2M1MHJSalZLY1hOS0dmelloQ0U2anBqSUJkeHRGeGpkOVR3ajFUbWhIUzhyMEk3TVlGd2pZSzZRZEJ1ZTJXVWZtZHBobHhEazlmcFRpUzRHREQzYXlfRFB4WURTMVYxRW14V19h?oc=5",
+   "summary": "Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats FXEmpire",
+   "published": 1798817552,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798818061,
+   "id": "d6bc8c0e940534c0",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "626696ac766faba6": {
+   "title": "Tom Lee Teases Bitmine’s Next Big Ethereum Move After Nearing 5% Goal - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDhGVmVkQXlIc0tsVk43cTFjZV8zWlJjWDV4ZDhLeTYzdG5kT0wzMjNkSHNLV1JVV1FyQ3Y4Vzl0ZTNySThjUWlIb2p2OFFvcmVPX28tZzU3MVBoU2hteEc2M1JyOTh3V1k4RDFGQU90SHp4azJlQldWYi1GbDhnOFg4OTJZTXB0eWtwNWIyeVI0bUFuT1lfWlZkbTVWSlBIcG9pbzdaWHBZaUZYdmN5QTNaUHBZVWJDUV9n?oc=5",
+   "summary": "Tom Lee Teases Bitmine’s Next Big Ethereum Move After Nearing 5% Goal Stocktwits",
+   "published": 1798785260,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798818061,
+   "id": "626696ac766faba6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5402e9e676c28d36": {
+   "title": "Solana holds $60 as weekly perps volume falls to lowest since January 2024 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2UtQXRpNlVOTkNFT1hHUG04OGVVLUNnYkxGaU93Z2d2NE9UM2Y3SUJGcDdFY1Fnd3hHTU5oLWhpUzNiV051TGVkYjViYm5TVUlCYzZTRFg3eU5XMFVKZWl3M2RXUFBRcHlsRTlzMkVyYXVMNm8zZHFBTGlrLXI3Z3VOUGVyZGMzOG5yaVM0RFZNWHEwdUl0Tlg1Z3U2T015?oc=5",
+   "summary": "Solana holds $60 as weekly perps volume falls to lowest since January 2024 PrimeXBT",
+   "published": 1798815725,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798818061,
+   "id": "5402e9e676c28d36",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "726d8672a0c67615": {
+   "title": "XRP Ledger lending proposal holds 25.7% validator support as privacy amendment leads voting - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPazVtQ0RzVWZQcEo5Nlc3eF9HY1paRC1hY2RsMDg3SXI4aE1DY2s4TFhkRzdyamdqc21XM3VuSlZFazRjZF9xaWNFVDNJbDlLS2tXclM3SkxJSUVPQmxhc3JVb0NyYTZaUTM1cXpFbElWc2hfQnlyNk85MnlnRERieUhJYlFIY3E0MVVaRmctd0FCaFQ1cjFCcnZ2WUR0dlhzcUhxUE5ZMksyb3Q1U2xET1JBUGFabXc?oc=5",
+   "summary": "XRP Ledger lending proposal holds 25.7% validator support as privacy amendment leads voting PrimeXBT",
+   "published": 1798812117,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798818061,
+   "id": "726d8672a0c67615",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4a2723dfce1d7d90": {
+   "title": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFNQU3lyZHdSdFJreW5rVGFET19RZjVrUDd0c1hpaVhWLTk2cEZsQmQydUEtdjU1Tjdrd25GZktwTnAzUG8tT0RYQUs5U3g1VUEtRVl3SG5MSjVuVE1mUmhwdGFMWFoxOXEweXN3RXBVa3NyLXZXcTVsRjEyYVBXVUVVWDJxUWRMY3dqY1JFQ0FPQ0FycUtKY1VWRnpUY0J5VnVrb2RrRExjbG5hRzlLVTc1WkNkZFRENkxONElSTGI5MVBoU0E?oc=5",
+   "summary": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office CryptoSlate",
+   "published": 1798817401,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798818061,
+   "id": "4a2723dfce1d7d90",
+   "score": -0.905,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 2
+  },
+  "db77b9c33df82d8d": {
+   "title": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQThlQkYybGNzOXd3VDR1VjZkS0hPc3laUkVxaXIzX3V3UmRkOHlxQXllUW15TVdQOUxoak9tRFR2dGFKRy1LVlBBSzNnWXQ4NGtRNWhPRElSZ2V0S0g0cXRUalZKczM4TC1tZkdHMHRRWlB0M212NnlmMGVobkdGSjlMVTNqMkRsT1pwWG5JRUh1QQ?oc=5",
+   "summary": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue Yahoo Finance",
+   "published": 1798816802,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798818061,
+   "id": "db77b9c33df82d8d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f0668d46908d4b33": {
+   "title": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rMFNtU0pYZVRTTmJoN0haYzNleEdaMjRQT2dVSXJfSHVsM3VSdTFWM1VOcUxoQl96NWUyZ2VxQjRLQkZNRTN0Q3N6TWFQNnlnUUlQTU5yQ3RIU1pENXJDWXFwZUNadnNrT2NybVR3bnB3Tlo4c1E?oc=5",
+   "summary": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue AOL.com",
+   "published": 1798816802,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798818061,
+   "id": "f0668d46908d4b33",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "4c296aa52c9b13e1": {
+   "title": "Dollar Edges Toward 20-Month High as AI Rally and Fed Hawkishness Boost Greenback - Vocal",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa1pWVXRBY2RNTjhIUnZXOGFBQWRpVjdDOEVlZXBDczJQMmNxZHJlZ1BfN3VPd2tZUjBncXlnSjZyTURtV2FYc2ZCM1FRZTJMb2tpRUtsOS1sZGtxOXR6WGNSa2s5SjUzeXY5OGZ4OW44U3RaUkpCTG5sZk93a2NzaGxud2ZMRHpMbEJoeVQxbVJtY0NheWxOYndDR2RpaFQ5LVF5a3JzcXBZWFhSa1E?oc=5",
+   "summary": "Dollar Edges Toward 20-Month High as AI Rally and Fed Hawkishness Boost Greenback Vocal",
+   "published": 1798798172,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798818061,
+   "id": "4c296aa52c9b13e1",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
