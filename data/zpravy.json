@@ -1,26 +1,5 @@
 {
  "articles": {
-  "6c6fe3f7267af893": {
-   "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-   "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
-   "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
-   "published": 1798621262,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798621298,
-   "id": "6c6fe3f7267af893",
-   "score": -0.901,
-   "words": [
-    "hack",
-    "losses",
-    "record"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
   "97359e81f4248025": {
    "title": "Fake Android VPN Can Steal Wallet Keys, Kaspersky Says",
    "link": "https://thedefiant.io/news/security/fake-android-vpn-can-steal-wallet-keys-kaspersky-says",
@@ -38,48 +17,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "de663d2f695b0e3b": {
-   "title": "Solana Heads for Worst Quarter on Binance Since FTX Collapse - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVczWTVyMjR4VmZUN2d2MFI5VG1UZDZERDB1RXVjalZJbE9JazBrWjBYVjl4OGxpdW1kbUtTWTdVbm1vQWFrMVBTQXdKdF9sbnk2ZDhGWXdGWEFwelNxbGNkbENMOU40TEtnbmNlbE53VUd2RGE4YUJ5ZEoxT1VSc2J4TUp5TXA2WjBhdXhHUFZmTlpRYlZpdHVKQQ?oc=5",
-   "summary": "Solana Heads for Worst Quarter on Binance Since FTX Collapse The Defiant",
-   "published": 1798621217,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798621298,
-   "id": "de663d2f695b0e3b",
-   "score": -0.929,
-   "words": [
-    "collapse"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "c6d7874264ed9a85": {
-   "title": "Solana DEX Volume Falls 76% From January Pace - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdUtRZXptUW1nN2lJTWFCNUxMSWtPWHN4VnZudEJ2cnV3dWxRZ3FYUWptbVF0MGtBWUNIYlNUM09HaGVsWFNMbFFDZTg1bGV3VW1MdGk1ZG05cFlIaFE2bE5YSTFTaXRTcnN2WUdQWkZSS2l4VXVCX1B0RDFoaXhKNGFB?oc=5",
-   "summary": "Solana DEX Volume Falls 76% From January Pace The Defiant",
-   "published": 1798621215,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798621298,
-   "id": "c6d7874264ed9a85",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c1ae2c48b8f00959": {
    "title": "Strategy CEO Regrets Not Holding More Cash as Unrealized Bitcoin Losses Hit $23.6B - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HYzdfSDk0b01BaFdPaHpKNmt3U3NrcFhUOG8xZFR3WDZ3a1JrcW1MbVk0SXFlbXdVV3VsTUhTYjNwVTJIck9wOEhkdDhDdkNhSVd4c1hvWjk?oc=5",
@@ -95,27 +32,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "71e634680aae3da2": {
-   "title": "Save shuts down after five years — Is Solana’s DeFi ecosystem losing steam? - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcm53bW55YzRQc2JyMjVLQ0JuNjQtRjhTRFR3OTZqVTRIcExPRnhrdVZ2QXVsdW5vSWdPRExrTEZHb2xlcGxJTE5JNXNIbE5ySDRZRXNHRmlPcm1mUlhQVjBrbXNuSFVhWHB4VjE5LVJrWFJheHRmSG9mUUl6dVpEZjNLc2FMM2Jjd0FXVVZlbUVHSVR2X2lDMENR?oc=5",
-   "summary": "Save shuts down after five years — Is Solana’s DeFi ecosystem losing steam? AMBCrypto",
-   "published": 1798621245,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798621672,
-   "id": "71e634680aae3da2",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -140,27 +56,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 26
-  },
-  "e4c97b161f2c41a3": {
-   "title": "XRP Price 2027 Forecast: Can It Rise From $0.75 to $7? - European Business Magazine",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SNTA2eXM1NExYNDVhUDYtTGxYZWFaQVllNS1TSXVZTEdPa3RuZkR1UERiODJBQVQ0YjdUM2kwZnF6cFNRLVlhNk5zSzZ5aTF4VVB1R3RUdElyUkRxcmdNc3pFbVBhbGlDcE5SOThHYndLLVJNQkE?oc=5",
-   "summary": "XRP Price 2027 Forecast: Can It Rise From $0.75 to $7? European Business Magazine",
-   "published": 1798621206,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798621672,
-   "id": "e4c97b161f2c41a3",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a90de6edd344d1f6": {
    "title": "Three 21shares ETFs tracking Ethereum, Solana a... - Pluang",
@@ -238,23 +133,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "a4b49c6ba42993f7": {
-   "title": "Sterling approaches annual lows amid growing expectations of US interest rate increases - Economies.com",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWVNjNzdBQkZoZzdmUUJaNjloV3VhWEZEVkFxQlRIbmRLcXlob0pHTllsR0dtZ3FHXzNIUXJBOFowM2tmTjl6SFBvbXRZUmhLei11WkZHRENqWUo5QVY4QnoxRGdfMkhQRUMwLUVZaWdWUXBDTkIwbWM4cHFERzBXdEJCS3JoZll5dS12ZGppNTByVTlqTE1tcUZJYzFnd3RsYUhSTFRBRTJRaC1hVlIzMEZVR2RLM0xWcEFBYTJac0ZNTDdJaUZ2N09hYlFuYnprRjBiaw?oc=5",
-   "summary": "Sterling approaches annual lows amid growing expectations of US interest rate increases Economies.com",
-   "published": 1798620786,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798621672,
-   "id": "a4b49c6ba42993f7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "5613ce61e65de12c": {
    "title": "Bramble Adds Post-Quantum Signing to Starknet Accounts",
    "link": "https://thedefiant.io/news/blockchains/bramble-adds-post-quantum-signing-to-starknet-accounts",
@@ -312,23 +190,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "a738484fc20b32b2": {
-   "title": "India not ready for comprehensive crypto regulation, says Parliamentary panel - The Pioneer",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWVlSRlpnc3ZDNTE2NDJMUXlyTmFxR3IzQ0p2UWpmdVRHWkc2aG9rSFhEQWh0Tzd4UDVrQ1JWNnRjYS1lX3dxYUFoVF90ejdrQ1B1cHl0d2YwYjIwRW1iRENLR2Q4Ul83YzF5cWF5MHVhTnBlem90SmtXc1g5UEMySXdEVUtQRjBFOEtDc2JZZm52cHRuTTdEY2libXlsVUhhdVd1TXBqWUtTOFE2bHo00gG8AUFVX3lxTE5ZcEtrR2VvbXVRTFBFb2x2OVlqbkJLNlphemYyb2FFTmRlZ1ZaUnhrTUZ2eWdjNVg1S1JhZG1NVzZpaUhHamphODdfQjlqWDI0SnFDbGFHT2JBeW14SlpneVFMTUhNaVA5VVVMbXhnSmZjOGl5OXBzNWFVNGxvVklzRGpIUTlybmZzTm1kVktJeGNIem5CTTc5QTYyTWNReEVOMm91c0hZSlNOY05jLTR1ZGo1Z1JtVnk1WTJu?oc=5",
-   "summary": "India not ready for comprehensive crypto regulation, says Parliamentary panel The Pioneer",
-   "published": 1798621262,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798622473,
-   "id": "a738484fc20b32b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "774440aebb658030": {
    "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - The Motley Fool",
@@ -12027,25 +11888,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "e6478b02c3234fc6": {
-   "title": "XRP Burn Rate: How Much XRP Has Been Destroyed So Far? - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE03SFdJWkdjTVRjVUpqejAwTlRoMl9kcFJvcmlQUHdaSUVSV2lGeGtsM1NwXzM1SGEzT0pN?oc=5",
-   "summary": "XRP Burn Rate: How Much XRP Has Been Destroyed So Far? Howl.Link",
-   "published": 1798620846,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798656668,
-   "id": "e6478b02c3234fc6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -27585,7 +27427,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "42585fffa0383228": {
    "title": "How High Can Bitcoin Price Go After Its 6% New Year’s Eve Rally? - Cryptonews.net",
@@ -28861,7 +28703,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "8432b8b39c6c4066": {
    "title": "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal - Stocktwits",
@@ -36987,7 +36829,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "4c1851a5f8026514": {
    "title": "Fed Minutes Reveal Further Interest Rate Hikes Are on the Table - Kriptofoni",
@@ -47965,7 +47807,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6eae204c7ec5787a": {
    "title": "XRP price at Jan 1, 2027 at 1am EST Prediction Market - Robinhood",
@@ -50996,6 +50838,80 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8389208586b866f": {
+   "title": "Relay Pauses Crosschain Service Amid Suspected Exploit",
+   "link": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
+   "summary": "Onchain investigator ZachXBT estimated that about $10.9 million was involved. Relay gave no timeline for restoring service.",
+   "published": 1798793951,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798794092,
+   "id": "d8389208586b866f",
+   "score": -0.848,
+   "words": [
+    "exploit"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": true,
+   "cluster_size": 1
+  },
+  "ac6f681ee3bfb07c": {
+   "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+   "summary": "",
+   "published": 1798793546,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1798794092,
+   "id": "ac6f681ee3bfb07c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "896109b01cb61459": {
+   "title": "PI Price Prediction 2027: Will Pi Rally Ahead of January 5 Deadline? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSEViaU1iNGtpRVpsU0h5LXRkd2FKT2FTaUxuRGhKMlZOMU84Ylg0MFZmRnZsMlBoRE42TjZ3Nmc0dGVZaUtDbm1Cck94RmJVLWdKcXpFM1lwVUNrVndRblV0QUUxbjVGVUdadEtWRERpTU9OT0dCVHpqSW1SUDNGUEVnSDk1SlFxQzFpVE14TWJIZVZkb2s2M01n?oc=5",
+   "summary": "PI Price Prediction 2027: Will Pi Rally Ahead of January 5 Deadline? CoinGabbar",
+   "published": 1798793460,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798794092,
+   "id": "896109b01cb61459",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d52c2a7c74ff543c": {
+   "title": "Ghana Crypto Regulations Set 70% Cold Storage Rule - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QQVoxeTBTNEdaNGhfQWdKUDFMdDZnMWJLaEVBXzBWSFFybXhIejRkRnhRUGJqbHR1c1Z2SHhvOVVBeGUxZ0gwUXRFY2Z4N05RWnJaeF8yd3hIYUlaVFI2SzNhQkQ?oc=5",
+   "summary": "Ghana Crypto Regulations Set 70% Cold Storage Rule CoinGabbar",
+   "published": 1798792680,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798794092,
+   "id": "d52c2a7c74ff543c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
