@@ -1,41 +1,5 @@
 {
  "articles": {
-  "eb4288fcb702cb95": {
-   "title": "'We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,' Says Elon Musk. NVIDIA Is Down 26% This Year. Here's What It Means for a 62-Year-Old With $200,000 in NVIDIA - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOdHl4MHhWUG5UZ2FDY1VaeklYbThDaTBOMXBFb2lYcGJvY2NreU8xaEdLQWpTRHZFZUFWaEp3MzRYcGRVTTlWaHU3VkxmdzF2ZE1mVU5Tb1FSaVVmNUpRcVNXSVlCRnV6dVIzQVN0cGdSYk1JRy1VaHBtTFdSNVJ0YkFCeEpuTUoxdExyTlE2ZFBtY1dqdlgyMU5mNHFTT0NCMFRqV19ia3U3WEhwUGEyWFJ1WnkzZGpieDZXLW5qMVhaWEZJZjNuNFRVSTR6Qm1VRk1IdUMyYlBjYWNObGhOWEl5OUdIdDlwUnVqSWdoUkw2THNSR0ZnRWJIMU15cmtsSmNYcl9OclJqZ1J5YXhOYVl2ekhFNUFpRlZBYjdZakdXZ1J0dVVGOHdGN0ROYnBXcGR0TmNkaldQUQ?oc=5",
-   "summary": "'We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,' Says Elon Musk. NVIDIA Is Down 26% This Year. Here's What It Means for a 62-Year-Old With $200,000 in NVIDIA 24/7 Wall St.",
-   "published": 1798653120,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798653697,
-   "id": "eb4288fcb702cb95",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "eb4052e39889265b": {
-   "title": "How an AI assistant can give you the right hotel dates and still miss the cancellation deadline",
-   "link": "https://cryptoslate.com/how-an-ai-assistant-can-give-you-the-right-hotel-dates-and-still-miss-the-cancellation-deadline/",
-   "summary": "When the assistant skipped a closer look at personal files, answer accuracy fell 18.2 percentage points in a controlled test. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798653606,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798654269,
-   "id": "eb4052e39889265b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e3ca1131c822a2ce": {
    "title": "XRP price at Dec 30, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2tkWUZPM0FKVXRVckdPOFUzMENDOG5VQ2E4aENyLXlNZHJfQVRhMkNtVFIzVTljS3A3QmZWQWkxbkxwcGYtSm11alZJYVBfck8xQ3RZNVQzMUZ4OVg4TlFkU01zdEM3WHZ4UkFkazBVZ0lqSWV5R2NZZEVJS0s3aW90T0V0ZEpWN0NCRVlrMXBGaXFDTVdFcWVud2tfM0k3dHk4ZVVvMmI4bkI1MXc?oc=5",
@@ -55,25 +19,6 @@
    "big": false,
    "cluster_size": 25
   },
-  "b2235320176bc2f6": {
-   "title": "Cardano price on 29 Dec at 5:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lOFJ0RUI3Z0wxTC1VaklWYVI4clRmWHNPcktOU0xaZU1yenJOTWJhaDdZY1U5WjB2VW9CR1kwRXVJRVJiS1AzaVEyd3Nld0pNMXhPcnRPN1pQQVlXUUJsOHk5b0tCOUpPVnM0VTM4d0c1cE1f?oc=5",
-   "summary": "Cardano price on 29 Dec at 5:00 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798653659,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798654269,
-   "id": "b2235320176bc2f6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 51
-  },
   "9ae8a701b142f829": {
    "title": "LTCC: Sponsor fee to be paid daily in cash or in LTC from January... - Quantisnow",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXUyMUtxN25YcjN0NmNyY19TNzZpTkxobVJKazk3anFOOUh3SHVjTFZlYVNCLUYyM2FVX21pZmtwZk44RUNmaDlCeHJEQ195MnZPRXpjMHBRaWc4a0c5dVQ1RUQ1WnAwT2xybXJTX0s0Z0dRbDlZMnVvS19mNWlNX2p4bGgzS2thclN6Y05ZNklIREhqbkhJ?oc=5",
@@ -92,63 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "f6e4dd689b07b185": {
-   "title": "Litecoin price on 29 Dec at 5:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42R19KZlRVS1JWdlp4MGo1TjJSX0p6VGhwTnFEWW1NSzRqYnpOUUt5VWo1MzVUbzZjMGlhTTl5NFU5RlQzUlN5eHlHRzgxY1lfSUt4d1NkQjl4bnVNRTBhQjRqMzctbXhwUlZWZi1iQVdlQ1NjeUE?oc=5",
-   "summary": "Litecoin price on 29 Dec at 5:00 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798653658,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798654269,
-   "id": "f6e4dd689b07b185",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 51
-  },
-  "8228295a2db2c4d0": {
-   "title": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPOWpqYnpBN0F3SlU1bVF4YWxIQUY0LUd2bWdROE9IcU55aXlfa3dXYmVQdFdrVjgtSlNvYzJjUFhRSG1DaVBwYVk1NEdRTnp3ZmxJcTd3YThnVmxzeGVkMUxfTUFGbWV3NkJBZHE4dnp3c3hsYzBMcjlyamhMbkZ1YndDYU5oY0VxOURpOURZalU4amR5UXhTYkUzemxyOVAtZ0VJV1R3VGpQeU5nSkRDcGRPeW9wQTViYWJDcUExb1NQOHBnVW1XelRhU2lqQl8yem5yOHpKQ3FYbkNMTFNHMXk1UDZLVHBDbXdsdklfem85TVJWZENlYUU0WnFNRDJmQTZiMURwMElLQ0Y2TTFqU2o0R3p6NUNWb290WDlNQThfZllZREtfU1BCOTltYkNrSDBnMXhKOWR4Z3F5QW1QQkxhZ0tYd3BRODRWWXdVTTV3TFRMa3Y0VFo5c3dPWUFCdEIydm9CVVpPaDRhRVE?oc=5",
-   "summary": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA The Globe and Mail",
-   "published": 1798653171,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798654269,
-   "id": "8228295a2db2c4d0",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "aad1a10afbdb3dc8": {
-   "title": "US Dollar: What a March Fed hike would mean for the Greenback's breakout - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYkp3aGFiRXY2MUt1Z3hRU3kxRHlKcWlFODFnQm82eVJXTlVQbU1QTDQ4eXdJWkFaRWQ1djI2R1ZwSDRPQ2Q0bEdUcm5IYWRQSlc3QkEySjVtNUVlSVlwUjJnaEdUeDFTZWtsUm80QzctdEpXWWxCYVkzNHZ6Q0hYRmdsNW9XN2htUjhRb0VOTmFPeVFsVDFfQ1VsMGdnclNXa2w4WkhtVEJlSzg4c1dRQno0R29QOWUy?oc=5",
-   "summary": "US Dollar: What a March Fed hike would mean for the Greenback's breakout FXStreet",
-   "published": 1798653222,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798654269,
-   "id": "aad1a10afbdb3dc8",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "7c05d0b3e44b53fb": {
    "title": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. - The Motley Fool",
@@ -534,25 +422,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "25fa613f14bbefd6": {
-   "title": "First Quantum-Resistant Security Tech Deployed on Ethereum Mainnet… 570,000 Gas, Interim Fix Controversy - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkRHRtUFBOM21QYjc2Q1VxdUI1ZXd4VFRDeGFVcnEwcER0Q2NkcmlmbE91NnUyb19EM1A2eElTNndkWk5BeGN0SWE5UlN0d3JFT0lkLVN0d21pVXBQa3g0V2oteFVtem45bmVJTHlDd1FRenJZUXc?oc=5",
-   "summary": "First Quantum-Resistant Security Tech Deployed on Ethereum Mainnet… 570,000 Gas, Interim Fix Controversy BigGo Finance",
-   "published": 1798653300,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798656668,
-   "id": "25fa613f14bbefd6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "bb92ada67f08e24b": {
    "title": "Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fail to Deliver - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSzBTMktKZ1daTFhIeUR1bWZfanJzRS1rWkF4MjdBQTBUZXJnOHJ5a3BmQmlNX1RLalpuVmVWLW8zTlJMWi1RV1h6RU9haWRvMDJNX3lJYkJRSHJIclJPMGhpUEFYMHY0ZnM1eU1YckpwcFFjbEE?oc=5",
@@ -592,25 +461,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "efe3626da2577640": {
-   "title": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQdE1oa2RlXzMxWXdrdWhMNXphYmN1VnJQMW5fa2RSdlhCVjZmZGtieWtqNXUtLTRVMWhsdHhHMnVyaVBkOVRnNzNSU3dlRzhkUEg0SndLOUxMaTFLUS1jbFNiQk1HWjduTlBQQllmQ3hMclh4YkFMN19PV29oTGN5OHpCMWtiYXg5ZmZQSnZzMzlQbDl1VkZVNEpJdjhhUUZnQTlENy04QnpOakIwNl9JV09GaFM4ZWlVU1ZQZ0xVVXVqVXFUUVlmVXI4QWVvR1FYTW9WNnBlcHFWWVpzUVQ2cTAyVnhodTdZal9uV3E2dEdpXzNFdmJ0TDhIQkVZaVl6NmVEekxCQ2RoYVAxdk84LXpPZDF2TzhkSHFOa3dyTEpMY1h5UXlGYS1aTnlIOVNUTzl5OTkxbDRLcXlWNzhKV0tHLWR3cFNlZlNlWWpFTkhHelMyTUYxUy1HQWQ2cFVOZ1E2S2daZzlkY19MQlNZ?oc=5",
-   "summary": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA The Globe and Mail",
-   "published": 1798653541,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798656668,
-   "id": "efe3626da2577640",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "edb9b79037a1e581": {
    "title": "Ledger CTO calls out AI researchers for “never showing the evidence” behind cryptography claims",
    "link": "https://cryptoslate.com/ledger-cto-calls-out-ai-researchers-for-never-showing-the-evidence-behind-cryptography-claims/",
@@ -643,26 +493,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "65c07fa8fef15b76": {
-   "title": "Fed minutes today: US dollar jumps to 22-month high against Euro ahead of Federal Reserve key documents, U - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOLTNRTWl5dTM0aGU4TmRwNVdXeGZ1MmRWMVdEbHFPNHE1NzQ0NnFXb01DSXEtdVF4NnhHTHkzOFAteFlmTFJuaXFYankwSnFnM1J2NGNYcEZhN3RKMmo3Z21oUnhheHJZcmNabzBTYkhzbHlpMnRVLWlKTU1uTlVGQjA1RnpIamtrWFVOOTJSOUhZMkFINDlVWkI3VHpmUWNEZjhfWklpUDdRZUtHMzNVbGExNnh1NVdsdU9MTmkzS2lvWVlTR0o5TkR2eTFCTmtvRmh3M2dPdG5WN3A2VHgtSXJVQ0ZHeDhOWk50aFVKNDhkb3VHcmVBUlRLSVRMNlJaZlBnRE9aNXJRSUdwZ0N5UUhxUlJ6c19aSXZ6TEJQUnJPRmJoTk9TM1RmVC00TVNHOGgzQ3p0VdIBvAJBVV95cUxNUmREbGZwY2RaaDc2VzE4LWFYYV9VWHZWb190TTY3MDdhS0l6LWZEM2pSQkhnX2lSazR4eTcxZnowd0EtZ01qXzJEcmNhWEp5TDhrNXFtYUV5b09xcGdJd0o3UmEtUEZJMmRBRTJNOUloRWR1aTJsYUFDNEdQckl2aUpJNkNpdzZib184Q3lzMHcyM3JROUNvM3B3S2VjZkNuMkpTYnl0MFZ0UXNRX0pFNGo1N1RLYjUtVGdHTkFQLVgxdkZ0eE5ocmxvVXd5czduM21zWjczcG1HQkNQang0WXBXRjhvTXQ0SFhzajQzTnNlSnBMc20tWVVOeUhtSTBoLVZab0pGM3dLdzNENjVQdnIxNFdGUS1YU0dKbm9WQm5CRTNRcHFOUmREVXBQUTcyU2ZMbFVnd3gyZzht?oc=5",
-   "summary": "Fed minutes today: US dollar jumps to 22-month high against Euro ahead of Federal Reserve key documents, U The Economic Times",
-   "published": 1798653699,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798657300,
-   "id": "65c07fa8fef15b76",
-   "score": 0.834,
-   "words": [
-    "jumps",
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -837,23 +667,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "da6b40320bc9754b": {
-   "title": "Palo Alto, Okta, Oracle, IonQ, NRG, and More Stocks That Explain Today’s Market - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYUVjQzhFa25iQXdYbC1XSHk2Z21tbWd3ZVAtY1RhdVFuMUt4dDVRUVRQZ1c4NzBqTGFIQncyNW1IUU9zR2lrRzVhTzcwVG9IaE84NGRJdFZ2ZkpmMUNIQlY4dFo?oc=5",
-   "summary": "Palo Alto, Okta, Oracle, IonQ, NRG, and More Stocks That Explain Today’s Market Barron's",
-   "published": 1798653180,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798657887,
-   "id": "da6b40320bc9754b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "e61f05dafcdf8864": {
    "title": "GS: Goldman sells NVIDIA-linked notes with monthly coupons and 50% barrier - Quantisnow",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1ZJNzJPTkhYXzI3dlRZU25RdlRHQjlDa0Z1dkR6OU1nTndadTVvQlEzUUFoeGRSYlJGY2t4YkotV3pFWktKbVJVTjN2b21yZ2htazEyejZUWUpGNzN4TU5CVnI5WmFYUVZ6LU9QVXJrNElRQy1CTmw4NDZmODNjMWpjcVdubTNSZDJvODVMSzlKUQ?oc=5",
@@ -865,25 +678,6 @@
    "id": "e61f05dafcdf8864",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "313103d163a76373": {
-   "title": "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRzJwV1F4cWNqY3BHd0Q3Nmk1VUhJdzc5bHdCWUJoVXVPVkk5RXhXcW9lWVNuOHdkX1RUeXhWRHlISWRQU3FGTk1aMkdDNFMwYVJjSnQ2WFVIT084WHBxSW4zQ19UYWxTNV9aMjBiTThYUERqZGxkaHRYYkxxVVp5dDg3NXpyRzZlc0x1R2ppNWtpZ3dFQnNZSjBndlprbXBvU3pldlJRWE1JemdRd202OWk3NlBwTzlhVTZnVWw0eGV6R0hjQVlTcFJTYlRrd25tSkVJ?oc=5",
-   "summary": "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today TradingView",
-   "published": 1798653290,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798657887,
-   "id": "313103d163a76373",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -1102,25 +896,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e27d84ba634bbb0c": {
-   "title": "ETH price range on Dec 30, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVm40TGo1UTZpbDBJdndiNkJtdGJVZGdLaW1KZDI1V1B6cHhrLUxST3BHSXhReW1ZcExPVW1hWnc2NXFuaVZ4UGdzN3hxbTMtWVNJVWZENTlSSEJhNlNnbzluVVRGdjRJOEVEaWpfZ2E2Q0dRNmpXQUF4Wm5HUTh0WHJyckJXaHRmZTBPOTJ6V2ZPaDJtcVpUbVFfc05OcThTREVIU0dyNG15OG1zU0JzVUN1WE94dw?oc=5",
-   "summary": "ETH price range on Dec 30, 2026 at 1pm EST Crypto Prediction Market Robinhood",
-   "published": 1798653600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798658473,
-   "id": "e27d84ba634bbb0c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 26
-  },
   "31e3605bf2963b1c": {
    "title": "Has Stellar Become Cheaper Relative to XRP Than It Was in 2021? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVNfY2ZvM2hLRjdFMjVPNGtYT0U4NHdQallkQ2Rmd1ZUWk5qaDVtOHp1R3N3OHZOalhYTXZqbDBXWlIyMFY0WHZmNWpyUXZ4eXVnRFNiNGpMbWc0TUJlQlMzQUJqSTJOMkQzcGxPT1JfY0hRbUVTRkhzdzQ5cVNPS1R0NGVNUnJOMDBHc29YMl9jOEIwbllpNU1CamlaQjZ5b0E?oc=5",
@@ -1156,23 +931,6 @@
     "SOL",
     "XRP"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "41061e8aaaa4141b": {
-   "title": "Binance transfers assets from 9 affected wallet addresses across six networks - The Cryptonomist",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxS1lDd2FQMmtCcmRqbGJ3eHRSRFB2TTUyaDd4b0hhVTZKRU5XcnNLc05jVm9BV3RIbFJYUUNPT1FGc3hwOUJEVk9wLUZlQldkcHVaZF9mdGdXZzlJVXJmcmRYNnpDNVhJVGNLMGttYzk?oc=5",
-   "summary": "Binance transfers assets from 9 affected wallet addresses across six networks The Cryptonomist",
-   "published": 1798653358,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798658473,
-   "id": "41061e8aaaa4141b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -2896,25 +2654,6 @@
    "score": -0.537,
    "words": [
     "loses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eb01c7c50e170de5": {
-   "title": "B. Riley maintains SolarBank stock Buy rating, $78 target on NVIDIA partnership - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYUw2T00tdG5qWU5OX2taNHh4a1U4UjlxWGMxRndKc210VS1GUW5jeDA4NlJ4NW9TdmdIQnZyUGdaZGRCRFRMQTlMNmxTM2JoSVRtLU9oSE5IcVljTFJBQ1VoNEQ3VkFVLWFTeFZfS1l3dHlFODBwYWdCdzVaNnRRU21KaWxuOFZhNFJySTdMeWRmZVVGWEZZU0RtaXBmZlBPV3g0YzdTWElkMmk5REt5WF9CbmtDVURiVzJtZHlQcERfUVZxTEFadVJqS2RBanhwNkE?oc=5",
-   "summary": "B. Riley maintains SolarBank stock Buy rating, $78 target on NVIDIA partnership Investing.com",
-   "published": 1798653130,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798662688,
-   "id": "eb01c7c50e170de5",
-   "score": 0.537,
-   "words": [
-    "partnership"
    ],
    "coins": [],
    "macro": false,
@@ -10997,25 +10736,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "06b6a90bee5b8fab": {
-   "title": "Dogecoin price on 30 Dec at 1:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05QkhrYUJDTTN6UTJNZFl5bUJoUkYyLXEzeXpMZGxqRGN0bXQzUUhicHRYTEtNSjByUkI5ZU1EaUJubGZBbklJYmdjTkJCSjh4S0Rhcnc2T0JaMmI2NDVQeFdEVGJ3VjUxbkF3VkxFOUY2QXBtU1E?oc=5",
-   "summary": "Dogecoin price on 30 Dec at 1:00 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798653600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798695666,
-   "id": "06b6a90bee5b8fab",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 51
-  },
   "771422ba4ae2d671": {
    "title": "Cardano price on 30 Dec at 1:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyRTJFSjBiRWhuS2lyRGVWZkhiS0FkRUVtQzVoWmVvTU5KdkFMQjBPYWJtQUlFOUx6NmRCaEN5NEFZUGN3cU5TLWxWT2ZaRklpNkNodFpnYURVTHA4dm15S2JNMW9BdEIybmlPLXRic1JuSG9z?oc=5",
@@ -17222,23 +16942,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "33bc26efe2be11a3": {
-   "title": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54WmVDZnltQmRTVFRiWFZ3Si0wcGh6RnprMm5GT1Z1cXVDNkQ5MmVlZk5CTHhRNFgyVHFNcU5LNGpMaGw0ZkozUGR1al82UGhWRWhaemFncG5oN2x0NmV1LVBYSEFIYnRRcTYwakNKMzY?oc=5",
-   "summary": "Anthropic Tokenized bStocks Price (ANTB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798653240,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "33bc26efe2be11a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "2e2023b416ec33ac": {
    "title": "Ukraine Investigates $7.46M in Crypto Donations Sent to Ex-Minister’s Binance Account - Coin Edition",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHBTSDV0MGpzQTRMeGVFRjh0NFhGSm8yb2VJdWw0VUZkWFVOOWYycDc4eG1sb2xYM3JYWnprVnlJZ050dGhJekZ6SmJtVFQ3ZjBsS3dRdmRBR1NuNDRXcUlxTnlDZnVMWUhmZWdLYmtXT3doak5XRFJvcHU1QVVmRXM1ZTBqQmRyNXdTWlRUaTN4V3J0dFFhWnM3RmNoeGw3S1B4dE1zNkFXaGh0?oc=5",
@@ -17930,23 +17633,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "da49cb91e8cca2df": {
-   "title": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ibzYxNWMwd3Z5V2dqUk8wRU4zQ2tlRlJSOTduVVNadFAxMTk3ZTZwNEw1Z25jYlJzbnVjMWhCNVJLN2NMMlpMUWh5Q1FFWE1LNnNsRGhyUG5vUlFqYnVVTDQzY0V1UXJFZEtFSA?oc=5",
-   "summary": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798653180,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798719067,
-   "id": "da49cb91e8cca2df",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "b6add537705e43ef": {
    "title": "Dogecoin price Today at 8:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -30649,7 +30335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "be8f7e0fb2a715f1": {
    "title": "XRP Ledger GL1 Review: Is It Really a Stamp of Approval From Banks? - Howl.Link",
@@ -31761,7 +31447,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "474e1c289c92b884": {
    "title": "XRP Ledger (XRP) Test Topped 10,000 Payments a Second for 180 Seconds - Howl.Link",
@@ -37323,7 +37009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "40340fa06e80ba00": {
    "title": "Pi Network 2026 Progress: AI, Apps and Mainnet Upgrades - CoinGabbar",
@@ -41311,7 +40997,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "754d7331bfdda0d5": {
    "title": "Dogecoin price: 21Shares schedules TDOG closure and liquidation - AD HOC NEWS",
@@ -41671,7 +41357,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 5
   },
   "f3882e9d20dd03dc": {
    "title": "Apps To Trade Crypto - Free Download For Android - App Store - lorena.sp.gov.br",
@@ -48483,6 +48169,25 @@
    "macro": true,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "747a8f61671006c9": {
+   "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+   "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+   "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.",
+   "published": 1798826462,
+   "source": "The Block",
+   "kind": "krypto",
+   "first_seen": 1798826504,
+   "id": "747a8f61671006c9",
+   "score": -0.8,
+   "words": [
+    "crash"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }

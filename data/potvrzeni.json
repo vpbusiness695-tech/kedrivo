@@ -134,8 +134,10 @@
    "direction": "long",
    "since": 1798822898,
    "until": 1798830098,
-   "status": null,
-   "trades": []
+   "status": true,
+   "trades": [],
+   "confirm_ts": 1798826400,
+   "confirm_price": 40.75
   }
  }
 }
