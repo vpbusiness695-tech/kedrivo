@@ -1,22 +1,5 @@
 {
  "articles": {
-  "ca1990b6926199c2": {
-   "title": "Gold holds steady as markets await Fed minutes for rate clues - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-   "summary": "Gold holds steady as markets await Fed minutes for rate clues Reuters",
-   "published": 1798590193,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798590679,
-   "id": "ca1990b6926199c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
   "1292626c7c4ba49d": {
    "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges",
    "link": "https://thedefiant.io/converge/markets/blackrock-s-bitcoin-etf-options-rival-four-crypto-exchanges",
@@ -691,25 +674,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "62daf498ad396a6f": {
-   "title": "Bitmine Ends 76-Week Ethereum Buying Streak, Turns to Buybacks and Staking Income - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLXFiaFItOVNBSHJqemlVTWxMeFZvR3pRWGYwUjRsYnVEQ1VnVzgzTUhqSWpreVVSbC1wdFMyMlp4ZXlISE1iRlFqWFFzLW1WQTNGS2ZzUDRlSmVfY1owWGNQdzJGYlFaUEtmY1JiU1ZhWU5HYmJVbzRJenpodVJ4RkpjdEh3VVh0bmVqUjVNbGowRHVlcmVwLTBVaDA4VU9jT2ZVa1A0RDliNUtFbnhDbnBjblJuR0FsNlpCenZJd1Q3UGVDbFNpM0JLRzl0TndrR3ItNGVSRERDQms?oc=5",
-   "summary": "Bitmine Ends 76-Week Ethereum Buying Streak, Turns to Buybacks and Staking Income TradingView",
-   "published": 1798590120,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798596674,
-   "id": "62daf498ad396a6f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -4336,23 +4300,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ff5f6990fde9bd48": {
-   "title": "21Shares to Close Nine US Crypto ETFs in January: 5 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzMwc0VPRFRaamRsQWhLNmhqMjdmOUtsckJIbzJlMlJkeExoZ0U0bVNXNVpoTmtmQzh2U0JGclJ6QjJaWGNOaDd1X0pVV3AtbFpDRjBBbWVyZDRtdWhkZFF1bXhfV3hGZ2ladVVQbjZVd1p3X1Zna1Z1YnhoUWRJaDNqVlU1V0xVTE1KR3JkN1IwcDRGOEY2emVwRzFtR3N1VjhlUTRvRHIwbDB4MUIzSTdJNmxpTmtHOXdnQ3g3QQ?oc=5",
-   "summary": "21Shares to Close Nine US Crypto ETFs in January: 5 outlets compared NewsCord",
-   "published": 1798590197,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798615882,
-   "id": "ff5f6990fde9bd48",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -29177,7 +29124,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "41af104e93007318": {
    "title": "FOMC minutes: Despite unanimous December decision, a jumbo Fed rate hike was discussed - Scotsman Guide",
@@ -29964,7 +29911,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "8e7c23a8c804efe9": {
    "title": "AVAX: a +4.47% Day and a -1.53% Week Point Different Ways in CMC Data - CoinMarketCap",
@@ -32951,7 +32898,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "597d0e8dda6ed45d": {
    "title": "NVIDIA Tokenized bStocks Price (NVDAB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38251,7 +38198,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "c59978682f6f5ae5": {
    "title": "Bitcoin Down 44% in 2026 Through Dec. 30 as VVV and HYPE Gain - www.tokenpost.com",
@@ -40101,7 +40048,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "1b5bd4532396176f": {
    "title": "‘Crypto’s Elephant in the Room’: Bitcoin Experts Weigh Quantum Threats, 4-Year Cycle and a Potential $150,000 Rally in 2027 - TradingView",
@@ -45846,7 +45793,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8de03eb422ca979b": {
    "title": "MarsCoin Price (MARSCOIN/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -47772,7 +47719,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "19aaa166fc410e1c": {
    "title": "Average US 30-year mortgage rate rises to 7.25%, the highest in six weeks - Boston Herald",
@@ -48142,7 +48089,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2dd0245b4725248c": {
    "title": "Why More Fed Rate Hikes Don't Derail My Bullish 2027 Outlook (SP500) - Seeking Alpha",
@@ -48200,7 +48147,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "6b9a87a472bb2b5c": {
    "title": "Bitcoin’s 30-Day Realized Volatility Hits 4-Year High: Black Almanak",
@@ -49295,7 +49242,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "f2edc3a1526d0284": {
    "title": "US yields surge in 2026 as the Fed/Markets gets it wrong - investingLive",
@@ -50109,7 +50056,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "0713a530804864fe": {
    "title": "Dollar Extends Rally to Reach Highest Level Since March 2025 - Bloomberg",
@@ -51622,7 +51569,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "72788e52739c4be4": {
    "title": "Android Fake VPN Warning: Whose Crypto Wallet Keys Are at Risk? - Koin Bülteni",
@@ -53000,7 +52947,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "46f807de712f08be": {
    "title": "5 Crypto Predictions For 2027 That Have Nothing To Do With Bitcoin Prices - Forbes",
@@ -53131,6 +53078,198 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "ad3ccdad16e56fdd": {
+   "title": "One-Week Ethereum Sample Puts BN254 Pairing Use at 0.17% - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV0VBVDFyODUzdUYxVDdMQ1Q5SU9XLVdvc0R6MC15MVplY2ZGc0pmaVVJd3NGSzVEbG9McXJTNXBHUXlMV05JQVQ0ZFUwWWZGbk4ySndtOTB0UUxIcURQVVgtR0VxZzkxa3lXNG00Y0ZnWE1CemM1MERIdGdJTGlQRTlaQV9EU0RvcS1GSnZhUUpBdmQ1VE1Xc1hR?oc=5",
+   "summary": "One-Week Ethereum Sample Puts BN254 Pairing Use at 0.17% The Defiant",
+   "published": 1798762977,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798763486,
+   "id": "ad3ccdad16e56fdd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "bcfa31bee5e7e4f1": {
+   "title": "Bitcoin Heads for First-Ever Back-to-Back Annual Declines, Down About 44% - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40RWIzOFhsVkNhX0tHRUxFczNrdWFlUTBfQnk3TlY3ZVFLaW0xdURNM3FfLWlkTGx4NUVJUC1VMzhqczlJTEdxZ241VXRyblh4cHV0Rw?oc=5",
+   "summary": "Bitcoin Heads for First-Ever Back-to-Back Annual Declines, Down About 44% bloomingbit",
+   "published": 1798762853,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798763486,
+   "id": "bcfa31bee5e7e4f1",
+   "score": -0.635,
+   "words": [
+    "declines",
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2668a71ff67f865f": {
+   "title": "Pump.fun Figures Show 6.6-Fold Rise in Average Daily Perps Volume - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhQW8xS0NyY0NiMWl2a3ZJb3dBUkc0a3U2M1dweW85YlVtS0JDWGlkWGE0ZF9UUk1neS16RDNGUWRPYnJTRVdMUUhRai1KUkJDeXY5VjBUVQ?oc=5",
+   "summary": "Pump.fun Figures Show 6.6-Fold Rise in Average Daily Perps Volume Cryptonews.net",
+   "published": 1798762768,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798763486,
+   "id": "2668a71ff67f865f",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e919b8d304ffc1cc": {
+   "title": "Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObmFGeVE0Qkw4NmpBNU9ab05KU0syeFpkQUZyWEVZbVJFOGtmUFZtS1NFbWt5NF9fN3F1T29EelBlQlpWeDZKNzQ4bkZROTVCMkdFVXBGUlk5MUpablV5bmtkT3h3X3Y3N3hfbVNBcU9MMzg1STBNdVJoa3IzUXozRzVOU2FZMnFjRzRvdmxtZEViMUdGcWtOUWtaMHhoRTNhQ1hZcUx2SFd5bmFJODJBOUpyMlBDZlVPVnFYaXhNVEpkbVpsdzR5U3Z2UDViYTdZaVZfQVNLb0JkZkZQR2M5T3pXSFZUdnZlUVFJ?oc=5",
+   "summary": "Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026 TradingView",
+   "published": 1798743600,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798763486,
+   "id": "e919b8d304ffc1cc",
+   "score": -0.929,
+   "words": [
+    "crash"
+   ],
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "9a2edbaa99868fbf": {
+   "title": "Tutorial Price Today | Live TUT Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9td191NGQwTy1aNmMtd3dfR1FoN0dudHZ0ZDN1NDVMeFljc1FyYlgwYmt1Q1l1WC1sOHhKTGtEbnRVZjlBeWYzcDlmMFhXdGE2M0VyQ0FTSQ?oc=5",
+   "summary": "Tutorial Price Today | Live TUT Price, Chart & Market Data Binance",
+   "published": 1798753680,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798763486,
+   "id": "9a2edbaa99868fbf",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c4fa6f8801981b07": {
+   "title": "TermMax price today, TMX to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HSnNKZTYxTmNyVkQwZ3lkTUhkWFpBSEQwYm50emhUN2ZSbkczVlpQU01GXzBRODVfMmZwM3hwazZzcnRGTUhsTHNtQm5OQUlKMDBFWFpXc1I?oc=5",
+   "summary": "TermMax price today, TMX to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1798717976,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798763486,
+   "id": "c4fa6f8801981b07",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
+  },
+  "40ca509193869ef7": {
+   "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Pb0JBUXVzdDkwdXVvMEZoUUZPdVE3aG55RGlTbVpjQzg5eHVPTFRfSzFwQ0NwZkxVWWVzbGV5WjRvYlY0YmQyY0t5a0l1ZHEwWUdITlJCaVVJQQ?oc=5",
+   "summary": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes Cryptonews.net",
+   "published": 1798707230,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798763486,
+   "id": "40ca509193869ef7",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ca84c9bcf5369bb5": {
+   "title": "Litecoin price on 31 Dec at 9:15 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sa2RPLTJDZncwNUs4RGZ4TldVQi1EX3JKTlZiVGdFeUlsTzFhVmY3dHpTalI1S3lLRGxyakx3S24tclVMU0lZaGViQWRlM0RWc0tSdEdNLVJodHlNeUFsb1JadlJvcEphQkJYQ1l4YWtoalkwTFE?oc=5",
+   "summary": "Litecoin price on 31 Dec at 9:15 am ET Prediction & Odds - Litecoin OG Prediction Markets",
+   "published": 1798754842,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798763486,
+   "id": "ca84c9bcf5369bb5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "398a7b648c5856da": {
+   "title": "Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUtJeWQ1V1N5bjVOQkgwVTR6UU1VRWU2Z3pMVzNZQms1c3RqekZJdllqMnIyNTF5MWJHUkprbldLTER5Rk5yTzVzQUMxTnUxZjY0MXRIMXdmclFsNVVsVVREb2Vjb1BKZkM2SDcyNGVWSEVodjBUa3JfSGZhQ0c4OHlTUC1WMUUzY1BRQ3VtRVRUMVVFa1NKX096SEoycXh3a0IxM3phODg4dw?oc=5",
+   "summary": "Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential Yahoo Finance",
+   "published": 1798740436,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798763486,
+   "id": "398a7b648c5856da",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f702210ad9b6407": {
+   "title": "Traders expect three Fed rate hikes by June as inflation risks rise By Reuters - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmxkVllNZEdjWkxxTUhCcm9sME4xQXN4U1pkZ1c1OUNodGxkWXhEWGNiWF93Z3FabHdPVXZod2lGWUVDMjhiSkk3em1RSksxLXY0U1V5dk5TMS1qb3owdmYtNWx1Qkx6VEZWS3NXd2s3UWdQNzFweUZJNUVkYnNYWFVabF9CeV8xZnJkczZaT1pMQzBHTUtxNVBpRmRyVnU5cXNNOFU2V1pXOHZMcmExSTYxSFdDajY0MzFj?oc=5",
+   "summary": "Traders expect three Fed rate hikes by June as inflation risks rise By Reuters Investing.com",
+   "published": 1798741655,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798763486,
+   "id": "7f702210ad9b6407",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 5
   }
  }
 }
