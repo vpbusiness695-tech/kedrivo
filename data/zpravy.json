@@ -1,84 +1,5 @@
 {
  "articles": {
-  "83e2605687ae1dff": {
-   "title": "Coinbase Estimates $87.5M Loss From Its Solana Deposit Bug",
-   "link": "https://thedefiant.io/news/hacks/coinbase-estimates-87-5m-loss-from-its-solana-deposit-bug",
-   "summary": "The exchange says it patched the flaw after an attacker withdrew company funds against deposits Coinbase never received. No customer funds were affected, it said.",
-   "published": 1798601831,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798602090,
-   "id": "83e2605687ae1dff",
-   "score": -0.291,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "61a90120103b3784": {
-   "title": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak Ever — Are US Buyers Finally Coming Back? - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLWJKUXJHS004dGVsaWZqTGFlM2t4WndvWTBhUzFMYXpyN25sWm9lTWNNc3B6OUphaXNTYmZBOXl2ckhuNHJENmFNaEZfX202WURwTnBlS2hTR0dvd29fTUIyWEZTbmQxbGcwb2RKVmhYOVh6bm91X2tRZDI4Ry1QeGV5SEd1M2p5dVhxOHRUVm9pYUNaMmQ3b3RMUk9xN3RrZDY3NmpUNERLZXdKY2V2TDdBaDBMTFNzZW5OOUd2dWV4dy1nTnhOcVJtSTV1X2NYSF9SOHhXQlFaUDhNb3FVcjFFVGdCVmRfNWw2dG1vOTFXU3Z4Z0RQMlRn?oc=5",
-   "summary": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak Ever — Are US Buyers Finally Coming Back? Stocktwits",
-   "published": 1798601650,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798602090,
-   "id": "61a90120103b3784",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d079cff3da539f19": {
-   "title": "Coinbase Bitcoin Premium Index Hits 97-day Negative Streak - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11XzRMakF5UzJzR0VSaXpzd3dXUm1PMkY4U09HZERScDFYRnZhY2xvanRVdHBwMTVhNW9LaVQwVmJZSUo2T2dFWTRDTVlZTUNVTU9zSzdfUFY?oc=5",
-   "summary": "Coinbase Bitcoin Premium Index Hits 97-day Negative Streak Cryptonews.net",
-   "published": 1798601630,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798602090,
-   "id": "d079cff3da539f19",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f2054774832a923d": {
-   "title": "Why LLM Crypto Price Predictions Diverge: XRP vs. Ethereum Fact-Check - Phemex",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMFZTcmpOWGFTTWNNeHNIUGpwYVp2SG9PR2xXeTU3c0E5emFQQVlXLUl2bE5vRjhLUXQ1X0ZVaW5tdVNOclJYSXJPZUxRd3ZTRk93cUR3QmFITzlUblJ0Zzk5VkFXOUJtUmgybWU3X0s1WkxjaXp2LXZLM0VwcFQxcVhn?oc=5",
-   "summary": "Why LLM Crypto Price Predictions Diverge: XRP vs. Ethereum Fact-Check Phemex",
-   "published": 1798601543,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798602090,
-   "id": "f2054774832a923d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "77fbcf8091bca3b1": {
    "title": "Samsung Shares Head for Worst Quarter Since 2000",
    "link": "https://thedefiant.io/frontier/markets/samsung-shares-head-for-worst-quarter-since-2000",
@@ -342,27 +263,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "c21255970740a725": {
-   "title": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVXlNX2ZyOU0zSGw2aXJJQWh6M0lMN25nTzJfU21mX0N4ZGJza0dVNG5oYUxDeEFuQ1Z3SFJ2cmF0NTBrclpheWQ3ZjZJTjNMWkY5TnZOTThuZmdMQUdkSEpSVTN6cTlVVmNBZUFFZkVXdlAzTEJ3eXVpYm1xSEZOYmhfVUh2WHEwZzlUS1RMeEM0YVRIRUZkTUZrOE9wQURKODY2YVVrUUhjOWtFSE45QzhuSk9aNlBZcjhER1NwbDFDQ1N5dzR2U3RxbkZiMGVaeTBmWkJmS1FZeWtzNXlNQ1RkY2JFOGwyV3E1WF9xUFdpUQ?oc=5",
-   "summary": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back? TradingView",
-   "published": 1798601520,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798605674,
-   "id": "c21255970740a725",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 3
   },
@@ -52710,6 +52610,85 @@
    "coins": [
     "SOL"
    ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7294ee9ba17be305": {
+   "title": "Is Bitcoin Too Cheap to Ignore at $49,300? - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRjE2a01KUkZnMkw3ajRoaE9LNDhvQ3hhWmF5S2psN0c3dFcyVjdtY3d4QUIzSW94dm5TLVdncGlkYktmdlVENjJaWUNCMmdPVWNGY0Q4YTBaZFVXbldfaFdTVmRVT2hUN210bjR3RDJQak1ZdDRiMWYyM2xOd1VZTGJwbWptQ2JwWWVKTzln?oc=5",
+   "summary": "Is Bitcoin Too Cheap to Ignore at $49,300? The Motley Fool",
+   "published": 1798774380,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798774877,
+   "id": "7294ee9ba17be305",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bd1290c428d5ea69": {
+   "title": "Bitcoin Pares Gains From Year-End Quantum Rally -- 2nd Update - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbU9yMUc5OXVaMXdGZGNaTlNRcVh2RHJpcDJjc3AyTFc4LVVVSHl6WG9fbS1WNUQ1QW43QWQ4dEZ0bDkzSEZqVkNZUUJKR2Z3OUNLLVdZOWlQTE0zYlEwUlZTUXBYZ3JiVGdDLWFJdWhnZDk0b1Yzb043TDk4OThHSHBqR1EzYnhhbllXMFFtcWo4Z2R1N21uM1JNbjdZaVo2TzZrdg?oc=5",
+   "summary": "Bitcoin Pares Gains From Year-End Quantum Rally -- 2nd Update Moomoo",
+   "published": 1798744354,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798774877,
+   "id": "bd1290c428d5ea69",
+   "score": 0.929,
+   "words": [
+    "gains",
+    "rally"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "76280b3cd7b646a5": {
+   "title": "Active loans from Aave V4's Core Hub on @ethereum crossed $320 million, a new all-time high. - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkY2WlN6MVY5SHRwSlZNRVhwNDNIWHQ1bV9LaHFFc3kzRjJ4YXFRdFE4Y0FLVXE3Y3p1ZnBJa290b2pxdnAxMXQ2SmdrU0RQY0FTUFdLdVJBc2hzNVk5YUliZnV2RVgweEt1Q0gwR2tJOVh2Vy1VRUN6dHk1RndlQzBtTkpidlY4RmNHeEc1UXhRTTZKLXBSck01MG5LVGJvZDJaTg?oc=5",
+   "summary": "Active loans from Aave V4's Core Hub on @ethereum crossed $320 million, a new all-time high. Moomoo",
+   "published": 1798704000,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798774877,
+   "id": "76280b3cd7b646a5",
+   "score": 0.905,
+   "words": [
+    "all-time high"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "bfe39243dee00ef6": {
+   "title": "Hong Kong Begins Crypto Tax Reporting Ahead of 2028 Data Exchange - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGUm1PYkxnZVdHdEFyRlNNSktRa1lCTjY1UGxTN2lva2E2T3J0cE44RExkSlh2bE1pcGN3VDZuUnR2cUhDSVYzZVNmRmdJOHNraFFibDdEd2hESG8?oc=5",
+   "summary": "Hong Kong Begins Crypto Tax Reporting Ahead of 2028 Data Exchange TOKENPOST",
+   "published": 1798773960,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798774877,
+   "id": "bfe39243dee00ef6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
