@@ -1,60 +1,5 @@
 {
  "articles": {
-  "6940e062331db1f8": {
-   "title": "New Alpha EVM Implementations Unveiled for Ethereum - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kVHNySEZqVTdwdnBqazNVNTFUdVNacjVDejh1WlhoMC1sMWEzRi1VV2F0UVpnR01JUHpEMTByODFENTVkbGI4S3FaVkpHWWFGalBUQnFsYV9lUQ?oc=5",
-   "summary": "New Alpha EVM Implementations Unveiled for Ethereum Cryptonews.net",
-   "published": 1798664630,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798665073,
-   "id": "6940e062331db1f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c4870d67f6e3f681": {
-   "title": "Dogecoin price on Dec 31, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzlUSEdWRjdOT05zTkZUbllfTG9jYV9mUXhqNmI5THdoUjVtbXBFYmotWC1LQjN0dTBYeVBFVTF4VC1rTGZTU2pmZEJDemdHR3V5bG5mU3loYk9Qb1d5LUJFSXV4eEZUN20xMlcyWi1ISFVFN3BTb1lBQ184Tm1maDQwc1JZUlVwZ21VaXcwdUNJeXREeWkwN1R3elpWdHRSUDZGZXR1dmFOblNMVjV6U3RBaVo?oc=5",
-   "summary": "Dogecoin price on Dec 31, 2026 at 5pm EST Crypto Prediction Market Robinhood",
-   "published": 1798664565,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798665073,
-   "id": "c4870d67f6e3f681",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 27
-  },
-  "6a16e85d90d880af": {
-   "title": "Jensen Huang Makes $126M Stock Donation. What His Nvidia Holdings Are Worth Now. - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdnl5NDByOTk0dzNqTEtfZjFOWV9DejdFQ0RPSlgycnZNNjBBQWVFU0x6Y0M1RFVGX0NvVVI3MG52OUcwa3hobWFUYUdRcmsxTnhOLVEwU0Y4X2JrajcwZEg0NEp4YVVKVkotQnB6aUtXTWN4Y3lka3hubmdGYklzcnJn?oc=5",
-   "summary": "Jensen Huang Makes $126M Stock Donation. What His Nvidia Holdings Are Worth Now. Barron's",
-   "published": 1798664760,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798665073,
-   "id": "6a16e85d90d880af",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "eccafccadd493319": {
    "title": "Securitize Says Assets Are Back Above $5 Billion",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/securitize-says-assets-are-back-above-5-billion",
@@ -73,25 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a8ded086d06e750f": {
-   "title": "XRP price at Dec 31, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS2Q5WS00eUVfbnZRQ1FEeXVnSmpra2g3eG5CZGZLZnU4WVN6dVV5ZzVJOGNZTUJHUWs0UDlQVVg4YU51REVGTVNoNFhhaV9ONi11ZVI0cEJtN0NxMmJBYXFldUtDNXZfZ005M192Mm0tUmk2ZkdLX2ZQNW5wa0JJRjU0VVBaMUowNFhxeVJyMjRsT0o1b2pSZ05Ub3ZpY2lQZzNPM0kyTUdNQzV0NEE?oc=5",
-   "summary": "XRP price at Dec 31, 2026 at 5pm EST Crypto Prediction Market Robinhood",
-   "published": 1798664928,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798665675,
-   "id": "a8ded086d06e750f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 27
   },
   "63f3baf62864fbaa": {
    "title": "Dogecoin fell 61% in 2026, the steepest decline... - Pluang",
@@ -200,26 +126,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "37fb2630bdc7b696": {
-   "title": "New York Stocks Fall for Third Straight Session on Fed Rate-Hike Fears; Nasdaq Loses 0.83% - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MdkxacW5VNGFOeExVdmFpclV0dnVtWHpBU2dDNTQtRzZZVWhpTUNheGtqRFR1LXRrZlpIYzYtLVVrSEdWbTJzR2VnOE9NY1FKbTRIcg?oc=5",
-   "summary": "New York Stocks Fall for Third Straight Session on Fed Rate-Hike Fears; Nasdaq Loses 0.83% bloomingbit",
-   "published": 1798664754,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798665675,
-   "id": "37fb2630bdc7b696",
-   "score": -0.782,
-   "words": [
-    "fall",
-    "loses"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "0cabb0fd730abc86": {
    "title": "21Shares plans to close three more U.S.-listed crypto ETFs as demand remains concentrated in Bitcoin products. - Pluang",
@@ -1939,25 +1845,6 @@
    "score": 0.635,
    "words": [
     "adopts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7f9dcff6785dbff0": {
-   "title": "Big Tech and Crypto Tie Up Abroad as Korean Platforms Hit Regulatory Wall - Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTzRmcy1pOHdkTW1aSnpuUHFnSkd0Z2FQNlBtMks5bDNXemlQNzkydEppOXVEWVlwdk96RUpoSURhLXVzWVFKeGxUUnY4UmxJRWZ1aEowbzV0eDdnaXVOa0wySE9iOExfb1Y3aFNGLTBVZE9MUkxZVlYyZ1lIeFFJLUtLZ3VGWC1SVm5ZU2I4Vzkwcy1zbnNhbnMtU1ViUnVW?oc=5",
-   "summary": "Big Tech and Crypto Tie Up Abroad as Korean Platforms Hit Regulatory Wall Seoul Economic Daily",
-   "published": 1798664714,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798672273,
-   "id": "7f9dcff6785dbff0",
-   "score": 0.221,
-   "words": [
-    "up"
    ],
    "coins": [],
    "macro": false,
@@ -4047,29 +3934,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 28
-  },
-  "4b11370fa7927571": {
-   "title": "Top Weekly Crypto News: XRP Ledger Passes Quantum Security Test, Bitcoin Hits New Record in Daily Transactions, Zcash (ZEC) Price Rallies 39% in One Week - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQlpNNThQaGJEUU9mSzhRZkFnVWlTLWQ1NnhUbFhtQW1vcmVhRXFjQVAwWkpOZzhvWHhrY0gwNVZBSHBxTFkyOVJEb1k2aXNfZ0NRVGlyZ3MtOW5Zam01Wm1XdTBfcDFjQ0tBSWpPQjFoMkN4Z24yVGNIb18yZnBvbWdYaFVXcTRrdEVYZHhqRVFsUzZSU2N5UUxSbGdPVnVGM2pNOUhURko1b3F4M3cwdnprWlRGVW5fMjlnMzVXOXRLbnBXeUtEODRPR0hPREIzRmpWVTRWYjRQZFZxNzNLVFdNdXoyTXVSaVpOc1lPdG1uY1hjcC1UaVZWTHM5WWVoRXdkd0JKZHhRaFFkY1hTd1Qwbmk4UndReENNZGV6cEN3SkROOWpQckJXellWdw?oc=5",
-   "summary": "Top Weekly Crypto News: XRP Ledger Passes Quantum Security Test, Bitcoin Hits New Record in Daily Transactions, Zcash (ZEC) Price Rallies 39% in One Week TradingView",
-   "published": 1798664700,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798683085,
-   "id": "4b11370fa7927571",
-   "score": 0.905,
-   "words": [
-    "rallies",
-    "record"
-   ],
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "75d93912ceaaae6b": {
    "title": "3 Cryptocurrencies That Could Double Without Returning to Their 2025 Highs - The Globe and Mail",
@@ -8731,28 +8595,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "861c4229a62d9b43": {
-   "title": "Crypto Market Cap Falls 2.26% to $1.79 Trillion as Bitcoin Rises - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iM0k2TmZ6YzJPWE1EYTQ1bHpQVGI1b0dmbWVVMm9UbkJsRWpDQzlQWUxvdzRMbldtbUlQYjJwWThObFE4RHh2ZklPT1NKaElRZ3pFcGp2RFRHQQ?oc=5",
-   "summary": "Crypto Market Cap Falls 2.26% to $1.79 Trillion as Bitcoin Rises TOKENPOST",
-   "published": 1798664839,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798706482,
-   "id": "861c4229a62d9b43",
-   "score": -0.075,
-   "words": [
-    "falls",
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -29654,7 +29496,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d9405215caea232e": {
    "title": "AI Labs Enlist Outside Auditors Under White House Pact",
@@ -29783,7 +29625,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a117e2fe9ae97c6f": {
    "title": "Binance Asia Full License Bhutan: New User Terms Take Effect Jan. 1 - CoinGabbar",
@@ -38125,7 +37967,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "23f2d5dedbf96b4c": {
    "title": "Jensen Huang gives away $126M in Nvidia stock, with $42M going to a donor-advised fund - Crypto Briefing",
@@ -38640,7 +38482,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "ed57374021631a82": {
    "title": "AI Is Forcing Crypto to Rewrite Its Rules｜Bankless - finance.biggo.com",
@@ -46158,7 +46000,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "f6b9f7eea9f4f69d": {
    "title": "Ethereum price on 1 Jan at 11:50 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -46289,7 +46131,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "22583b78cec189b8": {
    "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year - AOL.co.uk",
@@ -46720,6 +46562,59 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "94580f2488497fc7": {
+   "title": "Convert 0.001 LTC (Litecoin) to JPY (Japanese Yen) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DSUpIaGcwNUVsSzdiX3ZUWGVqLXFhRnA2bDV4bkFFMEUzX1paQ2tqU3BqN19BeWxGWWp6RG82SXNYNC0wV1ZKUnJSOURwWWNHemFfZWZrSVJKdTBDQUtj?oc=5",
+   "summary": "Convert 0.001 LTC (Litecoin) to JPY (Japanese Yen) Bybit",
+   "published": 1798761600,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798837865,
+   "id": "94580f2488497fc7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "3a163695943b8bb8": {
+   "title": "China targets crypto transfers under new gambling rules - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxSE9SeExxQTU0RzRrWlM2R1VwMnZSRFBmNmJWdmVLWXRmM0hjc2k0aU9HeHBsb2c2Y0RHbWZFMl9vbU9SQklCN2JkdWVFRm5FT2JIRmNMR1RSZTZRdWNKdXplZk9LMzY0X2t4b056Z3oxbGdYOUlXOWN0VQ?oc=5",
+   "summary": "China targets crypto transfers under new gambling rules Crypto News",
+   "published": 1798836057,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798837865,
+   "id": "3a163695943b8bb8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "bd41956b809f6b00": {
+   "title": "Brazil’s crypto transfer rule holds certain transfers over $10,000 for 24 hours - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01RVVNYmY1TXB2X0RuWGlOMWp6T1lVdXB6eDc0dXRKOHRlbHlCaTJuc05SU3k3eVFlQUVaeWxzNTlCOFRuNnlZZ0NRejNRU3hkdnVEeXBMTUlkWklGX2tKMnJaYklqeWZDeDhWMGlyNFRKTFNf?oc=5",
+   "summary": "Brazil’s crypto transfer rule holds certain transfers over $10,000 for 24 hours The Cryptonomist",
+   "published": 1798837616,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798837865,
+   "id": "bd41956b809f6b00",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

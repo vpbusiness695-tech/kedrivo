@@ -96,12 +96,10 @@
   "ADA-short": {
    "coin": "ADA",
    "direction": "short",
-   "since": 1798795882,
-   "until": 1798803082,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798837865,
+   "until": 1798845065,
+   "status": null,
+   "trades": []
   },
   "LTC-short": {
    "coin": "LTC",
