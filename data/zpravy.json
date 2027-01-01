@@ -1,25 +1,5 @@
 {
  "articles": {
-  "0e8cc18ff13505fa": {
-   "title": "Ethereum Revises Post-Quantum Roadmap as BNB Chain Plans Emergency Security Tests - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaGkyLS1CZTRPMVd6N2lWTUNYV21wanFBOWwteVVmd0x5eGF6U0NQR2RlbjNuM3ZBSEtEc2ZuNk1QR29IRENNWWZRMGlFenJYYXZPTGdpVHVGQVZpV0lUUm1jNHlLQVBXTUdTLTVpZ2NNelVqRzlIcXVZRGZlQ21UMi1xWkJWeV82Y0ZDVmVOQlR4MXd5OEVVeTlFRXR2STdocU9iRXlB?oc=5",
-   "summary": "Ethereum Revises Post-Quantum Roadmap as BNB Chain Plans Emergency Security Tests CoinGape",
-   "published": 1798644083,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798644694,
-   "id": "0e8cc18ff13505fa",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "3d225b8a238ffb53": {
    "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
@@ -56,68 +36,6 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
-  },
-  "18a3c524dcdd7a9a": {
-   "title": "Ethereum rises 6 spots on the Roundtable 100 - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS25pQ1FDYWVLaTRLQ1ViTHk1RnBaRk52dFltRVpfTlNLeC1xdHBaYUNxWUhvWDdaS2t5UTM0djZQMnJSRndKRm5URm9jLUF1RE9td25yU0tJeldLVjRnaXEwazhfZ2RoYThZYWI0QkpodHQ5R1MtVF8yWXB0VFFOZEI2NFRTeHpwbHZKaUp3?oc=5",
-   "summary": "Ethereum rises 6 spots on the Roundtable 100 TheStreet",
-   "published": 1798644187,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798645274,
-   "id": "18a3c524dcdd7a9a",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "90022f352026f11d": {
-   "title": "New York Adopts Final Stablecoin Rules Effective Jan. 18, 2027 - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uRU43Q2ZnOV9saTkwcFlmTEstSUtoWXZiMVRINjNpRnJqNkhZVDVRQWJ1Y3ZPVmRMRGl3Z3Bub29YS2RWZzEyQmRBNjllWFNIRVRVcnR5U0QwaG8?oc=5",
-   "summary": "New York Adopts Final Stablecoin Rules Effective Jan. 18, 2027 TOKENPOST",
-   "published": 1798644406,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798645274,
-   "id": "90022f352026f11d",
-   "score": 0.635,
-   "words": [
-    "adopts"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "eaa94e85fb2a621a": {
-   "title": "Bitcoin nears $49,000, Ether approaches $1,600; analysts flag volatility amid ETF outflows - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVF9CTGdlZzE2ZGs4bGVuTlNBWDFqWWF3ZV9tOUYxdHVJUmFzRzV5NklLeFgwZElMOEE1NFM3X09RQ3ZvTFJCd3d1eVpLYmptME9EamNBZjJEOEJWRlpyYkpUWHA4TWhkM0R1NGd6MEFnbFNDNUc3aTFkTE5wNERMT2p0YUxiR0dIRDg3eFp2aFpmTnJfdDRJYU1fM2tYelJ0MHJKWHotZnN1ZmJVTkxtblR3bm5kRktfN1pkOUdPdmplVHdzbFd4VFU5Qk9RaC05bk5UQmlDelZYNzNKR1ozX2pEOE1JS2dudXJ0TDFfZjhJUTZYbnRXb3E3WUR2TWc5bXB30gGIAkFVX3lxTE1XSnVkeG91T0w5aVRBdi0xdGZJcEdXUDhhTUdSR25ySkJ1LVJZb1kyR2ZjaXVsLUFqRjIza2JXZmVKZ1BibFNrU3Q3dWU5R0pYOWh1aWdyOTNaOTBNNWk4RzdQUmFxdF9nOVl3YUt2dmVoUWNrb2xEeG5CbU5TdE5LTEVLQWRjNURpMDl4YWtkS2d4V0tqSGNGczBfOFpseUdYcDEyYUFrWlZ4MTNTOUM0aUNFWC1zcnpvSFJDV1J0SU9QRG1EbUxmd1pCcXljTTNIcVR5dXNUbDZwMEFnOUpveEVoTXBEcWRqV2lBRHlERkszMUZyZXBxYUItYzhWdWk4Y2JOdGE3MA?oc=5",
-   "summary": "Bitcoin nears $49,000, Ether approaches $1,600; analysts flag volatility amid ETF outflows The Economic Times",
-   "published": 1798644498,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798645870,
-   "id": "eaa94e85fb2a621a",
-   "score": -0.716,
-   "words": [
-    "outflows"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
    "cluster_size": 1
   },
   "69448b50c36e2ccb": {
@@ -583,25 +501,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "2f3c9f9b2df8a3c7": {
-   "title": "1 MONERO to XRP - XMR to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxR0VBeWw0NnB2Mzc2MWpMZUc4R3ZqRXdabElaN25IMl9fc2ktckI2VlFUR0VZbTNDQ2xJU2tYcnozajlNcUxjQ1RlejU5UkdRbzJ4Y0ZLS1JfWnFVUnloQ3dJZw?oc=5",
-   "summary": "1 MONERO to XRP - XMR to Ripple Live Exchange Rate Bleap",
-   "published": 1798644316,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798647687,
-   "id": "2f3c9f9b2df8a3c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "9e92126099e0cfc4": {
    "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027 - The Motley Fool",
@@ -1278,23 +1177,6 @@
    "kind": "regulace",
    "first_seen": 1798649478,
    "id": "04ee5f69c886478e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "44dd5945ad971e54": {
-   "title": "Three government ministries will jointly oversee the cryptocurrency market. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcEZiVFlaSUpzM0NNME1EMWxpLWVmSVR1Z1pwSFJZdXFzYlV0dGpsaUlvcG9LZUlMN3dzRnJ6SDAzam51RHAzc1VuWGJlUElaVFhBQUh1RGVadkNPbDNnaXFvV2tsbUdPQy1vZDM4aU5rYlpYQXA0OVdVRG4zOThUek53?oc=5",
-   "summary": "Three government ministries will jointly oversee the cryptocurrency market. Vietnam.vn",
-   "published": 1798644392,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798649478,
-   "id": "44dd5945ad971e54",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -2000,25 +1882,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "2e8c960f63138262": {
-   "title": "Dogecoin price on 30 Dec at 10:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kTy13VmZUdGt4ajU0SFY4Z0dDNnFId2Q2b29HWHBLZXppN2pqS3l2NThWa3IyZXNlZ0xFclpEYzkwTEU5Z2ZOcUxHRFJ5V01JVEo0Z0dacEJrUXRnX3hPZWJ0aGMyMHktbG0zZEg1Q055X3FqTTZZ?oc=5",
-   "summary": "Dogecoin price on 30 Dec at 10:30 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798644600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798651894,
-   "id": "2e8c960f63138262",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 45
   },
   "ddb4741eff68942c": {
    "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout - The Block",
@@ -28794,7 +28657,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e5150d7252ee0e1b": {
    "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick. - The Globe and Mail",
@@ -30484,7 +30347,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "68ef784943329159": {
    "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick. - Eastern Progress",
@@ -40176,7 +40039,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9f583ffc82ebab73": {
    "title": "Chainlink price on 31 Dec at 12:15 pm ET Prediction & Odds - Chainlink - OG Prediction Markets",
@@ -45421,7 +45284,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "b4ff69536063e18f": {
    "title": "Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case - The Globe and Mail",
@@ -46042,7 +45905,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "7387284d4ae3f6df": {
    "title": "Nvidia Ends 2026 With Its First Annual Stock Decline Since 2022 - Cointribune",
@@ -47797,7 +47660,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0f36f1904f14e41b": {
    "title": "Prediction market mania: Where do they go from here?",
@@ -48353,6 +48216,182 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "b2f57ca053371f8e": {
+   "title": "Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office",
+   "link": "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/",
+   "summary": "The CFTC says a bet on Nicolás Maduro leaving office can involve assassination even when the question never mentions violence. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798817401,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798817486,
+   "id": "b2f57ca053371f8e",
+   "score": -0.762,
+   "words": [
+    "ban"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "89fce1780683a664": {
+   "title": "Tokenization Market Diverges as XRP Ledger Grows 28.3% While Polygon Shrinks 37.7% - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZk1YRDdxLTRBbkU1WEx6Yzd0eU5NejNUWS1RY2VxQlJ4bXMwVE9IblM0eTJfeDU1OWNua3VWeEd3OXlWcE9JMzRHUmZ4Q0hORmxhV1doVE9KS0t1V1Nfb19YaWt1U3BuUDh4M21YUThGSW1kTzRmd0pqWE8wakktNkM2a2xaaG8y?oc=5",
+   "summary": "Tokenization Market Diverges as XRP Ledger Grows 28.3% While Polygon Shrinks 37.7% Kriptofoni",
+   "published": 1798816680,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798817486,
+   "id": "89fce1780683a664",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e7285642c9e59ed4": {
+   "title": "Cardano price breaks out of downtrend, is $0.15 next? - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Fc0pfdWhCd0ltajJWWF9zOTgya2NHY1FLbDA2dlp1dVhsVDNWTklkcjZJYkgwVUVmeXhaU3R6clQ1RXAybmRnYjNBdUl4N0NEWEdoVHdMZFNqNEJ3ekFBUHE1czRYUDFRUFFzTjhUUnVJdHo2YmpMdW4tbw?oc=5",
+   "summary": "Cardano price breaks out of downtrend, is $0.15 next? Crypto News",
+   "published": 1798816474,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798817486,
+   "id": "e7285642c9e59ed4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce79594225ab8750": {
+   "title": "Best Altcoins to Watch in January 2027: Rules and Unlocks - Crypto.com",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mT1VhcjdSZC0ycGF2QmRaa1ZsZi1fMUU1VEM4b0lQbzVCZWI4akdyd3BGcmF1YkM4QmZ6cUxubmRibUNEOG9WcldJei1nblZSdWI1X1NhLW10NjQ5Z3hXOFlqZlRkWW4zOWMtNUd4cEU?oc=5",
+   "summary": "Best Altcoins to Watch in January 2027: Rules and Unlocks Crypto.com",
+   "published": 1798781945,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798817486,
+   "id": "ce79594225ab8750",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "7770d59dee595898": {
+   "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
+   "summary": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest Yahoo Finance",
+   "published": 1798814234,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798817486,
+   "id": "7770d59dee595898",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "45956942a9f1ec56": {
+   "title": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1g4UURKSktjLXMyZmVaaEtncW5SMnJvZEdMYnlhbmUtdDQ0amxJS1Q0eG1MSGl1RG0tWG9KeFRxNHRKZWZjaEVzWjdyX1ZOTnJRcGdUVVFSWGRfOUgzeWprdEtNZ2NLaDhkMFoya1M1XzQyUnVSM1FxTzgzajJkYU01VGphZ25Pd05FVTlTb2hUVlRkMTlGYjJuT3lyMm1tVUVaWTdXcWRLVXZVT090LUJySXRyOGNMOFE?oc=5",
+   "summary": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue The Motley Fool",
+   "published": 1798815602,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798817486,
+   "id": "45956942a9f1ec56",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "543efde4a85b47ae": {
+   "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVjNQcG5PXzJMdXJ3dVBBNWktTjMtQjRhYlQzZE1iNU9kOTVXc0lBNkdmbldlLXFmbk8zZzRGQi1yRzNqb2oybmpHYVp3N0QxUW1EN01qX0RxeWUzNU05LTNCbk0tVGM3dDJJRVl5U3ltT2l5S0ZDa2lmWE9RRDNiUUZ2Yi1xXzluOXNvQmFFaGZ3WXVxNVZ4MVlENHp6b0pNS19lMTRBZWFNTWJnR1RCMXRLdw?oc=5",
+   "summary": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft Nasdaq",
+   "published": 1798807860,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798817486,
+   "id": "543efde4a85b47ae",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "1142dfbfda00a074": {
+   "title": "Nvidia sale by Cleo Fields tops reported stock transactions - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVnhfMU5kbmc0TGk1QUVzdkR3ZzRvamszQWlaWTdrUjBQTWh2bW5GcENrelhIVGdpRUNrY3IwcHNwNlZSZDNQSGtPaGhkUGhRMTVOZUxGdFJ1Qng3SjRnSThaTXVzQjFhS0x1TGhjTWtSNDhlWnZVYjhVeXRxYmxkM25uWkE1eVhFNWRBV0JvZGl4N0FaTVNmMW4yZVBTYWdMV2Z2Nll6ZjdPbkF0LU9LYndIbUpVRjg?oc=5",
+   "summary": "Nvidia sale by Cleo Fields tops reported stock transactions Investing.com",
+   "published": 1798816316,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798817486,
+   "id": "1142dfbfda00a074",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03bcce36daeb027d": {
+   "title": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSjNYSnhPQmQwSl80Sk1DZVl5YmhQdFZJTGtUWUpFTHFEN29aSEtZbm9LdVpLU2RqamJpUDJXcUw5TEkyNXJTcVV5NnhsNGtmSGtXSVR6SjVoWWRLNkJFVWFqcURONWdsSVB6WU51VEtHWTVXcHpkdk1Oa0FZOUZjSGVsd181bHl0amdhTHZjLVNsdl85M1ZmMVlfX3llQ2tzdXozeVFDLUVldno2RTNUNURzRG9NUFRPbjVmUVpqX1JxV18yeXJKVnphQ0F2dkxXZlBQZ2t4bDN4c0dNejBKV0xzUDN2bUZDT0EtVG1xdVUtN2JxNHZrQzRJNU1vbDFNV21JUG9Qcnkxa0JkVW93?oc=5",
+   "summary": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman TIKR.com",
+   "published": 1798816600,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798817486,
+   "id": "03bcce36daeb027d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dbc7d184a142f56b": {
+   "title": "AI Compute Demand Outpaces Supply “by About 50% Annually.” That’s Great News for Nvidia - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQW1rQXcxVk5BNm5DdlRjT0FIVTNkemUtVk9DX0YzZjVsMGFYYkVDcldBaDlaTEMxN1FmaGFvcjYyMTMyOWs3V1gyMThjQ2ZYdml0TDNwREdRS2h5SEhUM0xsYjB4TU5BYi1ZSy1SbnREN3I0bDBfUWxXOGc0ZVk3Q1U0VGJ2OE1GZFE4RGZ1Z3RqWXZQYTkzamFCQTllRzZyVVpMcFVSTkNoMTcwdlNabUFPNkhET1QyOWluRHlLTk81R0tSamJ6bmJ1M25OVEM0dVdUUC1zN0k2VFprM2xtcWNmcw?oc=5",
+   "summary": "AI Compute Demand Outpaces Supply “by About 50% Annually.” That’s Great News for Nvidia TIKR.com",
+   "published": 1798814434,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798817486,
+   "id": "dbc7d184a142f56b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
