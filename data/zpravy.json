@@ -1,67 +1,5 @@
 {
  "articles": {
-  "adb948ef3635841a": {
-   "title": "Solana DEX Volume Falls 76% From January Pace",
-   "link": "https://thedefiant.io/news/defi/solana-dex-volume-falls-76-from-january-pace",
-   "summary": "Solana’s share of DEX spot volume tracked by DefiLlama fell from 41% to 17%, as trading on the network dropped much faster than on other chains combined.",
-   "published": 1798620660,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798620673,
-   "id": "adb948ef3635841a",
-   "score": -0.38,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d6b4c82f17bada87": {
-   "title": "Vietnam’s First Licensed Crypto Exchange to Open Jan. 5",
-   "link": "https://thedefiant.io/converge/tradfi-and-fintech/vietnam-s-first-licensed-crypto-exchange-to-open-jan-5",
-   "summary": "The Dec. 24 license starts a six-month clock under Resolution 05’s penalty provision for domestic investors who trade outside licensed platforms.",
-   "published": 1798620377,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798620673,
-   "id": "d6b4c82f17bada87",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "365c57b9652513f0": {
-   "title": "Solana Heads for Worst Quarter on Binance Since FTX Collapse",
-   "link": "https://thedefiant.io/news/markets/solana-heads-for-worst-quarter-on-binance-since-ftx-collapse",
-   "summary": "SOL fell more than bitcoin or ether on Coinbase this quarter through Dec. 29. On Binance, it has already logged a record nine losing months in 2026.",
-   "published": 1798620309,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798620673,
-   "id": "365c57b9652513f0",
-   "score": -0.74,
-   "words": [
-    "collapse",
-    "record"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 2
-  },
   "6c6fe3f7267af893": {
    "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
    "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
@@ -141,27 +79,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "eb57efd010e5afe2": {
-   "title": "US FOMC Minutes Today: Bitcoin Faces Final Fed Test of 2026 as Rate Hike Bets Intensify - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMDdwQXlSQTNzY3NtMTRodmV5a0pObFQwTDB4bllsRWgzeHp5dHNsU29ZNW5YUEdDRUUtT1EtSzBZM3dzNktvOEdOeHlIeG04YWhkNVRZT2pFcDZKUVRUQlg1NnVBTXFKQ2czY1pHZHNyZTRMRzF4ZWtzOVVjLXZYLW5GNGZobXpMeHFxdTRxcEt2QTZfY3hmbnppemRXLU43QXVTTWl4Y1hTRjk1Y3p3R3psYlNxeGF4a2t4WFozdmJPd9IBxwFBVV95cUxPS0FtcUJJQ3pNTnRCZ2V4Wjd5YVhnUFQ0SHZEbVlCZV9FZ3lVYXFQQlJlNVNtU0VMcjBhSk1ISnlRXzlaTEJTQlVkMWtoalYyTFdUQVd4eTFyQ2p3WVdkZThFS3RwV2pJQmU4WndYRnZSaENxMWFLcVZFV0JfRzFpaUlSUHRmX0hXYVJqZGp1cUFnM01EbHFEUzVTXy1fMHM5d3l1bjNISUZQTTR3TnF4NUM2ZVdhM090anA2WmtnQ3NpUUFYTVYw?oc=5",
-   "summary": "US FOMC Minutes Today: Bitcoin Faces Final Fed Test of 2026 as Rate Hike Bets Intensify Coinpedia",
-   "published": 1798620413,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798621672,
-   "id": "eb57efd010e5afe2",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "c1ae2c48b8f00959": {
    "title": "Strategy CEO Regrets Not Holding More Cash as Unrealized Bitcoin Losses Hit $23.6B - Cryptonews.net",
@@ -260,40 +177,6 @@
     "ETH",
     "SOL"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d6de1334475cb545": {
-   "title": "EU Requires Crypto Exchanges to Collect Users’ Tax Residency Data, Withdrawals Could Be Curbed for Non-Filers - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NOG96OGpfeVhkTFZxeExIMnB0dmQyb0F4N21PYXZDNURPM0ZYX0dCUGJVb1VQRm50ckpzOUZ6OGZvTDVjZHBJd3p1WnlOUEh5Ry1ZbQ?oc=5",
-   "summary": "EU Requires Crypto Exchanges to Collect Users’ Tax Residency Data, Withdrawals Could Be Curbed for Non-Filers bloomingbit",
-   "published": 1798620364,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798621672,
-   "id": "d6de1334475cb545",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f216dcdae383b11f": {
-   "title": "How Three Vienna-Based Crypto Exchanges Compare For European Investors In 2026 - The Friday Times",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVE5aTWVkTkVGM0dTMlI2T2V3SU0tYkZSQnFmZ0hTdGZkVFJrTHVpTlFnNTFZYTZhaFFkdHhKaXRFTGoyQUV2M2N5R2ZyVFh5Q1RzclhpeVJpckYzRi1LRWNlbWs0TTRiYW5qdERTTWlxTEVBdkJEZDF5dm1hSE41X2RmaGQzLWpjelN1b1k1ZDRfRVVlWXhOa0E4c0ZpUTc1TURhTGNFempBYXF3LThj?oc=5",
-   "summary": "How Three Vienna-Based Crypto Exchanges Compare For European Investors In 2026 The Friday Times",
-   "published": 1798620592,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798621672,
-   "id": "f216dcdae383b11f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -32889,7 +32772,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7fd97731c446dc13": {
    "title": "CLARITY Act Stalls After Senate Vote on US Crypto Oversight - www.tokenpost.com",
@@ -44254,7 +44137,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "72788e52739c4be4": {
    "title": "Android Fake VPN Warning: Whose Crypto Wallet Keys Are at Risk? - Koin Bülteni",
@@ -46434,7 +46317,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "d9f385b79a31c15d": {
    "title": "Ripple's 1 Billion XRP Escrow Unlock Opened and Nobody Claimed It - Howl.Link",
@@ -48101,7 +47984,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2f9d63ee8cea24c0": {
    "title": "Litecoin price Today at 11:15 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -48892,7 +48775,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "89012d7fb4254ec3": {
    "title": "Dogecoin price on Dec 31, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
@@ -50076,7 +49959,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "fdf80a17695e3e42": {
    "title": "Chainlink (LINK) Price Prediction: $7.43 price tests support as Binance futures skew turns constructive - Blockchain News",
@@ -50192,7 +50075,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "b57e740fe8222c7a": {
    "title": "Crypto price predictions 2027: Dogecoin, Venice Token (VVV), Near Protocol - Cryptonews.net",
@@ -50414,7 +50297,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "c1934108a990abb3": {
    "title": "RLUSD’s issuer has 180 days to certify anti-mon... - Pluang",
@@ -50963,7 +50846,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "66d595b977d87ba7": {
    "title": "How Much XRP Will Exist in 2030, 2040 and 2050? - Coinpaper",
@@ -51017,6 +50900,99 @@
     "bullish",
     "plunge"
    ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "de590258a632d5e3": {
+   "title": "ETH price range on Jan 1, 2027 at 4am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUEI3RTV0ZEVyX3VmM2duMUpiM1ZMMzJKMUtIcW5iMllMaXJuTlFrNkRTblNjbkktUjVENTVFRE85dDVlMGwxWkYtV21UZVpkaktEZW93cDZydUFqUTU4NXZNZ2s0MFhiaGxKMWh5UjY5OE84MktlN2gyN2psNmJqeGtSendiWGxTNGNEYkRNaGxfRHNQejRqQTEzWW11S2huSkVsakZtNWo0Tm1zOGFLZjY5LTY?oc=5",
+   "summary": "ETH price range on Jan 1, 2027 at 4am EST Crypto Prediction Market Robinhood",
+   "published": 1798790626,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798793467,
+   "id": "de590258a632d5e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a7dea834254a4de5": {
+   "title": "Claude AI Solana Price Prediction: $190 Peak in 2028 - Cryptonews",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtV1pMMXdrNmRPcDJ5TmktY0FPU090QTZ5VXA0LXJDZHlyZ2pEcmhWRUFTRS1BSHFGR1pjaXBpQXNLWVd1SkZFWGlkSk9XbUJzRGZpUF9hdHNXbGxYLVVRNVpRWUJpalY3V1lxSTVFcEJQZFRybjFlQWgyZw?oc=5",
+   "summary": "Claude AI Solana Price Prediction: $190 Peak in 2028 Cryptonews",
+   "published": 1798793032,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798793467,
+   "id": "a7dea834254a4de5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c277dbe6a382a7e6": {
+   "title": "Solana price on 31 Dec at 12:15 pm ET Prediction & Odds - Solana - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xWHAwX3IwaHBvTHJZSWNMRXBUYzY0eDFsbk01Wkx1TkdFVWQtQm5LUUljbUxvT2tkdkU4eE9Dc0huejZTNzRJVmcxNUJDY2VOSUJXelNLSGJXUktHcVRzeG9MM0xEVjZVejBwcHFhQnppQjNn?oc=5",
+   "summary": "Solana price on 31 Dec at 12:15 pm ET Prediction & Odds - Solana OG Prediction Markets",
+   "published": 1798737300,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798793467,
+   "id": "c277dbe6a382a7e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "d33ea7fd922c8201": {
+   "title": "Opal Chain Roadmap 2027: Solana Migration and Exchange Listings - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01akt3VWhacnpsQjZaaHZ5NzBJX1lHQ25Cb2NzS3pfNWFtcVRBa1hKQmVGeEFMYkZQSjRzM0szZGlrbEVPMjZGLWdwQWFVclZVb2JwemtoR0ZBa0RyVjN1aEZzRQ?oc=5",
+   "summary": "Opal Chain Roadmap 2027: Solana Migration and Exchange Listings CoinGabbar",
+   "published": 1798792980,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798793467,
+   "id": "d33ea7fd922c8201",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a940fdf4d6406a54": {
+   "title": "How one trader tried to ride out the Nvidia storm - The Business Times",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnQ1MzFsNEFSZy1iQXMtV3VtMnltY3RkRk9KMEdZd240SG1EOEVLcjBEcDJIdkNvdW9XakFaYUdjdTBHNWVuTGxuR1djUlNNQ0JqdUI3NDRXTW9DMUFUMWk5UDEtYUd2Q2JvbnNpVHJZZXBFb3ZIR3ZEVmN3QzEzMzZTOHFtQUVLWExQclB2cTQ2WmtqaUxiaw?oc=5",
+   "summary": "How one trader tried to ride out the Nvidia storm The Business Times",
+   "published": 1798792860,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798793467,
+   "id": "a940fdf4d6406a54",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": false,
    "crypto": false,
