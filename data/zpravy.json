@@ -1,22 +1,5 @@
 {
  "articles": {
-  "9319b1e9b2b3ed07": {
-   "title": "Fed Minutes Today: How Many More Hikes in 2027? - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85bmc5WWFndlZVeVhCWGZDNUl2Tmc3RWtSVXlwR1BUNllXVXpnMjEyTzFhUEcyYTFvUGtGbWN3MGw0OFczOUtSRFVPRFc3SmFTWFJyelRjVnUxUE9YMlJpTDdFbEFHZm1uU2RwcWpUT0E?oc=5",
-   "summary": "Fed Minutes Today: How Many More Hikes in 2027? FinanceFeeds",
-   "published": 1798613653,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798614100,
-   "id": "9319b1e9b2b3ed07",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "cb81d9389f253686": {
    "title": "Metaplanet Cuts Stated Capital to ¥1 After Shareholder Vote",
    "link": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-cuts-stated-capital-to-1-after-shareholder-vote",
@@ -68,25 +51,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "03ba283ec6fda378": {
-   "title": "Japanese Yen gains ground as intervention risks grow, traders await Fed Minutes - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZlRqVHZhM1c4OWROaHkxSDVWOHcyQUNabGdKSWxtU0RGbzNpMy1DQzZiOXhtanpacWtJN3NlclJRTF85SE9JNUlLVHZfMko3M1JlNzdLa3k1TGNiNFAzZXZuaU9JRk9paFVVdlN1MFRic0lJdUpqWVFYZHc4QnFuWnhXTWc4c05RZVdSbi1nSG9vQklXRVBvM3dWUXpkdUw4OV9VV2kyZXp0dHlVZUc5eHZFcV9CVTZycDY5VkJR?oc=5",
-   "summary": "Japanese Yen gains ground as intervention risks grow, traders await Fed Minutes FXStreet",
-   "published": 1798613757,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798614586,
-   "id": "03ba283ec6fda378",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -750,25 +714,6 @@
    "big": false,
    "cluster_size": 28
   },
-  "4007fa98b32b3718": {
-   "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QMXNIVHVkQVg5UGQwUVgtZHpEbEw3QW1Wdl8yQnJrZ1RYMDRuWWtpdllEYUFXOXFvclJ2RkMyTEE1SUhfLWVMd040NDk1Z1lhczh2aWZ0S2lXbXpYSGUxWW1QSm5FX0RSWVFxZkltRnlsekVMRmc?oc=5",
-   "summary": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798613703,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798618281,
-   "id": "4007fa98b32b3718",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 36
-  },
   "9a6ae3456fdb7033": {
    "title": "Treasury yields edge higher as traders await Fed minutes for January rate clues - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRW83NzNTaFdDNm4xakhBS010ai1ISWhILVhmY1piYW1oeGttOTlYSGMxd05HWnJlblU1bm9yTDRQZnhEblFFaUJEcWhWRFlERXBtejJLNm43Y3MzaEhRXzhIUHdGVnU4QUJuZ0VlMXVHZDR4VG9iUjFNZWlXLUQtQkIyNG4yaXBFVXp5alNBdjlqT1B6dTlnYWJ0UndpWEN5MkNNWm1hQ1BZdw?oc=5",
@@ -1013,25 +958,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "7d0a48bd10801ded": {
-   "title": "Cardano price Today at 4:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EeU8wWjRxRGNaRjJxSnR5Z2dzN1lQNC05MTkxdkRzYlRQR21PS2YxWkRaTWI2Y1hIWmE1emZPY0pDZGtTS1JWeXpLZkVLck5hbDlLSjhsQXVVem91RzhEbVlycVFwN2ZNSTY4S1FnaDY5YWd3?oc=5",
-   "summary": "Cardano price Today at 4:00 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798613703,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798618870,
-   "id": "7d0a48bd10801ded",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 36
   },
   "5a01a5571222dca8": {
    "title": "Ripple [XRP] 2027 Outlook Explained: How High Can XRP Price Go in 2027? - Coinpedia",
@@ -2653,23 +2579,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 7
-  },
-  "54c7cbb9d0c96c2f": {
-   "title": "Crypto market in 2026: annual review and technical analysis - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DVFlkTUdkanM3YVE5eTBZdFlFRzRucHRBSWVRU0N0d1puMkRldGw0RU9GQ3g3VWVYYldDT2JVMk1RLVFWU0FmWFZ1aGtjN1BaSUFOa2xNYnJoa3FWdDV4clB3ZURrRmt4SzFjc1lGN1k2ZUVVOEpPbEtn?oc=5",
-   "summary": "Crypto market in 2026: annual review and technical analysis Bit2Me News",
-   "published": 1798614027,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798625472,
-   "id": "54c7cbb9d0c96c2f",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "3e4f6b3485bf91d1": {
    "title": "US Court Blocks Kalshi and Coinbase Stock Perpetuals — Is the $10.75B Market in Jeopardy? - CCN.com",
@@ -7782,25 +7691,6 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "a95a8dd27fcfecff": {
-   "title": "Ripple achieves banking milestone in 2026 as XRP token breaks below one dollar - index.vn",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYUIzcVVidlFBcm9jcm9OSDhFNGtTWU9hQmhUZzJCMzhPdmVzQzlFYjJKaXRLMDh2UWI3UHN5d1dramx3MmdxTG5pVkV1UFdhZnRCRVI2WWlLVnA0dDA5RzlGckI0VWxoSTJ0NzNPaTI4SElrNkxTREVFMnVoNUVlRUp5WE1nWEN3WUg4emFoLVY0OTQ2ZkZyQ1hKdFEwNTdyXzg5NUZn?oc=5",
-   "summary": "Ripple achieves banking milestone in 2026 as XRP token breaks below one dollar index.vn",
-   "published": 1798613880,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798641093,
-   "id": "a95a8dd27fcfecff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "2668ab223e2dd6ee": {
@@ -17422,25 +17312,6 @@
    "big": false,
    "cluster_size": 6
   },
-  "eb4f85b4f94384fd": {
-   "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDl0RVd4azJla0wzbTNPN2FnVXZFN2ZTTzhneHMzRUxWbkZTc2NnN2lZQkJva0syemlEWHlKNXZQRElOcEhIaHktMW9yZ3VWQlByU0pqdTNMbWxWTGRzZmdiUVFJV1FsV3VBUkp3NTYydFg3dGF4czNPT0drcG9yUmVXZFRUdXo1cVNKeVJkN3FybHY4amE0ZEtHUWNac1M5V1d1NXBsTmtBNmFrV29VSy1wNFp5eUxxVGRMNlJUMUQ?oc=5",
-   "summary": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. Forex.com",
-   "published": 1798613923,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798663272,
-   "id": "eb4f85b4f94384fd",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "bd5e1c31153751f5": {
    "title": "Most Fed policymakers see progress on U.S. inflation as 'stalled' - Japan Today",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS2FEcjNyb09xMVBnZ0U2X0V1YXItSVJOanE2Sl9PTnJyb0JyLVVlc3BDVS1YTXViSUZBQnFjN2VJcEtGTVVjR1NvNE9iQWVWc0NycTZ0R0JWVVdGX0kzTXpTOXJXYktONTIzakpHZXVlZFBjbF9kdUZMeU1LZ1UyRnRkR0o4X2lzMUtxdnJZVEs3Z1lkRFBOTHVRSFFpNUplRGNVSEJHMA?oc=5",
@@ -17649,23 +17520,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "6c157c1cd61f562d": {
-   "title": "Crypto market in 2026: annual review and technical analysis - Bit2Me News",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0talA0ejZOM2VucTJuLUpvRWZHYV9UWmxCODljdzE5VmZOaDRsQTZNVVdyNS1fWlRXNkttTWJWcHBRaUJDZ0NLVFpEYjJtSFBpZ1ZQdVlNamRFM3RscmRtOVo4dHBDWU1xWTJzUTRzYUJCR1dxbTV6Mmh3?oc=5",
-   "summary": "Crypto market in 2026: annual review and technical analysis Bit2Me News",
-   "published": 1798614027,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798663882,
-   "id": "6c157c1cd61f562d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "c82fb7e08a6877d7": {
    "title": "Which US Crypto Rules Can the New Congress Undo in 2027? - Cryptonews.net",
@@ -32985,7 +32839,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "c59978682f6f5ae5": {
    "title": "Bitcoin Down 44% in 2026 Through Dec. 30 as VVV and HYPE Gain - www.tokenpost.com",
@@ -47980,7 +47834,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "40ca509193869ef7": {
    "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes - Cryptonews.net",
@@ -49853,7 +49707,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "d493c230c74ae8f7": {
    "title": "Dogecoin price on 31 Dec at 11:15 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -51273,6 +51127,99 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "126fcc69c595a94d": {
+   "title": "Brasil Bitcoin Pledges No Customer Losses After Breach",
+   "link": "https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach",
+   "summary": "The Brazilian crypto exchange said in its Dec. 31 update that repairs had begun but gave no date for customers to regain access.",
+   "published": 1798786648,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798786906,
+   "id": "126fcc69c595a94d",
+   "score": -0.575,
+   "words": [
+    "breach",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "5bcb460a7a4feb52": {
+   "title": "Bitcoin catches a break, climbs over 3% to snap a four-day losing streak",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108",
+   "summary": "",
+   "published": 1798671448,
+   "source": "Investing.com krypto",
+   "kind": "trhy",
+   "first_seen": 1798786906,
+   "id": "5bcb460a7a4feb52"
+  },
+  "c31a84421cac046f": {
+   "title": "Brasil Bitcoin Pledges No Customer Losses After Breach - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWjBIcTZzSnZWbXozck5VaUxTd3ZyQ0V3U0FIUnZBYVNURHA4V192UmdvMC1scTdTUkdNdVFJT1VkX0QzTGRPM01OU2dndkxuc0pUQ0x1T2Z5OU9Rc1dsbWVIeEwxMk9SeUw4UlRQeU9XTm9FcW5LUWIyWmpoSUtHTFJkaFYwRU9UVFE0bXVQR0M?oc=5",
+   "summary": "Brasil Bitcoin Pledges No Customer Losses After Breach The Defiant",
+   "published": 1798786727,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798786906,
+   "id": "c31a84421cac046f",
+   "score": -0.754,
+   "words": [
+    "breach",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "f9fdef1248862b57": {
+   "title": "Brasil Bitcoin pledges no customer losses after security breach as platform remains offline - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODU0SUgzSzZ1Q3I2LVdBcGpmNUtUVldyN1gteXRjRktQV3h5UE45aE1FZWo3NHhibXlPSTBXT0xyTzVVZjhGODBFWVJzMDRzSkM0WC1CczFhaEE1clNQUUpMNDVVNlNjR1ByZEk4bUdqeGp2eUo3NzhqYjRHdTVtUlY3dTM?oc=5",
+   "summary": "Brasil Bitcoin pledges no customer losses after security breach as platform remains offline Crypto News",
+   "published": 1798786200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798786906,
+   "id": "f9fdef1248862b57",
+   "score": -0.754,
+   "words": [
+    "breach",
+    "losses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "655e23aed57a806b": {
+   "title": "NeoSoul price today, DNA to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PS1JpbVlGVGpLOG83VHg0MnBBU00wWnJXWjFKRmtTMFlTaHNTZFY3bGFZZVA5OV9kLWZUamltSHZoal9JSzVPLVA1aHhFV3BOOWFybXFsZjc?oc=5",
+   "summary": "NeoSoul price today, DNA to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1798783238,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798786906,
+   "id": "655e23aed57a806b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
   }
  }
 }
