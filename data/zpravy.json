@@ -1,44 +1,5 @@
 {
  "articles": {
-  "7992357fe121ded1": {
-   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-   "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
-   "published": 1798655640,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798656070,
-   "id": "7992357fe121ded1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4547c41c512f0d49": {
-   "title": "Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlpQRGRzbXhNMm5rd3NTQWtESFRpNnFkeVpVQkNIUXJiMGhhUVNtcXVMN1RVZ3lCTFlPVnFSYWZnNUVuR1IxdWtFaTJrd2g5a2w1Qk40c3ZIT2xoQjMxRmZpYVpWZ1hfU3dndU9FME1tWFJfMTNINTNDeEM2eHpsa0NLQXU5NGVCZUFCeEVtaGl5bkczWTVwaE9vY01XOGdEUVowZTFfNWFJcl9LR2NhOEQteHdHZ2dOanI4YXpCNDNCSGZkbTdsRkVWU0o?oc=5",
-   "summary": "Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era Benzinga",
-   "published": 1798655587,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798656070,
-   "id": "4547c41c512f0d49",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "9b3767a5d923948f": {
    "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
    "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
@@ -70,25 +31,6 @@
    "coins": [
     "BTC",
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9d82bceacd05cdc6": {
-   "title": "Bitcoin price slips below $50K as 2022 pattern returns - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HNlVqVFF3bHhlMmF5ZUpvY2ZVVDFDdWdnVWlTeUlxMTRmQmNKMEhQRl9abzFyTVFiSmJrOWdVUkg0WGlMc3M2aUVRWWpjNWxzYUlaNFBBaVNxcEhWVVlLSGtvR1Q1Zk1TX1F4cUZVWWU?oc=5",
-   "summary": "Bitcoin price slips below $50K as 2022 pattern returns Crypto News",
-   "published": 1798655865,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798656668,
-   "id": "9d82bceacd05cdc6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -1035,28 +977,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8bd5a386f7811913": {
-   "title": "Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYnI4bDFEblVEYkFZLTRKVmoyT3U1QURPLTJCV3ZPV1M3aUc3X3NpUkk2SzQ1T1FvUnRfYlh5R3JyZ0U2aDR5VUxYeE44T2JUdXZhamtFZjBwajRENFZLSm9ibVgwbUhLWWlsSVJXUzhmdE81YzVJdV8yQzd4cjRtRDVNbzZjbWJMNnZIMjhMZE9tSzQ4NGFSd1NfQ2xJdl9udEpzRFd3XzUwazNZMHhTMXZwTG9tTFdiWmRkTFY3QVdHckpGZEU4Sg?oc=5",
-   "summary": "Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era TradingView",
-   "published": 1798655587,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798660275,
-   "id": "8bd5a386f7811913",
-   "score": 0.834,
-   "words": [
-    "surge"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "ce1b0ab03bda5224": {
    "title": "Bitcoin Price Prediction 2027: Wall Street Analysts Reveal Their Latest Price Targets - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FREt2Qk95Zm5ia29zeEFLaEV0ZzVfQTNPSDVJUnRNbTJyQ19wT3NMMVNETzd1RzJic3FMRUx1QTRLT2cwM0FNS2NCdXRURElJRGRiSXZEMlc?oc=5",
@@ -1292,25 +1212,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "673866b9ff1807fe": {
-   "title": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVlI0RGdzVHd1M3RwRV90dEJFVE1BNzNXVnJzMUZIX2tGMzNHWks5VWpuMmQ5QWpRSUVueEVweW1mR05BajlnZ3FkQm8yd1hDMmcyV1MzXzFaR1hnTjVXZTVYOUZTbkEzdi1IOFhMMTVjbDFCQ3F1R0R3dmVkRjgwNUVjYWhIem9LWTdXQjRQTFVsZlVib19XVklsU2p6alRZSnoxWmw5WEI1QjNhRnQtYXlIZlhwQndGWGlZTlNKeEpPTjlqcGlpSk9MVHk3amV6ZFpIWG5la0NTZGU4cWdoZlQ1bjZPMjJm?oc=5",
-   "summary": "Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. The Globe and Mail",
-   "published": 1798655491,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798660904,
-   "id": "673866b9ff1807fe",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -1900,26 +1801,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b9dc9c5b6e3a2a85": {
-   "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNElmcnVWSC1rUW14RURRSnFVSWhlZUUzRmhWUUd3T2wweVhTVEYxQ0VQNUdlMkliSEFTbUNmZWhWeXh2SEUzNmQzYWxKOTVqZWdVQnBpRjlzLTNiOUhsVDNUVGZCUFJjYW5qM3FoZWQwT3dnZFM5Wk5YeUZuZkVqWk1OeHdlejcxeUJZNDFOTWZCOE5BY01icEdreGZEQ3Z1MG1hZGF3?oc=5",
-   "summary": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out Forex.com",
-   "published": 1798655546,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798662072,
-   "id": "b9dc9c5b6e3a2a85",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "6e9768577b69b95d": {
    "title": "New York Revamps Stablecoin Rules to Meet US GENIUS Act Standards - bloomingbit",
@@ -28675,7 +28556,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "eee5dd1f20bf6df4": {
    "title": "S&P500 Forecast: SPX slips ahead of the FOMC rate decision & Nvidia filing deadline - Forex.com",
@@ -36108,7 +35989,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "5f9dc72befc42237": {
    "title": "Whale Rolls $8.97M Bitcoin Profit Into 20x Ethereum Long Near $1,600 - BigGo Finance",
@@ -44663,7 +44544,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "a7f880e42fd756fa": {
    "title": "Wall Street veteran warns Anthropic stock investors about Nvidia - Yahoo Finance Singapore",
@@ -45085,7 +44966,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b7cada83e99e2314": {
    "title": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Nasdaq",
@@ -45777,7 +45658,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "bc46b21d70c57f67": {
    "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year - Yahoo Finance",
@@ -45813,7 +45694,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c5cfc62e50a110e2": {
    "title": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia - TIKR.com",
@@ -46109,7 +45990,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "c170ae4734a34d2d": {
    "title": "'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk. NVDA Sank 27% in 2026. Here's What It Means for a 64-Year-Old With $200,000 in NVIDIA - 24/7 Wall St.",
@@ -46126,7 +46007,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d89b3624052669e7": {
    "title": "US banks in 2027: two more Fed rate increases could squeeze profits - CEO Magazyn",
@@ -46504,7 +46385,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "d4850a87d33389a4": {
    "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - Nasdaq",
@@ -46833,7 +46714,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "bcca0cef3d7d0914": {
    "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA - AOL.com",
@@ -46850,7 +46731,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b81c43ff55dd3f19": {
    "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus - Stocktwits",
@@ -48026,7 +47907,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "023f32e0d79dec28": {
    "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA - Yahoo Finance",
@@ -48043,7 +47924,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "eaf90d78a118344b": {
    "title": "Fed Rate Decision Today: Here’s What Goldman Strategist Has To Say About Interest Rates - Stocktwits",
@@ -48175,6 +48056,308 @@
    "crypto": true,
    "big": false,
    "cluster_size": 39
+  },
+  "869cb41ad663ef8e": {
+   "title": "$Bitcoin (BTC.CC)$ closed its second consecutive year in the red. Is 2027 the year Bitcoin makes a comeback? - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPTnBRSng2RGVsNUVRRW9lc2k1Z0sxNGJTTVJfMjVjbDFsWnVPRmU3by11bTdpNmJDclJGYmI5ME1uc203dWxzdF9BTkxweGcyLURMTjJOeVRJQzM0cTFoOE9yNFJSWGxqSEVaOFBCQ3lUczhhSElFU3ZyenNKNDJXX3kzZmJsbUJnSDZVVFF6WXI0eDNkY0lmZThzTnhIV0dwWTUwMF9Kb2xUVEJEWUY0dE1xb0tDM1E2X0dCZlVlWFEwMGM4TGhBTVFVMHBNSDRmSmNSZEMtZWlPSVh2cXJ5RmZhM2JtbU43eVBrQ0IwYl9id1kyV01mcGNmdXliRmFUN3Jzbjg0Qk4yR3NuU3N0b25yR2JERU5mX0ZncjF0WG9qVjZ3R3hzRkpQcVY3eTAta0JqT29FT3hmMHpta0psU1pCTHdzQk9rMW9WUDhwc3VGU2NsYi02ME15MEJtSkhSdG1udnJlbTFxV3BXdDk0SFg5REVvelVUUlJudDR5aWR0NktCV09ZeGdBN0k3WENoa2c?oc=5",
+   "summary": "$Bitcoin (BTC.CC)$ closed its second consecutive year in the red. Is 2027 the year Bitcoin makes a comeback? Moomoo",
+   "published": 1798819291,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "869cb41ad663ef8e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "076a6b6c36be89c5": {
+   "title": "+92 Million New Ethereum Addresses in 2026, Thanks to Scammers? - Cointribune",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdTZOX01ReEY1aGxLejk3WTVyVEZXOEx4RmFKbzFySldBUnJQWFpSM0J1cS1BSE5fRkNFckxIeDhHOHZtdDZrV1lEaTJieG10LXlMS3RldTFueTNCQUFYTTRUTG9GRjdTRWprejBQbU1mUXNYSlBlYVR5MUhua3ZsS3ZGX0JLNG4wam1YaUN6dVVfSUxwcjJZ?oc=5",
+   "summary": "+92 Million New Ethereum Addresses in 2026, Thanks to Scammers? Cointribune",
+   "published": 1798826400,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "076a6b6c36be89c5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4244f513f3e8eb45": {
+   "title": "Ethereum Futures Open Interest Falls to $19.52B - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02M3FfZGdtaDJZZ3Q3bjdNZmoyMTJnMFdUY2xhWEI3TW9mRDBGeTYwcEhQUHFMQjlOUjJza0ppNFJfd1U2S0NxemEzcTh6a1VoZDVORmNyMm94dw?oc=5",
+   "summary": "Ethereum Futures Open Interest Falls to $19.52B Cryptonews.net",
+   "published": 1798827844,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "4244f513f3e8eb45",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e5abc983d2fecab0": {
+   "title": "Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSUVhbG9XdTlWblhhUXQ0RGFJNGRWSHRKZnZQekI2V2JwdW9SN09xM0pUcXlMTHNuTEZwTnBYbzV3VmtGN2VqWU5jY2puajgwWmNzYnNaSVNacDRRUkowR3VGS0l6X3Qyd2diMG9tMWZmWl80eHpDUVo2N1V4a2Zra282Y0ZSODhORldCT2J2clhRamxaWFVFM3lvNVNhb0NoZGpJTlpoMndxWnM?oc=5",
+   "summary": "Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 PrimeXBT",
+   "published": 1798826524,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "e5abc983d2fecab0",
+   "score": -0.635,
+   "words": [
+    "outflow"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "34863a022003ef69": {
+   "title": "Ethereum: 92 million new addresses in 2026—thanks to scammers? - WEEX",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWERqeW4zeXFEN083Tms1QUNCMEhtTmZvZ0pWVU5RUUtTdncyX0Y5V2l0UmgwUGppcDlaalhNZm45dlpKSGxvQWtwZ1BkUk5zeEQxNWxlNEhIREE0TkdnSzBkcEREMTZDS1hvQU1Oa09WQzgxakd0YjNJNmZzSW9JZU5JYXpwWE9WY0FkVFE1RTM1QzZVLUlESW1ibkcycjFoSEVmZHRZdWlybGkwblhwbjYzMW1raWpX?oc=5",
+   "summary": "Ethereum: 92 million new addresses in 2026—thanks to scammers? WEEX",
+   "published": 1798828375,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "34863a022003ef69",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "961a521934c79bf7": {
+   "title": "Binance Wallet suspends crucial service after third-party security incident - TheStreet",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGxnS01Yb25BV2NKbVdCdlZja1haa0QwaTZrVk44MmFfVzRSd1pyVDFaZmR6Nmw2ODQtYVc1SlpXbnpFTjl2cjR0dTFPOHo1WGpkOVMxUkV1NFlQczU5RnViWVYwdmMyWlVEOXNNZnJQSUlqZzJfODVrMnZ1WnpjSWF2NHBMUUk0TFNfR29ZQlNjb1FFcFVLbS1Pa2YtMllpVDJ5aHZRZ0hBZmV5Z0l0djVUYmhKMWM?oc=5",
+   "summary": "Binance Wallet suspends crucial service after third-party security incident TheStreet",
+   "published": 1798827495,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "961a521934c79bf7",
+   "score": -0.809,
+   "words": [
+    "suspends"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "092b1fa514e150e3": {
+   "title": "Quantum-Resistant Crypto in 2027: Which Coins Are Ready? - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTU5YaVBTX2o5bWk4cGNKeTM5ZEdNVEFNbzlKU2hmX3R4OUlPaFp5RHNQX0tEOXplU0hxazBDdWktVGIwUFhlZ2U3X09zQjBrXzM4b05lVzFDUDM4cXJxbHdwRGpTNHFzeWtKTkxZbFJ1Nno2djhvYXZ4VXBBWlJtZFliRXJoNmZSaFFYcU9PY0pYZTg?oc=5",
+   "summary": "Quantum-Resistant Crypto in 2027: Which Coins Are Ready? CoinMarketCap",
+   "published": 1798822800,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "092b1fa514e150e3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "46452eee8dab843d": {
+   "title": "Polymarket Deposits and Withdrawals Partially Disrupted as External Provider Outage Halts Solana, Tron Routes - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5Ull3a3lOLWw5bzF2cExvSFpUekozT0FfQ1JhMGRsTVVRWDMweTZBZUVlWjR6dU5Ld2JaeGtJcDdBS1owenZrYXlvYnZ1cG8xdkUzR194cnBDU18wdDBjOGdKSWtuQ0VRQlhvcWVLWGYxaFAybHc?oc=5",
+   "summary": "Polymarket Deposits and Withdrawals Partially Disrupted as External Provider Outage Halts Solana, Tron Routes BigGo Finance",
+   "published": 1798815300,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "46452eee8dab843d",
+   "score": -0.782,
+   "words": [
+    "halts"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aa529a9c9c9e064a": {
+   "title": "XRP Ledger (XRP) RWA Value Soars 1,662% to $3.02B in One Year - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NM09rWmJmWVBPTDJDQWFfMEhVMDhiOE0tRUhnZXZqbmJGaThNWElkU3dzQV9zZFFRSU9hVWUzZ2ZxVGtaRUdZd0xMcktNOTBVRTJrUkJQbnJpZw?oc=5",
+   "summary": "XRP Ledger (XRP) RWA Value Soars 1,662% to $3.02B in One Year Cryptonews.net",
+   "published": 1798828430,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "aa529a9c9c9e064a",
+   "score": 0.834,
+   "words": [
+    "soars"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83df0aaa0aa71723": {
+   "title": "XRP ETF Fees: How Much XRP Does Your Fund Use Up Each Year? - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pZEYwWDV4U1Q4VjRQYy1LaFI1V2tOSkdORU1WSEc4RkF6T1c5bGFGVTRnekFaUzdDSENn?oc=5",
+   "summary": "XRP ETF Fees: How Much XRP Does Your Fund Use Up Each Year? Howl.Link",
+   "published": 1798793690,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "83df0aaa0aa71723",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "03bba53463e227d8": {
+   "title": "WLD’s Price Disconnect, Binance Life’s Telegram Frenzy, and Arbitrum’s Dormant Tokens: Crypto’s Latest Red Flags - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LNDFyQVduelVTVXlhNmNoRUdjaWFhNUtJUVlyaE5HTDFDLUo3RzZnTjhQY1pmN05MeFBtRmdudEJBZHVQUE5XaXVNZV9oV05KM3l1d0sxZkRQZw?oc=5",
+   "summary": "WLD’s Price Disconnect, Binance Life’s Telegram Frenzy, and Arbitrum’s Dormant Tokens: Crypto’s Latest Red Flags Cryptonews.net",
+   "published": 1798828458,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "03bba53463e227d8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "685580c134f3689d": {
+   "title": "Convert 10 LTC (Litecoin) to KWD (Kuwaiti Dinar) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53STBabDN0aDhtcTl1WlVpUHJYZlRSQjI2aWp5MjhNU1Z6QjdkMHNZRHNZNFVLcHJqQlNmRGNZM3hxYnoxWkJ1UEJXSzVKR0V4c010VDBPVk83cTg?oc=5",
+   "summary": "Convert 10 LTC (Litecoin) to KWD (Kuwaiti Dinar) Bybit",
+   "published": 1798807080,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "685580c134f3689d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4158d357197c58fb": {
+   "title": "How to Tell If a Press Release Is Real: 7 Checks Before You Share It - Big News Network.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzlILUlfTGhpa19KcTFPVFR5VW9DLUxDTE5TTXllU1o0QTZIU3JaeklSamluZ0tFeTRKaExsbWptNlBzSmtxcklTZEpzbDREci1zNDZObkQtYm9oVnJuZWZYblZDUFhJc01uSVhjSHJPMGl4VllpdENZTUdEZ2lLZFhyeF9VN3RTZV9VdWVTS0JQNGFxTFJJRmRGMFVsSWhrV2h3VVBBSTRrczVyZkpTNnROYw?oc=5",
+   "summary": "How to Tell If a Press Release Is Real: 7 Checks Before You Share It Big News Network.com",
+   "published": 1798820460,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798828868,
+   "id": "4158d357197c58fb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7f1b44c03672dcc3": {
+   "title": "New York Tightens AI Rules, Requires Serious Safety Incident Reports Within 72 Hours - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PUmJXdy1uSlRIUmdEUTZxYlU0V1BfOHlMQlFwWUdHcnRxZFA1SmRzUGlXYllHX0tCRm9IcFBTYkdtUjliQzMyTVBDdUplQmE1dlZnVw?oc=5",
+   "summary": "New York Tightens AI Rules, Requires Serious Safety Incident Reports Within 72 Hours bloomingbit",
+   "published": 1798827752,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798828868,
+   "id": "7f1b44c03672dcc3",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "71538dc776e2b5f7": {
+   "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbkVMSDkyZVdOT3ZZX1dfSTFoTEpnZkVzeGRfQXc4MDh2NDc4RWRWMU45ZmFGVE05dnlLZi1SS0Rod21aVFByVUsxWEhLZFBGOTlmNVFTc1BSOVZvVTl2aENxTHc2eFdUeUViOEVObkxmV25Xb2pBTE9kTElIS1JwcXhkQ2xWdUJ0cFJmNExmUXlSLS1BSFE1dUxxcXBmcXlObkNfZkRQRVZiMjBDbXQ5S0pnMnlwYTFUVlBsMlR5VVQ1VUlCTE1TS1B3UlkyeHlLejZETzBUaTQ1SzF4N2QxZHdTOHBaeGI3?oc=5",
+   "summary": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors The Globe and Mail",
+   "published": 1798820655,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798828868,
+   "id": "71538dc776e2b5f7",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 7
+  },
+  "4844cda5495b4ad1": {
+   "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNRHlOV2ZOS1BkLVpzUGZXQkRUcXFPM2QxbjgteXptRWpEaXFxTFFNa19pc3ZXOUNLckxZdDNOQXJkSVZsMFF2ZE1vWllWa3JUcS01bFdjOTJjeGhhUTJCZWRCMmhBeEFxYkpGUWV2Ml9wR1ZTUmRXMmFJb0ZlYnI3NlFPeGlmUjRyeUJ2bW93dFBRc3V2NklnaHBIZmE1WWllbENzYVBLcWtNZ2RmYzZSQ1pSTjdkYVJTMnVBWVVoTGZpTUdTTTdwMER1eXh1LVBGczJvdHBRUVhFMm51Ym5uWHh4dXZTLW9oU2xyNFp2Y1c3RWR5Uzg3eGx3SlJmWmw0ZHl1TnNDelM5TVE4TGFzSnVDdU4tMmhVT0xuNWZ6UlZ5anRyc1l4Y3l2VGp0MkxaZjFQTVdmOFBjOVlOUG1RWTVoVE1KUQ?oc=5",
+   "summary": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA The Globe and Mail",
+   "published": 1798824195,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798828868,
+   "id": "4844cda5495b4ad1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
