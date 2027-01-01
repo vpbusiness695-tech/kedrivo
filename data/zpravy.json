@@ -1,115 +1,5 @@
 {
  "articles": {
-  "2ea6a348fa27276d": {
-   "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-   "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-   "summary": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
-   "published": 1798664212,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798664504,
-   "id": "2ea6a348fa27276d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5a6a7596993d20fc": {
-   "title": "Waystone Draft Keeps Bitcoin’s Current Schnorr Option",
-   "link": "https://thedefiant.io/news/infrastructure/waystone-draft-keeps-bitcoin-s-current-schnorr-option",
-   "summary": "The Dec. 30 revision brings Waystone closer to rival Hashstone, but the two proposals still differ in how they verify and combine signatures. Waystone has not been activated.",
-   "published": 1798664141,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798664504,
-   "id": "5a6a7596993d20fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "085793513b39fee3": {
-   "title": "'Almost all' US Fed officials see more interest rate increases needed, minutes show - www.thenationalnews.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRjNHX25VUS1UcjBuU3lJb2RtY25COHRLYUlXb3o2N3VscWw3UDlGUktMZkc3X2RSMkNTMlE4ejBjWGJLSmhqRmZ3SEpUSmhTVDliR3RCVGRFRU5ZMWQ0TXYtTnFSeUpVNEpYamtlcEVTYVc0NkpYUDBmbjVvb285NlprWlVVR1lwOG93?oc=5",
-   "summary": "'Almost all' US Fed officials see more interest rate increases needed, minutes show www.thenationalnews.com",
-   "published": 1798664335,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798664504,
-   "id": "085793513b39fee3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "37a315efed4254fc": {
-   "title": "Waystone Draft Keeps Bitcoin’s Current Schnorr Option - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRHpVdzZWZVN3a1E5SzZxNFlvYWFWR0JTZHByT0VhaFhXb2ZWa1czQWxacDE5Rlp6MGt5RUM2aWZ3ZUhlQUZOd3BGUXF3WE9YNG96N1UzZWJxNVF3dl9GR05ZWkd4VEtjanhWNDkzMWktM2c2TVUzUTVaVFZHY05nZXdfNlA4dlRkdmh4b3dOXzA2LWh2VDhfU2VWTQ?oc=5",
-   "summary": "Waystone Draft Keeps Bitcoin’s Current Schnorr Option The Defiant",
-   "published": 1798664318,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798665073,
-   "id": "37a315efed4254fc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "30af5a88ad1c0e53": {
-   "title": "Bitcoin at 'Rare' Support as Star Trader Eyes $200,000 Next Cycle - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnNEbXkwN2djdzFTWGxtNnB3UTBOMDc2ekxnM3ROY3ZWd3V5MGs1YnJtcVBvNmZKbEZ3bGlSZG1jQmV4TWxXX1MxVU5mYnNfSE9XeUlsYWY3b3llNzE1cXQ1S0tHT3ljYXlnNjBLN3h1dnZubnNTWTc1UzFsdnZwM2I5NktmNTZjWi1KU1NxZEY4U3BxN2ppU1dUNndEMVBZQjU4TDVjb1E2blBxbXpCbTlkSThzS0dDNlc2V0ZCSDQ?oc=5",
-   "summary": "Bitcoin at 'Rare' Support as Star Trader Eyes $200,000 Next Cycle Benzinga",
-   "published": 1798664406,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798665073,
-   "id": "30af5a88ad1c0e53",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "53b287a6dfd2650f": {
-   "title": "Top Cryptocurrencies Mixed; Bitcoin Holds Above $48,000 Level - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeE5KNDAwS3pVY0E1ZTNybm9BTkszeWRSa3djaHFRWFFndE02Z3Q1anRjMm9pa0ZPNTVyNUw1bXVwaTR6WmZVdFg1aTZrSUlNOHhxQ3QxT3JjcmxWa19adnRaTVZjcVRwRWVyMDhWeE9uX0kwbFJxbFMzY2NpbzRYWHlFNkZrNnlKVzJEVVVMVW9IdnduZEdvYUVLX1Q5YWQ3azEzazFSeFBnYnV0ZC1EdFBR?oc=5",
-   "summary": "Top Cryptocurrencies Mixed; Bitcoin Holds Above $48,000 Level marketscreener.com",
-   "published": 1798664112,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798665073,
-   "id": "53b287a6dfd2650f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6940e062331db1f8": {
    "title": "New Alpha EVM Implementations Unveiled for Ethereum - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kVHNySEZqVTdwdnBqazNVNTFUdVNacjVDejh1WlhoMC1sMWEzRi1VV2F0UVpnR01JUHpEMTByODFENTVkbGI4S3FaVkpHWWFGalBUQnFsYV9lUQ?oc=5",
@@ -123,29 +13,6 @@
    "words": [],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "2d7a33d97fe3c8a4": {
-   "title": "21Shares drops Dogecoin, Ethereum staking, Solana staking ETFs — Demand problem? - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa3B2c3VyTzM2QTNkcmV0MXFJdjJ3UjdudUV4ZDhfS095ZzNrdS02bG5idEpZZlZJdDBVUVAzc2YwdWVMM3F4MmNxNkR6YmlNOUdjd0pZYU1DaGZkVGRpNmlfUkhva0VuRWRYZ1JSRzZnSmxKMWpGNmp2YXJFOFVqV3d0TGl5b1JDZzIzMGoxR2o2RUtqMlNjVFhJc3JjMVE?oc=5",
-   "summary": "21Shares drops Dogecoin, Ethereum staking, Solana staking ETFs — Demand problem? AMBCrypto",
-   "published": 1798664415,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798665073,
-   "id": "2d7a33d97fe3c8a4",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ETH",
-    "SOL",
-    "DOGE"
    ],
    "macro": false,
    "crypto": true,
@@ -283,23 +150,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b24c995c52094fbf": {
-   "title": "Nvidia Stock Could Pay The Price For A $518 Billion Bet In 2027 - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ09LTzlYVXZEUkpfeDdZSk1yRDZ2eHRka2hoRFVfVVFwRnhZVUs2elYzeHZnSGxKS3Z0ZGhnQmpWdm5XS1RJZ3VFOUVmWHk3NEp2cG5qLTV4R1JmLXRGLVBJZmdKM1dPR3YtWDhYVDY4OEIwckNpT1NTSmFSTEpIcmEtdzBVblF3Z0N3ek1vb1JVTnJIZUlwenQ3azQ2QWNlUVBWMTJKemVobXZOWmpwQkF3?oc=5",
-   "summary": "Nvidia Stock Could Pay The Price For A $518 Billion Bet In 2027 Forbes",
-   "published": 1798664440,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798665675,
-   "id": "b24c995c52094fbf",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "aa474a93157feced": {
    "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSmVabXExMGNVQ0drVjhEc24xV0oxRVpGTHlfajcwM2k0cUFkM3Y5WG9yU2NzYlNPVDRJcVE3bm5fTGNLOWpGaUtWcnFRR0ZCOXQ4RDJRQ2J2eXA2a3JWVC1uSUFxUC1rMms2WWNlSU9HVzNEeVlhNGlMZ3ZBYmRQNHZOQ3NWclpvZWJtaU5WNkM4U1o2TWwxU2xqYjVmbjktT3B5UWlPQ3dtLWIydmgxb0tlTF8tX2RQRHJqd2FSbFV6bFRSTnBvVjA5SWM1SkU3S0E?oc=5",
@@ -406,25 +256,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 12
-  },
-  "92d76002ec63f6ed": {
-   "title": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 202 - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWTltUW9hc3I5WXNXT3M2SEdVRlhOSmJWR2pWd2hJNkJoc3VkWTluU2JWcEs5Y1hYOF94VXBaUHFwb2tpSUl4T2Qxb1ZEZHg2QklRbi1hTnpnTXN6ZHB0bWxmLXJIRTE4XzJ3WnR3WnN0NzFiYWd3NE40RHE5RkN4ZUtLZlkzcDdBaGlvcUZxdTlfbmFKZDZkTXY3TTRRaUlTUzQweDV2MFh5VHdUakhLNkZmOTk5ak1aV2h6eTNTLUZ1bU56YzlvOUp0UDJuV3lBN21fWlFJZFY1QjZ6RkRDdk9ZNnhpMzJhbXBveHFhTGZkZUl0Yy1hVUQ5eThZRjNfM3hpVmMyMEdlWU91U3llRGpiZktFdGPSAZwCQVVfeXFMTlhyRXFLUk80UXhCUkwzUklPdk5DbEF3QkZQenB3aWI2akdhLXlZXzFDZTB0cnlOLXNWN1BEVHl4Sm5XZzI3UWVNa1cxSFpTSHd0SDl6NWZkVHVzX2ZLbGlPV3NrdmdSSlJuS2xENlJvZE95RkpDck8wRXJwSWZTTmIyV3ZITUZ4anFkcEZETVJwbWZLZEh3RUN0MUlndnhkWVQtVUp5cHcwbWZrZFE1LTI3bnBHWUUtRWRoeU8wa1hnSk9TYjlVbktFeWFMLTZUQ0VpdFFMcGJJRnpFR2dpZWNham1xelNLcXR3VlJWbVdSQ2l1NDJCWlRrdjQ2bUQzSHY1WEVGLWRGRzlsUXUwclYxUjJSYjhnZU5NWDk?oc=5",
-   "summary": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 202 The Economic Times",
-   "published": 1798664328,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798666288,
-   "id": "92d76002ec63f6ed",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "2177d3b9028220d4": {
    "title": "Mazrael Says BONE Stakers Are Covered After Exploit",
@@ -1115,25 +946,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "e1c86cd61daf2a51": {
-   "title": "Bitcoin at 'Rare' Support as Star Trader Eyes $200,000 Next Cycle - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWEdyYjFMakQzVkhTNjI5cU04eHV5MDU5T0ROVzFsYjJ4SUhTOEszUExUTXY5dURNNzBsU2VBYVBfeWszT0JWcHh5Ny1VRjVqcEhlUldyT0U4eDJCbFVma0o4T2I1TWNZSUtvTHpQQ0Y4OEhsVEZVem9ZaXdSYWhkckc1dkNOeW5zd1o4QWRubVdOemNkdzVneGU1OU5ZVVp1a3JfcFpGU2M5TWgxUWs2c0Nid25FMmJEa3VndEdR?oc=5",
-   "summary": "Bitcoin at 'Rare' Support as Star Trader Eyes $200,000 Next Cycle TradingView",
-   "published": 1798664406,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798668671,
-   "id": "e1c86cd61daf2a51",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "a519746b77e15ec1": {
    "title": "'All done behind the scenes': Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets - The Block",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdjYzZDlLX0RyWFN4THZGOEJmUHJJcXhSQ1BCZHZNOVVLd3U1WC0za2pJT25Ha1JicmI2UkJYOE5VeU1ZRXJ2b0hUdDY2VVZZODVPQTNncnRUOXR6OWlWdzJPaE93LVlFQ0dNTmhJVE9mUjk0bE9Zc0I4dThmY3BQZVR5aXJkZVFqMjdaVEl3RVlsaTV2X2t0MkJ0RUE1TUU3bEJNN3ZfME1MTElZdkpBRmlRYlNFM3lpeEdLZi16c1AtRU42R1J5RTdwNUhoa3JHQ3pqNHZHRGhGT1FLVTVhbmJ5NzIyUHRWa3hhUzJn?oc=5",
@@ -1390,23 +1202,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "0c0cb1cd25e6bf26": {
-   "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbkFxRU5xTjMwbjR1SE5XT3poRDNCUHRQOVh0WWJITENCTHJYZ29lRnlSQ0h6UnJvU2ktR1l6eEs3clhFYkFfa2lBSHY3WFhtcVN3N1RWOUtZMHFqanNrY0JZbGdmLVRFR24wMzBlZVVldEtYX0RCc1dDOGRUa1dFTFJNQ2pfcmJ0WnItcm1tWHUyS3hjZFRfRVNDOXFPdkhTSEx0MEpyeEQwVGV0bVRGOU1mS09DWGg1YnlNMjhMem1lQ09RbGc3c0gwTUhhVHNzOFZfaVh5YkNPUFJJNkpNVGR1S190aWZVNnc?oc=5",
-   "summary": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027. The Globe and Mail",
-   "published": 1798664246,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798669269,
-   "id": "0c0cb1cd25e6bf26",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "e0f3616594fe0bcc": {
    "title": "Stocks drop as AI uncertainty mounts - The Detroit News",
@@ -25035,7 +24830,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "7ebb6b55f99b84d6": {
    "title": "ZeroStack MemeCore Holdings: $1B Bet Faces Major Liquidity Concerns - CoinGabbar",
@@ -25252,7 +25047,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "cf1f7b8223355172": {
    "title": "The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Business Insider",
@@ -25411,7 +25206,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "3916f8be295fb59f": {
    "title": "Solana Price Forecast — SOL-USD ($62.49) $66.89 Upside Target on $5.4M ETF Inflow and Approved Inflation Cut - TradingNEWS",
@@ -25818,7 +25613,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "dfe310259ff73ed7": {
    "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes - CryptoSlate",
@@ -26352,7 +26147,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "0cf7bbc2171cd9d9": {
    "title": "$500M at risk? Ethereum researcher warns privacy protocol users to ‘evacuate’ - AMBCrypto",
@@ -28230,7 +28025,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "dde7c500ed7315b6": {
    "title": "Ethereum Plans to Phase Out 0x00 Validator Withdrawal Credentials; Unmigrated ETH May Be Locked - TradingView",
@@ -30515,7 +30310,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "be784d169517c31e": {
    "title": "Cyber Hornet S&P 500And Ethereum 75/25 Strategy ETF (EEE) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
@@ -38939,7 +38734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4230f4af8c636d67": {
    "title": "Ripple’s 1 Billion XRP Unlock: What’s Behind Unusual Delay? - TradingView",
@@ -41102,7 +40897,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9c2c07281656e507": {
    "title": "Hyperliquid (HYPE) Price Prediction 2026, 2027-2030 - Coinpedia",
@@ -46828,6 +46623,103 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "987935851df703f4": {
+   "title": "US Spot Bitcoin ETFs Post First Year of Net Outflows",
+   "link": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows",
+   "summary": "The funds saw $7.29 billion in net outflows in 2026 after taking in more than $56 billion in their first two years.",
+   "published": 1798836670,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798837295,
+   "id": "987935851df703f4",
+   "score": -0.716,
+   "words": [
+    "outflows"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "e390908d254d26bf": {
+   "title": "Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDdvbXpmdzJDN3NOUUstSEFLUlNtenY5WjhnV3JRS0NLbGw3VzZOdzlXNmdfS2tNQ3NzaHhSQTRNUFJlQzVCbUlJWllCbzgwR0wxblIxYTExYkF6QS1yQk43RTVUNUdDMDR0cktyQm9JeUd0bzNuc2hBOFNCb3JPdEhtVEUtNExYQmI5aHU2eFZ5Zw?oc=5",
+   "summary": "Spot ETF Flows: Bitcoin, Ether Out; Solana In Briefs Finance",
+   "published": 1798836840,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798837295,
+   "id": "e390908d254d26bf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "56a9218a19aa679a": {
+   "title": "Convert 50 HUF (Hungarian Forint) to BNB (Binance Coin) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MbktLcjJweW1ya19hSXMyblZHWkgzcUhFVXRpQTZOc1dUZXVITW8ybEt2cmY5WjVKTnUxUVNMOVc1Y0x6LVppUWlkRHY5dnhHZ0VORkRTelFadHc?oc=5",
+   "summary": "Convert 50 HUF (Hungarian Forint) to BNB (Binance Coin) Bybit",
+   "published": 1798828620,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798837295,
+   "id": "56a9218a19aa679a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "abb2affa5604d95f": {
+   "title": "Zcash (ZEC) Privacy Landscape Shifts as Ironwood Holds 90.56% of Shielded Assets - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLUdHZzFwcFFkYU0xZExJM25xTnF3MUZGQmRvbHo3SlNfR2ZDbnB1YWNYRTZhcWJKcDc0UlJncmlRMzVQR0hObkF3UEhRZDFQN1RGVGxoOEtLTlhmd3NtTFBHUjFpaUJPUHpqb3dzWjJ5TFNweVRfRFB3ZVFrZ1pkWkh3?oc=5",
+   "summary": "Zcash (ZEC) Privacy Landscape Shifts as Ironwood Holds 90.56% of Shielded Assets Kriptofoni",
+   "published": 1798836600,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798837295,
+   "id": "abb2affa5604d95f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "168922610ffd5ec7": {
+   "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cno?oc=5",
+   "summary": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns The Economic Times",
+   "published": 1798783536,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798837295,
+   "id": "168922610ffd5ec7",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
