@@ -1,63 +1,5 @@
 {
  "articles": {
-  "ab21c3d488a63dc0": {
-   "title": "Telegram Eases TinyASR Licensing for Closed-Source Apps",
-   "link": "https://thedefiant.io/frontier/ai/telegram-eases-tinyasr-licensing-for-closed-source-apps",
-   "summary": "The Apache-licensed library and models can ship in closed-source apps. Telegram says the model packs cover 75 languages and script variants.",
-   "published": 1798622880,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798623093,
-   "id": "ab21c3d488a63dc0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "beb43080ba9fd29e": {
-   "title": "Wrapped TAO Rebounds but Trails TAO as Bittensor Stalls",
-   "link": "https://thedefiant.io/news/defi/wrapped-tao-rebounds-but-trails-tao-as-bittensor-stalls",
-   "summary": "Wrapped TAO fell to about $13 in one Uniswap pool. Holders could still trade it on Ethereum, but the Bittensor halt kept them from receiving native TAO through the bridge.",
-   "published": 1798622648,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798623093,
-   "id": "beb43080ba9fd29e",
-   "score": 0.149,
-   "words": [
-    "halt",
-    "rebounds"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "8e615da03e3ae97e": {
-   "title": "Wrapped TAO Rebounds but Trails TAO as Bittensor Stalls - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMU5NYTRzTm8xTjFTSnRmOGFISGhwTmFDS1o2Mm5VTGJTQlVTVDBsY1FMUm1yZGl3WEhkbFBNUEVnMkVyVDItOXZxU0pmd2c4TmpwTS1LWDctT1RGWC1mT1QzbnQ1TXJSQmxXaVZManU1MS1ud3ZMWWl0eDdybEhsZUl5VE84VHdxUmxSeDlpMjA?oc=5",
-   "summary": "Wrapped TAO Rebounds but Trails TAO as Bittensor Stalls The Defiant",
-   "published": 1798622921,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798623093,
-   "id": "8e615da03e3ae97e",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "a11de6c89eb6162e": {
    "title": "Ethereum validators can stay online and still miss a block reward starting Jan. 7",
    "link": "https://cryptoslate.com/ethereum-validators-can-stay-online-and-still-miss-a-block-reward-starting-jan-7/",
@@ -78,27 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "32a295c6a0f3f138": {
-   "title": "Gold vs Bitcoin: Ratio Breakout Signals a Shift for 2027 - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZic0ROYWVraHZGZUNTTHZjcG9hSGoxdk16ei05TUlTdzZGOWlGVmx3bnd5cVQ0dVB3T0NLSnkzNXZ5NUhINmhwdUdtNUQ0NTFTTlZYeVh2dnc4Z3pnUkxzdWZvcjBURFNwRDBZbGpkNnVQcTRoVDVNSEN3NW9VblNxQkJjRncxbmtuZmxCNnRGOS1aS2UxODZESFlBaWhiVnVkbHFKY0NxUQ?oc=5",
-   "summary": "Gold vs Bitcoin: Ratio Breakout Signals a Shift for 2027 FXEmpire",
-   "published": 1798622649,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798623674,
-   "id": "32a295c6a0f3f138",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "04f421be81abd2f3": {
    "title": "Bitcoin price on December 30: BTC rises to $48,658 ahead of Fed minutes - UkrMedia News",
@@ -140,118 +61,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "9744159a04e7c623": {
-   "title": "XRP weekly forecast: Rangebound setup holds below key $0.7596 resistance - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXd2VEVvVWV4NUNrUFNiblBqM182eEdlR2R0YTJyNUdiZWpnM18xc0FxeEVjSGFUUDJVRVNTeHlvQlM4UUw3YTJLcWdReDIySC1EVWYtNDA1VXlpV3B1OGVvNnFwLWJ1RWc3WTVoeTUtMHcxZnpsWDFjNWUzcGJyd1cwaVYxRENlRzdibTRDOEhZMWJCX2p0cG1iWTQ?oc=5",
-   "summary": "XRP weekly forecast: Rangebound setup holds below key $0.7596 resistance Traders Union",
-   "published": 1798622865,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798623674,
-   "id": "9744159a04e7c623",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "09c9fe54e6d016c4": {
-   "title": "21Shares ETF Closures: 3 More Funds Set for January Exit - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZHpBcnVaU3ZiejN3M3NzLVBiaTV0X1NTYWx4TVpMTUF2VlhuekZHb1ZhYTFZTzZiMTllejJiSWZmZzczWGxlYjQwTnE1emtFN3lRWlM3aGRqUnhEQ3I5Vi00VGcydDdwZ2ptMDJjZWhBMG5TV21oOVcwbF9RTkdlTFJ3?oc=5",
-   "summary": "21Shares ETF Closures: 3 More Funds Set for January Exit CoinGabbar",
-   "published": 1798623000,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798623674,
-   "id": "09c9fe54e6d016c4",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8f15945df1d2a802": {
-   "title": "Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmdId2NXWTlySkJyYUh0X1VCa2lpakhvZDdPV3J2TWxFRGx0ZVNhN21YN2NidFhRUUlPS1NrY3ZHQ216cnJ1TTU3bldvc1BCeDJMYzBoTWxpaU9vVzJzdXIzbUN2dk43QU42b3lyWUJZV2tjR3RtekdyYVN5aHl5cXBLZnlZcjJmaG5EU3dudGJKRkFPRWczSGlKOTFFVFpM?oc=5",
-   "summary": "Cardano weekly forecast: Range capped by MA-20 resistance with limited rebound odds Traders Union",
-   "published": 1798622505,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798623674,
-   "id": "8f15945df1d2a802",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a9ba17fd66d88e5e": {
-   "title": "Should You Buy Nvidia Stock Before Jan. 5? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3hEcVptNjJQNzlOdFJ3amU2U3N3eGNYc3JyUzZPLXYzRmVFNHc5aG1tR3MtN2NFR2hEVFFLU2VmR1BxRHpTaEZSU1hjcHNTd0tqRFZ0OFg3SXNaWm1nTk1COEkzQzQ1bVFDdm9ld0x6RmIySGtiYjFNQmRTQzZReE1veDItdmszRnFOUGs1cTE?oc=5",
-   "summary": "Should You Buy Nvidia Stock Before Jan. 5? Yahoo Finance",
-   "published": 1798622522,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798623674,
-   "id": "a9ba17fd66d88e5e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "bf060946d44f44f1": {
-   "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMWFtb0w2LVVDRkVXQ01FdTUzOVNZQXNIZzAtcFVndElFM1lneE5GZWtiQ0h2bVhzeWlQdVNPVFpmS2xIeWY5UGU5UWtsZ2x1OFUwTUNCZXdLN0dKd3RqdmVmaXd4UHpvZmw5bE40RHJlMEttOVA5bGpQVVBYSmJMbVNTVmNvR2lOQnhhcVJULTNyNVhNQnc?oc=5",
-   "summary": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. Yahoo Finance",
-   "published": 1798622761,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798623674,
-   "id": "bf060946d44f44f1",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "b6282a23f930cb60": {
-   "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95c2RSNnJCV0xpRjg2SzM3Mjh5Q1Roc2RaOTFXb1hFdE1rTVM0UWM1clg4UzBHUzBsNHdVc3FUM09tWEVaZVFwWGtqZi1qMlllZjFzTzN3RlFyN0pXS2RPWTJpb2tmSXA3UkFYSm1WZi1mcXpocmdzeFdB?oc=5",
-   "summary": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. AOL.com",
-   "published": 1798622761,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798623674,
-   "id": "b6282a23f930cb60",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "ab35ab403a3f36f1": {
    "title": "Bittensor Records Show Post-Quantum Key in TAO Transfer",
    "link": "https://thedefiant.io/news/security/bittensor-records-show-post-quantum-key-in-tao-transfer",
@@ -269,25 +78,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "ec649bcc5babf9a2": {
-   "title": "Ethereum Could Reclaim $2,050 in 2027 Even With a Million More Coins - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNajdFdi11UzJmUkpsUG1fY1NsaFM3LURYRTg5ZWJ5U1BnTHliamd0NlNkZWJSYUxGUVR6a3NvSTlySnpaYjZvTjZmbTRvWWhRSXIxRUJWc01vY2xsNkRXRE5VYmx6NUtkaXFLVGhFQTFaQUt5YTYtQTd3RDhTSzltNHJ1RWpQckZtbDkwb1ZPRWx5bDJvQnRjbDVRbHNZRFQ5N3UyLW5hZTNUX0NjZ1J0VnNJa3IwRVZaeV9zbV9BZUZ1UkE?oc=5",
-   "summary": "Ethereum Could Reclaim $2,050 in 2027 Even With a Million More Coins TradingView",
-   "published": 1798622517,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798624266,
-   "id": "ec649bcc5babf9a2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -620,23 +410,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8b7a3c7c4928c275": {
-   "title": "Should You Buy Nvidia Stock Before Jan. 5? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Rb3NKUERIOGdSZ2U5d2g3RVRvUjRXTGFYRUVxLTNpWkhkTzBMYmtIamVQcWVuNUg4clVUbldhdkZjMVVKRGVndWs2VGFpWk1zT1lIR2NSQmt5MVhkYnFpdFExMWhwUXo5Z0lwZFBFNGtMemhPTmc?oc=5",
-   "summary": "Should You Buy Nvidia Stock Before Jan. 5? Nasdaq",
-   "published": 1798622520,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798625472,
-   "id": "8b7a3c7c4928c275",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "3fe4f14315047050": {
    "title": "Coin98 Sets Jan. 27 Shutdown for Its Fusion Card",
    "link": "https://thedefiant.io/news/cefi/coin98-sets-jan-27-shutdown-for-its-fusion-card",
@@ -784,25 +557,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "0815e7e917aa2e16": {
-   "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOa3FqZFRBM1czd3BvckNtNDFwQzJjbU1rSDFfUVowWGF4b0RreEdNREVJTUE0Znc4U1VEVUp4MXZ1QklrdE1UdXNJNjgwN3pnSjNKdjN0UlNTbXBoeGhGQS15YzZsYW1aNTZmd2Vhakxqa0VhTUM0cG1iNVpwV3F6NERvMHpXS2tSa3FkUlAzV0RkWW15akxCY0M0YTVzUmtuWk1nWnNRcmh0NlRBLThtU3pTWE9jMktTeUNFeXB3VHFodTVTZ3Y5a0NsZWE3MnVXbWp3WXpTZFg0SU1maE5QdF9INTU5Vko1bUNxbDZhVlA0ckRjNE1XLWZseVBGQ1FoU2RESjZ1c2d6VHJzd1RR?oc=5",
-   "summary": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. The Globe and Mail",
-   "published": 1798622793,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798626688,
-   "id": "0815e7e917aa2e16",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "7ca2b1d44e6c9840": {
    "title": "Tokyo Yen Falls Briefly to Upper 162 Range as Fed Rate Hike Bets Clash With Intervention Jitters - BigGo Finance",
@@ -974,25 +728,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "9d63699848f0c8dd": {
-   "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZExzRjVjc2JITTk3ZWh6YzFnb2h0RnlJS3kzNUFMMXhuczF5aUdUdmJoYzZPclhIM1A0eWkwVlV1YjdQN2Y2RmRKMGloazNhWmJTa2ducG51b28zZmpkdDZoTURaU0VreUpWWVgyU3pDNjNLU25NVVNSQUNjMS1EZ2NLR3kwZlNUZEFtUGhsME1xbm9kdFVGYmRjNnJIbWRPaVh3WWZiSEE4QlFpcmlmeVdWdTZqS3BkMjEtdU0yamZHc3hKUGF1cGxSUjQ5a2E2SEcxUXFVTHNyc0pRaG9kMFNNczFkblhobm81SEp2UnN3dWw1QW5laDdpV2FXUDFtTkxwZGZyZHY?oc=5",
-   "summary": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. The Globe and Mail",
-   "published": 1798623048,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798627161,
-   "id": "9d63699848f0c8dd",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "3baea16e7e406f47": {
    "title": "US 10-year Treasury yield tops 5.07% as investors await Fed minutes for clues on January rate hike | Hindustan Times - Hindustan Times",
@@ -1218,25 +953,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "e5b9016e03db0263": {
-   "title": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnd0TTlub0pUcEFvSmJPbU5vUnNkM0NZT0pTLUlGZkI3QlFYbVdwVWl2ckJGaW1WOTNhZEcwTHR5Vld5VjhnUnh2WmZkLWw0c21faTJ5ZHpaX21mV0w5VEdwTVBTbVYxbXNIYXZlYlVsTUtFTUlRNE1KdWNDeG5LSGhqTWJaMnhwN1pFWm43TC16bnZzYzFzeVdPYjlLUnhXcHRsTEloWG9NaVQ0V3VjRXpaZVM2Qk93ZW00?oc=5",
-   "summary": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. Nasdaq",
-   "published": 1798622760,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798628500,
-   "id": "e5b9016e03db0263",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "c99d021790802ae3": {
    "title": "FILE PHOTO: Traders react to the Fed rate announcement on the floor of the NYSE in New York - The Daily News | Texas' Oldest Newspaper",
@@ -2217,23 +1933,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "b9c5f13068ed6015": {
-   "title": "Should You Buy Nvidia Stock Before Jan. 5? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNERzak9DazhtbGNiQlE3WkQxN3FTU0pyQVVBOUR4YlR5TXJDaU0yejJpLVBTU3kxSkh0RVF2NlZQV0M4SEI3SUNQMExFVml5YXJYVkVST1pTWkRVcUIyUFJSbjdXLUN6dC1za1BGSUUxOXNndHBTWWVDTThzNll2bllLMDdqVUpFaVBnQmF1VXlMa2RVZGtFRXdyZUhDc2pzNHNnUmd6VmFUVmtfTkJRSEN6VTNvSzZJQ0Z0RmxmU3ctUVk?oc=5",
-   "summary": "Should You Buy Nvidia Stock Before Jan. 5? The Globe and Mail",
-   "published": 1798622554,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798631472,
-   "id": "b9c5f13068ed6015",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "4618a626de910e5e": {
    "title": "Nasdaq futures attempt rebound: 5 things to know before Wall Street opens - Invezz",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0ZEcmJoM2RNVlB1amZGeFp4SnRqQ1FPQjNUTWVLOTRmell6QkdYMlpFbFlxSGZpZ3JhQlFjQ2VwRXhCU2RpNS1ZT2c1aGJoSlY0YTZnY19VNjBmdEZ6ZnFRT2JOMUdxQzcwRU0yTU4zOFdGRUtpOVJRU0xkcThkc2pkRnNHUjdXZ1Z6ZFYxQm9vVF8zSGN0NVQwVUNtdWk2d043Z0hLX184ellSejZ3OQ?oc=5",
@@ -2933,26 +2632,6 @@
    "score": -0.482,
    "words": [
     "decline"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c1f0e2e1c49a8c2d": {
-   "title": "Treasury yields jump to one-month high as weak bond auctions, AI worries rattle Wall Street - CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdjBWQjN2NzdEZUZRTGdJWnR1S09tcFVWZlQxR1RuTXp2VlJoNGF2NEJDM1dzbDI3OWdZQlE1eGc1a2I5cFlIczcxZ25kVm9LT2hNWXZ5bjlaeDAwUjZHQzBjOG4tVHhPald1Qll2NGQyRTRfcWh3U09RRTVDYTZNODlzczdpXy1SSWJoRVpoM0FnYThRQzItTlUySEVIandGclZv?oc=5",
-   "summary": "Treasury yields jump to one-month high as weak bond auctions, AI worries rattle Wall Street CEO Economy",
-   "published": 1798622606,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798633889,
-   "id": "c1f0e2e1c49a8c2d",
-   "score": 0.291,
-   "words": [
-    "jump",
-    "weak"
    ],
    "coins": [],
    "macro": true,
@@ -5577,25 +5256,6 @@
    "kind": "krypto",
    "first_seen": 1798641675,
    "id": "e8030031e4e4aeda",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d6d9c7d716716bde": {
-   "title": "Experts Predicted Bitcoin’s Price for 2027: From $25,000 to $150,000 - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZU45QVdaeFdzWXRJVzFETXhyWUhpMkNoRUZRN1FNdzEtaGd1OFctRDVTcUdFRVdPS0E0SVI0M0ZkX0NuUUhRNmRWV3piMjBSRkRSM1BDT0JySFpoTjBLeFdmX3k5LVBpTUxTNHpfYVhFUzRlMzVEWWlhQURhZ2NHeC1Gb00zSm9zeDJ2NGloaDFOZw?oc=5",
-   "summary": "Experts Predicted Bitcoin’s Price for 2027: From $25,000 to $150,000 Incrypted",
-   "published": 1798622806,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798641675,
-   "id": "d6d9c7d716716bde",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -31403,7 +31063,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "35d051f1dbc00a31": {
    "title": "Convert 10 DKK (Danish Krone) to LTC (Litecoin) - Bybit",
@@ -31619,7 +31279,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6b047ac34c8f24f6": {
    "title": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000 - CryptoSlate",
@@ -44959,7 +44619,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "33c7b847c1f0c439": {
    "title": "ETH price range on Dec 31, 2026 at 7pm EST Prediction Market - Robinhood",
@@ -47387,7 +47047,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "2f9d63ee8cea24c0": {
    "title": "Litecoin price Today at 11:15 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -50326,7 +49986,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "a7dea834254a4de5": {
    "title": "Claude AI Solana Price Prediction: $190 Peak in 2028 - Cryptonews",
@@ -51007,6 +50667,122 @@
    "words": [
     "surge"
    ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "aaf1f3f625640046": {
+   "title": "Tom Lee's BMNR Adds 1 BTC, Expands ORBS Stake By $7M Amid Ethereum Buying Spree - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNEhyekRKLTN5LWJZX1p0QXRQcDlQeWhMVlR0MDZLd3p4b25QSnlWTGtia2g0MHRKeVA3MHV3a2hRbW9GT1dFQWVaWkg0endFNmgtWW1Ia2xJdWd4dEx3WlNncS1QNExPY2RzWXJ0LWE3ZGFNeFRlOU1QZXlIQ0NLbzFaa1dYUHJCNjBwOWM0MHdTNHlXM2NOZzhrT1MyRGFnLWR4NDhlN04takhrU0xjRE9MOWg?oc=5",
+   "summary": "Tom Lee's BMNR Adds 1 BTC, Expands ORBS Stake By $7M Amid Ethereum Buying Spree Stocktwits",
+   "published": 1798760961,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798795882,
+   "id": "aaf1f3f625640046",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5f7147cd7403f33f": {
+   "title": "ETH price range on Jan 1, 2027 at 3am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0FXSUFaT3JGeVpNblFtUHFwc0x4QU53ZXVHV2N5RlgycEhFM01YOENIUW1RTGdacWxxbVJFWUw5MDNyc2hCX28zMVgxaVNVS2IzNjdOd0R5MDRNcUlQeDh1RTQyUXh4cGE5UFBuU2JRUy1SVkRDLXZKVHpoYmNDMWloRHlldHdrWjlyWEpNbEppTFZzZXVqS1JmNm9DM1ZhTU1HZ0N4QVItV3dCbjhaS1RSUHM?oc=5",
+   "summary": "ETH price range on Jan 1, 2027 at 3am EST Prediction Market Robinhood",
+   "published": 1798787014,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798795882,
+   "id": "5f7147cd7403f33f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "c6e71b1ed10e6a4f": {
+   "title": "Solana’s tokenized RWA market reached $3.55 bil... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORE9IRTQ4LWdoanZ0TFQ4bWNTZlFHMXRGcnI1ZzQ4bXE2Mmx5TGJMTUpqdlpFRXdnWnMzSm1za25VVk1BNnhscE00cTRncDN4aU1mYW84YkctalIxYTE4TWRyZ3RGSmtDbjZBMVVCak1ELWlQRi1CRWlxcmRTUm1aMW1POXd0Wk9lVDdKX054MWdHV2tSVC02aE9lWXZEaDNZYXVF?oc=5",
+   "summary": "Solana’s tokenized RWA market reached $3.55 bil... Pluang",
+   "published": 1798795610,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798795882,
+   "id": "c6e71b1ed10e6a4f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "108ca4a405e006d4": {
+   "title": "Solana price Today at 10:30 pm ET Prediction & Odds - Solana - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BbEZVQ2plSmx6UFF2czh0WmpQSHBRaVBsUE16dm8zOXFYYUVwbWYxdDA1eTYzalZkOVZ0R2RZc1BVWkZCb1NhUmJ0QjFDakQ3NHlyOXVsWU1EX1pWaThXb0ZuQndOWFlkRm9vX0NiS2tnSE82?oc=5",
+   "summary": "Solana price Today at 10:30 pm ET Prediction & Odds - Solana OG Prediction Markets",
+   "published": 1798773495,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798795882,
+   "id": "108ca4a405e006d4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 48
+  },
+  "3139b07eab690282": {
+   "title": "Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVjhhLWhPY25XdTdCekV0MnY1RlExdkZ0WG5pdmFDeVhabDk5aFFmblNFeWlNN3NaRTVDMVBnbXRmU2RQRm91RF92NTRHRXk0UG9feWRlQW1oSUkxRUl4MUdUaXl2eXRtdnVFMVo5eGYxZUIxRGNULXZjLXpGSm1fVUJCRE01Q0lqRmNPUjl5RFByVzZGVjhMdjFHbmdndWtNSGZfQzRNTDRtbzV3bnNuOWtaNloyODFVdlc3dEVrUDQzbnhVRDBQejJIS1ZuOFVuUk5GeHduSUM3UDhnNkJyX0pwa3hKazk5aEdz?oc=5",
+   "summary": "Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? 24/7 Wall St.",
+   "published": 1798762080,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798795882,
+   "id": "3139b07eab690282",
+   "score": 0.358,
+   "words": [
+    "institutional"
+   ],
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "403a296b065ba2f8": {
+   "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - KTVL",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVFBzeDNkTDAzYUZQUE53eFlpV1BXdkZqSXJTOW1OS0tCcGhPTHpVRjZKT2VhN0MwQlVWMHUyQVZRdkxZRnFsOWQxbGFGZ01WVXRHbGJwXzZVaUpIbms5VFFQemRDaGl2Y3phWWgybGVxd0c5blFHaW1KLWFaZ0FxZ0QtS01rX19YNHh5endoRDdhcTdZSTNKWWtnMjEweE5pZ2hTMXQtUjJrWDN3Y2xQX0NWREdJRjk3OGdhUHZYTENyTzR4Vm83T2NoSDQ3cE1rWURncw?oc=5",
+   "summary": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation KTVL",
+   "published": 1798718121,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798795882,
+   "id": "403a296b065ba2f8",
+   "score": 0.0,
+   "words": [],
    "coins": [],
    "macro": true,
    "crypto": false,

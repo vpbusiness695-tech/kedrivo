@@ -16,15 +16,15 @@
    "risk_usd": 18.33,
    "notional": 1189.22,
    "entry_ts": 1798737060,
-   "checked": 1798795257,
+   "checked": 1798795882,
    "reason": "„Litecoin (LTC) Network Sees Pending Transaction Count Drop by 92% - Kriptofoni“; sentiment LTC −0,54 (1 zpráv za 24 h); trend: cena 40,04 $ pod 50h průměrem 40,59 $; RSI 14: 30",
    "quality": 62,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": 5.34,
-   "last_price": 39.84,
+   "unrealized": 3.56,
+   "last_price": 39.9,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -72,15 +72,15 @@
    "risk_usd": 18.33,
    "notional": 1175.19,
    "entry_ts": 1798740668,
-   "checked": 1798795257,
+   "checked": 1798795882,
    "reason": "„Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni“; sentiment AVAX −0,57 (3 zpráv za 24 h); trend: cena 5,510 $ pod 50h průměrem 5,637 $; RSI 14: 33",
    "quality": 79,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.15,
-   "last_price": 5.558,
+   "unrealized": -14.56,
+   "last_price": 5.574,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +128,15 @@
    "risk_usd": 9.12,
    "notional": 725.39,
    "entry_ts": 1798758666,
-   "checked": 1798795257,
+   "checked": 1798795882,
    "reason": "„Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin c“; sentiment ETH +0,11 (44 zpráv za 24 h); trend: cena 1 598 $ pod 50h průměrem 1 619 $; RSI 14: 45",
    "quality": 75,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -3.93,
-   "last_price": 1605.35,
+   "unrealized": -5.53,
+   "last_price": 1608.88,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -168,6 +168,62 @@
     }
    },
    "base_risk_usd": 9.12
+  },
+  {
+   "id": 145,
+   "coin": "XRP",
+   "direction": "long",
+   "entry": 0.744935,
+   "sl": 0.7396507506954036,
+   "sl_initial": 0.7396507506954036,
+   "tp1": 0.7528613739568945,
+   "tp2": 0.7555034986091926,
+   "tp": 0.7555034986091926,
+   "qty": 2883.9910321302245,
+   "qty_open": 2883.9910321302245,
+   "risk_usd": 18.24,
+   "notional": 2148.39,
+   "entry_ts": 1798795882,
+   "checked": 1798795882,
+   "reason": "„XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Fin“; sentiment XRP +0,36 (18 zpráv za 24 h); trend: cena 0,7449 $ nad 50h průměrem 0,7448 $; RSI 14: 58",
+   "quality": 66,
+   "trend_ok": true,
+   "suggestion_id": null,
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -1.5,
+   "last_price": 0.744935,
+   "sign": 1,
+   "kind": "papir",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 0.5,
+   "sizing_phase": "A",
+   "news_source": "Google News: XRP",
+   "news_title": "XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Finance",
+   "fees": 1.074193,
+   "slippage": 0.429677,
+   "funding": 0.0,
+   "funding_ts": 1798795882,
+   "trailing": false,
+   "atr": 0.003522832869730878,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +1.7 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 36.48
   }
  ],
  "closed": [
@@ -11670,14 +11726,14 @@
   ],
   [
    1798794669,
-   1813.94
+   1805.65
   ]
  ],
- "next_id": 145,
+ "next_id": 146,
  "streak_reset": 1798648869,
  "pause_until": 1798735269,
  "equity_last": [
-  1798795257,
-  1813.94
+  1798795882,
+  1805.65
  ]
 }
