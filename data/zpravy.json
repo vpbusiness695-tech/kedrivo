@@ -1,46 +1,5 @@
 {
  "articles": {
-  "a886a51366a3b84c": {
-   "title": "Bitcoin, Ethereum, XRP, Dogecoin Edge Lower Ahead of Fed Meeting Minutes: Here's Why This Analyst Remains - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNU16WTN4ZWR3ZFBaNUtiS0NHOVk2ZUtOZ1YxYUZFZzdyRWNlUEp5TmotVnlOby1IQzJDR1JjbXA0dGxZeTRXSkgzSFI0NVRsbkZDa3JyZWU0STF4ZmZJcEt3WVJhR25qTVJDUGFpM2R2WmJGY3hRR0tfdEMxVVhoZnhXMlBfeENHMjJIdS1qMkQwS1FGM3I3STdWOGNfODR5UjdjeklfZDN1ZjFk?oc=5",
-   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Edge Lower Ahead of Fed Meeting Minutes: Here's Why This Analyst Remains Benzinga",
-   "published": 1798596803,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798597277,
-   "id": "a886a51366a3b84c",
-   "score": -0.221,
-   "words": [
-    "lower"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "ee0fc46850057138": {
-   "title": "Promotion B: Complete Tasks and Earn Campaign Points to Share $1 Million Worth of NIGHT Rewards - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPODlMX2dhQTU0YmcwdVFJdFBmMDFCdXFOZE9OWEplQ1Nid3AxLVl1LUdoSEoxNlQ2dUVTbWZkb3IxVmdmRzAtMmJjVEp2MUMtQlFGakdOVGF5SW1zQVFodVBVVm5PRXp2ckRDZF8xdzh1OVZQT3BsTm82UzdoWEF1S1JyTk1PRG8?oc=5",
-   "summary": "Promotion B: Complete Tasks and Earn Campaign Points to Share $1 Million Worth of NIGHT Rewards Binance",
-   "published": 1798597214,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798597277,
-   "id": "ee0fc46850057138",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
   "c744d6f4ec6af2fe": {
    "title": "Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CWnF2V1RINWl6UFR3eWV4elloUVE2T0tpM2k2UWtwZUtOSW5sRnRwTEpWX0Q0QUlxYllPRTZaNEtiYmU5cUlGNXlCTVY0UzlFX1VXQzhud0NIM3MwREo1U0VnNlNFSXNz?oc=5",
@@ -61,25 +20,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "d681f4779e5f3be6": {
-   "title": "Ethereum pauses automatic attester slashings on January 7 - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeWtXcVp0NzFDZ3NPLUJQT2x1bmdVb25scTg4Zi14T1dOcTd4R0JTaVBXTUYyNmhpOURMbm9xVzZlYjI4c2FhVzNremx4b0J1QU92LWRpa1FoZ2lwaDQ1cm5aVjI2Z243cmtJaDMtQ1lOZTlYa3Z0Z1g1cGVaMGNBNXB6dUdlUXZ6Y3Jsd2pwLWI?oc=5",
-   "summary": "Ethereum pauses automatic attester slashings on January 7 grafa.com",
-   "published": 1798597189,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798597891,
-   "id": "d681f4779e5f3be6",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "1d5e9028ff379e9c": {
    "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
@@ -194,31 +134,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "529eddb0465f8796": {
-   "title": "Bitcoin, Ethereum, XRP, Dogecoin Edge Lower Ahead of Fed Meeting Minutes: Here's Why This Analyst Remains 'Incredibly Bullish' on BTC for 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQTzVnMGxLdHBlSHhWLXpqOUpyX1c4WnpTaDRGWGpEM3NpY0xrSFZPTmJDTDdaZnplWWFnc0hZS0t4Q01RdW1Cd0hPbjFUaVdLdFB4UmJtMlRDWWdCN1NsUWljR3BGSFpWTENnVnMwTVV2QXBHMDRhX0wwX0M5R3d6RDVpNFVHWWk0XzdPQWJ5YU5jTHlnbHNlT29scnc3S0hHWXJOXzJCVWVnQWJkOHlWOUNLekdTaWJaSXZTLWM1b29BYTJsUl9yUUY1cjQ5MVA4d3ZmdjNKYUc1MUN3ZG5KSm5CX2tnUlFBR1l5NXBCd1UxX1hPcjlvbTZtYnZmb3k3YzBGWXVaNjBWVmlPZTh2MFdWLUZTU1l5VUtEQkhHOFc?oc=5",
-   "summary": "Bitcoin, Ethereum, XRP, Dogecoin Edge Lower Ahead of Fed Meeting Minutes: Here's Why This Analyst Remains 'Incredibly Bullish' on BTC for 2027 TradingView",
-   "published": 1798596780,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798601508,
-   "id": "529eddb0465f8796",
-   "score": 0.588,
-   "words": [
-    "bullish",
-    "lower"
-   ],
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP",
-    "DOGE"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "6f552d5584dc06ea": {
    "title": "Initia L1 Sunset: INIT Moves 1:1 to Ethereum as Claims Target Late January 2027 - Cryptonews.net",
@@ -374,29 +289,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d94ed5ae0a589f01": {
-   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd24wcXhNcm1rSlRZUE1nSXNQNVBJaF9CbVNubVk0SEpjVWRCVUlKc2cyRER1V29naXFCOWlIaHFkQUN6STFnWkQ3QzAzOTJGaUNLejAtWVFaMmhCYzYzc25BMVViUWlVY0xWU3o0VmxQRFVtd2ZIV3cwM1IzMXlHVTFDekFZYk9jSEdFR2lHZXp5Z01mOVRGMmxaa2ZoUEo2UDNySA?oc=5",
-   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
-   "published": 1798596834,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798602090,
-   "id": "d94ed5ae0a589f01",
-   "score": 0.291,
-   "words": [
-    "crash",
-    "recovers",
-    "surges"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
   },
   "f861076a6a7ab86e": {
    "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin - CryptoSlate",
@@ -558,23 +450,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "4e1135dc77f13108": {
-   "title": "BitTorrent [New] Price Today | Live BTTC to USD Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TdjFvUnNFSTBMXzFkWlF3eERoaGotdTc0WUFaMU9wbi1wWmNmQzlHNWt1T19wNnlWODNUMzdaNHFhd2dvXy15blhXMDlvb0t2WV9ITHdwZVRkNmtMakln?oc=5",
-   "summary": "BitTorrent [New] Price Today | Live BTTC to USD Price, Chart & Market Data Binance",
-   "published": 1798597059,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798602672,
-   "id": "4e1135dc77f13108",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 6
   },
   "85e8f929798f800c": {
    "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’ - TradingView",
@@ -1407,23 +1282,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "313ff13fdd27a03a": {
-   "title": "Promotion B: Complete Tasks and Earn Campaign Points to Share $1 Million Worth of NIGHT Rewards - Binance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFpfRXgtU3kxRTE3SGN0SnNsZnBGdS1EY18xRWVWdEM2Rk0zZXpwT3lQcU5oNG45eC1DS19oWk9ZcktWQTBRdUF5R2tTblNkWUtlMWRQbEc3NWg4YmxoVVlLYXh6VGtBTDktd1ZuT3VlTjI3NUlfUWJzTHc0SFpxMlZWSE1TM0F4cW1Pa3VYOUk?oc=5",
-   "summary": "Promotion B: Complete Tasks and Earn Campaign Points to Share $1 Million Worth of NIGHT Rewards Binance",
-   "published": 1798597132,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798608071,
-   "id": "313ff13fdd27a03a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 2
   },
@@ -10115,25 +9973,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1b8c22ceeddba033": {
-   "title": "Ethereum pauses automatic attester slashings on January 7 - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVQyemtPTUgyNjhieXFPbm9veGo1VW0wOXU3N0ZSZkcyWU5lSk9MQW43d09XTFBCMXhmZTNTczhMb21YbU9wblVSR1hEaldNOWF1bHlJeXRESE5zQlBuUTBpd2hwZXM4eEYyTy1MMUFuXzhsbE1XNC1JeG9GamxwazFrRy1PQVRwV1JlUUVFb1RaV2Vp?oc=5",
-   "summary": "Ethereum pauses automatic attester slashings on January 7 grafa.com",
-   "published": 1798597189,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798637494,
-   "id": "1b8c22ceeddba033",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "6087f25564266d42": {
    "title": "Coinbase discloses $87.5 million Solana deposit exploit - grafa.com",
@@ -20509,27 +20348,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "387b7976ce543541": {
-   "title": "YZi Labs buys $1.4 million in BNB Standard shares, lifting stake to almost 21% - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4VDNmLUlKX01PeFZ3YW9FdXdmbHZJaDcwWTd1YkNhbXJBRXFMc2RsQVEwN0RTVURYdDlMUkdpZUZWY2M1dGdULUFpVFdvTDloRXpsUjV4WjA?oc=5",
-   "summary": "YZi Labs buys $1.4 million in BNB Standard shares, lifting stake to almost 21% Cryptonews.net",
-   "published": 1798597162,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798662072,
-   "id": "387b7976ce543541",
-   "score": 0.482,
-   "words": [
-    "buys"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4d2a02d6b38c0362": {
    "title": "Bitcoin falls below $49K, investors use UE mining program to easily earn $10,000 a day - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LSWg2VEE3Y0lDcXpfdGh5ZVJTVHlaNTR0T2VfbDhienlvb1M1bk1Qc3prb3h5TEZiT2JQazNraWZFcTdrYWdiNUdITUI5aEI0QWNyZVhRZlY4QUZCSFVmdEZGei1xeE9KT0NOVlNaQQ?oc=5",
@@ -28185,7 +28003,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "754c70b95582a808": {
    "title": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
@@ -31152,7 +30970,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "768c6bd7debc37b2": {
    "title": "Why Is Bitcoin Up Today? Quantum Compromise and a Squeeze - FinanceFeeds",
@@ -31883,7 +31701,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "ca6c90b6ca6384da": {
    "title": "Can Bitcoin Fall to Zero? James Thorne Has an Answer - Cointribune",
@@ -32992,7 +32810,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "b38c2b0efac2124d": {
    "title": "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm - Stocktwits",
@@ -33166,7 +32984,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "f4fb91bdccf9880d": {
    "title": "$1.2B in Bitcoin transactions uncovered as Cambodia charges North Korean - Crypto News",
@@ -34061,7 +33879,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "ec91a3c192139fc5": {
    "title": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions - Anadolu Ajansı",
@@ -35856,7 +35674,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "93ed35ea55103ab8": {
    "title": "Where are Bitcoin, Ethereum and Ripple heading? - FXStreet",
@@ -44886,7 +44704,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 4
   },
   "6abc57e5bceefa49": {
    "title": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era - The Motley Fool",
@@ -53067,6 +52885,47 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c0267770ab11fb7a": {
+   "title": "New York eases stablecoin listing restrictions that have been in place since 2023",
+   "link": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
+   "summary": "Exchanges with approved policies must review each qualifying coin and give regulators at least 10 business days’ written notice before listing it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798769439,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798770068,
+   "id": "c0267770ab11fb7a",
+   "score": 0.716,
+   "words": [
+    "approved",
+    "listing"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b5e8f14daa6c0d59": {
+   "title": "Ethereum Researcher Warns $500M at Risk from Pairing-based Cryptography - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbExQTXVGYXRyY3dicy1nLW9LOWZWUVlOTWFyRXBnNDVpR1MteHNvYzZOLVRyV0VvYVpidE5pLTRLbGk5dFlkLXRKSHgtRDl0YUVfd2U0d0FuUEFmMkxabjVkZDBKcVVMMkw0YVl0SkItLThiQ1lQMmFFSnlBZXB3bEVMTjZ0QWE2T3YzVGNzZ3VRQQ?oc=5",
+   "summary": "Ethereum Researcher Warns $500M at Risk from Pairing-based Cryptography Briefs Finance",
+   "published": 1798769700,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798770068,
+   "id": "b5e8f14daa6c0d59",
+   "score": -0.482,
+   "words": [
+    "warns"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
