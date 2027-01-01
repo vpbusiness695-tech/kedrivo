@@ -1,46 +1,5 @@
 {
  "articles": {
-  "70b667d88122dc38": {
-   "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
-   "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-   "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
-   "published": 1798669862,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798669884,
-   "id": "70b667d88122dc38",
-   "score": 0.691,
-   "words": [
-    "adoption",
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cb30532f09c266ba": {
-   "title": "What Would 10,000 XRP Be Worth in 2030 Under Different Scenarios? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnZfLTZDbWJUbmJlbFFsRnE1QU50NVVYU1JYZ0tJNU9OQmZFelVMT05kZnlkdFY3ZEFGaC1NdE1sUmtrNlBzeElHV1U2c1dYOXdRS3NBRzFMRFpVVE9ldXNJU1ZzXzdjLTY2M1V1RWF0d2pEVXZmNTlIU2g0TFdkM2t1X0EwbUdkY1l0eWxoWFgyOEJiM3l3?oc=5",
-   "summary": "What Would 10,000 XRP Be Worth in 2030 Under Different Scenarios? Coinpaper",
-   "published": 1798669596,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798669884,
-   "id": "cb30532f09c266ba",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "ad82058a6e147020": {
    "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
@@ -147,27 +106,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "5868b31c9d1ef5f2": {
-   "title": "Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market - The Block",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUpWMk9YTWFNbkdTV0tUbENqREFUdTV2YTgzRHd3YWgzZGIxZ1hKd1N4dzI0RnpMWGNuU1VPUVBzOXJaaVNSaFlJZFFtWk51c2FibHl2czRKLWJJaGVfSmxxMl9qU2t3YmtrZWdHZnBZckM5a3pwNmlLYXlVVmRabzdQZE1pUHQ1ZnVtVjd6bHBVdkJTZ2NDYTdRTmxOZEp4cDZtSEc0VVZVYkRWeVJFRzR4NXNraG5qTjJqUlN5Wlp2b1Q3MTRoNFYzRk1YcGs1RV83RnJn?oc=5",
-   "summary": "Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market The Block",
-   "published": 1798669862,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798671076,
-   "id": "5868b31c9d1ef5f2",
-   "score": 0.537,
-   "words": [
-    "recovery"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "518b651ef32618ca": {
    "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine",
@@ -527,23 +465,6 @@
    "words": [],
    "coins": [],
    "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "34afb05114a3e270": {
-   "title": "Fed Minutes Show Nearly All Officials See Further Rate Hikes In 2027: 23 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb2h6aTZnb1RsZWlmQnVwNnBaNnlmdUxsOHUwNmhTMVBCR1h6V1kwelJrTVRHQm4yR3l0VDhOOHdUN2YzMVhZSWMtUy1jSDJvbHlMNkhpem93MUFINkpYRGUxSF94Ujlmc3VfUkFCbzNoNk9CZVRMNGRpSHZROTBjeXozVmo0ZzdRZFJUeFdXWndjZ1RESG41LWJYV1oyOTlPYjhmZmZ2bGFYVWw3dUdySVlyMWxSOWRucmxsN01fTXRXZFVWQWd4NDdnaFdKRGZORlZLYVFSa2xLdw?oc=5",
-   "summary": "Fed Minutes Show Nearly All Officials See Further Rate Hikes In 2027: 23 outlets compared NewsCord",
-   "published": 1798669321,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798672885,
-   "id": "34afb05114a3e270",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
@@ -1042,25 +963,6 @@
    "big": false,
    "cluster_size": 28
   },
-  "c81b5ffb4aa098cf": {
-   "title": "Dogecoin price on 30 Dec at 5:30 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xd3hRQmZJMklINzNMOW9xTmRhcUxVWWRFeGdZTHhiZHp0S0JLei1SUExCRExwamcwbml4NG9FNF90WnpDM2NRV2VILUo3VExwdkx0a1dxZ2JMMEo0TXRRMktVQnc2Yy16T29adU9sWVdlSkdzRFE?oc=5",
-   "summary": "Dogecoin price on 30 Dec at 5:30 pm ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798669800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798675874,
-   "id": "c81b5ffb4aa098cf",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 50
-  },
   "6c2cd43ce3e71933": {
    "title": "Dogecoin price Today at 8:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LRjVuSXZWV2NoVlZfNEg1ZTlSN3RIZWE2X1VSN1REb1NwTnZCRFpkSnA2TXQteEE4cmhwU1A0ZGdpTEgxanlPOXdfZGZMQklNUHZyc29aU09Wc0NBZElPUTlZU0UxRUhkUlFvVjlvaXI2cDlWOGc?oc=5",
@@ -1115,23 +1017,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "85f30bae19ab574b": {
-   "title": "Fed signals more rate hikes - Semafor",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rMnRMb3NYV0kxYUtZTjhIY3paNWIyNHR1M1pwWThYT2RsRW96dS11RGJSSllaU28yZjRVdmxpQjlScEJZY3NDOGtBcFNiQ05lQmt0eHIwWDladlgtdUFZRWs4YTlMNnFZZTZtV284N2pLNVRZZmdNUFp3?oc=5",
-   "summary": "Fed signals more rate hikes Semafor",
-   "published": 1798669560,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798675874,
-   "id": "85f30bae19ab574b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2de719283b24c957": {
    "title": "4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times - The Motley Fool",
@@ -4995,23 +4880,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b29adc6238dad6fb": {
-   "title": "Fed signals more rate hikes - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWZ5QjhtRE1yQkhMRVhHamtEbGxRSkU2WllFS2hlY1p1d1ViTWxvYjRXWXc1Y090OVc3bFJESXEtSU5qU3pZV2dCb2VONVVsXzgzMkpiQi1zaVBaVFZXVFFDZFRJd3ZXcm42VkNNN3NPY2Vwb1NKd0JNUUZEOEI1M21CRVFFMkZIc1Q4OU5feGwwNmplNFhV?oc=5",
-   "summary": "Fed signals more rate hikes Yahoo Finance",
-   "published": 1798669583,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798698691,
-   "id": "b29adc6238dad6fb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "f38c34aea2893fa9": {
    "title": "Gold price falls again as the Fed signals more rate hikes - Kitco",
@@ -20406,23 +20274,6 @@
    "big": false,
    "cluster_size": 4
   },
-  "ddfcea99cb945d10": {
-   "title": "Arm Holdings PLC - ADR (Derivatives) Price (ARM/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80aU1ac3ljWkdzYVdfTjJvdXRmMHM2NEc4SlZlT0RnZndrOUFLQklSY2JPOXN6NjMzamhiMXhWSFhHUzdIRUoyWUEyeVI0RGg4dWR0c244aVVLSm9WSVpSX2JKcnhpUHdPc1AwdnZ5VE5rSXpYWTdJ?oc=5",
-   "summary": "Arm Holdings PLC - ADR (Derivatives) Price (ARM/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798669680,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798743695,
-   "id": "ddfcea99cb945d10",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "11b1f19d2349d7f2": {
    "title": "Polkadot (DOT) Faces Crucial Vote Involving Over 2 Million DOT Today - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaVAwbFZjY2EwM0VTeHptb19BNVZvbjYxNFZxNjdsZ09LeEQ4bW1xaVAwRUc5bWtKRXY5VVBKLXp2SnBkMHNJV0dCZzNYMlNULWt1ZVlNMjhOVWVmRlFLVFAwRlBycEJ5VTRvZTNDMkstU0Q3WUFJeUY5bjNkdFBFeUE0NDg?oc=5",
@@ -27952,7 +27803,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "e7b09222fbd5ea85": {
    "title": "eCash Price (ECX/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -30154,7 +30005,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4a0e66d0b4bdafe6": {
    "title": "Naira Ends 2026 on Stronger Note, Trades N1,381/$1 at Official Market - Business Post Nigeria",
@@ -31744,7 +31595,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "7034f4c63cba4e95": {
    "title": "Dogecoin would need to rise about 117% from $0.... - Pluang",
@@ -38632,7 +38483,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "a7f880e42fd756fa": {
    "title": "Wall Street veteran warns Anthropic stock investors about Nvidia - Yahoo Finance Singapore",
@@ -39054,7 +38905,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "b7cada83e99e2314": {
    "title": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Nasdaq",
@@ -39746,7 +39597,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "bc46b21d70c57f67": {
    "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year - Yahoo Finance",
@@ -39782,7 +39633,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "c5cfc62e50a110e2": {
    "title": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia - TIKR.com",
@@ -40023,7 +39874,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "df58e84d8b13730e": {
    "title": "Dogecoin Closes 2026 With Unusual Death Cross: Potential 2027 Scenarios - TradingView",
@@ -40078,7 +39929,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "c170ae4734a34d2d": {
    "title": "'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk. NVDA Sank 27% in 2026. Here's What It Means for a 64-Year-Old With $200,000 in NVIDIA - 24/7 Wall St.",
@@ -40473,7 +40324,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "d4850a87d33389a4": {
    "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - Nasdaq",
@@ -41319,7 +41170,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "1555a3405ddf81dc": {
    "title": "Cardano’s 16.25% 30-day drop keeps its trend bearish - Cryptonews.net",
@@ -42428,7 +42279,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "4844cda5495b4ad1": {
    "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA - The Globe and Mail",
@@ -44090,7 +43941,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 8
+   "cluster_size": 9
   },
   "da750e44070b0b8f": {
    "title": "China Targets Crypto Transfers Tied to Cross-Border Gambling",
@@ -44799,7 +44650,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "7d4dbd3411f90c75": {
    "title": "Dogecoin price on Jan 2, 2027 at 5pm EST Prediction Market - Robinhood",
@@ -45534,7 +45385,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "dc44f29c202795e8": {
    "title": "IRS staking relief may not lift payouts for some overseas Ethereum ETF investors - PrimeXBT",
@@ -45928,7 +45779,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "635e8ddf7a06f5e2": {
    "title": "Dogecoin price Today at 10:30 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -46021,6 +45872,100 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "78ed97fcbd9f3938": {
+   "title": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0RINHpWVXB3MWlxWkFodVRGSGd5Z2xScTRnWC1xUHJwYXBnMHlUbHptZ2JCQjJsbS1vQi1zdl9ucUtEQ2wyU3JnS1p0WWRPdDZ1Qll3c1ZJRTJWQjVPRWVnYXhOV3ZJNUd1X1JqOVBoQU9ZUGtqeGxFUzFEcFp5YnNabzZ2bk5za21NcHZWeGhmdlhFSGhRb1lfVkhkdw?oc=5",
+   "summary": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000 Yahoo Finance",
+   "published": 1798840928,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798842677,
+   "id": "78ed97fcbd9f3938",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "47e2d1ef1b201810": {
+   "title": "Bitcoin to Finally Reach $250,000 in 2027, Billionaire Draper Predicts - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRWczUDFJZXVwbG9hM2Y2SnVWdXhMQTkyeHlKbFlSTHFQd3VYSDdadnFibzJfUHlOSnN4M3ZhQmZiV3lLSFNkSkFzZ1d5RjVMUUJiWGdKYkhOVTl5YnplZ25yTDNYdGhtSmpYay1KQlQyOWV2Q05VbkZSWFF0ZkdRSnI2NmFCbFhQbGFKNVZHaXFOenVMcmR1Mmc4Q1JjWF9CaE9wSDlqOFFhTWFqaWFUN2ZpVTNJQ3hmSmtDM3dWemxKeGRx?oc=5",
+   "summary": "Bitcoin to Finally Reach $250,000 in 2027, Billionaire Draper Predicts TradingView",
+   "published": 1798832864,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798842677,
+   "id": "47e2d1ef1b201810",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75b80ed0b70f3617": {
+   "title": "Bitcoin drops under $47,500 as reports point to a possible US attack on Iran - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV0Nua0JoUGlYQUlFN1AtTkppbjFMbnJDMGZpQlRvamJZMko5XzRmYl9RbzNteU4yRk9zNDVIM25taDVrYUVycEFJbGRMczg1dEN4MHIwdFJiQndOVmRRTHdZaHhVbUVvVmpPelh3MTdkUWJjS09UN1pGUVlOVHR0bHlUdHh1R1g0YmY3Q3c4b0J0dG5TcnpQdXJiOThfNTZSMnc?oc=5",
+   "summary": "Bitcoin drops under $47,500 as reports point to a possible US attack on Iran PrimeXBT",
+   "published": 1798840936,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798842677,
+   "id": "75b80ed0b70f3617",
+   "score": -0.537,
+   "words": [
+    "drops"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3ccb8c526ade7796": {
+   "title": "It ‘Makes Me Feel So Uncomfortable’: Suze Orman Said Jensen Huang ‘Doesn’t Have Integrity’ But She Was ‘Holding On’ to Nvidia Until Trump Stepped In - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR01hMmp1cU9taHl2Wk1WeFBEcnAwS1RIUEcyX1NaN19WTVprelZvQkZnczBPeVFfd3BmVjZjUEJucUdMdThGSkd4Y2Zia2N1S1J1VGNLS2hOYlJZbTBoVnkxSld0aVQ2dVhrbm5fRzZQLXhpcFczRld0WlIxLVRvZlA5UkI3YS0xSEwwRUwydkhTY0w1dU9oNE5JTlFOaWZCRWc?oc=5",
+   "summary": "It ‘Makes Me Feel So Uncomfortable’: Suze Orman Said Jensen Huang ‘Doesn’t Have Integrity’ But She Was ‘Holding On’ to Nvidia Until Trump Stepped In Yahoo Finance",
+   "published": 1798819203,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798842677,
+   "id": "3ccb8c526ade7796",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3d037cd79c67a6c8": {
+   "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ0ZUbHdEbEI0REZudjJlRXpZOG05WEJGbHI1dnAyQlF2UGM3aWg5bWlqdXRzamkyeEVrMHNGanBjTFJtVGJGQWszSTlHTXJNWnJPZy1JdFlMYUd0bFRMa2VRZUQxVzZ4TGd2RkxtX0doakdGM3RPYVJiMk1WaHBXdS0wYl8?oc=5",
+   "summary": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors AOL.com",
+   "published": 1798820403,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798842677,
+   "id": "3d037cd79c67a6c8",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 9
   }
  }
 }
