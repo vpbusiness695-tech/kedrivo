@@ -18,9 +18,6 @@
  "navrh-LTC-long": 1798128097,
  "navrh-ADA-long": 1798641675,
  "navrh-BTC-long": 1798235470,
- "zpravy-40c789cf3f5e503c": 1796986263,
- "zprava-40c789cf3f5e503c": 1796986263,
- "pauza-papir_graf-1797072780": 1796986888,
  "zpravy-e8a1fedab513df45": 1796987466,
  "zprava-e8a1fedab513df45": 1796987466,
  "zpravy-75b4e8c756fcb9ff": 1796988682,
@@ -4041,5 +4038,7 @@
  "zprava-2f45600187bc67bb": 1798795257,
  "zpravy-98a46de8961fc829": 1798796474,
  "zprava-98a46de8961fc829": 1798796474,
- "pauza-papir-1798883400": 1798797061
+ "pauza-papir-1798883400": 1798797061,
+ "zpravy-91c9bdb8c3504a62": 1798801288,
+ "zprava-91c9bdb8c3504a62": 1798801288
 }
