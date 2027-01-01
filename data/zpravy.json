@@ -1,149 +1,5 @@
 {
  "articles": {
-  "f98c3852c14cb320": {
-   "title": "Ethereum Researcher Claims a Faster Attack on P-521",
-   "link": "https://thedefiant.io/news/cefi/ethereum-researcher-claims-a-faster-attack-on-p-521",
-   "summary": "Antonio Sanso reported a theoretical speedup, not a practical break. Bitcoin’s proposed Waystone upgrade would let wallets rely on P-521 alone.",
-   "published": 1798633064,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798633291,
-   "id": "f98c3852c14cb320",
-   "score": 0.197,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "d8c5853239b1a706": {
-   "title": "Binance’s Stablecoin Outflow Streak Ends on Ethereum",
-   "link": "https://thedefiant.io/news/cefi/binance-s-stablecoin-outflow-streak-ends-on-ethereum",
-   "summary": "December’s net inflows of tracked Ethereum stablecoins offset about 17% of the $11 billion in net outflows from September through November.",
-   "published": 1798632697,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798633291,
-   "id": "d8c5853239b1a706",
-   "score": -0.462,
-   "words": [
-    "inflows",
-    "outflow",
-    "outflows"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ad039136505b8985": {
-   "title": "Satoshi Nakamoto’s Estimated Bitcoin Holdings Rise to $54.3 Billion as New Research Identifies 20,800 Additional BTC - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSDhwX2VtMVBHcFZsNExzYXBGRC1tc3YxRnRZQmhkNFEzYm44c2RMbS1qY2t4dDhBeFZXSjVFRlRXdEw3MGFjTmt0eXp5dGZVdy01MEZXQ1lqZDhsczhyQnZBSzBialdtdHNQOVZUTF93bGRiN3dlbkVBZExCSkNtRlFyS0VjempHREpOUTg2azJzWVN1dEhUVERFRm95QlFKTjdDSmhoOHVpYmpZNTJJUkFDR0NHblFTYTRYVDVzVER5WHJlcmlXb25ZbWo3V0dQSTc3UFJB?oc=5",
-   "summary": "Satoshi Nakamoto’s Estimated Bitcoin Holdings Rise to $54.3 Billion as New Research Identifies 20,800 Additional BTC FinanceFeeds",
-   "published": 1798633070,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798633291,
-   "id": "ad039136505b8985",
-   "score": 0.422,
-   "words": [
-    "rise"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "89d173faeb339eb1": {
-   "title": "Ethereum Researcher Claims a Faster Attack on P-521 - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZmo3RGotNXdndklSdW5ON3ZaQ2dQTmdCLTVqR1ZNQmpYNDZjYTBoaEV3TFpwUGR5R2dvSzZVVkEzSmxFdWQxZUpOM0U3aXZHbEY5THpZamNKWE1oQjZNeDN3aG5CZHhlNmtOcDZDLXV6OUpoazZ0ZVJDUGJzMmZHaGI0a0hUTW1vN0pj?oc=5",
-   "summary": "Ethereum Researcher Claims a Faster Attack on P-521 The Defiant",
-   "published": 1798633123,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798633291,
-   "id": "89d173faeb339eb1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "3bc81695642cae38": {
-   "title": "Binance’s Stablecoin Outflow Streak Ends on Ethereum - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWdVR3RZRjhtUjhWQ1hlZkkya0poT1VSWmRQQ2lRYy1ZVlJlS3dKV0dBd2RURUVxUUd5M2EzcHVnRTJaUVEyWG1tWkZmUmNQdUZxelN5dHhXVVRjeVVCWm9OTHpYenpkZW5raGh6LTNEOFRKRS10M0FfZGQyS01sZWNrRDJxYUF1XzZYVA?oc=5",
-   "summary": "Binance’s Stablecoin Outflow Streak Ends on Ethereum The Defiant",
-   "published": 1798632737,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798633291,
-   "id": "3bc81695642cae38",
-   "score": -0.635,
-   "words": [
-    "outflow"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "f35abfa98dfadc92": {
-   "title": "Stellar Gains Ground On Ethereum In RWA Market - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsaHdQdHBCZGx2cDhaRjAyUElfN3ZPb25lME51VjFtMmVVWnlLcnpyU1MyYVdVa0NaREdyVU53WEtyVkJIc0E0WFF4bXRPdjdiZjVyUXhzWEpKVHpLZU42MEc0T2tEckFDMDBHOGJLSFZDOEdKUTNPOQ?oc=5",
-   "summary": "Stellar Gains Ground On Ethereum In RWA Market DailyCoin",
-   "published": 1798632780,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798633291,
-   "id": "f35abfa98dfadc92",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f39296f3a2e88fb0": {
-   "title": "Cryptocurrencies 2027: the 10 coins that matter, and why - CryptoTicker.io",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IWXJtcE93b1RfY29UTjgzUjNPa0hKV1UwMnpaVExTcG94aTBPR3UwS05hT3Y2ZHZ5T3J5cHZjT1NfbW1nLVEwS3ppOWl3U1h0cGRnU1V0UVpYSFZETHBMU2d0TTlUZzFmZkUwR3h1cXpPUGwzTzhjOV93?oc=5",
-   "summary": "Cryptocurrencies 2027: the 10 coins that matter, and why CryptoTicker.io",
-   "published": 1798633118,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798633291,
-   "id": "f39296f3a2e88fb0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "71cc5a7819ef4e49": {
    "title": "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027 - GuruFocus",
    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPMkJwWko2d0tuaEM4cnhlNTZxU1lsQ1hQYk9heWtxa0tWUFlJa283ZGxKMms2ZHNWbERYVGNvRkRIa1dNSFdkYjgwM2pidG40V1I4a0wzeXQtQ2ZfZGQ2TXYwYjJCYmNuTVo4YmNoWmctSVlJaFdCR0ZsY2hzMzgxMHBTSkE4UFRfSW9nZEhuNElMWE5LcHhBTFhrNnlSQ3RCenpXWXNBM1VpdnFKRldTbjluSTY1amktRGFmcUVLYlo5VjZwQVZQX3E4RjhkUHN0NjNnU2N6RUNsZjFqR1N1a1RnS0hlRGhWdWUtallPN01JRjlVR2pjUG5GcHAzV1ZORGZWcE1VMlZzZ29tRjF4WldkNFRFX2l4ZEYwU1lkQm5YTGwtUGVxQlV2YVJoOUtmQzJ1ZUZhY1B0eGxsUDNB?oc=5",
@@ -276,25 +132,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "3c1cdde88ca1d578": {
-   "title": "Bitgold POCP Upgrade: New Protocol Could Restore Minting - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZGRUdXA1d3JTVldmbDE5U0V2dUdvSkVlMGtobHpzX19NcEN2TW1Ya0RNeVliNEh1cjBpUW02M1VWendvd3MwOTVRNFczcVNJd1dWcXJxdFUtLXYwSENiMXI1WlJkNzQ3R2p6dXQ2TllPRFB6S29Sck9UTGx2NS14MA?oc=5",
-   "summary": "Bitgold POCP Upgrade: New Protocol Could Restore Minting CoinGabbar",
-   "published": 1798633200,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798634473,
-   "id": "3c1cdde88ca1d578",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "6bafffd838543184": {
    "title": "What Is Hinoki? Zcash’s Proposed Post-Quantum zk-SNARK - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdHYxUWF1dG5zcXJLLXY2N0xZQjBOZjhkN0JOM0N5eXlpQ0phR21la0VPWklraFJVT1Q2a0xxdXZGRDV4d1VfVVk0M2FjWG9MNU14ekJhODkzb2lOMjBXRHlNUWI1bDJ6TjVRelp6dUtFNk5mRERlUVppbkZXZ1NEa1ZhQkI?oc=5",
@@ -311,23 +148,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "2e431c62947f49b2": {
-   "title": "Vietnam Sets Joint Oversight for Crypto Market Pilot - NameCoinNews",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS3NJTEY1WU55NE5QQWFTcnRkWkY4bm1jd242QWVxcEhHSDR1UFFwcG5tSjF0RzhhMXFrbnlBeFlXN0o0Y0h2WkVFenA5WUVkc3FRY2lOQUQ3TE9XRUJnYjM4b0hGMURRdG12UXpMYjBXWEVwN0hWQ09GWjhPTGtxX1U5WVV5Zw?oc=5",
-   "summary": "Vietnam Sets Joint Oversight for Crypto Market Pilot NameCoinNews",
-   "published": 1798633094,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798634473,
-   "id": "2e431c62947f49b2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "72b81abd10990659": {
    "title": "Markets fall for 2nd day amid bank sell-off, US Fed rate hike fears; Sensex down 635 points - The Tribune",
@@ -459,23 +279,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 13
-  },
-  "fdd0e49e4c8248a9": {
-   "title": "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaUViTUh3Zm9VTU1nZ3BLOUg3T2ltRzB3U1dsUjZEODdmVEgtNXJLcFcxYXZlcFo4aXZFenlXR0E4eFItekRqTktyRFByX1lka005SEZfeUhMRXJLalhUNTM0WlFERS01V01vaXBYMk5UaGs4Nk1ZcTFHSTZrLWhUMXJzQTc2MlJ6d2ExV21WQzFXNWw1TVluN05FRjE4VlExQ3JaS2RmNzNvZDFJXzR6VTBza0hYUTl1OWtTZGtrZElTang3MFU2Rk5nZ2Qwdw?oc=5",
-   "summary": "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027 TradingView",
-   "published": 1798632715,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798635091,
-   "id": "fdd0e49e4c8248a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "122881db4f2571f2": {
    "title": "Google expects AI chip production to match Nvidia's volume next year: report (GOOG) - Seeking Alpha",
@@ -1457,23 +1260,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "f4cc65b82a9ec952": {
-   "title": "The Fed, A.I. and Other Big Questions for 2027 - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUTYzdzZPdmxZb0dsTGhEUUg0THpGV1BMMXhlaldsdjZWSDkwRXpKcURlX2lkdXlMYXJXYzZua2Z6WkxMNHI1b2kwUmpFUkFGVmVXSVNGdVNsTzA3VjV2anppeVVMcTFId2NXQUhYWEwtVS1kbmhVSVZ2MmlqaDBJU1ZVcUg2R1ZoTFBZ?oc=5",
-   "summary": "The Fed, A.I. and Other Big Questions for 2027 The New York Times",
-   "published": 1798633006,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798638671,
-   "id": "f4cc65b82a9ec952",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "b8fa37c259d816d2": {
    "title": "Carrying credit card debt or a HELOC? Why your interest costs could rise in January after today's Fed minu - The Economic Times",
@@ -4673,23 +4459,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "d2a69cc5a50ced84": {
-   "title": "US Debt Burden Hits 80-Year High: A Potential Yield Curve Control Scenario for the Fed - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EWEVFQlo2TmtRb0QtbHJ3cjYyOFQ5d1VlUWJVQVdSeGxoS3oyWnJkX3VQSDE3TlpFYTA2Q3NXeW5KTVNkWTRucmRLeVU5U3dPbGt2Wl9JdHl3QTNKbTdDOGJqbE9IbzhENEJvVVRER3d2ekJfaUp4Mg?oc=5",
-   "summary": "US Debt Burden Hits 80-Year High: A Potential Yield Curve Control Scenario for the Fed Kriptofoni",
-   "published": 1798632900,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798647687,
-   "id": "d2a69cc5a50ced84",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "9e92126099e0cfc4": {
    "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027 - The Motley Fool",
@@ -10071,23 +9840,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "03bc199d1b758c33": {
-   "title": "Promotion A: Referral Rush: Invite Friends to Share a 220,000 USDT Token Voucher Prize Pool - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObEw3YWJ5UWRqendWY1loYlU0bDVKY0dCVTQ2d2V5bHhONkhQNlItaUdsakh3N1NneFpNVFViaTRKcUtFQUJUVzRtVTEyYnlXTGQwd1J0Ykg5S1I1SEJObXVJNlp3Vk0tQWpwS3MtNVQ5TXpjdmIxcTNkS2h5TlhOY3NRa1IwWkk?oc=5",
-   "summary": "Promotion A: Referral Rush: Invite Friends to Share a 220,000 USDT Token Voucher Prize Pool Binance",
-   "published": 1798633151,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798662072,
-   "id": "03bc199d1b758c33",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "49813a412b3af29c": {
    "title": "USD Coin Kurs (USDC): Live-Chart, Marktkap. & Prognose - The Market Periodical",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4SmFoYUxOcHk5aEtkTHhFTnAxZlduNTE4dzM5UGJodnJsenhvX0xzQktCa3ZieDVueUY5WEthZHJJQVJpeGVhdmdaZXdYMHNUcGV1ZXNLamowVWI3ZE5qMQ?oc=5",
@@ -15000,23 +14752,6 @@
    "big": false,
    "cluster_size": 28
   },
-  "371afbb2a0d1921b": {
-   "title": "Promotion A: Referral Rush: Invite Friends to Share a 220,000 USDT Token Voucher Prize Pool - Binance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYjBxMlN2YlZsTlYtNDd4aXJXZVpXU25kckxMaElPLWZGcGVESk8wblpDdlBOcWZkSVgwcXZXUzRKQVMwNkIwNmV4SnFoZGpKSlZSSjJjbkJiWGE5SjFkSWVYSDdxdWRxNUtCd1hiTFYzXzU4TmpIcWJvbUpKRjlyTUp1cTlTU2Nub2tjMnhUUWw?oc=5",
-   "summary": "Promotion A: Referral Rush: Invite Friends to Share a 220,000 USDT Token Voucher Prize Pool Binance",
-   "published": 1798633151,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798675874,
-   "id": "371afbb2a0d1921b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "c81b5ffb4aa098cf": {
    "title": "Dogecoin price on 30 Dec at 5:30 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xd3hRQmZJMklINzNMOW9xTmRhcUxVWWRFeGdZTHhiZHp0S0JLei1SUExCRExwamcwbml4NG9FNF90WnpDM2NRV2VILUo3VExwdkx0a1dxZ2JMMEo0TXRRMktVQnc2Yy16T29adU9sWVdlSkdzRFE?oc=5",
@@ -18843,23 +18578,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "cdd5f002998b4547": {
-   "title": "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmhxQnU4NUFvdU5NWkwzNF83MDVTSVMwSlhjZDJWSm5Ub2MxZHVmLVg0akxmRnJyUXdsUmJOMnlMSWswQ1B0M3lncExqVzA0dWFJYWEzTVFwVkVYaTJ5OUxYUmhBSk9LYlhiLTBzTHJvelliWGh5UzBxV2RyYVJ2V3EwUFdXZmViMTFINEZlZmlIYnJGcVFFUEtR?oc=5",
-   "summary": "Dan Ives Has a Stark Message for Nvidia Stock Investors Ahead of CES 2027 Yahoo Finance",
-   "published": 1798632715,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798693869,
-   "id": "cdd5f002998b4547",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
   },
   "b7e55a8bbf05fdbb": {
    "title": "Gold Price Outlook Weakens as Fed Minutes Point to More Rate Hikes - CEOWORLD magazine",
@@ -48165,7 +47883,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4cecfe2b269e67a7": {
    "title": "Seoul Police Probe Bithumb’s Crypto Lending, Reports Say",
@@ -49262,7 +48980,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9413a0f3ae1a363d": {
    "title": "Fed Turns Hawkish on Inflation: Could Rising US Interest Rates Push Bitcoin Lower in 2027? - CryptoRank",
@@ -49679,6 +49397,171 @@
    "macro": true,
    "crypto": false,
    "big": true,
+   "cluster_size": 1
+  },
+  "40e9fd725fda339e": {
+   "title": "Polymarket International’s Tracked TVL Falls 28% at Year-End",
+   "link": "https://thedefiant.io/news/defi/polymarket-international-s-tracked-tvl-falls-28-at-year-end",
+   "summary": "DefiLlama tracks collateral held in market contracts, not the money traders have available to place new bets.",
+   "published": 1798805938,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798806067,
+   "id": "40e9fd725fda339e",
+   "score": -0.38,
+   "words": [
+    "falls"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "020f0652f2dfcb85": {
+   "title": "Key facts: Ethereum Hegotá planned skip; Glamsterdam may quadruple limit; TETH ends expected Jan 28 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV2hDMnpjblEydU90RFhYSnJUNkJWOGFqZzdLcW5mdnN4N2t1c2ZuSEMyZ2RXX19HNkozN3g2b1drX2NCTjRPRXFOTXRzUVN3b1pXbzE5ckozSF9xSXBSQVBNbGFneTd2UEJybmdNTlFKSFQ2T3VpRlkzdGFDTDdlLV91WDZLNm9EeDNzTkR0RHZOTnhPNnAzY0N6WHBUWG93QVdPRElvSXhQR0xydGFmRlhJT3MwZDB1NzdVMWFid3NoT0F3T3ozMG1VenMySHB6S3BZTC1wSVpZa0tJSHlLQ1QyNTF2cGlIWWp5c2FR?oc=5",
+   "summary": "Key facts: Ethereum Hegotá planned skip; Glamsterdam may quadruple limit; TETH ends expected Jan 28 TradingView",
+   "published": 1798804800,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798806067,
+   "id": "020f0652f2dfcb85",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "609b9fd863ba7c15": {
+   "title": "XRP Ledger Test Network Hits Record 14,185 Transactions per Second - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYQmJoOVM2MUdGN2dmYzAzZkFLMU0wRUhOQTZ2YVhsaWRsTHhGQmJzcFlzSmhLMzZyNFNJYmVTWktuTHFFLVE1dDBRdmlTY1A5SjkzOGtIM1ZtQQ?oc=5",
+   "summary": "XRP Ledger Test Network Hits Record 14,185 Transactions per Second Cryptonews.net",
+   "published": 1798740830,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798806067,
+   "id": "609b9fd863ba7c15",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "50b723f76c8d0ffc": {
+   "title": "Ripple's 1 Billion XRP Escrow Installment Remains Locked After Release Eligibility - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwS0hidWR5WUNHS2xEcE9pZkRpREFaNE9xZmNpSTBmeldVWkgwVkdmTFl3cDJOZnNnZ1AtLVRWTXVQNVZqWnRiRU1FdXI5TzVyZUpTbE5TUWFsdw?oc=5",
+   "summary": "Ripple's 1 Billion XRP Escrow Installment Remains Locked After Release Eligibility TOKENPOST",
+   "published": 1798805078,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798806067,
+   "id": "50b723f76c8d0ffc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "52286f776842df31": {
+   "title": "0xF12f...8d6436 (EVM) - Arkham",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTE90WFFxUnJTUFZJYTBiWkxWU3JTanZ3VjRIQWpmMzEweGU0ak1pa0VaYmpRRi1UOWNlSWhkLW95REdYOHJqQnZKQXQ5NEN4LWxadUsxYXY0a3pIamJYZlZsN3V6NUNzVnpHektnc2JETFU2MHlNZ3JEUjJYQWtMTklB?oc=5",
+   "summary": "0xF12f...8d6436 (EVM) Arkham",
+   "published": 1798805565,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798806067,
+   "id": "52286f776842df31",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2d6a90087461542f": {
+   "title": "BICO Price Prediction for January 2027: Can BICO Rally? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92ZHYyd3hYWVBXMVdWRnFEMmdzV2w5bkdPVHZhbW9BampKZGFRdXNWZk1DQTBiYjhTSUF5Qy1tdkM0VENmcVEwOWdMM1kyQ1pKNjNnNWllM1RyUlpqWURqNw?oc=5",
+   "summary": "BICO Price Prediction for January 2027: Can BICO Rally? CoinGabbar",
+   "published": 1798805460,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798806067,
+   "id": "2d6a90087461542f",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "be3a1b24549e773a": {
+   "title": "South Korea Shifts Crypto Security Certification Reviews to Financial Institute - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5V0J4TU43amlZVlN2ZjVLNGpuTFRIV09waXhsUjh6eVg3ZS1SQ2p1c3ppdzNMQ0RrZk53cHdjSmhPd3BIbDdwLXlYMWN1NktsaWtYT3pUUV9mSzg?oc=5",
+   "summary": "South Korea Shifts Crypto Security Certification Reviews to Financial Institute TOKENPOST",
+   "published": 1798804861,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798806067,
+   "id": "be3a1b24549e773a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "42aac54c56eca528": {
+   "title": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUUVnWTVTNzYwM0xQbUNLdkxLYXBmd2wxMTRzMl9HT1NWUDJSR1dMSUNZX1NlQ1lvcFVWdlE1eHl1ZVliNW1nZlcySUd5Ukx2OTM1UlQ4cTBqeEx0MDNydm56UHVjRnZNd0k3Rng5Zk9ZLUo0TUlxdkZ6QzB1eVc1d1JrN1RVUjNnZmNlWUN3Tjg5N1JmRnpV?oc=5",
+   "summary": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. Yahoo Finance",
+   "published": 1798805281,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798806067,
+   "id": "42aac54c56eca528",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "49a23194a3f7648d": {
+   "title": "Nvidia Stock (NVDA): 2024’s Price, 3.7 Times Profit a Share - FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVS0J3dnNCS2hWZHhGOG1OZWlUWDJLRWFRZDVrYVdqX2swNWVnbm83WlZZaGI0VU5lZXJqNjNlcVlIZHMwQk1SMUlQaWlQN3JwcnpBT0hySlBXR0tRVnlwX2otT0ZtdjlmYjZrWHVzUjRUUjFpeTcwb3RHaVdrZw?oc=5",
+   "summary": "Nvidia Stock (NVDA): 2024’s Price, 3.7 Times Profit a Share FourWeekMBA",
+   "published": 1798805598,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798806067,
+   "id": "49a23194a3f7648d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
    "cluster_size": 1
   }
  }
