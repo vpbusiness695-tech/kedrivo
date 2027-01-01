@@ -1,58 +1,5 @@
 {
  "articles": {
-  "1a0184203cbc65f9": {
-   "title": "Coinbase’s Conor Grogan says 20,800 more Bitcoin may belong to Satoshi Nakamoto - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UNVoyRGRIT1Z5eVJKZ3VQb0M2QlRjQUI5bWdqUEx4bzRibUczTHVQV2dwNFc4ME9JZ3FobzhlSW1UNUtVQ1B3VF9FWVAtcF9xMkwzeHZEbHk?oc=5",
-   "summary": "Coinbase’s Conor Grogan says 20,800 more Bitcoin may belong to Satoshi Nakamoto Cryptonews.net",
-   "published": 1798605255,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798605674,
-   "id": "1a0184203cbc65f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0320b144cb50f549": {
-   "title": "Coinbase attacker generated $178 million in apparent deposits using the same USDC - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ybmdST0J6NlpIN3ZVLW1uN3VuRzVHY21zeUd1RDZqVTlLZ05HdW9RQk5zd2o0VTgxa0FGQ1ZwclF6UHU1Z21uY3paMjg5QTlJRnlaRUpHRmN5Zw?oc=5",
-   "summary": "Coinbase attacker generated $178 million in apparent deposits using the same USDC Cryptonews.net",
-   "published": 1798605253,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798605674,
-   "id": "0320b144cb50f549",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "17ac8ae758d6d61e": {
-   "title": "Revisiting our estimates for the Fed’s neutral rate - Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TelR4eTExMjZaRE5QejlLUlRxRzFpcVpTLTBpY2UwcjV5ckJHLWZYVG5fdXJFT0pTay1rSVo4anBEaFczdW44cFlTYnRZZWc0V2dxa3JUcTl1Z3hFWWF5TXhVVVROdlNyT01WRFNrQm4?oc=5",
-   "summary": "Revisiting our estimates for the Fed’s neutral rate Financial Times",
-   "published": 1798605230,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798605674,
-   "id": "17ac8ae758d6d61e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "1d7fc8fc48cafd27": {
    "title": "Why Is the Save Solend Shutdown Happening and What Is the Deadline? - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmtuRHNxY2JmRC0tVU52c1EtTkZlb29vY00wWDRWZ3hxZzlqTG05Nlo5S2JYNFd4bEVjT0JxeU1oVkZPLU9uR3Q0NTNqVnBJVW9JWnEzNTRBanpPbXRMWWtXM2Y5V01FaTdyeGxid1pOT21HNnpFXzlhbjFqaWNwTldn?oc=5",
@@ -88,23 +35,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "d3baa107fbcfae9a": {
-   "title": "India not yet ready for comprehensive crypto regulation? - IDNFinancials",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjdmU2J6VHo3dGxXbXdzMDltbmFEY0Q0ZThkX3J3MmxoQlBPcnpNWmJMVm9QQUV3Y01LOWMzeFFycVNCQmFMclhQRmRBWmdlWDNRY1JTTHljQmZKTi0zUmJnM21ZY2NIYXg4ZkNxdnJXN2Q5YnR5ZzZJdXVITEpWYXpzRGZ1UHJRQXdfbkdNemtlRWY4SnpxQjQyT29GdmNTUnVDOXpmVkM?oc=5",
-   "summary": "India not yet ready for comprehensive crypto regulation? IDNFinancials",
-   "published": 1798605600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798606269,
-   "id": "d3baa107fbcfae9a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "2a5f748f9394e8f4": {
    "title": "Strategy’s 12% dividend stock lost investors 12% in just four weeks",
@@ -362,29 +292,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "d3676fd83ef00ef4": {
-   "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTZXaVdjMF9TYXZQdFduV3dIUms1OUlxNWt0U0F1NkhHRi1raXh1NF9JVU9VMndVUEpQTEdPb3JaM1d1THRDMF9kZXFMMUt1OEdMRk5kaXlUV3FrUHhFaWZMaHdwWnBjc1BEdFpuUmxYTzc0Y3pGa2gzMHJVX0tBdjNHeGtQN2xmdEdVaDJ6VDRmNUZadEN2Yk45WXFVeC1WR0VMQg?oc=5",
-   "summary": "XRP surges in value as cryptocurrency market recovers after crash The Sun",
-   "published": 1798605154,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798608071,
-   "id": "d3676fd83ef00ef4",
-   "score": 0.291,
-   "words": [
-    "crash",
-    "recovers",
-    "surges"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "8462bf968c826930": {
    "title": "Crypto News Dec 30: Market Turns Red, But What Comes Next? - CoinGabbar",
@@ -879,27 +786,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 29
-  },
-  "6ede613014643d3c": {
-   "title": "Bitcoin Has Been Cheaper on Coinbase Than Binance for 98 Days: What Does the Record Streak Say About US Demand? - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUnI1WTIyczF3b1RYNzdRVU1RRkJ3SFZtQnFhOG1lUHVjT09LS1hNQWNlV3drUl96S0hrWG9uZXhXUWd4dm5idExpMmoxdzFCTTRzLUxpdERDcnJvaENCekF6Ymd6bDdTd3J4VzZ2YTkxSUZmc2hzVmpCNmdjYXJPRWFZa2w0UlV0WGJOSFFRTnRNRnduZlBBRHhxYXBJZkw0QWpiSzFBTmNWNkZnN3NsMWF5Ync4NU1tVURSV2x3SVQyU0Y0ZFVreWtvTjNpVklyTE1xaDgtVjZnTlRBek1nOE5B?oc=5",
-   "summary": "Bitcoin Has Been Cheaper on Coinbase Than Binance for 98 Days: What Does the Record Streak Say About US Demand? Koin Bülteni",
-   "published": 1798605400,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798611092,
-   "id": "6ede613014643d3c",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a3e8b238c5d550d5": {
    "title": "Dogecoin Price Forecast: Sellers tighten grip as DOGE extends five-day downward trend - www.tmgm.com",
@@ -1658,25 +1544,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d2d85f063b713ecc": {
-   "title": "LINK Posts a -4.61% Move With Turnover at 0.57x Median in CMC Data - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40RU5CVnJaNjBJSzNwNDJ2cndhSjBESVZrV1FmbGJqRTM4STJ0bktDbmRLUElDdWhkV1ZiSUxYMUNYREx0ZzgxOTI4LXRWQTRyUkF6dE9vdm82ZjQxOTZWSFJDaTFkc3MwdkJ6UG9uNEg?oc=5",
-   "summary": "LINK Posts a -4.61% Move With Turnover at 0.57x Median in CMC Data CoinMarketCap",
-   "published": 1798605180,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798613476,
-   "id": "d2d85f063b713ecc",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -22787,27 +22654,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0d539996c7d08b80": {
-   "title": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMT3UwSWVXUUNudm5hamlmbTFTNG83UDhmU2VpWTNmbmxHVWVBQ2ZiMFVrSnMteS1nbjdBTmkyOVU3amhnYW5tNHhwS2hZMHNqT2l1OEVjamM?oc=5",
-   "summary": "21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs Cryptonews.net",
-   "published": 1798605251,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798671076,
-   "id": "0d539996c7d08b80",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "42597fd51d417264": {
    "title": "Unknown Wallet Transfers 2.81 Million Chainlink Tokens to Kraken - TOKENPOST",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tNTdodXMxdU56c2xQakhzdEpyYmpqN09aZW54QWpnRkowUmY2UDhybW16T05jdnNhSkFfRjdwS3ZGSnBZUERFcGxLU19ZaGFDQVVibGsxR1ZCUQ?oc=5",
@@ -29125,7 +28971,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "934a0975a6755140": {
    "title": "ETH price range on Dec 31, 2026 at 1am EST Prediction Market - Robinhood",
@@ -29464,7 +29310,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "2c0db0ead1fcb0ce": {
    "title": "Almost all Fed policymakers see more rate hikes - NHKニュース",
@@ -31252,7 +31098,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "982e6d1ed8bdf708": {
    "title": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes - Invezz",
@@ -43330,7 +43176,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "cecc2faa139cb394": {
    "title": "Fed signals more rate hikes into 2027 — here's why - Investor Junkie",
@@ -45020,7 +44866,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "d50d5e9a7ac101c8": {
    "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
@@ -52503,6 +52349,86 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
+  },
+  "c50a19091a38d243": {
+   "title": "Siebert analyst forecasts Strategy could hold 1.04 million Bitcoin by Q3 2027 - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ETWlZWk9XcGJtNVRPMWhCb0hkTlF3elVXV3g1NldWSnlSZ29QY0RLNjNqdGVfclFxVjMzc2dWeTJTeDl0SU1BRGVNRnVjd0M0RGFXS0tZRFg?oc=5",
+   "summary": "Siebert analyst forecasts Strategy could hold 1.04 million Bitcoin by Q3 2027 Cryptonews.net",
+   "published": 1798778079,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798778464,
+   "id": "c50a19091a38d243",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d63c802ac3f4a77c": {
+   "title": "Bitcoin Miners' Year-End Daily Revenue Falls 31.9% Year Over Year - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85VzZQUy0yQjRRdDhoRTVpb21fQWl6YjdzUG8tNlZVc01YN1ZRRnBBNXNLeXBKa0pOQlNPX3RTNnN4ZnNxZG1teWpVTldHNERLLUJFUmxtNDJrR3Vnb0g4LTBaQjkteG5QaGp1UG1XVlZLbzBEZU1FMA?oc=5",
+   "summary": "Bitcoin Miners' Year-End Daily Revenue Falls 31.9% Year Over Year Kriptofoni",
+   "published": 1798776813,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798778464,
+   "id": "d63c802ac3f4a77c",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3365670c5b7c6b0f": {
+   "title": "Memory Wins Despite Stock Halving, Nvidia Falls and Apple Smiles - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnozLXJVM245NHo4cDdtNTJXR2lBQlF3aGdSUl9adlBuLWZkb0ROUlZyT01tdW4zQ0ZicUhxNG5oSDdSUmsxZzJCWjRnMlNLZ2lfQWxWb1kxT1ZoaEFOWmgxZWdJbHBlNnJpcUFJWTc4dW9DOHdZMktWaDdQZktRZmgxX0IzNGpE?oc=5",
+   "summary": "Memory Wins Despite Stock Halving, Nvidia Falls and Apple Smiles 조선일보",
+   "published": 1798777901,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798778464,
+   "id": "3365670c5b7c6b0f",
+   "score": 0.149,
+   "words": [
+    "falls",
+    "wins"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d834b39573c96c9f": {
+   "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPWmJRUEpLc0xvdkwwVXp1bjNGOGZDWmVfVDN1QS1fWkl2aDBmZ054Z2xCaHVMXzlvbzNaa1FGOHhjOEdIM1lUX1VNb0M4WnFjV05qeDhoQjhoZ1Rlcm5PTTdtVVR0LUFyZWQ2aWJUb3l2YVBhaVNFMDV2SGRUYVpibXdTQ085OHh2Y2tfN1hpcXRzLXVWV3otRkZmdjRsWXFxbzBWS01tQkUyVm9PNDhrQm5LN0gyRGZTWmtkNHNrdmpUQnVsdTF5U1BWNGhiYjZQT0tJaktDOGRCcmpfVF9GTWtnZG9uYTVIR3habGxrMk42QTNlZDViOGpMQWU4WWJ3aV8tOEd4dFpWdw?oc=5",
+   "summary": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick. The Globe and Mail",
+   "published": 1798698343,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798778464,
+   "id": "d834b39573c96c9f",
+   "score": 0.0,
+   "words": [
+    "down",
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 6
   }
  }
 }
