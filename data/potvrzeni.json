@@ -48,12 +48,10 @@
   "BNB-long": {
    "coin": "BNB",
    "direction": "long",
-   "since": 1798811459,
-   "until": 1798818659,
-   "status": false,
-   "trades": [],
-   "confirm_ts": null,
-   "confirm_price": null
+   "since": 1798822898,
+   "until": 1798830098,
+   "status": null,
+   "trades": []
   },
   "BTC-long": {
    "coin": "BTC",
@@ -142,6 +140,14 @@
    "trades": [],
    "confirm_ts": null,
    "confirm_price": null
+  },
+  "LTC-long": {
+   "coin": "LTC",
+   "direction": "long",
+   "since": 1798822898,
+   "until": 1798830098,
+   "status": null,
+   "trades": []
   }
  }
 }

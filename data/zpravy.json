@@ -1,110 +1,5 @@
 {
  "articles": {
-  "57bafd096e115c82": {
-   "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
-   "link": "https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
-   "summary": "Mempool.space data shows nine transactions alone used about 68% of the later block’s capacity, a clue for senders weighing fees. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798650050,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798650101,
-   "id": "57bafd096e115c82",
-   "score": 0.149,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "0c9601f123cea7b9": {
-   "title": "Bitcoin.Tax Discloses Breach of Customer Data Backups",
-   "link": "https://thedefiant.io/news/hacks/bitcoin-tax-discloses-breach-of-customer-data-backups",
-   "summary": "The crypto tax service urged users to revoke exchange API keys and reset two-factor authentication. It could not confirm which files were copied.",
-   "published": 1798649499,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798650101,
-   "id": "0c9601f123cea7b9",
-   "score": -0.716,
-   "words": [
-    "breach"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b4094387306d9d15": {
-   "title": "Bitcoin Near $50K as Thin Liquidity Keeps Breakout Fragile - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa0YxTnlMT0VjM0N3N3lITnNRNXVESVc1aUxPc0RTNTNjUndSWUlFRlNkdWx5T0FmUXB2QzJkY2hzbUpFYlE0LUVrRzdKcWV3SHhLMDZJZVFLRXVCRmZ4T2R1NWlBamUtZEFIdHhnUzNBczlveFJ6dm1McGNhUUFWU2E3cTVGTFRISkJKaEpB?oc=5",
-   "summary": "Bitcoin Near $50K as Thin Liquidity Keeps Breakout Fragile Briefs Finance",
-   "published": 1798649520,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798650101,
-   "id": "b4094387306d9d15",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6aa5755a582202e7": {
-   "title": "Bitcoin.Tax Discloses Breach of Customer Data Backups - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkNpSEQ4aEVVS2gtclBhb0NrZVdTWGIwam00QnZxb0dwUGFtekdMODlnYTBSeExHQ3lsWkZHR0M0ZlBDNXhMNkhmeHZCREVLbHdXVEFrV09ERndqSmtPY1NKdmRKdXRPQ3VwaldCbFdtWkdFVFJtYlZUQzBQRk5iZU9OVWcyMERMdVVlTnNpZw?oc=5",
-   "summary": "Bitcoin.Tax Discloses Breach of Customer Data Backups The Defiant",
-   "published": 1798649862,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798650101,
-   "id": "6aa5755a582202e7",
-   "score": -0.874,
-   "words": [
-    "breach"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "75c996e904a5ca97": {
-   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-   "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-   "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
-   "published": 1798650062,
-   "source": "Decrypt",
-   "kind": "krypto",
-   "first_seen": 1798650671,
-   "id": "75c996e904a5ca97",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
   "8b601db536d09eeb": {
    "title": "'No Claude' License Could Now Exclude Other AI Labs",
    "link": "https://thedefiant.io/frontier/ai/no-claude-license-could-now-exclude-other-ai-labs",
@@ -123,27 +18,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "06f13e12f854c7b1": {
-   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jeDVFRmkyVFZtWGZuNU96VEh0cVJub29qOTc4TXB2eHBkc3RScWlfQ3lLQ2lzajhyaGQtTnozbG5hT1piUWREQVZXUHI1RFlYTEZMa283Q3k5LURJMV9qdEJFSVJPT3BtZUI3ZGxuU1liQmRlZTdickp1dElTUQ?oc=5",
-   "summary": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs Decrypt",
-   "published": 1798650062,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798650671,
-   "id": "06f13e12f854c7b1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "4b97f5bb65bec434": {
    "title": "Vitalik: Proposal to Upgrade Ethereum’s Execution Layer with Native PQAI-Secure Accounts, Based on EIP-8141, Has Been Significantly Updated - WEEX",
@@ -223,23 +97,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "71d7db25cd33feab": {
-   "title": "Coinbase Lost $87.5M. Why Your Crypto Was Only Safe This Time - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXaV9rOW9UOGs5YjBLM1hZd0M0M3lYcVJOM291THRZN1ZXR1NpTnBlYjhnSGVOZjVJYmh2SS1NSnBIcmlwaWxXQ0xKTW9FX2ZyRGtxeF84VzFUQTNTS3BsSldmRG16LWhUT3hPN3ZmMng4Z3JsVHFpOWp1N1liQQ?oc=5",
-   "summary": "Coinbase Lost $87.5M. Why Your Crypto Was Only Safe This Time DailyCoin",
-   "published": 1798650000,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798650671,
-   "id": "71d7db25cd33feab",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4a36972df091c84c": {
    "title": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest? - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVVzVnJ5SUl3RU1FOE43dGpVNURHUWRqalVoUm16Ti1SVVJiT1NlMmI0cHFRczVjMXlOVmNvVXVxVzJUMGFGeU9tbkhrVDlJb3VCdmdTS2ZSbU9zSWFxQXkxNlpCaFJzal85NEIxYzFVZHZVODVNb0pCTmdnZ3lzY0pEQnRTTWZkWE9FNnlKcHpSU1RSX2k1UDFZWU82WUtqeWpUZQ?oc=5",
@@ -273,86 +130,6 @@
    ],
    "coins": [
     "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "ed2c8314b35d45f9": {
-   "title": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdUhQb0t1VThVSm5sNGlwZW1mbVg1anlQYXVUT2o3b3BSdmFMRExyQV82WmVSOWhXbVpTLU0yVFNrWDFZV01KRTFDTVZfZDBkU1hQbklrNHlKZlRtcG96VEFkVHpnMGkweDduWGVsVGpOT0xiQUVaUnhQUW10ejkzal9fM3ZCNmQwVnZiQ29SVWlBWElDYUhVVGlsY1VwUGFfeS1XVDQ4aXpUcGlzc0dXeHZYMXU1Z0d4VHh1S09aaUJ2dzNpUmpjTg?oc=5",
-   "summary": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? 24/7 Wall St.",
-   "published": 1798650000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798651272,
-   "id": "ed2c8314b35d45f9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "28005a3452915506": {
-   "title": "Bitcoin’s 55-day capitulation shows first cracks as short-term holder stress eases - AMBCrypto",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTE1PYzVBeWNCRlFTbVBUZ1NmakRad1AzVXVsSUFHWXIwN1FkeTNpODQ0a2d1WkM1YUhDSFRIbkxQVmNKQzVMOG0tWnY2X2xUc1E1a2Q3aDl1ckxJX3o5OXBJOU16NUstZnNJTmxMUkxGbDAwY3FUb3lBRHlTM3hTQVd5TmctQ0dKZTFjU01ibGdEZVVsZ2UxMi1KWGZxd09nRHJJUE1Rdw?oc=5",
-   "summary": "Bitcoin’s 55-day capitulation shows first cracks as short-term holder stress eases AMBCrypto",
-   "published": 1798650021,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798651272,
-   "id": "28005a3452915506",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8645473edb42e427": {
-   "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0gyMGVwSWZUSkxqMVQwY0g5MDhINW80X3NIRzBfR1JuUGM0dEpiRmRiM04zNlVqREt4V29HWkl1cWFFMlhiZFpFZks2R1R3OG01OEs5bE5UeE9rTnRINXNXdi1ndjJIaGt1NUNOQzh2a2hRT2hCRmIxMTZCQzBSeWVDdDJidUpocERPU3dCVFZCQVNkdTR3U2hpSFRhcHN1OXc?oc=5",
-   "summary": "Why a Bitcoin block with 10 fewer transactions took up over twice the space CryptoSlate",
-   "published": 1798650050,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798651272,
-   "id": "8645473edb42e427",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "45a9988b9c41158c": {
-   "title": "Bitcoin Gloom Is 'Way Worse Than 2022,' but Lyn Alden Sees Gains Ahead - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLUxDQjdwc1dJSXIxdFNVOHYxeDZhRUV4cXV4dmNaZVREa203bjRzcVJVc2VXdW0yMktuUVZUYU41d2sxaG5DcXdNdGtGZnBXUzZ3LVc3TG9TTndNZEdqWWxwTHpobXRwQTM3cUpLZnBKVnFfemQ1ZWd2UFRDU29KTksyVGgxUU1XSUFFY0Yxcm1aWGRWUktYYk9QUTNCbGdEV29nWnJhT3gxRG95a3BIR3phcWxWQlhEWWVJS3RhTWdkbzdBU0wwYg?oc=5",
-   "summary": "Bitcoin Gloom Is 'Way Worse Than 2022,' but Lyn Alden Sees Gains Ahead Benzinga",
-   "published": 1798649946,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798651272,
-   "id": "45a9988b9c41158c",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -430,46 +207,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "c3ad691ed61d4d9b": {
-   "title": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTnRvVlBZWEVNWEg4QUMtRFBQU0ozRkd0UHBIOHY4X2xBVm5ETjFEcElIX2luWEhQZFNKOGEwR0hYMjhKV1lFVDlXZmZobFFrMldlclp3T2ZDZVRtcmhEb2dUOFIyRGg1MWhQT2JzUm9aYlJjbjJrMmV2bGZHOHA0aUp1MWhGVzBVSXhsRWM5eGlicVZadjJIZnVQWEZINjdkVlFJ?oc=5",
-   "summary": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? Yahoo Finance",
-   "published": 1798650006,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798651894,
-   "id": "c3ad691ed61d4d9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "445b54bb2fdc65c3": {
-   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmxJekpLZWN5M0xmTzFQS0haSE1rdERCTXhtN1dHa1R6cDJ5Tm5BTVp4SHd0a1MxaS1BMHByRXpIZDRNdUVERW5DV1AwRlhTYXVYV1JjZzJ3czRPM1pLYnZxRUlhQk9xUDhnS0M3Z0g1Vi11cVkwbjlmaUwzYlpzLUMwOUdOMGU3N0hudUkwX21Ybnc3cTYxVWVYczQ3dnpyX1M3enVqLVQtZw?oc=5",
-   "summary": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs Yahoo Finance",
-   "published": 1798650062,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798651894,
-   "id": "445b54bb2fdc65c3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "ddb4741eff68942c": {
    "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout - The Block",
@@ -571,25 +308,6 @@
    "kind": "krypto",
    "first_seen": 1798652467,
    "id": "56b5c4532a8a2d21",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "b0447164b2b44887": {
-   "title": "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkZZeFhCT1ppaGhMSDA2SGdMM1Bkc2tnVEFNVHEtTkVUS1kybjJpZ1liUjFxN3VKM2x3SHlqaExOeTJFYWFaQjhLQjI1VzVSaGpTeDF4VmZ2S1dpbTcwOGZNRWZ6a1hQUGFzV1pRYmttN0MzaGtId2Vfdk5DdjY3VVpxamhhV0VWZU0wWTBhbHlqMkU1RUJnT2R5NkpINThhYXRV?oc=5",
-   "summary": "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal Yahoo Finance",
-   "published": 1798650068,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798652467,
-   "id": "b0447164b2b44887",
    "score": 0.0,
    "words": [],
    "coins": [
@@ -771,42 +489,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "0843adfb089a7add": {
-   "title": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTjlvMmtSM0xNcEVmd01MTkU0bE4xU2FlZTVsNFFESnY3UXpIREl0T3ljS0tqX1NmQk4zZ25idS1IcjZPWkJIOHpSdVU4ZVo5SjhvSkVHakttNEswbi1RbkpQMk81aWp1Q1RmSXRnYlhZN18xdXBTdWFCa3NFUkZQcTJCVU94Z1E?oc=5",
-   "summary": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? AOL.com",
-   "published": 1798650006,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798653073,
-   "id": "0843adfb089a7add",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
-  "75c960d8ec445a1c": {
-   "title": "Companies Have Shifted to “Token Minimization” on AI Bills, per Dan Niles. That’s Bad News for Nvidia and Anthropic - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbVpad0FtM1Q1bTQ0WU9BeThsUWwxWEczUWowM2c0d213cWhfcFR1ZXNLaXNVeXE5cGFvT1g3amdibktZTlA0UkJqQ3RRempVYVRqV092WHJnNVR1VkFRcVFKejdnbkJMQnA0ZDBUR292WHdxQi0zWmxNX1p2Z0dxdjd2aUtDZjBVQnZFUjBVZzFoM2N4RS14X2p5Sy1IV1JNN3RUNjBR?oc=5",
-   "summary": "Companies Have Shifted to “Token Minimization” on AI Bills, per Dan Niles. That’s Bad News for Nvidia and Anthropic Yahoo Finance",
-   "published": 1798649550,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798653073,
-   "id": "75c960d8ec445a1c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "46aa1125f7c40952": {
    "title": "We Asked ChatGPT What Could Make XRP Lose Another Half of Its Value - AOL.com",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Fc1lwNUJvUXFpVGJSV2RwSGNYSTk2VGZPa2J5aDhBdFpLM21tbU1zV1NsZFNHVjZuMW9VVnk1RFBDazFtRVNnRmRpTm1ZY1lWTElmazlpSHE3ZllFYzhsdm1fajFfOENvWjVhN2NSWFZJejRMam1tX05TQXc?oc=5",
@@ -880,27 +562,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "a911effa0610a9e0": {
-   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRW9iX3RnLXJjNjBSU0U1M2p2eVhtX0tTMHBGSEVabVY1ZG4zS25uVUV3d3duYzZlemNBY2pIU2YwU252c0E4M29jNjc4b1pBbUVRSmZ6c0l1U05HTl9XZkwwQkRxU3o5X3VkRVp6OUZfem5wLTIwbGJ5VEo?oc=5",
-   "summary": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs Decrypt",
-   "published": 1798650062,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798654269,
-   "id": "a911effa0610a9e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL",
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
   },
   "dbd46bfe2fda46c1": {
    "title": "Ethereum co-founder proposes quantum-resistant wallets - Breakingthenews.net",
@@ -1053,27 +714,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 5
-  },
-  "cf648d6f8be4c541": {
-   "title": "Bitcoin Gloom Is 'Way Worse Than 2022,' but Lyn Alden Sees Gains Ahead - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZHFTUV9UakNCWjRZRVNZWVVMbGlPVDdPd2F0LUZEUlF3Z2lIOHJxNTg5LWhOY2xqWWFqSmJ3NTNQdHIxZWZBV3o3NkJ5X1ZZZWpRZGl5cTdIbzJGSUhDNGZneGJxYzhEWU5lbElud3lhb3NTVEt0WlhVa1RxVmVpN1RSb2xHMF8wYjhJaDBxS3AtejRmdjB0ZUMxMTNZUV9GOXBrbXNzc2p2cFVWU1I3Wmc5bEZocXVLUmRXb2VDbGd2cWRl?oc=5",
-   "summary": "Bitcoin Gloom Is 'Way Worse Than 2022,' but Lyn Alden Sees Gains Ahead TradingView",
-   "published": 1798649946,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798654874,
-   "id": "cf648d6f8be4c541",
-   "score": 0.537,
-   "words": [
-    "gains"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a3a9c133ce4be7d5": {
    "title": "Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms. - Barchart.com",
@@ -3706,25 +3346,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "882a27dccc9356d5": {
-   "title": "Cardano Price Eyes $0.28 as Bulls Defend Key Retest Zone - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObmduR1dKU1VvajkyVWFSSUFQUTdtbER6aDRCVkJjbHNzM1lsVHEwMVV2bzNubFRQZ3R5Qk1SZjFKVTRpWF9lYnUxTDE3ak9aUGM1a2w1Wk0wQXRpNEJjbWNOMFlpM096ZXZpby1sTnZtYmpPNUpKTUp0YTBUQm9tM1VXeUlOWjZfM0RYcWVNcU9NQU95eUxoVQ?oc=5",
-   "summary": "Cardano Price Eyes $0.28 as Bulls Defend Key Retest Zone CryptoRank",
-   "published": 1798649928,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798662072,
-   "id": "882a27dccc9356d5",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "b9dc9c5b6e3a2a85": {
    "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - Forex.com",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNElmcnVWSC1rUW14RURRSnFVSWhlZUUzRmhWUUd3T2wweVhTVEYxQ0VQNUdlMkliSEFTbUNmZWhWeXh2SEUzNmQzYWxKOTVqZWdVQnBpRjlzLTNiOUhsVDNUVGZCUFJjYW5qM3FoZWQwT3dnZFM5Wk5YeUZuZkVqWk1OeHdlejcxeUJZNDFOTWZCOE5BY01icEdreGZEQ3Z1MG1hZGF3?oc=5",
@@ -5112,47 +4733,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "ea8d0244260dc1f3": {
-   "title": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50Yy1wZjQtcEg5QXRPMjY3MFFhUGxsTDBfdWxJbTkwM29BUDcxRjgtM0JWT2lkUGx0WmxURjFwZ0F2cHE3MXRaWTlCajJhenRLem1va2dKc3A3VkQwekN0bF9PU1NkZUh5T0dmaw?oc=5",
-   "summary": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? BeInCrypto",
-   "published": 1798650068,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798666288,
-   "id": "ea8d0244260dc1f3",
-   "score": 0.978,
-   "words": [
-    "rally",
-    "surges"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "16ae1f614a17b803": {
-   "title": "Solana Price Today | Live SOL Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpazdFSklDVmRZVG5LOEljOUpTcmM0NXllRnRxdk5rbGk4ZkdZakRuLXdEVnZzMUZlYUpmZGdiTWR6OVJvMjB6U1diQTJVWVBvS1ZEVw?oc=5",
-   "summary": "Solana Price Today | Live SOL Price, Chart & Market Data Binance",
-   "published": 1798649640,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798666288,
-   "id": "16ae1f614a17b803",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 5
-  },
   "0cabb0fd730abc86": {
    "title": "21Shares plans to close three more U.S.-listed crypto ETFs as demand remains concentrated in Bitcoin products. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWxnOW1WZ0ZxZEFzSEtqSHpsQnNLRzBEeXhrLWVkdzRjV2sta29oU1plal9PX3Mwd1VERlVna2JBa1d6R1FCSS1BX2wyWVZaaWJKNlJ3ZkNNYXJvdmhNdTBJQkN2WUpDeDdHMXNyOUJ1VDVFR1JUSXZRV3RXb1BPVXZxYzlpenJmcndzdG9TenJDN1FDbFZHS3FPMHk?oc=5",
@@ -6043,23 +5623,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "4600792da83e149e": {
-   "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027 - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbGpHSnY0VmRsMGRuekxZMGg2bjJjdWFIQVVTNGQ5X3FkY0xBZFVaZ0M3dDUwdjJjV2ZNZkpyMExETDdka3pPNkV5ZWExc3JnejlIYlFTLXFMVHRUVFVLbzV2R19LWDFFbUdybDRPNmQxQ3Y0bG1JYjhPUGlteHJ4NkxVdmR4bU1FN1pSTnB2U242V3c4VW9XSlRwZVYtZHJobmJtRDFUX3FZU3JrMWVhTm5LMjVNeXlIekF3UGtrSXhUd0RFQ04zdHV0ekxKM0pBRUtNWGVHX2xpVEF0RF9POVZZTTlTZ2szbTZkazFvTGxsZ1BEbUdGS3IwVEtnaE9QMlJxQ3NFbHNYNEN6ZmZ5cUUtUQ?oc=5",
-   "summary": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027 The Globe and Mail",
-   "published": 1798649981,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798668098,
-   "id": "4600792da83e149e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 7
   },
   "c6b841a6a855810a": {
    "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - The Globe and Mail",
@@ -11192,25 +10755,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "94f14c82492149cb": {
-   "title": "Bitcoin Just Recovered Above $50,000. Here’s Why - BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1aldRMlAxOVlnNld1SldzdTBIX0duMnlLODlBWXMwelU2LVI4T2ZiVUlMdUZpUFBJSjRkLXRuTTJ5MXkydGtFX3FvbE9ZSG5CZGJncXZMSDFxTExWS3BmYWdiQ0Z6eXJndVkweE9hdFZNdw?oc=5",
-   "summary": "Bitcoin Just Recovered Above $50,000. Here’s Why BeInCrypto",
-   "published": 1798650068,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798690870,
-   "id": "94f14c82492149cb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "a033984f1bce9586": {
    "title": "Convert 0.001 AVAX (Avalanche) to CHF (Swiss Franc) - Bybit",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zMExaNVNlRlN3M0dnZ2trRXBtWmc2OVlDaDNuQnhJa2w5cWJTWk90Y0JzeUZvSzBCOUw0alVGMUsxRVdaWXdxdzFzTWJSMlpIRFdmQ2hheWlkejNLLUR2Yw?oc=5",
@@ -12302,23 +11846,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "3289946673af1ecd": {
-   "title": "frong Price Today | Live FRONG Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wdjBwM1RZcnlzMVk0aTNxdUlBenJSX2xWVXFNOVRKRFFYaE1GZUJkY1NiSC0xV0tidWg3TjFrcU9FMWo5VW41ellBbGNsSk5mTFBr?oc=5",
-   "summary": "frong Price Today | Live FRONG Price, Chart & Market Data Binance",
-   "published": 1798649760,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798695666,
-   "id": "3289946673af1ecd",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
   },
   "06b6a90bee5b8fab": {
    "title": "Dogecoin price on 30 Dec at 1:00 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -32468,7 +31995,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "280530ad8ad73363": {
    "title": "XRP price at Dec 31, 2026 at 7pm EST Prediction Market - Robinhood",
@@ -46526,7 +46053,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9087117459836f2f": {
    "title": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market - Yahoo Finance",
@@ -48161,6 +47688,213 @@
    "kind": "trhy",
    "first_seen": 1798822271,
    "id": "bbaac0478dec45a6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eb9cda732b821692": {
+   "title": "NEAR Plans to Deprecate Smart Contract Crypto Functions",
+   "link": "https://thedefiant.io/news/blockchains/near-plans-to-deprecate-smart-contract-crypto-functions",
+   "summary": "The SDK patch would warn developers who use BN254 or BLS12-381 functions. NEAR did not announce a date for disabling them onchain.",
+   "published": 1798822671,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798822898,
+   "id": "eb9cda732b821692",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c0777455f6bf53a8": {
+   "title": "Bitcoin Mining Difficulty Posts First Annual Decline on Record as AI Pivot Clouds Hashrate Recovery - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94NjkyenlsTUF1U0lCTmROV05sZ0FzU2hocGdfQ0V5bU9tc2wtQU1OdlNPRHFyN3JOalZWd3Y0UzZjU1RLaVJvZGxFSTVwLUNSbUFYXw?oc=5",
+   "summary": "Bitcoin Mining Difficulty Posts First Annual Decline on Record as AI Pivot Clouds Hashrate Recovery bloomingbit",
+   "published": 1798821709,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822898,
+   "id": "c0777455f6bf53a8",
+   "score": 0.482,
+   "words": [
+    "decline",
+    "record",
+    "recovery"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2888c3e8d0c4bdd1": {
+   "title": "The 1-year change in total holdings by Bitcoin whales is increasing. - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNFVWY2NMNU8xSXRiSEtJNk03UDlxNWVFTjhhc0ExU1Mtcm5kSlVZME00M1VhY2ZlOGpsM0RwS3RLZTU1eGY4NVJzdjE1SDg0UXZfYlFUMUpid2pwNWRJZDQ3MWFtSGZtZFFHa0YtNllJMlhLMHNRRW9xWTNCM0duN2tOdXhDZzBrSXJhZTY0YU1WX0NJTHV3cjlaN2lEUzZ5YXptUXphN05nd0hMMUo1a0NQRnNDTHdxYUxRWEcwSC1PelpQaWZ0TGtiLWpCZTI3?oc=5",
+   "summary": "The 1-year change in total holdings by Bitcoin whales is increasing. CryptoQuant",
+   "published": 1798817875,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798822898,
+   "id": "2888c3e8d0c4bdd1",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6404f869481f96f5": {
+   "title": "What Is Solana’s Local Fee Market? How Transaction Costs Work - FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjdZOXpfdFR0SDdpLTdKTHMzOGdkdWt6SVFGX2I2eGlRT3hCMl8wdnRzbW1DYlN3N3FuNFQxVFdGb28zMWNoTmcxakptS1c2QjRsdnJ3OEI3aWxPWWxCcVQ3djRwNUhndnZGRDNDa1RXYlBFTWlJZTE0blpLRVNwXw?oc=5",
+   "summary": "What Is Solana’s Local Fee Market? How Transaction Costs Work FinanceFeeds",
+   "published": 1798822760,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798822898,
+   "id": "6404f869481f96f5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "a0f6608d04add05b": {
+   "title": "Convert 0.001 SOL (Solana) to GBP (GBP) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Yd2piZmNrZ1B5eXpPX21EcXFxQlNlbWdrc09McGxrOUhEdjFWRkZIWmN6NWhzUWplVGt1UGRmWVJzdjJKSnhaNTdzZE1jQWdDZ2V2LWNNQllHTFUxYU9R?oc=5",
+   "summary": "Convert 0.001 SOL (Solana) to GBP (GBP) Bybit",
+   "published": 1798804320,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798822898,
+   "id": "a0f6608d04add05b",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f5fc77973eaa6b6b": {
+   "title": "Crypto Exchange Fees Comparison - Quick Note-Taking App For Android - App Store - www.lorena.sp.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUlN2R3hUQUl4UDVOMmdFdFdWNXhwaWx3UjJsOGxDSVB6NkxhLWZHMXBDeUUwTUZ2Wk9jSzZDbnV0SlByaVlvOGItRGhoMXZLTDEyRUdOVlhwb21TWEVfSzVJb0VCbXNGOTNqZDlpcUQzUlRQcGNaNVVySGZSZHZnblY1MVNWWEJQemVTQmc2czRXQi1QcGZZbUJTOXhmR3VVTnRwYzZZUUMydw?oc=5",
+   "summary": "Crypto Exchange Fees Comparison - Quick Note-Taking App For Android - App Store www.lorena.sp.gov.br",
+   "published": 1798800455,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798822898,
+   "id": "f5fc77973eaa6b6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "55dc50dd617a1e1e": {
+   "title": "Litecoin Price: 2 Levels Test the Daily Rebound - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdThGQ2dKZEdCenVjUkNTWXIzV2dFUUl2UmtwN2xNQUh6S1lMSTBVZlVORHJnLW9uRHd2Q29uMTFIY1ppdHhERWlMWVQ4bmswbWxTX00yZlR4V0ZxSWYzZDVzbGV0NEJLUnJrZEJ0WGlXTnpuUHprRnVMb2Jra01YLUZ3SjZkRWxOcGkyVGg2OHdWVTVpcEhsUndFWkY?oc=5",
+   "summary": "Litecoin Price: 2 Levels Test the Daily Rebound The Cryptonomist",
+   "published": 1798821790,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798822898,
+   "id": "55dc50dd617a1e1e",
+   "score": 0.635,
+   "words": [
+    "rebound"
+   ],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd99518d22e426cb": {
+   "title": "New York Adopts Stablecoin Rules Aligned With Federal GENIUS Act, Effective Jan. 18: - HedgeCo.Net",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONmloN2llV0t1d3F3eWRxbXJwcFRELXpwMHg1dHJFdGxPTlMwVlNBRHhvVEdkQXM1eGJKVDlNejFfRkFzbHNYM3o4d25iOXFCVXhld0VrRUhYenVPQ3ljXzc0R3ZXOE1sVW5xUW42M0ZjRVFjZTRhaVNOUkJyYkxjLWZ2UjYwRE4wY1VlUG1fZFVKeFJhemxfSEZSSFpzWlRkU2pOUFZjUG9RTGltcUZ3?oc=5",
+   "summary": "New York Adopts Stablecoin Rules Aligned With Federal GENIUS Act, Effective Jan. 18: HedgeCo.Net",
+   "published": 1798804488,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798822898,
+   "id": "fd99518d22e426cb",
+   "score": 0.635,
+   "words": [
+    "adopts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "133dd6b312005351": {
+   "title": "China’s draft AI law proposes fines up to 10 million yuan and AI shutdowns - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfZFJLSmNBdXQ3TjFTRUVJQUl4M3o2LWw3TldRUVZIV2pWRjZEdEZkVndwRURQOFhTa3lPT1RwSDkzSGlycHhoam13LXNJZ0hSVjZ6Qm1hWV83c29ETzAzTFhUcw?oc=5",
+   "summary": "China’s draft AI law proposes fines up to 10 million yuan and AI shutdowns The Cryptonomist",
+   "published": 1798822036,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798822898,
+   "id": "133dd6b312005351",
+   "score": 0.221,
+   "words": [
+    "up"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1a6197400c20e145": {
+   "title": "Anthropic apologizes for two incidents, citing slow response - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnSEdNYm1xd2ZsSldjZU9JUWRmd1JTcUdmOTgycUVhNVhUTEdxWHlJZmdSdzNKR0tDejZvRXpTODRUcG5jaFByeDNyWUstelByMXlGeUFSdHlJZHJTOXEzbFYtc0FMc0ZpdWFpOEs1M3NFdw?oc=5",
+   "summary": "Anthropic apologizes for two incidents, citing slow response The Cryptonomist",
+   "published": 1798820311,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798822898,
+   "id": "1a6197400c20e145",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d07cb54fa7726b80": {
+   "title": "It ‘Makes Me Feel So Uncomfortable’: Suze Orman Said Jensen Huang ‘Doesn’t Have Integrity’ But She Was ‘Holding On’ to Nvidia Until Trump Stepped In - Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeFc4MWNEblJvTmstak9seUIxN3UxOVJLSnlGMnhsRk84NU9lbHFHZXJwajdzVWJPR05oZUl5N0RrY3EyMmp2cW9qc3hhc2R1VE0wTDFablVzM0ZyX2l6dG9XQ25RR1FwRnRRMHpzV092QnNTY1VtcktxczlNbkltOXdXR3ctTWM0Q19ST2xVOHY5MG9YMEc5WTYzRHNaWkRMdGs4U3hJeWg4SEVpbVY5bFBTMDVvRlR3SVZYSE5YWWp3UVVZbE1kSDJNTWRHMFl2V0lIMjRvV0ZCNTN4dTV0VGRKVERXbFVBampFV1BpeVB6dWJzc0czM3BGWFpObmVUclNXZEpia1p4a2w5ZDl1MkNR?oc=5",
+   "summary": "It ‘Makes Me Feel So Uncomfortable’: Suze Orman Said Jensen Huang ‘Doesn’t Have Integrity’ But She Was ‘Holding On’ to Nvidia Until Trump Stepped In Barchart.com",
+   "published": 1798819203,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798822898,
+   "id": "d07cb54fa7726b80",
    "score": 0.0,
    "words": [],
    "coins": [],
