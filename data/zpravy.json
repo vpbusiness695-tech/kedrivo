@@ -1,45 +1,5 @@
 {
  "articles": {
-  "2d7c906f4c978b6c": {
-   "title": "Kazakhstan Is Building a National Bitcoin Reserve Without Buying Bitcoin - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBNzhacDRUUE5OT1lXaXItcmdzaG5oZm5ZenNCNHBTUlQwbURzcV9lbHdESnJfQXBrREprbDZJblhSQTZORGF6bWRYbnhrVl9abXQ0X3lfVQ?oc=5",
-   "summary": "Kazakhstan Is Building a National Bitcoin Reserve Without Buying Bitcoin Cryptonews.net",
-   "published": 1798611230,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798611669,
-   "id": "2d7c906f4c978b6c",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f21c38e49ac91d1d": {
-   "title": "Dogecoin Price Prediction: Can DOGE Recover From Below $0.05? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tZ1Ftcm1XaWRSQXBfZGNxVzRNVkZ3VGEzYjlYZnVYU1FKQ2txNW1oTEVJZHdxREhyaFF5dTJoY0tST0JvVTNZNlJqMEJFNFoyVmJUcDRkYTRfbkk?oc=5",
-   "summary": "Dogecoin Price Prediction: Can DOGE Recover From Below $0.05? Cryptonews.net",
-   "published": 1798611092,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798611669,
-   "id": "f21c38e49ac91d1d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "677c20bef2dbeb40": {
    "title": "Bithumb Sets Jan. 6 Return for Fee-Free USDT Trading",
    "link": "https://thedefiant.io/news/cefi/bithumb-sets-jan-6-return-for-fee-free-usdt-trading",
@@ -154,25 +114,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "50b3b0a41fe935a3": {
-   "title": "Solana Price Prediction 2027: Can SOL Recover to $150? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SR3JEaFRKOFFkMHAyN0lESEJpWVQxTEZ2a1hwTzM2MS1rbUJVRndjSFk0cHUzRm9FdXZ5NGFBQnNRcUhFdHdXMWFUUE5FaWtRblBta3dnalR1VlE?oc=5",
-   "summary": "Solana Price Prediction 2027: Can SOL Recover to $150? Cryptonews.net",
-   "published": 1798611092,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798612287,
-   "id": "50b3b0a41fe935a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "3989503db1166113": {
    "title": "Cardano price on 29 Dec at 10:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FN0lGZlU2X0dYRGlEVHQ5WTYyOG1mc3FrbEhzeGdZYmlkUGY4d1k1bHpUQ0tIYVZrQ3dtT09wdEJsOWJDRno0VV9MYjdGdk1VSS1qQmoxb29ZRUlkOXNObTl6VkFwMmVOd2YzaGNPY2YzYnppbXc?oc=5",
@@ -191,25 +132,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 36
-  },
-  "51aecc35c79c0ab0": {
-   "title": "‘Damage Has Already Been Done’: James Lavish Says Bitcoin Won’t ‘Fully Recover’ Until It Becomes AI and Q - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLUVUR2FmSkZuSUFXTDhUNlc5X0xQU25hb2JROUlCZ2pJZTFwbXhabVR6U1FrSERSYmJHYVVLMVZIVTdxM1NUVXNqT2dYN1dOakJWY1VzSVgwZnZVOThTck5mRTVBZk9HOWN4VHVJbHZNclRQZFN3N0JNNUY2bU0yS1Z5TE84ckwxemI2dEJIWjNyZnJZUERKRWRLNlFEOHEwc2t2WF9aQWJYVWlBdjNOY29PaU9XdW5UbzEzS2tWVlNHa2xNYUNqejA4UDdWZXUzNUZvZUozejNPYjFIZWxBTmNxRmlkSmVL?oc=5",
-   "summary": "‘Damage Has Already Been Done’: James Lavish Says Bitcoin Won’t ‘Fully Recover’ Until It Becomes AI and Q Benzinga",
-   "published": 1798611331,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798612867,
-   "id": "51aecc35c79c0ab0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "7e06bf39d4937247": {
    "title": "21Shares Expands US Crypto ETF Closures to Nine With ETH, SOL and DOGE Funds - Cryptonews.net",
@@ -292,23 +214,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5fdf8037deccaf13": {
-   "title": "OKX 2026 Letter: Will Its Fintech Shift Lift Trust in Finance? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HeE4yU181M2laZ1ptN3A5M2VvNVZUNUhsZ2ZBWC00UHpZRVI0cGJYZDZJaUw3ZkpmdDRoRzZHdmxqT2dQTTBoaXRGQXJIV1hyRGdDWFh4ejhqQkt3dFp0Wl9hRlc5dWpfeTdYMkw4WndtSUxwdE9LVXZn?oc=5",
-   "summary": "OKX 2026 Letter: Will Its Fintech Shift Lift Trust in Finance? CoinGabbar",
-   "published": 1798611600,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798612867,
-   "id": "5fdf8037deccaf13",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "c0b5d56a57aee543": {
    "title": "Coinbase Bitcoin Premium Sets a Record, but There Is a Big Catch - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS2NxYTU5RXV1b2FXMU16bHZ2bEdLT2l1eVh0a2dVeHRHczg1cENUZXV1Z3RhbmFpQWhGaEg4M21lWkRTMHEwZlFLa2pNeWRoekgxUlhxbUh0VjRkdDhyU29yVmRVQ1NHNlpiSU5XTm92TmdzQjlQT2E0YlNydC0zVU5Ka3p6MGxNNDMtNUV3?oc=5",
@@ -346,23 +251,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "27b8ca31b08c2a9d": {
-   "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV24xakN4TmJKNXplVnpOSW80TTJudTJZc2ZLX0ZqdDR3c1pKTHFUZDZLYXFXU2FJdUxoa0hOeGJLRGRhQnJxa3lnS3Q5UzhqbnlCck9SZjVLcU14ajNGazBZMldheEFzUnJ1bXB5OEx3ampodVhBTEpRUURKeC1pX3NLREFFc3VLTEl0dUpTNXYwQkt3SXNlYTRrMmlBNnc?oc=5",
-   "summary": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027 Nasdaq",
-   "published": 1798611600,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798612867,
-   "id": "27b8ca31b08c2a9d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "1d25480b4764767e": {
    "title": "Oracle Arranges Up to $15.7B for OpenAI Chips, Report Says",
@@ -14572,23 +14460,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "444ff5d21b34a411": {
-   "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQWVxUHN0dVVkTEhYcTM0bGp3SzNDM19lVUpsNjFIVDFHUnUtMDhnaENVV1MxS0RaMnJySmZQWkk2VHVVSWhwYkh3UlNfcVV4ZFpvc2h5ZERWTnJ6RklucjNQV3JLZ3YwUnVVMFk3VnE4TUxhVUgxdDZGZmJldlFkN3BsY0hXMVNvWFU3REw4SklFSVFDTDRCRDlqNUx0TDg?oc=5",
-   "summary": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027 Yahoo Finance",
-   "published": 1798611602,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798656070,
-   "id": "444ff5d21b34a411",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "66cd89d58a1bf835": {
    "title": "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here’s the Catch for NVDA Stock. - The Globe and Mail",
@@ -30599,7 +30470,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "36efb51b996afc4b": {
    "title": "Cardano Price Prediction 2026–2030: Can ADA Hit $1? - SunCrypto",
@@ -51439,7 +51310,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "9b644d79e9f10f33": {
    "title": "Ethereum whale opens $37.7m long after $8.97m Bitcoin profit - Crypto News",
@@ -51534,6 +51405,85 @@
    "coins": [],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7460239ad9eb038c": {
+   "title": "Bitcoin and Ethereum in January 2027: 4 Dates to Watch - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUFHczN1LUpPZkNSMXQ1ZWNXN3VkbG5LY0dXdXktdzNvXzlrTFVlWXc0QVJGZUQxbkxLNkZRV3J1elFDc1RwMXJFTWxqaXNPdlVqS3hrei1BSHhkSlFQZ1ZTVWxERG5fdnJ6a3JhZVZ0YTBFdF8tMTZLTkh4QWJRWlZNcWlqbHlhWlNPOXNjU0NpNXhWcHBhNUNUY2Y?oc=5",
+   "summary": "Bitcoin and Ethereum in January 2027: 4 Dates to Watch Yahoo Finance",
+   "published": 1798783935,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798784458,
+   "id": "7460239ad9eb038c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ada3c5992322f4e4": {
+   "title": "Cardano Price: 2027 Levels Keep Bearish Trend in Focus - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUzJTb1lnRTE1SXdKYmp3cy1mWDEyV0h4Y2Q3alhEaWRWYXZDaF9TN1ViQlZZdll0UjFhYVp3VldaMnc5WnotRUQyUUZKaExoeUIxOXo3MGQtVnVHOEpMZWExSmxaVzZhUUxXQ0V2bG9mWW95TS02aWRDV2dqcWNPR3cwaWlSOG9XWU1kdjl1RlRoY0Jh?oc=5",
+   "summary": "Cardano Price: 2027 Levels Keep Bearish Trend in Focus The Cryptonomist",
+   "published": 1798783991,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798784458,
+   "id": "ada3c5992322f4e4",
+   "score": -0.716,
+   "words": [
+    "bearish"
+   ],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2a1bef32873fc2ad": {
+   "title": "Adam Back Proposes New Cryptographic Approach to Strengthen Bitcoin Security - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVJDZFAyOU5jY0hyYUViZWFkOXN4aHZHbHZiS295NTh2akJqTlQyN0FaYWhIbER1anMxcV9ENDVkUVphQ2xuaTlVTlpkLUd3SVhxZXRlM0hsR3dvMG9COGJfVDh4SUJ3aU5XOHh2WXlPbzRwd0dGcXdUalI4Z3U4bHpwNERRNTY5WXphaFlwZ1Q?oc=5",
+   "summary": "Adam Back Proposes New Cryptographic Approach to Strengthen Bitcoin Security Kriptofoni",
+   "published": 1798777690,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798784458,
+   "id": "2a1bef32873fc2ad",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3096197dd38b9d1e": {
+   "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5",
+   "summary": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns The Economic Times",
+   "published": 1798783536,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798784458,
+   "id": "3096197dd38b9d1e",
+   "score": 0.834,
+   "words": [
+    "surge"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
