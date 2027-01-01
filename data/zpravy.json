@@ -1,205 +1,5 @@
 {
  "articles": {
-  "54ca04302963d9af": {
-   "title": "Baseten Opens Applications for Security AI Program",
-   "link": "https://thedefiant.io/frontier/ai/baseten-opens-applications-for-security-ai-program",
-   "summary": "Approved organizations are due to get access to four tuned models in early 2027. Goodfire will monitor for potential misuse.",
-   "published": 1798658798,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798659094,
-   "id": "54ca04302963d9af",
-   "score": 0.291,
-   "words": [
-    "approved"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8040e2dad1ee0f60": {
-   "title": "Cardano’s 63% Fall Nearly Tripled ADA Cost of a $1 Million Budget",
-   "link": "https://bitcoinist.com/cardano-price-prediction-2027-ada-budget/",
-   "summary": "A $1 million bill now takes 8.14 million ADA. Cardano’s fees, trading volume and treasury rules help explain the case for $0.183 in 2027.",
-   "published": 1798658969,
-   "source": "Bitcoinist",
-   "kind": "krypto",
-   "first_seen": 1798659094,
-   "id": "8040e2dad1ee0f60",
-   "score": -0.291,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e3432ddfc44a4c61": {
-   "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-   "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-   "summary": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
-   "published": 1798658880,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798659094,
-   "id": "e3432ddfc44a4c61",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "15cfe65152ca8f81": {
-   "title": "Ethereum Drops 54% This Year, Trades 72% Below Peak as Developers Pivot to Quantum Security and Mainnet Scaling - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TWmFfVC1XSGdtTjR1SEdNbnYxYWVTNUJMQmJyWnZTM19fRXYydXMydzg3MDZFN2J3bVNUdkVUaFFiUEMwUmE2QlhIQy1CRUZrS1hmSQ?oc=5",
-   "summary": "Ethereum Drops 54% This Year, Trades 72% Below Peak as Developers Pivot to Quantum Security and Mainnet Scaling bloomingbit",
-   "published": 1798658999,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798659094,
-   "id": "15cfe65152ca8f81",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a16fd31b6771f520": {
-   "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeHM1eHVKSjhpLWtFM1J4U1JYd2dSeXZZNGhOSUxoUDhXTHFMejFOTjkwbHlLTS1DYmlvZ2RrV0QxTTZ2NE5zN2UzdnAyNU5XMVJfZWZEdXY4N0p4MlFUTTkxaG11NFZRTjFWN3U2aEQ0SXFkZWV2YWVnSnZuNDVtVkcyV1lfdWZNSnpMUXVQMFNEVFYwUDFKdl9EYmNRU3BSNE15Sk5kbThOR2VkODBObFN6TEV1SnowNWJENE9XbkZqdXZEWWJz?oc=5",
-   "summary": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? The Motley Fool",
-   "published": 1798658520,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798659094,
-   "id": "a16fd31b6771f520",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
-  "4ad9bdd8103a9390": {
-   "title": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027 - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0dzRmVzZmFtWDlDRm1EbWhZSW1HRTQ5SV83WW5QZ1E2ZEE0WkE0bFpobFhFZHdVcUtXMWN2bWQ5d1VwcG81dk51S3ZxazhzczRRN0ZWdV92U1VTUE5ZSV9Bb3BNOEd4WTNBRHUyenlBNzNWVlJ0S0VlQTFWTnhQOWRRTHJHeXM0bDR5bmNObGw?oc=5",
-   "summary": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027 Barron's",
-   "published": 1798658640,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798659094,
-   "id": "4ad9bdd8103a9390",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9eaf8e7f4cbeb8ac": {
-   "title": "Fed minutes show nearly all officials see more rate hikes ahead - Quartz",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43dDB4V2hLdHVLTXRETTk5MGV2X3N1RTJSNHozRmV3ZEw2aF9pdjdXRzFHelpvN0hiWnYyYy1rWENrX0E5ZC1aVFN0b2tNNm1FT05QZDFfTnBPWEU0QW5sQk5ZTmR3NTVaOHRVM3BYVV9aSVdqdVhqMFpORGs?oc=5",
-   "summary": "Fed minutes show nearly all officials see more rate hikes ahead Quartz",
-   "published": 1798658679,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798659094,
-   "id": "9eaf8e7f4cbeb8ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
-  },
-  "92bbfae1554d1e3a": {
-   "title": "Almost all Fed monetary policy committee participants see more rate hikes likely - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPR2NNaTZfVXJMMzRJcXFoSFlSclpHcGlfNVZLNUF2bHBMVXlUenhCelFmdV8zYXlWTWpKWk52OVhLOUtRdVBIT2RtbW40aTVKRWl6djhaOFFEMTBJTFhlX1lBWDZsUHNMUVoyaFRESkVXVzREMXNKdk1zZDl0SFh1Vl8wMFIydjE1Ny1wTENuLXRnSzZ6bWRtOW81Mm94a3hmS2trR1N0RlhpSDYtMVh4REhDcjlZUFZzcG1XUS00Y1hnX1NVa0NJRHVkRF8?oc=5",
-   "summary": "Almost all Fed monetary policy committee participants see more rate hikes likely Investing.com",
-   "published": 1798658806,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798659094,
-   "id": "92bbfae1554d1e3a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "74605e93aa76b32d": {
-   "title": "BREAKING: FED Releases Minutes from December Meeting! - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UblcyclZ1MWxtRmRJU0JVYlJHVm9TTDBNRGpzcXNCSUt5RmVWVXRKT2JKOVhFUTduMHZTbFFIRWVVRTNLYTlhZTk5Nl8xUHUtclN1TjREbEI?oc=5",
-   "summary": "BREAKING: FED Releases Minutes from December Meeting! Cryptonews.net",
-   "published": 1798658626,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798659094,
-   "id": "74605e93aa76b32d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b5613691af47b5a3": {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "published": 1798659000,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798659673,
-   "id": "b5613691af47b5a3",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "56840fb8568d8bff": {
-   "title": "How Much Extra Staking Income Would Solana Have Needed to Beat Ethereum? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdTMyNk9OU2otX2VaWG9TZDBwVWRwR0VrelNSM3ZNMTZLYlJOdGV0LUhrRHNHVEZmcjFBZXJVeC0yNVhWNHZhRnEtOFljbmYwZTlsOUlncTNHNUJDNjVFcTQ3cDlHc2pGTTdNdjkwX1REQ0hlUWNjbmtkS1lhRHJSSGhLTWh6aUdudzBJVFVHd2NwbVNVaDFKYmxrSzlfRGt4RlhHRElBbEJ4QlpPTV83Q2hCUVVBZHRUclBBMHh5MXVka0U2ZUV0ak93?oc=5",
-   "summary": "How Much Extra Staking Income Would Solana Have Needed to Beat Ethereum? 24/7 Wall St.",
-   "published": 1798659000,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798659673,
-   "id": "56840fb8568d8bff",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "881b6ad4f6c04297": {
    "title": "Ethereum’s unaudited quantum-resistant feature hits mainnet at over 570,000 gas per use - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JOURjc3ZNWUhlU2JBUnljWE5ITmVPdUc0UlpuN1psVzY1dWFpM2E2RlhBWndHYVM5Z3l4VjBwWUF4dkxDdG9zVWNZSC1Sc3ZseU9DMjZ4cDViZw?oc=5",
@@ -370,25 +170,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fe7fffec617d9fbb": {
-   "title": "Stablecoin News: Binance Reserves Jump 8% as New York Aligns With - The Market Periodical",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTm9Gc05wRnpGSlE2eGVnTk0xb0R6RkNGNVpmOGxBRW14aW84WkFUNWRweHlhZHRSblNiME4zb2VYbnotaWxXZzg0MHItS2FVTm95Qi1KRF80VDdwTThmMW9hYUpGdnJSTlNpMlA1YVRtYnoycHBJWW5WU3c1Q0hncmZzZlFaTlJCRWdMWF9aaVI2V010ZVFSN3l3OGdaeTh3R3RHcllfMDFxQVcyNFFLcEZpOA?oc=5",
-   "summary": "Stablecoin News: Binance Reserves Jump 8% as New York Aligns With The Market Periodical",
-   "published": 1798659001,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798660275,
-   "id": "fe7fffec617d9fbb",
-   "score": 0.635,
-   "words": [
-    "jump"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e6260a752ebada08": {
    "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGcycjFlMF9zbVN4dV90RWhOd1BmeUZzeXJoYVdTUTg3SjlDMTRRSUJ3Wmh4OXdPREZDd1c5WURRamxCTWtwaHhCSVJSTFpSbjRReWdGTHh6aXAwclVpLTEwalRRZHNlb3MyZUs3a3BkNlNfWmdFdDB4RElETU5Ma29IdkpwS01zVFh1TVlYelcxSHlyT3JWak9n?oc=5",
@@ -422,25 +203,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "39b722e358551adc": {
-   "title": "Most Fed officials expect higher rates in 2027, minutes show - Business Day",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT0ViMHpHWC1GdGFZZUZ2SVFmNmVISm93X1Z2c0R0RWdsNUpkSEpMZW9jSmV5OXZ5aVVVc2hlRjVkVXZtSUp1Sjk5ZEc5NFN2MEVZcjJGdGJ5ZThOREZSZ293WC1aQVhDWWwtc3VjQlNSMVNIR1Nsc0p1SHViQXdsQVZKWndPNHRJd3RnWEp1TVdSTDlpV09lN3p0bTVIWnVGRFNBMlRBNnVwTTdxR2NBbF92Sk1Kc0k?oc=5",
-   "summary": "Most Fed officials expect higher rates in 2027, minutes show Business Day",
-   "published": 1798658629,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798660275,
-   "id": "39b722e358551adc",
-   "score": 0.221,
-   "words": [
-    "higher"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "9a8b624de1995f2a": {
    "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -1263,25 +1025,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "4dc474df42e0f4bc": {
-   "title": "EigenCloud (EIGEN) Loses $9.3 Billion in Locked Value - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zVWJKWWtacW1fX1lCVGVBSVVPMlNDdXlXdXA3N0VUMGZMR0wwLWRHQXdCd0FWbUgzaWI1UDFUYzk4MlVDRnlhaTh0ajJBdVBUcFNDZDg0eDljTWV1WDBzQ1h2RWZsSHFwcUNzWnhhMHR0MGE4aHB6Tg?oc=5",
-   "summary": "EigenCloud (EIGEN) Loses $9.3 Billion in Locked Value Kriptofoni",
-   "published": 1798658520,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798662688,
-   "id": "4dc474df42e0f4bc",
-   "score": -0.537,
-   "words": [
-    "loses"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "921c1871b01b8967": {
    "title": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027 - Fortune",
@@ -3313,25 +3056,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "16d236464230471a": {
-   "title": "Loopring Price Today | LRC to USD Live Price & Chart - Bitcoin.com",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPTUZfQmtaYlNUOG5qdHVMZXFjTHM2ZVlXRFNvd08wOGlRWXR1UGVldmNIU0RFMURXT2hTVHlUTEVnOHFwbUVhUVdJQjRiUFgy?oc=5",
-   "summary": "Loopring Price Today | LRC to USD Live Price & Chart Bitcoin.com",
-   "published": 1798658700,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798668671,
-   "id": "16d236464230471a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 6
   },
   "0c95feb15b6a5761": {
    "title": "XRP price at Dec 30, 2026 at 6pm EST Prediction Market - Robinhood",
@@ -5377,27 +5101,6 @@
    "words": [],
    "coins": [
     "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "49c75215aff706d6": {
-   "title": "Cardano’s 63% Fall Nearly Tripled ADA Cost of a $1 Million Budget | Bitcoinist.com - Bitcoinist.com",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tLUVyVnZBNXBuTVRMRUpWa3JIUEphMlV5aEpKQ0loTEJYM1NXbXFpY2lTRW1kbHU5Y196UHZRa25uUTlRQ2JZcDhoSWNVZGRhMVRoRXhSdG5lRDhydGRlUkctV1FYRnQwMUVJNFBvS2I0QdIBd0FVX3lxTE1XaGJ1UXBPNDlnRE5hcDJfMmJ2c0R5Tm04Rmk0cVZ3TWo3akVkdlI5aHZVank0Nmw2RjlPWUtYRDlWejJvTGdyZE1mX0V4SDNCUDRWYmVoVFdST21WcmNWN1RGOVNTeVVzaTY4dG9WNmxwd3lTMVhN?oc=5",
-   "summary": "Cardano’s 63% Fall Nearly Tripled ADA Cost of a $1 Million Budget | Bitcoinist.com Bitcoinist.com",
-   "published": 1798658969,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798676467,
-   "id": "49c75215aff706d6",
-   "score": -0.422,
-   "words": [
-    "fall"
-   ],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -17131,27 +16834,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "032a26d17119916f": {
-   "title": "Can Chainlink clear $7.54 while its daily trend stays bearish? - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nUW9BR255UnVqRzlWdW4zd3EzcmgyazdwS09xYUJiTGVJbmxMN3phbU1EWVRXMVNFY01oTmUtd1dXRGlvNVRjTG9ISl9ic3B0a3d2ZlJ0RU4yVEk?oc=5",
-   "summary": "Can Chainlink clear $7.54 while its daily trend stays bearish? Cryptonews.net",
-   "published": 1798658974,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798722688,
-   "id": "032a26d17119916f",
-   "score": -0.716,
-   "words": [
-    "bearish"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "bfbf3e4c865dc7b6": {
    "title": "Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario - The Motley Fool",
@@ -46734,7 +46416,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "b7777cc68fa64d42": {
    "title": "1 SPL to ETH - USD1 to Ethereum Live Exchange Rate - Bleap",
@@ -48093,6 +47775,175 @@
    ],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "40d136fdc6b06641": {
+   "title": "Aave DAO Adopts Support Rules for Older Versions and Forks",
+   "link": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
+   "summary": "Horizon keeps full support, while independent forks that modify Aave’s code or violate its licenses won’t get security patches from Aave DAO service providers by default.",
+   "published": 1798831574,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798831875,
+   "id": "40d136fdc6b06641",
+   "score": 0.124,
+   "words": [
+    "adopts",
+    "default"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ccf4cc48d56521a1": {
+   "title": "Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHF2VjZudEk2bzQwZnRTX0QyTThGbG9nSV9TUHZDTVFtbTlrRlBlOUR6a1ZrNDVYVGpuYWR3OGVCeTY5Rmk1MnBJTGd0eTBpd2E1REdzWlY4OURCTGh3WjlJZXNsMGlheVNMMURibGlrM19YNy1Gb2xIaDJDUGZTRmhjZ2RRdEN0cnVxU2pwLUhSMkc0cnQ3NXBHakxKc21pWElvVFJmT0VZc3JvTFZVNGNkVWNJS1hUdVF4RURQbWx5TE0?oc=5",
+   "summary": "Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K FXEmpire",
+   "published": 1798831732,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798831875,
+   "id": "ccf4cc48d56521a1",
+   "score": 0.947,
+   "words": [
+    "breakout",
+    "bullish"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7214e399de85c41c": {
+   "title": "Satoshi-era Bitcoin miner moves $714 million, including coins tied to a Craig Wright rebuttal - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWGNCY19PakpIeEhacWJ1Y3lPSENYNW1PVGxkUzJtVDRERDdiRXBIeFdKM1kzZ3RucjBMNFFnakJPbk5MQUhjM212b0c0RXpqeXF4dDBBeldUa2ZVY3RiMjJwSXNjT1RIN0R5b2lVSVNWZ1gtQTJmUXNIT2gyV25vcUd5anpuQ2c0NGo1eXU3U1cwZ1pZbmFZT19aUUZ4S0pVVlBsdXd6cHlVTnBCTmsyR2l2b3FHeHFC?oc=5",
+   "summary": "Satoshi-era Bitcoin miner moves $714 million, including coins tied to a Craig Wright rebuttal PrimeXBT",
+   "published": 1798830117,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798831875,
+   "id": "7214e399de85c41c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0536a7ecf14f970a": {
+   "title": "Chainlink falls nearly 5% in a week as nearly $1.4 million short cluster sits near $8.15 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON1NGWmVZRThTZGxzTVRFRW44c05UeHpYR3RZT2NWVzlEY0xjSUVJNU5UMTJqcXdWS1oyQk5BR19pMU5MMXlkZVZ0cFFMZHZzSWdNdVhrOGctSlRkMm1aRjlrSVFDRXBpTGkwajR5NmRrZU1EWUs2N3JRVEVEbTVoNW5tLVI3OVlUN2ZQMmVrTzduLTQtd2E2c2t1WVhVbVVKVjRrTmRDWkExQi1XalN5bg?oc=5",
+   "summary": "Chainlink falls nearly 5% in a week as nearly $1.4 million short cluster sits near $8.15 PrimeXBT",
+   "published": 1798830118,
+   "source": "Google News: chainlink",
+   "kind": "krypto",
+   "first_seen": 1798831875,
+   "id": "0536a7ecf14f970a",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "LINK"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0cb265365abe4cc0": {
+   "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ2U5eXNpQ2xxY0JjVHE1Q3NWRFoxSktyRGNsS3dzWnhNalNQM2l6ckZpSFhYYlBwRVJsTjc3SWstdTB3SFRMRFVaR0hsOVdtZ1JZa09HYVA3M1YwbjNXWG5kaXQ0MTFoUVdmNVZ6OUxhX2lWWmJkWF9jaHBGMS1vMEdwQU5SbVJhWmxYbXlWMXBGUEJKUVVSTzBhMHlUT19YZFE?oc=5",
+   "summary": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There Yahoo Finance",
+   "published": 1798828584,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798831875,
+   "id": "0cb265365abe4cc0",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7988ca5b3980f8a1": {
+   "title": "Nvidia Stock Outlook 2027: 8 Analysts Say $151 to $260 - FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1RzdrbGlFR2JjeHB5dGZQVjY3dWZFZGdzMVhPeTNDSV9aTy1mOTdWdW1NTkw3d25oR1VMRExHSXJ6UnZja0RJRTlRRE9UWkJtbGI4UUxZWHc2d0pKNXFOSTcyNnRISTBBdUx0TXhaaWFmUGRVRllLenJfQWY2UQ?oc=5",
+   "summary": "Nvidia Stock Outlook 2027: 8 Analysts Say $151 to $260 FourWeekMBA",
+   "published": 1798831325,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798831875,
+   "id": "7988ca5b3980f8a1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee52808d5b22b843": {
+   "title": "WV Supreme Court sets 2027 judgment interest rate at 6.75% - WV News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU095YTFWTGhEeTBsOEVnVzVQck1BLXVTTjhZU2R5UV9zMFpCdXp3RHQ1a3llYTF3cktGOWc4RUlXWFZsZk9hdjRaRGlQMWp1WXNReXlCRDhrOTZlVDJaQ3FuZmJ5V2JTd2hZaU9jbURRbTd3T0FRdmFacXNYSjJRalJ2RFlwVk5LWDVsX3l3?oc=5",
+   "summary": "WV Supreme Court sets 2027 judgment interest rate at 6.75% WV News",
+   "published": 1798831058,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798831875,
+   "id": "ee52808d5b22b843",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b098cfa33ad7ec1": {
+   "title": "Traders expect three Fed rate hikes by June as inflation risks rise - WHTC",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON0o2aGZUNWNwaW9fSTRRczlZRVdtZ2tkVmQxZ0FYcGNCcmFfWi1veml1RExSbXlaQ3JTTjRYTmtrNldNU0FabFJybzVNT1VfQUZZYVhOdFpaT2RtbVJKUkl3VFVXYWZ1ZkRBYW04N1JoUWxyd0pxX1JReGpHUllBdXJ1dnRrVVMtT3d1MFBkSzFNU1JtRHJoUzhoVF8?oc=5",
+   "summary": "Traders expect three Fed rate hikes by June as inflation risks rise WHTC",
+   "published": 1798749132,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798831875,
+   "id": "0b098cfa33ad7ec1",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "236cdbd9ea2d1a52": {
+   "title": "US Stocks Face January Test as Jobs Report Shapes Fed Outlook - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iMGkxaGlTZ1hMaVJqN3B5OVViMHBoVjlaSnRBSWcybm5vVG1sVUE0akUzc3R5QWUxU0ZnMnVvV1QwMW9tNnp0QzVfZTdEcUZhQjh5WXpCaFlJbF9PY19SN3JR?oc=5",
+   "summary": "US Stocks Face January Test as Jobs Report Shapes Fed Outlook cwibc.co.id",
+   "published": 1798827660,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798831875,
+   "id": "236cdbd9ea2d1a52",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
