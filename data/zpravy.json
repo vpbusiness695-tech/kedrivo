@@ -1,79 +1,5 @@
 {
  "articles": {
-  "90c9ae3a4889348e": {
-   "title": "Coinbase Confirms $87.5 Million Loss From Solana Deposit Bug, Traces Attacker’s Earliest Tests to May 2025 - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYzBFblFrT251NEdYZi1qcDlpb1pXTG5ZVDZuN29BT1RlMU5rc2JVcEtSb0FETHFhWWMxTEdsSE5IMms3STY1TndScjdYVzNXcHRZMExaa0hZWHRxX3BHYlEwZUJLb01DeTVqTmxZUF82b0E4TDdkMEtuRGtabXVGYU9MY0hZZGFMcmJBSEFlWTdmODNRMEZfd1BYZHhrYTZ4aGVOY3B6Z2dpYkx3b05jLWNESmNFNUJpcDBySzZYNkF4R294UzFvUw?oc=5",
-   "summary": "Coinbase Confirms $87.5 Million Loss From Solana Deposit Bug, Traces Attacker’s Earliest Tests to May 2025 FinanceFeeds",
-   "published": 1798615859,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798616472,
-   "id": "90c9ae3a4889348e",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fba3835c14b91203": {
-   "title": "Injective Frontier Testnet Goes Live: Is INJ Mainnet Quantum-Safe? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTy1hZ3R0dV9mTWMwR04xY0drVGFsSS04dDFuWEFVWUVjRk1zUGwyU0oxRlRGb1k4ZEs4cE5zV1I2X0RrcTN2Qk16aGphMFJIckk1RVFVRWxtbEJBSUlEOC14bldZM1lHS3RLeXpfcnZWckVYc0pWbzgwaVF1M0kwM2xfU25HYXRkUzdZNTJzbw?oc=5",
-   "summary": "Injective Frontier Testnet Goes Live: Is INJ Mainnet Quantum-Safe? CoinGabbar",
-   "published": 1798615800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798616472,
-   "id": "fba3835c14b91203",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "5dff67713ec8b07a": {
-   "title": "Avalanche (AVAX) Price Prediction: $5.56 tests support as Binance spot volume stays light and futures traders lean long - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXluZ3BXYnRmQnJNOUxZNFpPYWpLejNSdkZIQmEtWkg3T1poNlpUQ3dkV29iWUpMRE56QWFuc3dtbmluS2llR2pPNjZaRmpwb1R1RElvYm1ERERsLUEyckZvSFBqSTV4b0NPZWZBSlBFUVc1bkZHSldfZ2NvVnBWd1RsNFBHc0hoX21nMWdQem5lUTFHS3Ataw?oc=5",
-   "summary": "Avalanche (AVAX) Price Prediction: $5.56 tests support as Binance spot volume stays light and futures traders lean long Blockchain News",
-   "published": 1798615500,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798616472,
-   "id": "5dff67713ec8b07a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "05c80f3ddc9181d2": {
-   "title": "Polkadot (DOT) Price Prediction: Binance spot holds $0.53 as derivatives lean long, but taker flow stays sell-heavy - Blockchain News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGhMX2otZjhCdFNCbGZ2MU5ZZDFLUGdXZXdNQUJ1VGlRMHhMb2NXaUwzamJUbDhLUWtLcWZQSDVVV05ZbGRUZGZUcHBCYnAwaG8yU0tvMzc5MHpFUURhQnotUkJYU3dFZzZlQmh5YWw4WmxKNHdOWnc4aENRaU5TZUhiX0liVDZ6cTBFa1FNcEZORWk1R1pWS3JGWTQ?oc=5",
-   "summary": "Polkadot (DOT) Price Prediction: Binance spot holds $0.53 as derivatives lean long, but taker flow stays sell-heavy Blockchain News",
-   "published": 1798615620,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798616472,
-   "id": "05c80f3ddc9181d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "52a82ef2af85518b": {
    "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
    "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -132,46 +58,6 @@
    "macro": true,
    "crypto": true,
    "big": true,
-   "cluster_size": 1
-  },
-  "beba2351a20727fd": {
-   "title": "Initia to Shut Down L1 Blockchain and Migrate INIT Token to Ethereum - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUFNFM3hZSENOSGdDWUIxREZYOGNFU3JkMFUtRXl1OURsUmxyUE1MWTlHX0dHVlQ4S28waWFnRFVqYll0THBKeWpJbmpQbG1yMkpaaWw2ODd1RUdlODhtNXNfdEJIczlGOXB0cDBiRzI4MHo0TGlKMWhPLXc4TklvV2pnX2o5V2FZdXZlUV9VZTZKTFdCTmVV?oc=5",
-   "summary": "Initia to Shut Down L1 Blockchain and Migrate INIT Token to Ethereum ForkLog",
-   "published": 1798615429,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798617072,
-   "id": "beba2351a20727fd",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "a4101fed7f902df8": {
-   "title": "Litecoin (LTC) Price Prediction: $39.62 price sits below key moving averages as Binance order flow turns mixed - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUQyTjhLeGRKaGpQLUpjdER5VVgwOEM2RE10Zl9jQlJocFZYUjBnWEwtQkppUjhrUDhDYVJhemx0di11dXdETmxiNnJsbGQ1WkhXNUliVnM3ejlLQjc1Si1WenV5bUIwNXQ4NEl6UHdxbmh3U2x2QW5CX21CRWNnNm91Vmd6ajFYNTNzeUxVcnRYdXA5ejB1NS1XeUZkNzZlYWc?oc=5",
-   "summary": "Litecoin (LTC) Price Prediction: $39.62 price sits below key moving averages as Binance order flow turns mixed blockchain.news",
-   "published": 1798615800,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798617072,
-   "id": "a4101fed7f902df8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "5d8cf59a8a6323ea": {
@@ -1490,23 +1376,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "b6aa0ecdbe231796": {
-   "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027 - The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblAwSXVWTGMtV1hadUNla3FVN1VFSlpSUGNyXzg5QzFUMzlpSEY0ZHBnbjlrMVlsTFNucjROUFRMOG5URUVTUTNtNGsyN3AtUUxsRU50eHB2Y3dMOW1OMTdYVkQwdHY2alZfRjhacTJmQWE3NlhJalpmZmxPRlhXTjZRY25wNUQ2ZjZaOUk5WDI0a283cEE?oc=5",
-   "summary": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027 The Guardian",
-   "published": 1798615860,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798623093,
-   "id": "b6aa0ecdbe231796",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a11de6c89eb6162e": {
    "title": "Ethereum validators can stay online and still miss a block reward starting Jan. 7",
    "link": "https://cryptoslate.com/ethereum-validators-can-stay-online-and-still-miss-a-block-reward-starting-jan-7/",
@@ -2296,25 +2165,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "2b7da13d9d9ab79c": {
-   "title": "Dogecoin price on 30 Dec at 2:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uSk56WHRoSHBLQ3gtbHJELTV3NVViVVl3U1MtOXhxUzVOX1N1LVVCdFlxWVpFdllobEZ0VUZydWpTelkwU01Ha1ZyQkpBY2dTZktpMlVKdk1heWVzSUpJakhfemxBd3h3eFI2Mk9ueXkwUWpBc3c?oc=5",
-   "summary": "Dogecoin price on 30 Dec at 2:30 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798615800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798626065,
-   "id": "2b7da13d9d9ab79c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 34
   },
   "3db1abd0f73cdbf2": {
    "title": "Cardano price on 30 Dec at 2:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -29532,7 +29382,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f0e4d914db2d0457": {
    "title": "Bitcoin Update: Is BTC Stalling Near $45,000? - Forex.com",
@@ -40222,7 +40072,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "b6938e5ef76ef1e3": {
    "title": "Ringgit Expected to Remain Soft Against US Dollar Amid Fed Rate Hike Expectations - Vocal",
@@ -50794,7 +50644,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "6d9ea835f41320cb": {
    "title": "I Dedicated my Life To Crypto, Here's My 2027 Bitcoin Prediction (when i'm selling) - Moomoo",
@@ -50904,7 +50754,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "4ba03cc9c82552ed": {
    "title": "XRP price is recovering, but one major hurdle stands between it and $1 - Invezz",
@@ -50923,7 +50773,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "c82070102212747f": {
    "title": "Coinbase Bitcoin premium stays negative for 100 days - Crypto News",
@@ -50961,7 +50811,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "0d56bdc97db00bdd": {
    "title": "Dogecoin (DOGE) Price Prediction: $0.05 holds as Binance positioning builds ahead of 21Shares ETF liquidation - blockchain.news",
@@ -51176,6 +51026,224 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
+  },
+  "32618c5bb6b243fd": {
+   "title": "Coinbase’s Bitcoin Discount Wasn’t Unbroken at Daily Opens",
+   "link": "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens",
+   "summary": "Exchange data show a 0.14% discount to Binance at the Jan. 1 open, but little difference once both prices are expressed in dollars.",
+   "published": 1798788429,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798788683,
+   "id": "32618c5bb6b243fd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "9e2953efc786b181": {
+   "title": "Coinbase’s Bitcoin Discount Wasn’t Unbroken at Daily Opens - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmhmMlNQdWJ0ZmtrcnBSUzRFcXdVQWxLSURucy05QnpNS1JCY1JaTmVyUDE0anFiNjlPc3NOOW9tY2taVmFpaHlheXZsVnZ4R21Vc0szRHQ1dW5SREFpS2FrZDJ3eXdWb1kyeWJKcHZ3NmdSck5OREVkTGQwd29FdDhiQTlnVnkwZU5CUXlPZVNDUWVUcG04eQ?oc=5",
+   "summary": "Coinbase’s Bitcoin Discount Wasn’t Unbroken at Daily Opens The Defiant",
+   "published": 1798788636,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798788683,
+   "id": "9e2953efc786b181",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f00f189acbd19871": {
+   "title": "What price will Bitcoin hit in January? - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVlBVlIyR19jWjkzTENBTTRDb2hZR1M5eU5IVUt6U25haTVFUnVuQWlkbW9tbXhmV2lKWG1XaWhxaTVFR2tYTGtfbGh3RFQtRG5yM3F4a3VTWTBDakdzT2pmVmJPU2hVM25KWmlsMmZBeXdlVTdPU1JNX1FLQmlDUVhhcWREU1BZNTFBWjJWQmJHcllmMXRzOVhPNmpoS2daVHRsbm9PRzdQY1o4Wk5ldGJBZkhubHJGdmp5WlJrcXcxR2c?oc=5",
+   "summary": "What price will Bitcoin hit in January? Decrypt",
+   "published": 1798780020,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798788683,
+   "id": "f00f189acbd19871",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d8ea23cc3fe0254c": {
+   "title": "How Bitcoin Prices and Blockchain Affect Everyday Finances - Peoria Journal Star",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNi1rX3UyZWRJUjJOWmtEYVF4YkV5TWJJZHh2dXlzcnNQWnBXVWJyTUg0VTRZLS1QaTlocDB3ckYtQlRRZXNLR2RuTFdCMHZtWHhiS3ZTeDB1ODl3dTNCb1NnRG51V1lKMS1WV3VldmZDeE9wUEJhWXlFRTk1QWZuQXZubUVyVmFKMzhNZno0SlhRN1RTVTJFUHYwT1VlRXRUMHZ0cGhwUUlDUl9vLU1sSXRaNlY2X250aDJGNHJSNEJPaTYtemxnVjhHUnduMkFMR19GX3RR?oc=5",
+   "summary": "How Bitcoin Prices and Blockchain Affect Everyday Finances Peoria Journal Star",
+   "published": 1798761060,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798788683,
+   "id": "d8ea23cc3fe0254c",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c61fdde4bf1be4cf": {
+   "title": "January Starts With a Test, Not a Thesis: Reading Bitcoin's Base for BINANCE:BTCUSDT by armandogoldmanlaszlo - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbFN5bl81Zkp1QjAyNG5tRGhZd1RDRmtLemdDTzBycFUtRTN6R2QycWFJV21TSW85bk81dmprSG9QV0dDTi0yYm01TlRKeF9UenN0LUg1Qnd1ajRTUG0tQWs1UGR2NU9JWlZ2cGZQR2NfWWd0NUgzZ2p2dUU1dmJmb3VLc1d1eFRpZUdPNGRWNzJuemJtcFM4bnF1X3NzamFEcnU4eDJpSnQ5NTA5TlA0QTBBTGk?oc=5",
+   "summary": "January Starts With a Test, Not a Thesis: Reading Bitcoin's Base for BINANCE:BTCUSDT by armandogoldmanlaszlo TradingView",
+   "published": 1798787764,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798788683,
+   "id": "c61fdde4bf1be4cf",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d499d1244d4a02af": {
+   "title": "Can Dash Platform Redefine Website Hosting With 3,500+ Pages? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOTJ0N2NIWk9SdmdJdUg1cDAtSXJ3Y21xSXZEbzdSY2daS0dvbUlVT252ZlFqSXhRVDJpc0ZaX085YmU4WnFtTEVtVXBZZW5QRHNUV2xkNzlIMHN0aktUeFM4V0w3a0wwNk9Cc2tjaHVJbzNaNzhRTzdwdnhwTzAwbjZGVHg?oc=5",
+   "summary": "Can Dash Platform Redefine Website Hosting With 3,500+ Pages? CoinGabbar",
+   "published": 1798788000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798788683,
+   "id": "d499d1244d4a02af",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6b85d4834178e21b": {
+   "title": "Ozak EON Premium Access Ends December 31: What Changes for Users? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTE81Q2xrVkN2cHRPSWJiSkdtTEg0YlZjOFZRV2RfaUxKWFFaVGIzTkw1ZjVLN1dYQ2s1RWYwdThxQjNyOHN0T2hENGd2cmJ4VjdMWHp1akpYcktJM3VnSDBwcmppcktLbDVOZnVDaEhEbmlURGV3M3MyTUJTcE9ZdkVUek9DU2ZHdlQ0?oc=5",
+   "summary": "Ozak EON Premium Access Ends December 31: What Changes for Users? CoinGabbar",
+   "published": 1798718400,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798788683,
+   "id": "6b85d4834178e21b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "995b1c7b44d986f9": {
+   "title": "Cardano (ADA) Price Prediction: $0.13 holds as traders lean long, but resistance is still tight - blockchain.news",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2hnU1FoYWNjT01LTGx6OTVnTmdPV0xJTjZTRm83SlRMNlRFa1dDcFhuaWwzNXdpT0FSZ3ZiNzJjcVp2V1FJYnVRTm05ZFNPZUk1V0ptOXFULUJ4LWwzdVFEYkRiMGVUODUxNEM1Qno3bXRjenhPTXJoeWVuT1RVVHNYeEh3OE51MU5Bb2xBZ1NWejg?oc=5",
+   "summary": "Cardano (ADA) Price Prediction: $0.13 holds as traders lean long, but resistance is still tight blockchain.news",
+   "published": 1798787580,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798788683,
+   "id": "995b1c7b44d986f9",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ebea9e30a82a490b": {
+   "title": "New York adopts GENIUS Act stablecoin rule, resets coin-listing guidance - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNWV4MjI5RUZhdnJ6TkE5SGV4b3VkMFh2b09qYkt0QzU2bUZETXdCcTdvc1J3bk9abWs5cEtxSUVoMzRBbEdIa09pMzV3MW5zSWdNeUx5NG9NQ2kyaXg5Vm1qeDV1N05rb0FiZGpkQndaekZCbGo1TWlFU3dURWJTaVhQT3JYVVZuQ1FYckFfejdXakhYTnFR?oc=5",
+   "summary": "New York adopts GENIUS Act stablecoin rule, resets coin-listing guidance MLQ.ai",
+   "published": 1798788076,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798788683,
+   "id": "ebea9e30a82a490b",
+   "score": 0.635,
+   "words": [
+    "adopts"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "16981fd8251a926e": {
+   "title": "Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdWdycVNDWEsyTzlweFlXcjZHenY1OXN0NjI1cE9qU080R3BzNU93bnRNQ1FVZ3RhUUp5dUhiTEl5VHVIYm5WdEo4X2hUTnFHWFpfelJ5UC1IVDdBWld6cDFlbjdNZXljTFJZa2otZGZkLVFFd0pJTi1FeWpIQmxoZ3E3NkZZSktvOFVMSEdSTER4dXVKbGJYN04wWEFDNE50NXltTC1jUEhNeDdOR0tKZ2Z4d2wtaFZU?oc=5",
+   "summary": "Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar FXEmpire",
+   "published": 1798786949,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798788683,
+   "id": "16981fd8251a926e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5c4fac4712ba7d8e": {
+   "title": "Prediction Markets Split on 2027 Fed Rate Path - Oz Arab Media",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NOUs1TGx2cXZDQnJtNkVURWZDVVBqdHNfX0ZUTXNYZkx4Y0dZdnpTbFU0bk52VWQ2dmpPMzFFVDRkZ1lIT1J1dmtZZVQtXy02bmNyYy1sUGl2UHZ2bTBsZFdYaFdEZDAweFdsN2FnOXU5Q1B2c3Vz?oc=5",
+   "summary": "Prediction Markets Split on 2027 Fed Rate Path Oz Arab Media",
+   "published": 1798783684,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798788683,
+   "id": "5c4fac4712ba7d8e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4019f5e6738af19c": {
+   "title": "Digital-Asset Market Faces Four Key January Events, Including U.S. CPI and GENIUS Act - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80NjViQTljeE9yVm12blpCcC1wRFA2ZjdCZTE1ZnFlajJGd0l3OUp2d2lFRDFlY3lPWi1JMHZxUmYxeFlDRzNXRS00ZXdUNEotQUhHaA?oc=5",
+   "summary": "Digital-Asset Market Faces Four Key January Events, Including U.S. CPI and GENIUS Act bloomingbit",
+   "published": 1798786406,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798788683,
+   "id": "4019f5e6738af19c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
