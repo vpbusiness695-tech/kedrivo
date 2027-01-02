@@ -1,43 +1,5 @@
 {
  "articles": {
-  "7b5a4e3066d9fbd3": {
-   "title": "Quick Bitcoin Buybacks Can Undo Dutch Tax Savings",
-   "link": "https://thedefiant.io/news/regulation/quick-bitcoin-buybacks-can-undo-dutch-tax-savings",
-   "summary": "The Netherlands values private crypto holdings on Jan. 1 for its 2027 tax calculation, but a three-month rule can override that snapshot.",
-   "published": 1798719451,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798719671,
-   "id": "7b5a4e3066d9fbd3",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "85586dd15ecb062f": {
-   "title": "Quick Bitcoin Buybacks Can Undo Dutch Tax Savings - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUi10TTlpM3VLYjhSTFJTdWdCYkg2a2RIWENsVEdNUHBhd21jaWRpUUlPN2RQc19PS1JZLW9JZnQtcVdDZXJFSnc1WGZiZjdCZ2xhMi1oOWx4U2dMM2hndXhGcmxwLUIzXzQ0LXRMVmxpNmRDaktvRi03ZlVCRDdGbm5BVmNQRTBLeWtDcmppd28?oc=5",
-   "summary": "Quick Bitcoin Buybacks Can Undo Dutch Tax Savings The Defiant",
-   "published": 1798719526,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798719671,
-   "id": "85586dd15ecb062f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "0dfd62787cef5569": {
    "title": "GitHub Says It Fixed a Security Flaw in Actions",
    "link": "https://thedefiant.io/frontier/technology/github-says-it-fixed-a-security-flaw-in-actions",
@@ -54,25 +16,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "e7a37e666b0989e2": {
-   "title": "'I Was Wrong': Maple CEO Now Sees $150,000 as Bitcoin's 2027 Peak - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOWNiN1hMbklmYzd6YnBjaUk4YzRDbUhrVnZMSTE4MkIzeGs4bzRFV0N4NW1qc3luVllMS3F5YUJXYTRDY18xMTJiV0d0QTF0aTBKaGYyd2ZUOS1VR0E2MkRuVHBCbExGUUJ5ZF9rU0lsRHZoVWFTaS1adVBLVjJMVHN3THVKVjBULUV0RUF6bnJzZl90YUVMQUxCbUI0S3BiTWFFNW5lMGUwam1ZYzdRTXNFUEJOM3BuWVNHN0tn?oc=5",
-   "summary": "'I Was Wrong': Maple CEO Now Sees $150,000 as Bitcoin's 2027 Peak Benzinga",
-   "published": 1798719664,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798720294,
-   "id": "e7a37e666b0989e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "152b5079feba6d0a": {
    "title": "Bitcoin tops $50,000 as developers near agreement on quantum fix - Quartz",
@@ -132,23 +75,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 54
-  },
-  "7aa46a555f5ef73b": {
-   "title": "TRON (TRX) Supply Growth Streak Ends as 4.28 Million TRX Are Burned - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84WDRmcnB6SGFmUFBpNEtObDdaeEdRSGd4bVlZSmd5SnMxR0xDSC1Rd01WLUtxV0ZKOF96dkg1WjY5ZkRXWVJ0c2xLd2dPVlNLZThBbTRGNW9HOU9jTVN2VEFNMjVVaGR6QzJuZy0wRWZkREE?oc=5",
-   "summary": "TRON (TRX) Supply Growth Streak Ends as 4.28 Million TRX Are Burned Kriptofoni",
-   "published": 1798719300,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798720294,
-   "id": "7aa46a555f5ef73b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "8ace0faf03f0ba46": {
    "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
@@ -409,23 +335,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "e8b84ecc960b375b": {
-   "title": "How High Could Interest Rates Go In 2027? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcVZWZEQ4R3N2VGhtdkRlSnQtQWpBcHdzTFZiaHMxWXBCVnFOSU8wMjhsalRMeXM2ejhVczFhc3g3RWxKc252MXdHdXJTcmxmZU9aY1gtajVEc3lxR0VqR1l0VzJ6QlZxUHA1b3lqbEZtV2JuTzhMb2ZKLUFqaGN2bXVYUU00eFpvZTZDSEZ3Q0hVcTZ1TFI4WWZ2RQ?oc=5",
-   "summary": "How High Could Interest Rates Go In 2027? Yahoo Finance",
-   "published": 1798719326,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798721471,
-   "id": "e8b84ecc960b375b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "6b047ac34c8f24f6": {
    "title": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000 - CryptoSlate",
@@ -1182,27 +1091,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c13bfd2a5919890c": {
-   "title": "XRP Ledger Test Network Hits Record 14,185 Transactions per Second - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSVRGcUx5eDJ6c3Z4bEhqN19tc3gwRnhNaElqS05SZWFwaWFWMWdlS0g0UVJiUUJnc1d5NjBtRG92Nzh4eFMybGR4azlVdlpzRGowWkFkeGpkaWZHYjhNLWhiU0xzbGw4VGRmdWhBUEM3d3FBUUFNS19xeDZXclE0bC00S3FvOExHcko5UGw3bm9mY1NSTUdQLU1BblR3N2NKYUFLTlliVDM4cEpjQlhYYzRYamFmZXNiaWdwLUkzeEZTdw?oc=5",
-   "summary": "XRP Ledger Test Network Hits Record 14,185 Transactions per Second TradingView",
-   "published": 1798719479,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798725067,
-   "id": "c13bfd2a5919890c",
-   "score": 0.422,
-   "words": [
-    "record"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "a1f248a81b90efcb": {
    "title": "Dogecoin (DOGE) Was 'Fake Money' to Goat Simulator Devs, Co-Founder Billy Markus Says - TradingView",
@@ -2590,25 +2478,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "fc6dd709ba55d9d7": {
-   "title": "'I Was Wrong': Maple CEO Now Sees $150,000 as Bitcoin's 2027 Peak - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdnVNZnp3dVk2VXZnLUdIVXpsMlpzSjVJVmxCVDNsT0V4aUhuQXZrUkdOMGJpQi05TUljSzRyRTVuanByZjFNcUxDZlZFRDc0and0Yy1aVjhfbTJidEJTcmYxenVXTDVCZk8zdTczclN0cnVkazdsQ1VDWjQ0eld2NThmakpid2dEd3dweHVqcndiaUR6TEZ1VUlqM1dDcWtURHV4dEdmMFg0Z1JNVGlTVFE1WV9IVTFJQkloTA?oc=5",
-   "summary": "'I Was Wrong': Maple CEO Now Sees $150,000 as Bitcoin's 2027 Peak TradingView",
-   "published": 1798719664,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798729299,
-   "id": "fc6dd709ba55d9d7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "18585d87fea66407": {
    "title": "WSJ Says Democrats, After Winning House and Senate, Are Set to Take Aim at Wall Street Next Year - bloomingbit",
@@ -26021,7 +25890,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "e9be6e1484d5fa46": {
    "title": "Ethereum launches post-quantum testnet with 200 nodes and deliberately delayed block proposals - PrimeXBT",
@@ -30762,7 +30631,7 @@
    "macro": true,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "24df77acba6211ee": {
    "title": "The Best Growth Stocks to Buy in 2027 With $1,000 - Nasdaq",
@@ -32244,7 +32113,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "ba0cf81268413a34": {
    "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026 - TheStreet",
@@ -32755,7 +32624,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f080629700f6e268": {
    "title": "Ethereum Foundation Researcher Estimates AI Could Break Some Elliptic Curve Cryptography More Efficiently Than Existing Methods - WEEX",
@@ -33012,7 +32881,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0ed2b581eb91b20a": {
    "title": "Dogecoin price on Jan 1, 2027 at 8am EST Crypto Prediction Market - Robinhood",
@@ -34289,7 +34158,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "2059979ecea582f7": {
    "title": "Solana led blockchains in tokenized-stock growt... - Pluang",
@@ -36923,7 +36792,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -38184,7 +38053,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "4fac4f8d6d4bd55e": {
    "title": "BNB Price Prediction: $446.60 tests support as Binance Futures leans long but momentum stays weak - Blockchain News",
@@ -40950,7 +40819,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "09adfe6a342fd8e3": {
    "title": "CyberLeek Price Today in Australia | CYBERLEEK to AUD Live Price & Chart - Binance",
@@ -41003,7 +40872,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "161ab9420fa4615f": {
    "title": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027 - The Globe and Mail",
@@ -41150,7 +41019,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e7cb4b79c35a8412": {
    "title": "Ethereum Price Prediction: Is US-Iran Conflict the Next Big Test? - CoinGabbar",
@@ -41534,7 +41403,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "eed26e3d2ba83e87": {
    "title": "Gold News Marker: US jobs, CPI and Fed 2027 — Indicator by realkenchigbo - TradingView",
@@ -41604,7 +41473,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "799f4119f1525267": {
    "title": "United States dollar - BNB (USD - BNB) price chart - Business Insider",
@@ -42579,7 +42448,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "65691411992f108b": {
    "title": "2026 Top 10 Project Updates: Hyperliquid Hits Record Revenue, Stablecoin Chains Arc and Tempo Launch, Multiple Ethereum L2s Shut Down, etc - Substack",
@@ -42731,6 +42600,208 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3b96512e48ce34e0": {
+   "title": "Key facts: Bitcoin ETFs drew $156M; developers eyed quantum upgrade; Strategy bought 182,500 BTC - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSmtqRzJvaGhSbGFUYXFJUEhjaDQyMUJ4V0JtVFg0ekRsSTlFelBCSmVBQ0Z3cExtTDYzY2dXdjVwdkpGeEdYckZUZzlId3A3VmFSTWRPdEp5N090eVZ5dGNBQjVyd0dyWVE3UjY0RXRTLWxMRDZBdTd2LUNzckVsUkhqcTgteFJ2N3pZM3FiY18zc0xMcDZTTTBOcmpWMVRqaFYtQXFCZjRRTnV4UVZVb05sd3laMXFTTkcwM2dlZ0c0LUpvQmRhdEJiLVBIcFBXcHNXOTN5V291VVhRUHI4MXlnUFhSVmlGZ3c?oc=5",
+   "summary": "Key facts: Bitcoin ETFs drew $156M; developers eyed quantum upgrade; Strategy bought 182,500 BTC TradingView",
+   "published": 1798891200,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798892479,
+   "id": "3b96512e48ce34e0",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cd66dd9ca856dec5": {
+   "title": "Negative Funding Increases the Likelihood of a Bitcoin Short Squeeze - CryptoQuant",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSEtjaWZUS1RiVkYyZWx4SHZndnVTRkctaHNXV0dGdW91MDRtOWQzMkRUX29jZlFOblhITEFpQnVGQXhQQi1ydWZORWJkTHB3LXI5NktYSUl1azcxRkFJQlhhYkNCLUFwcGJrTjlNdUZ0bWJxd2k4TlUwS05lS3R1MTBmQWZLaVlRXzRldUlZVWI3M0REaWpHbDlpMnZoTlh0THJNVVE4a0NuQ1NxY1M3OW83LWFfS1dUT29TUU40dE0zUXpfdkRPSDlycmNXSzhKT3c?oc=5",
+   "summary": "Negative Funding Increases the Likelihood of a Bitcoin Short Squeeze CryptoQuant",
+   "published": 1798892155,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798892479,
+   "id": "cd66dd9ca856dec5",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "57b594d6f9f84c47": {
+   "title": "Key facts: Ethereum quantum wallets proposed; Glamsterdam due in 2027; testnet hits finality - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRHEwVE1SQ1g3S2F6MXJNVjI2akxzdlRvUTJLUU12M2d2a2MyMldndVdydzI2NDBQU3RHLURCRlpGXzBURGw2dVpCeV9pN3Nib3NTY2ZHU1ZvMUVwTC1iYXN6dWdqNzduNXRUS0g5MVJTNGJHRFhrcUdWSDU2V3ZoaEFGTU55eW1CbnlGUjFlWlJPVEV6NEtUTDBaV09BUTJMc00wQnhwYlVJcGNOVFlzOFhQb3JjQWtWbWdxbUJnUFR2aDRWZ1EyN3U4OWYyUG5RUXlkcEhkZ19Eazh1cXFwWEhBZ1NnZw?oc=5",
+   "summary": "Key facts: Ethereum quantum wallets proposed; Glamsterdam due in 2027; testnet hits finality TradingView",
+   "published": 1798891200,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798892479,
+   "id": "57b594d6f9f84c47",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "b8488532d0c74259": {
+   "title": "Celo Led Tracked Ethereum L2s in 2026 Daily Active Addresses - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQREw3dUpubjF4STZ4WGkxbmZ5RGk4ZDdRU25UcGZSLUZFWFRrTVVzbHVERWYwYWYwZzJlblR1SS1vZEhOUGZVOFpqaE1qa0VoOWhNd0pPaFVWS3EzQzg1TllPRFU0TXpiNmstZ2U3aktCd2U0UjJBSnNhY0VxcWJfZy1HN0tYdzc1U0FMc3dOSkI4VHRBLUMtS1dXbnJ4eWNN?oc=5",
+   "summary": "Celo Led Tracked Ethereum L2s in 2026 Daily Active Addresses The Defiant",
+   "published": 1798892395,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798892479,
+   "id": "b8488532d0c74259",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5f03eae998e4a627": {
+   "title": "Crypto Market Outlook 2027: Top Predictions for Bitcoin, Ethereum, AI, and Fed Policy - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLVjlON2M5TG1kWHowVEhjcWpPUGJLU251Z3MwV0FTR1NpUUlKeF9JSjBxcUZmeXRpbkV5aFdpX1N5SXlwLWhwd0pDa01uT21ZeEZHN0gzdDNlYTA?oc=5",
+   "summary": "Crypto Market Outlook 2027: Top Predictions for Bitcoin, Ethereum, AI, and Fed Policy Cryptonews.net",
+   "published": 1798849146,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798892479,
+   "id": "5f03eae998e4a627",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ba1e734923edb883": {
+   "title": "Binance says bStocks leads tokenized stocks by market share - The Cryptonomist",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YS0lUN2ZhYXNGOFE2TVBmUThPUWc5bDNqRHN5NXBCTUhqR1REVE9tTE1yejFRdzliN3hmM3lBTlR0TXAyM0dOZVMwRHNfQ2c4MGFnMlpKZVJxNjBOVk85R3Qwc1dnVE5EcXFn?oc=5",
+   "summary": "Binance says bStocks leads tokenized stocks by market share The Cryptonomist",
+   "published": 1798892255,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798892479,
+   "id": "ba1e734923edb883",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "063f45416d4a9c11": {
+   "title": "India Answers Elon Musk's Ambani Claim. Is SpaceX Finally Ready to Benefit? - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4X2w3TjY0R1VjSGkyNFN4Zi1vNk8zNzc1bk5HdlhoUmFJb2poajIwMmtwTTBMVU5xVkJkbTNwMTl5MkJuQXpBaGV6SV90NEVnNHBIRlJ6OFpGM1pEWUZNSHN4LW1QWWJLOVdjaWZR?oc=5",
+   "summary": "India Answers Elon Musk's Ambani Claim. Is SpaceX Finally Ready to Benefit? BeInCrypto",
+   "published": 1798830531,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798892479,
+   "id": "063f45416d4a9c11",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "91ab047bf520b42d": {
+   "title": "2 Reasons to Buy Nvidia Stock in the New Year and 1 Reason to Sell - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OdGg3Y2tHR0M0RGFqZ2V0RWRrNUZvZ3FwMDAxZloxUjkydG43d3hCZkNXOW45cGRzRDZ4a3ZzcHItNGM2RlRXSmx6LXBTeThkZ2dZNDNjb1ZQNFkxSEVWNE1GUzExcTcwTUVVLTREaGtnNjFDYnhqdExRc3A?oc=5",
+   "summary": "2 Reasons to Buy Nvidia Stock in the New Year and 1 Reason to Sell AOL.co.uk",
+   "published": 1798885502,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798892479,
+   "id": "91ab047bf520b42d",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "693a93a2bbb3d279": {
+   "title": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQcVd3QkFNTTRuYW1RNEc2NVhlMHpBZmF1LTllb09tODA5dzk1ZTR1dWZWOTlVWWp0bWhZdWNaeG5KbV9HMW15NHlVUUxMR1I0S3JvVzBpWERGdm1CMFlPTHVpR3V1ajBOdWpEWEFtTjZjZ0JoVzA3X1lOY2dGMk1fS2Y0NWhYd2pzbmphSW5FRldLaWtVUERkMWxHeFVUYXFVV3NOeGNSVGRBQkhoT0NRSTRUWUxnOWdwOG45TVFhVVI1VmJXcF9odF9Ea0FkRlRRZWFESUVhNG1NZnQ3Z2FrUzY1anI5dk8wM1dtbDZXZjFWeXFCWFhzOUZZbEJka3pBVHpId2VuRjIwLUk3blFiSm9hVV8zVGlWZzc2MWJpOA?oc=5",
+   "summary": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. The Globe and Mail",
+   "published": 1798806886,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798892479,
+   "id": "693a93a2bbb3d279",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3aef03daf7f7401a": {
+   "title": "Convert 10 INR to NVDA — Indian Rupee to NVIDIA Tokenized Stock - Robinhood Converter - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNclBxc3ozRGhQOUE4TkIzZUYzcC03QlEyeWhVZmVERV9DYk5ILXhmc2pDVHNuZVVwOUZWLXpGWEhGWFRaN1NENTNXNnlfQ09kdHZCd0JCX0hXY2p6QldFZUwwUy1GU1QtbzFCczhVMV9jSzN6T0Q3WkpQSFlSV3UxN2V4aw?oc=5",
+   "summary": "Convert 10 INR to NVDA — Indian Rupee to NVIDIA Tokenized Stock - Robinhood Converter CoinCodex",
+   "published": 1798863906,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798892479,
+   "id": "3aef03daf7f7401a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "764c033ebce3bec4": {
+   "title": "A 6,000-job drop caught markets off guard in November. Now jobs data and Fed rate hikes could test stocks in 2027 - MoneyWise.com",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WNG1BMGZOSG5mMWJqcGw4RlY2dURQcHBCNW52ckJrcmxpWjA1eFJFNWg4dV81Q1pURVFnVW9SN212WUtyUWN2N3pRRXMwNzlKNVJlX1R3SEZwbHVIRUZWREJMSUpLQUlMR19kR2tENy1WSy1OQ0dtSWJUaw?oc=5",
+   "summary": "A 6,000-job drop caught markets off guard in November. Now jobs data and Fed rate hikes could test stocks in 2027 MoneyWise.com",
+   "published": 1798891725,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798892479,
+   "id": "764c033ebce3bec4",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
