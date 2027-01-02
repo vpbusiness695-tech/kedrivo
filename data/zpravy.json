@@ -46,23 +46,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "8fefdd3734769248": {
-   "title": "Fed officials see more rate hikes ahead—and some say a larger increase could be justified if inflation does not cool - Latin Times",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVbHRiMDVEYThUR0FjT2t3NzVKMHFjdnhrR0JkOENjNDRHV1ZDLWtLSnpvMnc4d3doM09sQ2JGaVlYdzB4czR2aDZRRTl3Um1tR1daUGprWG5ZX1FOcnhib2hxRFFvemVfVWdoWUJXYU0xM3hZSGFaREphYw?oc=5",
-   "summary": "Fed officials see more rate hikes ahead—and some say a larger increase could be justified if inflation does not cool Latin Times",
-   "published": 1798688034,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798689072,
-   "id": "8fefdd3734769248",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "13f403794bc638b0": {
    "title": "Top Altcoins Price Forecast: Can XRP, ADA, and SOL recover? - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOEJFV2lQX3Y2anJNYnpQcWkwSFFVOTRJQm9DRG83dGd0ODVOOWw3ZlRwYnktczVUUlYtbzNQdU90UmE3NFVGcF8xQlpOU1NiQ1Q5ZEJBRHZ3a1ljaEt4aHdNdnBJNDhYS215UnZoUWQ4WUdDMmhkT0o1cm9mYl9UNFFvSVNzMDJ2SFdPekNMUWRScUZnQ2pYdm5CMENrN3Q4Qnc5cW15MWIzQk9yS042bkFfS2hYUkg4by1BWUp5QVZRblFnX3NNUUhhWGo3X2JmSTVJ?oc=5",
@@ -99,27 +82,6 @@
    ],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0f1f224b198bd943": {
-   "title": "Altcoin spot ETFs: Eight assets post net inflows, led by ZEC and SOL - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50ekVwdHlTQTZ6RXpzRzVURFlUMU9rQ1o0WTBMY09GVlc5STg4M2FuNHFNZUV2Z3FNTE5PLW9Sb1pxb3dVOHBIVnNvcC10RVhlbkxaNWhyVlNxQQ?oc=5",
-   "summary": "Altcoin spot ETFs: Eight assets post net inflows, led by ZEC and SOL TOKENPOST",
-   "published": 1798688400,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798689698,
-   "id": "0f1f224b198bd943",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "SOL"
    ],
    "macro": false,
    "crypto": true,
@@ -27923,7 +27885,7 @@
    "macro": true,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d0b6c695be239451": {
    "title": "Trendy na CoinGecko: Official Trump (TRUMP), Bitcoin (BTC), Banana Gun (BANANA), Biconomy (BICO), Starknet (STRK), NEAR Protocol (NEAR), Magma Finance (MAGMA)",
@@ -33686,7 +33648,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "576c8280a05add7c": {
    "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check - Decrypt",
@@ -39092,7 +39054,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "57b770002502dd65": {
    "title": "Bitcoin likely to remain down - Newswav",
@@ -40083,7 +40045,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "12960dbaa1e4a17d": {
    "title": "Solana Price Forecast — SOL-USD ($60.15) $65 Upside Target on $5.4M ETF Inflow and Higher Lows Since $53 - TradingNEWS",
@@ -42177,7 +42139,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d8b9c021c3a6c1b4": {
    "title": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia - TIKR.com",
@@ -45542,6 +45504,61 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "2c9f60299623d33a": {
+   "title": "Grayscale's 2027 crypto outlook: Bitcoin to $100,000 is a long shot - MSN",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVzFSUGtQYm5NZGhUY09IbmctZDdXOEVab1FHMTFPYnJTdktDSjNPdVVqN0N4MlRrMlAyOGxtUm1GVUI2OHVJT3FobzlLb1haTjRLbWRBNUd0N0lvQVFGblNzQnhXQTYxWlN4QmVWNWdLNGxsMlBUMUlab09mQTFwc1haSEpPMGk4THlLbU9xVXA1d0ZHWTZrYUpzLUZ4WldUNWx2WU9oci1RZE5MMnI3bTlSZXNsekZFNmRHRDNuQV9JUjZDcWJ6V3FTUnphY0JNTHlQdXlxS2FJdFk?oc=5",
+   "summary": "Grayscale's 2027 crypto outlook: Bitcoin to $100,000 is a long shot MSN",
+   "published": 1798839206,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798861261,
+   "id": "2c9f60299623d33a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "eebc970820d36571": {
+   "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd19RbGJkN0lGcEFNMlctSm45Z2VJZkp4cm5UdzZTMkRXTlFSbTNPOTFPNElLUDIzWGlCTXhTQUZ1OE1QQUl5TFdsbmlfd2pMWVNhRVBNbUZoamdLMDVaNWZaYXpUQ0tBMm5YTURNTFRxVXhUZHJkYUlHLWM2cjVxTGVNZGYxYktaalBlcFl3cjUwa3I2UGY3NVJud2NpSFIzN1E?oc=5",
+   "summary": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson Yahoo Finance",
+   "published": 1798843816,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798861261,
+   "id": "eebc970820d36571",
+   "score": -0.422,
+   "words": [
+    "warning"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "d84160d3711edd0f": {
+   "title": "Fed minutes: Almost all officials saw more rate hikes ahead - Digg",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MU1VSb3dSMk9fbGk1emlmdEN5RUd4aEE1MmRaN3lHeENSUndGcmxMSzNuNUMyU1lxOFdUQTJwNG1QQkVaQjEzX1F5TDN0SjhmTmc?oc=5",
+   "summary": "Fed minutes: Almost all officials saw more rate hikes ahead Digg",
+   "published": 1798857557,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798861261,
+   "id": "d84160d3711edd0f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
