@@ -1,64 +1,5 @@
 {
  "articles": {
-  "4135ccedd1c9c7ff": {
-   "title": "“Buy the Dip,” They Believed; Bitcoin Faces First Back-to-Back Annual Declines in 17 Years—a Shock - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vT3dNc19qUlhxaGxlRE00YXFMLXNqX1NFbDBBWmEzSlYycm9ONVRrMkdkTXVJaGxISmd6NUVXaFB1aExnSnlzNTNBTC1mTXM?oc=5",
-   "summary": "“Buy the Dip,” They Believed; Bitcoin Faces First Back-to-Back Annual Declines in 17 Years—a Shock 매일경제",
-   "published": 1798684117,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798684868,
-   "id": "4135ccedd1c9c7ff",
-   "score": -0.482,
-   "words": [
-    "declines"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f8e8f162430ca82": {
-   "title": "AI-Driven Crypto Curve Breakthrough Claims - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMW5SLWdzelRrU3RxZTRyZnRIRUFJMWU0d0wzQVpNSVdTd19QbUxvOTBGQ3pxZ1d2WjF2STRSSFBzWlNmU0djOFhxOGFCTHBhNEJLb1FXaG83LTZ6Tzh4cHVaVHEza1JiM3VBSXJPdEluaHFjT3lRNVhFc3lUQnhydjFOUkxERTRHaHRaZy1faGFQQQ?oc=5",
-   "summary": "AI-Driven Crypto Curve Breakthrough Claims Briefs Finance",
-   "published": 1798684200,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798684868,
-   "id": "1f8e8f162430ca82",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fbde5d8d75c4504e": {
-   "title": "Bitcoin Rallies 7.5% Past $51,500 as Year-End Buying Sweeps Crypto Market - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1bnZjZmJRbDhlQzFXMVhrSG1OaDVseGdnQzFGbHgxUkRyNWdxU0hXRWNmY1RMcFpDN0xkYmhTeVR5d0MyOWx4bU12SWJJc2NQMzk5Q0JYem9hckRJeExGb3dyYm1OZ002dGhMQ3hrN0xSVUVFX2c?oc=5",
-   "summary": "Bitcoin Rallies 7.5% Past $51,500 as Year-End Buying Sweeps Crypto Market BigGo Finance",
-   "published": 1798683900,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798684868,
-   "id": "fbde5d8d75c4504e",
-   "score": 0.782,
-   "words": [
-    "rallies"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "10842f1d73ca5f11": {
    "title": "XRP ETF Tracker: Holdings and Daily Flows - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5nWGVqQVVobkxqQzNySGVDbU8ySnlTMGt6U2QwaWgwa2lNWUF4TDRwQ3hReWxPcUY5ZHdr?oc=5",
@@ -2547,23 +2488,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 4
-  },
-  "597d0e8dda6ed45d": {
-   "title": "NVIDIA Tokenized bStocks Price (NVDAB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55UDFFNmFXcWJkZlo4UDIwN09yT0RHXzd6S0w0dVktWm9Udl92LTd3V2swN2VXV3lrcjMxQlFpQ2UxV1AwOTVCS1dfd2l0QTNsWlVJOUVPZVliNm03TEVXZEJVNVpNbzVwcE54cQ?oc=5",
-   "summary": "NVIDIA Tokenized bStocks Price (NVDAB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798683906,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798702307,
-   "id": "597d0e8dda6ed45d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "490bc19bcad9d100": {
    "title": "Chainlink (LINK) Price Prediction: $7.75 price tests $7.67 pivot as ETF inflows cool and futures positioning stays mixed - blockchain.news",

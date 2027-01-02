@@ -1,15 +1,10 @@
 {
- "last_run": 1798856464,
- "last_ok": 1798856464,
+ "last_run": 1798857102,
+ "last_ok": 1798857102,
  "consecutive_failures": 0,
  "last_error": "Běh selhal mimo program (instalace, síť nebo GitHub). Podrobnosti v záložce Actions.",
  "alerted_down": false,
  "history": [
-  [
-   1798676467,
-   "ok",
-   ""
-  ],
   [
    1798677097,
    "ok",
@@ -1504,12 +1499,20 @@
    1798856464,
    "ok",
    ""
+  ],
+  [
+   1798857102,
+   "ok",
+   ""
   ]
  ],
  "recorded_run": "46460773255",
- "warnings": [],
+ "warnings": [
+  "XRP historie: CoinGecko /coins/ripple/market_chart: 429 Too Many Requests – použita uložená data",
+  "DOGE historie: CoinGecko /coins/dogecoin/market_chart: 429 Too Many Requests – použita uložená data"
+ ],
  "last_warning": [
-  1798847481,
-  "AVAX historie: CoinGecko /coins/avalanche-2/market_chart: 429 Too Many Requests – použita uložená data"
+  1798857102,
+  "XRP historie: CoinGecko /coins/ripple/market_chart: 429 Too Many Requests – použita uložená data; DOGE historie: CoinGecko /coins/dogecoin/market_chart: 429 Too Many Requests – použita uložená data"
  ]
 }
