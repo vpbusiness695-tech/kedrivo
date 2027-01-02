@@ -1,45 +1,5 @@
 {
  "articles": {
-  "cbaddb1c2b7c2890": {
-   "title": "Institutions Bought 1.75M Bitcoin Through 2026 - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNFdtcElqb05lanpKdTg0ZUFpZXppSXFkbzhzbS1rbEZDb2ROR3I5Yk5VVEVzcVlBYnZjS0lpTGJ0NVphbllKV3ZiTGtUTUtla0NFZ1lWUnBXYzA3TlVLY3NqM2xyYjhtS1BkWlRpSWcwWnk2RlhKeEpaalJraE1MM29PMElnNGkyRTIzUmw5d0dPQQ?oc=5",
-   "summary": "Institutions Bought 1.75M Bitcoin Through 2026 Briefs Finance",
-   "published": 1798681500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798681870,
-   "id": "cbaddb1c2b7c2890",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cfbe61f60a023eee": {
-   "title": "Ethereum’s Share of RWA Transfer Volume Falls From 80% to 14% as Base Takes Lead - bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPTm1mamR2NFlrazN5dlJQWTU1WmdWeTB1Y3V6dFBUVFZvZGw5cERIQlotZkI0Mm5uMmRZRk1PVEphMkpsajRfWWNSMGtqeW1GX1RkYQ?oc=5",
-   "summary": "Ethereum’s Share of RWA Transfer Volume Falls From 80% to 14% as Base Takes Lead bloomingbit",
-   "published": 1798681571,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798681870,
-   "id": "cfbe61f60a023eee",
-   "score": -0.537,
-   "words": [
-    "falls"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "00e50413bdd7116a": {
    "title": "Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Benzinga",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVjhmcXZwOU9KTlFKSDlmdW5LcmtueDlOZjRkS01HWG1DSnZzakdCeXc4aGNYNjhxSDJiOHlCd2pIRG45STRnMHFZLVRMc3lTcV94X0lSVHhyRUhvLWY0OFBidTZubV9WcFdZcWRYNW80ZGEzQW1FVmZUemRIN3NzWmxGNktLWXllSlBfZUg0WHppQjk3WF9lMnV5cW9GeEQ5LTd2d29pZGRQNGNG?oc=5",
@@ -60,25 +20,6 @@
     "XRP",
     "DOGE"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e8567399de6e5290": {
-   "title": "Vietnam ministries tighten oversight ahead of crypto market launch - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYmpqTTd1Qy1CckY3SkVIMXFDcFd6eG43alFSNHYtRnc4SDBySm9IM2RUcXV2eFlXWXRwTnF2UXp6YS1FQW5VME92b1FkUldwRUhaWVBrNkYxNjNlSU1qY0F5UkEzWVhibU9Yd1pQSjlsc25VTzQxcmtsajlHeWJBTDRyZS1JZ2hINEllR2Q3WWlWYlBobjBqaGFVRU4?oc=5",
-   "summary": "Vietnam ministries tighten oversight ahead of crypto market launch grafa.com",
-   "published": 1798681839,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798682506,
-   "id": "e8567399de6e5290",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -124,25 +65,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 28
-  },
-  "b5ef731f16c8831d": {
-   "title": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1YZ0RhR28yY00yZm93U0doZFZmY1FOcDZlbU82U3VlMmRPekw3b2h4RXc5QlotV2tNQ1A0NS1TSE5jSzVueDFGaU80UE10c2ZMdWszRm9TaXI0eGZSR2U5YThrNUxLOGd2b1REWmxvelJnLVRLTWR0WmhnX29lSVNaYnVEQTdGX29qRXR1bE5NYXBhdVg3bTJ5TGJCM0xON2dZQlJ2VmVBaF9xdnZTajMxTndPb2dvdGplb09jbER2dXdUbThxWTNyUE1KZWJwelRYZllSZlZwX3hnYWFlWXdoQXlhS1BhanI3ZUhlWWhmUTZnemgzLUN4VGHSAYICQVVfeXFMT3B0akdnY1g2ZDg2cEJhb01lT0FxSDR3YUk0UXE3MDFIT2dWNHRUS284eGFMOWQwUlFCa1pFejRWZnptbGRNQkJSeWFORndQY2JtLUIxb1FONmVZcTg0T0ppMzhManppM0hTVkRPMG1YdW0yT0R2b3VPSnVacjcxZFJpVUN0dzI0VGNxQ0RVQWE2cXNMeVFCTHRYRkhLbW1vRnhpX21XUXd0VnlUTURkRjBFWENaaDI1eElTb2Y5d2RVMzdEU3owTVRYMkl3QTRMUi1aSml6UXpxcGxEUDdRRjhGSHdDZ1lCbldvRFVxaEVfbzZGTEM4cVZYc3lxcklmaFdn?oc=5",
-   "summary": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027? Livemint",
-   "published": 1798681771,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798683085,
-   "id": "b5ef731f16c8831d",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "d63866b017a6d1e1": {
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
@@ -524,25 +446,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ae85271bd6940fa0": {
-   "title": "Vietnam ministries tighten oversight ahead of crypto market launch - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX3ZES3lDVWFBbFlaT2RCZXNZTzRuVG1OQ01WZGVsS19VaFVtNzNGbVlxX3luMExPNDdHNUo0LUt6UnBMaDdGZmRYTDJBRUtrd1pFcEVBZTB1MHZwX0poS2lIS3l1UlRqRG5jb2RnQS1sa3FFd2NuSWIxbmI0SVRaN3o4RDdoRHVjRTNMa2l1QzAxa3lhSVhlOHlGNm1vcHF6?oc=5",
-   "summary": "Vietnam ministries tighten oversight ahead of crypto market launch grafa.com",
-   "published": 1798681811,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798686667,
-   "id": "ae85271bd6940fa0",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "84023710ff7cab72": {
    "title": "Bitcoin Just Recovered Above $50,000. Here’s Why - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGJCbGozV2RUWGpQa1RZRHRIOHJnYmJyU2s3RnhDcUZtN3pIQ2JFdWpQSk9odjNTSWpkZzl2SzJfOEhhMTY5Y090MTJEdjQ2dFZmb0tMTVRITDRjOFpPM3R5NW5SWjA5TFp6OGJBQXUzV2tsbFk1NVliQ0RzcE05ZDJuRUN2aDZrbTQ2d1R1VGxLZERZYXFuLTdyYTI?oc=5",
@@ -704,23 +607,6 @@
    "big": false,
    "cluster_size": 48
   },
-  "54efc7a80e146836": {
-   "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - KBAK",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdVRDVGpfQnN0N0lvTlBpMzhOek9lZDk5TzI1MERmcDlVVkl1TTBwUTY5N0tXZVRVeDFhcmtibUhmVEZNYnNYMGR4WHdORG5aNHROYUVmVXd2anF3d3lGcjMtOTBpX1pVSlB4QUdzTm01Q3pXR2NtWDQ3Rzd4Z1dfY0lneUpjdlZxLWtRLU5obF9JS2lWUV8wUVp6WGxHZVkyVXpDSEhjNURhczczOW1hNEJqb29GSmZtMVhDVG1rMlZVc25Z?oc=5",
-   "summary": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation KBAK",
-   "published": 1798681678,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798687887,
-   "id": "54efc7a80e146836",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 4
-  },
   "24ffb56b9b1b7651": {
    "title": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOenZKRUhLOUtiVzBwUHFXYVM1YjRJcFRpcDNOeGNTMWNtdUtmeHY5MUViVXR1a0p2cnVfWVJVS0dZTU5XWXd6SVpkQnNMUzlFRUdIQm9jMTNPYnctekVVbm5MN2xlbUo4UDBMU0pvTUJ1cDJRV3ZzQ3RxTkpKOHQ5bVVKSG5MVXhzTThvclI5RXpKdTMwZHJvMktJUE56Vzky?oc=5",
@@ -857,23 +743,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "c8d491ec252479db": {
-   "title": "Nvidia-linked stock hits 52-week high despite declining revenue - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ2RNVlhQYTVQUnVDZ2hwRHgteWR5cENaLVZRYUMzc0RxNmlSTG1YQzN0d09CZ09TTFZoamxiV0F5c0p0bnBFNklEN01KYjVGeDdLUl9ndkFFZDZDUHVucUtGNy1hZmItU3hkMDhMMGFRX1FHSTFvRVZfOEhnSW1GaDFxSmpHMDBmLUhwQjJIS0FraWhfeF9R?oc=5",
-   "summary": "Nvidia-linked stock hits 52-week high despite declining revenue Yahoo Finance",
-   "published": 1798681360,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798689072,
-   "id": "c8d491ec252479db",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "cb92e4b0e969c4ae": {
    "title": "Nvidia Stock (NVDA) Falls 2.5% as Chip Stocks Retreat (Dec 30) - Gotrade",
@@ -45574,6 +45443,16 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "0cff8456d2b94ce4": {
+   "title": "China's factory activity contracts for a third straight month",
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+   "published": 1798684973,
+   "source": "CNBC Markets",
+   "kind": "trhy",
+   "first_seen": 1798854685,
+   "id": "0cff8456d2b94ce4"
   }
  }
 }
