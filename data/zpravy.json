@@ -1,126 +1,5 @@
 {
  "articles": {
-  "dc2b903c3a3423de": {
-   "title": "Ethereum Devnet Tests Cut Block Copies on Slow Links",
-   "link": "https://thedefiant.io/news/blockchains/ethereum-devnet-tests-cut-block-copies-on-slow-links",
-   "summary": "Two experimental changes reduced the average number of block copies that test nodes received through Gossipsub on throttled connections.",
-   "published": 1798716362,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798716706,
-   "id": "dc2b903c3a3423de",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7a1b143b73c36c3d": {
-   "title": "CoinAnk Logs $643M in Crypto Short Liquidations in 24 Hours",
-   "link": "https://thedefiant.io/news/markets/coinank-logs-643m-in-crypto-short-liquidations-in-24-hours",
-   "summary": "Bitcoin climbed back above $50,000 Wednesday evening, gaining 6.3% between 4:15 p.m. and 8:30 p.m. ET.",
-   "published": 1798716307,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798716706,
-   "id": "7a1b143b73c36c3d",
-   "score": -0.604,
-   "words": [
-    "liquidations"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "0e73fac59785b41e": {
-   "title": "Quantum of solace? Bitcoin’s year end rally bursts through $50,000 on cryptography hopes",
-   "link": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories",
-   "summary": "An agreement by developers on a combined approach to tackling fears that bitcoin’s cryptography could be hacked might be behind Thursday’s rally.",
-   "published": 1798716480,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798716706,
-   "id": "0e73fac59785b41e",
-   "score": 0.401,
-   "words": [
-    "hacked",
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "1cdca3df969f88e9": {
-   "title": "Quantum of solace? Bitcoin’s year end rally bursts through $50,000 on cryptography hopes - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa1hlTkVMa215YXlyMVNha3hWSnZRVVI2T2pDQy1oTnFaem80ZjRGU2xCNXNOaG1IdHZWWWZqb242OXh1d1g3ek5Ga3l2eEN3ZnVUVVlpSHFraHNCbHdiSW01S0RlNDVBVlQtZVNFN2RjLXI3UTJnYl96NkY0ckpYQ3hwUGxFazY1QXZTaHFkQi1oYXBXVGZYb0xYdGtTeXUzb21seS1YMldJOHpGMUVyMFBFSklZb0RiMHNDTl9tcjB2OU53TFBrMUthVDltVm1rOHhCc3k0aw?oc=5",
-   "summary": "Quantum of solace? Bitcoin’s year end rally bursts through $50,000 on cryptography hopes MarketWatch",
-   "published": 1798716480,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798716706,
-   "id": "1cdca3df969f88e9",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "3df9253ce3da601d": {
-   "title": "Ethereum Devnet Tests Cut Block Copies on Slow Links - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGNtQzVwS1VDdVpoMGdyZEFLX0RHcTVEc3Z5WWFYdnRYSU1PVVc2eHdLZzB0U01qRkYwbE1KR195dG85MmE0VGNlaFNuR3JaaXNWQzJTMm1VXzRqc3o0YlNUZmxYN2dmTGZkZFBjNW1CNjhWTGlJSFJmMWRlaGVDSlR5cVp2cDJGdS12MGJEZUh0N2VCdHc?oc=5",
-   "summary": "Ethereum Devnet Tests Cut Block Copies on Slow Links The Defiant",
-   "published": 1798716469,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798716706,
-   "id": "3df9253ce3da601d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "e2203f86cc1e7cb1": {
-   "title": "What Will Change in Ethereum Wallets? Vitalik Buterin Explains His Plan Against Quantum Risk - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCaGFBQnhNRDRiTHdjd0I5dTVDb3RGdlpMS0VwTFRiX1JIOFdvcU5MUjk1NmlETHRTNC1kUDBIZFFMWlJ6Z2tuS3ZkbmJMR2YtaFFzMkRjNFBpdw?oc=5",
-   "summary": "What Will Change in Ethereum Wallets? Vitalik Buterin Explains His Plan Against Quantum Risk Cryptonews.net",
-   "published": 1798716127,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798716706,
-   "id": "e2203f86cc1e7cb1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "cf8f7bfd17a392cd": {
    "title": "Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot",
    "link": "https://cryptoslate.com/why-bitcoin-longs-can-still-pay-shorts-when-binance-perpetuals-trade-below-spot/",
@@ -162,101 +41,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "74df7889c7995d36": {
-   "title": "Better Buy in 2027: XRP, Solana, or Bitcoin? - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91bDhUYWFyUW5QUkhTZC1ucDRxYmJZbkxiSExGeEllN0xJeFRJeFFQYzY3cC1GR01QWmJ6UUg3cmR5MlE4YW5kNHN3V0huS3NuaVlWcF9HQnF3WUNvZmpEeDNCOU5TSE9lbHBQbXkyWW9vb04xRkJfeA?oc=5",
-   "summary": "Better Buy in 2027: XRP, Solana, or Bitcoin? Nasdaq",
-   "published": 1798716120,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "74df7889c7995d36",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2ba19479a9dd0196": {
-   "title": "What Is Bitcoin’s Price Prediction For 2027? - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTFJVEx3ai14OGVSVWNjTDVZX3hlTDBXLWhDNHhZeUx0azhyaTlvM0dJVXpRSUhYbk5HeWY2TDNLN1g0SjFJR0JWZWJSQThDVzB6dHBXeWdQcVpwWGJFemNuMGlqQlJoUE1yMGJSNllkbEdlZHFZMXl5dVBrWmtDTUY1YUoxd0JWemlzUkZweUhxd3pVTnVCcWVvcG9PeUU?oc=5",
-   "summary": "What Is Bitcoin’s Price Prediction For 2027? Forbes",
-   "published": 1798716251,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "2ba19479a9dd0196",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
-  "a6b86b97805dd835": {
-   "title": "Bitcoin Reclaims $50K as Waystone Keeps secp256k1 - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdzlmbVB5aUJ1REpTUU1MbE5WSnNOWVRxNXZ5UGZxQUFFdVMxVl9RdzFOSm1vRG9uVDFsZmlKZzExdlkzTjM1cnlndzc0R0JOZUZtUmRvVnJHOXdvcXZnalF1R3BZQ0phRW5Na3NkUERHNEVWLU5pcVpYbHk3VFJhSEwwUUszOFlPMkowQW1mV2c0Zw?oc=5",
-   "summary": "Bitcoin Reclaims $50K as Waystone Keeps secp256k1 Briefs Finance",
-   "published": 1798716600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "a6b86b97805dd835",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1360a2ab6c7abb55": {
-   "title": "Ethereum Wallet Owners Could Pick Their Own Signature Scheme in Buterin's Quantum-Safe Plan - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZzJxbWNaX2tUa25ORHV4U0J0N3VwLXEzU2NSaWZHZzZoczYwaDhBSzFLX1VmektWM0kwWjVPQk12T3pkenoxSmNpZmkydEx3Y2c4SHlOb3RSVENvRUdaaDlyYTJJWGJ0ZE5SWTBJQlNyYWRXVmZabWlqSEx1cTk1TlpmVXZaTk9Md1dqdWhjRXFxdUtVY2VFTHN4TE1NS2ZQbUE1UEZlVXMtWm90aWVyM0xkc0NiVHc3cWQ0?oc=5",
-   "summary": "Ethereum Wallet Owners Could Pick Their Own Signature Scheme in Buterin's Quantum-Safe Plan unchainedcrypto.com",
-   "published": 1798716600,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "1360a2ab6c7abb55",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "fd029712f6eee285": {
-   "title": "Coinbase says thief took $87.5 million on Christmas via deposit bug - The Tech Buzz",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXpyU2QxMmtsdnZxVEFXMnZfUUhVZ1JBMHB0UmVqSGEyeWJndFhsd0U5RmM1Qy0zZmtVd3V0c2s3WmdKQ0tSMFJEN1drellCZzNsMXk5R0NjcGdfQ1JOZlNRZjJ1a1JWeVlqT3U5THRTM3pNNUpvLTViSF9TOFhFc21UWFJTZ0ZwTVZ1MTRJanh2NTZYTVdubWxvTDFYRnBu?oc=5",
-   "summary": "Coinbase says thief took $87.5 million on Christmas via deposit bug The Tech Buzz",
-   "published": 1798716572,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "fd029712f6eee285",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "2e2023b416ec33ac": {
    "title": "Ukraine Investigates $7.46M in Crypto Donations Sent to Ex-Minister’s Binance Account - Coin Edition",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHBTSDV0MGpzQTRMeGVFRjh0NFhGSm8yb2VJdWw0VUZkWFVOOWYycDc4eG1sb2xYM3JYWnprVnlJZ050dGhJekZ6SmJtVFQ3ZjBsS3dRdmRBR1NuNDRXcUlxTnlDZnVMWUhmZWdLYmtXT3doak5XRFJvcHU1QVVmRXM1ZTBqQmRyNXdTWlRUaTN4V3J0dFFhWnM3RmNoeGw3S1B4dE1zNkFXaGh0?oc=5",
@@ -274,63 +58,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bf4a09cd4b676569": {
-   "title": "Cardano price Today at 6:30 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnYmhvMEk5R0hZY0xQaHVuQ2RrQ3NlZzFUWllHSFh3V3hCWHRvRC1KUFI2bEQxbWdTUlhudTc5WGdaRkQ4RlhXVHRXUDlaczNoeDBTVkRiSHlXUVVrTmc3NGctSmg4TXR0ZW1TaHV1dDRNbEhm?oc=5",
-   "summary": "Cardano price Today at 6:30 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798716437,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "bf4a09cd4b676569",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 51
-  },
-  "3ee70d68b4ce45ad": {
-   "title": "Bitcoin Breaks $51K: Is a Bigger Rally Finally Taking Shape? - DailyCoin",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX1pCdTBqOUhrTWlKWGR3LVdFa3k0RTZXcEVoQ002cS16SHhrZ2o3T1VhbTlWSXlRdGtvVWF6MllUcEd0d1paX0FRbXlncVhtV242WkJaMFlSdVRkSURwLTdBMlRoNG11RGEzMFdEaTZ0WkJycGtiOWppWnE1bEJQeHludUJzcFNVc0Z0dC1Renc?oc=5",
-   "summary": "Bitcoin Breaks $51K: Is a Bigger Rally Finally Taking Shape? DailyCoin",
-   "published": 1798716600,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "3ee70d68b4ce45ad",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "21accb34c50653d1": {
-   "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027 - The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3lHM0M0TEJBQmd6cU9jc0lrVTJKZXBwRF82QU5JS1JsSE1OSnBiY1loYW9vQ0dLTXNzNFNhenZ5eHVLbkJtMjhSbDhSUmU3QU9QYjRYc3o0TGU5SGRsREVmOFR2QmZGNTVpRGhuVk9TRi1Ec0pwUWEtcS1Qdkc4dEdnT0ZTWTc2bW5GNWlTaklqNVBuODRCQnBEQjNPemNKSmZGTGhlakFUeDg?oc=5",
-   "summary": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027 The Motley Fool",
-   "published": 1798716601,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798717280,
-   "id": "21accb34c50653d1",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 5
-  },
   "8607b7facb1f0cb2": {
    "title": "Fed signals potential for more rate hikes in 2027 - Fox News",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KanpRd3JVSzhGQWRoLVVaam52WjZjSzM1V1RRQ2VHcnRBdkltam9GZmk5QVppMGk4MDV5RlU5QjdOc1FZVHhudWRMaGROVllnNjRhb3Bn?oc=5",
@@ -347,27 +74,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "a84ffe00c2b059a7": {
-   "title": "Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes - MarketWatch",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOEtWTm5oNlExbHFjNDNEdGV4T0EySVNYYnhoMVFBUjZmZ21BZVppRVhlR1EzLXBkeUl3RExEU2pPSnJLeGpuZWhRU1hZMlhmMUZEVjNjUzVxQ29XemtmamdIaU5EUWJQb0REeXpGX0xkMHF3ZERZblV5NU5KSk5Bc2wtd282UDBIdHBLT2VCejRjUjlqUzBmQWsyMVIwejlkQmgxeVhVeVpOQkdmX0hrNURTdkpDd2h4RE1mVlJHWEhkQzFhbU5F?oc=5",
-   "summary": "Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes MarketWatch",
-   "published": 1798716480,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798718498,
-   "id": "a84ffe00c2b059a7",
-   "score": 0.782,
-   "words": [
-    "rally"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "10678c96e8aee583": {
    "title": "The9 (NCTY): Bitcoin-backed loans terminated; forfeited 346 BTC collateral - Quantisnow",
@@ -2078,25 +1784,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "8cc595023f767537": {
-   "title": "How low will XRP get in December? | Prediction Markets - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CNmtYdUN2YlVjMXZSM29EN0RXTnVJVzYycDlGbjNCWVFwZVNWSERJSTZRdFJsOXh0bm8wMGJiVU8wZEROU1FFc3JvQzhNOE1ERjhBdDB6V1QzRjdEXzlSWVlwbWpTdFh1V2dJUzItQTdlMnp3?oc=5",
-   "summary": "How low will XRP get in December? | Prediction Markets Coinbase",
-   "published": 1798716549,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798724472,
-   "id": "8cc595023f767537",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1df55cdb5fa54b5e": {
    "title": "XRP Ledger test network records 14,185 transactions per second in performance test - PrimeXBT",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3pYZ2NfQXFEWkI3eDFjUVo3QjQxbUtaVHJaa0NmNExXRVlNakdaY0liaXhISkwwdG85N0NTcUd2NE5Bbkt1d0pRb3F2UXUwV1AyNnJJV1ZVODNfc1QxN0lyanY0S3FRd3ZTeDNQSXZKRjhTZDBKQzJNZHRhekJWOXZ5bkFFdUlpU0hzT3lLUEVQZG11cmJJN05kZExWc1dCY2VEZEtISmdIVEE?oc=5",
@@ -2166,28 +1853,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "51e219f33997aee0": {
-   "title": "Bitcoin rises 7% to lead year-end market performance; Ethereum posts largest weekly gain since May 2024 - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaER1bHRTdmtjNndNTG5mRVk5cDhCYjNOZERuWWt1ZFpJX0pydHpvSS01Y3VpRThSNVBzWVRxSTY4UmhUekdqVGxRcjlxLWFUT2VOUEJON2JtaTZ4ck5CQ1BjUW5ubnlIeDBzbGRHN2h0UlNKeWpLcWZacm0xc0hlVEhEY2Q0Z2twTFJaWS1UeElBMGV3TTFJNjJaMEFWNXExVUtoSlBB?oc=5",
-   "summary": "Bitcoin rises 7% to lead year-end market performance; Ethereum posts largest weekly gain since May 2024 富途牛牛",
-   "published": 1798716224,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798725067,
-   "id": "51e219f33997aee0",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -2901,23 +2566,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "52ceaec505b6706e": {
-   "title": "Binance Alpha Trading Competition: Trade Impossible Cloud Network (ICNT) and Share $200K Worth of Rewards (2026-12-31) | Binance Announcements, Binance News - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSmtxWmRVaWkzVzdSeHQ5X2g5cVBMQldMcHl6SmZrdUo2YmlUVzFoelBVNlRRQ0J6RDA4c2IyV20zUk5pOFNYNUFySUgwV2lpMHloZnY4SlV5SnpxcUI5SUg3dW5Xa1ZkUUNON1VlWEs5WmlmOE40TFNvTldIX3YzUXg3ODMzWVk?oc=5",
-   "summary": "Binance Alpha Trading Competition: Trade Impossible Cloud Network (ICNT) and Share $200K Worth of Rewards (2026-12-31) | Binance Announcements, Binance News Binance",
-   "published": 1798716498,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798726875,
-   "id": "52ceaec505b6706e",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "e132479942c8d0fc": {
    "title": "Zcash Price Jumps 11% as Daily Trend Stays Neutral - The Cryptonomist",
@@ -6893,27 +6541,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "dad68fce707d26a4": {
-   "title": "Solana-based perpetuals exchange Velocity shuts down and returns user balances and insurance fund stakes. - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRG9GcUlpX01sRXlFSVBNQ2tiTGp5WkptcHZOTmMxbVctWHM2akUxTXF5UU13Q0c0dFpWY2xCZ1dmNEdLOVlkemt6TjBxWXBINENQLTdLc0FWUl9qREFlb1AtTGUzRmlDanVUSW5vek5FWVFTTTdhVEExZV83dlc0ZHZGaUNUbVdjdlJXYnN5c0hSWXg3M0RMN2Utdw?oc=5",
-   "summary": "Solana-based perpetuals exchange Velocity shuts down and returns user balances and insurance fund stakes. Pluang",
-   "published": 1798716237,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798739460,
-   "id": "dad68fce707d26a4",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c92f24f1e272852c": {
    "title": "XRP surges in value as cryptocurrency market recovers after crash - The Sun",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0pJNWNodzRxRXQxbTdqc0NTRmRyb1ROOUhMVU5iU1ExU1pudnRuUFV0amNtSW1uNk1HSXRlNmRuc3lndTZGLVBHRm12amVSdC0zYUJEeU1qYkdrallwaTJULTVGM1lFcFdIci1uX1VhRWxEWTF0bUVmeTNLd0p0ekRxc1Z2QlNDelAxelUzS1hleHBwNUFCZ0l2NmxYaFlIOHFCdQ?oc=5",
@@ -7817,27 +7444,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 5
-  },
-  "e32b95df9e7fbcb7": {
-   "title": "Better Buy in 2027: XRP, Solana, or Bitcoin? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTRsT1NkbUhmUVZtUzNXRkJJRktxdTVzX1VTQWVEX3REQmRCVnZqS3dQQVdFQmlIcTctUnRjejJwbVRfUlY5TEpLaWtQRUxWM21xU2Zjb1VJNG51OENyS3MtcXhqLWdQYUk2c1lUdFVRN0dnVmhDRWh0YU5KRzhqbWZrZFpfUUN1ci15eDd3dUFQbFNXX2c?oc=5",
-   "summary": "Better Buy in 2027: XRP, Solana, or Bitcoin? Yahoo Finance",
-   "published": 1798716122,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798742467,
-   "id": "e32b95df9e7fbcb7",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "1e7b2572af21ee38": {
    "title": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding - CryptoSlate",
@@ -12899,23 +12505,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "b65e47a01a9cb3d2": {
-   "title": "Binance Alpha Trading Competition: Trade Impossible Cloud Network (ICNT) and Share $200K Worth of Rewards (2026-12-31) - Binance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV2JoZ2NXYWxZN05JVkJTY2xrM0pZb1pvRm9oUWVzd2QxU2xLUkphU0l5OUN0bWxzTGJIb2lQOGdRaDMzdHRfU1NJOHlvUzQ2UWM2UTMzazRNN3NDOHNEVWtjckI1dG41TXpVZnllNi05Z1RjTXZGRWRaX0d3dXhXRFFnMVdVLTJ1V3dGdzdvLWs?oc=5",
-   "summary": "Binance Alpha Trading Competition: Trade Impossible Cloud Network (ICNT) and Share $200K Worth of Rewards (2026-12-31) Binance",
-   "published": 1798716553,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798765295,
-   "id": "b65e47a01a9cb3d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "57623394f7d14420": {
    "title": "Interest rate hikes - NonStop Local KHQ",
@@ -18995,23 +18584,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1c3ff95d672100c2": {
-   "title": "Scott Melker: Hong Kong crypto tax reporting rules take effect Jan. 1 - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUdrZlhTNXJCc1U0Zkljc2dwRUxTVnB3TDE4VUJyZnltbmhtcFJMRV9SWTUzY0NzSlplRlczUGJ3SktOcDRBY2tpNDVYd2UyQnNFZzBtMUtMVGtBa3VHU2xYdkNUNEZnWVdSdlhZbndmdFBTLU5Sb0JZUzZGWVdEMndRNjlOMXgzc3VSRg?oc=5",
-   "summary": "Scott Melker: Hong Kong crypto tax reporting rules take effect Jan. 1 Traders Union",
-   "published": 1798716617,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798799506,
-   "id": "1c3ff95d672100c2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "0c370ffa9fcbcf11": {
    "title": "China Writes Digital Yuan Into Law, No One Can Refuse It From April 1 - Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5NaFdsVGtoWnE5UU9JTnNLd1NJczhEQURETWplOUxpeEh6WHg1Q1FocFdYTkpPYWREQ3lj?oc=5",
@@ -21426,7 +20998,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "5a89273bdbd177d6": {
    "title": "XRP hovered near $0.75 as its 1 billion-token J... - Pluang",
@@ -22360,7 +21932,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "71b703c142419176": {
    "title": "Dogecoin Is 94% Below Its All-Time High. Why Are Investors Still Buying? - The Motley Fool",
@@ -24446,7 +24018,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "aab71e05ad7fb9bc": {
    "title": "Convert 500 CLP (Chilean Peso) to SOL (Solana) - Bybit",
@@ -26736,7 +26308,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 7
   },
   "f5fc77973eaa6b6b": {
    "title": "Crypto Exchange Fees Comparison - Quick Note-Taking App For Android - App Store - www.lorena.sp.gov.br",
@@ -29388,7 +28960,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "3da7f136d940bd70": {
    "title": "Litecoin price on 1 Jan at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -34235,7 +33807,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "604cd7ec807d4116": {
    "title": "Cardano price on 1 Jan at 4:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -34473,7 +34045,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "35d051f1dbc00a31": {
    "title": "Convert 10 DKK (Danish Krone) to LTC (Litecoin) - Bybit",
@@ -36336,7 +35908,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "b970a9d3f80ecdc8": {
    "title": "21shares Dogecoin ETF (TDOG) Seasonal Returns Chart - Yahoo! Finance Canada",
@@ -36625,7 +36197,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "aac621882688905f": {
    "title": "Yen hits weakest level since July after Fed rate hike, Bloomberg reports - Digg",
@@ -37727,7 +37299,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "01f57fd9a5296880": {
    "title": "Could Pepe Outperform Dogecoin for a Second Straight Year? - AOL.com",
@@ -38611,7 +38183,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fe9606fc4c4cf745": {
    "title": "2027 Nvidia Forecast Hinges on AI Spending and Margin Recovery - FXEmpire",
@@ -40145,7 +39717,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "d12cb230b4a3a436": {
    "title": "DOGE at $0.044 Stands Near a Recorded 90-Session Extreme in CMC Data - CoinMarketCap",
@@ -41955,7 +41527,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 6
+   "cluster_size": 7
   },
   "fb2f1a55fe0de5e3": {
    "title": "Why Ripple Left the Unlocking of 1 Billion XRP to Third Parties — No Theft Risk - BigGo Finance",
@@ -43029,7 +42601,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "7a95e5bdf674b2ed": {
    "title": "Arthur Hayes Sells Crypto: Can Iran War Crash Bitcoin Price? - CoinGabbar",
@@ -43309,6 +42881,29 @@
    "coins": [],
    "macro": false,
    "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3a28e507e373417a": {
+   "title": "TON’s Gram Falls to Lowest Price Since October 2021",
+   "link": "https://thedefiant.io/news/markets/ton-s-gram-falls-to-lowest-price-since-october-2021",
+   "summary": "The former Toncoin lost about 7% over seven days, a steeper decline than bitcoin or ether.",
+   "published": 1798889365,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798889492,
+   "id": "3a28e507e373417a",
+   "score": -0.519,
+   "words": [
+    "decline",
+    "falls"
+   ],
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
    "big": false,
    "cluster_size": 1
   }
