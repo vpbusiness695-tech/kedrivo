@@ -1,43 +1,5 @@
 {
  "articles": {
-  "668baf567c9ffdb2": {
-   "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
-   "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
-   "summary": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
-   "published": 1798702979,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798703465,
-   "id": "668baf567c9ffdb2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c0d7ab8f541045cd": {
-   "title": "Bitcoin wallet Bither to shut down after 12 years, citing network changes and AI security risks - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EVXpKbmE3MHA0SE9QWmE2Uzctc20zNkI1NzIzZkNTQW0xLVNCdG1HcDNGYTVvenlfQVRTOHFEdUZXUVNuYS16Q05lcTEyRk5hTUxYbWN4R2R6OVdvZTVKRUdLZzBvWXF2WFpWQndmdlNPdw?oc=5",
-   "summary": "Bitcoin wallet Bither to shut down after 12 years, citing network changes and AI security risks Crypto News",
-   "published": 1798703400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798704103,
-   "id": "c0d7ab8f541045cd",
-   "score": -0.221,
-   "words": [
-    "down"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "71b587444aac2743": {
    "title": "Naira Strengthens to N1,387/$1 at Official Market, N1,480/$1 at Black - Business Post Nigeria",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONTVzWERhaFpxY1gxdm1ZaVdFMHNLbzAxdHRfc3hwTnprd0FtOUxkbjd1VWRpYUNWbVhUeVNBU1JhZ0VQZXNMQ09QNzZVdFc5MzZoRW9JUUIzcnpWZVJneFdzQXd2M2xKZTNSREtGSy1pLUU4dlJEcFNwdHFoY2RQMmhReEpxX0RGX0Q1OTJydmkyQThvdlhfOFpPTHNRalZ4ZTQtTUdKRQ?oc=5",
@@ -20727,25 +20689,6 @@
    "big": false,
    "cluster_size": 3
   },
-  "4ba03cc9c82552ed": {
-   "title": "XRP price is recovering, but one major hurdle stands between it and $1 - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMnlUdEs2NDVpVzhZNmJZZDZDTDE3aV85NkVHSzZEOGxSaDZTQldyaGVzdXUzOWdZN3Z0TjhYZXF3WHFXV0ZIeWhkZDRESGZQc1l0NXhPODdlRFRIVmxPYktLeHlEd042MkpHNUJaMWxZb2JHVlhZcVJ1djBmLVBVV3NnSXlyN0R6bDY4WElPM3BKdFpZV0w4ZnNKZXVNMXc5cXhfcFZJZnN6el8zMXZHUkRqQQ?oc=5",
-   "summary": "XRP price is recovering, but one major hurdle stands between it and $1 Invezz",
-   "published": 1798703328,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798788069,
-   "id": "4ba03cc9c82552ed",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c82070102212747f": {
    "title": "Coinbase Bitcoin premium stays negative for 100 days - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjNEVZNnpvWWNyU3hDYnRvU3hDZXdLSFVsYjhkd0xEOHpHR25KMWdDSkMwSllEcDEtaE9nZlB1RVpuazdGUVdPNkFVUGE4dHliTWVKY0ZhcTBHVERKNXczMDNLTktUVG1lbjdCdzlsY1A?oc=5",
@@ -20842,25 +20785,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 34
-  },
-  "c768c8f0c19279df": {
-   "title": "Crypto price predictions 2027: Dogecoin, Venice Token (VVV), Near Protocol - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQkVRc1ZMN0E5b2lFckRQRTQySnZScU1qajVTdmVkQjBhTWFxZmVxa0dvdXlxNjRBbG90aG5DQnpJNUtZZEJRTnIyUWR4MXRNaVFCNVNhRHBnaVJfeHVibk9QN2NfNElDX3IwcldEZmVOODhqR25VUjlnbld2NHNJdVBJQ2w1elBUVEpJYm54RlNGLWdsWDNya0hhTUduaGlhRzhzVzFDZ2FKLXhJaG5aNQ?oc=5",
-   "summary": "Crypto price predictions 2027: Dogecoin, Venice Token (VVV), Near Protocol Invezz",
-   "published": 1798702946,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798788069,
-   "id": "c768c8f0c19279df",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "a57e2af4479fdf2a": {
    "title": "Dogecoin Falls 4.73% as Binance Futures Open Interest Recovers - TOKENPOST",
@@ -39243,7 +39167,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "604cd7ec807d4116": {
    "title": "Cardano price on 1 Jan at 4:45 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -41117,7 +41041,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "84a863e5b993385d": {
    "title": "ETH price range on Jan 1, 2027 at 8pm EST Prediction Market - Robinhood",
@@ -43619,7 +43543,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fe9606fc4c4cf745": {
    "title": "2027 Nvidia Forecast Hinges on AI Spending and Margin Recovery - FXEmpire",
@@ -44814,7 +44738,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "13ce407d7f295f8e": {
    "title": "Ecommpay CCO recaps 2026's landmark payments regulation - The Fintech Times",
@@ -45058,6 +44982,138 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "b56771119c13bb07": {
+   "title": "China proposes AI law requiring companies to keep systems under control",
+   "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The proposed framework combines safety duties with support for AI development.",
+   "published": 1798875060,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798876259,
+   "id": "b56771119c13bb07",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "512904362f29076d": {
+   "title": "Why Is Bitcoin Dropping? US-Israeli Strikes Hit Iran - Bitcoin Foundation",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLWlwOVZkSWMzUlNTWDBaa3R4SGlXYW1yQy1EQk1sRER5OEdVTWNya2h6OVMzLVdIMWdzRjZoV2RoQVpsVDhBR3hMSU9lTEU3UHFpdXpIbVlKSjlEMTdFUUJjWWlLR09ZZDRrSTVqUGxVbDBSdTNVZEYyS2pGTWZ4V3dvVllMSl9iM1FGOUZPSGh1elBlNWZ5b1QzalFhUGd3RXBLMjg0SzZTY1ZQ?oc=5",
+   "summary": "Why Is Bitcoin Dropping? US-Israeli Strikes Hit Iran Bitcoin Foundation",
+   "published": 1798875917,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798876259,
+   "id": "512904362f29076d",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "888d9ddeeb892d44": {
+   "title": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution' - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEtsbU8wZzdnTmU1cFdkQUhsOUczalM2VlQ4ek9fY3FJaG9oWEpCWExtSDZMX2M0UHlHWDlONFdmUi1oMXlLUmUwdHROcGhhdmpZS0dkNU1tNjJJSGZHaE5BVE0zelY5a0dCSS1UZ3FIdEExWHlXY0ZjZ2tlSmpnWi1kVU92ekJ5TW5NQUtQMXF4QnhwSjMxMkl3?oc=5",
+   "summary": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution' Yahoo Finance",
+   "published": 1798848060,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798876259,
+   "id": "888d9ddeeb892d44",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "81fe5e1bcb0290da": {
+   "title": "Alby shuts down systems after hackers breach Bitcoin wallet service - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZYWxMVGtkVFdvUUNxYzdoX3J4cE1scG91T2YtRl9LOXlFRGExNTZNWTBnUl8yaVFwb3pQYzBBUFk0TGt0VUdXYlk1UE05NWI1MWZuRGNjc1lXUE1EcVpqV1kwR0Y0eXdTelBJZS11TjJkN1Np?oc=5",
+   "summary": "Alby shuts down systems after hackers breach Bitcoin wallet service Crypto News",
+   "published": 1798875780,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798876259,
+   "id": "81fe5e1bcb0290da",
+   "score": -0.918,
+   "words": [
+    "breach",
+    "down"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "284e53b2f58f43eb": {
+   "title": "Convert 0.1 BNB (Binance Coin) to IDR (Indonesian Rupiah) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OT1AxMzdRcngwQ2lhaUloSDVqbHItdkhHNWNkMzdvSEpKaVVzYWJ6TTBrTDhvVm43OEVseVNwNnFZQ1NDb004MDMwNkVodW91SU1ROXRvUHFRbHJ6?oc=5",
+   "summary": "Convert 0.1 BNB (Binance Coin) to IDR (Indonesian Rupiah) Bybit",
+   "published": 1798837800,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798876259,
+   "id": "284e53b2f58f43eb",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d12cb230b4a3a436": {
+   "title": "DOGE at $0.044 Stands Near a Recorded 90-Session Extreme in CMC Data - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JRFBDWEpZVmFpYzBnM3N2RUpGWkFQQTdyc09ndnpobE9LQlVNc252ZHBhMWJtbnU1V3B4dDlualdPMVdOeDBWMGRmcDQ4c3dVY0ZrS0xlZkR4SUNlMEoxM0doQU4wOFFvaVNzY1NVWXE?oc=5",
+   "summary": "DOGE at $0.044 Stands Near a Recorded 90-Session Extreme in CMC Data CoinMarketCap",
+   "published": 1798873380,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798876259,
+   "id": "d12cb230b4a3a436",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "39d0f8d036154572": {
+   "title": "Download Top 10 Crypto Exchange For Android Free - App Store - www.lorena.sp.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkF3a1FCMHJWNWFuN2UzVEo5VHJvaTRUQ1dZMXAyUndkSDgzQ1YwQWMtb1BobE1UbFVUR1hsTmU1ejFYSmNkR3BKd2dZWVg3N05OT1pWNF9OLXQ3M0ZJT3M5VUhXVTdSU2MtWWVzNjlTSUpMMkpaWF9CY056a1IyRUhCem9UMXZvRWowUDZsMmVHOW5qQ0hrRjJjYU1hMUROSm1JenFfXzVsTGpjRGJqTmtYMGZmQQ?oc=5",
+   "summary": "Download Top 10 Crypto Exchange For Android Free - App Store www.lorena.sp.gov.br",
+   "published": 1798865900,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798876259,
+   "id": "39d0f8d036154572",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
