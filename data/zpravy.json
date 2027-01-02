@@ -1,125 +1,5 @@
 {
  "articles": {
-  "8360627b4e95c775": {
-   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-   "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-   "summary": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
-   "published": 1798708415,
-   "source": "The Block",
-   "kind": "krypto",
-   "first_seen": 1798708872,
-   "id": "8360627b4e95c775",
-   "score": -0.97,
-   "words": [
-    "charges",
-    "fraud"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "cb2c69172f9e8e12": {
-   "title": "Airbus Prepares to Move 70 Sensitive Apps From AWS",
-   "link": "https://thedefiant.io/frontier/infrastructure/airbus-prepares-to-move-70-sensitive-apps-from-aws",
-   "summary": "The planemaker aims to finish the move to France’s Scaleway by the end of 2028, even as it works to extend its AWS partnership.",
-   "published": 1798708764,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798708872,
-   "id": "cb2c69172f9e8e12",
-   "score": 0.197,
-   "words": [
-    "partnership"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "cf8686f1518127fc": {
-   "title": "Broadcom Climbs 15% as Nvidia and Chip ETF Slide",
-   "link": "https://thedefiant.io/frontier/markets/broadcom-climbs-15-as-nvidia-and-chip-etf-slide",
-   "summary": "The split extended to chipmaking equipment: Applied Materials and Lam Research fell about 15% over the same 20 sessions, while ASML’s US-listed shares gained.",
-   "published": 1798708294,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798708872,
-   "id": "cf8686f1518127fc",
-   "score": 0.462,
-   "words": [
-    "climbs"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 2
-  },
-  "d127f752251bb606": {
-   "title": "1 P27 to XRP - P27 to Ripple Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83cDdHWExsMVdFTklWVE15MEIzYS1qc2pTZ1pFOE9EaS05Z3lqZ1JHbWhRZVRyX2RYVXYxLUNQMTk0STJuWGpiNGNHQTVFYVFBa0k0SXh6eV9vS1FjLW5Z?oc=5",
-   "summary": "1 P27 to XRP - P27 to Ripple Live Exchange Rate Bleap",
-   "published": 1798708583,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798708872,
-   "id": "d127f752251bb606",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "2d2be82b69b1de19": {
-   "title": "1 XRP to P27 - Ripple to P27 Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NRkppQV9NazBlLWdld204QTFteWM4VUdMODRYUk1uSEZrajU2d19fRTJtRXVrSzFtdVNpQ3ZVZWNWU0M4TFFlZll6TnRNM0FWTzVEOWlycThROU9tZkZN?oc=5",
-   "summary": "1 XRP to P27 - Ripple to P27 Live Exchange Rate Bleap",
-   "published": 1798708584,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798708872,
-   "id": "2d2be82b69b1de19",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 4
-  },
-  "dc6b75e9ee930a17": {
-   "title": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTHVMczVNZXdjN0UyUnpydlJURm1nU1dnTzZUdmtJYVVuQ0NPZUtjTnlEWE5wME10bEhxczRvNWVsTS1YNXM0eEJZVWh4TDhLejJXNjRQNkM4b1pMY0FlU0NTVDZkRmI1M2FqRnZ5V3NSWTZHNjdVcDhjUjcyYjlLY1FHUEtTZ1FJZ095RmdlTEtmamR2VjRqWXBabkFEWlVueW1SaVZScGVyYXNxQ3BUMlV2N18yUU5vVGJRX0thdzV4SURWYWxjU1RRZTNWeEpQQUg5X3pWTEp0S1ROb0txeEZYUWdIN19WNmhiMVcxUGUxdmc?oc=5",
-   "summary": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years TradingView",
-   "published": 1798708392,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798709489,
-   "id": "dc6b75e9ee930a17",
-   "score": 0.482,
-   "words": [
-    "rally",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "42585fffa0383228": {
    "title": "How High Can Bitcoin Price Go After Its 6% New Year’s Eve Rally? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91czk5cEhLZS13VDBDQW9RSDMzRTR5cTNRdUhQNjFYbl90bXNtOFYxTnd0QWUzQkxqUmM0Vm0wdGExcXA1ajR3ZzVsSTFIeEJNMFRpOGdHcUs?oc=5",
@@ -141,25 +21,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "152e3654faa8c1c0": {
-   "title": "NEAR Protocol Price Prediction: 9.81% Jump, What Are ETFs Saying? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TMUVXRUdDZzZDaVFDdGZPSzBlOXF5NlhKWkMxQU9DWmxXbTJmTzd2TUhIV0w4SWF2cVI3bmFBR0t3Ri1iUktBdGZERmVWVnVoaldlbDVvTEJUTEF1aUtpWWRlbGczNHh1d3drMnVjRW1mejBVMi0yR2s5RQ?oc=5",
-   "summary": "NEAR Protocol Price Prediction: 9.81% Jump, What Are ETFs Saying? CoinGabbar",
-   "published": 1798708560,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798709489,
-   "id": "152e3654faa8c1c0",
-   "score": 0.635,
-   "words": [
-    "jump"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "36efb51b996afc4b": {
    "title": "Cardano Price Prediction 2026–2030: Can ADA Hit $1? - SunCrypto",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRGJxalNBMFE2aU5qVVJHLVBzNDRsY1NvbW9MYkxpZXBvT0EyQzdrS1lTOUsycU83WDR2S09EUUEwYUFmSTJFb1I0cnpSRlRHdWV1U2UwaWtuenZma2Jaa05TR1lLanlYUEJOdzNBUnpSNG53VU5ZRHd1bEVMakZhYTk5V043Y2pjczdUU1NsRExiNHVnSjdUUW1ETkdVNER5eDNyZ2hJZmZyU1NXM2ExUS15Z1hkR3NDUUk0?oc=5",
@@ -173,28 +34,6 @@
    "words": [],
    "coins": [
     "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "a16ab5241f7bcc4b": {
-   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report - The Block",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFZvalEtWW5CUng3WWJtLUc3cTR4MFpYMDdDdTJUZ3dTSjIzTXZfR1JiWHAzd1hVV19FLWJVSGN5aW1xZTRiRE5HTDhZUHE2a1JSUXN2QWY3NkppdDFXWXpCaU1pcnZWQ2pqa01xQTVmUUVHU3FzYVhyVnd6MW4zYnlGR1V5MmcxTlYzZW92dF9tYWFqcDlXTFB1Vmcza2J6?oc=5",
-   "summary": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report The Block",
-   "published": 1798708415,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798710073,
-   "id": "a16ab5241f7bcc4b",
-   "score": -0.984,
-   "words": [
-    "charges",
-    "fraud"
-   ],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -577,25 +416,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "def11606d78014f0": {
-   "title": "Is Dogecoin Quantum Resistant? Phase 1 Live, 72% DOGE Exposed - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1p0SnNxNWN4VXNqUjVJQUhYS1NHdnctOFQ2VmgtdXpNNDM2SU14aDBDYkZ4dVJnc1BMSUQzX2tMTHBPTDg5WGtfT01CLVpaU0oxNXdCZDhtYllzT1BNbG9OQUZoUF9UbkZsbE5NaWpuSVZqRVVqYWpkY2RMTjhNRDhQWEwzallfbVFabzNFNG1USVhEWlE?oc=5",
-   "summary": "Is Dogecoin Quantum Resistant? Phase 1 Live, 72% DOGE Exposed CoinGabbar",
-   "published": 1798708440,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798712475,
-   "id": "def11606d78014f0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "c0fba8bab40eada8": {
    "title": "InterLink DAO Proposal Wins 98.76% Support for 95% Fee Burn Plan - CoinGabbar",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNekVsbTVDTVk5ZFRjaXl1MUxKeTRXVXZvQTRxeGlPTFV0MG1FLWJ3eWNlM1FkdDU4a2c2c25RSTJpNnFDek5fS0E0MnY3LWlTNFFOeW83OFBMdTgwbTRuMU1sYWZ5WWxCUTc1ZFhCZThHTFUwT1ZQQ0E3V3JnZm0tUFhXWGxVZWVf?oc=5",
@@ -708,23 +528,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "1f2858a426508446": {
-   "title": "Hong Kong makes crypto platforms collect customers' tax data from January 1, 2027, ahead of its first reports in 2028 - Siam Blockchain",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yWjlqbDBla29CN0h4MHZGTy05andMcEJjWTRfeEotVHE2V20ycVFJN0RPMVVqMXl3bXVUX3lFdVBrSng5R1RJcnVBbFoySGVRMHhTY1FxbGN0eUFfQkFYbWRFQ2VDX3FZY3FuelNpRXl0RlFhT2RBUTA2WkQ?oc=5",
-   "summary": "Hong Kong makes crypto platforms collect customers' tax data from January 1, 2027, ahead of its first reports in 2028 Siam Blockchain",
-   "published": 1798708327,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798713084,
-   "id": "1f2858a426508446",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "064fc4d9664146a2": {
    "title": "Where Will Nvidia Stock Be in 2028? - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FMEhKSWFzMUt1bDYyOHZpRm1pN0p6U1EwRDdYdHpLNmZiN2tRMUxKcTVsam55YkYzWG9WdDRKWmlIQW44S3lLZnU5cGlMTnRHT0FuSTRodTJQY09scVNQRHZTQ0tkV0xJTVFCVUZ6REM?oc=5",
@@ -815,28 +618,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "c74a161647f5e0b0": {
-   "title": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0FOcXM5RTFkUDR0QjJvMXkxdmhmSGV0dGljc2x4Ny1VOGNQUzZ3blRud05Cb09zQmN4cjZiVkdMSldRb1ZPNlg2a2k3RXFaRTkzakxmM2hrWXgzVnc3UEYwdXR3QWdnTFlfcjRha0VwbkRldlVSWGM5anNsY1ZDUXhva0QzdV90R216WS1aakF6d1hBa01KTUx3?oc=5",
-   "summary": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years Yahoo Finance",
-   "published": 1798708392,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798713665,
-   "id": "c74a161647f5e0b0",
-   "score": 0.482,
-   "words": [
-    "rally",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "8432b8b39c6c4066": {
    "title": "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal - Stocktwits",
@@ -1039,27 +820,6 @@
    "big": false,
    "cluster_size": 51
   },
-  "84a96b5e4b092585": {
-   "title": "Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlFHVjhwckRtVzVVQ1NNR1FsNmhRdTlFblFqQk10ZFFaaFluMjNMa1hTdlg5dnllQS1wUllUMExhNUpfbWJZTVRfMzhkajdWZ0tLSlZHM1ZmazZJOGNVR2tXRXpwa0ZEQ1oxaHdPb1JENmJwWFBtejlnWGlLbjZMU2c5TjM?oc=5",
-   "summary": "Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% Kriptofoni",
-   "published": 1798708320,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798713665,
-   "id": "84a96b5e4b092585",
-   "score": -0.874,
-   "words": [
-    "plunges"
-   ],
-   "coins": [
-    "AVAX"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "1e5bd97e5f1b02b2": {
    "title": "Bitcoin Active Addresses Fall 11% as Transactions Rise",
    "link": "https://thedefiant.io/news/blockchains/bitcoin-active-addresses-fall-11-as-transactions-rise",
@@ -1099,27 +859,6 @@
     "BTC"
    ],
    "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1dbd9d3d950acaa4": {
-   "title": "Scaramucci Rejects the 'Crisis' Label for Bitcoin's Longest Bear Market - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSjFFejFZUmtTeG9FLVctWXAzYjBEMGJYdG1HZHQ5NDVZdkQ1S0JrUmJCNE90NGZxOTh5SWhxYUVQa3dJOE8xRTROMmFFLWREMXhrc2VZbE1BbngxQ1ZqSGo3bWRfaWpwVEh0RTd6T1UxT2dmRURWbkpzOUNETDQ0SHFKdnE1RDhqZDBGZm5GbTczTHFjQmdkdHItcmFOVFdNQl9wMjVuN2lrVWVlaWVJWlIyZTkwSVVFZi1YTGQ4X0xkVEstQlE?oc=5",
-   "summary": "Scaramucci Rejects the 'Crisis' Label for Bitcoin's Longest Bear Market TradingView",
-   "published": 1798708665,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798714268,
-   "id": "1dbd9d3d950acaa4",
-   "score": -0.716,
-   "words": [
-    "rejects"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
    "crypto": true,
    "big": false,
    "cluster_size": 1
@@ -5527,25 +5266,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "b06dedace8520bc5": {
-   "title": "Promotion A: For All Users – Climb the Referral Points Leaderboard to Earn Up to 1,000 USDC in Token Vouchers! - Binance",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejF2RFZaRmxQbGV1YXp4YklUaWFjMUJST3RUYWdNUTNENDQwcmtBTnN0UlpWd0R6Nzd6a211elBOUzM1eUoySzN0blJlcDdVVmI3LWFZYXJwb3ZZcHlpZnBvXzc5a3VYXzBrMWp4Q0JBRHlDNFA3X3VWM0lsZmNHRmxodi1zN3M?oc=5",
-   "summary": "Promotion A: For All Users – Climb the Referral Points Leaderboard to Earn Up to 1,000 USDC in Token Vouchers! Binance",
-   "published": 1798708753,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798726875,
-   "id": "b06dedace8520bc5",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "e132479942c8d0fc": {
    "title": "Zcash Price Jumps 11% as Daily Trend Stays Neutral - The Cryptonomist",
@@ -14982,25 +14702,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "000762af930994e0": {
-   "title": "Bitcoin News Today: BTC Price at $51K; Fed, ETF, Quantum News - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNEdnRnNvQ1hpcGJiV3pKUFBacTZfNGtLWGI1TE5vVTNjc2ZaZlJwN0p2aGJDMlVzd2R5Z1V0cDFfb3BzOFo1Zk5tQ1E5YU4tMkNTTF9xSF9PbHFKOUVHV2JxZ2MwcVBoYUJ5YV9xNmpzZ2lBa1lZaC1NQVplTmVhZHBQQQ?oc=5",
-   "summary": "Bitcoin News Today: BTC Price at $51K; Fed, ETF, Quantum News CoinGabbar",
-   "published": 1798708800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798761060,
-   "id": "000762af930994e0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": true,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "5d7ddd27fbf8f698": {
    "title": "Jim Bianco Warns of Potential Market Volatility on January 4 - Kriptofoni",
@@ -33402,7 +33103,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6d5e25ef1f9bccf1": {
    "title": "Ethereum held the most tokenised real-world ass... - Pluang",
@@ -44124,7 +43825,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "180dea9eb28626d9": {
    "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle - Investing.com Nigeria",
@@ -44494,6 +44195,101 @@
    ],
    "coins": [],
    "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0b1061c03156c481": {
+   "title": "Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1JLZlBRcWZTbkdneHVIdXRwVnNtV1k3dEREU1JXT1plbTJBczd6VGJ6dkxlUlo0NXFwdjFFNTBzQ0xuMG04RVNydU12NFdLUWlfQmZNc2FJR3RZckxuX0VfMDd2cGFyWHhFdldvSVZBalpaN0Yxc1VQT1NmU0Q1VUdFVUh3VUJkRUp3MDVwNkVxWTlQQWUxS0hra1V6U19seEhOMktCVnBWZ3VTb3h3Q1dTSWRLQQ?oc=5",
+   "summary": "Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow PrimeXBT",
+   "published": 1798880536,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798881656,
+   "id": "0b1061c03156c481",
+   "score": -0.635,
+   "words": [
+    "outflow"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9b555b3b623520e9": {
+   "title": "Two public companies sell $200m in Bitcoin as one loses 50% - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vdWlMYUtSZG5ORVpHUEs2ZTBZbWRYQlJOeEFwYXhNWUZNTVliWF9faWRwQ1NoTngwTGtORGVyVzEzblRVWXdmWE9sZ1EwekN2aFlZcUZMM3JfWWtiZ3RRUkVRTThSMFJHSEIyR2FYNTVjNVFPQnV5clJFMlg?oc=5",
+   "summary": "Two public companies sell $200m in Bitcoin as one loses 50% Crypto News",
+   "published": 1798881435,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798881656,
+   "id": "9b555b3b623520e9",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4aafd0bc0cfe9051": {
+   "title": "Bitcoin founder’s £40bn hoard threatened by quantum advances - The Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNDhwSVBweXRiT1N2Y1o0c2ZuX2ZCWVpRSEVTOEg1STcxeXU4NjlqTUNXVmlVRW1HQ21wNGkzdVYwVUQ1YV80ZC1OV21LOTZRTmoxY3M1b0U1OUlndExUNl9ocV9kb0poaHd0SThncVJNMFlXd0U5VkFoVU1xM01vSXRuQkhIRHJCT1RVS09YQ3haRUZGNkZzNmR0ZDcxVGc5dmoxdlBsbUQ1aUk?oc=5",
+   "summary": "Bitcoin founder’s £40bn hoard threatened by quantum advances The Telegraph",
+   "published": 1798880400,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798881656,
+   "id": "4aafd0bc0cfe9051",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "50510d16c0d4a2d5": {
+   "title": "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger. - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaHBCcHA3eUVKV3FvQWhMOU5WaU02RExSUXNHN3J2alpYYzhLeUI1alVCRU9wLXB5d1JSNE5ZU0NCejlTMC1kSV9OVmJPZHc1R2xNWUhTRjUteTZHS3Y4cVdWU2lNN1RqQ205SktONHhsd09aOW5tbGtERnhEN0M4Q3VWdXh1a2JDSGpvZVF2RVF5UFB5aVBXTUxLT3cwNzBpbXZ4ejltUXU?oc=5",
+   "summary": "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger. Nasdaq",
+   "published": 1798879800,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798881656,
+   "id": "50510d16c0d4a2d5",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "b56a13bcec369195": {
+   "title": "Raymond James analyst's $350 Nvidia target goes beyond a return to $240 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGhFZXJadVRUNGtiU0d4UkNDdFpCdExiTlNiclVxblhDeUo4NFVPaVRYalhPZFVweThwRzdiejRZV20xOE9MS1h0QXUyNG84RVk1UnNKZUxKRHdYeE9EXzR2RGc3alYzLXVZc25TeVU3Y0QzNTBYaTlFdXdHMTMxbVhJNVY0TmVoLXdqS2hMOVJXY1p2UUM0eXNn?oc=5",
+   "summary": "Raymond James analyst's $350 Nvidia target goes beyond a return to $240 PrimeXBT",
+   "published": 1798880537,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798881656,
+   "id": "b56a13bcec369195",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
    "crypto": false,
    "big": false,
    "cluster_size": 1
