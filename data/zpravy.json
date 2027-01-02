@@ -1,65 +1,5 @@
 {
  "articles": {
-  "dd27549db6bfd6f9": {
-   "title": "Coinbase puts Solana deposit bug loss at $87.5m - LeapRate",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXZKUzZKR2gyazRhUFgtZ2FITTFxZmllU0s2ME4zTGlFcFlKUFhLaTV2ZVpZdEVjaW96dXZOakoxR1JEX1hPMUx0Y2hfVXU0ekRGM2I3bWh5c2FBczB3aWtBVUpRSlg4d1BkcGNPQXA2QWJYM1Eta2tuSUh0TVl6dnNNdGlyTU1adGV5T2cyN1dGU2NkelZvdU5WY1hmV0RwR2thTXdaelJKd0xyLS1UUW9EVXc?oc=5",
-   "summary": "Coinbase puts Solana deposit bug loss at $87.5m LeapRate",
-   "published": 1798705956,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798706482,
-   "id": "dd27549db6bfd6f9",
-   "score": -0.422,
-   "words": [
-    "loss"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c6f213b4abe9b1eb": {
-   "title": "Internet Computer (ICP) Hits 328 Billion Transactions, Few Are Transfers - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SMnFGWEp1blVlSWpydEp6YUN3WVVvTE81ejVSd3NxU2ZERFY5T01rTmNhQlNoYnhpWFZtQ0VBV29pQ2xZZTBLaTVoYWxveDg5SHFxLUlrZnE4Zw?oc=5",
-   "summary": "Internet Computer (ICP) Hits 328 Billion Transactions, Few Are Transfers Cryptonews.net",
-   "published": 1798706463,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798706482,
-   "id": "c6f213b4abe9b1eb",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "dac931006d32acc5": {
-   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
-   "published": 1798706309,
-   "source": "Cointelegraph",
-   "kind": "krypto",
-   "first_seen": 1798707068,
-   "id": "dac931006d32acc5",
-   "score": 0.291,
-   "words": [
-    "inflows",
-    "outflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "6b5b4323fd52084a": {
    "title": "TRON Sets Jan. 25 Deadline for Mandatory Node Upgrade",
    "link": "https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade",
@@ -97,27 +37,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "70a2b19c5b228c54": {
-   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSFBBUVU0d2EtRERQM3dyTm9ZZlk0cUJpd2h1QjZ4T01PcUVJNWdQNTNFVUhIQWgwbUNJZlM3RE91Z3hRZE1sbVgxLXZzcUlsQmVZcUNTNEtIZHRHY1JVLVFrZFZZNzVmN0VBeXZhUTJvS3RnTUo1Um13aWVKMVhiT0JMOTYyZUFCek5FWFQ0V2FFWUthMHBsQ1U5NndMeHBjU3JDdzZoNEVSNUgzdkR5dFFsYXZ2Yk1JMV9xWnZULTEwanA5NVNaM2FZZw?oc=5",
-   "summary": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 TradingView",
-   "published": 1798706309,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798707709,
-   "id": "70a2b19c5b228c54",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "5336ef944fe8d6d8": {
    "title": "From Bitcoin mining to leasing AI computing power, when will IREN (IREN.US) “mine” free cash flow for its shareholders? - Moomoo",
@@ -892,25 +811,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "ca1e50723b86e4f8": {
-   "title": "Cardano price Today at 3:45 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UOTZMU0d0YU1EZUN4dUVhM1NRNjkwVWxFam5WOE5LVW1mNk4tUmg4QkV1TjJsUVlkUnhFTnp1NFdETkZuRklwUThmV2NVQThLc0lJNGp5T2V4OUJQdGtuTlhtdVJUbWZmdVdTVmdiWGhhOVpz?oc=5",
-   "summary": "Cardano price Today at 3:45 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798705977,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798710672,
-   "id": "ca1e50723b86e4f8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 49
   },
   "158f5f138707c477": {
    "title": "NEAR Protocol's Trading Volume Plunges as Application Revenue Rises - Kriptofoni",
@@ -1800,25 +1700,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "6c00de538e04ac82": {
-   "title": "XRP Whale Pulls 1.5 Million Tokens From Binance - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdHRnUUpIUXprVjJIdVZJVWtfX2lhX2ZFMFROT0Z4ZDRKR2xIa0dUbHdpNWxjMkVROExQVzZZSTNMREVKOVc1VWNLMlY0cXdKZEt5a0RwdlN3NkVnckN5enFSNS0wekVFcUdHZExZOUlac3BFcExKclJJUTJMM0xJQ3E5REhpN2cya2pfS05mc1c4NnNaV29FOEYwMHVCVTBWQjZweUF5eU4?oc=5",
-   "summary": "XRP Whale Pulls 1.5 Million Tokens From Binance TradingView",
-   "published": 1798706106,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798714268,
-   "id": "6c00de538e04ac82",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "9bbc488050545235": {
    "title": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - Nasdaq",
@@ -8591,27 +8472,6 @@
     "BTC",
     "ETH",
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "96ab026c5dc2fb75": {
-   "title": "Quantum Warning for Ethereum and Zcash: Professor Says Tens of Billions of Dollars Are at Risk - Koin Bülteni",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnlMMzdRZTk3XzZfMS15XzAtMWsyZWY4Yi1leG4xN3hyRU8wdUNUdWR1Rms4TlJENDBtMjlXSWYtOGkwbTF6cWFjNjJCMUR4djlSY3kwcTVBMGZFd0ttd3JCNHlwSmowZ1JGdXAxZ2hOYWt6S2VoUFV1UzdaTWVXM3pxNUdsb2Q5QlhCUFlteldXZGRaVk5TYmUyaFFGLVM5Y2dNc2lKMWxCc29OSzd3TEhha0hDaEFtUDBkOWhBVVluYnE5anpFRjNYZkY?oc=5",
-   "summary": "Quantum Warning for Ethereum and Zcash: Professor Says Tens of Billions of Dollars Are at Risk Koin Bülteni",
-   "published": 1798706263,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798733972,
-   "id": "96ab026c5dc2fb75",
-   "score": -0.422,
-   "words": [
-    "warning"
-   ],
-   "coins": [
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -18975,25 +18835,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "59ca139e504a9e10": {
-   "title": "Dogecoin price Today at 3:45 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iTk9MMHRqbmdxdmx1S3YzeWFQVFhJZ1ZPZmZjeUxuS0lMV0JBa2Q1LUhUYVdFTDZacktCQ0VUbjhySjBIcnphY1lPV2oyNWdoMU8xb1JyVUdGYWJhT2JKS21oQTJ0WjNGWGkxZXVuU1FIcXVDRXc?oc=5",
-   "summary": "Dogecoin price Today at 3:45 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798705978,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798783869,
-   "id": "59ca139e504a9e10",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 49
-  },
   "31bdf2b270e81f35": {
    "title": "Cardano price: Minswap restores Cardano trading after reward-wallet attack - AD HOC NEWS",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX2JsSEk2aFhteG9UVHdtczhqemp0Q0d3d2RpbFlWenBqUGVybUlCV2xIVUV1YXRhaVFjTW55aEg5U0NKQWo1Y0ZsbWVsVXhaRDF1OXZVZVptM0s2bk1RZHEzOXNfQTBPaV9uV08xLW9SQzVUOWhoSmlNUUZLV1FPMzRHMnBpdjUwSXRiMHI0eTdUWnBKSWJTR2JYWUw5dkZRekVIamxRcmMxS1BzcDNoaXRYLWhjN1NLdkFoMHpZTHBRVUVQaEFYRXM4Zkk0ZWx6?oc=5",
@@ -28410,7 +28251,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "aab71e05ad7fb9bc": {
    "title": "Convert 500 CLP (Chilean Peso) to SOL (Solana) - Bybit",
@@ -28962,7 +28803,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "9087117459836f2f": {
    "title": "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market - Yahoo Finance",
@@ -30700,7 +30541,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "f5fc77973eaa6b6b": {
    "title": "Crypto Exchange Fees Comparison - Quick Note-Taking App For Android - App Store - www.lorena.sp.gov.br",
@@ -33352,7 +33193,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3da7f136d940bd70": {
    "title": "Litecoin price on 1 Jan at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -38437,7 +38278,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "35d051f1dbc00a31": {
    "title": "Convert 10 DKK (Danish Krone) to LTC (Litecoin) - Bybit",
@@ -39267,7 +39108,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "9d321b5cd956dc9f": {
    "title": "CLARITY Act Expires Jan 3: Crypto Bill Dies After 49-50 Senate Vote - www.mcgoo.com.au",
@@ -40168,7 +40009,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "cb3aedf7fb61bdf4": {
    "title": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock - AOL.ca",
@@ -40300,7 +40141,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "b970a9d3f80ecdc8": {
    "title": "21shares Dogecoin ETF (TDOG) Seasonal Returns Chart - Yahoo! Finance Canada",
@@ -40589,7 +40430,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 4
   },
   "aac621882688905f": {
    "title": "Yen hits weakest level since July after Fed rate hike, Bloomberg reports - Digg",
@@ -41691,7 +41532,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "01f57fd9a5296880": {
    "title": "Could Pepe Outperform Dogecoin for a Second Straight Year? - AOL.com",
@@ -41805,7 +41646,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "cf3b6298764d0b89": {
    "title": "Litecoin price on Sat at 6:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -42575,7 +42416,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fe9606fc4c4cf745": {
    "title": "2027 Nvidia Forecast Hinges on AI Spending and Margin Recovery - FXEmpire",
@@ -43366,7 +43207,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "70add3fd3011f07d": {
    "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm - Stocktwits",
@@ -44109,7 +43950,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d12cb230b4a3a436": {
    "title": "DOGE at $0.044 Stands Near a Recorded 90-Session Extreme in CMC Data - CoinMarketCap",
@@ -44402,7 +44243,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "64244775d36daef4": {
    "title": "XRP price at Jan 2, 2027 at 4am EST Prediction Market - Robinhood",
@@ -44766,7 +44607,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "eefe0c55b1bb928a": {
    "title": "Dogecoin Now Available on Dexsport with 10 DOGE Minimum - Coinfomania",
@@ -44804,6 +44645,175 @@
    "macro": false,
    "crypto": false,
    "big": false,
+   "cluster_size": 1
+  },
+  "795a8923a0ece620": {
+   "title": "Bitcoin falls 4.3% as 2022 bottom pattern resurfaces - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93MU1oWk5pa3pheFZNXzZZSGxjMlk1SlRVa2FnU3g3cjRoSFVMX1ZoMWptR3QxTC1uRkJJajJKd1RSUDBRbjMwUy1lYlplSWNjNUpJRHh2NU02VnFJMnVWZDBsM0RwWnJyVzNNSXVOajlqdjFGUHBFSQ?oc=5",
+   "summary": "Bitcoin falls 4.3% as 2022 bottom pattern resurfaces Crypto News",
+   "published": 1798878503,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798879265,
+   "id": "795a8923a0ece620",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e08dcb0758a5efcc": {
+   "title": "Franklin Templeton Predicts AI Could Expose Bitcoin Creator in 2027 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGhZZkJydnZ1YkYyRTJ2T1Z2LVRfREx5c2pQUkptaEZkcXZDWGJhUzNtQ1VfLTBLSFVrUjlKY042SGlGT1ZCVkM3TjYzNXRzRHdKYk9LYzJMOXhzOWkxSkdJd3VWUWkxOC1oVWpmT3VhMVBSQjQxZmRYWXd2ZzlIZ3NQaTRlX1NGaVBOTS1yeFdjSGtFNlFzaGRDUdIBoAFBVV95cUxNdFJGYW52cmppN0JKaEZPeGpwY0oybXROcVNBZm5QLTk1dEFNMmdaQTVOMUQ1b1BpN2RGc3A2aHVxUVNYYWZNYmFxN0oxcDF3Zi1kUWNUTDJEdjAwcDl1RklSa3NfLXh6NFNnVzZwdFhFcEpFY191S0V3QnlSRkc2blFsMzgzdHRuN2FBaUFRYWtTNGNHWEltN1NVSERyZkgw?oc=5",
+   "summary": "Franklin Templeton Predicts AI Could Expose Bitcoin Creator in 2027 Coinpedia",
+   "published": 1798877041,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798879265,
+   "id": "e08dcb0758a5efcc",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5254225f14a388f6": {
+   "title": "Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEZsNS1JV3luVEZQYndXMTJUZlFHaF9RMGtQN3hjWVJjTGY5SEh4a0FvRjEyWHF6V1d4ekRtcHhIUEtIa2E1ZnAzYUJnYWtwY3Y0WDRfTUhGZkNibV9Qc1l2em9fYm00SEdHTHBPQmJ0d2M3WWtUS1p4U2NPZ21DTjhOWjNhdTV4Tk0tWGs3SUxHQkVCWXM0V0t6WXB4SlpNdDBxVGtYZHYwb1U?oc=5",
+   "summary": "Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move? Yahoo Finance",
+   "published": 1798878002,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798879265,
+   "id": "5254225f14a388f6",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "191f301c135f34bd": {
+   "title": "Convert 0.01 DOGE (Dogecoin) to KES (Kenyan Shilling) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SZ0lWX184YVhaSzZsWEdtQXNkaWlLMGxnVWEwb1FfQ1NPc0hydXVrdkh6aEp6RWtVUDJqTnktR0N4WkRFLTZvNnpybHNZOWhzU1VXenRoUWJld1V3VzZV?oc=5",
+   "summary": "Convert 0.01 DOGE (Dogecoin) to KES (Kenyan Shilling) Bybit",
+   "published": 1798855680,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798879265,
+   "id": "191f301c135f34bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "48b5ab6b7a41b819": {
+   "title": "Crypto Market Today: US-Iran Conflict Tests Market Stability - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzN2gzZnBTajZJT0lZMk1CcHFfSlA0MC0tNzBfOXdkbjVLU09tN3FTWTkxTkNRQlZfSGxLSG1qamE2MDdFQ0dDSWtxeXF1Yl9Ka0lId1NoWDU2UjE3SWRQQU04NjZsZGtpbnBoOGlYUE1VUHdF?oc=5",
+   "summary": "Crypto Market Today: US-Iran Conflict Tests Market Stability CoinGabbar",
+   "published": 1798878420,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798879265,
+   "id": "48b5ab6b7a41b819",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2ac96116ab12d205": {
+   "title": "Top 10 Cryptocurrency Apps - Quick Task Organizer For Android - App Store - www.lorena.sp.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTdqT1kzaVQ0TkJnSWhpd2dWR2hQLWxsUUhNZ1ZOVU1qc3BSUGY0b3g0Zi1ISVNtT05MbWhjRmZWRFJPajJNdkJpbFBsUDlEaFpya1o3a1lTLXdMMnNueHRPSHZZd01nMm82Tm8wbF83V2FVamtFcHlRMjdqZ3VuZWNlUGtySlFKVHVRRFlnU1AzenpaZHoyWjNQSmo4cnM?oc=5",
+   "summary": "Top 10 Cryptocurrency Apps - Quick Task Organizer For Android - App Store www.lorena.sp.gov.br",
+   "published": 1798845948,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798879265,
+   "id": "2ac96116ab12d205",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2278d01a6ae5be20": {
+   "title": "Best Crypto Exchange Canada For Android - Free Battery Optimizer - App Store - lorena.sp.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3F4cE8yXzhtVU5hNzhXdHlmTEMzZ1J0Z3Z1a0NuVk9KR0tqUWlHWUk3d2RHZlhSX25iNDhGbkNjRl9zR2lGT0VNdm9fSjVRREtHV0VVeEhKa252dHBPQmZoUHF3bS14cTZnOENFZTU3U1NqRGY4YWRSRzZNR181Y0dOVkc5bDF6enh3d2JCX0Q0bTRSdGRXT3UtUmhlOUZWX2VHelpB?oc=5",
+   "summary": "Best Crypto Exchange Canada For Android - Free Battery Optimizer - App Store lorena.sp.gov.br",
+   "published": 1798847028,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798879265,
+   "id": "2278d01a6ae5be20",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "1308efab8934593e": {
+   "title": "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger. - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHNvZzB4TUFIMl9uM3RYLTloNFZSOVpVXzJuNEVkSTBRNThXVmJTRGtFcUpBT2FaSUdSQTJqSnVKY0gybm1yZmxpNWI5UDRCRXY0X093Q1hfRWVwUWxPenhqdW9OMXdYc2Y4M05ENHhEeGVjQmF2blFfdVpqbFBPd1loRW1oX1pjdU5JZks0MV9jclNFUmlfSjF4Sm01UVlBenRsbkI4U3RjZXMtSzhPWE1VRC1LVEIzOGJhWDJfTGtFYXhMT2c?oc=5",
+   "summary": "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger. The Motley Fool",
+   "published": 1798878601,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798879265,
+   "id": "1308efab8934593e",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "180dea9eb28626d9": {
+   "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle - Investing.com Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWsxWWx1QmhuUC1tYWNOSFYyLWR1OWVscjFkcFpRS0dEakpUek9nUHhpaTlvRXJMMlhVZnBRbUhrVV9NYy04UmQ4MURVWm1RS2F1aHA3eExrR0ZfazBWZndLbjNLMGppT2VFSVR1T21DTkxQTk5VUWhvZmR1YUllYjdnVDhPTi1XR0dTOXBaMXRiUE9JdnlaZUdBa1BLeXJpUnZtODZGTmQ5UmVGUWFHaVBhaw?oc=5",
+   "summary": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle Investing.com Nigeria",
+   "published": 1798878016,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798879265,
+   "id": "180dea9eb28626d9",
+   "score": -0.991,
+   "words": [
+    "drops",
+    "rate hike",
+    "war"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": true,
+   "crypto": true,
+   "big": true,
    "cluster_size": 1
   }
  }
