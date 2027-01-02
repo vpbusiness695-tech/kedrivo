@@ -1,161 +1,5 @@
 {
  "articles": {
-  "af3501a2770028a4": {
-   "title": "Costlier Debt Could Squeeze AI Data Center Developers",
-   "link": "https://thedefiant.io/frontier/infrastructure/costlier-debt-could-squeeze-ai-data-center-developers",
-   "summary": "On $10 million of debt per megawatt, a 1.5-percentage-point rise in borrowing costs would absorb about 40% of the gap between VanEck’s first- and second-half 2026 lease averages.",
-   "published": 1798695253,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798695666,
-   "id": "af3501a2770028a4",
-   "score": 0.149,
-   "words": [
-    "rise"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "6f22195984b853f2": {
-   "title": "Corallo Backs Bitcoin Draft’s Standalone Signing Option",
-   "link": "https://thedefiant.io/news/security/corallo-backs-bitcoin-draft-s-standalone-signing-option",
-   "summary": "The Dec. 30 Waystone revision would allow standalone secp256k1 signatures in a proposed new Bitcoin output type, Pay to Merkle Root. Existing output types would stay unchanged.",
-   "published": 1798695253,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798695666,
-   "id": "6f22195984b853f2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "7bc99c795e7d76ef": {
-   "title": "Corallo Backs Bitcoin Draft’s Standalone Signing Option - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSnhPMXlkSVVVR1gwUVE4bmFDTmlkT2l0bmVELUJtRS1oNUs0anVRYTlrSlJRdlJxTVp2LXlkS0h1dHl5QzBQaXV1MDBHMk1MUFlmZWtxS3Y3RWU0UDJoY3JvVkdhVm96ZTgtQ2Y4Wk1IOUNLbk1vakRNUHF6RmNsT082NVlHajUydUtZaGk2X2ZHZk9RdHc?oc=5",
-   "summary": "Corallo Backs Bitcoin Draft’s Standalone Signing Option The Defiant",
-   "published": 1798695523,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798695666,
-   "id": "7bc99c795e7d76ef",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "4e8d9b21f747cfca": {
-   "title": "Ethereum price jumps 6% as Vitalik Buterin unveils new quantum defence plan - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcmxkR0pieHlycU5Hd0FLenppcGpvc1lVZ0N3MTE4ajBLREFROVZRdjhIcXZ3ZEJoZUVKVGFBZGdlZmJydU5YV3M2WURLdTB2YnE5a3VjUGR3Q1dyS1RIakN6ZnFJTGhpM2k5OFhkLVJITE42M2RNamt3OTNHMWtaellGYV9MT0hmWXJYWkhiSDhnMTBxWl9UU0xmQkpaaXZncmtBWXNQU0hoUFBodzhJeUJJN0JWbXdxMllJcQ?oc=5",
-   "summary": "Ethereum price jumps 6% as Vitalik Buterin unveils new quantum defence plan Invezz",
-   "published": 1798695610,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798695666,
-   "id": "4e8d9b21f747cfca",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "771422ba4ae2d671": {
-   "title": "Cardano price on 30 Dec at 1:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyRTJFSjBiRWhuS2lyRGVWZkhiS0FkRUVtQzVoWmVvTU5KdkFMQjBPYWJtQUlFOUx6NmRCaEN5NEFZUGN3cU5TLWxWT2ZaRklpNkNodFpnYURVTHA4dm15S2JNMW9BdEIybmlPLXRic1JuSG9z?oc=5",
-   "summary": "Cardano price on 30 Dec at 1:00 pm ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798695517,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798695666,
-   "id": "771422ba4ae2d671",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 47
-  },
-  "9b6cd86c0742c93c": {
-   "title": "Litecoin price on 30 Dec at 1:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wZTktU2NrQ0hZQkhxS1MxLWpGaDRidkhJRi15VE1UMmNsd09iRURvRDBVMFdQT2haRTBhQ0pZRWh5d1pjbmpZQ0dRTXVMZmlGZVU4RjZydUVXTkFUb2lzMTY4ZVBWYTZhb0V3VTNfbFlKZGJxQnc?oc=5",
-   "summary": "Litecoin price on 30 Dec at 1:00 pm ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798695518,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798695666,
-   "id": "9b6cd86c0742c93c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 47
-  },
-  "fe2dec3e8d9af50f": {
-   "title": "Why is Bitcoin price rallying, December 31? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWZydTJQdGJKVTh0YmVzaE0wU25nSHc1NjBtMFlpRGNsTmlidzRqTzVTQWozNVQzUl9CZFUtbFFFWHU1NUh1d3c3SGltcElDS2hIanJhSDZ0MTM3QTNFbnppeWI1VFRobzRwazd6Qi1ZMGstdGNpb2pkcVJMMEg5MQ?oc=5",
-   "summary": "Why is Bitcoin price rallying, December 31? Crypto News",
-   "published": 1798695600,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798696268,
-   "id": "fe2dec3e8d9af50f",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "aaf00ca79c2f644c": {
-   "title": "Ethereum price jumps 6% as Vitalik Buterin unveils new quantum defence plan - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaEVRNG5GWmlLMGhRZkhvLTNseU14QU82UVgyYnNESnozNm5VQXlrb0s4TnJldFY0a1haUmFnQWVsUHhsdHdQMWdobF9zZEw0SVF5SGpNOHFhOXNCRVRCX2tDVklOQzVHZkhOd0NqZi1rT1ktZU9OaEI3MU5pMHlKVk11d3Jnbm5weE5yemszWXRScWZMLTFzZlY2N2RwQXEwWWcxeHVPaVBWZ0FpR2hJ?oc=5",
-   "summary": "Ethereum price jumps 6% as Vitalik Buterin unveils new quantum defence plan Invezz",
-   "published": 1798695519,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798696268,
-   "id": "aaf00ca79c2f644c",
-   "score": 0.635,
-   "words": [
-    "jumps"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "fd2d6a4b1d408390": {
    "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CbmI4UGxISXZhQVRhaFl1c2FfOEhPeDFPZjc4cTd1SkQzQUJFc3d5dDRLaVo3ZUllUjQ0Nk1YYV9UdHU1cWY0c1A2Y0FoSzdrR1Nyc21IS2s5R0E3VHZIRDFPZ2dFenpnWVU4ckJuV0NQcE9IQXc?oc=5",
@@ -193,27 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 45
-  },
-  "d64ce764c7b4fdf9": {
-   "title": "Dogecoin Price Prediction: 21Shares Plans Exit as DOGE Rebounds - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yaDMxTF9VWTdPbU5XeUpmQVNCS2VyT29YYk10RXFFcnhLT1htMFNiSGhIQ2xRNm5MYWZTcEpyT0pwck44aDBPMmdMQWRPdWN3U0N3WTRxZTJQcGlFYm56UHc4Nkx1SVViY1o0djZ4SU5jUQ?oc=5",
-   "summary": "Dogecoin Price Prediction: 21Shares Plans Exit as DOGE Rebounds CoinGabbar",
-   "published": 1798695480,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798697480,
-   "id": "d64ce764c7b4fdf9",
-   "score": 0.635,
-   "words": [
-    "rebounds"
-   ],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "04d1123e2a0f3c32": {
    "title": "Cardano price Today at 4:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -5238,23 +5061,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "3cb67f06f3137861": {
-   "title": "GraniteShares 2X Long INTC ETF Tokenized bStocks Price (INTWB/USD) Today | Live Price, Market Cap & Chart - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlhmckk5Q3hmY3FfekFVbDQ1aXA2MjRhZWZDWXFrWWgtbm5ObVlpdWg0ODJRSmxKVS02OV9obDQ3eGo2cTRLSk9GZm9scldiNVpWempwTzZLemwzZDJMVWotQjFyLUxXdzlFWEV6OEJNcHd2ODRlZE5FTW1iTHJpdThfYzBMU2lG?oc=5",
-   "summary": "GraniteShares 2X Long INTC ETF Tokenized bStocks Price (INTWB/USD) Today | Live Price, Market Cap & Chart Binance",
-   "published": 1798695451,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "3cb67f06f3137861",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
   },
   "2e2023b416ec33ac": {
    "title": "Ukraine Investigates $7.46M in Crypto Donations Sent to Ex-Minister’s Binance Account - Coin Edition",
@@ -27831,7 +27637,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "58382f362af1e5d8": {
    "title": "Chainlink weekly forecast: Stochastic RSI signals potential for stabilization despite recent volatility - Traders Union",
@@ -28249,7 +28055,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "338b56ff9bf8bd53": {
    "title": "Solana price on 1 Jan at 12:10 am ET Prediction & Odds - Solana - OG Prediction Markets",
@@ -31593,7 +31399,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "aab71e05ad7fb9bc": {
    "title": "Convert 500 CLP (Chilean Peso) to SOL (Solana) - Bybit",
@@ -40759,7 +40565,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "ba0cf81268413a34": {
    "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026 - TheStreet",
@@ -41620,7 +41426,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "35d051f1dbc00a31": {
    "title": "Convert 10 DKK (Danish Krone) to LTC (Litecoin) - Bybit",
@@ -43483,7 +43289,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "b970a9d3f80ecdc8": {
    "title": "21shares Dogecoin ETF (TDOG) Seasonal Returns Chart - Yahoo! Finance Canada",
@@ -43772,7 +43578,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "aac621882688905f": {
    "title": "Yen hits weakest level since July after Fed rate hike, Bloomberg reports - Digg",
@@ -45422,6 +45228,59 @@
    "crypto": true,
    "big": false,
    "cluster_size": 29
+  },
+  "08cc2aa7022ef56b": {
+   "title": "Applovin Corp Tokenized bStocks Price (APPB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43NTRWWl8zTDY2UDMzMGJrbWd0dWliSzR2UEl1TFg4aWplczFuMkN6OHVvMG5SeTRuMUdaTTJUTVRRRll0ZGNaamFtcWd6TUd6VnNObFJZT0NTMUNrV3pMcWsxTlZVWWR4YzZ0UjZFM1FQUQ?oc=5",
+   "summary": "Applovin Corp Tokenized bStocks Price (APPB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798823429,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798868464,
+   "id": "08cc2aa7022ef56b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3f5082a864e6adbb": {
+   "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZTJOVU4zcU1ZVkhad0cwdy1YeC1tMk5lRlFQNEN4cXN6TE9iVlhJZ2swdXVIaGg0OWctUTIzOU1BX2hzWno5WjdWdWVjQllVZGZQR0NSck50cG02VFpWYmdVLXhGWU15WTA5OFphRzQ?oc=5",
+   "summary": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart Binance",
+   "published": 1798805646,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798868464,
+   "id": "3f5082a864e6adbb",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "14753c61f9e45274": {
+   "title": "1 ADA to USDP - Cardano to United States Dividend Program Live Exchange Rate - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPRG5iQ2xDRXFjUEl2RFlWeVpLQ1RRVVhnSC1jazA1dXJmMjA5ZUlRY2x2aVRlTWVXdlIxLWpPRmdfQWtFOHdSclpQRGF3aTRPdVZ5eXJMakVqZFU?oc=5",
+   "summary": "1 ADA to USDP - Cardano to United States Dividend Program Live Exchange Rate Bleap",
+   "published": 1798856594,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798868464,
+   "id": "14753c61f9e45274",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
