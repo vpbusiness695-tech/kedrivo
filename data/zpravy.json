@@ -1,119 +1,5 @@
 {
  "articles": {
-  "90a69f489de41573": {
-   "title": "Alibaba’s Qwen Audio 4 Live Alpha Tops Customer-Service Test",
-   "link": "https://thedefiant.io/frontier/ai/alibaba-s-qwen-audio-4-live-alpha-tops-customer-service-test",
-   "summary": "The alpha completed more simulated tasks than Qwen Audio 3.1 Realtime Flash, but cost more in a separate audio test and ranked lower in blind caller preference.",
-   "published": 1798707481,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798707709,
-   "id": "90a69f489de41573",
-   "score": -0.075,
-   "words": [
-    "lower"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7dce9568c31e5c9b": {
-   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ob3IyZFJESDVHMHdwMGxJRFB0ekN0ZkY5eXRWR3RNb0lMUndZS3A0V21wQ3JOQmxZZEdReUkzMWhzOUR2RWxwckxWQ2ZTQmpOQThVQUxUNEw?oc=5",
-   "summary": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated Cryptonews.net",
-   "published": 1798707251,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798707709,
-   "id": "7dce9568c31e5c9b",
-   "score": -0.782,
-   "words": [
-    "liquidated"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4d9beebbdb6c1f1d": {
-   "title": "Litecoin (LTC) Active Addresses Just Doubled to a 2026 High of 490K - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10Z1R6SXVkd2VlVmduYnk4cmJMUFZUR2V0QVpGWlBENHJwNWJoNmxBcEpsdTlRbnpFSm9VMmFaektVT1RMNFZFODhyRHl6cHY3OUZtbk5rSGxQZw?oc=5",
-   "summary": "Litecoin (LTC) Active Addresses Just Doubled to a 2026 High of 490K Cryptonews.net",
-   "published": 1798707271,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798707709,
-   "id": "4d9beebbdb6c1f1d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bd0c0a69305e630a": {
-   "title": "CLARITY Act and the future of US crypto rules in 2027 - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UMTU2RWZ0NVFaTW1aRlZHZ1VQb1BlSUZFSDQ2ZHFvN25XY3BVZnZMZHBVWUNVTXd0WnhSazl6WEc5S1Q1UnBRNmp0S1lBNFlmTjBNNFhsaWxydzBVRTYyRnZzYw?oc=5",
-   "summary": "CLARITY Act and the future of US crypto rules in 2027 Crypto News",
-   "published": 1798707368,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798707709,
-   "id": "bd0c0a69305e630a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "b765e24c54296edd": {
-   "title": "Smarter Web sold Bitcoin at £34,184, then bought more days later at £38,906 - Stockopedia",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOUJzcDNldHQxel96OHVzb2dvampqaEFiMVp3R20zdzhmT0MxVGNfeUduR1lQTUhUcTJSX2xUVEc2ekxtRndleHF2ZHIwaDBLTk51ZGlLR2V2bF9HTEVSMGZzaDE0RWk4Y2lPcmo5R2tMdlN4bXJZdWI1ZEpnQzEwbkRIMGhqbEhGNWNmcUJsSXVwcWpNUHBzUzhqbEhTRTQ?oc=5",
-   "summary": "Smarter Web sold Bitcoin at £34,184, then bought more days later at £38,906 Stockopedia",
-   "published": 1798707279,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798708272,
-   "id": "b765e24c54296edd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f2cc6f80b6b7a3d2": {
-   "title": "Over 80 Million Galaxy Phones Now Support Stablecoins, Solana Reveals - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YR0hQUDBpeWQ1WEpSMk40ZXo5VFVRczdJMGdQWElsaWs2QXdOMjFzZnZiLUZBN3RBdWtOQkxiQkZtWXR4cExlSU1MUTlUcEszVUNPYkVjRjFUX2hw?oc=5",
-   "summary": "Over 80 Million Galaxy Phones Now Support Stablecoins, Solana Reveals Cryptonews.net",
-   "published": 1798707066,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798708272,
-   "id": "f2cc6f80b6b7a3d2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7700e217d91b57f1": {
    "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations - CoinDesk",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcW43UTAyNjdNbm9Xc1p4WW9meExTSlNLTDl5WG9venk0RXBrTWFPaUF1RU1wblo3YnFNcnAzdldxU0RvU2ZZaDlMdFlaZGxIZ2VoZFluZ2Qxd01kMUtNLXhnU2pPb3VWOFo4ZEVmd1c5TzNvTjUzd0V5REhWbFNEaE5wY0pibmJaNXRGVTVQTXVibXdXU3RQZzk0NW9HWW1kVlJsMGk2bTQtWTlCUldjeEdyZEFJQVBaMFFLQ01FTDhZSllIOXRQQnNNb3RiUWNpZHg2Yks5QkRIdU0wVUxvcWRscTU0TnhzeVlfQ216UQ?oc=5",
@@ -170,25 +56,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "1cdd542ba9696a89": {
-   "title": "Is XRP Ledger Ahead of Other Blockchains in the Quantum Security Race? - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODhNNEQzN3BILWxmYlNSUUNfdUZMZGRPTGRTVFJya2plcXBnd3RVdFV1SnUyMHVwYnRsTm9oa0o3WGZLVC03RDNsM0VtT0toa3RxLWRvOV9hNXRyeERrSkNDNjluSVN4djBRRWdEV2FLS19zU0h1bTlQcm92WjBWSjF1eUlkRTZtOV9FdVlOMUZXRUZLWUltdWxn?oc=5",
-   "summary": "Is XRP Ledger Ahead of Other Blockchains in the Quantum Security Race? Coin Edition",
-   "published": 1798707309,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798708272,
-   "id": "1cdd542ba9696a89",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "187dd27f5622480a": {
    "title": "Ukraine investigates ex-official over $7.5M in war donations reportedly sent to his Binance account - Crypto Briefing",
@@ -286,28 +153,6 @@
    "big": true,
    "cluster_size": 2
   },
-  "f37420f14c85c46d": {
-   "title": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSVMtVV9PU0Y5MUtfaWRIdkVJNjRSV0s3eHFZR2R3WldrdnpYYVNxVzdyZDQtQzA3THlURnNfYnF5SmUxaFdaQkFLQ0pLMUQ5Y3dCa3hmM0xSR2JTV2dMR2VZZzdzTTJCczhkdEVqVk1JbW1xYzB2YmN1SXlDcmFLcW1BXzA1dl9zVmEtYWhuTDMyS2IyaC03ZjY1THhxVGQ2eWdPbDVveXlVdkt4anJSVFZmLW4ybUFudzlJWG9TcnpCUFN4LWNnek1ZQmVQYzk5MHZDdkQtT3lwM2ZvMVhMa1B3eW5tQWgwMkE5NXNBb1FUWk12bXdZ?oc=5",
-   "summary": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years Stocktwits",
-   "published": 1798707092,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798708872,
-   "id": "f37420f14c85c46d",
-   "score": 0.482,
-   "words": [
-    "rally",
-    "warns"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "d127f752251bb606": {
    "title": "1 P27 to XRP - P27 to Ripple Live Exchange Rate - Bleap",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83cDdHWExsMVdFTklWVE15MEIzYS1qc2pTZ1pFOE9EaS05Z3lqZ1JHbWhRZVRyX2RYVXYxLUNQMTk0STJuWGpiNGNHQTVFYVFBa0k0SXh6eV9vS1FjLW5Z?oc=5",
@@ -345,23 +190,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "c8a8ac121ff5bfe6": {
-   "title": "Brokers forecast Nvidia stock will rocket 60% in 2027. Are they mad? - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3RnNVlBUDJndnFZQWdvSjNhWDB1cnhuMkZzc3hmWjlYVGxjRzM3VFF0UEJ1RUxwTlpiVFpwMkhZRkJNelM0YmozYUpmOFdqX1RVTFVvUmlHWWM1bVpKcloycW5rYjdtOFdLVzNJMF9uZDBfNGdaRHlhZ1ROT1pMS2pNeXhzcVl5bUx4Z0tB?oc=5",
-   "summary": "Brokers forecast Nvidia stock will rocket 60% in 2027. Are they mad? Yahoo Finance UK",
-   "published": 1798707240,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798708872,
-   "id": "c8a8ac121ff5bfe6",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "dc6b75e9ee930a17": {
    "title": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years - TradingView",
@@ -503,25 +331,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "f6a1770474f938c8": {
-   "title": "Base Leads Ethereum L2 Networks in Transaction Volume - ForkLog",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMlV2Zk9xOHhGcU9xMHEyajZ5eFNReXVPOUhkOGNDdGJvc0FySXNyMFFIOFhlbjUxWUcwRi1HVUc2amVxTy1heGFVQkVuY20zUkJjVVJuMHJxdk1WclV2dXM3VVR0RkxrcXpFR1RlcFp2bWVWWXNxN2dDQmREVzBkWm1iWQ?oc=5",
-   "summary": "Base Leads Ethereum L2 Networks in Transaction Volume ForkLog",
-   "published": 1798707412,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798710073,
-   "id": "f6a1770474f938c8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "9a1dfe25a6f342e8": {
    "title": "XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com",
@@ -1382,25 +1191,6 @@
    "big": false,
    "cluster_size": 51
   },
-  "77e030310ada6fc9": {
-   "title": "What will Opensea FDV be at 1 day after launch? - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51Y1lkbklob0JpX2xla1N3MHFlNlluYURIYjU3dk9XbjZ1OTNkNVB3LTNzYnZ1UGFURnhPRUJabURPaUg5NDhXTUpSOE1kRldKQ1ozeHZSRXYwR3BsYmptSHcwMlk4UlFKU2xGYVROMUs?oc=5",
-   "summary": "What will Opensea FDV be at 1 day after launch? Coinbase",
-   "published": 1798707376,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798713665,
-   "id": "77e030310ada6fc9",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "84a96b5e4b092585": {
    "title": "Avalanche (AVAX) Perpetual Futures Volume Plunges 54.60% - Kriptofoni",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlFHVjhwckRtVzVVQ1NNR1FsNmhRdTlFblFqQk10ZFFaaFluMjNMa1hTdlg5dnllQS1wUllUMExhNUpfbWJZTVRfMzhkajdWZ0tLSlZHM1ZmazZJOGNVR2tXRXpwa0ZEQ1oxaHdPb1JENmJwWFBtejlnWGlLbjZMU2c5TjM?oc=5",
@@ -1417,23 +1207,6 @@
    "coins": [
     "AVAX"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "756fce5c7cb519a9": {
-   "title": "REALITY CHECK | India Says it is Too Early to Legitimize Crypto - But It Now Collects Twice as Much Tax From It - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5idnF4dmZDeWhPdDBBYVA2OFNkSkdKcGpuS01ZOFpndXYzY1ZzV1c3YVhscXlQRkxLM2tMTXdkaDBVMW10U2cwOEpGbk5BUjB0TFN1RjVid3kybXdRdW1tQXJ2alRjdlcydHZ4YkQ1NA?oc=5",
-   "summary": "REALITY CHECK | India Says it is Too Early to Legitimize Crypto - But It Now Collects Twice as Much Tax From It BitKE",
-   "published": 1798707600,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798713665,
-   "id": "756fce5c7cb519a9",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -7533,25 +7306,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "44f8824e431a8e65": {
-   "title": "Who Owned XRP First? Where the Original 100 Billion Went - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Ic2lUME42b1pQUVhNUkJyR25NdUh1NWhyMXFzRkg0Q0toTXBET2ZmUjN4UVpLNGVzbnRz?oc=5",
-   "summary": "Who Owned XRP First? Where the Original 100 Billion Went Howl.Link",
-   "published": 1798707354,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798731668,
-   "id": "44f8824e431a8e65",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -14382,25 +14136,6 @@
    "big": false,
    "cluster_size": 53
   },
-  "c84d819b21146978": {
-   "title": "Acurast Price Prediction: Can ACU Sustain Its Breakout? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00ZzB1cEdSYVZwMjFPREJlcU5rRFlTRzhBdU5OclJld0Y3azV0d0lsVF9WUkZ5ZmRYcENmXzJHcUx2SEtDN0ppZloyaEl5YXJBOTZIYjZwdFdRdTNKNUxVSmZUSDhsWm5wcWc?oc=5",
-   "summary": "Acurast Price Prediction: Can ACU Sustain Its Breakout? CoinGabbar",
-   "published": 1798707120,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798755065,
-   "id": "c84d819b21146978",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "a193dc2383261ae1": {
    "title": "Binance-Peg Cardano (ADA) - $0.1292 - Bleap",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96RUlTVWJYMmNOVXRnS0JKSHd5d0ZZd01hUFhEV0ZLbzVGOGVRczhCNnBUMnJaWUItYkdNYUlVdnhMLUwxbVdJeS1oelQzYlRjWWhtY19PWlJQRjlzUWpxVzN0eXBrcHpfcHdkQ0dCZ2JJdw?oc=5",
@@ -16051,27 +15786,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
-  },
-  "40ca509193869ef7": {
-   "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Pb0JBUXVzdDkwdXVvMEZoUUZPdVE3aG55RGlTbVpjQzg5eHVPTFRfSzFwQ0NwZkxVWWVzbGV5WjRvYlY0YmQyY0t5a0l1ZHEwWUdITlJCaVVJQQ?oc=5",
-   "summary": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes Cryptonews.net",
-   "published": 1798707230,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798763486,
-   "id": "40ca509193869ef7",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ca84c9bcf5369bb5": {
    "title": "Litecoin price on 31 Dec at 9:15 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
@@ -18001,23 +17715,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "36f872c21c5f7d3d": {
-   "title": "Upbit Plans Three New Listings on the Final Day of 2026: USDGO, POPCAT and TURBO - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2OURFdkRSUVZNaWp6eWFSX0I1d0hWam51Zzc5dWNlRmVZV29tT2U5UjZMTlBGWHFFOVh2d0d4TW42N1BwcUltR284U3dLcU5HZjYySkU4bw?oc=5",
-   "summary": "Upbit Plans Three New Listings on the Final Day of 2026: USDGO, POPCAT and TURBO Cryptonews.net",
-   "published": 1798707230,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798779061,
-   "id": "36f872c21c5f7d3d",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -22497,7 +22194,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 1
   },
   "4c62c7c4b88175eb": {
    "title": "Anthony Scaramucci Sees Bitcoin Above $80,000 in 2027, Expects BTC Quantum Upgrade by June: ‘I’m Buying More’ - TradingView",
@@ -22892,7 +22589,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4cecfe2b269e67a7": {
    "title": "Seoul Police Probe Bithumb’s Crypto Lending, Reports Say",
@@ -24520,7 +24217,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "be3a1b24549e773a": {
    "title": "South Korea Shifts Crypto Security Certification Reviews to Financial Institute - TOKENPOST",
@@ -42997,7 +42694,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0fe9d31881f19ee3": {
    "title": "Bitcoin Creator Satoshi Nakamoto Could Be Unmasked By AI In 2027 - Coinpedia",
@@ -44696,6 +44393,142 @@
    "coins": [
     "XRP"
    ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cbaa246a2219951c": {
+   "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
+   "published": 1798879860,
+   "source": "Cointelegraph",
+   "kind": "krypto",
+   "first_seen": 1798880490,
+   "id": "cbaa246a2219951c",
+   "score": -0.989,
+   "words": [
+    "fall",
+    "hack",
+    "higher",
+    "loss",
+    "losses"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": true,
+   "cluster_size": 1
+  },
+  "119495bf71cb9f5c": {
+   "title": "Bitcoin Slides After US Strikes on Iran, Putting $47,000 Level at Risk - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ycFNpbkU3d1d1dTZPN0RkQ1h1OFB1NmdVRURicmlDeDk2MHdKUjJlV2FaLUpRcFNnaFdNNl9WSEJqbWNfTVo4cHN6b3A0UU1mWGptVA?oc=5",
+   "summary": "Bitcoin Slides After US Strikes on Iran, Putting $47,000 Level at Risk bloomingbit",
+   "published": 1798847093,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798880490,
+   "id": "119495bf71cb9f5c",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8f23f1a4bc542e88": {
+   "title": "US Strikes Iran Again, Sending Oil Higher and Bitcoin Below $47K - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcXFwcmNYVTk0TFNYaW0yOGx0WllVQmdHYjAzOVZsMktYeTlSX25qajl5eXpMQ0NDMi04cHE5eFFWY3g3SGMydzN3S2h2Y3NNZkNqZXFIOVNYYnFsN2toMVgyVDVzUjdweU9Tb0w2T3hZSXM5QXZNOXl4MVpvMjZyQk0tVFp0RlVRVTZDU1oyTzA2R0Rw0gGaAUFVX3lxTFBOSmhhcHhiYTNpVWJzdzBiWnB1b05tNGVpZ19VLWx5cmxNekhzZ05oY1hEbDBROUY4ZEVuSm16MkxBeGNEdUVQSUtmcUItUXZFMUZERHplLWRGdFBoUHB4Y3B4Wk8xSjdKWlFoY0RtV1B6QXpLOGVGWG5Da2dTVmZWWHVyQzFrd05CM1lUSnNLNUNQTjNhZ1ZtSEE?oc=5",
+   "summary": "US Strikes Iran Again, Sending Oil Higher and Bitcoin Below $47K Coinpedia",
+   "published": 1798870418,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798880490,
+   "id": "8f23f1a4bc542e88",
+   "score": 0.221,
+   "words": [
+    "higher"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ba206a19fcf68d6": {
+   "title": "Alby Security Incident Disrupts Hosted Hub Operations - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94ZS1uNEhXZDNsRjdTRk9vYkE4aGpLMDJaOHY3UGNDUGhYZEVENVFyQkRVRE5ya1hJZjZHcDJNNTVDTGFGUDhOdVk1WURVaEZwMllUdkhxM1RSbGUwanhxbXRiTTQzempIQ0FMZmp2SWFPVC00Y0JackZWam4?oc=5",
+   "summary": "Alby Security Incident Disrupts Hosted Hub Operations CoinGabbar",
+   "published": 1798878900,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798880490,
+   "id": "0ba206a19fcf68d6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bcf8d02edbce351a": {
+   "title": "Cardano vs Ethereum | Blockworks Intel - Blockworks",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PQzM4X21yME52bDA4RHE4Nl9tYW80R3JsQUwtdVo1LW41V2hRanRBbm0wejR4emxqaGtzamVHblJSWUZoY2xTdkMzRFhVZWdOTjFxUGZXemZLTmhHTjMtUkx1SFM?oc=5",
+   "summary": "Cardano vs Ethereum | Blockworks Intel Blockworks",
+   "published": 1798856493,
+   "source": "Google News: cardano",
+   "kind": "krypto",
+   "first_seen": 1798880490,
+   "id": "bcf8d02edbce351a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH",
+    "ADA"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "5088c81568d6a9cd": {
+   "title": "South Korean Police Investigate Bithumb Crypto Lending Service - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UVDNJeVlWZ25FZTVQN1RVUXVhekFWR1pJc3BEVXd2cXM0UnYxVGI3RThkQVRHYXZqaVg2aE9kQjVDVWU3S3NpTzR5VnhZWXVMSDNjTG1OWVhqNXM?oc=5",
+   "summary": "South Korean Police Investigate Bithumb Crypto Lending Service TOKENPOST",
+   "published": 1798797620,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798880490,
+   "id": "5088c81568d6a9cd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8d0eca4ce75f3766": {
+   "title": "South Korea Blocks Naver's $11.3B Takeover of Upbit Operator - Altcoin Buzz",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xZ2ZpWUdfZkVpUTEyLVpIb3RIYXpJSUNMTHZHeHRwdEFDdnh1d0pubnJXd19NOWlXZTFfRUkzbEp6RWNnU1JpRUtkSndPVkhWNXhvOHFaOGpnZnk0ekdFTXc4bkZJTlpGaUdzVFRzbDFJMlRGVWdDUVg2bWRwUQ?oc=5",
+   "summary": "South Korea Blocks Naver's $11.3B Takeover of Upbit Operator Altcoin Buzz",
+   "published": 1798880054,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798880490,
+   "id": "8d0eca4ce75f3766",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
