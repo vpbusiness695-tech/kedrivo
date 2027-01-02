@@ -1,24 +1,5 @@
 {
  "articles": {
-  "bd238d44af131139": {
-   "title": "Litecoin price Today at 2:45 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJZTFOV3A2WkhqR1VEQkF6ZUxMOGdDUnB5RXdVSS0zYWV0cWh3SXh1VFRqd3dtZFpwN29YNzR2SVFNWmVvb1ZvNVgtUFJSZ3NQVmVwMWg4THd6VGJNUXFIRXF4RFFEbmViV0Ixb0ZXaHdvTXZWaEE?oc=5",
-   "summary": "Litecoin price Today at 2:45 am ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798702491,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798702873,
-   "id": "bd238d44af131139",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 50
-  },
   "668baf567c9ffdb2": {
    "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
    "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
@@ -56,46 +37,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "a73433050a75774c": {
-   "title": "Ethereum Classic to Launch New Website and Devnet Page on January 1 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSmRzWW05ckVNWVZNZXBXZ0IwSGFBYURFbEhrQzFvMnlqTnJLczRBc3c1M1hxN1YxVmV0V243VktUM2FSelFNNUFnZGpwcEVUeTVTY2NMSHRad2xjemF2MERqNE5KYzhibnFGcFY5dGduN0ZBMzZzNmw5NkJlSDVEYmwzNU9LWEpUNXNxSlVBMjBrZUJ1bnhDRnhuQXZVZEdRdTJmaHB3VVJScm0tcVRIMFI5c19sZlZCWkVPWmNJWE1qZ1E?oc=5",
-   "summary": "Ethereum Classic to Launch New Website and Devnet Page on January 1 TradingView",
-   "published": 1798702380,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798704103,
-   "id": "a73433050a75774c",
-   "score": 0.358,
-   "words": [
-    "launch"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "401ec41e29a00703": {
-   "title": "BNB to Hold AMA on Binance Square and X on January 5 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObU8weHhmYlowSUNueHdtU1V3a0NrM2cyY3h0RUk2U3UzV09TOVpjR2thbHlneFBqU3E1Q0lsSC1wSE00RlM0dDJrT3k0TXlxSkg5WXhRSkQzYUpRejF1SjNWV1Bsb3pfNnB0RFJxODUxLUEwRElOYzRJSWZuOWhTRE15UzJiMWI1angzRGRwMUZiSG1SeEo1VElQM19IYWtMZjNlYkItOGZPN3FPdmdV?oc=5",
-   "summary": "BNB to Hold AMA on Binance Square and X on January 5 TradingView",
-   "published": 1798702440,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798704103,
-   "id": "401ec41e29a00703",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "71b587444aac2743": {
    "title": "Naira Strengthens to N1,387/$1 at Official Market, N1,480/$1 at Black - Business Post Nigeria",
@@ -173,25 +114,6 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 1
-  },
-  "435d33255b7e44d4": {
-   "title": "Litecoin (LTC) Price Prediction: Price reclaims $41.54 as buyers test resistance, but volume and momentum still need confirmation - blockchain.news",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWDBYSEc3SFBQY3RzM0VMYzVCMHRkZEthTXpJN2lUQWlWLUdjenVTeDluUkZNRkdVVGt2TDhJZkNrRXd2R2lxcUlWVnhKR2pXdnUtZUx5UjIxd2w0ZVlXamxGcGJUZVRQcEREWE1PdkwwV0hqUlpoemlKMjRjdkJqek5zOF85VU5iWVltR2hwNk1Db1pDZDRCd2N2VWszcnFuT2xPT3RmNA?oc=5",
-   "summary": "Litecoin (LTC) Price Prediction: Price reclaims $41.54 as buyers test resistance, but volume and momentum still need confirmation blockchain.news",
-   "published": 1798702320,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798704677,
-   "id": "435d33255b7e44d4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
    "cluster_size": 1
   },
   "81c946d451a322e6": {
@@ -21656,7 +21578,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "a550a4852073048e": {
    "title": "Lido releases post-quantum Ethereum validator key tool - grafa.com",
@@ -21749,7 +21671,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "52613903fca4b58d": {
    "title": "Understanding Cryptocurrency, Bitcoin & Digital Assets — Apr 20, 2027 - Community Impact",
@@ -23313,7 +23235,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "b06fa3bef3f373f6": {
    "title": "Solana price Today at 4:00 am ET Prediction & Odds - Solana - OG Prediction Markets",
@@ -24751,7 +24673,7 @@
    "macro": false,
    "crypto": true,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "60434f6dc5112ee9": {
    "title": "Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
@@ -25563,7 +25485,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 6
   },
   "a9fc91aba0a3029f": {
    "title": "U.S. spot Solana ETFs saw $3.8 million in net o... - Pluang",
@@ -26230,7 +26152,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "754d7331bfdda0d5": {
    "title": "Dogecoin price: 21Shares schedules TDOG closure and liquidation - AD HOC NEWS",
@@ -26590,7 +26512,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "f3882e9d20dd03dc": {
    "title": "Apps To Trade Crypto - Free Download For Android - App Store - lorena.sp.gov.br",
@@ -29532,7 +29454,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "aab71e05ad7fb9bc": {
    "title": "Convert 500 CLP (Chilean Peso) to SOL (Solana) - Bybit",
@@ -36244,7 +36166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "da49cb91e8cca2df": {
    "title": "Mermaid Treasure Hunt Token (mthttoken.com) Price (MTHT/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -37517,7 +37439,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "2c47fc092ce44fd0": {
    "title": "Bitcoin fell 2.04% to $48,316.28 as renewed inf... - Pluang",
@@ -39559,7 +39481,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "35d051f1dbc00a31": {
    "title": "Convert 10 DKK (Danish Krone) to LTC (Litecoin) - Bybit",
@@ -41422,7 +41344,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "b970a9d3f80ecdc8": {
    "title": "21shares Dogecoin ETF (TDOG) Seasonal Returns Chart - Yahoo! Finance Canada",
@@ -41711,7 +41633,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 5
+   "cluster_size": 6
   },
   "aac621882688905f": {
    "title": "Yen hits weakest level since July after Fed rate hike, Bloomberg reports - Digg",
@@ -44998,6 +44920,137 @@
    "kind": "regulace",
    "first_seen": 1798875081,
    "id": "ce7b77dc0950deae",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "713bba3291dade3d": {
+   "title": "Coinbase’s Bitcoin Premium Index logs record 100-day negative streak - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfMmZ0TFFtWkQyYnFndVlsdmN0QUJIN2lRTVVqaEs0U0JaNDV1MVlTa0dKQ0gtaUwta2FqalRqS19lbXU3MXNZVFZkMXpTcHlqdFdmOUVZX0c?oc=5",
+   "summary": "Coinbase’s Bitcoin Premium Index logs record 100-day negative streak Cryptonews.net",
+   "published": 1798875571,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798875669,
+   "id": "713bba3291dade3d",
+   "score": 0.422,
+   "words": [
+    "record"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "d0409ad4dd568d8a": {
+   "title": "Bitcoin ends 2026 far below banks’ $150,000 forecasts - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1WnktQ1h0U2NyVjY4ZU5uVnFXMDhIalFaMFo2M01Ja3l2M1BYbTF1cmFYdlFmRDE0VjJiQkRsNlJQaWJjVE5VZGM3Y05YeGc0UTlXa181Y3A?oc=5",
+   "summary": "Bitcoin ends 2026 far below banks’ $150,000 forecasts Cryptonews.net",
+   "published": 1798875531,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798875669,
+   "id": "d0409ad4dd568d8a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "10b30ca98e18b07f": {
+   "title": "Bitcoin opens 2027 below $50,000 amid persistent macro uncertainty - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OLWJmNDhLWVJlTFJBekNjWWNZRzNTOUJ5V1JhdG5LRHd4T2c2emFoWVZkN29ZbXVSNFM5ZXdrVjcxcW95OXJzSXljUTdoT20tUWpuSFFCbG4?oc=5",
+   "summary": "Bitcoin opens 2027 below $50,000 amid persistent macro uncertainty Cryptonews.net",
+   "published": 1798875553,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798875669,
+   "id": "10b30ca98e18b07f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5550505cc36bb5b0": {
+   "title": "Bitcoin hashrate jumps 14% in one week - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44M29kbGFUNVhXSk5PQndxbmNCNnU3V2c2REZrSmREcnlmbVp1Yk5BWExGQ0ljR2x1LWRFd2Z0TXV1X1NJdG4zWWZpdmFfdFl1T1pRRUNfNA?oc=5",
+   "summary": "Bitcoin hashrate jumps 14% in one week Cryptonews.net",
+   "published": 1798875531,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798875669,
+   "id": "5550505cc36bb5b0",
+   "score": 0.635,
+   "words": [
+    "jumps"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "ff9bef71c25a9ada": {
+   "title": "Polymarket deposit disruptions expose reliance on third-party funding rails - Cryptopolitan",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT3FoQ3o5ZlphZW1oRzA2YU9wM1FVMWFiZGZfUlhudmRsQjNSMlpHWDZ5M1p0TmpWbUtvQXVma1J4LUFhdVRuODNzaG9tNmFKXzlGeFY0Rm9BQWMxdm1tZWRlOUlZTVpIcFViUDRxQXRQY3lROFNDUXFXbUNJUHhYSw?oc=5",
+   "summary": "Polymarket deposit disruptions expose reliance on third-party funding rails Cryptopolitan",
+   "published": 1798841619,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798875669,
+   "id": "ff9bef71c25a9ada",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2b7f108c654fd2c4": {
+   "title": "Joey Diaz Says the Legal Drug Store Is the Real Loophole: On Withdrawal, Kratom and Who Profits From Regulation - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LYWRTTDBWckt1cEFkVC1SOXVXdUZ6U1B0azRKSk5ZS1NUOEVWVE1LNUVRVENKYnJWLUZ1WXRZZFhJeWtVeUlfbk4xNjlpUW85VGU4NWkwbW9BUW8?oc=5",
+   "summary": "Joey Diaz Says the Legal Drug Store Is the Real Loophole: On Withdrawal, Kratom and Who Profits From Regulation BigGo Finance",
+   "published": 1798834080,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798875669,
+   "id": "2b7f108c654fd2c4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "26a3e1eedf1cf00f": {
+   "title": "Malaysia Begins Crypto Tax Reporting Rules for Service Providers - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tTzBNVXZ1bVRxVmduOEZRZl9GS2pHTUNSTGc1WTN3WjB5WUdIWXc4MzBablZmbE1iUFNKcjJsYnZrRWJ1N0N1aEhsRlRTNFNCc0YxcjVoNkVCRlU?oc=5",
+   "summary": "Malaysia Begins Crypto Tax Reporting Rules for Service Providers TOKENPOST",
+   "published": 1798874596,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798875669,
+   "id": "26a3e1eedf1cf00f",
    "score": 0.0,
    "words": [],
    "coins": [],
