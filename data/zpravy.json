@@ -1,66 +1,5 @@
 {
  "articles": {
-  "107f176c7d34cba9": {
-   "title": "DeepSeek AI Predicts Bitcoin at $61,000 by End of 2027 - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcHZWNnZJZURGY2l1aDJMT0lBdl9vWW5kNXNkZnFYOTNfMWdRanNSODVKaGc0a2pSVTV3VEZBYzFkaHY0U1JlOGdZalRkS3FuSmI0WWprWWxyQWhnV0VaX3JTOUNpUmVBYjB3Mjdab243eDdIdGMwM21FVnZFTW1EQXhn?oc=5",
-   "summary": "DeepSeek AI Predicts Bitcoin at $61,000 by End of 2027 Cryptonews",
-   "published": 1798713184,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798713665,
-   "id": "107f176c7d34cba9",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "58b16610669ab120": {
-   "title": "Chainlink’s reserve grew to 7.51 million LINK b... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRlludXNXWGJWdExUZEhiV1RaUkY2Q0xtOFA5YmljMktDcFh5bDg1N1JvUGYza3NqQTdfdUg3Sm15cVZCeEZpNzd4S0pPdFBMVThIcUxIWFY1N3ZiLUxXbF9lOXdSem4xbXcyc0hVSndneXNpd2N2QWZXcG9Zb09DM0J3?oc=5",
-   "summary": "Chainlink’s reserve grew to 7.51 million LINK b... Pluang",
-   "published": 1798713115,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798713665,
-   "id": "58b16610669ab120",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [
-    "LINK"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "4ca11dec7b670956": {
-   "title": "Ethereum researcher warns $500M in privacy pools could be at risk from cryptographic attacks - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zcUxhWUpYN1pKejdJVlM2VXdsN3ZRUWVyZVFzbWRjTE5MX0liNW8yUHBQbGhTc3NBeHhhUFI3R2pBbXVyMk1LRTR0VW03WnRxTzBHTUw5OTZXcUk1NWpaYnRWZjV0NEtRRXZaZVNvTzRtd3pWMmc?oc=5",
-   "summary": "Ethereum researcher warns $500M in privacy pools could be at risk from cryptographic attacks Crypto News",
-   "published": 1798713356,
-   "source": "Google News: chainlink",
-   "kind": "krypto",
-   "first_seen": 1798713665,
-   "id": "4ca11dec7b670956",
-   "score": -0.482,
-   "words": [
-    "warns"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "1e5bd97e5f1b02b2": {
    "title": "Bitcoin Active Addresses Fall 11% as Transactions Rise",
    "link": "https://thedefiant.io/news/blockchains/bitcoin-active-addresses-fall-11-as-transactions-rise",
@@ -145,25 +84,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": true,
-   "cluster_size": 1
-  },
-  "20dbb8e44e7a406d": {
-   "title": "Fed Minutes Leave Door Open to a 'Big Step' Rate Hike; January Hike Odds at 85% - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oUXp2V1RHcmFBT2VwMFVYVjRZQTVqaEJFVXJhTUZnOUoxdUU2dDBMTzBmVTg3eExZWF9CUVpJNG1jaXhOSElDSzJkeVlvazNVcU1qTWxRY25YS2VvNHlwZWRmb2F6RmU3MW9uMENsSlFEZU1QTlE?oc=5",
-   "summary": "Fed Minutes Leave Door Open to a 'Big Step' Rate Hike; January Hike Odds at 85% BigGo Finance",
-   "published": 1798713300,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798714268,
-   "id": "20dbb8e44e7a406d",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": true,
    "cluster_size": 1
   },
@@ -2110,25 +2030,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "f8a1a7e11c7fc94b": {
-   "title": "XRP (XRP) Price Prediction 2026, 2027 – 2030 - Cryptonews",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96eXo5MWtiM3UtdW5nREtMaHJ4OGZvT2l2WkZOTHpidHpUZlpKRDVONlgzUDBtSnhqZDlnZUwxdUZ3ZGRXZEg3NFlpcjRVXzMwOFdqZ20zWGdwYjFVVzR5ZEtnQU9NWVNlYkg1c0xHNA?oc=5",
-   "summary": "XRP (XRP) Price Prediction 2026, 2027 – 2030 Cryptonews",
-   "published": 1798713507,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798720877,
-   "id": "f8a1a7e11c7fc94b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "f743ea1c0d3a8b3c": {
    "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
    "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2706,25 +2607,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "82d7a4a7815463d5": {
-   "title": "ENJ Price Prediction: Can Enjin Hold Its December Breakout? - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkYUdPTzhoZ1dGTmpZN281Si01amJ6a1dINGNIZFRuOV9Oc1c2S2pSZWFlZ29hYzRvN0tMbFFUa0J3eURhSEtTcGZUZ0RnSGVlZ1NBc0ZDS01xek9GbTg5X2NvOHUtalU?oc=5",
-   "summary": "ENJ Price Prediction: Can Enjin Hold Its December Breakout? CoinGabbar",
-   "published": 1798713120,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798723263,
-   "id": "82d7a4a7815463d5",
-   "score": 0.716,
-   "words": [
-    "breakout"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -15414,25 +15296,6 @@
    "score": 0.0,
    "words": [],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7d6b41c460d9764a": {
-   "title": "A Solana deposit bug let an attacker steal an e... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2F2azhUT2h0VHZya0JVLXNvc3pGeVN0c1dBekdUZ2d6bmlRLVktV2U3SG5FV0tHQTZRekF3b2pMbUFpSk5HV0dUamMzZHVJYzI2NXdjNlk3dHhIMEppaFJrY01EdzJhcVFVWElEYkJLUEVYcWkwaW5xMEtBZGZxeTYxWXFzR0haTTVB?oc=5",
-   "summary": "A Solana deposit bug let an attacker steal an e... Pluang",
-   "published": 1798713116,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798774286,
-   "id": "7d6b41c460d9764a",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -40382,7 +40245,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "38599ad23cdb16db": {
    "title": "Bitcoin gives up earlier gains, on track for worst year since 2022 with 43% loss",
@@ -43519,7 +43382,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "fc4eca1a837621c2": {
    "title": "Best High-Yield Savings Accounts of January 2027: Up to 5% - NerdWallet",
@@ -43781,7 +43644,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "1612f0f03562716c": {
    "title": "How much of your 401(k) is riding on Nvidia? - USA Today",
@@ -43853,7 +43716,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "52286e3527b4f24a": {
    "title": "December Crypto Hacker Losses Fall to $206.1 Million, Coinbase Christmas Attack Largest Single Case - BigGo Finance",
@@ -44007,6 +43870,177 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
+  },
+  "03d7ef1832c4485f": {
+   "title": "Sharon AI’s Sydney GPU Cluster Goes Live for ESDS",
+   "link": "https://thedefiant.io/frontier/infrastructure/sharon-ai-s-sydney-gpu-cluster-goes-live-for-esds",
+   "summary": "The cluster has 8,064 Nvidia B300 GPUs designated for production and 144 spares. ESDS says customers had already contracted for all of its capacity.",
+   "published": 1798886298,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798886463,
+   "id": "03d7ef1832c4485f",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dc9de7eaa7ed94a4": {
+   "title": "Amid New Pressures, Bitcoin Loses Its Mojo | The Wall Street Journal - newspaper - Magzter",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWXB2bEpTZHNPVWtFc0ZrYmVvdnR6WjBVU0JXaHFQbGVmdWxnQVRFTHhmbGdzaWNjNGtkaUtvNzhwMDExek1HdkRSdjg4b2tWZVVZb01KVFN1Tm1ZSFg4LVlOTEZISkhvTThOYlZsbFBnNGQ0MWcwSVd1WndfUVBmNjB5d3IyanJEaFFSWWpmZFotZ2hhbkp6QnB6RTZueVM3aWttMUx1YkJzQlE?oc=5",
+   "summary": "Amid New Pressures, Bitcoin Loses Its Mojo | The Wall Street Journal - newspaper Magzter",
+   "published": 1798885913,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798886463,
+   "id": "dc9de7eaa7ed94a4",
+   "score": -0.537,
+   "words": [
+    "loses"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "34582808b635af75": {
+   "title": "Whale Alert Confirms 200 Million XRP Secured in Escrow - Cryptonews.net",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtMlp3X1Q1NlhGYWM1anRYMW5iSVBXNXJLUjhVQzY1dHRBYUdjN0czcDd0OFQtMWJfZm1UXzVwY1l3SDI2V1dVdnJkZnZfMlVDNXhIRFVDUjZCUQ?oc=5",
+   "summary": "Whale Alert Confirms 200 Million XRP Secured in Escrow Cryptonews.net",
+   "published": 1798885731,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798886463,
+   "id": "34582808b635af75",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6524ba9789e8e8ca": {
+   "title": "XRP Price Mirrors Pre-2024 Rally Setup as Analyst Eyes $6 in 2027 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTzdKRlNuNnZRNUsxSXZzZkp4MWJDRDFQYkpLRGlYaDl4Ri1sVXZiTkxpek5GQXFaY1VLaU8xRnlDblBNYndJMTBDSW9id2xqd3V2cmVrNnMwbzFOS3Q0cV85UWtTOEZKLUJVOWFBOUpBRVptNFlSQ2tETlRvc09fenlQY3RGX3FBcHJWLWJ3MTdfN0kxcFlHbVBkSjhWWjczZ2lvUdIBqgFBVV95cUxNZE56ajJaSTRBMDk3S1A3ZkdrWmFPSG9sNHh6SXpLOW1ERnMzck5VOVNxd0dnRGZQdlp6Sld2cTBEcEJKSVNsU01FUllkZ21ZS3kxTTlmel9WalBoTEYtRW45amd2WkdBUnFyakZXcFRrRzlpMjYwSzIxZlZFRTBHYjZ5WHZJYzlPN1hUYjJ4Vy1wSXRfWGVKNjl4alRkNnUyc296MkF3aWJsdw?oc=5",
+   "summary": "XRP Price Mirrors Pre-2024 Rally Setup as Analyst Eyes $6 in 2027 Coinpedia",
+   "published": 1798874683,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798886463,
+   "id": "6524ba9789e8e8ca",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "de6939fe57929fff": {
+   "title": "Ripple re-escrowed 700 million of 1 billion XRP... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY1UtUnVXUTc5QndZdlk0clU5ZDJzRjdZN1NXckcxMXdITXQ4RzhZYnJUZU9URHBvSURCSE1EWklycUs2T0dzeXU4RUYtYy0teGNNaFlwTkJtRWpaZU91Mk5JQnRBV2lWZm1ma0tKREUycHBzYzB1Z0FMd2RVc3ltM1Q3eWlsZEE?oc=5",
+   "summary": "Ripple re-escrowed 700 million of 1 billion XRP... Pluang",
+   "published": 1798885543,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798886463,
+   "id": "de6939fe57929fff",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1db4bf154e13285f": {
+   "title": "XRP price prediction after 2027’s 1st 1 billion unlock - Finbold",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5MGpIOTJHc2xoYVZoWEI4SjNJQkdNaTE2bFYzX09lc0JvWEdXd3JxWkFjLWo5V0sxcWhUb1dlZU5lcWYtYWxnMlA4NHh3V0xGVjhzc1R0eldxeGQxbHRJdHZFZHRqZ19oRG90UWtvWGZVSlVCZFBNWFpLcmxtNjA?oc=5",
+   "summary": "XRP price prediction after 2027’s 1st 1 billion unlock Finbold",
+   "published": 1798884020,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798886463,
+   "id": "1db4bf154e13285f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb1292a372f64c6b": {
+   "title": "Romania Makes Unlicensed Crypto Services a Crime Starting Jan. 30 - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NekxtOTQtTUdvdGlzSWI4ZF9XSHFfMUZqN2dUWVVtdGduYU9JVHRTbnRjVlJ2MWU2MmJtSWllZ3JmOGVodzJHeklJdnlWZzFZUnlCSFNESnFTSUE?oc=5",
+   "summary": "Romania Makes Unlicensed Crypto Services a Crime Starting Jan. 30 TOKENPOST",
+   "published": 1798884876,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798886463,
+   "id": "cb1292a372f64c6b",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "cb74317b0c88ba8b": {
+   "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar) - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcFl1eUNNemtkaEVsRHZ2RFRGWkt4ZzJmVFlyakxfekdEb2tiU3JRS2ppcHp2R09ZVlR4ZDQ0ZDhtbGJoUC1wRFlRVHZrQzJOa2NoUDd6YndaVC1kbDFuLUl6Q2RyTURNSlpHbl9FQnM2TVZvbW5zRjlreU1nYlhfcFJidkxVYy1OdC1pT0tVOUxRdXJuQ2M4NXVLOWpOWl9rbGphMUgyS3NLeXZISXA5ejFuU2pSeGZKTFE?oc=5",
+   "summary": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar) Nasdaq",
+   "published": 1798884480,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798886463,
+   "id": "cb74317b0c88ba8b",
+   "score": 0.834,
+   "words": [
+    "soar"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "4de233548474b0c4": {
+   "title": "CNA938 Rewind - Nvidia stock tumbles amid Jensen Huang controversy: What investors should know - CNA",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa3hDR0hScjh4enNEd3JPb3R4RjRHMG1XNGJSSWJGUEEyYnRYY0VsZDlCTm5LSGJESnNEbUJRbzVYN0pHSlFaVFFHV2pJZXMxZ2RPYlIxY1N5Wms4QWJVeWo5TURkaEd0cTNfQUhqT1JKeFk2UHM4RUtHSnNsb045aFJ2SjQ2dW5fdVdueE1hcmRsQzNwR3lwWWY5VWVxdzNERXo1RUlzSG1ZU1FMNzB6c2E2YjE3X2RTN3V6ZFNoNDBrMGJ5dHJkX0k1OVBKS0NRUHI3bFgxZmJjYXdpdGFfRg?oc=5",
+   "summary": "CNA938 Rewind - Nvidia stock tumbles amid Jensen Huang controversy: What investors should know CNA",
+   "published": 1798879424,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798886463,
+   "id": "4de233548474b0c4",
+   "score": -0.809,
+   "words": [
+    "tumbles"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }
