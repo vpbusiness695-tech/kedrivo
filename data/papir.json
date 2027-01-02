@@ -16,15 +16,15 @@
    "risk_usd": 36.04,
    "notional": 3232.52,
    "entry_ts": 1798883458,
-   "checked": 1798887065,
+   "checked": 1798887695,
    "reason": "„Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle - Investing“; sentiment BTC −0,29 (81 zpráv za 24 h); trend: cena 46 998 $ pod 50h průměrem 48 167 $; RSI 14: 39",
    "quality": 92,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -11.77,
-   "last_price": 47136.2,
+   "unrealized": -15.23,
+   "last_price": 47186.6,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -51,8 +51,8 @@
      "why": "na BTC se nevztahuje"
     },
     "A4": {
-     "ok": null,
-     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+     "ok": false,
+     "why": "trh na zprávu nereagoval"
     }
    },
    "base_risk_usd": 36.04
@@ -72,15 +72,15 @@
    "risk_usd": 18.02,
    "notional": 1424.77,
    "entry_ts": 1798883458,
-   "checked": 1798887065,
+   "checked": 1798887695,
    "reason": "„Dogecoin Falls 5.42% in Four Hours to $0.04344 at 7:27 PM ET - TOKENPOST“; sentiment DOGE −0,39 (8 zpráv za 24 h); trend: cena 0,0438 $ pod 50h průměrem 0,0452 $; RSI 14: 39",
    "quality": 88,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -2.08,
-   "last_price": 0.04388,
+   "unrealized": -3.71,
+   "last_price": 0.04393,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -128,15 +128,15 @@
    "risk_usd": 9.01,
    "notional": 636.08,
    "entry_ts": 1798883458,
-   "checked": 1798887065,
+   "checked": 1798887695,
    "reason": "„Litecoin’s Four-Hour RSI Falls to 37.02 as Price Nears December Low - TOKENPOST“; sentiment LTC −0,33 (2 zpráv za 24 h); trend: cena 38,32 $ pod 50h průměrem 39,42 $; RSI 14: 39",
    "quality": 73,
    "trend_ok": true,
    "suggestion_id": null,
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -1.94,
-   "last_price": 38.41,
+   "unrealized": -2.77,
+   "last_price": 38.46,
    "sign": -1,
    "kind": "papir",
    "signal_type": "zpravy",
@@ -12011,14 +12011,14 @@
   ],
   [
    1798884109,
-   1785.96
+   1780.04
   ]
  ],
  "next_id": 149,
  "streak_reset": 1798797000,
  "pause_until": 1798883400,
  "equity_last": [
-  1798887065,
-  1785.96
+  1798887695,
+  1780.04
  ]
 }
