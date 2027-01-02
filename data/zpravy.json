@@ -1,79 +1,5 @@
 {
  "articles": {
-  "7173c9b1e6bf678e": {
-   "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
-   "link": "https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/",
-   "summary": "Anyone can run a follower aggregator, but issuing certificates depends on how much signing stake connects to Mithril’s message network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798677058,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798677097,
-   "id": "7173c9b1e6bf678e",
-   "score": -0.38,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "67d904d53144f261": {
-   "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-   "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-   "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
-   "published": 1798676520,
-   "source": "MarketWatch",
-   "kind": "trhy",
-   "first_seen": 1798677097,
-   "id": "67d904d53144f261",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1f11ab2c98726d89": {
-   "title": "How Much Would a $1,000 Investment in XRP in 2017 Be Worth Today? - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1IxVUJUSWQzMmRicVhnUkp4YXpWNFo0OFFSV0I2b0IzdmdnNWxLSTVjai1xMFhldDRsTWl6djk0YUxQUm50QkVLNE1Rc1BaUVc0ak5wMEZPb01DODVEU2VPTGdoSEx6Q3ZFTF9HV2V0RHhqT0J3a2VLTmE3OXVRdTQ0SEd6dXF0NDhLU3I4UzVHcDZBbkE?oc=5",
-   "summary": "How Much Would a $1,000 Investment in XRP in 2017 Be Worth Today? Coinpaper",
-   "published": 1798676767,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798677097,
-   "id": "1f11ab2c98726d89",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "fe7818184e9c9aac": {
-   "title": "Fed officials said progress on taming inflation had ‘stalled’ - The Boston Globe",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTloX0Z5b2tteXN6V2dJZ1N0OVFaVEhmZjV5VllWODVUbzctaGY0NkxzRzlZZWZDLXRCdlBoRXhWWWxWVjdGNF9vUTlQdlA4UVdxZEoxZk5wZjVtbWxsNE8wbGpCOUkxeDJCRllLWVZUei03T2FhUUdqSFFlQXVNdWRHYnVqTjZaanU5QUMxOW5iaVE?oc=5",
-   "summary": "Fed officials said progress on taming inflation had ‘stalled’ The Boston Globe",
-   "published": 1798677034,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798677097,
-   "id": "fe7818184e9c9aac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "9be9ad36c4c35818": {
    "title": "New York Adopts GENIUS Act Rules: Is Ripple's RLUSD Ready for 2027? - Coinpaper",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFp3MkZJaXNGUlE2VXFRSV85ZnA5S2s1YWswVVdFUjBhRWdYV1dLUDdmQktFRFU2aV9qQXlmcUhwWDJWRmJvUnhNRUVrOU1GUHJCYnZRWlBkSkRjZDdqcGNzelVsRWkwNlVvdGhaeGxJRktrQjNJa1dSODZFTTAtX0RJSUZvelBITmxNTHE4ZS1aNnkwNVR2TA?oc=5",
@@ -94,27 +20,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "5a4b649b853a1c13": {
-   "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes - CryptoSlate",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWRMMzZhblNYMDdFWHlGVF96Q0owTnJDSEhtS05DTXZ5REszSS1WWFZILWpqVXBTVFFmT3VUT1ZWYTZaekF1Mk1rMDZWSmxXR3Awd1REel93b3ZBcmFLSzQ0TWpyb0FBaHNYSEZxaWRhM2hsSERTWnVleHl5bWFMQmtBQXc3YzJNRDBrMXZBOHZzOGE3R3kzZTVvd2Y1a0VodUlwb3JMUVluWlZyX1dlclc4VTN0LWZFLVd6Rw?oc=5",
-   "summary": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes CryptoSlate",
-   "published": 1798677000,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798677664,
-   "id": "5a4b649b853a1c13",
-   "score": -0.537,
-   "words": [
-    "drops"
-   ],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "75ed12dc65e19af5": {
    "title": "Cardano DEX Volume Drops to $38.3M as Fees Decline - KuCoin",
@@ -192,26 +97,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "de72d3bab663278d": {
-   "title": "Cryptocurrencies Price Prediction: Ethereum, Bitcoin & Pi Network – Asian Wrap December 31 - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaWkzRVROOEpLLV9wYV9saWhROTVMQWJ6OXlUWjZqVjVQSzlWbDFZTWtiaE5mM2JOX0JFVkxscjdKdWFDRnJfcENpZHRNSUNWSjhPSWczSGtuODNxSWRQRWpOa0xFdnd1SzVpNkhvY0E5dnRQTjZtWmo3bVBBSXJnaGtsOG5COGRGOG16X1RIQWxOM1hJdkhrdVdVLWxBWVVzdXJNNTFYTW9wUjFLRm5lU3lzVVNSNGNjQWMxQVVnVlhsSG85X21hQ01WUUo4UW1XUGdqdGFEbm5YbldB?oc=5",
-   "summary": "Cryptocurrencies Price Prediction: Ethereum, Bitcoin & Pi Network – Asian Wrap December 31 FXStreet",
-   "published": 1798677000,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798678268,
-   "id": "de72d3bab663278d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "d9460b9ed80b8dc5": {
    "title": "3 Cryptocurrencies That Could Double Without Returning to Their 2025 Highs - 24/7 Wall St.",
@@ -588,25 +473,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "f7b1ebd27c02273a": {
-   "title": "Federal Reserve signals more interest rate hikes in 2027 as inflation concerns intensify - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT0tTLVRwb3pySmdXZi14QW1VU2FnY3hxSmw5Z1hpRGN1M2ItdnBfUW1TNXVOeHc5ei05LUFtMlUtNlY1SGstX3JGYk1OTF9kLUtSZ1JwZ2RzcW5ZWS03Y3U2OGFCWWNoNFJFQlRIRUNWbjViV2h4TllwWFZSU2FKU2pBaGlZTHJWQkh4ekNVRUhZWDB5Z0g1anpzRnI4VDl1NW12SDlYeGVfM0NOX0hQUHVWN291dEhNSlB0cWpUZkwtUW1QdndQZGRDZk44ck1qYVdfODRjZVBqUmkybXBpUFBsSDRDazRxcElnVHpLc1A?oc=5",
-   "summary": "Federal Reserve signals more interest rate hikes in 2027 as inflation concerns intensify Proactive financial news",
-   "published": 1798677000,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798681270,
-   "id": "f7b1ebd27c02273a",
-   "score": 0.422,
-   "words": [
-    "reserve"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1320,23 +1186,6 @@
    "coins": [
     "BTC"
    ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "0c1f45b671624f6c": {
-   "title": "The World’s Most Trusted Cryptocurrency Exchange to Buy, Trade & Invest in Crypto - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9mNVFBcEFSOXk5ZlFrbldpaVpveXRNVkVtcTBodGppcy0wSUYzN1AzU2RJN2FUY2N1Y3FWVjQ3MnRaSkU?oc=5",
-   "summary": "The World’s Most Trusted Cryptocurrency Exchange to Buy, Trade & Invest in Crypto Binance",
-   "published": 1798676800,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798685491,
-   "id": "0c1f45b671624f6c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -14525,25 +14374,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "53883c812ae4dc6b": {
-   "title": "Solana (SOL) Price Today | Quotes & News - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOSEVYY25JRWdzUEhCeE9XVG91d2V1V1pqY04xbmswMFlwSVFST1c5dlNleF9ZOFI3bVRPdWpZczlfOTZIa25CZjA5cXNVdjZjSXppTlcya1h2RlcwWU5rMFBULUFOanE3cWJ1ZEpSUHBxdmpFN2EtaFpyeE1QYmV4NVhmalJzMDhOamM3WEhPcG1hNzdicFE1dWVCWm9iS1J1Q20zaGhQNFhHTzZKMFpnU2hUZEdOOTZ2TnBKRmt1d2VRbnRDWFpaLXZkQjhMUVdLN2Q2QkMyT1VKLUhaMkR6TDA2Zmxmam1DZFpvbjJuUzRLTGJzZEtEeXAxZjVEVWhDTHhmYlpxbVRWV2dmTURmZTBGaWliN1dTc3ZvTVhNTVFVekhUc0xkVXVWY3JETnhjcVdGMXFpX1dwZGM4Y0w1N2doWVh4RktnTkJHTlJONGU1WnZDaWdwQnVNYjUzeUROWVZwZndKSDR4QXNubkVpc1dlalVsT2FmYXc?oc=5",
-   "summary": "Solana (SOL) Price Today | Quotes & News Moomoo",
-   "published": 1798676472,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798732910,
-   "id": "53883c812ae4dc6b",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "6ce4ef96410dbc48": {
    "title": "XRP Price Targets $15.61 From This Rising Monthly Support - Coinpedia",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN3VlQlhKLTNBOS1lcWxTMHFSNkF0VnoySFprRHhTb3pTQUtFRUtKWHRoRlVYN3MzeG1fTHRwOGJYTGxBTTdRSmhoV3ppUkVaZl8wRlN1djY2Vm9TdVptb2tlbGVHd0Q4TjZMWURIWmpUQnhqd0Y0TkpIVi1kUkRVcHRCVE5oaHZaLU9vXzNoUi1YLWNHWm9PNkpn0gGfAUFVX3lxTE9KeXV3OUFrUFZGQ2o5NDZELVVFS2wzUG9PNjhWY09FaFFQZDRzRnJwM0dpQkVBaXZiQzBsbFIzUEJKeER6R3ZDVnRjRkV3Q2pIb3Fubzg3N01lRzhwNm5SNVJhTlpaRlktQ1NnWUtqTUZLSzNROWVOdzBKa1hOaXU2cy05czg1N0xBSU0zd09QcGIwMHM3ajhZTkJ1RUpyTQ?oc=5",
@@ -23033,23 +22863,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 59
-  },
-  "e817d8c8f591ac64": {
-   "title": "Denver vs Minnesota: Spread - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02WVdKemVTd0YwTU10dk1sRE1uTG5TOTBuRTJ5SkFWNjVtWlZEMHV4anI4NnJVUXpOZXFLc2NxT0w1Y3VNRDJSNFlFVG5qZlRJU0hRTjFHUC1zSzB0a3c4RWxfbnFmQnliVmpWdHNNRUJHRnJsUFlR?oc=5",
-   "summary": "Denver vs Minnesota: Spread Coinbase",
-   "published": 1798676700,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798762869,
-   "id": "e817d8c8f591ac64",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "bea57ad50b010baf": {
    "title": "Romania Establishes Crypto Licensing Regime Under EU MiCA Rules - TOKENPOST",
@@ -39014,7 +38827,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "37c8d2ae1f9d3a14": {
    "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com",
@@ -45797,6 +45610,25 @@
    "words": [
     "rate cuts",
     "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "4dc9e3975a3e024e": {
+   "title": "US Treasury yields surge to 5.2% as Fed flips from cuts to hikes - Crisis Monitor",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUpkSkVfTzZicVhZWkQ1ci0zQUYyQXNISmhYVmtmSXBZeURpQXo0c2h0NFJ2MFBINzdXdm82VGY1Z01DNUY4Z1h1b1VEYXhfMVdLcGNlcHptUEtEb0otdWxFbVJtNE9vNUZzSndXYTh2c3dBb0FiV0hpdE1RQUllVWhMMzg4SmRWV3Y4N1M5aUpzT2NXLXgyT1lrSlhHVTFHQWxUbXhsdHl2eXNi?oc=5",
+   "summary": "US Treasury yields surge to 5.2% as Fed flips from cuts to hikes Crisis Monitor",
+   "published": 1798797318,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798849882,
+   "id": "4dc9e3975a3e024e",
+   "score": 0.834,
+   "words": [
+    "surge"
    ],
    "coins": [],
    "macro": true,

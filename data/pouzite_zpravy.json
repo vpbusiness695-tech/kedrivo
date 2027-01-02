@@ -1,14 +1,6 @@
 {
  "papir": [
   {
-   "key": "bitcoin price today btc usd reclaims 50 000 as blackrock fidelity etf inflows hit 281 million and short",
-   "title": "Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 million and short - The Economic Times",
-   "coin": "BTC",
-   "direction": "long",
-   "ts": 1798245079,
-   "trade_id": 121
-  },
-  {
    "key": "lido operator launchnodes to exit ethereum validators following security breach",
    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "coin": "ETH",
