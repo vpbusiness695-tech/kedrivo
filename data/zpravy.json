@@ -1,66 +1,5 @@
 {
  "articles": {
-  "768c6bd7debc37b2": {
-   "title": "Why Is Bitcoin Up Today? Quantum Compromise and a Squeeze - FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NMGROcTFlT0ROR0RsOHRzb2t6X3dkVGJvcVkyV0RneFhoT1VfbUwxajRsY0s1MHBLdmZwZEVycGQ4bDdxZndCbmgwLUNma1M1WHRRVS1JaUZ0Z21UeFpXQi16TnpNZXdnTmhpSDVIUmxhVWw1T1JF?oc=5",
-   "summary": "Why Is Bitcoin Up Today? Quantum Compromise and a Squeeze FinanceFeeds",
-   "published": 1798700094,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798700505,
-   "id": "768c6bd7debc37b2",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "77adeb69a76e4131": {
-   "title": "Ethereum outlines post-quantum account upgrade proposal - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVXVxZjNZV3hmQmhILVVlU0JjRDZfZWFHazU3ZUJmQU5UanJ0aktrUjFENUxJelI1WGgtb1NuOFBEVkRBcVNURmI1OHNQOWlGM1NBVldYRUxnOTBoRlNzYy1FbUJPV1JTRmoyNVlKZ0lBLUYzWG5LdXNoTy1zSl9FSDFSb25aNFAwUW1sTVRR?oc=5",
-   "summary": "Ethereum outlines post-quantum account upgrade proposal grafa.com",
-   "published": 1798700246,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798700505,
-   "id": "77adeb69a76e4131",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "14aaca9efe06ac30": {
-   "title": "Crypto price predictions 2027: Dogecoin, Venice Token (VVV), Near Protocol - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTm5HZzA4NGd1Wms3RzdBUGVwNWdIdk5SajhYVGYxc2hXSHVOSjVmb3BybEdwajljOVh0TlpZbU9jMS1lQllOMnNUS0pvVE5FcmhZcV9ZTVpQOGhJTldfRHQ1emFpV0xfcGw1NDgxM0JSQXZ5Z0tDV1ctOXJTYVpTWWFERkxRazdzdEpvek5ERkVZczhBX0RzcXRETFRIb2EyNW0yWXFkTk9uaU1r?oc=5",
-   "summary": "Crypto price predictions 2027: Dogecoin, Venice Token (VVV), Near Protocol Invezz",
-   "published": 1798700420,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798700505,
-   "id": "14aaca9efe06ac30",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "45fa169d17c2c2c8": {
    "title": "SlowMist Reports $143.7K Exploit of FlashMall Trading Vault",
    "link": "https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault",
@@ -122,46 +61,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8c0da684206726a4": {
-   "title": "Binance Coin Rises Above $477.79 as Trading Volume Increases - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXMGNqZ3VEQUh4U1ZXSW94d1lBUWlLR2VsT1RvRGlPQ3BBdUUzWjJxemdCazFRTUZfVDZYdGZPZm94TV9xeEVpZ2M3cXAxVkxwYUprWU9TbEJiUQ?oc=5",
-   "summary": "Binance Coin Rises Above $477.79 as Trading Volume Increases www.tokenpost.com",
-   "published": 1798700443,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798701076,
-   "id": "8c0da684206726a4",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8397c48185eabbb1": {
-   "title": "Crypto price predictions 2027: Dogecoin, Venice Token (VVV), Near Protocol - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMlE4b1pIbkZ6U0F1aXZlZS1pOWYweUgzVlhnU0c5R200aXV4V2t3T3VsWGlhMXlLTlR5ZWcxZmI0dU11bFhVUUhSZ0NFd0UyRGZQMGJfeUR3SHk3UW51ak8tSmlfQVFXRURpNXUza0gtLXBHXzgycEI1aTZmYjFvVVpta1FHNmUxaF9wTGIxRVpQdW9JeFVXMUpVVzN6a25kZk13RFI2X0I?oc=5",
-   "summary": "Crypto price predictions 2027: Dogecoin, Venice Token (VVV), Near Protocol Invezz",
-   "published": 1798700154,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798701076,
-   "id": "8397c48185eabbb1",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "5a759fae8e0e8f0d": {
    "title": "Synergy Network’s SNRG Presale Advances After 158% Price Rise - DailyCoin",
@@ -237,25 +136,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "8ada339c736b5dfb": {
-   "title": "Bitcoin Devs Publish 3 Waystone BIPs, Urge Stronger Signatures - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR3QtWXgtQklEODRFTUhLRlp5b05VTTlHNVZ2Snk5ZVEtRzRwVERCbGVIWW5na1poT2xZUGhLb2V5S1JNVTRNMVJDTmZJNWJfNWZ3R09LS1lac29sRUkwcU9JTF9FUkU?oc=5",
-   "summary": "Bitcoin Devs Publish 3 Waystone BIPs, Urge Stronger Signatures Bitbo",
-   "published": 1798700400,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798701685,
-   "id": "8ada339c736b5dfb",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "0c404d9f72b5994a": {
    "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes - WSJ",
@@ -413,27 +293,6 @@
    "crypto": true,
    "big": true,
    "cluster_size": 1
-  },
-  "faf53b05af347f68": {
-   "title": "Ethereum outlines post-quantum account upgrade proposal - grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeGxvVUhBcmhUZExZVkw3bXNGbTg4Q0tNbFh2SzJzcS1vU3Vhd2stdVY1QkxwNHBuQ3c5UFBscVBZQ0YxQ0tBWHNpUGVlV3IzcDVVZTRfYVl3aEo3Y3FwVzBFMnhqUndIazRMUkJNcDdKUHpMV3E4TVFGc3V0TEJ6N25qdzY2TGhkQzdIcXQyS2JSNXJkMHpHb2VMazdidXJob1k2bkdxQ1ZWYWNKRUFENkRMN01YbEpMb0p3bTJMRWZZSDNkelRYQVhpWU1rem9DVHRqVUhB?oc=5",
-   "summary": "Ethereum outlines post-quantum account upgrade proposal grafa.com",
-   "published": 1798700246,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798702307,
-   "id": "faf53b05af347f68",
-   "score": 0.537,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7014e9bd43a739d7": {
    "title": "XRP price is recovering, but one major hurdle stands between it and $1 - Invezz",
@@ -23572,7 +23431,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "d52c2a7c74ff543c": {
    "title": "Ghana Crypto Regulations Set 70% Cold Storage Rule - CoinGabbar",
@@ -23781,7 +23640,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "91f841df5407c045": {
    "title": "Why Is Crypto Market Down Today? Liquidations Rattle Bitcoin - CoinGabbar",
@@ -39889,7 +39748,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "e6bc183c1393ccdd": {
    "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027 - Yahoo Finance",
@@ -40385,7 +40244,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "be600deeb920cf60": {
    "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - The Globe and Mail",
@@ -41417,7 +41276,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "9d321b5cd956dc9f": {
    "title": "CLARITY Act Expires Jan 3: Crypto Bill Dies After 49-50 Senate Vote - www.mcgoo.com.au",
@@ -42858,7 +42717,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 3
   },
   "fd0190e39b3c4953": {
    "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy) - The Motley Fool",
@@ -45386,6 +45245,156 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
+  },
+  "f89c56563c0c43ef": {
+   "title": "Bitcoin Creator Satoshi Nakamoto Could Be Unmasked By AI In 2027 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEJWNXpKeGJNQVhRb1dta0tka0M1T0ROMDRlYnYwR0ZCdDVnN1Y2MTJYVEJGZ3hkZTN4b0p3Y3hUbFYtN2l2X1U0T0gwWlhNZGlQYXRHSVFTemlYa2hTLXRYZmxyeDZfSEpTb3JFYzhZMVRpenVrWG8wX2pGMW1ZVW8xZG1qNlo1S2dESTFIUXp3RGppVHNMNlpvaERzZDE5dXJTeU5fONIBrAFBVV95cUxQd1owMEJYXzF1YXJmWU94SmtFYkx6ek9UYi1sVXk4allzUVd4QnhUbjhhMFdNbDJmRU8zTkJXTmdXRTE0U0lPbkdxSV9kZVh2bGZiVEJuQk9mWjNTTmw1d2lvM2oyOVhZazlrcGZCOTVWS2lKUDFJV09hMkV1eTd1NVpnUzlKblhKakI1ZkhUYjVyYTFkSVpHWEp0RzJKeDVYLWNabU5kYTVqNEJv?oc=5",
+   "summary": "Bitcoin Creator Satoshi Nakamoto Could Be Unmasked By AI In 2027 Coinpedia",
+   "published": 1798866003,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798873292,
+   "id": "f89c56563c0c43ef",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3cceae6d34be385d": {
+   "title": "XRP News: Why Falling XRP Exchange Inflows Might Not Be Bad News - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQblBCNmhXWjJTcW5QM3hHYUVmTlVOcWJZOVVTZGwydUpCU2pXZlczb1JUZ1lkc3lHTjhmcUVEOGtoRmhwSUVrRHFUdnRGWkg1WnoxVlRlRnV1U2lXWUwyS0lqWmUtUENvNGc2d0hJT1lpaWg4UG9sdG5FeE8zLTNVRExEU0dxdThkQ1lGRGtNYWdPWDZCUWkzQ0U1eWJEbVJyQUFaSlJn0gGrAUFVX3lxTFBXcEcxSnBFcWhfUTlFVVIwSlJOaUxCQ3drNmhUdHlXbnA1N3RlMlpJRF9NTkxjRHVwZEEzQXZFbjM3X0xMUklxUkt6NkRzUEFlM1Q2U3FEMm9VU1AxZ0ExWmhlMXF5UEpJTVhhanp1VlhnSFROTzB5S3g1MXpraTV5V3J6SGpvNUpXeEctVEltSngxVFRveVJHdjAycWE3UVQ5cGp4dnVjc2xYOA?oc=5",
+   "summary": "XRP News: Why Falling XRP Exchange Inflows Might Not Be Bad News Coinpedia",
+   "published": 1798869927,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798873292,
+   "id": "3cceae6d34be385d",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e13a1a192d1a3c96": {
+   "title": "4 price today, 4 to USD live price, marketcap and chart - CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02c08yWnpKRC1pLUxZRnZwOFVTb0FlYW9xdGhrellEMGhUTWJwVTh1MlZwR0JKNF9POVU0YVJHZHBRSDRsRXJzcE9wUF84bTJjV0JSeXFR?oc=5",
+   "summary": "4 price today, 4 to USD live price, marketcap and chart CoinMarketCap",
+   "published": 1798867179,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798873292,
+   "id": "e13a1a192d1a3c96",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9e180fd59887840a": {
+   "title": "Dogecoin Supply Concentration: Top 1,000 Addresses Hold 83% of DOGE - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM21fa3Ruc1NtbkowNkFuOHdtcTVwaE9oR2tMb3JBUmMxZGxXT2NrYUZrTUl2MnAtVUoxUnZ4RURZMnJLYnFueERVVWRoakVSeHdTSk5TakR1dXJHV1N1TWtXRk15Q0F2bmZvTERnbmpLcG5aVzBrNF9zLWRSZU84STB0MjJfN0FGS0E?oc=5",
+   "summary": "Dogecoin Supply Concentration: Top 1,000 Addresses Hold 83% of DOGE Kriptofoni",
+   "published": 1798872000,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798873292,
+   "id": "9e180fd59887840a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "83a156e566fefba2": {
+   "title": "TX Price Prediction: Can the Breakout Hold in January 2027? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGTG5obFJYSERDYl92YWZsNXJPTG5lTzlaY2cyWWtTZ3NVM3NaRENPLTRfZWstSFpxSUhHT0dtdVFoR3IxdEpjYVpuT3p6bW55SEstdWJrVDBEYndLUnFSd2NRaENjck9uWmN4UFhaOA?oc=5",
+   "summary": "TX Price Prediction: Can the Breakout Hold in January 2027? CoinGabbar",
+   "published": 1798872720,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798873292,
+   "id": "83a156e566fefba2",
+   "score": 0.716,
+   "words": [
+    "breakout"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 3
+  },
+  "0fe9d31881f19ee3": {
+   "title": "Bitcoin Creator Satoshi Nakamoto Could Be Unmasked By AI In 2027 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1owMEJYXzF1YXJmWU94SmtFYkx6ek9UYi1sVXk4allzUVd4QnhUbjhhMFdNbDJmRU8zTkJXTmdXRTE0U0lPbkdxSV9kZVh2bGZiVEJuQk9mWjNTTmw1d2lvM2oyOVhZazlrcGZCOTVWS2lKUDFJV09hMkV1eTd1NVpnUzlKblhKakI1ZkhUYjVyYTFkSVpHWEp0RzJKeDVYLWNabU5kYTVqNEJv0gGsAUFVX3lxTFB3WjAwQlhfMXVhcmZZT3hKa0ViTHp6T1RiLWxVeThqWXNRV3hCeFRuOGEwV01sMmZFTzNOQldOZ1dFMTRTSU9uR3FJX2RlWHZsZmJUQm5CT2ZaM1NObDV3aW8zajI5WFlrOWtwZkI5NVZLaUpQMUlXT2EyRXV5N3U1WmdTOUpuWEpqQjVmSFRiNXJhMWRJWkdYSnRHMkp4NVgtY1ptTmRhNWo0Qm8?oc=5",
+   "summary": "Bitcoin Creator Satoshi Nakamoto Could Be Unmasked By AI In 2027 Coinpedia",
+   "published": 1798868714,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798873292,
+   "id": "0fe9d31881f19ee3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "5bd875e8910ee95a": {
+   "title": "Best Crypto Apps Canada For Android - Free Calculator - App Store - www.lorena.sp.gov.br",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNYTgtSy02QmtuemRFV1YybVdYZnBNTW9LdmJXMU0zVGw4NWxJLVRmNzBHOWxZTzlXTjE3NFFwdEwwdjlkNXBRYkZidjgwRElBaFdyb2JKVVZYVExYRW9TUWVrTzRXNmNVSVYtQnpDa0FGbm5nZjd4QllnRWk5TjFhYnotQy1pbnpIVmFRSTQ5T2swd3ZwZGxQTlE4V1lTdTZXa1ExdndZNkpmS2xHZXYxRGN5b3BETGlUcG5pTnZ2eFVzV3FtelIzSjUxOUR0SVk5anBuMzIwc3FNYmxmbEdBWTBSdkFRd181OHY5dm5CXzdieHZuaU9SZVowQU82RmR6UWpQWW1ESmFiMVdxaWtlYVVHZlQ?oc=5",
+   "summary": "Best Crypto Apps Canada For Android - Free Calculator - App Store www.lorena.sp.gov.br",
+   "published": 1798864594,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798873292,
+   "id": "5bd875e8910ee95a",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "70add3fd3011f07d": {
+   "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm - Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbURPalhNNXZyYmd5NzVDX0hEdjBDTElHYkd0NFZieHR1d09FeVdnNzExMFV6dFVZcmlwVHJqOFBZblgwRlpBMng5aVllOU9qdkpPM3QxcjlJdmpDZkpHSFpOVjN5WGN0RnBvRUhHNTY0d1BlNE12bFQ0RDYteDJ2MmtZNDdRSEVUMjR1RUliTnBrRmltZDQyQ2pnNEtEaHRPSVJnTVBfZGR0MzZwbzYwM1VieXpIVERVdVBUZ0p3Y3VRNE1XWlBCdV9fV2Jvb1ZnbE9STUg0aVRXbkxxXzI1cXRkbXNWa2d2cDRjRkxXZ3VsYzBkREZJamVfaWlJNmwz?oc=5",
+   "summary": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm Stocktwits",
+   "published": 1798789748,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798873292,
+   "id": "70add3fd3011f07d",
+   "score": -0.635,
+   "words": [
+    "sticky inflation"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }

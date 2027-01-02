@@ -2,8 +2,8 @@
  "last_level": "green",
  "suggested": {},
  "limit_alerts": {},
- "last_run": 1798872666,
- "last_hourly": "2027-01-02 07",
+ "last_run": 1798873292,
+ "last_hourly": "2027-01-02 08",
  "config_version": "v6.2",
  "config_hash": "ee88283a99ba",
  "mc_day": "2027-01-02",
@@ -11,6 +11,6 @@
   "16–20",
   "20–24"
  ],
- "last_morning": "2027-01-01",
+ "last_morning": "2027-01-02",
  "last_weekly": "2026-52"
 }
