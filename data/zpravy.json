@@ -1,66 +1,5 @@
 {
  "articles": {
-  "8ce21844fbea4098": {
-   "title": "Ethereum Foundation cryptographers reportedly use open AI models to derive ECC attack that may match NSA’s - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VNW1NRjhScXV6bkE2czhzeTVhRFpVdFJPU2NDOHZMQkRuUElwalZhZHVHX1hidGo0RkJ0VzJMZ2JHeTRYYU9kZmRUMEdHYV9FQ2l1dkxVSGZIQQ?oc=5",
-   "summary": "Ethereum Foundation cryptographers reportedly use open AI models to derive ECC attack that may match NSA’s Cryptonews.net",
-   "published": 1798710230,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798710672,
-   "id": "8ce21844fbea4098",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d03e2bcaeb24ee22": {
-   "title": "Bitcoin Rises 5.7% in 4 Hours! Here Are the Next Target and Critical Support Levels! - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mWkNVcHdqbWZHQjBXSFZpa2o4SXFvTm8zZXRDMC03MGdvcWNuUmZrVkxhTDc1VWdnbS10X0MzN3RkRW9MWlB6bE1LWlBhaFY2bjFRWmxubjQ?oc=5",
-   "summary": "Bitcoin Rises 5.7% in 4 Hours! Here Are the Next Target and Critical Support Levels! Cryptonews.net",
-   "published": 1798710230,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798710672,
-   "id": "d03e2bcaeb24ee22",
-   "score": 0.482,
-   "words": [
-    "rises"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bebc99e8f409e790": {
-   "title": "Ripple and Stellar outlook: Rebound in XRP and XLM lifts derivatives demand - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYmFLdUFTdXZjd20zRHZtSmp6WGFQTHpXOFViSXdmWWpEMnQzY3JmMTlEQWpMOGJHSUQwWE53ZWlxSWk0eDhBbktGXzhSRERsbTY1S0c3U29QTElQS1c4elV2Q1YtV2UzcFhUampqOG9BUW1xdG1ZZWxUY0RGU19Eb3VjQ3huY056N0lpakstWW9wUXlncVZPZEpvZzZEX3YwRnF4cVhINGs3Q0NYSWloNUNQeGFLdFFoVkZIT2hLc1cyeFpXTGthalZ0NEVjN3ZGQTgyVTZoUllDVXc?oc=5",
-   "summary": "Ripple and Stellar outlook: Rebound in XRP and XLM lifts derivatives demand www.tmgm.com",
-   "published": 1798710588,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798710672,
-   "id": "bebc99e8f409e790",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "8ee442eac99e9b94": {
    "title": "Five U.S. agencies warn on the math that protects Bitcoin - roundtable.io",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb205dVZRTjJlNW9HMFA5X0h6ak1oT2hqbjBza3dDdklJa0xoMUFNdjRBWXZpU000UFRqX055cjhZWjBSdVBYd2hhM1h0UWVnZjR5UWFGelpXQWNRc285R0liVXZheUQ1TzB1YU5Oa3VfelB6Tm4xeGRaQ29OTkdQV0lwUUdHb3M4VGJF?oc=5",
@@ -74,25 +13,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8eee7085edb034db": {
-   "title": "Cardano’s Leios Load Test Processes Data at 30 Times Mainnet Rate - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lczJtYjZuRkdSenlLdUNEWkxQTkh3OFl2Z0d4TmpPaGpaUmFUa3c5SndzVUFkTmV6MXJvTXJ0RHl2d0dVZ1V6REtORGxCLVNvLUgyZzNMTGJwbWc?oc=5",
-   "summary": "Cardano’s Leios Load Test Processes Data at 30 Times Mainnet Rate TOKENPOST",
-   "published": 1798710201,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798711304,
-   "id": "8eee7085edb034db",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
    ],
    "macro": false,
    "crypto": true,
@@ -218,25 +138,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "c0fba8bab40eada8": {
-   "title": "InterLink DAO Proposal Wins 98.76% Support for 95% Fee Burn Plan - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNekVsbTVDTVk5ZFRjaXl1MUxKeTRXVXZvQTRxeGlPTFV0MG1FLWJ3eWNlM1FkdDU4a2c2c25RSTJpNnFDek5fS0E0MnY3LWlTNFFOeW83OFBMdTgwbTRuMU1sYWZ5WWxCUTc1ZFhCZThHTFUwT1ZQQ0E3V3JnZm0tUFhXWGxVZWVf?oc=5",
-   "summary": "InterLink DAO Proposal Wins 98.76% Support for 95% Fee Burn Plan CoinGabbar",
-   "published": 1798710300,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798712475,
-   "id": "c0fba8bab40eada8",
-   "score": 0.635,
-   "words": [
-    "wins"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -466,25 +367,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "a866a87fa9e64d91": {
-   "title": "Can XRP and XLM price climb on the last trading day of 2026? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMU1JdDJNdUMzRTdld3pxLTBIaVN6M0ZyNVo3LUJwLUR1VWpaeWlaSUFZa1FPLXh3cEVPeW1UTlpVQVA5aGpCRHZNOFdJdHhTX3ZPTGF2YkJPaFU1UjNnUXltYnEtazdaM3hSWGdBSi1oT3JUYWJ1ZEFwTVhpZjlYa0lSSC1GUzZnYWdTX0U1bEpBZFMwMHR3SER0WUNIMmtKcjdQVW1iT3lTNThzUFQzMTFfWGJXV21Da1VKYV8yRDcyUG5vZ3l3YTRVejB3LWM?oc=5",
-   "summary": "Can XRP and XLM price climb on the last trading day of 2026? FXStreet",
-   "published": 1798710341,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798713665,
-   "id": "a866a87fa9e64d91",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d5a7388dcd77274a": {
    "title": "XRP price at Dec 31, 2026 at 6am EST Crypto Prediction Market - Robinhood",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVk9pMng3TTFyamlOenZPTDMzc2xUQUQwWWRIMno2OV9hbEVDREd6YkxaUklqTkZ0WVJEX0FpaHVuZFF4OC0tOEtWcnVJaXdDWTRWUUlGVkcyeFlpY2hhQ2ZibklGeTZEX3lXd19MY1FZNXhFRFVtamhwc1YzZDN4a0xxTk55YWtUY1EwZlRiMlNac29OSXdqLUxTblg3SzN5TXA5QmxpWG96WENDQ3c?oc=5",
@@ -671,25 +553,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 4
-  },
-  "53794420f001f5e2": {
-   "title": "1 P27 to SOL - P27 to Solana Live Exchange Rate - Bleap",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MTWRVNTZxM2tXRWJZNFpJVU5UZ05ScGxRSDNZZHdieDBtLWZtVTBJQVctWDEzY1ZMczVwYmhlNUpkeV9RaWFpUFZiSEFSZlFTLVRNc1QwdVBhTmxGN18w?oc=5",
-   "summary": "1 P27 to SOL - P27 to Solana Live Exchange Rate Bleap",
-   "published": 1798710232,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798714268,
-   "id": "53794420f001f5e2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "51d89b02d5db2bea": {
    "title": "COIN: Coinbase Loses $87.5M to Solana Deposit Exploit - GuruFocus",
@@ -24798,7 +24661,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 5
   },
   "71b703c142419176": {
    "title": "Dogecoin Is 94% Below Its All-Time High. Why Are Investors Still Buying? - The Motley Fool",
@@ -26884,7 +26747,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aab71e05ad7fb9bc": {
    "title": "Convert 500 CLP (Chilean Peso) to SOL (Solana) - Bybit",
@@ -34640,7 +34503,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e40fc469d42239f1": {
    "title": "Bitcoin Falls Below $48,000 as Ether and Solana Slide - The Defiant",
@@ -36911,7 +36774,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "35d051f1dbc00a31": {
    "title": "Convert 10 DKK (Danish Krone) to LTC (Litecoin) - Bybit",
@@ -38774,7 +38637,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "b970a9d3f80ecdc8": {
    "title": "21shares Dogecoin ETF (TDOG) Seasonal Returns Chart - Yahoo! Finance Canada",
@@ -39063,7 +38926,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "aac621882688905f": {
    "title": "Yen hits weakest level since July after Fed rate hike, Bloomberg reports - Digg",
@@ -42779,7 +42642,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "aaf34333796447e9": {
    "title": "Bitcoin ETFs draw $156m as December outflows top $1.5b - Crypto News",
@@ -43183,7 +43046,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "4935fbe740041a49": {
    "title": "Fed Rate Decision: Inflation, Rate Hikes and 2027 Outlook - www.equiti.com",
@@ -44102,7 +43965,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "420f92ecb638fa5b": {
    "title": "Nvidia 65% decline scenario… markets to reopen on the 4th - 재경일보",
@@ -44122,6 +43985,199 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
+  },
+  "10d420e31b712d2a": {
+   "title": "Why two Bitcoin buyers at the same Swiss exchange can face different tax checks",
+   "link": "https://cryptoslate.com/why-two-bitcoin-buyers-at-the-same-swiss-exchange-can-face-different-tax-checks/",
+   "summary": "An empty wallet that was ready to trade over New Year can qualify its owner for a yearlong review period. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+   "published": 1798883036,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798883458,
+   "id": "10d420e31b712d2a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ee42dc439927a58f": {
+   "title": "Peter Schiff Says Bitcoin's New Year's Plunge Is An 'Ominous Start' To 2027, Warns BTC Could Be Headed For 'Another Disastrous Year' - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWk4xbDUwYjRvVlhxOXlJUkl5Qm1Oclo5WEx1eFFiSXd1UXJCaUtveEp0dHdFRGF5LWF2U1BnNTZYV0ZfRE9UTXdBdEhDVmttNEZiVXBIaGFOUElnaE10U2EzcjhXUnIxbEp4SUVvTDVnWnhmS19VMkxQV2lHMl9KMDJJLWhDYmN3WTlqSVA5RDIwQmcwdWtURlJXaXpvUnRUQklBNVh0MmdGQUpNSDhMaHFxWjhlb0RzalpacW5tR3JPUjRGODBfWm4ycl9UTnpBQmRRZy0yQnNDODFmV0RCUl9tTDV6TWhqNjREN3M1ZEhpOVBvYl9NYjJyUlJ2UEJCVGl6NUJkaWlxVGZpNmFISWx1SFNwalE?oc=5",
+   "summary": "Peter Schiff Says Bitcoin's New Year's Plunge Is An 'Ominous Start' To 2027, Warns BTC Could Be Headed For 'Another Disastrous Year' TradingView",
+   "published": 1798875840,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798883458,
+   "id": "ee42dc439927a58f",
+   "score": -0.954,
+   "words": [
+    "plunge",
+    "warns"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "f9df88bc38a88a85": {
+   "title": "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced - BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAydTZGS3ZNYjV1c3BVYWRKdGU2MWJteWZUMUYycTVWRkxGZGR2ZFVZU3RHcnhhbHNLWDdqbU9RX28wQXRhak0waFdDTjhnaXR3eU9MOVFXYTQxWG93eHNTdWctbTY4Z24yV2ZjYg?oc=5",
+   "summary": "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced BeInCrypto",
+   "published": 1798846583,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798883458,
+   "id": "f9df88bc38a88a85",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "2948541ece3350a3": {
+   "title": "Bitmax Completes Bitcoin Exit, Taking Payment in Tether - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTV5Q2VONUIzc1AyS2ctNWc2RE5zaW50VjMtbmtycFFMcWJ0ek1kOVpXdU12Q005MzQ3aERpWFNUbmdic0NHaDhIS0lQbGM3QUtrUmRPZzJWV1FlUk9iX3dDUlNLLVQtZW1BRkxhN3JFaklFaWtEeW80Zi1WbnRhTk9sVnJheDJ5ejlna2M4cXE1Qk9VMmhGOWlJTUQ0eU9qbGdiY2cxZw?oc=5",
+   "summary": "Bitmax Completes Bitcoin Exit, Taking Payment in Tether The Defiant",
+   "published": 1798883131,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798883458,
+   "id": "2948541ece3350a3",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "a8c8887b629c5932": {
+   "title": "Ethereum 0x00 Validators and the Post-Quantum Upgrade - PostQuantum.com",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HTkduN3RxcjdTOWRqcnhpWVVaelBDcWhQel9idHV5RUI2TndhU1lGUTIyZktXUHlUMV9fMHJXeG1WU0FtWncyZ2xtNTBEc3NvUGdwb1c3M1B1MFM2RkdlbExLWmJCdm5nMHJiY1dUZlBsTEh6TlloYzJXZWY?oc=5",
+   "summary": "Ethereum 0x00 Validators and the Post-Quantum Upgrade PostQuantum.com",
+   "published": 1798882457,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798883458,
+   "id": "a8c8887b629c5932",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "ce90cb26dd3221d2": {
+   "title": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback? - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV3huaVhfQTZINkRwU1dNZk1ReWRTWWE1R2ViMS0wNEhiaExKR1BXa250bURHajVTN0FnNWtxWm5aejlRbVdRdVdIQVFsRU9Yd2M1ZVZDZHJPOUZFYUxpMUN3UDU2SnllRF8wOG9NeGlxOG1vT0k1QVBGOWR3N1ZPdVVEWXc1dHdHOWRNRkM0LWNFWERGMzFDMmNNeEhjeDhCVXN6WDk0cTN3aUhrMTNJUmlmajF3dDQ?oc=5",
+   "summary": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback? Nasdaq",
+   "published": 1798841100,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798883458,
+   "id": "ce90cb26dd3221d2",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3da5568ec2e3e014": {
+   "title": "Ethereum falls over 5% as token trades below key moving averages - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONnJkRS1haldoOEFFV0FSdWlTeEgzejhrOHhGNWRBQXhEV3ROWVZWYk0zZkFEekVPb3hpc0JBalVMcUxGbkNZU0hjR0pDb3BGcEwteXZ4MVNaNkstdm5FeGdsdDVjcXpxTU4xVGxFMmRJRnF4bGM0THlac3d1cDRKOTRmb3FRa2pTSnNwcEo5dGhDU0IxaVlkY0FhNHl6SHVINTZERg?oc=5",
+   "summary": "Ethereum falls over 5% as token trades below key moving averages Traders Union",
+   "published": 1798883190,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798883458,
+   "id": "3da5568ec2e3e014",
+   "score": -0.537,
+   "words": [
+    "falls"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "3077cb59ff137b31": {
+   "title": "[Blooming Lunch] Kim Sang-yeop: If There’s No Place for You in Crypto, Make One - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBybmFkYWlYN3V5MlVuQl9NY1JVVm1DekVKVTRRVHE3OE04WkQzeUVhbVNRYlltTDZfamRpczAycy04cGU2b3RHcnNvclBhZUtGVGFHQg?oc=5",
+   "summary": "[Blooming Lunch] Kim Sang-yeop: If There’s No Place for You in Crypto, Make One bloomingbit",
+   "published": 1798882763,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798883458,
+   "id": "3077cb59ff137b31",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "06d7e2c714637126": {
+   "title": "Hyperliquid Gained 10.52% in Last Month and is Predicted to Drop to $58.54 By Jan 06, 2027 - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSFpKX1RkajdBNjExYkZFNFNwSmFlZVVmUjgxRDFURDVXUE1qeWcxQm8yOXRaajFyVTNHMllySHhnU1VUbnE5SzRZUjA1Z0I4bnVleEJvNUJFTGkzbWlWZTZyM0xwdHFZeTY1MkJycDJyQnczTnUxeVY1UE4yQnlPNQ?oc=5",
+   "summary": "Hyperliquid Gained 10.52% in Last Month and is Predicted to Drop to $58.54 By Jan 06, 2027 CoinCodex",
+   "published": 1798833900,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798883458,
+   "id": "06d7e2c714637126",
+   "score": -0.537,
+   "words": [
+    "drop"
+   ],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8066d2c8cfc05e7c": {
+   "title": "Justice Department Seeks Forfeiture of $8.06 Million in Crypto - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zOXA0UXc5ZktXaEFRdHIwaUsySldxVWpaT2ZNMHAwbDV2ZWpsX2NjUTk0QmdHNllxMzdGNjRlTmNYVFp3R3NSSmxwVmtvY3JYMEFlTXhKMGhZMzA?oc=5",
+   "summary": "Justice Department Seeks Forfeiture of $8.06 Million in Crypto www.tokenpost.com",
+   "published": 1798812219,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798883458,
+   "id": "8066d2c8cfc05e7c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
   }
  }
 }

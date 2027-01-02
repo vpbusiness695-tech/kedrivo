@@ -175,6 +175,30 @@
    "direction": "long",
    "ts": 1798795882,
    "trade_id": 145
+  },
+  {
+   "key": "bitcoin drops below 47 000 as iran war escalation fed rate hike fears rattle",
+   "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle - Investing.com Nigeria",
+   "coin": "BTC",
+   "direction": "short",
+   "ts": 1798883458,
+   "trade_id": 146
+  },
+  {
+   "key": "dogecoin falls 5 42 in four hours to 0 04344 at 7 27 pm et",
+   "title": "Dogecoin Falls 5.42% in Four Hours to $0.04344 at 7:27 PM ET - TOKENPOST",
+   "coin": "DOGE",
+   "direction": "short",
+   "ts": 1798883458,
+   "trade_id": 147
+  },
+  {
+   "key": "litecoin s four hour rsi falls to 37 02 as price nears december low",
+   "title": "Litecoin’s Four-Hour RSI Falls to 37.02 as Price Nears December Low - TOKENPOST",
+   "coin": "LTC",
+   "direction": "short",
+   "ts": 1798883458,
+   "trade_id": 148
   }
  ],
  "moje": []

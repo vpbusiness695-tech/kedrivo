@@ -14,7 +14,12 @@
    "since": 1798878068,
    "until": 1798885268,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     146
+    ]
+   ]
   },
   "ADA-long": {
    "coin": "ADA",
@@ -72,7 +77,12 @@
    "since": 1798880490,
    "until": 1798887690,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     147
+    ]
+   ]
   },
   "AVAX-short": {
    "coin": "AVAX",
@@ -100,7 +110,12 @@
    "since": 1798882296,
    "until": 1798889496,
    "status": null,
-   "trades": []
+   "trades": [
+    [
+     "papir",
+     148
+    ]
+   ]
   },
   "DOGE-long": {
    "coin": "DOGE",
