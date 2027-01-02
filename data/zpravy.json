@@ -1,22 +1,5 @@
 {
  "articles": {
-  "b696d169cc642b4a": {
-   "title": "US stock market: AMD vs Nvidia - which AI chip stock is a better buy in 2027; comparison, analysis by experts - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVzM1cDJLSU9DQkZRN2ZxWGoxV1FEM0ZONEN2Q0JVNWpMeUlmelBZX3FvTWY4STFiV0hqZ3VKN2FSMUJHVjVTNm9ITW81RG1fRS1wRDRzb1BQekpmel9Zc1I5dE11Sko4NDQwUHNMdzBKS3pNeGtfYk5oWGxVZ3lQeFpYbGdnejh0amRBMG5vU0JsR1FpZllRdkhmdmE3aVdxSDREVFFibDZHZG5LQVRzMV9wZmJOUHhLbHk4dWFfeF8xaXdSYU5xSWhiSVJSbldWaG1CZ2ozQTkwNjlLUWVwYVBmTXdPUHhxSVFwRnczM2g2dEgxTlNwUEg3Sk80NXgydEhxMtIBigJBVV95cUxPdm1TX081YU82WXhBNlJhUUxXTUt2bURVa19LNkhrZWVVaFJEZ29uQ1NZNUtkYXRLN0w5VHpKWkxfNEl5SlJsaXpQa0Q2MWVDNjRNa0dKVmZDSlpvMHo3cHJvaUdYNF9GQUJscHdwMVlvM1psX0x4UXRFTlFuZ3NmcEtUc1ZyLWpxcEtsWlhrd1pET1cyRHdvTC1aSUtCOHBnM282UW51Zjh6X3M3cGlpRWhFUnByLUpaMXJPbEhjYkRkM3Vsek1HcEFtbDBKR0NUY0h5a0VJSk9ORnpvZ2pIM29VeFJ3cXJ6TlVvbDUxYWhZOVF2TmtBWUw2SXZIUUZocHk0aUl5WEUtUQ?oc=5",
-   "summary": "US stock market: AMD vs Nvidia - which AI chip stock is a better buy in 2027; comparison, analysis by experts Livemint",
-   "published": 1798711903,
-   "source": "Google News: Nvidia",
-   "kind": "trhy",
-   "first_seen": 1798713084,
-   "id": "b696d169cc642b4a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "de35e739f08c1a0c": {
    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
    "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -56,27 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "8432b8b39c6c4066": {
-   "title": "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ0dHb19MX2tNVEVCZTFZdTN0b2Nld244NTlxY1ZDdnRWTE83aXZUdURXc19lRkJJS3FvV092RTFJWEdPbVA5WlpZa0J3WTd3SGQ4ekYzTm5aX2RyQnQ4Rl9DMC1oXzFYbGNTMnhCdGN6NDl1M1dzNHF4VUdiakk0Q1hsYmFiYy1YMjVYMkQwTlRZb1IySzVtY1lZb09mZWZJSzlDdElxMFRnN3dwSXpsbVJNVnkyaHYxaHU1TU94M1JLTTlXN3B3?oc=5",
-   "summary": "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal Stocktwits",
-   "published": 1798712389,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798713665,
-   "id": "8432b8b39c6c4066",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "107f176c7d34cba9": {
    "title": "DeepSeek AI Predicts Bitcoin at $61,000 by End of 2027 - Cryptonews",
@@ -298,25 +260,6 @@
    "words": [],
    "coins": [
     "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "3f85df8df9c9bf48": {
-   "title": "Bitcoin Reaches Key Quantum Security Compromise as Major Waystone Obstacle Is Removed - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lMFcxVkRwWElYOF9LbmZ0WFRmS19ocWZocS1QV1poSFhpSXRjTmRrakFKS0dBdFpxd1NBVVA3UkRQTW5nTGJ5S1kyV0JKRGpsOUdRNGFuRTFlWjgxd0d2VmNVcXA0QnRKSkVvQ2VqU1VuTzNtNVpzdGxFQW9ieFk?oc=5",
-   "summary": "Bitcoin Reaches Key Quantum Security Compromise as Major Waystone Obstacle Is Removed Kriptofoni",
-   "published": 1798711980,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798714922,
-   "id": "3f85df8df9c9bf48",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
    ],
    "macro": false,
    "crypto": true,
@@ -681,27 +624,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "2b7e9d31b90f93da": {
-   "title": "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZ2dGdmczZVdVMWRLMXF1ZG9HVy0tYi1TcXFDT2toU3QzdVRKU1RVaXJLSElrdWIwVERrdTNuSVlSdmxyUkNVQ3U4ZWxhQXJ5SzIzZWQzSDFlaUtLeU9jR0tueVRHc2NjNi1nTGw4Q3NiMzR6TXUzVzZVVHlKVmhna25CblMxbFhRWnFlRUJibkcwTGZIN05XRjl1UEpKa0FHQUw4bXFFNHRYdzRIUXpXRFVNcUFfandNWC13NGJWNzN6MGZVRjVyS051bmREajhVVDJ5QUd3N1BBek5ZcUxOakwweUNzaUtzcGY4Qg?oc=5",
-   "summary": "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal TradingView",
-   "published": 1798712196,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798716071,
-   "id": "2b7e9d31b90f93da",
-   "score": -0.482,
-   "words": [
-    "losses"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "7b3e545eb60866a4": {
    "title": "Bitcoin Active Addresses Drop 11% to Reported 2019 Low - Bitcoin Foundation",
@@ -4301,23 +4223,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "138dc535f5dd0f9b": {
-   "title": "January Affiliate Dual-Star Program: 450,000 USDC in Rewards for Affiliates and New Invited Users! - Binance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSURxdUh5Xy1TeVBJVktzRC03aXpVeUJjZ192MkkyUFhVd29pdlVnckxhcGxPcUI0ODBaN25IXzQzRjJ2Qzg3MmNmOGxFcFZ0RWpQTE1EZ3E2UUthYURIZDdzQUNwaUpTeEtfTXB3YlNqU2dmTVlnMW04M09vb1N3UUIzZVZkVkpxSjFPSDYyXzQ?oc=5",
-   "summary": "January Affiliate Dual-Star Program: 450,000 USDC in Rewards for Affiliates and New Invited Users! Binance",
-   "published": 1798712353,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798726875,
-   "id": "138dc535f5dd0f9b",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "52ceaec505b6706e": {
    "title": "Binance Alpha Trading Competition: Trade Impossible Cloud Network (ICNT) and Share $200K Worth of Rewards (2026-12-31) | Binance Announcements, Binance News - Binance",
@@ -21235,7 +21140,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "27bd6f43ebed73d6": {
    "title": "Fed Minutes Show Almost All Officials Expect More Rate Hikes in 2027 - immigration-analytics.com",
@@ -25513,7 +25418,7 @@
    "macro": false,
    "crypto": false,
    "big": true,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "9b89348930e5d233": {
    "title": "Ethereum price on 1 Jan at 5:45 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -35307,7 +35212,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 2
   },
   "ba0cf81268413a34": {
    "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026 - TheStreet",
@@ -36075,7 +35980,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "0ed2b581eb91b20a": {
    "title": "Dogecoin price on Jan 1, 2027 at 8am EST Crypto Prediction Market - Robinhood",
@@ -39986,7 +39891,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "3f5082a864e6adbb": {
    "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -40628,7 +40533,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "23c8a6a22c70c452": {
    "title": "Dogecoin price on 1 Jan at 3:45 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -40868,7 +40773,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "151b8d6fbf965881": {
    "title": "Crypto Market Value Falls 5.94% to $1.76 Trillion as Bitcoin Drops - TOKENPOST",
@@ -41247,7 +41152,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "4fac4f8d6d4bd55e": {
    "title": "BNB Price Prediction: $446.60 tests support as Binance Futures leans long but momentum stays weak - Blockchain News",
@@ -44013,7 +43918,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "09adfe6a342fd8e3": {
    "title": "CyberLeek Price Today in Australia | CYBERLEEK to AUD Live Price & Chart - Binance",
@@ -44084,6 +43989,63 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
+  },
+  "af6eb6554ba804c3": {
+   "title": "XRP Price Mirrors Pre-2024 Rally Setup as Analyst Eyes $6 in 2027 - Coinpedia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZE56ajJaSTRBMDk3S1A3ZkdrWmFPSG9sNHh6SXpLOW1ERnMzck5VOVNxd0dnRGZQdlp6Sld2cTBEcEJKSVNsU01FUllkZ21ZS3kxTTlmel9WalBoTEYtRW45amd2WkdBUnFyakZXcFRrRzlpMjYwSzIxZlZFRTBHYjZ5WHZJYzlPN1hUYjJ4Vy1wSXRfWGVKNjl4alRkNnUyc296MkF3aWJsd9IBqgFBVV95cUxNZE56ajJaSTRBMDk3S1A3ZkdrWmFPSG9sNHh6SXpLOW1ERnMzck5VOVNxd0dnRGZQdlp6Sld2cTBEcEJKSVNsU01FUllkZ21ZS3kxTTlmel9WalBoTEYtRW45amd2WkdBUnFyakZXcFRrRzlpMjYwSzIxZlZFRTBHYjZ5WHZJYzlPN1hUYjJ4Vy1wSXRfWGVKNjl4alRkNnUyc296MkF3aWJsdw?oc=5",
+   "summary": "XRP Price Mirrors Pre-2024 Rally Setup as Analyst Eyes $6 in 2027 Coinpedia",
+   "published": 1798882073,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798885264,
+   "id": "af6eb6554ba804c3",
+   "score": 0.782,
+   "words": [
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "1612f0f03562716c": {
+   "title": "How much of your 401(k) is riding on Nvidia? - USA Today",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkhNU1hnRnJYZGJiLWI3bkk3T2JmRTVudldsenBXYklkRFFpb3BObTJoY2IwdThFRVFhRmhrenR3T0toZHhfNzhIUGphZE1GQnhyZTJ1QUE0RlU0Tm93WVJ4OEdlZE15NGhMVjhYTVo3LUQ1N1lucHJCaGZLMHlmVk5qdkh1dFBfMFFrTVlfWlMyd3Zt?oc=5",
+   "summary": "How much of your 401(k) is riding on Nvidia? USA Today",
+   "published": 1798884120,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798885264,
+   "id": "1612f0f03562716c",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bba964ebad4b85d8": {
+   "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDdJOE0wdGVfTXpTUnR1OVRZMnRMaElZLUVMUW1SajNiYk1wV1J3Mm5XcUJIeWNHWWdvRE5ZR3B5VlpydXg4WXVXU3ZlTWZCYUNURFVMZE5ocDR6ZmlOOG93NVExVVNGNWVPNHl3ZDVRaFRHbXJqYUM1NDRqR2FidGJ5MFlJaUZ4RWowTHA0TjVjUENZOWlpX2NMTTlLMHhwR2xxdGRaOXFCY0pnSFZ5VmZHN3jSAboBQVVfeXFMTV9YTzk0SVlLYXhDRmE3M1B2VFQ2RG9rS2pIXzNtdUdaTmVEMXNON3JEYVpPT3ExbUNsSllsc3drdVBxWEp0Wm9SSE16eVY3ZkpuSkd4VkI0UzRhTHVFWkpmWmhWTkVEdUJBT0hPdElGaWpyeTk0ZFFVTU80THBJMDl2NTd2cmhZenpteFJzVWFkNnBTLUV3eno1N3FLV2NjMnVLaFRhWExxOVFGOTV6UFBEMlNfQ01wc0J3?oc=5",
+   "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight ABC News - Breaking News, Latest News and Videos",
+   "published": 1798883335,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798885264,
+   "id": "bba964ebad4b85d8",
+   "score": 0.422,
+   "words": [
+    "reserve"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
