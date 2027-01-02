@@ -1,24 +1,5 @@
 {
  "articles": {
-  "94ae07c814040922": {
-   "title": "Waystone Authors Will Let Bitcoin Users Keep Current Signature Curve in New Addresses - unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3FVclpHWGtfakpzRlhqUFpmcENUZlZJYnpVMjQzaHNoTUQtZDJwbGFqV2pyaElaMTg4SFBPTW9NSEFkV3JkZnN0Tm9pckdfYWdJYlV1enJFdkFyYk15Q0EySzlRbFFBcm1hUzgwYXY0V29SS04yZk9wUVl5SENtTkNPVHhBaGpsdUU5b2JaTThNNU9xbnU5dDlXbjdKeUlyZHlBMDJlcGtOVXFsbDk1SERwM20?oc=5",
-   "summary": "Waystone Authors Will Let Bitcoin Users Keep Current Signature Curve in New Addresses unchainedcrypto.com",
-   "published": 1798717500,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798718498,
-   "id": "94ae07c814040922",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "e1fddd68dad02d00": {
    "title": "US Spot Bitcoin ETFs Near First Annual Net Outflow After $7.4B Exit - Bitcoin Foundation",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTGlXMGswTkVrZlo2Rm5QOU9NUVdqNE1zVzA3WDk0cTg2MlRiRmI5OXozSXRnUlJFS095ZTRkZ3JxeWU4bmhNSWtPQnFxb2tOZHZnWk1fZDlZU00zeEtfOTNrcHN2MXExNVcwd1ZkYkhxMmloY3pwQzZuaDdubXFZaXgyNXVrbnNMMXYzR1AxdWFsb1RJUGI0ZWhwamtzZkpqX3hzeEpTZGRBdXV6R053?oc=5",
@@ -58,27 +39,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "0f8d8884d73458e0": {
-   "title": "Bitcoin Capitulation Deepens as Loss-Making Binance Inflows Hit Three-Year High - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14RURuOUJYd0preTN4WVFSelJLVk1WTExBZVAtS25qeVIzSXlJd29zb1pYUFVMbVN1djZaMldUS3JCV3lvb3I0Q1ZGZTVCdTlnZjF1VVhxcEVEcnZxMjBoUG1kZzc1OURBc202SWdlNnQ5ZXJzZFliNGNNRHo?oc=5",
-   "summary": "Bitcoin Capitulation Deepens as Loss-Making Binance Inflows Hit Three-Year High Kriptofoni",
-   "published": 1798717440,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798718498,
-   "id": "0f8d8884d73458e0",
-   "score": 0.716,
-   "words": [
-    "inflows"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "eb64421bf4946440": {
    "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027 - Yahoo Finance",
@@ -248,25 +208,6 @@
    ],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "d726be2a38c4fc6f": {
-   "title": "Bitget Omnibus Custody Launches With Copper as First Custody Partner - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEkyLVpZQkVHdVdDb2ZnTEdSbE9hLTU0UThHSllPZzFyY3ZhNS1JNUdUQ0tsY1E2VHBfbEFCR3VreVZrbFo2SXFCbDZnTUtuc3Z1UFdOZHJray1Rb2NtQjFQZFhKdHhRc2lNc09ha0JIUnBRR2EtQWpjTm5DWktEMVFoenNYUGN6b1dr?oc=5",
-   "summary": "Bitget Omnibus Custody Launches With Copper as First Custody Partner CoinGabbar",
-   "published": 1798717560,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798719067,
-   "id": "d726be2a38c4fc6f",
-   "score": 0.358,
-   "words": [
-    "launches"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -1570,27 +1511,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "e2c0ce5c586b11d3": {
-   "title": "Warren Buffett Called Bitcoin “Rat Poison Squared.” After Its 44% Plunge in 2026, History Says He Was Right About 1 Thing - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQVkNuNFNrdE96b2ZoQW45OXVxYkhFa21DOVFXUF9nWVBFVEVxZmwwbFlRNGRiUG1YWUFyNTlXakY3UkZraWpKajlTVEdDUzNUcHE0a3J2RUNSNkdJeGtkZ3hzTndwN2ZWV0Zyc2tsLV9XUlBERUlxaXpKUEtLS3g4YkdueG5FNVVCTjFtMDB5MDBQUm5EXzZIWmJ4Q0hCYVp0S1VmSkxnbWxuazZTbjZTUzRrUWNJWWJacEIzM0VsU1NXVVFJakJvWXJwWkdiVXhIQ0tVMGlpRTlQdDZwZDBPVGExREZMYnRtUGM0UWZ5amtMQmVSOEhFazNMQnlBdWtxbC0wVHVnZnMzOWdVUHNMUHM1NXlqUWR1NmN1VTVkMFkwR2w3WkJxMnpBRQ?oc=5",
-   "summary": "Warren Buffett Called Bitcoin “Rat Poison Squared.” After Its 44% Plunge in 2026, History Says He Was Right About 1 Thing The Globe and Mail",
-   "published": 1798717294,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798724472,
-   "id": "e2c0ce5c586b11d3",
-   "score": -0.874,
-   "words": [
-    "plunge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "ecdef1a219a6dd54": {
    "title": "Galaxy researcher revises Satoshi Bitcoin mining estimate - Crypto News",
@@ -5707,23 +5627,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 3
-  },
-  "0ea0132ae20c2f5c": {
-   "title": "Iran Gives Central Bank Authority to Regulate Crypto Exchanges - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYVJUQ19LY1Naa2oteFkyN29fOUo1TllsTkVLVDdURzBLOWRzZXg2dzd4aEU3cnhQTlZHMWFVdnp3NDd3NlliQjlRM1JZbHd4bmp5b0JEY3BsUWdoem5GOTA1MDFnWkhqZHdMS2lwMGRieVdxMzNGV1lYbFVlSGtrQXhyN2xRVW9oQk5QX2otV1hzWENiZ09SdzVJQWlRcXBnRXc?oc=5",
-   "summary": "Iran Gives Central Bank Authority to Regulate Crypto Exchanges CryptoRank",
-   "published": 1798717666,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798737685,
-   "id": "0ea0132ae20c2f5c",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "4bdbb505a2b7b2bb": {
    "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target - Nasdaq",
@@ -20306,7 +20209,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "49a23194a3f7648d": {
    "title": "Nvidia Stock (NVDA): 2024’s Price, 3.7 Times Profit a Share - FourWeekMBA",
@@ -20637,7 +20540,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "2381e3bf5f663708": {
    "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - The Globe and Mail",
@@ -20955,7 +20858,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "0ca71a6069de6251": {
    "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft - The Motley Fool",
@@ -21203,7 +21106,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "0e2e13410101c945": {
    "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15 - AOL.com",
@@ -21330,7 +21233,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "5d3ccffc6e3f526a": {
    "title": "Ohio Signs Law to Limit Data Center Power Cost Shifts",
@@ -25277,7 +25180,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 6
   },
   "b01ddfdaf8ec4f77": {
    "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - AOL.com",
@@ -36860,7 +36763,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "8f1096232ffdf84f": {
    "title": "Altcoin spot ETFs: Eight assets see outflows, five record no net flows - TOKENPOST",
@@ -37357,7 +37260,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "cc2f57e6386a768e": {
    "title": "1 ETH to PEPE - Ethereum to Pepe Live Exchange Rate - Bleap",
@@ -37395,7 +37298,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "99c77bc81cb5ca7c": {
    "title": "Cardano price on 1 Jan at 4:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -37897,7 +37800,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "5c818aa9759db79a": {
    "title": "Ethereum price Today at 4:00 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -37935,7 +37838,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "d23088b93019ffdd": {
    "title": "KAVA up +58.86%, BTC -4.62%, Quant is The Coin of The Day - Daily Market Update for Jan 02, 2027 - CoinCodex",
@@ -38316,7 +38219,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 3
   },
   "23c8a6a22c70c452": {
    "title": "Dogecoin price on 1 Jan at 3:45 pm ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -38486,7 +38389,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "e3c8f3a41eef9359": {
    "title": "Monad MON - Blockworks",
@@ -38880,7 +38783,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "4f8db15bffeea997": {
    "title": "XRP Ledger XRP - Blockworks",
@@ -39683,7 +39586,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e7eef6d49f995156": {
    "title": "Four banks raise deposit rates in new year as Singapore dollar rates rebound - 联合早报",
@@ -39840,7 +39743,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "9f00610f4dbb2bf4": {
    "title": "XRP News: Why Falling XRP Exchange Inflows Might Not Be Bad News - Coinpedia",
@@ -40432,7 +40335,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "8cf5ed9a2cfa5b8a": {
    "title": "XRP Ledger Liquidity Data Shows $18 Million Discrepancy as Months-Long Valuation Error Is Corrected - Kriptofoni",
@@ -40647,7 +40550,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "8f1ed6f3122674c8": {
    "title": "Dogecoin price on 1 Jan at 11:30 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
@@ -41278,7 +41181,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "50c3f38e4045309f": {
    "title": "ETH drops below $2,300: can Glamsterdam news stop the selloff? - Longbridge",
@@ -41665,7 +41568,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "bf27b2457ef1f180": {
    "title": "XRP price at Jan 2, 2027 at 6am EST Crypto Prediction Market - Robinhood",
@@ -41684,7 +41587,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "4f3b3d6c7d5cc6e4": {
    "title": "STONK (stonkfun.xyz) Price (STONK/USD) Today | Live Price, Market Cap & Chart - Binance",
@@ -41701,7 +41604,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 1
   },
   "09adfe6a342fd8e3": {
    "title": "CyberLeek Price Today in Australia | CYBERLEEK to AUD Live Price & Chart - Binance",
@@ -42657,7 +42560,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 13
+   "cluster_size": 14
   },
   "0b2e300430df0f91": {
    "title": "Democrats to Take Control of Congress as Crypto Panels Change Hands - TOKENPOST",
@@ -42981,6 +42884,199 @@
    "words": [],
    "coins": [],
    "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "f33bff0097319774": {
+   "title": "What happened to the bank bailout Satoshi immortalized in Bitcoin’s first block",
+   "link": "https://cryptoslate.com/bitcoin-18-genesis-block-bailout/",
+   "summary": "Bitcoin turns 18 on Jan. 3. Britain has already sold its last shares in Royal Bank of Scotland, but the cash it got back fell about £10.5 billion short of what it put in. Bitcoin was 16 when the government sold its final stake in the bank, by then called NatWest, on May 30, 2025.… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst ",
+   "published": 1798890208,
+   "source": "CryptoSlate",
+   "kind": "krypto",
+   "first_seen": 1798890510,
+   "id": "f33bff0097319774",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "dce5435d9cb034c8": {
+   "title": "‘Bitcoin Has a Long Way to Fall,’ Peter Schiff Makes Bearish Predictions for 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMjBlU0ROMEhlenQ2Ulg0M1lsYmN3bE5aSm1XREpJVW9vQjN6TW5fUl8zV3B1aTJiQ25RdUYyakJyMXpCeDVOeVdrbjVUbURBUm5KdV9vZjdxTW92eDRoS19LZ2YyTHN5d2dtZk9jVktHUklWb001YnBFeVNVS2tVWnpMUUNLM3NscG44aXlfT2JTNFNodm5DYmNPcS1BNDFkWHlMbDBYdUhQbDJva3FyMjdtRXM3cGVBdUZHa3Q5NjE2M2tfNndsQ2xaUEdzSG1veFE?oc=5",
+   "summary": "‘Bitcoin Has a Long Way to Fall,’ Peter Schiff Makes Bearish Predictions for 2027 TradingView",
+   "published": 1798880388,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798890510,
+   "id": "dce5435d9cb034c8",
+   "score": -0.874,
+   "words": [
+    "bearish",
+    "fall"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "bbd9b44a1836f64f": {
+   "title": "ETH price range on Jan 2, 2027 at 6am EST Crypto Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDVFRHJZekZqeFBNdXZmVWQ1WWpOTU9LTzZMM094NkVaSnd3UVRvRzZPNXlKTHE5bWI5cDd3eFFTS081WHhDTXJjLWtEM0puSVlfZmJwQjlRaVIxaTAyMXZaRFI0RXNqMzVKN3BMSlo2YzV1Sko3ODZKWTBueWN5RjU3Z2tBNUtYZFllc2dPNFozMUxKU0lSZjJTbFhKcnRTaU9kNlJaU2xmN1R4RDc0NG5xMDI?oc=5",
+   "summary": "ETH price range on Jan 2, 2027 at 6am EST Crypto Prediction Market Robinhood",
+   "published": 1798884241,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798890510,
+   "id": "bbd9b44a1836f64f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 14
+  },
+  "393ca38da1c15012": {
+   "title": "XRP Slides Below $0.72 as $750 Million Ripple Unlock Adds to Year-End Selling Pressure - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wNDhiaTY5T2lWOFJJRkd4MUt0NlBxTU1fdktxX3lybkZteHBqNEdBT1hXbGFhbWZXcVlWQ0pQcWdYVGsyNjFvcWg5dGNBdzRlWlJlZEQwVUNBMzFVd19OYnFVaF84U0plR3BpQTAwdEhrUFNEV3c?oc=5",
+   "summary": "XRP Slides Below $0.72 as $750 Million Ripple Unlock Adds to Year-End Selling Pressure BigGo Finance",
+   "published": 1798878900,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798890510,
+   "id": "393ca38da1c15012",
+   "score": -0.537,
+   "words": [
+    "slides"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "9e86d53d23ee4dd4": {
+   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UMVJUSk1fWEF3NGFZLUUyT0NETWtvNlktaGtrSGdCSlktOUJ3NFVrN3dDVURyTG9BeHhlVWZIZEY3SDJCVDUwU2ZlOGczVHY0YlFGWkJB?oc=5",
+   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
+   "published": 1798834893,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798890510,
+   "id": "9e86d53d23ee4dd4",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 4
+  },
+  "188d6aadd6ad4d36": {
+   "title": "Avalanche (AVAX) Records $212 Million in Monthly Net Bridge Inflows - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOTdadW1HS1FReFZrM05hb0g0SEsxVmZnRTEycFJnZmZFLU5DcGJDbU80a0ZpZmR3Y0JMM25xcl8xNHpjbG9iMnR3RkV6c2xWTjVSNTZBX1VnR1hzRmpteVBzTGp4X1F2NHlVa2ZFTkdrZmdRNlgtQVJrSDA3UzR6R25n?oc=5",
+   "summary": "Avalanche (AVAX) Records $212 Million in Monthly Net Bridge Inflows Kriptofoni",
+   "published": 1798890000,
+   "source": "Google News: avalanche",
+   "kind": "krypto",
+   "first_seen": 1798890510,
+   "id": "188d6aadd6ad4d36",
+   "score": 0.716,
+   "words": [
+    "inflows"
+   ],
+   "coins": [
+    "AVAX"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8636332a646a7f4e": {
+   "title": "Litecoin (LTC/USD) CFD Trading - ThinkMarkets",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kZUQtd0tyZVA4N2pVWTc1eHdleHBaSm5FRDVKMU1FZjVzOGlzdFJNOXozbl9NazhOWkVrczJfcWZFeHhndXhFVkRDN0lzeV92V2FPMXozbG9WR2NJdHdBcTFyUlliZjZNRXc?oc=5",
+   "summary": "Litecoin (LTC/USD) CFD Trading ThinkMarkets",
+   "published": 1798875541,
+   "source": "Google News: litecoin",
+   "kind": "krypto",
+   "first_seen": 1798890510,
+   "id": "8636332a646a7f4e",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "LTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "78ec3b84e2c6e5e4": {
+   "title": "Crypto executive orders: what Trump has signed so far - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92Ql9SeC1VcXFNb2JWZHBKRGpYZE12eEJ0U1M2X2RPZjBaUERnem5zZFdzc182Y2hiMzVFay1na0dWblh0eG8tTDFBdGJaTjI5MGFJVzVTUFNsZw?oc=5",
+   "summary": "Crypto executive orders: what Trump has signed so far Crypto News",
+   "published": 1798827934,
+   "source": "Google News: crypto regulation",
+   "kind": "regulace",
+   "first_seen": 1798890510,
+   "id": "78ec3b84e2c6e5e4",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "75c24e82f3eeb481": {
+   "title": "Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027? - The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUFdEZVh2TnRpM181TnZFd2tkakstWjlzRW0yVXVWdjdvS0hUSWN2SlV5UngxT3FuVTl5bTd1bVlubDExRVlWRWhFQzhmczJrazR5Qko5Y3NPcFpPOVIzWVBLN1BBOUhqZXR2cEktM2N3cThLRHNXLUgzanNuTDU3RG5ZVTliejVFRmhUN2F1X2NiMWJoNGtUNzBkcGlqLXpkbmdURTJWQk1RX1Bpc01pVWQzN1MwNG5kUGlpbU5FNzR6enE1NC1BQ1IwWjF5MllHWnFoMUtDdWpya2ZmUnNCM01BSjZ6NS1kZWt1ekItYUxKaEpvVWRvanVjOA?oc=5",
+   "summary": "Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027? The Globe and Mail",
+   "published": 1798887133,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798890510,
+   "id": "75c24e82f3eeb481",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "866af87f78d7cb08": {
+   "title": "Global Markets Rise on Fed Minutes, AI Concerns, US-Cuba Talks - rswebsols",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2QxZ0dWZGRlSnVvQ1NROWtpRXRJb20za1B4V3BPRzBhWmJqTlZQUU91bWtjbU81b3JxdUxHSjhwZDBxR0l0Vkg4NjFlRS1KOTZfWmJvcXJOTnUwaWE0c1RIWi1wdmNHWXpqcG1SZ1FmUHFXYk5VcUwwSVNlSVZJRVhQZ3VEdERmcTRmd09zbktmcHVwSmNfb204VEdqS25SdkUzcUtBQnJVMHpGR3ZUV0dxN1ZjT1RYaE5xUGRDWGxVNnpMd1cxNnZtLTQxZHI1MWZn?oc=5",
+   "summary": "Global Markets Rise on Fed Minutes, AI Concerns, US-Cuba Talks rswebsols",
+   "published": 1798837200,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798890510,
+   "id": "866af87f78d7cb08",
+   "score": 0.422,
+   "words": [
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
    "crypto": false,
    "big": false,
    "cluster_size": 1
