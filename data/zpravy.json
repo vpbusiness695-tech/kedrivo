@@ -1,24 +1,5 @@
 {
  "articles": {
-  "6b5b4323fd52084a": {
-   "title": "TRON Sets Jan. 25 Deadline for Mandatory Node Upgrade",
-   "link": "https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade",
-   "summary": "Antisthenes changes how nodes download blocks. Stricter rules for validating signatures in blocks and closing the remaining Bancor pool operations require onchain votes.",
-   "published": 1798706516,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798707068,
-   "id": "6b5b4323fd52084a",
-   "score": 0.38,
-   "words": [
-    "upgrade"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "90a69f489de41573": {
    "title": "Alibaba’s Qwen Audio 4 Live Alpha Tops Customer-Service Test",
    "link": "https://thedefiant.io/frontier/ai/alibaba-s-qwen-audio-4-live-alpha-tops-customer-service-test",
@@ -38,25 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "5336ef944fe8d6d8": {
-   "title": "From Bitcoin mining to leasing AI computing power, when will IREN (IREN.US) “mine” free cash flow for its shareholders? - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT0IyX0VvaWVrR0NSTEFEbmt6bFlSNEMzRkkwbTlHREVFQndUTWRCOXR3YnZHQjVkNE96TzFwaWhtY1BwRFF5S0RLXzltMjJCeTNMMUtpSmY1UUFHTHA3cVFtWXMtdnZ1MUxCdDhCRmZOSWh6SC1CS19ybjlwTkRoTmFjVnBzb0p0RVk0MngxN240LVIxZm9ZOHRFRHpsNGhnMlNxUUFn?oc=5",
-   "summary": "From Bitcoin mining to leasing AI computing power, when will IREN (IREN.US) “mine” free cash flow for its shareholders? Moomoo",
-   "published": 1798706466,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798707709,
-   "id": "5336ef944fe8d6d8",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7dce9568c31e5c9b": {
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ob3IyZFJESDVHMHdwMGxJRFB0ekN0ZkY5eXRWR3RNb0lMUndZS3A0V21wQ3JOQmxZZEdReUkzMWhzOUR2RWxwckxWQ2ZTQmpOQThVQUxUNEw?oc=5",
@@ -72,26 +34,6 @@
    ],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "bbe52285f32ac047": {
-   "title": "BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rUEZMc0c5XzZobzNXdzFuSnFyZmx1MjFKQ0l5TDQ1dWNJNlpYZlkwSWV1akxNeHpybnFFbHp0N0hsNE55Q1Z3YVgtTERnVFYxMVNOaVp3WE1jU01B?oc=5",
-   "summary": "BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds Cryptonews.net",
-   "published": 1798706677,
-   "source": "Google News: avalanche",
-   "kind": "krypto",
-   "first_seen": 1798707709,
-   "id": "bbe52285f32ac047",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ETH",
-    "BNB"
    ],
    "macro": false,
    "crypto": true,
@@ -131,23 +73,6 @@
    "coins": [],
    "macro": false,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9576a3845781e89a": {
-   "title": "Fed officials saw further rate hikes in 2027 as inflation remains elevated, meeting minutes reveal - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNEVzUURjOXVYNGFCUUYyYURjejVCVnlxLTVuZ1JmZ0FlZUlaVjQ0ek0yalJiMVRqQjR1MGpqa09kOXlvNTJQT3NMN1pyRkNGV3ItYjFsVjB1bFVjMkxfZEg1dDRsTEt6UXgxR2U5amowS3RVRF9JYkI4WVNacXl0UXpMNGIzdGNlZDlpd2xNTHE0dGwyYlNPejlmMHBucnk2WlBGQXJQM3ZDazM0clJCZ0R6U2hjOE15c2JCUHdjUTAydHp5QXJrLXVfNmlGRUN6TzB6QlBIYWNNcTROeVhsWVJmSFpmTEhXdVpmRTU3MXhWM1JSVmxKZklxTXg3Z044VHp4Ym1xelBwOU1vdUxrWnRySk1XUdIBmwJBVV95cUxOdWthM2ZsUXEycTBZVHNDVjBCamFvQTF0LWxXYTl6ckxVNEVWUGJ2b0U4d0ZBTEt2RW1NWUMyRFgxWkZzdmNGX1lXSGtQT2NXSFhNRXZMNHlTSmN5TFFtZ3dKQWpfbldEWlA2Y1FWb0NZdHhfSVFITXZWYmI5RDFibVFLSmFQRFVrYzJ5ajBhYjdqOEpTeXg5MHY1TlhkNEpVVG9za0lwSy1IVEN3MXAyTXVURUd4ejhxZHBEVWN0RTNSNnNUYU5xd2RHb3dHeFNnMG10YjRrdkY0OWxVcGxmaTZDcjd6a0U5Wkg5UjRQSnRTSG52Nk5pdWRrV1ZoN04wT0lJRXR6VHZvcHBsMGhuTFh6emE4dlNZY3JN?oc=5",
-   "summary": "Fed officials saw further rate hikes in 2027 as inflation remains elevated, meeting minutes reveal The Economic Times",
-   "published": 1798706632,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798707709,
-   "id": "9576a3845781e89a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -557,25 +482,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "ec91a3c192139fc5": {
-   "title": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZHJ3WFJXVDZnenFVOTRvTzNNMS1LenljSXNqQVBJTldWX2RTSktGcDFSSlh5YVBIQUFmWW4wR00tUlUzTkNBcWV6V0lfSWxHd1hWRmgtbVFOeXgzTzFHdGdZSGlib1hGTzY3SEV3aWE4c2dsM2dvZnJMR09rYVFFelBhZGMxMXo5MVRjazladGM1SjdvQldNdGtEYU15NjB1eW9CTFZrLWYxT3NFeUR2ZXl6Q0RhT3F3endmU0RHaXduUHJTQW1SMmxMaEc2bzl4NkU2WjJHWXRoOEJkNDdtaWM1Vko?oc=5",
-   "summary": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions Anadolu Ajansı",
-   "published": 1798706815,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798709489,
-   "id": "ec91a3c192139fc5",
-   "score": -0.834,
-   "words": [
-    "rate hike"
-   ],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": true,
-   "cluster_size": 1
-  },
   "a16ab5241f7bcc4b": {
    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report - The Block",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFZvalEtWW5CUng3WWJtLUc3cTR4MFpYMDdDdTJUZ3dTSjIzTXZfR1JiWHAzd1hVV19FLWJVSGN5aW1xZTRiRE5HTDhZUHE2a1JSUXN2QWY3NkppdDFXWXpCaU1pcnZWQ2pqa01xQTVmUUVHU3FzYVhyVnd6MW4zYnlGR1V5MmcxTlYzZW92dF9tYWFqcDlXTFB1Vmcza2J6?oc=5",
@@ -685,26 +591,6 @@
    "words": [],
    "coins": [
     "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7ccd301fb664173c": {
-   "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbE5fTmViN2dnMGRyRWdZRVE5QjZBNEFrUlNTYm9XdWw1alFUSTk3UGkyZXFVZ3RBek54a05WMEdQaHpWQWVxQTlxZ0w1NmlCSmJPWFJhS05CTFNCOENxc2lldzJlUC16dnpadzVwRzhNZThnWEZEckFTdFpMR2RmMDUxOU9xa2ZmLVNCeWhCSlpwQUdsYlFnRnJrY0lFQXBGZ3R6N1hEZEdqUncyMUow?oc=5",
-   "summary": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? Forex.com",
-   "published": 1798706728,
-   "source": "Google News: ethereum",
-   "kind": "krypto",
-   "first_seen": 1798710672,
-   "id": "7ccd301fb664173c",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "ETH"
    ],
    "macro": false,
    "crypto": true,
@@ -2817,25 +2703,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "fc4eca1a837621c2": {
-   "title": "Best High-Yield Savings Accounts of December 2026: Up to 5% - NerdWallet",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NdV9qYWliMjhwUER0ZE5VekVvZThtcDdxZ2RVRkFaajktOGUzT1FsX3hvRVBOU3ZXWTBkVlkyWXBsZ1pLcUNhemtyTm80U0ZDYXdtcnphVWFYYVYtZXpxMVlHcDlxTUE3bkMyRXJEUy1oLXMxazJ6SHdmSXdDRWs?oc=5",
-   "summary": "Best High-Yield Savings Accounts of December 2026: Up to 5% NerdWallet",
-   "published": 1798706815,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798717280,
-   "id": "fc4eca1a837621c2",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
   "adeec74cb8a4af50": {
    "title": "FIGHT price today, FIGHT to USD live price, marketcap and chart - CoinMarketCap",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMM1QtZ1lKcmFaaUxtUXJJR0NOaHd5QTdSblI2MWo5OUdEandLQ0lQa3huZnlOUEY5ZEtDR2d2RnFRbEQ1R2JzbWgyYVM1YVAwTDdUal9DbnktZw?oc=5",
@@ -3952,25 +3819,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 1
-  },
-  "9248e61d599f3f0d": {
-   "title": "How high will Bitcoin get in 2026? - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iSDdWOEgtVlpGbGEzUzdONzl1Z3JQa1EweFBWaFZVZWM4ckF4eWNJZ2dqS0F1VUVYUS1kNUI4X1hyWFlFMzd4a185Nkp2NWxJZWdjTXBhbUtfYWtGZG9wOUJQaVdaSlRPYV9yLQ?oc=5",
-   "summary": "How high will Bitcoin get in 2026? Coinbase",
-   "published": 1798706851,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798720877,
-   "id": "9248e61d599f3f0d",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "f743ea1c0d3a8b3c": {
    "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
@@ -6092,28 +5940,6 @@
     "up"
    ],
    "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "754d73a6903c07a9": {
-   "title": "Crypto Market December Recap: BTC Reclaims $50,000 in V-Shaped Rebound, USDT Surpasses ETH Twice Ahead of 2027 Regulatory Showdown - TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnoyclpnNHA4S0RRNDBzcG9TajFRcXVZUjhBNXd0eVdnTVdYZnZMYzluaGItZi00M013dlowTXYyd0xiLXk2RGJtQVVaOFpqYzBQWk85bEJSU0drTUlPV0stcXQ3SjB0UnFFWmJCMnRRMWZVTk03Y0pWM0E3b20xckFfa2JYVzdSWTZZYjkzeFoyQ0Rjb01Sd1ZqbnphUVZwQS1ob2pLQ0R4R3ljNmNCUGhfQV9PRFpWV3c?oc=5",
-   "summary": "Crypto Market December Recap: BTC Reclaims $50,000 in V-Shaped Rebound, USDT Surpasses ETH Twice Ahead of 2027 Regulatory Showdown TradingKey",
-   "published": 1798706814,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798726875,
-   "id": "754d73a6903c07a9",
-   "score": 0.635,
-   "words": [
-    "rebound"
-   ],
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
    "macro": false,
    "crypto": true,
    "big": false,
@@ -21472,7 +21298,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "91f841df5407c045": {
    "title": "Why Is Crypto Market Down Today? Liquidations Rattle Bitcoin - CoinGabbar",
@@ -23066,7 +22892,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "4cecfe2b269e67a7": {
    "title": "Seoul Police Probe Bithumb’s Crypto Lending, Reports Say",
@@ -24694,7 +24520,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 4
   },
   "be3a1b24549e773a": {
    "title": "South Korea Shifts Crypto Security Certification Reviews to Financial Institute - TOKENPOST",
@@ -41282,7 +41108,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "8f1096232ffdf84f": {
    "title": "Altcoin spot ETFs: Eight assets see outflows, five record no net flows - TOKENPOST",
@@ -41779,7 +41605,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "cc2f57e6386a768e": {
    "title": "1 ETH to PEPE - Ethereum to Pepe Live Exchange Rate - Bleap",
@@ -41817,7 +41643,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "99c77bc81cb5ca7c": {
    "title": "Cardano price on 1 Jan at 4:00 pm ET Prediction & Odds - Cardano - OG Prediction Markets",
@@ -42319,7 +42145,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "5c818aa9759db79a": {
    "title": "Ethereum price Today at 4:00 am ET Prediction & Odds - Ethereum - OG Prediction Markets",
@@ -42908,7 +42734,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "e3c8f3a41eef9359": {
    "title": "Monad MON - Blockworks",
@@ -43171,7 +42997,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "0fe9d31881f19ee3": {
    "title": "Bitcoin Creator Satoshi Nakamoto Could Be Unmasked By AI In 2027 - Coinpedia",
@@ -43283,7 +43109,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "a99315df5cfe4e6d": {
    "title": "XRP price at Jan 2, 2027 at 3am EST Crypto Prediction Market - Robinhood",
@@ -43302,7 +43128,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "4f8db15bffeea997": {
    "title": "XRP Ledger XRP - Blockworks",
@@ -44262,7 +44088,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 7
+   "cluster_size": 8
   },
   "9f00610f4dbb2bf4": {
    "title": "XRP News: Why Falling XRP Exchange Inflows Might Not Be Bad News - Coinpedia",
@@ -44340,7 +44166,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "e7bc53d55e1a4363": {
    "title": "Key facts: Strategy raised $24 billion; ended eight-week Bitcoin buys; added 182,500 BTC - TradingView",
@@ -44814,6 +44640,65 @@
    "macro": true,
    "crypto": true,
    "big": true,
+   "cluster_size": 1
+  },
+  "f7489c3f72389bf5": {
+   "title": "Espresso’s Bitcoin Quantum Test Ran Without an Upgrade - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcUlUckVtQU9nYXN5MEMtNDNTb0RBX1Z4QmhGYVdJUUV6ZGhNUFRnazJvcU5aOGU4WHpGRFpCMFI0Tl9lQ2g0aVlwLURGVklpNzVTRmhxR2ozYWo5TGZhcGV0SE5Ua2RrTTZVd3FoVTVmYy1XT0ZzVnNVeHJwbGQ3emtEM3FrUWtqVXFiMjJzMUg2LXhQ?oc=5",
+   "summary": "Espresso’s Bitcoin Quantum Test Ran Without an Upgrade The Defiant",
+   "published": 1798879388,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798879866,
+   "id": "f7489c3f72389bf5",
+   "score": -0.397,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "850c9cb111192263": {
+   "title": "ETH price range on Jan 2, 2027 at 3am EST Prediction Market - Robinhood",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMjN2Y2RmRjZkLWNIRjJneGZqOW1mcThPSlhTRTNzTkltdWxuX0ZBenl3ckFiNTZqeVhVcXNkV2JVMU9yNTN5cnU2b2NtS1FJeG1OSG9Xd0hCQ2M2VU5QU01HR2pTUDlWMkdudlV4c25SM3BaVXNuSXktWXBtWVBqMHBhWjhkR0pZODVhWHJSOUMwQkdtT2d0WXVBYWVwbHFmdFd6dnpTLUthZmJOTUdVUzlGbDk?oc=5",
+   "summary": "ETH price range on Jan 2, 2027 at 3am EST Prediction Market Robinhood",
+   "published": 1798873410,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798879866,
+   "id": "850c9cb111192263",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 8
+  },
+  "8cf5ed9a2cfa5b8a": {
+   "title": "XRP Ledger Liquidity Data Shows $18 Million Discrepancy as Months-Long Valuation Error Is Corrected - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZE9pbjUxM2d5UHUxMjhCSTN0RHkwaGttcGE4TEVhTW1samRpTzRIOGRyRDFlaGgxUTdxRVVmdnp5bkhkcmJES09JdkVOWjIyQlBTamFsRkpZTEpyZXRsa0JURm93eUJnVS1iZlRmaVVEVTY4M00td2Npb2dORTE5Y0NB?oc=5",
+   "summary": "XRP Ledger Liquidity Data Shows $18 Million Discrepancy as Months-Long Valuation Error Is Corrected Kriptofoni",
+   "published": 1798879200,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798879866,
+   "id": "8cf5ed9a2cfa5b8a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
    "cluster_size": 1
   }
  }
