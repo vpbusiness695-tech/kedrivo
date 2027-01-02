@@ -86,12 +86,10 @@
   "AVAX-short": {
    "coin": "AVAX",
    "direction": "short",
-   "since": 1798839082,
-   "until": 1798846282,
-   "status": true,
-   "trades": [],
-   "confirm_ts": 1798840800,
-   "confirm_price": 5.525
+   "since": 1798870866,
+   "until": 1798878066,
+   "status": null,
+   "trades": []
   },
   "ADA-short": {
    "coin": "ADA",
