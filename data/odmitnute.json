@@ -1,6 +1,65 @@
 {
  "start_capital": 2000.0,
- "open": [],
+ "open": [
+  {
+   "id": 431,
+   "coin": "ETH",
+   "direction": "short",
+   "entry": 1527.04,
+   "sl": 1542.6749012648759,
+   "sl_initial": 1542.6749012648759,
+   "tp1": 1503.587648102686,
+   "tp2": 1495.770197470248,
+   "tp": 1495.770197470248,
+   "qty": 2.170695430029671,
+   "qty_open": 2.170695430029671,
+   "risk_usd": 38.6,
+   "notional": 3314.74,
+   "entry_ts": 1798885264,
+   "checked": 1798885264,
+   "reason": "„Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are “; sentiment ETH −0,31 (27 zpráv za 24 h); trend: cena 1 531 $ pod 50h průměrem 1 571 $; RSI 14: 41",
+   "quality": 83,
+   "trend_ok": true,
+   "suggestion_id": "443",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.32,
+   "last_price": 1527.04,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: ethereum",
+   "news_title": "Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs' — claims pools could be drained in days, BN254 hashing 'cooked, even burnt to a crisp' - Tom's Hardware",
+   "fees": 1.657369,
+   "slippage": 0.662948,
+   "funding": 0.0,
+   "funding_ts": 1798885264,
+   "trailing": false,
+   "atr": 10.423267509917341,
+   "shadow_rules": {
+    "A2": {
+     "ok": false,
+     "why": "denní závěr nad 20denním průměrem"
+    },
+    "A3": {
+     "ok": false,
+     "why": "BTC za 4 h +1.0 ATR – neshortovat altcoin"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují short (sentiment −0,21), skóre kvality 56 < 60"
+  }
+ ],
  "closed": [
   {
    "id": 2,
@@ -30382,11 +30441,11 @@
    -585.46
   ]
  ],
- "next_id": 431,
+ "next_id": 432,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798889492,
+  1798890066,
   -585.46
  ]
 }

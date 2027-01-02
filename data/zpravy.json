@@ -1,99 +1,5 @@
 {
  "articles": {
-  "cf8f7bfd17a392cd": {
-   "title": "Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot",
-   "link": "https://cryptoslate.com/why-bitcoin-longs-can-still-pay-shorts-when-binance-perpetuals-trade-below-spot/",
-   "summary": "At the first Dec. 30 rate reported by Fibonomy, a $100,000 long would have owed $6.10 regardless of its entry price. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "published": 1798716904,
-   "source": "CryptoSlate",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "cf8f7bfd17a392cd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "58014850d5c8ac25": {
-   "title": "Velocity Says It Went Offline and Returned User Funds",
-   "link": "https://thedefiant.io/news/defi/velocity-says-it-went-offline-and-returned-user-funds",
-   "summary": "The Solana exchange says no action is needed to receive remaining balances or insurance fund stakes. Claims for losses from the April Drift exploit are separate.",
-   "published": 1798717062,
-   "source": "The Defiant",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "58014850d5c8ac25",
-   "score": -0.664,
-   "words": [
-    "exploit",
-    "losses"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
-  "2e2023b416ec33ac": {
-   "title": "Ukraine Investigates $7.46M in Crypto Donations Sent to Ex-Minister’s Binance Account - Coin Edition",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHBTSDV0MGpzQTRMeGVFRjh0NFhGSm8yb2VJdWw0VUZkWFVOOWYycDc4eG1sb2xYM3JYWnprVnlJZ050dGhJekZ6SmJtVFQ3ZjBsS3dRdmRBR1NuNDRXcUlxTnlDZnVMWUhmZWdLYmtXT3doak5XRFJvcHU1QVVmRXM1ZTBqQmRyNXdTWlRUaTN4V3J0dFFhWnM3RmNoeGw3S1B4dE1zNkFXaGh0?oc=5",
-   "summary": "Ukraine Investigates $7.46M in Crypto Donations Sent to Ex-Minister’s Binance Account Coin Edition",
-   "published": 1798716755,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798717280,
-   "id": "2e2023b416ec33ac",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "8607b7facb1f0cb2": {
-   "title": "Fed signals potential for more rate hikes in 2027 - Fox News",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KanpRd3JVSzhGQWRoLVVaam52WjZjSzM1V1RRQ2VHcnRBdkltam9GZmk5QVppMGk4MDV5RlU5QjdOc1FZVHhudWRMaGROVllnNjRhb3Bn?oc=5",
-   "summary": "Fed signals potential for more rate hikes in 2027 Fox News",
-   "published": 1798716911,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798717864,
-   "id": "8607b7facb1f0cb2",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 2
-  },
-  "10678c96e8aee583": {
-   "title": "The9 (NCTY): Bitcoin-backed loans terminated; forfeited 346 BTC collateral - Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTlIxOVZSOE1WSmpGaDc2Nk0zN1FUOC0yZWRsNmQwYUh5dmJKaE5rckRLRTluUXJNRDFPX3hER3FqZmhCM2V5aHk1QmdaWjh3Y1hmSmczM2ZMMzNXOGVkX2NLY2JtZ0pfaVpEM2tjRS1KTG5FUEhQZDg1MEgxZTUteDA5NA?oc=5",
-   "summary": "The9 (NCTY): Bitcoin-backed loans terminated; forfeited 346 BTC collateral Quantisnow",
-   "published": 1798717215,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798718498,
-   "id": "10678c96e8aee583",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "94ae07c814040922": {
    "title": "Waystone Authors Will Let Bitcoin Users Keep Current Signature Curve in New Addresses - unchainedcrypto.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3FVclpHWGtfakpzRlhqUFpmcENUZlZJYnpVMjQzaHNoTUQtZDJwbGFqV2pyaElaMTg4SFBPTW9NSEFkV3JkZnN0Tm9pckdfYWdJYlV1enJFdkFyYk15Q0EySzlRbFFBcm1hUzgwYXY0V29SS04yZk9wUVl5SENtTkNPVHhBaGpsdUU5b2JaTThNNU9xbnU5dDlXbjdKeUlyZHlBMDJlcGtOVXFsbDk1SERwM20?oc=5",
@@ -1284,25 +1190,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "9e86d53d23ee4dd4": {
-   "title": "Bitcoin Price Today | Live BTC Price, Chart & Market Data - Binance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UMVJUSk1fWEF3NGFZLUUyT0NETWtvNlktaGtrSGdCSlktOUJ3NFVrN3dDVURyTG9BeHhlVWZIZEY3SDJCVDUwU2ZlOGczVHY0YlFGWkJB?oc=5",
-   "summary": "Bitcoin Price Today | Live BTC Price, Chart & Market Data Binance",
-   "published": 1798717089,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798723263,
-   "id": "9e86d53d23ee4dd4",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 7
-  },
   "bc388c2bff30ae86": {
    "title": "Billy Markus Says Goat Simulator Developers Rejected Dogecoin - TOKENPOST",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oUEtQMnZEemxQS3ZvaUVyLURRdnduc3k5UDVmWjdTQWtBWGtPbnotQkpWWDVYSnI2RGJoYjdzRkFlQzBfRkh5bm5jYUttQTJialJwWVJB?oc=5",
@@ -1643,27 +1530,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "a6c87fa290455159": {
-   "title": "Warren Buffett Called Bitcoin “Rat Poison Squared.” After Its 44% Plunge in 2026, History Says He Was Right About 1 Thing - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1pISGdwYThHWXRxbi1WcmFCdzFaekRYb0lUSTFYaHI2VXJIQlpZNVBEOVFoaXJhUlBwZmRhRGFPRDM2YzNzTTJkOHdHZzNsWExfYWFwTF9MOVRzNXhEM3pXSW1qNmd4YlJfcHVpa3RycnN0RFFrMUVyUkxvZWU3eVROanZKWFpEYUZfZThNeUVBMHV5N3lVeXZqRlhYeUE?oc=5",
-   "summary": "Warren Buffett Called Bitcoin “Rat Poison Squared.” After Its 44% Plunge in 2026, History Says He Was Right About 1 Thing Yahoo Finance",
-   "published": 1798716781,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798724472,
-   "id": "a6c87fa290455159",
-   "score": -0.874,
-   "words": [
-    "plunge"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
   },
   "370d1d6da8dea173": {
    "title": "Bitcoin Dev Defends Keeping Current Curve After NSA Warning - Bitbo",
@@ -2823,23 +2689,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "7d715895b38c54c7": {
-   "title": "QUANTPERP Price, QUANT Price, Live Charts, and Marketcap - Coinbase Australia - Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zT21WbXIxOXJ5aUxmXy1xWUhTTXlYU1N2NHctTDZoeDBya2tPc3A3RU1PYzdsemVpLUVrdkZHQ3g0d1N0OHRCa3FseGF2bmZaYXpkUVROUE1xSng5REZ0RGhnQ3kyM3BBTDJhNWFFbw?oc=5",
-   "summary": "QUANTPERP Price, QUANT Price, Live Charts, and Marketcap - Coinbase Australia Coinbase",
-   "published": 1798716856,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798728069,
-   "id": "7d715895b38c54c7",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 3
   },
   "5b5f8573811a77db": {
    "title": "Solana rose 5.6% from its Dec. 24 opening price to a Dec. 31 observation as U.S. spot funds drew inflows. - Pluang",
@@ -4881,23 +4730,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "7a2ecfa12fd07051": {
-   "title": "Senate Blocks Clarity Act 49-50 Vote As UK FCA Opens Crypto Gateway September 30 - OneBullEx",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlZQVF9pdmNzekY4NV9wRHQ5ZTFhbjNCUE9Ya2xlVzAycXpZTFEwUEtnZ0o3LVBaeHlHMGtueFRKMW9kQXp5R0JzMmUyczFTZmNZY2tjOWRzZnhzazM5SWd1bk1IVzlxRm0xLTdBS1NFNjVMZTV0MG1uTWNtejN3UjFyUnZvVGFxelhQdlM0T1QtQzBRNUM2enljSjVKX3JBS1BJWEtKVS1nQmI5YUR2WHJxOG5RMVNzeEpSSg?oc=5",
-   "summary": "Senate Blocks Clarity Act 49-50 Vote As UK FCA Opens Crypto Gateway September 30 OneBullEx",
-   "published": 1798717082,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798734686,
-   "id": "7a2ecfa12fd07051",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -19263,27 +19095,6 @@
    "big": true,
    "cluster_size": 1
   },
-  "6cf2780d3b985b31": {
-   "title": "Better Buy in 2027: XRP, Solana, or Bitcoin? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT253N2UzTE9HMDBLSTNHUFdtdVNkbkNITTQzM21iVlVpeEtfZGczWnZjODZJUDNSVnNaQkRyVTFianFwUm16Z1pEV0ZRNTdIc0xKVi1TZWEzRjgtcHpTZlZ1U0dhRWk0dnZBZnkxS28xeGE1NzM5TV9YUmZwUVBfMlpwZ29aQkk5OXY0YnlVYUhtMDdrelZJYjNiOHdxTkV2cVVKRE01ZW5lVmRnUC1XeVh2S0R0LXhLRmY0enotUkdrYlk?oc=5",
-   "summary": "Better Buy in 2027: XRP, Solana, or Bitcoin? The Globe and Mail",
-   "published": 1798716692,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798803082,
-   "id": "6cf2780d3b985b31",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC",
-    "SOL",
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "4875c3165f34cc84": {
    "title": "A single transaction transferred 243.9 million USDC, valued at $244,131,031, to an unidentified Solana wallet. - Pluang",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVhETjNkNm8tb210WGdVYTFxS2tTWnI4ZWJjTTFDWEJyZVRmTWYzYXNVTnBxUGlFZGNzc1RNRkNOS1l0eXFIa05haGRjeEs0NzV5UVR0ZDA1WHB1Q2ZRSlJSdjN5T2I0MGFWVFMyOTdBWnVXT01KTkpXT29fV3pjVmVhOFhKeWlndkFLbnRSMHhWMG1sZzJPNERyUDY3azA?oc=5",
@@ -21076,7 +20887,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "f3882e9d20dd03dc": {
    "title": "Apps To Trade Crypto - Free Download For Android - App Store - lorena.sp.gov.br",
@@ -27774,7 +27585,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "6e488606a457c060": {
    "title": "Sky's USDS Stablecoin Gains $866 Million in a Month as DAI Market Cap Declines - Kriptofoni",
@@ -33918,7 +33729,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "e682534f301d362e": {
    "title": "PVC Meta Price Today | Live PVC Price, Chart & Market Data - Binance",
@@ -34686,7 +34497,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9c8846f6140a08f1": {
    "title": "Gemini Ranks Bitcoin Cash, Polkadot, Cardano As 2026’s Worst Altcoin Losses - OneBullEx",
@@ -34858,7 +34669,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "9ee956e1103c94c0": {
    "title": "Top 10 Best Crypto App For Android - Free Backup Solution - App Store - lorena.sp.gov.br",
@@ -36876,7 +36687,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "2dd7716eb33d74a9": {
    "title": "Gold Prices Fall Nearly 2% After US Fed Rate Hike: What It Means for Gold Buyers in India - LiveChennai",
@@ -37394,7 +37205,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 2
+   "cluster_size": 1
   },
   "8d5eed4dac9f3f32": {
    "title": "Convert 1 DOGE (Dogecoin) to KES (Kenyan Shilling) - Bybit",
@@ -37639,7 +37450,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "b10951e3cd4ccece": {
    "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft - Yahoo Finance",
@@ -37988,7 +37799,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "3b8ae5bac0558306": {
    "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch",
@@ -41960,7 +41771,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 4
   },
   "af6eb6554ba804c3": {
    "title": "XRP Price Mirrors Pre-2024 Rally Setup as Analyst Eyes $6 in 2027 - Coinpedia",
@@ -41998,7 +41809,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "bba964ebad4b85d8": {
    "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - ABC News - Breaking News, Latest News and Videos",
@@ -42400,7 +42211,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 3
   },
   "2e46f2d954280602": {
    "title": "Bitcoin Ends 2026 About 35% Below Q2 Mining Cost Estimate",
@@ -42786,7 +42597,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 1
+   "cluster_size": 2
   },
   "0ca6f6fa122abf71": {
    "title": "Bitwise Targets Jan. 11 for XRP ETP Retail Trading on Borsa Italiana",
@@ -42904,6 +42715,273 @@
    ],
    "macro": false,
    "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "6af3103f60653e33": {
+   "title": "Buying Bitcoin every month in 2026 still left a $3,782 loss on $12,000 - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGtOT2Fna2lQczhMU3RNQzRjTUF5T1NxLXRSMEpiM0JuMVhJVTljRld2Q2MyUWV2eDZQSjZYclNfNDhPUTJmT3Znem5xOWlVQ0Q5VDlKTkc0NVdxaGFYOUs3ZHZ6LV9mYzhuUEdHX0hDZDdvOFNfZUtyUkUwcTJZSEcxbUZmcEU?oc=5",
+   "summary": "Buying Bitcoin every month in 2026 still left a $3,782 loss on $12,000 CryptoSlate",
+   "published": 1798886587,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798890066,
+   "id": "6af3103f60653e33",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "9f2294c3d287721f": {
+   "title": "Buying Bitcoin monthly in 2026 still left a $3,782 loss on $12,000 - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMWJYOFNDdDNKMkt3bGw5UmNESFZuUEtnNUprTF9Eb21FTlpvVlJveDk0d2lDbnhwak9XRlNSTzIxSE1NRXpHaDZMeVNNMndtUjFzODkybVlrSXowaGtLay00MjZ4OFpZcjJWVlFGc29nUlpVY2RzOWxUQlhrTi1rR1d6eWJ2bVJLbE1JdnBlSHFvQQ?oc=5",
+   "summary": "Buying Bitcoin monthly in 2026 still left a $3,782 loss on $12,000 PrimeXBT",
+   "published": 1798887742,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798890066,
+   "id": "9f2294c3d287721f",
+   "score": -0.422,
+   "words": [
+    "loss"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 3
+  },
+  "d6ce0b65a796e019": {
+   "title": "Bitcoin fell nearly 4% as Israel announced a joint operation with the US in Iran - CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1B4U2NZd3o5cklOaGRBb2VTTDFQUW11b3BxZW5jRGRpSlA3WU9XazNKakVpeDJvVG1Fa2s4aFFSOU5GUndqdWg1aHJ4NmlWbmc0enFMOVFGT1MwWmhBcVBaNWczTmtOV3hjNmhBVV9faU16OXozVFJrMTdlaDY5TWpVVjNBWlRGUjJoaTVWTlNXUlNndWNxbm9wc29zajNsNG8xSk5fcw?oc=5",
+   "summary": "Bitcoin fell nearly 4% as Israel announced a joint operation with the US in Iran CryptoSlate",
+   "published": 1798888559,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798890066,
+   "id": "d6ce0b65a796e019",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 2
+  },
+  "3bdd1e44a96edce7": {
+   "title": "First Satoshi-Era Bitcoin Wallets Awaken at 2027’s Start - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjBQd1BJVzAzaHVRVVRJbUlKbXM5em1CSmVuNVVyS2lId3R1X0ZmNVRySkJxX3dGa2oyRGFXRnNXNjlHZGJmSmliTC16TktBM2lRWkN2MUpfa2ZMVFYxRHlMUmljRUpJUl8tYndfelQ2WmZ6bVdGV1docGE5Ukd5LTZ4a25sLWx2c2FnVVZscTBKQklrMWpHRmtCX2QzdUZqNmltaHNZekRmTE5fcURsWGVhVG4?oc=5",
+   "summary": "First Satoshi-Era Bitcoin Wallets Awaken at 2027’s Start TradingView",
+   "published": 1798884055,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798890066,
+   "id": "3bdd1e44a96edce7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "8199fab936e65607": {
+   "title": "Bitcoin-Backed DeFi Protocol Gyndore to End Operations This Month - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oQ2J1SmlJN3B0NUdJRVVzeVo1cTRoNHVhM2tsX3JjRnRqeHpmV1V2ZGN2SUQ1bjY3Qm1TY3pfZ19YUTlGdmM4Q0xqbmtNRjA1OTNSLQ?oc=5",
+   "summary": "Bitcoin-Backed DeFi Protocol Gyndore to End Operations This Month bloomingbit",
+   "published": 1798888854,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798890066,
+   "id": "8199fab936e65607",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "0ed6629f8d41f410": {
+   "title": "Ethereum Raises Quantum-Resistant Bug Bounties Fivefold, Adds Glamsterdam Upgrade - bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80M1hSMVlLY0JkN1hkSS1LSmw1bFdHQ0NKUGpBSVhNRkJGcW9IeGN3Sks0eDdQbjExa08xWlkzbkx3LTVUS2F5UW9PMTBSQ2x3RHVCUA?oc=5",
+   "summary": "Ethereum Raises Quantum-Resistant Bug Bounties Fivefold, Adds Glamsterdam Upgrade bloomingbit",
+   "published": 1798889553,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798890066,
+   "id": "0ed6629f8d41f410",
+   "score": 0.537,
+   "words": [
+    "upgrade"
+   ],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "e05e4d7ee67d2659": {
+   "title": "Ethereum Name Service extends downward move while sellers maintain control in the short term - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ01nT3dxUFpUNjdYd0hnTzZMUWJHbDkxUklNdjRNS2F0VWZCU0c1S0pESlFsUDBZd2RwNlY5UlRqVEJoTnlhUFUtcmp4cllCZ2czM0FQQ1JwR1h5ck9XQ2pTOFVuWVdHQmdfd3lOaGVMbWg0ekhPdEF1XzBBUTZ1Tk1iby0zaWxhVGU4aVVCMjNhdnFhY1VXYTdoejZ5X0R5RGs4RExn?oc=5",
+   "summary": "Ethereum Name Service extends downward move while sellers maintain control in the short term Traders Union",
+   "published": 1798889609,
+   "source": "Google News: ethereum",
+   "kind": "krypto",
+   "first_seen": 1798890066,
+   "id": "e05e4d7ee67d2659",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7d24f8a4f1d1e7c7": {
+   "title": "XRP price falls 12% as analyst eyes potential 10x rally - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OZnFBSnljbnJiTTJYRWpPSXdmdWxicDVDOTdiSV85bWkxX3dwRUZacUpvN3ZXX2otRDZGWHNMMFY5YUVQY3ZKU1FvNnBKSGtBRDZxYTJGbEh6TW5haEdQdlBnSWJOSGppWGJoenBISFFzUGVMcVE?oc=5",
+   "summary": "XRP price falls 12% as analyst eyes potential 10x rally Crypto News",
+   "published": 1798889400,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798890066,
+   "id": "7d24f8a4f1d1e7c7",
+   "score": 0.422,
+   "words": [
+    "falls",
+    "rally"
+   ],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "40a44a37b4523952": {
+   "title": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) - Bybit",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SU0VhaFhvZU5zY1dsR3BVMkltbmw1OVlqVndOYVNBRzZ3RVI0MVNDVm9vb0hLTnRjTEJlMjduWl9fUS1oZjdYelJvUGpKNEQ5ZWJTX0dWc0xFalduaU84?oc=5",
+   "summary": "Convert 0.001 BNB (Binance Coin) to INR (Indian Rupee) Bybit",
+   "published": 1798848000,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798890066,
+   "id": "40a44a37b4523952",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "30c919960b154ed8": {
+   "title": "What Could 50,000 Dogecoin Be Worth by 2032? - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wVnJCNEN2V3MyT2JRMXROUWJOX1ltcUNoQWFUVWtPRUdVUDdyNnJYdE5vQ1UybzN2bFJIanh2M0JuOGhTWFVWMXRhNGo5VThPMXBuanZNMXNVcldzOXZYSTlfTzltMWk4dXFSc21VX05tQU1CaUZPNURUbw?oc=5",
+   "summary": "What Could 50,000 Dogecoin Be Worth by 2032? AOL.com",
+   "published": 1798850760,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798890066,
+   "id": "30c919960b154ed8",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "DOGE"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "cc656010a2f107e6": {
+   "title": "ProjectDiscovery Nuclei Signing Key Exposed During AI Security Test - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTW5iLXQ5SDJock8tVUotX21WNnIwQTlwOFpMai1GcGNad2djZ2UzQmVsRHJFVy1tQzdvdU9MVERZUHVnRUZOcTJFd29JT3NIYlAyWk1KN0c1SEdmZU82ZHE2MWJmb1FHY2ZsVm14YU13NXkwTF92eHpvLXlCNUVVbU1GczRFM2p5?oc=5",
+   "summary": "ProjectDiscovery Nuclei Signing Key Exposed During AI Security Test CoinGabbar",
+   "published": 1798889460,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798890066,
+   "id": "cc656010a2f107e6",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "25b58cfa1bafaaba": {
+   "title": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUUxXNENUc0IxdVRzSG9NaDYzSFNKSnZCMHpvM1EzLU1NdWpPb1RUdGh6eFJvYXotUkhjajJJSVJUYzYzWkpqRFNnRDdRX0I0aHZIYWkxWnJiSWhHVTZfQUEwb090dGdwS05iaC1kUWtjZnByVzgtbGUzb2JyUmlHQ1VzaW83ejREMkxpd25RLUdTOFVuYVM0Y0k5dlZQTkEwRFE?oc=5",
+   "summary": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027 Yahoo Finance",
+   "published": 1798883937,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798890066,
+   "id": "25b58cfa1bafaaba",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 4
+  },
+  "bc8ff2909b20bb81": {
+   "title": "How much of your 401(k) is riding on Nvidia? - Detroit Free Press",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYU4taTRTdWxULW9yVkpoNHdGWkxUOWw3V3dYQlFTaXY4WHF0TWRfd0U3LTR2RUQ3djNSb3NxalZteFZGX0JrUjM2Y1gwVklKNld4MUlOclNfdmdJR09wdXVQblRreWs1ZnRfRmdUR3FJZ3QwRzB2RXNvWE91V3gzV3ptQXpmTXBWZkgtMXlKaHM?oc=5",
+   "summary": "How much of your 401(k) is riding on Nvidia? Detroit Free Press",
+   "published": 1798884120,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798890066,
+   "id": "bc8ff2909b20bb81",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 2
+  },
+  "8655b73db0c8e8bd": {
+   "title": "SoFi Stock Trades at About 14 Times Its Own 2027 Earnings Forecast. Is It a Buy? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZW4zTUJkckVvQ3NFY0tGeUR1RkMyaVY5eUdieGMyZ3U0WlNTMHVpejRRWDJYQmF5cmJjbEgzMUxzMk9IMEFQQkxLWDVTRHR5QWd4VzFwNE9WSktaRnpEbmFKT2l5VmRLUm1FRE5tOGNYLXJvNXdjZXdLWl84b25pZFNFalAtRWE3eXRZYUlvUEJyMTdvQmc?oc=5",
+   "summary": "SoFi Stock Trades at About 14 Times Its Own 2027 Earnings Forecast. Is It a Buy? Yahoo Finance",
+   "published": 1798889041,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798890066,
+   "id": "8655b73db0c8e8bd",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
    "big": false,
    "cluster_size": 1
   }
