@@ -40,27 +40,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "ef095644589e4dff": {
-   "title": "Why Is Bitcoin Price Going Up Today? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTHRvNWlTLWpGRk1zMW5VeE9pcmotdnJrX3FCUk9JdmdVLXdwWTBHakFWQ1ZjZUYzNEY5MkNaZDlrVjJxWUlEeTRhZHJDaHBzbnZpQm1hb3FWSjFvYThvd0RxUGwtZHM2NExYQzQwc2pDdjZhbG5PNzdfR25JZzJqZtIBhgFBVV95cUxNVlNXc1JfRy00emJ1Y1Z1eEVmaG9OMXpLSkVyU3VYQ3ZjODk2Y0xxYzJ3NUdwakgwQTk5ZGZBWlZxVzBSbEpENlJTVlJCMEswRTd0cVRDakRoQkd2MmpMSzJtWU5TLVdkZzRiZllteXpfZWFTSlRPRDhBMFdtZngxcTdMZk9adw?oc=5",
-   "summary": "Why Is Bitcoin Price Going Up Today? Coinpedia",
-   "published": 1798690915,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798692673,
-   "id": "ef095644589e4dff",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
-  },
   "78cd79815f074caa": {
    "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures - CryptoSlate",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREtsQVk0VEpsckF1c0NNRDZGUUJ5ZF9COUZ4eTNRaHA0VDc0dlBKcFpac3NFRzgwUnNXUzdmNUNwZVpIOGtkM0Q5RXJoRUxUd0xXVVRaNm5MR2t0RVoyVVFUVmZCRVRJb1Z4R3hZZ1N5WVZnVHJWeFFGZGpHcXUwd2RDT3VKaWFwcHoxdkgyNGNpdG4zVG9ySy1tS0czZmpqbGZteGVsWVZuMFFhc1BNUFFxZUJXN0k?oc=5",
@@ -3371,27 +3350,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 1
-  },
-  "12b94f7c4d9ff75d": {
-   "title": "Why Is Bitcoin Price Going Up Today? - Coinpedia",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTHRvNWlTLWpGRk1zMW5VeE9pcmotdnJrX3FCUk9JdmdVLXdwWTBHakFWQ1ZjZUYzNEY5MkNaZDlrVjJxWUlEeTRhZHJDaHBzbnZpQm1hb3FWSjFvYThvd0RxUGwtZHM2NExYQzQwc2pDdjZhbG5PNzdfR25JZzJqZtIBpgFBVV95cUxPSzF1dXFLNnV4aHFVbVVkYU1OM2RqTW5HYXFyYjc0UGJTa3h3Vnh5YWxkb2hkcjg1Tmh3RVBHNG1SWXE5ck91OC05dzBTLUtmdUh4Q0Z2UzZGZ1hqOXdOdFpxNEZUWmNGZGpzTzJNRnlBNzN6SGl6YVJVaXhDYzA1Xy14b2ZjV3JHZVZaQ2t4amd4bHdvWnN1c2tfMnh5OUpXQy05TVh3?oc=5",
-   "summary": "Why Is Bitcoin Price Going Up Today? Coinpedia",
-   "published": 1798690915,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798709489,
-   "id": "12b94f7c4d9ff75d",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 3
   },
   "9d747c0bad4f3b64": {
    "title": "Is Wall Street Done With Bitcoin? $7.4 Billion Left ETFs in 2026, With One Catch - BeInCrypto",
@@ -45500,6 +45458,103 @@
    "crypto": true,
    "big": false,
    "cluster_size": 47
+  },
+  "03aa72c763ce58df": {
+   "title": "Zcash’s Shielded Transaction Share More Than Doubles",
+   "link": "https://thedefiant.io/news/blockchains/zcash-s-shielded-transaction-share-more-than-doubles",
+   "summary": "ZecBlock data put the year-end share at 49%, below a reported majority, even as the amount of ZEC held in shielded pools fell.",
+   "published": 1798864007,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798864295,
+   "id": "03aa72c763ce58df",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "eeae8da4009b72ab": {
+   "title": "Biconomy announces listing of LEANBOY, a Solana meme token focused on wallet security - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMDZLVUc2QlhuWEdJY2xWSW1MVmc4THYyd0NUTzdCUlJOQjVpOG13akRZclprNENzTFE3VlNoNUI2QmdGNWs5VWdEUmFRbC1uMmNQMFRpdG9MdXRpTWFQMDhIcFdKS20yY1pSbncxU1ZGbml4MXl0SzRlOU1mUG1zbldjbmpveWxMb21DMVloQXU4OGh6?oc=5",
+   "summary": "Biconomy announces listing of LEANBOY, a Solana meme token focused on wallet security Traders Union",
+   "published": 1798863742,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798864295,
+   "id": "eeae8da4009b72ab",
+   "score": 0.537,
+   "words": [
+    "listing"
+   ],
+   "coins": [
+    "SOL"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "7dfbe8977e4ab52a": {
+   "title": "XRP Perp - OG Prediction Markets",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lQ0l3S243RW4zeURDeTJiM0JzelBDT2lReXVzMGJOOGNmWGFyT3FMblRaNnd4QTljNlF1dGp4ZnpfZw?oc=5",
+   "summary": "XRP Perp OG Prediction Markets",
+   "published": 1798861571,
+   "source": "Google News: XRP",
+   "kind": "krypto",
+   "first_seen": 1798864295,
+   "id": "7dfbe8977e4ab52a",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "XRP"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "fd52acbda5b57da7": {
+   "title": "Binance Coin (BNB) - $448.66 - Bleap",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSWVYbVNqZ21GQzZNOXA4LXVmNU43S2hyak82dEZnRHhhRmdSaVJwMzZ5QUlveDJzNHRnbWMtR29tLXo0VTVPZXVJaFVVMm1md1h1STFlLWtOMC10?oc=5",
+   "summary": "Binance Coin (BNB) - $448.66 Bleap",
+   "published": 1798856280,
+   "source": "Google News: BNB",
+   "kind": "krypto",
+   "first_seen": 1798864295,
+   "id": "fd52acbda5b57da7",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "BNB"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "da97e4c8e7eb28b4": {
+   "title": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert - LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80YVV1SUlmbWlTUEN1UURzSHJwQklKS2RFV29uTGlWUTBUMEZ2d3ZLMk5zbUg5UjNMcFljTUJPYTBnNldqdTB1OUZkcjVJTmE2ZTJHNkdQMHY4RW9CZURJMzh1VkVFWVEya2l3b2JIQ3VPdUZ5TUphckYtZw?oc=5",
+   "summary": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert LiveChennai",
+   "published": 1798800444,
+   "source": "Google News: Fed rate",
+   "kind": "makro",
+   "first_seen": 1798864295,
+   "id": "da97e4c8e7eb28b4",
+   "score": 0.422,
+   "words": [
+    "fall",
+    "reserve",
+    "rise"
+   ],
+   "coins": [],
+   "macro": true,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
