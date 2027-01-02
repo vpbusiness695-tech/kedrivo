@@ -19,27 +19,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "bfbd1409134f531a": {
-   "title": "Solana Price Outlook as Crypto Market Recovers $100 Billion—Is $70 Next? - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZy1aWEkzRFU5R1pKSGNpMXZqTEE4MWJvODdDYnpuaFY2bkx6WjJXM3RMdWNlWG96ZFF5Q003NW9nSXRyWmM0RjFUc1JVS0wydEwtUDVkcmZXOGFfOHYwQ1o0VHB3SkpreXYzV19yRFhXcEpYdEpEZ0RzUU5TbVpVUTROamdHT0V1M09NRG1sNDZsVXVlQTZPdmxORnVOYVQ5?oc=5",
-   "summary": "Solana Price Outlook as Crypto Market Recovers $100 Billion—Is $70 Next? CoinGape",
-   "published": 1798709809,
-   "source": "Google News: solana",
-   "kind": "krypto",
-   "first_seen": 1798710672,
-   "id": "bfbd1409134f531a",
-   "score": 0.635,
-   "words": [
-    "recovers"
-   ],
-   "coins": [
-    "SOL"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 2
-  },
   "d03e2bcaeb24ee22": {
    "title": "Bitcoin Rises 5.7% in 4 Hours! Here Are the Next Target and Critical Support Levels! - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mWkNVcHdqbWZHQjBXSFZpa2o4SXFvTm8zZXRDMC03MGdvcWNuUmZrVkxhTDc1VWdnbS10X0MzN3RkRW9MWlB6bE1LWlBhaFY2bjFRWmxubjQ?oc=5",
@@ -81,45 +60,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "1b1248062d7941ec": {
-   "title": "Can Cardano price reclaim $0.25 in 2027 as Dijkstra and Leios take shape? - Crypto News",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DS2ZTci1PZFlDbmRPRWdsaF83NnRUSF8ydG5Del9wMzlqODhoSkdzTlV6TUE2VUV2OW4walE2cGhGaVFGeUpZSlJ6QnJUNnJNdnozOHpqWEVvUlY1VjRwQ0lUcXU?oc=5",
-   "summary": "Can Cardano price reclaim $0.25 in 2027 as Dijkstra and Leios take shape? Crypto News",
-   "published": 1798709948,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798710672,
-   "id": "1b1248062d7941ec",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "158f5f138707c477": {
-   "title": "NEAR Protocol's Trading Volume Plunges as Application Revenue Rises - Kriptofoni",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLWRMUzhzbENOSk01aE93ajJLSi1yVlZRbEQ2YnFIY21LNWNwWG84MU51MlZUX1hUcTlWR2N2eDBtcllPOFFuclloWFJVVU44RkZIRld0V3g4TzdSSEFfaVg5S2RXLTVnZmN5N3FDM1RFNVVkWGxRTHVabjZ1c0dQUDJISEhONURYNHNF?oc=5",
-   "summary": "NEAR Protocol's Trading Volume Plunges as Application Revenue Rises Kriptofoni",
-   "published": 1798709890,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798710672,
-   "id": "158f5f138707c477",
-   "score": -0.678,
-   "words": [
-    "plunges",
-    "rises"
-   ],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
   },
   "8ee442eac99e9b94": {
    "title": "Five U.S. agencies warn on the math that protects Bitcoin - roundtable.io",
@@ -563,28 +503,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 33
-  },
-  "f6214fb17654fc53": {
-   "title": "XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNDJJSEVfTS01X3BmN2lWaDBaMkdXZ1BORDFnVEhUVV8zQzhxTXNybzd0S0h4ZkxfcDVid2xRRFdIMlE3WDlWSUs2ZzhqSmVlU3Q3cnBpazc0eXN1djFWSE5KTThVQVdHRm9rT092MTQ5dmhMaEE?oc=5",
-   "summary": "XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite BigGo Finance",
-   "published": 1798709700,
-   "source": "Google News: XRP",
-   "kind": "krypto",
-   "first_seen": 1798713665,
-   "id": "f6214fb17654fc53",
-   "score": 0.855,
-   "words": [
-    "inflows",
-    "institutional"
-   ],
-   "coins": [
-    "XRP"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": true,
-   "cluster_size": 1
   },
   "bbb2639b445e19de": {
    "title": "XRP and XLM rebound spurs derivatives demand: Ripple and Stellar outlook - www.tmgm.com",
@@ -2044,27 +1962,6 @@
    "big": false,
    "cluster_size": 1
   },
-  "c895b4a7b79fcbce": {
-   "title": "Why is Bitcoin Price Up Today? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1BGZWF6ZmlPYmxDeTdaMHpndVZoV2V3WUZ4bXM3MnliT1V4ZE1HbkpUS3ZkNndwZ3dLSllaeWcyZVJRS2d6OWtaWlBnTnRHc21fenhqQU9udV83V0JzUlBJUGowaEFSeFUtclNOTVFoelpMSFMtM1doa0pjXzAyWXAxVDgxcndoSC1BRk1lRVllX2c?oc=5",
-   "summary": "Why is Bitcoin Price Up Today? TradingView",
-   "published": 1798709537,
-   "source": "Google News: bitcoin",
-   "kind": "krypto",
-   "first_seen": 1798718498,
-   "id": "c895b4a7b79fcbce",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "94ae07c814040922": {
    "title": "Waystone Authors Will Let Bitcoin Users Keep Current Signature Curve in New Addresses - unchainedcrypto.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3FVclpHWGtfakpzRlhqUFpmcENUZlZJYnpVMjQzaHNoTUQtZDJwbGFqV2pyaElaMTg4SFBPTW9NSEFkV3JkZnN0Tm9pckdfYWdJYlV1enJFdkFyYk15Q0EySzlRbFFBcm1hUzgwYXY0V29SS04yZk9wUVl5SENtTkNPVHhBaGpsdUU5b2JaTThNNU9xbnU5dDlXbjdKeUlyZHlBMDJlcGtOVXFsbDk1SERwM20?oc=5",
@@ -2831,23 +2728,6 @@
    "coins": [],
    "macro": false,
    "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "9e978504afb41bb0": {
-   "title": "ED Flags Rs 47,000-Crore Crypto Transactions By CoinSwitch Operator - Outlook Money",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSmlGajJ0RkdfZFFtWmVNUUNPZ1dGTGdiSXVFOWxBeVpFYVh0SWRTZnNuN045NkR6RmxNODFBWlFCaEdfN0o1ejhjelpLWS1vRWR6V3JPc0VxZmZVN0g0dk9BVmllRmdSY0tCNDRBazdHR0FOVzRIWERwb09FME5kN0poSlVUMjZQSDV5dmRHeXdpWDJyTDlBRmE2S19NTnFxRzJaX9IBsgFBVV95cUxPQkJsMXJWSmM3TlpJNm5xc2JTYnRpZ0dVdTJLNXl1TUduM3BueWIwYlN2WWVtTVEteHN3NV9ncXNjQ01DUk1sRXk5WHRVaDRrWllNaC1VcGdXV204TUlBd2hEWGpWNTFTMS1hNm5YcTFtUG1nRF9GRlBnaVVXM3R0dHBQWUUzbEEwZHRBWC1qYkNrMTF0X0t1UW9VS2NWaXg4Y2RWWXJuQTluTkJYbDRHTm53?oc=5",
-   "summary": "ED Flags Rs 47,000-Crore Crypto Transactions By CoinSwitch Operator Outlook Money",
-   "published": 1798709993,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798720294,
-   "id": "9e978504afb41bb0",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": true,
    "big": false,
    "cluster_size": 1
   },
@@ -5054,25 +4934,6 @@
    "id": "138dc535f5dd0f9b",
    "score": 0.0,
    "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "54236e7cfa9fe66e": {
-   "title": "BALLER SQUAD S2: NEW YEAR Is Coming — Team Up, Predict NBA, and Share 50,000 USDT! - Binance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNGMyM3Z3cjNkZi1FV2VjazlrbW5DQ3lXZUdnWmNESEQ5eEhyNnZTWWYxbVFUVC1LaDg0b1lGSzc0ZkJiN0tfY2N0STdiYVBVTkMtMmI5cG5IOHVNaEdyNE15czl0YXB4UGNiSmJaZHUwcXVfY0l5RERVYWFFb2xlLTdDS252T09TWnhTYkc5bkM?oc=5",
-   "summary": "BALLER SQUAD S2: NEW YEAR Is Coming — Team Up, Predict NBA, and Share 50,000 USDT! Binance",
-   "published": 1798709653,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798726875,
-   "id": "54236e7cfa9fe66e",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
    "coins": [],
    "macro": false,
    "crypto": false,
@@ -44216,6 +44077,46 @@
    "id": "c199525aebb4cc2d",
    "score": 0.0,
    "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": false,
+   "big": false,
+   "cluster_size": 1
+  },
+  "c44f0aeec7d4c40a": {
+   "title": "Bitmax Completes Bitcoin Exit, Taking Payment in Tether",
+   "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-completes-bitcoin-exit-taking-payment-in-tether",
+   "summary": "The South Korean company received 25.07 million USDT. Its pre-sale valuation of the deal was about half the reported purchase cost.",
+   "published": 1798882378,
+   "source": "The Defiant",
+   "kind": "krypto",
+   "first_seen": 1798882867,
+   "id": "c44f0aeec7d4c40a",
+   "score": 0.149,
+   "words": [
+    "purchase"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "420f92ecb638fa5b": {
+   "title": "Nvidia 65% decline scenario… markets to reopen on the 4th - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoMDFxYUtMTFlCZU4wYkUtQkpuU2FYZGR1SGtDelBkWnlpcXVFZ1Y3WlpfV0R5LWQtTDdIU0hzT0FWZzNqck1qWXhHbnRPNTZtWUpkUkR3R2JnTmRVam9PMlBn?oc=5",
+   "summary": "Nvidia 65% decline scenario… markets to reopen on the 4th 재경일보",
+   "published": 1798882502,
+   "source": "Google News: Nvidia",
+   "kind": "trhy",
+   "first_seen": 1798882867,
+   "id": "420f92ecb638fa5b",
+   "score": -0.482,
+   "words": [
+    "decline"
+   ],
    "coins": [],
    "macro": false,
    "crypto": false,
