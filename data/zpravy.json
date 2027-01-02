@@ -1,62 +1,5 @@
 {
  "articles": {
-  "fd2d6a4b1d408390": {
-   "title": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CbmI4UGxISXZhQVRhaFl1c2FfOEhPeDFPZjc4cTd1SkQzQUJFc3d5dDRLaVo3ZUllUjQ0Nk1YYV9UdHU1cWY0c1A2Y0FoSzdrR1Nyc21IS2s5R0E3VHZIRDFPZ2dFenpnWVU4ckJuV0NQcE9IQXc?oc=5",
-   "summary": "Litecoin price Today at 4:00 am ET Prediction & Odds - Litecoin OG Prediction Markets",
-   "published": 1798696720,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798696902,
-   "id": "fd2d6a4b1d408390",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 45
-  },
-  "3143f9228fc4e3bd": {
-   "title": "Dogecoin price Today at 4:00 am ET Prediction & Odds - Dogecoin - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ub0lvdlRURlE1aXZYZXl0cGtoUGhhOHRYcG5VVm9McFJLaG56QmtpZVNFR21peU5jLTNYck1PTFdMejI0UzFSaldOaGdiam9taDZmVTBZWnFRMl96ZFNWaV85QXR0bE0zeXp1RmVCcXpFS01fMXc?oc=5",
-   "summary": "Dogecoin price Today at 4:00 am ET Prediction & Odds - Dogecoin OG Prediction Markets",
-   "published": 1798696721,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798697480,
-   "id": "3143f9228fc4e3bd",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "DOGE"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 45
-  },
-  "04d1123e2a0f3c32": {
-   "title": "Cardano price Today at 4:00 am ET Prediction & Odds - Cardano - OG Prediction Markets",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LQTRmeGZtRGNyNjF1a2EtVkl0QS1sWGxkc1hOYW8tQWRYSkdMWGFlbVcwWkZHQ2dIRG90V2pmRl9kaHI2QjctcHNoeFpWRlZvSElITHgxaHY4WDg3X0gtRW5pZXUxVm9iLW9ad2hUOEJRTlV0?oc=5",
-   "summary": "Cardano price Today at 4:00 am ET Prediction & Odds - Cardano OG Prediction Markets",
-   "published": 1798696721,
-   "source": "Google News: cardano",
-   "kind": "krypto",
-   "first_seen": 1798697480,
-   "id": "04d1123e2a0f3c32",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "ADA"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 45
-  },
   "7bef68ae3226d12b": {
    "title": "Iran crypto regulation: major reform ends legal uncertainty - Crypto News",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mQ0txeFRZbVZ2X3JzYjB1NXMwdVRoWnBTbkc3cDVkdVIxcUM2alcyaHd6WFVHUGhtRlh3MUM1aHZzT3YzTzRGdEpQaFJxRFREQXZnclBzM3pHUFNHMl95RnlGQnJPWTRWMFc4N2NFMU43anU5Nkc0ZGVB?oc=5",
@@ -218,25 +161,6 @@
    "big": false,
    "cluster_size": 27
   },
-  "7c9ba743bd37f8d0": {
-   "title": "Litecoin Post-Quantum Plan: What the MWEB Exit Switch Means - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNnh3cE9QYzJ3MHBfck5nVlhPT1E4a3JWNko1VnNNVnZNVXFqVF9TeHB3a0hKZHQweDdxMmQ2M3BXQ29WdDZ6Z3BjNktpTGxsLVdXMGlUS3liRnBiSjQ1dGJKRWp3OUlCSnAwN2J4LTlHZVl0UGd3NFNJRDFHZEw3cVdmUU4?oc=5",
-   "summary": "Litecoin Post-Quantum Plan: What the MWEB Exit Switch Means CoinGabbar",
-   "published": 1798696680,
-   "source": "Google News: litecoin",
-   "kind": "krypto",
-   "first_seen": 1798699267,
-   "id": "7c9ba743bd37f8d0",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "LTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "d6ea6d2b1e0a6f39": {
    "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick. - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVjYzTjJRcjVlNTVHd1lyMHUtZERlS2UycnI3TUU4dkNkWnRPOUp6UVlIcGJob29DV19Qc0Vpd1ZhRmZkdWh2bmgtcUZ5dlNMYmNYNnI3bXhzSW0xaUpiN3lGLS1JLVYzZlhTNnlPOEhKaWxVMXpxc1RabzdIZGlGMlp2MmpkTkQtVkZidW9sU1Zad0RLd0U1Zkk2SElzaTh5U1ZROHRXV0g?oc=5",
@@ -378,25 +302,6 @@
    "crypto": true,
    "big": false,
    "cluster_size": 2
-  },
-  "b27e7fe7147cdeb2": {
-   "title": "REGULATION | Ghana Created a Bitcoin Mining Licence in 2025. No One Has Been Licensed by End of 2026 - BitKE",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WczNYYXh2RG1RNmZUMW1jRGRISG5JVjNEU21RUFh4LWxkSWlPNTA5SmREQVJHb0hYRGFiamJQZXk4dXRFS1R1anFiQS1uZUV4MUdlcG1QNE9nNjgtOV9OSEtHLW0wRVdHbXhhNmJBeGEtSFVJaW9n?oc=5",
-   "summary": "REGULATION | Ghana Created a Bitcoin Mining Licence in 2025. No One Has Been Licensed by End of 2026 BitKE",
-   "published": 1798696800,
-   "source": "Google News: crypto regulation",
-   "kind": "regulace",
-   "first_seen": 1798700505,
-   "id": "b27e7fe7147cdeb2",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "45fa169d17c2c2c8": {
    "title": "SlowMist Reports $143.7K Exploit of FlashMall Trading Vault",
@@ -2048,23 +1953,6 @@
    "kind": "makro",
    "first_seen": 1798707709,
    "id": "9576a3845781e89a",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": true,
-   "crypto": false,
-   "big": false,
-   "cluster_size": 1
-  },
-  "1b7df7abc36e0153": {
-   "title": "UOB sees 2 Fed rate hikes first quarter of 2027 before a pause in second half - Longbridge",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xU21YMEgxRnd4bE9uZ1ZEU0I1Q2dya2dzTnQxUXhNWFRIdFU2Z3dpdmdfTzdRejNJdGxKNGlrQ3k1eDhKbDU2MHI4U3d6ZktxZXc?oc=5",
-   "summary": "UOB sees 2 Fed rate hikes first quarter of 2027 before a pause in second half Longbridge",
-   "published": 1798696458,
-   "source": "Google News: Fed rate",
-   "kind": "makro",
-   "first_seen": 1798707709,
-   "id": "1b7df7abc36e0153",
    "score": 0.0,
    "words": [],
    "coins": [],
@@ -8448,25 +8336,6 @@
    "crypto": false,
    "big": false,
    "cluster_size": 3
-  },
-  "f330dc10dd018c82": {
-   "title": "BNB Chain says real-world assets hit $6.6B in distributed value - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvdzh1NzRNcTNYVnVNNXFBZlV2Yzg1VGRPQmJCcElrbVdPX1NPYVlkMjJuSk5oR1U0My1QNldScXFTQXg5cUctVFZrQURPSUttX1hvWDhDU2dGcE93VU1zdVVaTGgxUXg2LXBHNkVZd2o3RW5HaVdHRWNnd20?oc=5",
-   "summary": "BNB Chain says real-world assets hit $6.6B in distributed value Crypto Briefing",
-   "published": 1798696272,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798726875,
-   "id": "f330dc10dd018c82",
-   "score": 0.0,
-   "words": [],
-   "coins": [
-    "BNB"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
   },
   "138dc535f5dd0f9b": {
    "title": "January Affiliate Dual-Star Program: 450,000 USDC in Rewards for Affiliates and New Invited Users! - Binance",
@@ -17840,27 +17709,6 @@
    "big": false,
    "cluster_size": 2
   },
-  "831fa5d770023ddb": {
-   "title": "ENJ up +56.03%, BTC +5.67%, StarkNet is The Coin of The Day - Daily Market Update for Dec 31, 2026 - CoinCodex",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclMzU2luckhrTXNQSWlKWUdGWWF3S3l3UzFDZTg0amIwWHFxWkxyaGFkN3lQSTNPSjR6Tms1T2xqazFRbVJGQ2doc3hkQkl4bkJqWTE3eGlnQzhTS3ZTc3NlWEVKTWdUcW9ERHd0bjJsMWZyUDlEWHhELU5hWjk0ZWhKNA?oc=5",
-   "summary": "ENJ up +56.03%, BTC +5.67%, StarkNet is The Coin of The Day - Daily Market Update for Dec 31, 2026 CoinCodex",
-   "published": 1798696804,
-   "source": "Google News: BNB",
-   "kind": "krypto",
-   "first_seen": 1798758095,
-   "id": "831fa5d770023ddb",
-   "score": 0.221,
-   "words": [
-    "up"
-   ],
-   "coins": [
-    "BTC"
-   ],
-   "macro": false,
-   "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
   "7023da4edc4bf6aa": {
    "title": "Crypto Markets Close 2026 on a Cautious Note as Bitcoin and XRP Retreat - Business Upturn",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVDNLNG0xYllpeFd5QXQta2lLeVdFQ3EwUUFJbC0zejBmdnhDcEVLSHBPb1hDeE9ta0RCbmdPZHFCaVdNeVVFdFd6SjVYVXVEQzk1Z0FqbnFaNk1kWXNsSW5aS24xa0ZoQy1pZ1M3czJhMWh6R3piVWtvM0RXdWwyVTZJUVhsb19TU3ZPeFg5ckluSjhCamRTeDNlS2pkZ0ZzQTlVWFVPTkdneHNEekpkWkYxV2VGa002LUFRTjc5MmtFOWZXclE4?oc=5",
@@ -18369,23 +18217,6 @@
    ],
    "macro": true,
    "crypto": true,
-   "big": false,
-   "cluster_size": 1
-  },
-  "906cd6f7b4abd637": {
-   "title": "Little Pepe Presale End Date Set as Tokenomics Gets Major Update - CoinGabbar",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU2l5SVpuWThmdWJwSUxGTE1LYjF4c0FkdklqVFpITmRWcVdLMzlTcnFINVBOTnJ5SE12ME1YUDVINVZPc2pmLUxsMUdPZWt6NlVpLS15ZjhwVnRaWExQeWNBUXJ5elc3VFhiWDU1ekZsSGpTZWNhOWhXVGwtbEthemFn?oc=5",
-   "summary": "Little Pepe Presale End Date Set as Tokenomics Gets Major Update CoinGabbar",
-   "published": 1798696800,
-   "source": "Google News: dogecoin",
-   "kind": "krypto",
-   "first_seen": 1798760464,
-   "id": "906cd6f7b4abd637",
-   "score": 0.0,
-   "words": [],
-   "coins": [],
-   "macro": false,
-   "crypto": false,
    "big": false,
    "cluster_size": 1
   },
@@ -40706,7 +40537,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "e6bc183c1393ccdd": {
    "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027 - Yahoo Finance",
@@ -42157,7 +41988,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "d280abfe22af77dd": {
    "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch",
@@ -42179,7 +42010,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "3b95b009a3fb0e7d": {
    "title": "The CLARITY Act Failed in 2026—What It Means and What Comes Next - Bitcoin News",
@@ -43348,7 +43179,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "a49612164ae60f96": {
    "title": "Ethereum Prepares For AI And Quantum Attacks Together - Quantum Zeitgeist",
@@ -43597,7 +43428,7 @@
    "macro": false,
    "crypto": true,
    "big": false,
-   "cluster_size": 4
+   "cluster_size": 5
   },
   "31757a9c74990316": {
    "title": "US Spot Bitcoin ETFs Post First Year of Net Outflows - The Defiant",
@@ -43675,7 +43506,7 @@
    "macro": false,
    "crypto": false,
    "big": false,
-   "cluster_size": 3
+   "cluster_size": 2
   },
   "fd0190e39b3c4953": {
    "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy) - The Motley Fool",
@@ -45348,6 +45179,64 @@
    "crypto": false,
    "big": false,
    "cluster_size": 2
+  },
+  "3b8ae5bac0558306": {
+   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSnMzMmk3c0pkMjRmYjVxUzNJazFSRlhQbW1QMHl2d3dvOXJYT2dtT1pNNTJWV1MwTW5OSnFXZk1pX1pUWTVWTVRXQ09WUzVCZ0IyZktENHkwTTljdDM2S0I4SUVkakFEUFVGLUlJTGZGTHdGWVFVX1d5Ykp6ckJDVjZUZEZEemRxY09nVkpnSGRobDdnUF9manJhb1hYcXZFU29UcTM4X2RBNmwzVVRUNnBVVFB2WGQ4clprZEJoUzlFZE0tN1JoS3ZwZDExRVVBdlI4NERn?oc=5",
+   "summary": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran MarketWatch",
+   "published": 1798851420,
+   "source": "Google News: bitcoin",
+   "kind": "krypto",
+   "first_seen": 1798869689,
+   "id": "3b8ae5bac0558306",
+   "score": -0.221,
+   "words": [
+    "launch",
+    "slides"
+   ],
+   "coins": [
+    "BTC"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 5
+  },
+  "8c65842e7ea961e1": {
+   "title": "Coinbase Crypto and Equity Futures Markets Diverge on New Year's Day - Kriptofoni",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRUNfaW5Va2wxXzMweGIzUGpJeDZMTTdTRWNOUlZ0czd4MXF4RDNKd2RNdzRyVzRxVVVjTk9ZMm42dHlZT2N3UzRsZF9PalI2WWt0TzNpLXgyWTVFTkQwOWlfZGZKM3RKTTZIS21HaXhXT1I1N3BOZEdyT1ZndEFZVWhYaXRvNElDSmpJ?oc=5",
+   "summary": "Coinbase Crypto and Equity Futures Markets Diverge on New Year's Day Kriptofoni",
+   "published": 1798868400,
+   "source": "Google News: solana",
+   "kind": "krypto",
+   "first_seen": 1798869689,
+   "id": "8c65842e7ea961e1",
+   "score": 0.0,
+   "words": [],
+   "coins": [],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
+  },
+  "22f7e3d47b42118f": {
+   "title": "Ethereum News Today: What Is the New PQ Orbit Devnet Testing? - CoinGabbar",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82YklMTWpjdUpwNVBmYUtaU0xWamxCZEc4NWNYUmhKZXFDT0VWazN4QXdvcTUteHFNSDVuamEyZnBheWo0TWZqdzg1Tk82X3c4WF9oSFI5TUhUc1NZd25LTU9hcTVNWml6eVRuZlZvOTNObnM?oc=5",
+   "summary": "Ethereum News Today: What Is the New PQ Orbit Devnet Testing? CoinGabbar",
+   "published": 1798868700,
+   "source": "Google News: dogecoin",
+   "kind": "krypto",
+   "first_seen": 1798869689,
+   "id": "22f7e3d47b42118f",
+   "score": 0.0,
+   "words": [],
+   "coins": [
+    "ETH"
+   ],
+   "macro": false,
+   "crypto": true,
+   "big": false,
+   "cluster_size": 1
   }
  }
 }
