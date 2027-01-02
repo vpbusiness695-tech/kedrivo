@@ -15605,16 +15605,16 @@
   "439": {
    "coin": "BTC",
    "direction": "short",
-   "quality": 95,
+   "quality": 94,
    "components": {
     "shoda zpráv a trendu": 30.0,
-    "síla sentimentu": 30.2,
+    "síla sentimentu": 29.0,
     "RSI": 10.0,
     "zisk : riziko": 5.0,
     "riziko trhu": 10.0,
     "volatilita": 10.0
    },
-   "why": "síla sentimentu 30, shoda zpráv a trendu 30",
+   "why": "shoda zpráv a trendu 30, síla sentimentu 29",
    "entry": 47205,
    "sl": 47662.99201825912,
    "tp1": 46518.01197261131,
@@ -15629,13 +15629,13 @@
    "rr": 2.0,
    "size_factor": 1.0,
    "reasons": [
-    "sentiment BTC −0,35 (85 zpráv za 24 h)",
-    "trend: cena 47 124 $ pod 50h průměrem 47 977 $ (−1,78 %)",
+    "sentiment BTC −0,33 (84 zpráv za 24 h)",
+    "trend: cena 47 136 $ pod 50h průměrem 47 977 $ (−1,75 %)",
     "RSI 14: 45",
-    "ATR 14 h: 305,33 $ (0,65 %)",
-    "riziko trhu: 🟢 Nízké (31/100)"
+    "ATR 14 h: 284,37 $ (0,60 %)",
+    "riziko trhu: 🟢 Nízké (30/100)"
    ],
-   "reason_short": "„Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle - Investing“; sentiment BTC −0,35 (85 zpráv za 24 h); trend: cena 47 124 $ pod 50h průměrem 47 977 $; RSI 14: 45",
+   "reason_short": "„Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle - Investing“; sentiment BTC −0,33 (84 zpráv za 24 h); trend: cena 47 136 $ pod 50h průměrem 47 977 $; RSI 14: 45",
    "news": [
     {
      "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle - Investing.com Nigeria",
@@ -15654,7 +15654,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 47 663 $ nebo se hodinová svíčka uzavře nad 50h průměrem 48 124 $.",
    "ts": 1798883458,
-   "valid_until": 1798897710,
+   "valid_until": 1798898494,
    "paper": true,
    "trend_ok": true,
    "sma50": 48123.575999999994,
@@ -15702,7 +15702,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 3469.74
+    "notional_after": 3691.98
    },
    "id": "439",
    "status": "novy",
@@ -15710,7 +15710,7 @@
    "messages": [
     8156
    ],
-   "checked_ts": 1798890510,
+   "checked_ts": 1798891294,
    "text": "🎯 <b>Nový návrh: BTC SHORT 📉</b> · skóre <b>92</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 27\n\nVstup: <b>46 998 $</b>\nStop-loss: <b>47 456 $</b> (1,5 × ATR)\nCíl 1: <b>46 311 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>46 082 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 48/50 obchodů)</b>\nPozice: 0,07368 BTC ≈ 3 462,89 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWsxWWx1QmhuUC1tYWNOSFYyLWR1OWVscjFkcFpRS0dEakpUek9nUHhpaTlvRXJMMlhVZnBRbUhrVV9NYy04UmQ4MURVWm1RS2F1aHA3eExrR0ZfazBWZndLbjNLMGppT2VFSVR1T21DTkxQTk5VUWhvZmR1YUllYjdnVDhPTi1XR0dTOXBaMXRiUE9JdnlaZUdBa1BLeXJpUnZtODZGTmQ5UmVGUWFHaVBhaw?oc=5\">Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle - Investing.com Nigeria</a> (Google News: Fed rate, −0,99)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzV1anpxTjgzSTZ5OXk3SEozWF9saVdvbmR3TTU3SWg2YUhZOG14dzRtTExIVUp3WDYzQk9OTnpFdkpRMmZVMENLSUQxbXpvUXVROG03RXRiVktTQXE3NXU3eE1ZOUhGSGxlV2JyRFlsZFBFMXpzRWstWFVOX2o1RE1Jc2x6X0V1Y2Y5ajNzTUJKX21MdVVGaElPcEtvcUlzMFpUQkhfb0p4c1hpV1dEdTlGdVFWeXFOZ3FR?oc=5\">Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun</a> (Google News: ethereum, −0,95)\n• sentiment BTC −0,29 (81 zpráv za 24 h)\n• trend: cena 46 998 $ pod 50h průměrem 48 167 $ (−2,43 %)\n• RSI 14: 39\n• ATR 14 h: 305,20 $ (0,65 %)\n• riziko trhu: 🟢 Nízké (32/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 47 456 $ nebo se hodinová svíčka uzavře nad 50h průměrem 48 167 $.\n⏳ Platí do 12:50 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (BTC short): 30×, úspěšnost 47 %, průměr +0,10R\n🥈 Druhý nejlepší: DOGE short se skóre 88\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798885882
   },
@@ -15817,13 +15817,17 @@
     "notional_after": 3069.41
    },
    "id": "440",
-   "status": "novy",
+   "status": "neplatny",
    "auto": false,
    "messages": [
     8159
    ],
    "checked_ts": 1798890510,
-   "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>86</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 24\n\nVstup: <b>0,0437 $</b>\nStop-loss: <b>0,0442 $</b> (1,5 × ATR)\nCíl 1: <b>0,0430 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0428 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 48/50 obchodů)</b>\nPozice: 72 138,01833 DOGE ≈ 3 155,67 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbTBsQkVZdl9NU19pYUs3Q1ZFOGpfX3FDVHk3LVFjQkFaT29YMFlPdVl1OHo5RDRfSW5jMDQ2WktTYzFCMXNEb09pT2YzbS1OMVZvbTB0blROUQ?oc=5\">Dogecoin Falls 5.42% in Four Hours to $0.04344 at 7:27 PM ET - TOKENPOST</a> (Google News: dogecoin, −0,54, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUkFHNl9EcjhYdkRVTksxNTh1elBxa09IcS1UbXoyVm82VzNjZ3hiSlM4ZGJlbFRNUE1QTnBFbTNNYkNweTJ4bTFVcVlhdU9yR1dPMmRQSDZpTjF3SWxhSGZ2WENNNnhLLW5XOE9HcC12N0VTX0VWb3NMV3ZmSkFTb2h2M3hyYnZ5NzZaSEN2Nm12WFhXWkpjblNFbzh3eGpNRmlrcUg2WGFnOURjYzhrRDBqcGM1Y09iOVJHQzJ0RkFOUQ?oc=5\">Dogecoin price: 21Shares schedules TDOG closure and liquidation - AD HOC NEWS</a> (Google News: dogecoin, −0,72)\n• sentiment DOGE −0,41 (7 zpráv za 24 h)\n• trend: cena 0,0437 $ pod 50h průměrem 0,0451 $ (−3,07 %)\n• RSI 14: 35\n• ATR 14 h: 0,0003 $ (0,72 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0442 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0451 $.\n⏳ Platí do 13:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (DOGE short): 11×, úspěšnost 45 %, průměr −0,05R\n🥈 Druhý nejlepší: BTC short se skóre 90\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>"
+   "text": "🎯 <b>Nový návrh: DOGE SHORT 📉</b> · skóre <b>86</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 24\n\nVstup: <b>0,0437 $</b>\nStop-loss: <b>0,0442 $</b> (1,5 × ATR)\nCíl 1: <b>0,0430 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>0,0428 $</b> (2R)\nVelikost: <b>100 % (skóre 80+, zatím neověřeno – 48/50 obchodů)</b>\nPozice: 72 138,01833 DOGE ≈ 3 155,67 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbTBsQkVZdl9NU19pYUs3Q1ZFOGpfX3FDVHk3LVFjQkFaT29YMFlPdVl1OHo5RDRfSW5jMDQ2WktTYzFCMXNEb09pT2YzbS1OMVZvbTB0blROUQ?oc=5\">Dogecoin Falls 5.42% in Four Hours to $0.04344 at 7:27 PM ET - TOKENPOST</a> (Google News: dogecoin, −0,54, 2× zdroje)\n📰 <a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUkFHNl9EcjhYdkRVTksxNTh1elBxa09IcS1UbXoyVm82VzNjZ3hiSlM4ZGJlbFRNUE1QTnBFbTNNYkNweTJ4bTFVcVlhdU9yR1dPMmRQSDZpTjF3SWxhSGZ2WENNNnhLLW5XOE9HcC12N0VTX0VWb3NMV3ZmSkFTb2h2M3hyYnZ5NzZaSEN2Nm12WFhXWkpjblNFbzh3eGpNRmlrcUg2WGFnOURjYzhrRDBqcGM1Y09iOVJHQzJ0RkFOUQ?oc=5\">Dogecoin price: 21Shares schedules TDOG closure and liquidation - AD HOC NEWS</a> (Google News: dogecoin, −0,72)\n• sentiment DOGE −0,41 (7 zpráv za 24 h)\n• trend: cena 0,0437 $ pod 50h průměrem 0,0451 $ (−3,07 %)\n• RSI 14: 35\n• ATR 14 h: 0,0003 $ (0,72 %)\n• riziko trhu: 🟢 Nízké (31/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 0,0442 $ nebo se hodinová svíčka uzavře nad 50h průměrem 0,0451 $.\n⏳ Platí do 13:01 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Podobné papírové obchody (DOGE short): 11×, úspěšnost 45 %, průměr −0,05R\n🥈 Druhý nejlepší: BTC short se skóre 90\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
+   "invalid_reason": "zprávy nepodporují short (sentiment −0,14), skóre kvality 52 < 60",
+   "closed_ts": 1798891294,
+   "tracked": true,
+   "trade_id": 432
   },
   "441": {
    "coin": "BNB",
@@ -15853,12 +15857,12 @@
    "size_factor": 1.0,
    "reasons": [
     "sentiment BNB −0,29 (3 zpráv za 24 h)",
-    "trend: cena 449,54 $ pod 50h průměrem 454,33 $ (−1,05 %)",
-    "RSI 14: 50",
-    "ATR 14 h: 2,443 $ (0,54 %)",
-    "riziko trhu: 🟢 Nízké (31/100)"
+    "trend: cena 449,62 $ pod 50h průměrem 454,33 $ (−1,04 %)",
+    "RSI 14: 51",
+    "ATR 14 h: 2,274 $ (0,51 %)",
+    "riziko trhu: 🟢 Nízké (30/100)"
    ],
-   "reason_short": "„BNB Long Liquidations Reach $1.03 Million Across Three Exchanges - TOKENPOST“; sentiment BNB −0,29 (3 zpráv za 24 h); trend: cena 449,54 $ pod 50h průměrem 454,33 $; RSI 14: 50",
+   "reason_short": "„BNB Long Liquidations Reach $1.03 Million Across Three Exchanges - TOKENPOST“; sentiment BNB −0,29 (3 zpráv za 24 h); trend: cena 449,62 $ pod 50h průměrem 454,33 $; RSI 14: 51",
    "news": [
     {
      "title": "BNB Long Liquidations Reach $1.03 Million Across Three Exchanges - TOKENPOST",
@@ -15877,7 +15881,7 @@
    ],
    "invalidation": "Neplatí, pokud cena před vstupem stoupne nad 453,39 $ nebo se hodinová svíčka uzavře nad 50h průměrem 455,21 $.",
    "ts": 1798883458,
-   "valid_until": 1798897710,
+   "valid_until": 1798898494,
    "paper": true,
    "trend_ok": true,
    "sma50": 455.20776,
@@ -15896,7 +15900,7 @@
     "winrate": 36.2,
     "winrate_low": 27.4,
     "kelly": -0.3479,
-    "why": "pásmo vráceno do fáze A (ztrátové 1602× po sobě)",
+    "why": "pásmo vráceno do fáze A (ztrátové 1603× po sobě)",
     "signal_type": "zpravy",
     "min_n": 50
    },
@@ -15925,7 +15929,7 @@
     "notes": [],
     "risk_after_pct": 2.0,
     "risk_limit_pct": 4.0,
-    "notional_after": 4039.78
+    "notional_after": 4293.57
    },
    "id": "441",
    "status": "novy",
@@ -15933,7 +15937,7 @@
    "messages": [
     8163
    ],
-   "checked_ts": 1798890510,
+   "checked_ts": 1798891294,
    "text": "🎯 <b>Nový návrh: BNB SHORT 📉</b> · skóre <b>75</b>/100\nTyp: 📰 + 📈 zprávy i graf · Proč vyhrál: shoda zpráv a trendu 30, síla sentimentu 10\n\nVstup: <b>447,23 $</b>\nStop-loss: <b>450,70 $</b> (1,5 × ATR)\nCíl 1: <b>442,02 $</b> (1,5R – zavři polovinu, SL posuň na vstup)\nCíl 2: <b>440,28 $</b> (2R)\nVelikost: <b>100 % (skóre 70–79, zatím neověřeno – 69/50 obchodů)</b>\nPozice: 9,41020 BNB ≈ 4 208,53 $\nRiziko: <b>38,60 $</b> · zisk při cíli 1: 28,95 $ · při cíli 2 celkem: <b>67,56 $</b>\nCelkové riziko po vstupu: <b>2,0 %</b> (limit 4 %)\n\n<b>Důvody</b>\n📰 <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4alRtMVhidFVmLXdJZXlIVjhlRTdMZmNDZTktUHc2bzROUG9qdVBqclRWbWRxV2RsZTUyYnpaUHlOcHdDSGpBZlV5V3ViVUFxbVU0V19pS3ZJUQ?oc=5\">BNB Long Liquidations Reach $1.03 Million Across Three Exchanges - TOKENPOST</a> (Google News: BNB, −0,78)\n📰 <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPUFBJU2U0WS1RbllWZngybW5GbGhoUnhBY1N0UERiaDlITUYxN0QzZHZDWXJTczVuSm9UYjM3eTJKUGdsVVEzY0lDQXYzZnlvZkRESlhfdTBSU0ZyeFdjYlNfR1dHVHo5ekNBLUFqVjJBR3h6TkZIYlhZeUkyWXpsTEY3WVM3d3dXM1JvUjZyaVZnNE96cmFVNXZSMXJHUQ?oc=5\">BNB Price Prediction: $446.60 tests support as Binance Futures leans long but momentum stays weak - Blockchain News</a> (Google News: BNB, −0,21, 2× zdroje)\n• sentiment BNB −0,29 (3 zpráv za 24 h)\n• trend: cena 447,23 $ pod 50h průměrem 455,50 $ (−1,82 %)\n• RSI 14: 39\n• ATR 14 h: 2,316 $ (0,52 %)\n• riziko trhu: 🟢 Nízké (33/100)\n\n⚠️ Neplatí, pokud cena před vstupem stoupne nad 450,70 $ nebo se hodinová svíčka uzavře nad 50h průměrem 455,50 $.\n⏳ Platí do 13:10 – dokud podmínky trvají, platnost se prodlužuje.\n📊 Papírové short obchody: 92×, úspěšnost 37 %, průměr −0,14R\n🥈 Druhý nejlepší: BTC short se skóre 92\nℹ️ <i>Hodinové návrhy ve zpětném testu po nákladech nevydělávají – ber je jako informaci, ne jako signál k obchodu.</i>\n<i>Jen návrh, ne investiční doporučení.</i>",
    "updated_ts": 1798885882
   },

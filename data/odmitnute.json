@@ -16,15 +16,15 @@
    "risk_usd": 38.6,
    "notional": 3314.74,
    "entry_ts": 1798885264,
-   "checked": 1798890510,
+   "checked": 1798891294,
    "reason": "„Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are “; sentiment ETH −0,31 (27 zpráv za 24 h); trend: cena 1 531 $ pod 50h průměrem 1 571 $; RSI 14: 41",
    "quality": 83,
    "trend_ok": true,
    "suggestion_id": "443",
    "tp1_hit": false,
    "partial_pnl": 0.0,
-   "unrealized": -8.38,
-   "last_price": 1529.83,
+   "unrealized": -12.13,
+   "last_price": 1531.56,
    "sign": -1,
    "kind": "odmitnute",
    "signal_type": "zpravy",
@@ -58,6 +58,64 @@
    "base_risk_usd": 38.6,
    "source": "neplatny",
    "reject_reason": "zprávy nepodporují short (sentiment −0,21), skóre kvality 56 < 60"
+  },
+  {
+   "id": 432,
+   "coin": "DOGE",
+   "direction": "short",
+   "entry": 0.04384666,
+   "sl": 0.04433941157233014,
+   "sl_initial": 0.04433941157233014,
+   "tp1": 0.043107532641504805,
+   "tp2": 0.04286115685533974,
+   "tp": 0.04286115685533974,
+   "qty": 69619.95585494621,
+   "qty_open": 69619.95585494621,
+   "risk_usd": 38.6,
+   "notional": 3052.6,
+   "entry_ts": 1798883458,
+   "checked": 1798883458,
+   "reason": "„Dogecoin Falls 5.42% in Four Hours to $0.04344 at 7:27 PM ET - TOKENPOST“; sentiment DOGE −0,44 (6 zpráv za 24 h); trend: cena 0,0438 $ pod 50h průměrem 0,0450 $; RSI 14: 39",
+   "quality": 90,
+   "trend_ok": true,
+   "suggestion_id": "440",
+   "tp1_hit": false,
+   "partial_pnl": 0.0,
+   "unrealized": -2.14,
+   "last_price": 0.04384666,
+   "sign": -1,
+   "kind": "odmitnute",
+   "signal_type": "zpravy",
+   "config_version": "v6.2",
+   "costs": true,
+   "max_hold_h": 24,
+   "quality_factor": 1.0,
+   "sizing_phase": "A",
+   "news_source": "Google News: dogecoin",
+   "news_title": "Dogecoin Falls 5.42% in Four Hours to $0.04344 at 7:27 PM ET - TOKENPOST",
+   "fees": 1.526301,
+   "slippage": 0.610521,
+   "funding": 0.0,
+   "funding_ts": 1798883458,
+   "trailing": false,
+   "atr": 0.0003285010482200872,
+   "shadow_rules": {
+    "A2": {
+     "ok": true,
+     "why": "denní závěr pod 20denním průměrem"
+    },
+    "A3": {
+     "ok": true,
+     "why": "BTC za 4 h +0.7 ATR"
+    },
+    "A4": {
+     "ok": null,
+     "why": "čeká na potvrzení reakce trhu (do 2 h)"
+    }
+   },
+   "base_risk_usd": 38.6,
+   "source": "neplatny",
+   "reject_reason": "zprávy nepodporují short (sentiment −0,14), skóre kvality 52 < 60"
   }
  ],
  "closed": [
@@ -30438,14 +30496,14 @@
   ],
   [
    1798888265,
-   -593.84
+   -597.59
   ]
  ],
- "next_id": 432,
+ "next_id": 433,
  "streak_reset": 0,
  "pause_until": 0,
  "equity_last": [
-  1798890510,
-  -593.84
+  1798891294,
+  -597.59
  ]
 }
